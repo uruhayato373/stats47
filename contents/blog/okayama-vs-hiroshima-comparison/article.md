@@ -4,7 +4,7 @@ seoTitle: "岡山県と広島県の違い|最低賃金・住居の物価・世�
 description: 隣り合う岡山県と広島県でも、最低賃金・住居の物価・世帯収入の順番は同じ向きに並びません。違いが大きい点と、ほとんど差が無い点を整理します。
 slug: okayama-vs-hiroshima-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

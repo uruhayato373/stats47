@@ -4,7 +4,7 @@ seoTitle: "大学学生数の都道府県ランキング｜学生数が近い県
 description: 大学学生数が近い県どうしでも、私立の占める割合は大きく食い違います。2024年度の都道府県別データから、大分県と茨城県など近い組の差を読み解きます。
 slug: university-students-private-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

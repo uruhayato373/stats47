@@ -4,7 +4,7 @@ seoTitle: "福井県の転入・転出 2025年 都道府県間人口移動(住�
 description: 福井県は2025年、ほかの都道府県との住民票の移動で3,157人の転出超過でした。行き来の多い相手と、差し引きで増減が大きい相手を転入・転出の人数から読み解きます。
 slug: fukui-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

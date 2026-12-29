@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数 静岡県 市町村別の人�
 description: 高齢の一人暮らしが人口に対して最も多い熱海市は、全国の市区町村でも最も高い値です。静岡県内30市町村の差と読み方を、福祉・介護の視点から整理します。
 slug: shizuoka-elderly-single-households-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

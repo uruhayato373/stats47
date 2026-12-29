@@ -4,7 +4,7 @@ seoTitle: "投資的経費 熊本県 市町村別の差｜人口1人当たりの
 description: 熊本県の市町村では、住民1人当たりの道路や施設の整備費に大きな開きがあります。山都町が県内で最も高く、最も低い大津町との差がどこまで広がるのかを2022年度のデータで読み解きます。
 slug: kumamoto-investment-expenditure-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

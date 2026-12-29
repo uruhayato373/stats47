@@ -4,7 +4,7 @@ seoTitle: "住宅・土地のための負債 都道府県ランキング｜預�
 description: 住宅ローンの重さは県ごとに大きく違います。勤労者世帯の住宅・土地のための負債は神奈川県が1,037.1万円で1位です。預貯金との差が県でどう変わるかを2019年のデータで読み解きます。
 slug: housing-land-liabilities-worker-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "普通教室の大型提示装置整備率（中学校）都道府県
 description: 中学校の整備率が近くても小学校では差がつく県があります。群馬県と岩手県は中学校で1.3ポイント差なのに小学校では14.4ポイント差です。2023年度の2指標を比べます。
 slug: large-display-classroom-rate-junior-high-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

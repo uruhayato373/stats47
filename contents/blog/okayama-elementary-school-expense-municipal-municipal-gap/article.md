@@ -4,7 +4,7 @@ seoTitle: "小学校費 岡山県 市町村別の人口当たり比較（市町�
 description: 同じ岡山県内でも、人口1人当たりの小学校費は市町村で大きく開いています。美咲町を中心に、県内の分布と読み方を2022年度のデータで確かめます。
 slug: okayama-elementary-school-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

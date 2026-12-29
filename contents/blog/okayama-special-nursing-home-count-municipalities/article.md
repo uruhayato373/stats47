@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設数 岡山県の市町村別 人口10万人�
 description: 人口当たりの特養が町内にない町から、県内で最も多い町まで、岡山県内の差は大きく開いています。市町村別に比べ、親の介護を考える人が見る点を整理します。
 slug: okayama-special-nursing-home-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

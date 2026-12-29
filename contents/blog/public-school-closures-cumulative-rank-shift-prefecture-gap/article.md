@@ -4,7 +4,7 @@ seoTitle: "公立学校の廃校発生延べ数 都道府県ランキング｜�
 description: 廃校が最も多いのは北海道の859校です。小学校数が多い県ほど廃校も多い傾向はありますが、東北と大都市圏では順位が大きく食い違います。その内訳を示します。
 slug: public-school-closures-cumulative-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

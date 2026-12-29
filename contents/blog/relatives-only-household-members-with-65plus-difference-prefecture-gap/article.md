@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる親族のみの世帯人員数｜都�
 description: 親族のみで暮らす65歳以上のいる世帯の人員数は、2020年に全47都道府県で施設等の世帯人員数を上回りました。差は規模に沿って並び、倍率では8.20倍から22.84倍まで開くことを読み解きます。
 slug: relatives-only-household-members-with-65plus-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

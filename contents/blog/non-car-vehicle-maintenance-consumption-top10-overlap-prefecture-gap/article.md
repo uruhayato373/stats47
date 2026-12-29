@@ -4,7 +4,7 @@ seoTitle: "自動車以外の輸送機器整備費への支出 都道府県ラ�
 description: 自動車以外の輸送機器整備費が1位の秋田市は、自動車整備費では25位でした。2025年の家計調査で、両方の上位10市に共通する市はありません。片方だけ上位の市を実数で確かめます。
 slug: non-car-vehicle-maintenance-consumption-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "大学学生数（総数）の都道府県ランキング｜公立大
 description: 大学生が多い県ほど公立大学の学生も多いとは限りません。2024年度の大学学生数（総数）で千葉県は8位ですが、公立は37位です。栃木県や秋田県の例から、総数と公立の食い違いを読み解きます。
 slug: university-students-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "現住居以外の所有住宅数（主世帯）（親族居住用）
 description: 親族が住むための住宅は、貸すための住宅より多い県があるのでしょうか。2023年の47都道府県を比べると、親族居住用が上回る県は0地域でした。東京都の差と、石川県・島根県の同数を読み解きます。
 slug: other-owned-dwellings-main-households-for-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

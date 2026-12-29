@@ -4,7 +4,7 @@ seoTitle: "年極・月極駐車場借料への支出 都道府県ランキン�
 description: 年極・月極の駐車場代で1位の高知市は、他の駐車場代では21位にとどまります。県庁所在市47市の2025年の家計調査から、2つの駐車場代の順位がどこでずれるのかを読み解きます。
 slug: monthly-parking-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

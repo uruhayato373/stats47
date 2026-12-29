@@ -4,7 +4,7 @@ seoTitle: "総住宅数 和歌山県 市町村別 人口1,000人当たりの総�
 description: 和歌山県の市町村で人口1,000人当たりの総住宅数に大きな開きがあります。白浜町の825.4戸を軸に、県内の分布と全国との位置、数字から読めることと読めないことを整理します。
 slug: wakayama-total-dwellings-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

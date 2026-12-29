@@ -4,7 +4,7 @@ seoTitle: "子供用下着への支出 都道府県ランキング 洋服との�
 description: 子供用下着への支出が多い市は、洋服でも多いとは限りません。2025年の家計調査から、1位の鹿児島市と、下着7位で洋服44位の静岡市など、上位の重なりと食い違いを比べます。
 slug: childrens-underwear-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

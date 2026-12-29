@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の居住室の畳数 富山県 市町村別の差と�
 description: 富山県の持ち家は、市町村によって居住室の広さが大きく異なります。南砺市と富山市の値を軸に、県内13市町村の違いと移住先選びでの読み方を整理します。
 slug: toyama-tatami-per-dwelling-owner-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

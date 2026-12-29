@@ -4,7 +4,7 @@ seoTitle: "民間生命保険保有契約保険金額 都道府県ランキン�
 description: 生命保険の保障が厚い県は、自動車保険の支払いも多いのでしょうか。2023年度の47都道府県で、東京都の1位を軸に、群馬県・秋田県・長崎県など傾向から外れる県も確かめます。
 slug: private-life-insurance-in-force-amount-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

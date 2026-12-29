@@ -4,7 +4,7 @@ seoTitle: "女性学級・講座数 都道府県ランキング 高齢者学級�
 description: 女性学級・講座数の1位は富山県で1,336学級・講座です。高齢者学級・講座数との関係を2020年度の47都道府県で比べ、上位が重なる県と大きく食い違う県を読み解きます。
 slug: women-class-lecture-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

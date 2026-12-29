@@ -4,7 +4,7 @@ seoTitle: "防犯ボランティア構成員数 都道府県ランキング|警�
 description: 防犯ボランティア構成員数は1位の埼玉県が286,465人、最下位の青森県は5,190人で55.20倍の差があります。警察官数と並べ、富山県や奈良県など食い違う県を2024年のデータで確かめます。
 slug: crime-prevention-volunteer-member-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

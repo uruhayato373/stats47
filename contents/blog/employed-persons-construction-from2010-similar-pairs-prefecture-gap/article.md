@@ -4,7 +4,7 @@ seoTitle: "就業者数（建設業）の都道府県ランキング｜運輸業
 description: 建設業の就業者数が近い県どうしでも、運輸業・郵便業の就業者数は千葉県と北海道で84,677人も開きます。2020年の47都道府県で、近い組の差と散布図から外れる県を読み解きます。
 slug: employed-persons-construction-from2010-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

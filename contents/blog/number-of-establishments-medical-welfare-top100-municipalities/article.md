@@ -4,7 +4,7 @@ seoTitle: "事業所数 市区町村ランキング 人口1,000人当たりの�
 description: 医療・福祉の事業所が多い地域は、東京都の区だけではありません。2014年の人口1,000人当たりの値で上位100市区町村を県別に数え、集まり方と読み違えやすい点を整理します。
 slug: number-of-establishments-medical-welfare-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

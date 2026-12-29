@@ -4,7 +4,7 @@ seoTitle: "根菜消費量 推移 都道府県 2007年から2025年の減り幅�
 description: 根菜の購入量は、県庁所在市の47地域のすべてで2007年より減りました。減り幅は神戸市の -6.4% から盛岡市の -41.1% まで開いています。2007年から2025年の推移を家計調査で確認します。
 slug: root-vegetables-group-consumption-quantity-long-term-growth-by-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

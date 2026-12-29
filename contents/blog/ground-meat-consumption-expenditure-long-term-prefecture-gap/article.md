@@ -4,7 +4,7 @@ seoTitle: "合いびき肉への支出 推移 都道府県ランキング 合い
 description: 合いびき肉への支出の中央値が2000年の1,950円から2025年の4,024円へ上がるなか、県庁所在市どうしの差は少なくとも2000年と2025年の比較で広がりました。長崎市や福島市の動きから読みます。
 slug: ground-meat-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

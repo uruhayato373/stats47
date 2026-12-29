@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 千葉県 市町村別の差 人口1,000人当�
 description: 千葉県内で幼稚園に通う子どもの数は、鎌ケ谷市の13.51人から0人まで開いています。人口1,000人当たりの市町村差と、0人の市町村の読み方を、2024年度の値で解説します。
 slug: chiba-kindergarten-enrollment-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

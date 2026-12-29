@@ -4,7 +4,7 @@ seoTitle: "居住世帯なし住宅数 高知県 市町村別の差と土佐清�
 description: 高知県の13市町村はすべて全国の中央値を上回ります。居住世帯なし住宅数を人口1,000人当たりで比べ、土佐清水市の突き抜けた水準と読み方の注意点を示します。
 slug: kochi-unoccupied-dwellings-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

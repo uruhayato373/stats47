@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 佐賀県 市町村別｜人口1,000人�
 description: 住民1,000人当たりの職員数は、佐賀県内で多久市が最も多く鳥栖市が最も少なくなります。それでも県内の差は全国の中でも狭い範囲に収まります。多久市を軸に、市町村別の値の読み方を解説します。
 slug: saga-municipal-general-administration-staff-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "土木費 岡山県 市町村別の差｜人口1人当たりの土木
 description: 岡山県内で、人口1人当たりの土木費は美作市の13.01万円から総社市の2.7万円まで大きく開いています。市町村別の分布をもとに、差の読み方と自分の市町村の調べ方を整理します。
 slug: okayama-civil-engineering-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

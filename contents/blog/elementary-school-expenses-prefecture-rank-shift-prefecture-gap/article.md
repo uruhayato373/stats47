@@ -4,7 +4,7 @@ seoTitle: "小学校費の都道府県ランキング｜学級数との順位差
 description: 小学校費の1位は東京都で、学級数の1位も東京都です。2022年度の47都道府県で2つの順位を比べ、京都府や宮城県のように大きく食い違う県と、ほぼ重なる県を整理します。
 slug: elementary-school-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（鉄道・電車）の市区町村ラ
 description: 同じ人口規模の市でも、鉄道で通う人の数は最大と最小で1075.3倍開きます。2020年の103市区を比べ、沿線で住まいを探す人が値をどう読めばよいかを整理します。
 slug: commute-by-train-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "離別者割合 都道府県ランキング｜40代男性の離別と
 description: 離別者割合1位は宮崎県の6.9％ですが、高齢女性の死別者割合では23位に下がります。2020年の47都道府県で、2つの割合の順位がどこでずれるかを調べました。
 slug: divorced-ratio-male-age-40-49-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

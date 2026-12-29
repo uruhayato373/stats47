@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 三重県 市町村別|三重県の市町村の
 description: 三重県の尾鷲市と紀北町は、人口10万人当たりの公営保育所等数が0所でした。県内24市町村の分布を読み、0所の意味と子育て世帯が確かめる点を整理します。
 slug: mie-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

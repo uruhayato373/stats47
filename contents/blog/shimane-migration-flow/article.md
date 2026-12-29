@@ -4,7 +4,7 @@ seoTitle: "島根県の転入・転出 都道府県間の人口移動 住民基�
 description: 島根県は2025年に転出が転入を上回りました。差し引きで最も減る相手と、数少ない増える相手を、転入・転出の人数で読み解き、行き来の多さとの違いも整理します。
 slug: shimane-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

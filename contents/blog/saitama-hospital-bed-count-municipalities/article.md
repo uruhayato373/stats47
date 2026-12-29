@@ -4,7 +4,7 @@ seoTitle: "病院病床数 埼玉県の市町村別の差｜埼玉県の市町�
 description: 埼玉県には病院の病床が0床の町村が10あります。2023年の病院病床数を市町村別に比べ、多い市と少ない町村の開き、県内の差の大きさ、数字を読むときの注意点を整理します。
 slug: saitama-hospital-bed-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

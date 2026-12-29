@@ -4,7 +4,7 @@ seoTitle: "雇用保険適用事業所数 都道府県ランキング: 労災適
 description: 事業所が多い県は労働者も多いのでしょうか。2023年度の雇用保険適用事業所数は東京都が1位です。労災保険の適用労働者数と並べ、順位が食い違う滋賀県や宮崎県を読み解きます。
 slug: employment-insurance-covered-establishment-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

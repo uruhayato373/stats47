@@ -4,7 +4,7 @@ seoTitle: "14～19歳人口の都道府県ランキング 男子は43地域で�
 description: 高校生年代を含む14～19歳の男子人口は、2020年から2025年にかけて43地域で減りました。増えたのは東京都など4地域で、都道府県間の差はむしろ広がっています。
 slug: population-aged-14-19-male-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

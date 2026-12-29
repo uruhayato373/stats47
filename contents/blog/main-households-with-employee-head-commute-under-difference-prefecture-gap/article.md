@@ -4,7 +4,7 @@ seoTitle: "家計を主に支える者が雇用者である主世帯数（通勤
 description: 通勤30分未満の世帯が最も多いのは東京都でも、総数に占める比率は県で大きく違います。2023年の47都道府県で、鳥取県の0.81倍から神奈川県の0.30倍までの幅を読み解きます。
 slug: main-households-with-employee-head-commute-under-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

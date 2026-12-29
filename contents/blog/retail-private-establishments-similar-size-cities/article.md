@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 同じ人口10万〜15万人の市でも、小売事業所の多さには大きな開きがあります。人口当たりの民営小売業の事業所数を99市区で比べ、散らばりの幅と読み方を明らかにします。
 slug: retail-private-establishments-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

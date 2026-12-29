@@ -4,7 +4,7 @@ seoTitle: "外国語学習をした人の割合 都道府県ランキング｜�
 description: 外国語学習をした人の割合で7位の沖縄県は、家政・家事をした人の割合では43位まで落ちます。2021年の47都道府県で2つの順位がどこまで食い違うかを、散布図と県別の値から読み解きます。
 slug: study-participation-rate-foreign-language-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

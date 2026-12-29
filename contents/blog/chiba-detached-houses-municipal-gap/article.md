@@ -4,7 +4,7 @@ seoTitle: "一戸建住宅数 千葉県 市町村別の人口1,000人当たり�
 description: 千葉県の中で、一戸建ての多さは約4.8倍も開いています。人口1,000人当たりの一戸建住宅数を市町村別に並べ、多い市町と少ない市の違いと住まい探しでの読み方を整理します。
 slug: chiba-detached-houses-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

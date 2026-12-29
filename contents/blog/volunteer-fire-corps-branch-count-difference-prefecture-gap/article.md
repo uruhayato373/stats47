@@ -4,7 +4,7 @@ seoTitle: "消防分団数 都道府県ランキング 消防団数との差で�
 description: 消防分団数が最も多い兵庫県は1,201団ですが、消防団数は7位の62団です。2024年度の47都道府県で、消防団数に比べて分団が多い県と、順位が食い違う県を読み解きます。
 slug: volunteer-fire-corps-branch-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

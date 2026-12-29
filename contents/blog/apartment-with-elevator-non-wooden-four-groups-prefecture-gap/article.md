@@ -4,7 +4,7 @@ seoTitle: "エレベーター付き共同住宅数 都道府県ランキング�
 description: 東京都のエレベーター付き共同住宅数は秋田県の330.79倍に達します。2023年の47都道府県で、浴室暖房乾燥機などの高齢者等用設備住宅との重なりと、沖縄県・長野県のような食い違いを読み解きます。
 slug: apartment-with-elevator-non-wooden-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

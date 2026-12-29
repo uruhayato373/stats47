@@ -4,7 +4,7 @@ seoTitle: "売上金額の市区町村ランキング｜県内で最大の市区
 description: 県内の民営事業所の売上は、1つの市にどこまで偏るのでしょうか。2020年の売上金額で、京都府京都市や茨城県水戸市など、県内で最大の市区町村が占める割合を読み解きます。
 slug: non-agriculture-excl-public-private-sales-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

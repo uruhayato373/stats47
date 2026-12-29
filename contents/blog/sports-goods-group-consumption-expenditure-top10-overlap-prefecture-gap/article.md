@@ -4,7 +4,7 @@ seoTitle: "運動用具類への支出 都道府県ランキング 千葉市と�
 description: 千葉市は運動用具類で1位なのに、他の運動用具では11位にとどまります。2025年の県庁所在市の二人以上世帯を比べ、上位10地域の重なりと食い違いを読み解きます。
 slug: sports-goods-group-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

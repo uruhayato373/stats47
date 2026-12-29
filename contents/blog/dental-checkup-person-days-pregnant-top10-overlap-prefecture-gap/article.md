@@ -4,7 +4,7 @@ seoTitle: "歯科健診受診延人員 都道府県ランキング｜妊産婦�
 description: 妊産婦の歯科健診で1位の東京都は、乳幼児の歯科予防処置では11位です。2023年度の上位10地域を重ね、両方で上位の4県と、片方だけ上位の県を整理します。
 slug: dental-checkup-person-days-pregnant-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "出生数 秋田県 市町村別 秋田県の市町村の人口1,000�
 description: 秋田県で人口当たりの出生数が全国の市区町村の中央値を超えるのは、16市町村のうち潟上市だけでした。県内の市町村の差の大きさと、数字の読み違えやすい点を、2023年のデータから読み解きます。
 slug: akita-births-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（工場主）都道府県ランキング｜事
 description: 工場主は44地域で増えたのに、事務職は23地域で減っていました。2015年から2020年の増減を比べ、向きが食い違う20地域を滋賀県や島根県などの実数で確かめます。
 slug: occupation-factory-owner-workers-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

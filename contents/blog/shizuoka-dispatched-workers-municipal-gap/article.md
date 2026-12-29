@@ -4,7 +4,7 @@ seoTitle: "雇用者数（派遣社員）静岡県の市町村別 人口1,000人
 description: 静岡県内の市町村で、派遣社員として働く人の割合は大きく開いています。菊川市と下田市の差を中心に、県内の市町村差の読み方を整理します。
 slug: shizuoka-dispatched-workers-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

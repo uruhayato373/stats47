@@ -4,7 +4,7 @@ seoTitle: "幼稚園数 山口県 市町村別の人口10万人当たり比較"
 description: 山口県の幼稚園数は、岩国市の20.07園から萩市の0園まで開きます。人口10万人当たりで市町村の差を読み、預け先を調べる手がかりを示します。
 slug: yamaguchi-kindergarten-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

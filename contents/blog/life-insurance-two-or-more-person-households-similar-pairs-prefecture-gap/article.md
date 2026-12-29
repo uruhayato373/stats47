@@ -4,7 +4,7 @@ seoTitle: "生命保険など（二人以上の世帯・全国家計構造調査
 description: 二人以上世帯の生命保険などの値が近い県どうしでも、勤労者世帯では最大71.2万円の差が出る組があります。近い82組の中央値は19.8万円です。2019年の47都道府県で、例外と中央値を分けて読みます。
 slug: life-insurance-two-or-more-person-households-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

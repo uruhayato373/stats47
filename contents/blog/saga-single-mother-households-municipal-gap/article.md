@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 佐賀県 市町村別の人口1,000人当たりの�
 description: 佐賀県内でも母子世帯の多さには開きがあります。人口1,000人当たりで唐津市が最も多く、白石町が最も少ない状況を全国の市区町村の物差しで読み、ひとり親支援を確かめる出発点を整理します。
 slug: saga-single-mother-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

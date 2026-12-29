@@ -4,7 +4,7 @@ seoTitle: "非消費支出 都道府県ランキング2024｜消費支出が中�
 description: 税や社会保険料は中央値より重いのに、消費支出は中央値以下の県があります。非消費支出と消費支出を47都道府県で並べ、新潟県・山形県・岐阜県などの位置を確かめます。
 slug: non-consumption-expenditure-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

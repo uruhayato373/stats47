@@ -4,7 +4,7 @@ seoTitle: "レンタカー・カーシェアへの支出 都道府県ランキ�
 description: 2025年のレンタカー・カーシェアへの支出は福島市が11,528円で1位でした。急増に見えますが標本の振れの可能性もあります。増えた市と減った市を読み解きます。
 slug: rental-car-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

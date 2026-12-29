@@ -4,7 +4,7 @@ seoTitle: "通所リハビリテーション利用者数 都道府県ランキ�
 description: 通所リハの利用者数が最も多いのは大阪府です。事業所数が多い県ほど利用者も多い傾向を確かめ、順位のずれが最大の山口県など、傾向から外れる県を2021年の医療施設分で読み解きます。
 slug: day-rehabilitation-users-medical-facility-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

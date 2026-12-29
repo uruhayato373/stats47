@@ -4,7 +4,7 @@ seoTitle: "1住宅当たり敷地面積 都道府県ランキング 長屋建の
 description: 長屋建の敷地が最も広い山形県は159ｍ2ですが、敷地と持ち家の延べ面積の順位が大きく食い違う県もあります。熊本県と福井県を例に、2023年の47都道府県を比べて読み方を示します。
 slug: site-area-per-dwelling-row-house-owner-occupied-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

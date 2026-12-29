@@ -14,7 +14,7 @@ tags:
   - 農業
 publishedAt: 2026-05-17
 updatedAt: "2026-12-29"
-published: false
+published: true
 ogImage: /blog/rice-harvest-volume-prefecture-gap/og.png
 ---
 

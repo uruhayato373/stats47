@@ -4,7 +4,7 @@ seoTitle: "短期大学教員数 都道府県ランキング｜短大教員数�
 description: 短大の教員数が同じなのに、大学の教員数は9,408人も違う県があります。2024年度の短期大学教員数と大学教員数を47都道府県で比べ、近い組の差と傾向から外れる県を読み解きます。
 slug: junior-college-teachers-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

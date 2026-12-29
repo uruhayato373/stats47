@@ -4,7 +4,7 @@ seoTitle: "家具・家事用品 都道府県ランキング 実収入との比�
 description: 家具・家事用品の支出が最も多いのは福井県で、収入1位の東京都ではありません。2024年の勤労者世帯で、実収入との重なりと食い違う県を確かめます。
 slug: furniture-household-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

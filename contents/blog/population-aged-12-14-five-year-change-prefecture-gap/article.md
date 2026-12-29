@@ -4,7 +4,7 @@ seoTitle: "12～14歳人口の都道府県ランキング 2020年→2025年の�
 description: 中学生世代の人口は5年間で44地域が減りました。2025年の12～14歳人口は東京都が312,230人で1位です。増えたのは東京都・福岡県・沖縄県の3地域だけで、秋田県は-13.1%まで落ち込みました。
 slug: population-aged-12-14-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

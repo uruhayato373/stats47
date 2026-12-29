@@ -4,7 +4,7 @@ seoTitle: "薬剤師数 徳島県 市町村別の差|徳島県の市町村の人
 description: 同じ徳島県内でも、薬剤師の厚みは市町村で大きく違います。人口1,000人当たりの薬剤師数を市町村別に比べ、県内の散らばりの大きさと、薬局や相談のしやすさにつなげて読むときの注意点を整理します。
 slug: tokushima-pharmacist-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

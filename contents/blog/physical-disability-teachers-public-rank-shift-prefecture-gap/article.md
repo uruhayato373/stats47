@@ -4,7 +4,7 @@ seoTitle: "肢体不自由担当教員数 都道府県ランキング|特別支�
 description: 肢体不自由担当教員数は東京都が1,077人で1位です。一方、長野県や山梨県は特別支援学校全体の教員数と順位が大きくずれます。2024年度の公立で、ずれる県と一致する県を比べます。
 slug: physical-disability-teachers-public-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

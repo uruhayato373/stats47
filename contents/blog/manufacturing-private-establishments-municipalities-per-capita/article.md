@@ -4,7 +4,7 @@ seoTitle: "製造業の事業所数 市区町村ランキング｜人口1,000人
 description: 総数で首位の大阪市は人口当たりでは260位にとどまります。人口1万人以上の1218市区町村で、総数と人口当たりの順位がどう入れ替わるかを明らかにします。
 slug: manufacturing-private-establishments-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

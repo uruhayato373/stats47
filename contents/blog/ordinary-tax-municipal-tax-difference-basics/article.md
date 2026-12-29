@@ -4,7 +4,7 @@ seoTitle: "普通税 都道府県ランキング|固定資産税との倍率と�
 description: 東京都の普通税は固定資産税の6.28倍ですが、多くの県は2倍前後です。2022年度の市町村税を47都道府県で比べ、普通税に占める固定資産税の大きさと両者の関係を読み解きます。
 slug: ordinary-tax-municipal-tax-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

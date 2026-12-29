@@ -4,7 +4,7 @@ seoTitle: "施設等の世帯数 都道府県ランキング｜近い県どう�
 description: 施設等の世帯数がほぼ同じでも、核家族以外の世帯数が大きく食い違う県があります。2025年の国勢調査から、岡山県と新潟県など順位が近い組の差と、散布図で傾向から外れる県を読み解きます。
 slug: institutional-households-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

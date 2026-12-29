@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険新契約保険料 都道府県ラ�
 description: 自賠責の新契約保険料で7位の北海道は、対物保険の普及率では30位です。2023年度の47都道府県で、保険料の上位10地域と普及率の上位10地域の重なりと食い違いを確かめます。
 slug: compulsory-auto-insurance-new-contract-premiums-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

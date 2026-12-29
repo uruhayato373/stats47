@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 都道府県別ランキング 県内�
 description: 勤め先・学校のバスで通う人が同程度の県どうしでも、県内他市区町村への通勤・通学者数は静岡県と東京都で大きく開きます。2020年の47都道府県で、その差と傾向から外れる県を読み解きます。
 slug: commuters-by-company-school-bus-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

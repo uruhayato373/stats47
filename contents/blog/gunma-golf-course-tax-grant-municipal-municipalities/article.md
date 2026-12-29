@@ -4,7 +4,7 @@ seoTitle: "ゴルフ場利用税交付金 群馬県 市町村別の人口1人当
 description: 群馬県で甘楽町は住民1人当たり0.342万円を受け取る一方、6市町村は0万円と表示されます。ゴルフ場利用税交付金の差を、24市町村の2022年度の値で読み解きます。
 slug: gunma-golf-course-tax-grant-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

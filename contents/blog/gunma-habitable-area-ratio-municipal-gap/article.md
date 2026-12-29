@@ -4,7 +4,7 @@ seoTitle: "可住地面積割合 群馬県 市町村別の差(社会・人口統
 description: 群馬県の市町村では、可住地(森林・湖沼などを除く土地)の割合が6.5％から100％まで大きく開いています。県内の分布と両端の市町村から、移住先選びでの読み方を整理します。
 slug: gunma-habitable-area-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング 人口1,000人当たりの
 description: 総数で1位の大阪市は、人口当たりでは17位にとどまります。市区町村別の従業者数を総数と人口当たりで並べ、就職や立地を考える人が数字をどう読めばよいかを整理します。
 slug: non-agriculture-excl-public-private-employees-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

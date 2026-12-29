@@ -4,7 +4,7 @@ seoTitle: "住民税 推移 都道府県ランキング|1975年度から2022年�
 description: 住民税の県差は広がったのか、縮んだのか。1975年度から2022年度までの47年間を追い、最大と最小の倍率が4.59倍から2.92倍へ変わった一方で、金額の幅は広がった点を、東京都・沖縄県・青森県・神奈川県の動きとともに読み解きます。
 slug: per-capita-inhabitant-tax-pref-municipal-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

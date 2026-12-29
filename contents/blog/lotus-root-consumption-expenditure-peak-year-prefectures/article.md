@@ -4,7 +4,7 @@ seoTitle: "れんこんへの支出 推移 都道府県 ー 2000年から2025年
 description: 2025年の1位は金沢市の1,823円でしたが、全体の動きは別でした。2000年から2025年の25年間に、れんこんへの支出が2016年を頂点にどう動いたかを、県庁所在市の家計調査から読み解きます。
 slug: lotus-root-consumption-expenditure-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

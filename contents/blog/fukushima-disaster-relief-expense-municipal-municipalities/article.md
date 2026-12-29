@@ -4,7 +4,7 @@ seoTitle: "災害救助費 福島県 市町村別|人口1人当たりの災害�
 description: 福島県内の人口1人当たりの災害救助費は、西郷村の10.13万円から0万円の市町村まで大きく開きます。2022年度の市町村別の差と、単年度の値の読み方を整理します。
 slug: fukushima-disaster-relief-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

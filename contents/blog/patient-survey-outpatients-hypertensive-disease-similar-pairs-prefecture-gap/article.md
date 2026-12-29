@@ -4,7 +4,7 @@ seoTitle: "医療施設推計外来患者数（高血圧性疾患・患者住所
 description: 高血圧の外来患者数がほぼ同じ県どうしでも、外来患者全体では169.6千人もの差が開きます。2023年の都道府県別データから、神奈川県と福岡県の食い違いと、近い組の傾向を読み解きます。
 slug: patient-survey-outpatients-hypertensive-disease-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "教養娯楽サービス 都道府県ランキング｜香川県2位�
 description: 教養娯楽サービスで2位の香川県が、教養娯楽サービス費では41位に下がります。2024年の上位10地域が二つの指標でどこまで重なるかを、東京都や京都府の実数とともに読み解きます。
 slug: recreation-services-multi-person-households-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

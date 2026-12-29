@@ -4,7 +4,7 @@ seoTitle: "薬局・医療施設薬剤師数 高知県の市町村別 人口1,00
 description: 高知県内で薬局や医療施設の薬剤師が人口比で最も多い南国市と、最も少ない黒潮町の間には大きな開きがあります。2022年の15市町村を比べ、県内の差が全国でも大きい点と、読み違えやすい点を整理します。
 slug: kochi-pharmacists-pharmacies-medical-facilities-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

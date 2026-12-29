@@ -4,7 +4,7 @@ seoTitle: "可処分所得 都道府県ランキング 2024年|食料支出と�
 description: 可処分所得が10位でも食料は41位という県があります。2024年の勤労者世帯について、可処分所得と食料の関係と、順位が食い違う県を都道府県別に読み解きます。
 slug: disposable-income-worker-households-national-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

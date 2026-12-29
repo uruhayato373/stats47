@@ -4,7 +4,7 @@ seoTitle: "近隣公園面積の都道府県ランキング 2023年度: 近い�
 description: 近隣公園の面積がほぼ同じなのに、街区公園の面積は大きく開く県があります。近隣公園面積の1位と上位の県を比べ、街区公園面積の差と読み方を2023年度のデータで確かめます。
 slug: neighborhood-park-area-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

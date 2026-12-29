@@ -4,7 +4,7 @@ seoTitle: "一般病院看護師数 都道府県ランキング｜准看護師�
 description: 看護師と准看護師の人数差は47都道府県すべてでプラスでも、倍率は6.67倍から27.89倍まで開きます。一般病院看護師数の2023年の差と構成の違いを、東京都や滋賀県、宮崎県の実数で読み解きます。
 slug: general-hospital-nurse-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

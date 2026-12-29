@@ -4,7 +4,7 @@ seoTitle: "一般病院数 和歌山県 市町村別|和歌山県の市町村の
 description: 町内に一般病院が一つもない町が、和歌山県の人口1万人以上の17市町村の中に1つあります。2023年のデータで、病院の多い町と少ない町の開きと、0施設の読み方を整理します。
 slug: wakayama-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

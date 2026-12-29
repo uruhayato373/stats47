@@ -4,7 +4,7 @@ seoTitle: "人口1人当たりの売上金額（民営・農林漁業）の市�
 description: 農林漁業の売上が突き抜けた市区町村は、ごく一部の県に偏っています。人口1万人以上の1161市区町村を比べ、上位100に多い県と、住民1人当たりの値の読み方を整理します。
 slug: agriculture-forestry-fisheries-private-sales-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

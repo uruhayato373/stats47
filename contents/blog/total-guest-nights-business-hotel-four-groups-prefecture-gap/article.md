@@ -4,7 +4,7 @@ seoTitle: "延べ宿泊者数（ビジネスホテル）都道府県ランキン
 description: ビジネスホテルで1位の東京都は、リゾートホテルでは28位にとどまります。2024年の延べ宿泊者数を2つの施設区分で比べ、両方で多い県と片方に偏る県を整理します。
 slug: total-guest-nights-business-hotel-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "山形県の転入・転出 2025年 住民基本台帳人口移動報
 description: 山形県は2025年に転入より転出が4,281人多くなりました。宮城県と東京都で大きく減り、秋田県などでわずかに増えた内訳を、転入・転出の人数から読み解きます。
 slug: yamagata-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

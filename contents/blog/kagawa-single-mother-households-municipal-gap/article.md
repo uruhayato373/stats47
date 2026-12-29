@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 香川県 市町村別:香川県の市町村の人口
 description: 香川県内でも、母子世帯の多さは市町で大きく開いています。宇多津町を軸に、15市町の差と全国の中での位置を読み解き、差の理由を確かめる方法まで整理します。
 slug: kagawa-single-mother-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

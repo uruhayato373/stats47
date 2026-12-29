@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）の市区町村ラン
 description: 車で通う人の総数1位は人口当たりでは1077位でした。自宅外通勤・通学者数（自家用車）を総数と人口1,000人当たりで比べ、上位に並ぶ市区町村の違いを読み解きます。
 slug: commute-by-car-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

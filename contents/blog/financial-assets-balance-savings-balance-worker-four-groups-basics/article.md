@@ -4,7 +4,7 @@ seoTitle: "金融資産残高 都道府県ランキング 貯蓄と借入が食�
 description: 貯蓄が多い県は借入も多いのでしょうか。2019年の金融資産残高と金融負債残高を47都道府県で比べ、徳島県や島根県など貯蓄に比べて借入が少ない県と、愛媛県や熊本県など借入に偏る県を読み解きます。
 slug: financial-assets-balance-savings-balance-worker-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

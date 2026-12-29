@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数の市区町村ランキング｜人口1,000人�
 description: 同じ県の中で、技術者の多い町と少ない町は最大61.73人も離れます。2020年の人口1,000人当たりの技術者数を市区町村別に比べ、県内の差と分布の形の違いを読み解きます。
 slug: occupation-engineer-workers-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 愛媛県 市町村別と新住民の多
 description: 工場や建設の仕事が多い町ほど新しい住民も多いのか。愛媛県の20市町村で、第2次産業就業者比率と住んで5年未満の人の割合を比べ、松山市と四国中央市の食い違いを読み解きます。
 slug: ehime-employed-people-ratio-secondary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

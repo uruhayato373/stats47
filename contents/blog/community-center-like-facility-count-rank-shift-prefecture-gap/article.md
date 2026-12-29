@@ -4,7 +4,7 @@ seoTitle: "公民館類似施設数 都道府県ランキング:公民館数と�
 description: 公民館類似施設数が多い県は公民館も多いとは限りません。2021年の47都道府県を比べると、和歌山県は類似施設数1位でも公民館数は23位でした。長野県や東京都の食い違いも読み解きます。
 slug: community-center-like-facility-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

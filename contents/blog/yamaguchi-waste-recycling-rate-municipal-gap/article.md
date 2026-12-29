@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 山口県 市町村別の差|山口県の
 description: 山口県内19市町のごみのリサイクル率は12.2％から97.2％まで開いています。この開きの大半を生む美祢市1市の位置づけと、残る市町の分布の読み方を整理します。
 slug: yamaguchi-waste-recycling-rate-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

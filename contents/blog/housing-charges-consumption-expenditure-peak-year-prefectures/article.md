@@ -4,7 +4,7 @@ seoTitle: "住宅関係負担費への支出 推移 都道府県 2000年から20
 description: 住宅関係負担費への支出は25年でどう動いたのか。47地域の中央値は2023年に19,408円で山を迎え、2025年は16,753円でした。水戸市や札幌市の変化から、地域差の広がりを読みます。
 slug: housing-charges-consumption-expenditure-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

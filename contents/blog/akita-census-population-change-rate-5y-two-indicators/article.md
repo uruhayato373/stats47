@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率 秋田県 市町村別 通勤者比率と�
 description: 人口減少が重い秋田県で、他市町村へ通勤する人の多い町は減り方が大きいのか。県内25市町村の並びを、全国の市区町村の並びと比べて読み解きます。
 slug: akita-census-population-change-rate-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

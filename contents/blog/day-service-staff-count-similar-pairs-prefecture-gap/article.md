@@ -4,7 +4,7 @@ seoTitle: "通所介護従事者数 都道府県ランキング|従事者数が�
 description: 通所介護の従事者数がほぼ同じでも、事業所数が305所も違う県があります。2023年の都道府県別データから、従事者数が近い組の事業所数の差を読み解きます。
 slug: day-service-staff-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

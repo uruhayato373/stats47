@@ -4,7 +4,7 @@ seoTitle: "用途地域面積の都道府県ランキング｜近い県どうし
 description: 用途地域面積が並んでいても、商業地域面積が大きく食い違う県があります。2023年度の47都道府県で、近い県どうしの差を最小23.2ｈａから最大3,015ｈａまでの幅で読み解きます。
 slug: use-district-area-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

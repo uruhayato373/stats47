@@ -4,7 +4,7 @@ seoTitle: "にんじんの収穫量 都道府県ランキング｜近い県で�
 description: にんじんの収穫量がほぼ同じ県でも、だいこんの収穫量は大きく開くことがあります。熊本県と鹿児島県の組を中心に、2022年産の47都道府県を比べ、二つの野菜の関係と傾向から外れる県を読み解きます。
 slug: carrot-harvest-volume-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

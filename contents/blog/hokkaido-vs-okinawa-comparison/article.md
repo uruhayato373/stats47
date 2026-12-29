@@ -4,7 +4,7 @@ seoTitle: "北海道と沖縄県の違い 年平均気温・最低賃金・合�
 description: 北海道と沖縄県は気温も出生率も農業も大きく分かれます。一方で差の小さい点もあります。暮らしのお金・住まい・気候・産業で違いと似た点を整理します。
 slug: hokkaido-vs-okinawa-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

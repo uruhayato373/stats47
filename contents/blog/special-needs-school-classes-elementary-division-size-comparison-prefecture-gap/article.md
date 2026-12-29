@@ -4,7 +4,7 @@ seoTitle: "特別支援学校学級数（小学部）都道府県ランキング
 description: 特別支援学校の小学部は東京都が1,414学級で1位です。小学校の特別支援学級との差は46道府県でマイナスで、東京都だけがプラスでした。2024年度の47都道府県で、2つの場の比重を比べます。
 slug: special-needs-school-classes-elementary-division-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

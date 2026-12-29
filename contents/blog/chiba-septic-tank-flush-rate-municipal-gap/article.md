@@ -4,7 +4,7 @@ seoTitle: "水洗化率の千葉県市町村別の差（浄化槽人口）"
 description: 千葉県内で浄化槽を使う人の割合は、市町村によって極端に分かれます。2023年度の54市町村を比べ、東庄町の高さと県内の開きを読み解き、住まい探しで確かめたい点を整理します。
 slug: chiba-septic-tank-flush-rate-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

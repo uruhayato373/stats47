@@ -4,7 +4,7 @@ seoTitle: "健康診断受診者数 都道府県ランキング｜乳幼児保�
 description: 健康診断受診者数が全国5位の奈良県は、乳幼児保健指導数では35位でした。保健所実施分の2つの実数を47都道府県で比べ、順位が重なる県と食い違う県を読み解きます。
 slug: health-checkup-recipients-health-center-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

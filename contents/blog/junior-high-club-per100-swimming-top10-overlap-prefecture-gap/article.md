@@ -4,7 +4,7 @@ seoTitle: "中学部活動 100人あたり部員数（水泳部）都道府県�
 description: 水泳部で全国2位の秋田県は、サッカー部では47位でした。2025年度の中学部活動100人あたり部員数を比べ、両方で10位以内に入る県が群馬県だけだったことを確かめます。
 slug: junior-high-club-per100-swimming-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

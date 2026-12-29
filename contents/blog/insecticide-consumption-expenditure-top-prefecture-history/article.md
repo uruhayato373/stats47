@@ -4,7 +4,7 @@ seoTitle: "殺虫・防虫剤への支出 推移 都道府県ランキング|1�
 description: 殺虫・防虫剤への支出の1位は、2000年から2025年のデータがある26回分のうち22回で入れ替わりました。2025年の1位は奈良市で、2000年の1位だった和歌山市は23位です。長い変化と地域差を読みます。
 slug: insecticide-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

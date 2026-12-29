@@ -4,7 +4,7 @@ seoTitle: "都市計画費（市町村財政）の都道府県ランキング｜
 description: 都市計画費の市町村分で上位でも、県分では下位に沈む県があります。2022年度の47都道府県を比べ、岡山県や滋賀県など順位が大きく食い違う県を読み解きます。
 slug: city-planning-expense-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

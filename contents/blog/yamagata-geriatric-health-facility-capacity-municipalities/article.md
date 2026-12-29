@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設定員数 山形県 市町村別 川西町と
 description: 同じ山形県内でも、老健の定員が人口1,000人当たりで14.6人の町と統計上0人の町があります。市町村差の読み方と、近隣の施設に頼るときの見方を整理します。
 slug: yamagata-geriatric-health-facility-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "平均余命（男性 20歳時点）都道府県ランキング｜女
 description: 男性の長寿県は女性でも長寿とは限りません。2020年の男性20歳時点で1位の長野県を起点に、女性65歳時点との重なりと、沖縄県など順位が大きく食い違う県を確かめます。
 slug: average-life-expectancy-male-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "持ち家数 福井県 市町村別|人口1,000人当たりの持ち�
 description: 福井県内の持ち家は市町でどれだけ違うのでしょうか。人口1,000人当たりの持ち家数は小浜市が最も多く福井市が最も少なく、県内の差は全国で最も狭い部類です。2023年の市町別データで確かめます。
 slug: fukui-owner-occupied-dwellings-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

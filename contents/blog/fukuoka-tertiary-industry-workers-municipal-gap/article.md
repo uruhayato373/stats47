@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者数 福岡県 市町村別の人口1,000人当�
 description: 同じ福岡県でも、第3次産業で働く人の多さは市町村で大きく開きます。人口1,000人当たりの値で51市町村を比べ、県内の散らばりが全国でどんな位置にあるかを読み解きます。
 slug: fukuoka-tertiary-industry-workers-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

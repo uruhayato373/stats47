@@ -4,7 +4,7 @@ seoTitle: "水稲10a当たり収量 北海道 市町村別の差と分布"
 description: 同じ北海道なのに、10aあたりの米の収量は名寄市の659kgから新得町の198kgまで開きます。2024年の104市町村を比べ、道内の差の大きさと全国の市区町村の中での位置を読み解きます。
 slug: hokkaido-rice-yield-per-10a-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

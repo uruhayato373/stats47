@@ -4,7 +4,7 @@ seoTitle: "歯科診療所歯科医師数 都道府県ランキング｜病院�
 description: 歯科医師は病院より診療所に偏っているのでしょうか。2023年の常勤の人数を47都道府県で比べ、全県で診療所が上回ること、倍率が4.24倍から27.70倍まで開くこと、徳島県や茨城県のように順位が食い違う県があることを示します。
 slug: dental-clinic-dentist-count-fulltime-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

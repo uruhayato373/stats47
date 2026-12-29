@@ -4,7 +4,7 @@ seoTitle: "農林漁業従事者数 都道府県別ランキング｜2015年か�
 description: 農林漁業従事者数は2015年から2020年にかけて、47都道府県のすべてで減りました。北海道の1位は動かない一方、増減率は東京都の-1.7%から島根県の-19.7%まで開きます。減り方の地域差を読み解きます。
 slug: agriculture-forestry-fishery-workers-from2010-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

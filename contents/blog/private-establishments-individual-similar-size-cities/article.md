@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 人口がほぼ同じなのに、個人事業所の密度は大きく開きます。人口10万人以上15万人未満の99市区で、人口1,000人当たりの民営・個人事業所数がどれだけ違うかを読み解きます。
 slug: private-establishments-individual-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

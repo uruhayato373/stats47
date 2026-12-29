@@ -4,7 +4,7 @@ seoTitle: "歯科健診・保健指導延人員 都道府県ランキング｜�
 description: 妊産婦の歯科健診・保健指導延人員は全47都道府県で妊産婦保健指導数を下回りました。2020年度の東京都や愛知県の値と、順位がずれる県の違いを読み解きます。
 slug: dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

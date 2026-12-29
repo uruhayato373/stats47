@@ -4,7 +4,7 @@ seoTitle: "在学者1人当たり学校教育費（高等学校・通信制）�
 description: 全47都道府県で、通信制の1人当たり学校教育費は定時制に届きません。通信制の1位は徳島県、開きが最大の佐賀県は5,485,521円。2022年度の差と順位のずれを読み解きます。
 slug: high-school-correspondence-education-cost-per-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

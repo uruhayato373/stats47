@@ -4,7 +4,7 @@ seoTitle: "病院数 徳島県 市町村別｜徳島県の市町村の人口10�
 description: 同じ徳島県の中でも、人口当たりの病院数は市町ごとに大きく違います。美馬市が県内で最も多く、石井町が最も少ない現状と、県内の差の読み方を整理します。
 slug: tokushima-hospital-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

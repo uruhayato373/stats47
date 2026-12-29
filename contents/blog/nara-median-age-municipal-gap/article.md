@@ -4,7 +4,7 @@ seoTitle: "年齢中位数 奈良県 市町村別の差と分布 (社会・人�
 description: 奈良県内の市町村では、住民の年齢の真ん中が48.5歳から70.69歳まで開いています。東吉野村を軸に、県内の差の大きさと、両端から読み取れることを整理します。
 slug: nara-median-age-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

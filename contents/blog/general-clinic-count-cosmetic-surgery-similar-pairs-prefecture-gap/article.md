@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数（美容外科）都道府県ラン
 description: 美容外科の診療所数が同じ13施設の栃木県と香川県でも、肛門外科では36施設の開きがありました。2023年の47都道府県で、2つの診療科の関係と食い違う県を読み解きます。
 slug: general-clinic-count-cosmetic-surgery-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

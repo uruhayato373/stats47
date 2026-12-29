@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険自家用乗用車新契約保険料
 description: 自賠責の新契約保険料より保険金支払額が上回る県は、47都道府県のうち群馬県・大阪府・福岡県の3県です。多くの県は保険料が上回ります。差の大きさと順位のずれを2023年度のデータで読み解きます。
 slug: compulsory-auto-insurance-private-car-new-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

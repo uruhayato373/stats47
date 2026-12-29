@@ -4,7 +4,7 @@ seoTitle: "パチンコ店舗数 都道府県ランキングと15～64歳人口�
 description: パチンコ店舗数が多い県ほど働く世代の割合は低いのか。2025年の47都道府県で、鹿児島県の1位から東京都の44位まで、店舗数と15～64歳人口割合の負の関係と、傾向に収まらない県を読み解きます。
 slug: pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数の市区町村ランキング 県内�
 description: 定員の半分以上が1つの市に集まる県は3県だけです。2023年の1741市区町村を都道府県ごとに比べ、宮崎県宮崎市や埼玉県熊谷市など、県内で最大の市区町村の割合の高低を読み解きます。
 slug: low-cost-care-home-capacity-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

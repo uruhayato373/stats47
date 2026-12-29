@@ -4,7 +4,7 @@ seoTitle: "中学校卒業者のうち進学者数 都道府県ランキング�
 description: 中学校卒業者のうち進学者数は東京都が97,235人で1位、鳥取県は4,356人です。高校卒業者の短大進学者数との倍率を見ると、東京都は84.33倍、鳥取県は15.96倍と大きく違います。
 slug: junior-high-school-graduates-advancing-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数の市区町村ランキング｜人口1,000人�
 description: 総数1位の市は、人口当たりでは808位でした。個人サービス職の就業者が多い市区町村を、総数と人口1,000人当たりの2つの見方で2020年のデータから比べ、観光地で働く人の多い町を読み解きます。
 slug: occupation-personal-service-workers-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

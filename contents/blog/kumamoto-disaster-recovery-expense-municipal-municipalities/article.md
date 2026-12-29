@@ -4,7 +4,7 @@ seoTitle: "災害復旧費 熊本県の市町村別 人口1人当たり（市町
 description: 熊本県内には、住民1人当たりの災害復旧費が12.61万円の町と0万円の市町が同居しています。2022年度の決算を市町村別に読み、中央50%の幅から偏りの大きさを確かめます。
 slug: kumamoto-disaster-recovery-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

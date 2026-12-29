@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率 岐阜県 市町村別 賃貸用の空き�
 description: 人口が減る町ほど賃貸の空き家が多いとは限りません。岐阜県の42市町村の人口増減率と、31市町村の賃貸用の空き家率を並べ、岐南町や恵那市の並びから読み方を探ります。
 slug: gifu-census-population-change-rate-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

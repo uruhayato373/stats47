@@ -4,7 +4,7 @@ seoTitle: "生まれたときから同じ場所に住む人の割合 都道府�
 description: 福井県は生まれたときから同じ場所に住む人が20.4％で1位、東京都は8.8％で46位です。この割合と、住んで5年未満の人の割合は逆向きに動くのか。2025年の47都道府県で、傾向から外れる県も含めて確かめます。
 slug: residence-since-birth-ratio-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

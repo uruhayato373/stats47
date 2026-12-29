@@ -4,7 +4,7 @@ seoTitle: "平均余命（女性 20歳時点）都道府県ランキング｜男
 description: 女性は全47地域で男性より長い平均余命ですが、その差は5.44年から7.11年まで開きます。2020年の20歳時点の平均余命で、差が最大の沖縄県と最小の長野県を比べます。
 slug: average-life-expectancy-female-20-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

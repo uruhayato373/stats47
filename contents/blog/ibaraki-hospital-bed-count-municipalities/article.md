@@ -4,7 +4,7 @@ seoTitle: "病院病床数 茨城県 市町村別の差と0床の6市町村"
 description: 茨城県には病院の病床が0床の市町村が6つあります。2023年の市町村別の病床数から、0床の市町村、病床が集まる市、県内の分布の形を整理します。
 slug: ibaraki-hospital-bed-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

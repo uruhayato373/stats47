@@ -4,7 +4,7 @@ seoTitle: "公民館職員数 都道府県ランキング|図書館職員数と�
 description: 公民館職員数の1位は埼玉県の584人ですが、図書館職員数と比べると多数派は図書館です。2021年の専任職員で、逆転する13の県と東京都の大きな開きを読み解きます。
 slug: community-center-staff-full-time-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

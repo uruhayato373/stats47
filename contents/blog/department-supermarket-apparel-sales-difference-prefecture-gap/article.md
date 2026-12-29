@@ -4,7 +4,7 @@ seoTitle: "百貨店・スーパーの衣料品の販売額 都道府県ラン�
 description: 百貨店・スーパーの衣料品の販売額は、47都道府県のすべてで飲食料品の販売額を下回っていました。2024年の1位は東京都、差が最大なのは埼玉県です。県ごとの開きと、散布図で傾向から外れる県を読み解きます。
 slug: department-supermarket-apparel-sales-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "教育扶助受給人員、小－中学校 都道府県ランキン�
 description: 教育扶助を受ける小中学生は2017年度から2022年度に46地域で減り、増えたのは富山県だけでした。児童扶養手当の受給者数と増減の向きを比べ、地域差を読み解きます。
 slug: education-aid-recipients-elementary-junior-high-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

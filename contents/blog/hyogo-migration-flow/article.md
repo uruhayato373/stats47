@@ -4,7 +4,7 @@ seoTitle: "兵庫県の転入・転出 都道府県間人口移動 (2025年) 市
 description: 兵庫県は2025年、転入より転出が2,102人多い状態でした。東京都への流出超過と岡山県からの流入超過を軸に、県間の人の動きを読みます。
 slug: hyogo-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "光熱・水道の都道府県ランキング2024年｜住居費と�
 description: 光熱・水道が高い県は住居費も高いと思い込むと、家計の見直しを誤ります。2024年の47都道府県で2つの支出を比べ、重なる県と食い違う県を調べました。
 slug: utilities-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

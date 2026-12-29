@@ -4,7 +4,7 @@ seoTitle: "理美容用電気器具への支出 都道府県別 炊事用電気�
 description: 理美容家電の支出が増えた市は30地域、炊事家電の購入数量が減った市は42地域ありました。2020年から2025年の県庁所在市の変化を比べ、27地域の逆向きの動きと、傾向から外れる市を確かめます。
 slug: beauty-appliance-consumption-expenditure-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

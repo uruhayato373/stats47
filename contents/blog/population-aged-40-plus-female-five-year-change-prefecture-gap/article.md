@@ -4,7 +4,7 @@ seoTitle: "40歳以上人口 都道府県ランキング: 2020年から2025年�
 description: 40歳以上の女性人口は2020年から2025年に47都道府県のうち37地域で減りました。2025年1位の東京都は増加、北海道や愛媛県は減少と、動きは分かれます。増減の大きい県と地域の偏りを整理します。
 slug: population-aged-40-plus-female-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

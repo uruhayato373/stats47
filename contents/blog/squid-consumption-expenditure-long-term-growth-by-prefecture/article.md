@@ -4,7 +4,7 @@ seoTitle: "いかへの支出 推移 都道府県別｜いか消費支出額 200
 description: いかへの支出が2000年より増えた県庁所在市は、2025年までの25年間で1つもありません。減り方が最も小さい宮崎市と最も大きい福井市を金額と増減率で比べ、減少の差を読みます。
 slug: squid-consumption-expenditure-long-term-growth-by-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

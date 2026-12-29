@@ -4,7 +4,7 @@ seoTitle: "レタスの収穫量 都道府県ランキング｜ねぎの上位10
 description: レタスの収穫量1位は長野県の182,600tですが、ねぎの収穫量では7位です。2022年の47都道府県で、両方の上位10位に入る県と順位が大きく食い違う県を調べました。
 slug: lettuce-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

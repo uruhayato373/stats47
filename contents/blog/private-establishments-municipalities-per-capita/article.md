@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1,000人当たり�
 description: 事業所の総数で1位の大阪市は、人口当たりでは33位にとどまります。2021年の民営事業所を人口1万人以上の1218市区町村で比べ、総数と人口当たりで顔ぶれが入れ替わる様子を読み解きます。
 slug: private-establishments-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

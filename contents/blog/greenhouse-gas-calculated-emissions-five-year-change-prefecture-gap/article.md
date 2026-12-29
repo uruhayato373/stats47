@@ -4,7 +4,7 @@ seoTitle: "温室効果ガス算定排出量 都道府県ランキング|2017年
 description: 温室効果ガス算定排出量が最も多い千葉県も、5年前より減りました。2017年度から2022年度に増えたのは茨城県と山梨県の2県で、残る45都道府県は減少です。減少の規模と地域差を確かめます。
 slug: greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

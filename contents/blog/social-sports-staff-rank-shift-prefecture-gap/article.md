@@ -4,7 +4,7 @@ seoTitle: "社会体育担当職員数 都道府県ランキング｜図書館�
 description: 社会体育担当職員数で1位の北海道は、図書館職員数では7位でした。2021年の2指標を比べ、京都府や和歌山県など順位が大きくずれる県を読み解きます。
 slug: social-sports-staff-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

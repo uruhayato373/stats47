@@ -4,7 +4,7 @@ seoTitle: "15～64歳人口割合 徳島県 市町村別の差と松茂町の位
 description: 徳島県内の15～64歳人口割合は、松茂町の60.89％から上勝町の36.61％まで開いています。県内24市町村の分布から、担い手になりうる世代の厚みの違いを読み解きます。
 slug: tokushima-production-age-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

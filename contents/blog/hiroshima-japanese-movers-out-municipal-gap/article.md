@@ -4,7 +4,7 @@ seoTitle: "転出者数 広島県 市町村別の人口1,000人当たり転出�
 description: 同じ広島県の中でも、人口に対する転出者の多さは市町ごとに大きく違います。2024年の20市町を人口1,000人当たりで比べ、県内の差の広がり方と、自分の市町の値の読み方を整理します。
 slug: hiroshima-japanese-movers-out-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

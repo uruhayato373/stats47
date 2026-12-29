@@ -4,7 +4,7 @@ seoTitle: "3次活動の平均時間（男性・10歳以上）都道府県ラン
 description: 男性全体の自由時間が同じでも、有業者では最大20分の差が出ます。2021年の都道府県別データから、静岡県と大分県の食い違いと傾向から外れる地域を読み解きます。
 slug: tertiary-activity-avg-time-male-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

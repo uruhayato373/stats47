@@ -4,7 +4,7 @@ seoTitle: "民間生命保険保有契約保険金額（総数）都道府県ラ
 description: 東京都の生命保険の保有契約は、総数が個人契約分の3.64倍です。多くの県では1.13倍前後にとどまります。個人以外の契約の上乗せが県でどう違うかを、2024年度の数字で読み解きます。
 slug: private-life-insurance-in-force-amount-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 人口が近い市区でも、住民1,000人当たりの宿泊・飲食業の事業所数は最大8.8倍の差になります。人口20万人以上30万人未満の47市区を比べ、数字の読み違えやすい点を整理します。
 slug: accommodation-food-services-private-establishments-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

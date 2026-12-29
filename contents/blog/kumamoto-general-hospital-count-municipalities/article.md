@@ -4,7 +4,7 @@ seoTitle: "一般病院数 熊本県 市町村別|人口10万人当たりの一�
 description: 病院が人口の割に多い町と、ゼロの町が同じ県に並んでいます。熊本県の27市町村で人口10万人当たりの一般病院数を比べ、最も高い山都町の値の読み方と、少ない市町村の見方を整理します。
 slug: kumamoto-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

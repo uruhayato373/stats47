@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・従業者5～9人）都道府県ランキン�
 description: 東京都の従業者5～9人の事業所は123,505事業所で、最下位の鳥取県の25.77倍です。2021年の47都道府県で、医療・福祉の事業所数と上位10県が重なるかを確かめ、順位が食い違う県も取り上げます。
 slug: private-establishments-size-5-9-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

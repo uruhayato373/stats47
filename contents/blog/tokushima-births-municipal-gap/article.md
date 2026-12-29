@@ -4,7 +4,7 @@ seoTitle: "出生数 徳島県 市町村別|徳島県の市町村の人口1,000�
 description: 同じ徳島県でも、人口当たりの出生数には町ごとに大きな開きがあります。人口1万人以上の15市町村を比べ、県内で高い町と低い市、数字の読み方を整理します。
 slug: tokushima-births-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

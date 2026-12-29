@@ -4,7 +4,7 @@ seoTitle: "デジタル教科書の整備率（中学校）都道府県ランキ
 description: 中学校では18県が100％なのに、高校で100％なのは3県だけです。2023年度のデジタル教科書の整備率を中学校と高校で比べ、県間差の広さと傾向から外れる県を読み解きます。
 slug: digital-textbook-deployment-rate-junior-high-middle-half-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

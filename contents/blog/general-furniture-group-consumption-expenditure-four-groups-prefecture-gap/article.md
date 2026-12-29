@@ -4,7 +4,7 @@ seoTitle: "一般家具への支出 都道府県ランキング|他の家具と�
 description: 一般家具への支出で2位の高知市が、他の家具への支出では41位に下がります。2025年の家計調査をもとに、2つの家具支出の重なりと食い違いを県庁所在市ごとに読み解きます。
 slug: general-furniture-group-consumption-expenditure-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

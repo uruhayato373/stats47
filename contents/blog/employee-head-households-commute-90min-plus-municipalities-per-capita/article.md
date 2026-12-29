@@ -4,7 +4,7 @@ seoTitle: "家計を主に支える者が雇用者である世帯数（通勤90�
 description: 長時間通勤の世帯が最も多い市と、住民に対して最も多い町は別でした。総数では神奈川県横浜市、人口当たりでは神奈川県葉山町が1位です。2つの順位のずれと重なりを、市区町村別に読み解きます。
 slug: employee-head-households-commute-90min-plus-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

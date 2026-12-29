@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（保安職）の市区町村ランキング｜
 description: 保安職の就業者が最も多い市と、住民当たりで最も多い町は別でした。2020年の市区町村別データから、総数と人口当たりで上位がどう入れ替わるかを明らかにします。
 slug: occupation-security-workers-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

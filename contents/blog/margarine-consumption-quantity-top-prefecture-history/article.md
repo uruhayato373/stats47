@@ -4,7 +4,7 @@ seoTitle: "マーガリン消費量 推移 都道府県ランキング｜2007年
 description: 47地域すべてでマーガリン消費量が減った2007年から2025年の18年間に、1位は15回入れ替わりました。最新の1位は神戸市です。長い変化と地域差を読みます。
 slug: margarine-consumption-quantity-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

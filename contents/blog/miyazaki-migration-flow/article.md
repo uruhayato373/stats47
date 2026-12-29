@@ -4,7 +4,7 @@ seoTitle: "宮崎県の転入・転出 2025年 都道府県間人口移動(住�
 description: 宮崎県は2025年、転入より転出が3,024人多い状態でした。福岡県・東京都・鹿児島県など、行き来の多い相手と、差し引きで人が増える相手・減る相手を整理します。
 slug: miyazaki-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

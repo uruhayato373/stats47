@@ -4,7 +4,7 @@ seoTitle: "聴覚障害担当教員数 都道府県ランキング｜大学教�
 description: 聴覚障害担当教員数の1位は愛知県で259人です。大学教員数と相関係数0.67の正の関係があり、島根県や石川県のように外れる県もあります。2024年度の47都道府県を比べます。
 slug: hearing-impairment-teachers-public-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

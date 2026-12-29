@@ -4,7 +4,7 @@ seoTitle: "病院数 鹿児島県 市町村別|鹿児島県の市町村の人口
 description: 同じ鹿児島県でも、人口10万人当たりの病院数は枕崎市の41.59施設から大崎町の0施設まで開きます。市町村別の分布から、病院が少ない町の数字の読み方を整理します。
 slug: kagoshima-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

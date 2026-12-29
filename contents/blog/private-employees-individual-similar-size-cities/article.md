@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・個人事業所）の市区町村ランキン
 description: 人口が同じ規模の市でも、住民1,000人当たりの個人事業所の従業者数は最大で最小の3.8倍に開きます。人口10万人以上15万人未満の99市区で、2021年の値の開きと読み方を確かめます。
 slug: private-employees-individual-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

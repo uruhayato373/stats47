@@ -4,7 +4,7 @@ seoTitle: "一般病院数 北海道 市町村別：人口10万人当たりの�
 description: 人口10万人当たりの一般病院数が0施設の市町村が、北海道に3つあります。道内54市町村の2023年の値から、0施設の3市町を近くの市と並べて何が読め、何が分からないかを整理します。
 slug: hokkaido-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

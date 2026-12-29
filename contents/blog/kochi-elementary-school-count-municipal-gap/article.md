@@ -4,7 +4,7 @@ seoTitle: "小学校数 高知県 市町村別の差 高知県の市町村の人
 description: 同じ県の中で、人口比の小学校数が約7.7倍も違います。四万十町から高知市までの開きを、通学や学校選びで何が確かめられて何が確かめられないかという視点で整理します。
 slug: kochi-elementary-school-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

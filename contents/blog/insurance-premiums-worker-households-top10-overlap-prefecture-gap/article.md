@@ -4,7 +4,7 @@ seoTitle: "保険料 都道府県ランキング 2025年｜保険金との上位
 description: 保険料の1位は広島県の31,667円、保険金の1位は北海道の21,893円です。上位10地域のうち両方に入るのは3地域だけで、払う側と受け取る側の違いを県庁所在市の勤労者世帯の値で確かめます。
 slug: insurance-premiums-worker-households-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

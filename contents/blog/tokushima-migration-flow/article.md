@@ -4,7 +4,7 @@ seoTitle: "徳島県の転入・転出 2025年 都道府県間の人口移動(�
 description: 徳島県は2025年に差し引き2,447人の転出超過でした。大阪府へは725人減る一方、高知県や愛媛県からは増えています。行き来の多い相手と増減の向きを読み解きます。
 slug: tokushima-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

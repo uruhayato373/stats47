@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・宿泊業、飲食サービス業）市区町
 description: 宿泊・飲食業の事業所は県内の1市に偏るのか、広く散らばるのか。2021年の市区町村別の事業所数から、県内最大の市区町村が占める割合と地域差を読み解き、出店や開業の下調べに役立つ視点を示します。
 slug: accommodation-food-services-private-establishments-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

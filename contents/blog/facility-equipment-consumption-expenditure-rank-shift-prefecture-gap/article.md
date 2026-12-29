@@ -4,7 +4,7 @@ seoTitle: "設備器具への支出｜都道府県ランキング 2025年：冷�
 description: 設備器具への支出で上位の都市が、冷暖房用器具への支出では下位に沈むことがあります。2025年の県庁所在市の二人以上世帯を比べ、順位がどこでどれだけ食い違うかを明らかにします。
 slug: facility-equipment-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

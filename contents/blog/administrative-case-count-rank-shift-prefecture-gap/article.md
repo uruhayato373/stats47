@@ -4,7 +4,7 @@ seoTitle: "行政事件件数の都道府県ランキング 交通事故事件�
 description: 行政事件件数の1位と最下位には大きな開きがあります。2023年の交通事故事件件数と並べると、順位が食い違う宮崎県や奈良県も見えてきます。
 slug: administrative-case-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

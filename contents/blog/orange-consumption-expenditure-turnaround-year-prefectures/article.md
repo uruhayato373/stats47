@@ -4,7 +4,7 @@ seoTitle: "オレンジへの支出 推移 都道府県 オレンジ消費支出
 description: オレンジへの支出は2023年に中央値が底を打ちました。2025年は1位の富山市が最下位の佐賀市の10.19倍です。山形市の上昇や佐賀市の下落など、市ごとの差と底の年の分かれ方を読み解きます。
 slug: orange-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

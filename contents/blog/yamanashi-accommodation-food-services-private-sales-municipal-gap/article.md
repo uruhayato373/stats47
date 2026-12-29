@@ -4,7 +4,7 @@ seoTitle: "売上金額 山梨県 市町村別 人口1人当たり宿泊業、�
 description: 山梨県の宿泊・飲食業の売上は、富士河口湖町の87.64万円が飛び抜ける一方、高い側は一町にとどまりません。市町村ごとの開きの大きさと読み方を、2020年の値で整理します。
 slug: yamanashi-accommodation-food-services-private-sales-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

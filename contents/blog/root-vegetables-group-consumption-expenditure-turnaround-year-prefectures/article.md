@@ -4,7 +4,7 @@ seoTitle: "根菜への支出 推移 都道府県 2000年から2025年の根菜�
 description: 根菜への支出は2000年から2025年の25年間で、47地域のうち44地域が増え、3地域が減りました。中央値が最低だった2019年の位置づけ、1位の入れ替わり、底からの増え方の地域差を家計調査で読み解きます。
 slug: root-vegetables-group-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

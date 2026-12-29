@@ -4,7 +4,7 @@ seoTitle: "新潟県と長野県の違い 空き家率・出生率・森林の�
 description: 日本海側の新潟県と内陸の長野県は隣り合うのに、空き家率や出生率では全国での順番が大きく離れます。求人倍率や農業産出額など近い指標も含め、選ぶ前に確かめる値を整理します。
 slug: niigata-vs-nagano-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

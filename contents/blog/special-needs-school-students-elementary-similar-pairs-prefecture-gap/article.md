@@ -4,7 +4,7 @@ seoTitle: "特別支援学校生徒数（小学部）都道府県ランキング
 description: 小学部の生徒数がほぼ同じなのに、教員数が1,161人も違う県があります。特別支援学校の生徒数と教員数を2024年度の47都道府県で比べ、近い県どうしの差を読み解きます。
 slug: special-needs-school-students-elementary-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

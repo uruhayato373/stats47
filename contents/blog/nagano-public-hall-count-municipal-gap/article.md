@@ -4,7 +4,7 @@ seoTitle: "公民館数 長野県 市町村別｜長野県の市町村の人口1
 description: 同じ長野県でも、公民館の身近さは市町村で大きく開いています。2021年の人口10万人当たりの公民館数を34市町村で比べ、県内の差と数字の読み方を整理します。
 slug: nagano-public-hall-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

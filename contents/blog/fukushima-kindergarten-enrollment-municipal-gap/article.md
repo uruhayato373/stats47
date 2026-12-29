@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 福島県の市町村別 人口1,000人当た�
 description: 福島県の市町村で、人口1,000人当たりの幼稚園在園者数は桑折町の17.53人から0人まで開いています。2024年度の27市町村を比べ、県内の差の大きさと読み方を確かめます。
 slug: fukushima-kindergarten-enrollment-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "財政力指数 和歌山県 市町村別 和歌山県の市町村の
 description: 和歌山県の30市町村のうち、財政力指数が全国の市区町村の中央値を超えるのは7市町村だけです。県内で強い市町村と弱い市町村の位置を、全国の分布や東京都・大分県と重ねて読みます。
 slug: wakayama-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

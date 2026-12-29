@@ -4,7 +4,7 @@ seoTitle: "通所リハビリテーション事業所数（介護老人保健施
 description: 老健の通所リハビリが最多の大阪府でも、医療施設ではさらに多い450所です。2023年の事業所数を老健と医療施設で比べ、地域ごとの偏りと傾向から外れる県を読み解きます。
 slug: day-rehabilitation-office-count-geriatric-health-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

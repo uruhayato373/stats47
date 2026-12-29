@@ -4,7 +4,7 @@ seoTitle: "訪問介護事業所数 都道府県ランキング 2023年: 近い�
 description: 訪問介護の事業所数がほぼ同じでも、居宅介護支援の事業所数は県によって大きく開きます。2023年の47都道府県で、近い組の差を調べました。
 slug: home-visit-care-office-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

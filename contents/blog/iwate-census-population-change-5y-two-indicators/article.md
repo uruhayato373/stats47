@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 岩手県 市町村別 賃貸用の空き�
 description: 人口が減らなかった町ほど賃貸用の空き家も少ないのか。岩手県の市町村で5年間の人口増減数と賃貸用の空き家率を並べ、県内の並びと全国の並びの違いを読み解きます。
 slug: iwate-census-population-change-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

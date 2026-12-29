@@ -4,7 +4,7 @@ seoTitle: "評価総地積割合（畑）の都道府県ランキング｜田と
 description: 畑の割合が最も高い沖縄県は、田の割合では46位です。2023年度の評価総地積割合を畑と田で並べ、上位10県に共通する県がない事実と、食い違いが大きい県を読み解きます。
 slug: total-assessed-land-area-ratio-field-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

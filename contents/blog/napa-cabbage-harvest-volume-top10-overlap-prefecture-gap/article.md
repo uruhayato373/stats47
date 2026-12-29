@@ -4,7 +4,7 @@ seoTitle: "はくさいの収穫量 都道府県ランキング|レタス上位1
 description: はくさいの産地とレタスの産地は同じなのか、別なのか。2022年産の47都道府県で、上位3県の完全な一致と、片方だけ上位10県に入る8県の食い違いを調べました。
 slug: napa-cabbage-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "鹿児島県の転入・転出 都道府県間人口移動 (住民基
 description: 住民票の移動では鹿児島県は差し引き5,003人の転出超過でした。人が減る相手の筆頭である福岡県との差し引きと、増える相手との違いを、2025年の転入・転出から読み解きます。
 slug: kagoshima-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

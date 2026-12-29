@@ -4,7 +4,7 @@ seoTitle: "事業所数 京都府 市町村別の人口1,000人当たり事業�
 description: 京都府内で人口に対して民営事業所が多い町と少ない町の差はどこまで開くのか。久御山町の97.6事業所と精華町の23.91事業所を軸に、府内20市町村の違いを読み解きます。
 slug: kyoto-private-establishments-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

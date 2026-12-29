@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 茨城県 市町村別の転�
 description: 他市区町村からの通勤者が多い町ほど住民は出ていくのか。茨城県44市町村の通勤者比率と転出率を重ね、県内と全国で並び方が違うことを確かめます。
 slug: ibaraki-commuter-ratio-from-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

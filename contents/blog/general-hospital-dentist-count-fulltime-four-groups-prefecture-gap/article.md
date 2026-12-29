@@ -4,7 +4,7 @@ seoTitle: "一般病院歯科医師数 都道府県ランキング｜診療所�
 description: 一般病院歯科医師数の1位は東京都の1,401人ですが、病院側と診療所側で順位が大きく食い違う県もあります。2023年の47都道府県を比べ、徳島県や茨城県の違いを読みます。
 slug: general-hospital-dentist-count-fulltime-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

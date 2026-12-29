@@ -4,7 +4,7 @@ seoTitle: "財政力指数 徳島県 市町村別｜徳島県の市町村の財�
 description: 同じ県の中で、自前の税収で行政をまかなえる町と、そうでない町が大きく分かれています。徳島県の24市町村の財政力指数を並べ、県内の開きが全国の都道府県と比べてどれほど大きいかを読み解きます。
 slug: tokushima-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

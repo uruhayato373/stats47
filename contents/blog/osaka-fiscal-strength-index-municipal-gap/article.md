@@ -4,7 +4,7 @@ seoTitle: "財政力指数 大阪府 市町村別の差 | 大阪府の市町村�
 description: 大阪府の財政力指数は、田尻町の1.28から千早赤阪村の0.25まで開いています。市町村別の差を全国の分布と比べ、府内の位置の読み方を示します。
 slug: osaka-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

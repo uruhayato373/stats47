@@ -4,7 +4,7 @@ seoTitle: "生活保護扶助人員（住宅）都道府県ランキング｜教
 description: 住宅扶助の人数は、どの県でも教育扶助の10倍を超えています。2023年度の東京都は248,061人で1位です。人数の差と倍率を都道府県別に読み解きます。
 slug: public-assistance-aided-persons-housing-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

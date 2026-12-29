@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営）の市区町村ランキング｜県内最大
 description: 京都府京都市は府内の民営事業所の63%を占めます。県内で最大の市区町村の割合を県ごとに比べ、東京都の区の数え方や県庁所在市との関係も含めて、集中度の読み方を示します。
 slug: private-establishments-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保育所等数 福井県 市町村別の人口1万人当たり比較
 description: 福井県内の保育所等は人口当たりで市町によって大きく開いています。若狭町からあわら市までの差と、子育て世帯が施設数のほかに確かめたい点を整理します。
 slug: fukui-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

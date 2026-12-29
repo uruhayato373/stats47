@@ -4,7 +4,7 @@ seoTitle: "大型小売店数 滋賀県 市町村別の人口1万人当たり(�
 description: 滋賀県内で大型店の多さは市町でどれほど違うのか。人口1万人当たりの大型小売店数を16市町で比べ、県の中央は全国より高く、両端に離れた市町があることを読み解きます。
 slug: shiga-large-retail-store-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

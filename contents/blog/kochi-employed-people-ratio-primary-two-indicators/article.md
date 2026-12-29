@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 高知県の市町村別 20代の転入�
 description: 農林水産業で働く人が多い町村ほど、20代は減りにくいのか。高知県の34市町村で第1次産業就業者比率と20代の転入超過数を並べ、県内と全国で並び方がどう違うかを読み解きます。
 slug: kochi-employed-people-ratio-primary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

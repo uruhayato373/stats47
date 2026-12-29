@@ -4,7 +4,7 @@ seoTitle: "保健用消耗品への支出 都道府県ランキング 家事用�
 description: 保健用消耗品で上位の市が家事用でも上位とは限りません。2025年の県庁所在市の二人以上世帯で、上位10市の重なりと、保健用1.64倍・家事用1.26倍という開きの対比を実数で確かめます。
 slug: health-consumables-consumption-expenditure-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

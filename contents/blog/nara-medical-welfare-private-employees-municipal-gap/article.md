@@ -4,7 +4,7 @@ seoTitle: "従業者数 奈良県 市町村別 人口1,000人当たり（民営�
 description: 奈良県内で医療・福祉の働き手が人口に対して最も多いのは三郷町です。21市町村の差と、数字を読み違えやすい点を整理します。
 slug: nara-medical-welfare-private-employees-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 佐賀県の市町村別、有田町か�
 description: 佐賀県で第2次産業の就業者が多いのは有田町と伊万里市だけなのか。2020年国勢調査で、県内20市町の差と、有田町の全国の市区町村の中での位置を整理します。
 slug: saga-employed-people-ratio-secondary-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

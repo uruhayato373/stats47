@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数 石川県 市町村別�
 description: 石川県の市町で、幼保連携型認定こども園の在園者は人口1,000人当たり0人から30.52人まで開いていました。県内17市町の値を全国の市区町村と並べ、自分の市町の値の読み方を整理します。
 slug: ishikawa-integrated-kindergarten-enrollment-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

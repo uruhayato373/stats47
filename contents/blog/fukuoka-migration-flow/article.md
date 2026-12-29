@@ -4,7 +4,7 @@ seoTitle: "福岡県の転入・転出 2025年｜住民基本台帳人口移動�
 description: 福岡県は東京都との間で3,847人も人を減らし、長崎県からは2,372人増やしています。2025年の転入・転出を相手県別に比べ、増える相手と減る相手、行き来の多い県を読み解きます。
 slug: fukuoka-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

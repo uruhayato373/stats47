@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（商店主）の市区町村別ランキング
 description: 商店主が1つの市に偏る都道府県は、京都府だけなのでしょうか。2020年の職業別就業者数（商店主）を市区町村別に比べ、県内最大の市区町村が占める割合の高低を読み解きます。
 slug: occupation-shop-owner-workers-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

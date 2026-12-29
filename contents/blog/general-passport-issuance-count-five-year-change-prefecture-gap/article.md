@@ -4,7 +4,7 @@ seoTitle: "一般旅券発行件数 都道府県ランキング 2019年と2024�
 description: 一般旅券の発行件数は2019年から2024年にかけて47都道府県のすべてで減りました。東京都の減り方は小さく、岩手県や新潟県は大きく落ちています。県ごとの違いと4県の推移を読み解きます。
 slug: general-passport-issuance-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

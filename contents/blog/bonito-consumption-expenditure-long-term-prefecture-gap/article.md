@@ -4,7 +4,7 @@ seoTitle: "かつおへの支出 推移 都道府県 かつお消費支出額の
 description: 高知市のかつおへの支出は25年前の半分以下になっても1位です。2000年から2025年の推移で、県庁所在市どうしの差が倍率と中央値との比でどう変わったかを読み分けます。
 slug: bonito-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

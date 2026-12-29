@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 長崎県 市町村別|人口1,000人当たり�
 description: 長崎県で人口1,000人当たりのごみ最終処分量が最も高いのは新上五島町の123.8tです。県内19市町村の分布をたどり、離島との関係でどこまで言えるかを整理します。
 slug: nagasaki-garbage-final-disposal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

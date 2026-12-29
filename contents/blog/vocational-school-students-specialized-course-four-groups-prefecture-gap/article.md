@@ -4,7 +4,7 @@ seoTitle: "専修学校生徒数（専門課程）の都道府県ランキング
 description: 専門課程で1位の東京都は高等課程では3位にとどまります。専修学校生徒数（専門課程）と高等課程を2024年度の47都道府県で比べ、順位が食い違う県と読み方を示します。
 slug: vocational-school-students-specialized-course-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

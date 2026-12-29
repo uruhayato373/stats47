@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数 青森県 市町村別 
 description: 野辺地町の幼保連携型認定こども園の在園者は0人でした。青森県の市町村の間にどれだけ差があり、ゼロが何を意味するのかを、2024年度の人口1,000人当たりの値から読み解きます。
 slug: aomori-integrated-kindergarten-enrollment-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

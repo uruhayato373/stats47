@@ -4,7 +4,7 @@ seoTitle: "宮崎県と鹿児島県の違い 住居の物価・森林の割合�
 description: 隣り合う宮崎県と鹿児島県には、全国での順番が大きく開く点と、ほぼ重なる点があります。住居の物価、森林、外国人宿泊者数の違いと、似ている点を読み解きます。
 slug: miyazaki-vs-kagoshima-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

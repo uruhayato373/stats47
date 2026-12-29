@@ -4,7 +4,7 @@ seoTitle: "消防費 高知県 市町村別の人口1人当たり額（市町村
 description: 高知県内で住民1人当たりの消防費が最も多い黒潮町は7.6万円、最も少ない高知市は1.45万円で、開きは5.2倍です。県内15市町村の差を全国の分布と並べて読み解きます。
 slug: kochi-fire-service-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

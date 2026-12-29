@@ -4,7 +4,7 @@ seoTitle: "世帯主収入 都道府県ランキング 2019年｜配偶者の収
 description: 世帯主の収入が高い県ほど配偶者の収入も高いとは限りません。2019年の世帯主収入1位の神奈川県は、配偶者の収入で32位でした。多くの県で2つの順位が離れている様子を読み解きます。
 slug: household-head-income-annual-income-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

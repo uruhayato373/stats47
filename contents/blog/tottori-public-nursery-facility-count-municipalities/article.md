@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 鳥取県の市町村別の比較"
 description: 鳥取県内には公営の保育所等が1つも数えられない町があります。人口10万人当たりの公営保育所等数を市町村別に比べ、県内の開きと全国での位置、園探しでの読み方を示します。
 slug: tottori-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "富山県と石川県の違い 住居の物価 (全国=100)・持ち�
 description: 隣り合う富山県と石川県でも、住居の物価の全国での順番は大きく離れています。収入・持ち家・日照時間・外国人の宿泊者数を並べ、違う点と似ている点を整理します。
 slug: toyama-vs-ishikawa-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

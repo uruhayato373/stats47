@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合を島根県の市町村別に比較(男女計
 description: 島根県内の子どもの割合は市町村でどれだけ違うのか。2025年の15歳未満人口割合を市町村別に比べ、高い地域と低い地域、県内の差の小ささを読み解きます。
 slug: shimane-young-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

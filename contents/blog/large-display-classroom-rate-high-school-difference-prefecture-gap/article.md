@@ -4,7 +4,7 @@ seoTitle: "普通教室の大型提示装置整備率（高等学校）都道府
 description: 高校の整備率が100％の県がある一方、北海道は31.5％にとどまります。2023年度の高校と中学の整備率を47都道府県で比べ、差が大きい地域と逆転している地域を読み解きます。
 slug: large-display-classroom-rate-high-school-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

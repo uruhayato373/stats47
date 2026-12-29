@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数の市区町村ランキング 人口1,000人当
 description: 保安職の就業者が多い町と少ない町は、同じ県の中でも大きく離れています。2020年の1219市区町村を人口1,000人当たりで比べ、県内の差が大きい県と小さい県の違いを読み解きます。
 slug: occupation-security-workers-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

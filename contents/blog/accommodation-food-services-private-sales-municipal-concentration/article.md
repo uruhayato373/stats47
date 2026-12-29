@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・宿泊業、飲食サービス業）の市区
 description: 宿泊・飲食業の売上が一つの市区町村に集まる県と、分かれている県があります。2020年の1729市区町村を比べ、県内で最大の市区町村が占める割合を京都府や東京都などで読み解きます。
 slug: accommodation-food-services-private-sales-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

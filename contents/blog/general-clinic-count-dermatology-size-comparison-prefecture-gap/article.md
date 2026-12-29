@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング 皮膚�
 description: 皮膚科を標榜する診療所は、47都道府県のすべてで病院を上回っています。東京都の3,011施設を先頭に、診療所と病院の差が県ごとにどれだけ違うかを2023年の数値で読み解きます。
 slug: general-clinic-count-dermatology-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

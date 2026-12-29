@@ -4,7 +4,7 @@ seoTitle: "パン消費量 都道府県ランキング｜間食や甘い飲み�
 description: パンをよく買う地域は間食も多いのか。2023年のパン消費量と2023年度の間食や甘い飲み物を毎日とる人の割合を47都道府県で比べ、長崎県や沖縄県など傾向から外れる地域も読み解きます。
 slug: bread-consumption-quantity-vs-health-checkup-daily-snacking-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

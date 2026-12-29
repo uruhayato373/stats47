@@ -4,7 +4,7 @@ seoTitle: "公共下水道のある住宅の割合 秋田県 市町村別の差�
 description: 同じ秋田県内でも、公共下水道につながる住宅の割合は100％の市から30.8％の町まで開いています。県内15市町村の分布から、移住や住宅購入で数字をどう読むかを整理します。
 slug: akita-public-sewer-housing-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

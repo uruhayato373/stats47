@@ -4,7 +4,7 @@ seoTitle: "県内他市区町村で従業している就業者数 都道府県�
 description: 女性の就業者は、県内の他市区町村へ通う人より地元で働く人のほうが多数派です。2020年に県内通勤が上回ったのは東京都だけでした。差の大きい北海道や静岡県と、傾向から外れる県を実数で読み解きます。
 slug: workers-in-other-municipality-same-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "着工建築物工事費予定額 推移 都道府県別 中央値の
 description: 1975年度から2024年度の着工建築物工事費予定額は、47都道府県の中央値が1993年度にピークを迎えました。地域ごとのピークとのずれと、ピークからの減り方の差を読み解きます。
 slug: started-building-construction-cost-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

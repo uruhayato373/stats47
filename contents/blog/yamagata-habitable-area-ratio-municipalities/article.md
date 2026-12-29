@@ -4,7 +4,7 @@ seoTitle: "可住地面積割合 山形県 市町村別の違い 三川町から
 description: 山形県の市町村は、可住地が全域の三川町から1割程度の小国町まで大きく開いています。可住地面積割合の市町村別の差と、移住や土地利用での読み方を整理します。
 slug: yamagata-habitable-area-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

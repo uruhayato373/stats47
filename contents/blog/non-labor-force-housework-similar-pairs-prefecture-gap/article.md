@@ -4,7 +4,7 @@ seoTitle: "非労働力人口 都道府県ランキング 2020年: 家事で働�
 description: 家事を理由に働いていない人の数が近い県でも、女性の労働力人口が11万人以上開く組があります。2020年の47都道府県で、三重県と奈良県を中心に近い組の差を調べました。
 slug: non-labor-force-housework-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

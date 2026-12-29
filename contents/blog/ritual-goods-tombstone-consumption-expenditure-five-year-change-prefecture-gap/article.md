@@ -4,7 +4,7 @@ seoTitle: "祭具・墓石への支出 都道府県ランキング 2020年から
 description: 祭具・墓石への支出は、2025年に1位と最下位で28.71倍の開きがありました。県庁所在市の二人以上世帯について、2020年から2025年の増減と年ごとの振れ幅を読み解きます。
 slug: ritual-goods-tombstone-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

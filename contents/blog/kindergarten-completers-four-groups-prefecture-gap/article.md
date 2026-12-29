@@ -4,7 +4,7 @@ seoTitle: "幼稚園修了者数 都道府県ランキング|公立の在園者�
 description: 幼稚園修了者数は東京都が4万1,144人で1位ですが、公立の在園者数では3位です。修了者数と公立在園者数の中央値を基準に、片方だけ多い県を整理します。
 slug: kindergarten-completers-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

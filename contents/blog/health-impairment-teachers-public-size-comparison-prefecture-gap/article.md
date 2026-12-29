@@ -4,7 +4,7 @@ seoTitle: "病弱・身体虚弱担当教員数 都道府県ランキング|特�
 description: 病弱・身体虚弱担当教員数の1位は東京都の186人ですが、特別支援学校教員数に対する比率では香川県が最大です。2024年度の47都道府県で、順位が大きく食い違う県を読み解きます。
 slug: health-impairment-teachers-public-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地域のCO₂排出量推計 都道府県ランキングと産業エ
 description: CO₂排出量が最も多い東京都は、産業のエネルギー消費では21位です。2023年度の47都道府県で両指標の関係を確かめ、傾向から外れる県を順位の開きから探します。
 slug: regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

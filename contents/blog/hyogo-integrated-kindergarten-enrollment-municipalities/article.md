@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数 兵庫県 市町村別�
 description: 同じ兵庫県でも、幼保連携型認定こども園の在園者が0人の市町が5つあります。県内の最高は人口1,000人当たり30.52人です。0の読み方と調べ方を整理します。
 slug: hyogo-integrated-kindergarten-enrollment-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "佐賀県と長崎県の違い 昼夜間人口比率・空き家率�
 description: 隣り合う佐賀県と長崎県は、同じ九州でも数字の出方が分かれます。世帯の年間収入や空き家率、昼夜間人口比率などを並べ、違いの大きい点と差の小さい点を整理します。
 slug: saga-vs-nagasaki-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

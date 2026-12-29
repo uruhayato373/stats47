@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング 人口1,000人当たりの
 description: 総数で1位の市でも、人口当たりでは407位に下がります。医療・福祉の民営従業者数を総数と人口1,000人当たりで比べ、市区町村ごとの違いの読み方を就職希望者向けに整理します。
 slug: medical-welfare-private-employees-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

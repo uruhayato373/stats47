@@ -4,7 +4,7 @@ seoTitle: "ケーブルテレビ放送受信料への支出 推移 都道府県 
 description: 47地域の中央値は2020年の11,693円をピークに、2025年は10,273円へ下がりました。ケーブルテレビ放送受信料への支出を2002年から2025年まで追い、地域ごとの食い違いを読みます。
 slug: cable-tv-fee-consumption-expenditure-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

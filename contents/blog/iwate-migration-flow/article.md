@@ -4,7 +4,7 @@ seoTitle: "岩手県の転入・転出 2025年 都道府県間の人口移動 �
 description: 岩手県は2025年に差し引き3,967人の転出超過でした。宮城県と東京都へ流れる一方、三重県や秋田県とは転入が上回る実態を、転入・転出の両面から読み解きます。
 slug: iwate-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

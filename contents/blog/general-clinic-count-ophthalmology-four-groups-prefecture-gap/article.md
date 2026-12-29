@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数（眼科）の都道府県ランキ
 description: 眼科診療所は東京都が1,272施設で1位ですが、放射線科では大阪府が435施設で1位です。2023年の47都道府県で、2つの診療科の分布がどこでずれるかを読み解きます。
 slug: general-clinic-count-ophthalmology-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

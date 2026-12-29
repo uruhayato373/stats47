@@ -4,7 +4,7 @@ seoTitle: "病院数 山口県の市町村別 山口県の市町村の人口10�
 description: 病院が一つもない町はあるのか。山口県の16市町村で人口10万人当たりの病院数を比べ、周防大島町から田布施町までの県内差と、数字の読み方を整理します。
 slug: yamaguchi-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

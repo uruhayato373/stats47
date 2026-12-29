@@ -4,7 +4,7 @@ seoTitle: "幼稚園定員数の都道府県ランキング｜園数との順位
 description: 東京都が幼稚園定員数186,765人で1位でも、定員と園数の順位が10ずれる県があります。栃木県と沖縄県の食い違いを2024年度の数字で比べます。
 slug: kindergarten-capacity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

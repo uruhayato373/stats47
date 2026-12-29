@@ -4,7 +4,7 @@ seoTitle: "大学学生数 都道府県ランキング｜公立大学の学生�
 description: 公立大学の学生数が多い県が、公立の割合も高いとは限りません。2024年度の47都道府県を比べ、東京都や鳥取県など傾向から外れる県が、人数と割合のどちらで目立つのかを読み解きます。
 slug: university-students-public-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

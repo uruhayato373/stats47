@@ -4,7 +4,7 @@ seoTitle: "香川県 愛媛県 比較｜森林の割合・持ち家比率・通�
 description: 隣り合う香川県と愛媛県は、似ているようで暮らしの条件が大きく分かれます。森林の割合、通勤時間、持ち家比率の違いと、ほとんど差がない点を整理します。
 slug: kagawa-vs-ehime-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "かれい消費量 推移 都道府県 2007年から2025年の減り�
 description: 2007年から2025年の18年間で、かれいの購入量は県庁所在市47地域のすべてで減りました。減り方が小さかった長野市と、同じ水準から大きく減った松山市の違いを読みます。
 slug: flounder-consumption-quantity-long-term-growth-by-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

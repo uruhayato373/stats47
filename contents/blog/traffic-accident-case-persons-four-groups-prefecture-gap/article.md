@@ -4,7 +4,7 @@ seoTitle: "交通事故事件人員 都道府県ランキング 2023年 検挙�
 description: 検挙の人数は中位なのに、死者数は全国で最も少ない県があります。2023年の47都道府県で、交通事故事件人員と死者数の順位が大きく離れる佐賀県と新潟県を、2つの指標の重なりから読み解きます。
 slug: traffic-accident-case-persons-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

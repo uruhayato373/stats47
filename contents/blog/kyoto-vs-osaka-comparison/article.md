@@ -4,7 +4,7 @@ seoTitle: "京都府と大阪府の違い 森林の割合・製造品出荷額�
 description: 隣り合う京都府と大阪府は、森林の割合で全国での順番が大きく離れます。一方、昼夜間人口比率は順番が隣り合います。暮らし・住まい・自然・産業の違いと似た点を整理し、移住や転勤で確かめたい値を示します。
 slug: kyoto-vs-osaka-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

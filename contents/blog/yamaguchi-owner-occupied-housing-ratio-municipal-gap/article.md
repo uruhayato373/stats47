@@ -4,7 +4,7 @@ seoTitle: "持ち家比率 山口県 市町村別の差 (山口県の市町村�
 description: 山口市の持ち家比率は59.2％で、県内の13市で最も低い値です。美祢市の81.8％との開きを2023年のデータで比べ、住まい探しでの読み方を整理します。
 slug: yamaguchi-owner-occupied-housing-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

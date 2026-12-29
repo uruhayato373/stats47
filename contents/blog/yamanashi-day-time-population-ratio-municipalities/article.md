@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 山梨県 市町村別（社会・人口統計�
 description: 昼と夜で人の数が入れ替わる町はどこか。山梨県の27市町村を昼夜間人口比率で比べ、昭和町をはじめ、昼に人が入る町と出ていく町の分かれ方を読みます。就職や住まいを探す人向けです。
 slug: yamanashi-day-time-population-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

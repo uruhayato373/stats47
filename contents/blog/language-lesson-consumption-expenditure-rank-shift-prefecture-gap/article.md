@@ -4,7 +4,7 @@ seoTitle: "語学月謝への支出｜都道府県ランキング 月謝類全�
 description: 語学月謝への支出で上位の市が、月謝類全体でも上位とは限りません。2025年の家計調査から、松山市や高松市など順位が大きく食い違う市を比べ、散布図で傾向から外れる地域を読みます。
 slug: language-lesson-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

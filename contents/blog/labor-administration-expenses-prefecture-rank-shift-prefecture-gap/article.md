@@ -4,7 +4,7 @@ seoTitle: "労政費 都道府県ランキング｜職業訓練費との順位�
 description: 労政費が全国5位の滋賀県は、職業訓練費では47位です。2022年度の47都道府県を比べ、2つの費用の相関と、順位が大きく食い違う県を読み解きます。
 slug: labor-administration-expenses-prefecture-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

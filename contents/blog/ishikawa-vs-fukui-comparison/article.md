@@ -4,7 +4,7 @@ seoTitle: "石川県と福井県の違い 外国人の延べ宿泊者数・合�
 description: 隣り合う石川県と福井県で、外国人の延べ宿泊者数には約24倍の開きがあります。一方で最低賃金や空き家率はほぼ同じです。違いが大きい点と小さい点を整理します。
 slug: ishikawa-vs-fukui-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

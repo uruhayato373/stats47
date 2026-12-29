@@ -4,7 +4,7 @@ seoTitle: "0～15歳人口 都道府県ランキング｜女子の2020年と2025
 description: 5年前より女子の0～15歳人口が増えた県は1つもありませんでした。2020年から2025年の変化を47都道府県で比べ、人数と増減率で減り方が分かれる県を読み解きます。
 slug: population-aged-0-15-female-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

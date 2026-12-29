@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設定員数 福井県 市町村別の差と読�
 description: 同じ福井県でも、特別養護老人ホームの定員は町や市によって大きく開きます。人口1,000人当たりの定員を市町村別に比べ、介護を考える家族が読むときの注意点を整理します。
 slug: fukui-special-nursing-home-capacity-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

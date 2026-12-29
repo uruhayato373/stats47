@@ -4,7 +4,7 @@ seoTitle: "千葉県の転入・転出を都道府県別に比較【住民基本
 description: 千葉県は転入が転出を上回る一方で、差し引きで減る相手も8都道府県あります。2025年の住民票の移動から、行き来が多い相手と、人が増える相手・減る相手のずれを読み解きます。
 slug: chiba-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

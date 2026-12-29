@@ -4,7 +4,7 @@ seoTitle: "転入超過数 鳥取県 市町村別｜20〜29歳・女性と未婚
 description: 若い女性の転出超過が小さい町ほど、未婚者割合は低いのか。鳥取県19市町村の2025年の転入超過数と未婚者割合を重ね、全国の市区町村と並び方が違う点と例外の町を読み解きます。
 slug: tottori-net-migration-aged-20s-female-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

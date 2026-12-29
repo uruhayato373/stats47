@@ -4,7 +4,7 @@ seoTitle: "すいかの収穫量 都道府県ランキング｜レタスの産�
 description: すいかの産地とレタスの産地は同じ県に集まるのでしょうか。2022年産の収穫量を47都道府県で比べると、10位以内に共通して入るのは4地域だけで、5位以内には1つも重なりがありませんでした。
 slug: watermelon-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

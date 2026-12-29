@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）京都府の市町村
 description: 京都府内で自家用車に頼る通勤・通学の差は大きいです。福知山市の340.1人から京都市の71.75人まで、2020年の市町村別の開きと読み方を解説します。
 slug: kyoto-commute-by-car-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

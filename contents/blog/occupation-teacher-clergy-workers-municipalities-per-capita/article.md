@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数の市区町村ランキング 人口1,000人当
 description: 総数1位の神奈川県横浜市は、人口当たりでは879位にとどまります。教員・宗教家の就業者を総数と人口1,000人当たりで比べ、上位10の顔ぶれがどう入れ替わるかを市区町村別に読み解きます。
 slug: occupation-teacher-clergy-workers-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

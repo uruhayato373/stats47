@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・小売業）の市区町村ランキング �
 description: 小売の事業所数が最も多い市と、住民1人当たりで最も多い区は別の場所です。人口1万人以上の1218市区町村で、総数と人口1,000人当たりの順位がどれだけ食い違うかを読み解きます。
 slug: retail-private-establishments-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

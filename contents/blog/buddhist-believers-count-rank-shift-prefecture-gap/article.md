@@ -4,7 +4,7 @@ seoTitle: "仏教系信者数 都道府県ランキング｜神道系との順�
 description: 仏教系信者数の1位は東京都で、最下位の沖縄県の717.38倍です。神道系信者数との順位の食い違いが大きい宮城県や山梨県を値と順位で確かめ、データから言えることと言えないことを分けます。
 slug: buddhist-believers-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

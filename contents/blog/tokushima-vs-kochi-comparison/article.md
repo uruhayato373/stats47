@@ -4,7 +4,7 @@ seoTitle: "徳島県と高知県の違い 年間収入・最低賃金・住居�
 description: 収入や賃金では徳島県が上回り、日照時間では高知県が全国で最も高い。徳島県と高知県の暮らしのお金・住まい・気候・産業を比べ、違いと似ている点を読み解きます。
 slug: tokushima-vs-kochi-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "こまつなの収穫量 都道府県ランキング｜ねぎとの�
 description: こまつなの収穫量1位は茨城県の25,100tです。ねぎの収穫量と上位10県を比べると共通は5都道府県で、東京都や長野県のような食い違いも見えてきます。2022年の47都道府県で確かめます。
 slug: komatsuna-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

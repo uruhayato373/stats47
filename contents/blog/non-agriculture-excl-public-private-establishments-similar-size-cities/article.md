@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1,000人当たり�
 description: 同じ人口規模の市でも、住民1,000人当たりの民営事業所数には2.4倍の開きがあります。人口10万人以上15万人未満の99市区を比べ、開業や出店の前に見る値を整理します。
 slug: non-agriculture-excl-public-private-establishments-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

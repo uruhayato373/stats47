@@ -4,7 +4,7 @@ seoTitle: "自営業主及び家族従業者数 宮崎県 市町村別の人口�
 description: 宮崎県の自営業主と家族従業者の多さは、市町村で大きく割れます。人口1,000人当たりの値で17市町村の開きを測り、県内と全国での位置の違いを読み解きます。
 slug: miyazaki-self-employed-and-family-workers-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

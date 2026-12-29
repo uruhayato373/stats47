@@ -4,7 +4,7 @@ seoTitle: "年齢別死亡率 都道府県ランキング 2023年｜粗出生率
 description: 0〜4歳の死亡率と出生率の順位は、県によって大きく食い違います。2023年の年齢別死亡率で1位の長崎県を起点に、粗出生率との関係と、山形県・熊本県など順位が離れた県を読み解きます。
 slug: age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

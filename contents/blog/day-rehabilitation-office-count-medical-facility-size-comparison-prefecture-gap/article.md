@@ -4,7 +4,7 @@ seoTitle: "通所リハビリテーション事業所数 都道府県ランキ�
 description: 通所リハの事業所数が訪問看護ステーション数を上回るのは鹿児島県だけです。2023年の2指標を倍率で比べ、秋田県の0.04倍や長崎県など傾向から外れる地域を読み解きます。
 slug: day-rehabilitation-office-count-medical-facility-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

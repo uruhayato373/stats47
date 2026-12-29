@@ -4,7 +4,7 @@ seoTitle: "宮城県と福島県の違い|65歳以上の割合・持ち家比率
 description: 隣り合う宮城県と福島県でも、暮らしの数字は大きく割れる指標があります。65歳以上の割合・持ち家比率・通勤時間などを比べ、違いの大きい点と、ほとんど差が無い点を整理します。
 slug: miyagi-vs-fukushima-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

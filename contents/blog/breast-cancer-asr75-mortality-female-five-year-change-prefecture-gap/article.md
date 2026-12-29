@@ -4,7 +4,7 @@ seoTitle: "乳がん75歳未満年齢調整死亡率 都道府県ランキング
 description: 乳がんの死亡率は、5年で大きく下がった県と上がった県に分かれました。2024年の1位は北海道で12.81人/10万人です。2019年からの増減を都道府県別に読み解きます。
 slug: breast-cancer-asr75-mortality-female-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

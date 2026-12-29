@@ -4,7 +4,7 @@ seoTitle: "大学卒業者数 都道府県ランキング 短期大学卒業者�
 description: 大学卒業者数と短大卒の就職者数は都道府県で強く連動しますが、熊本県や福島県は順位が大きくずれます。2023年度の47都道府県で、倍率と順位のずれの読み方を整理します。
 slug: university-graduate-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

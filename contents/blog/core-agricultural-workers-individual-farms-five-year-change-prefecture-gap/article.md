@@ -4,7 +4,7 @@ seoTitle: "基幹的農業従事者数 都道府県ランキング|2014年→201
 description: 担い手の減少は全国に及んでいます。2019年の基幹的農業従事者数は北海道が1位で、2014年から2019年にかけて47都道府県すべてで減りました。減り方の大きい県と小さい県を比べます。
 slug: core-agricultural-workers-individual-farms-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

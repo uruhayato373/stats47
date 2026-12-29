@@ -4,7 +4,7 @@ seoTitle: "情報通信業従業者数（民営）宮城県の市町村別 人�
 description: 宮城県の情報通信業は仙台市に極端に偏っています。人口1万人当たりの従業者数を市町村別に比べ、県内の差と読み方を明らかにします。
 slug: miyagi-information-private-employees-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

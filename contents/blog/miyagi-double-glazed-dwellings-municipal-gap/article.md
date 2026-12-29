@@ -4,7 +4,7 @@ seoTitle: "二重サッシ・複層ガラスの窓のある住宅数 宮城県 �
 description: 寒さの厳しい宮城県でも、窓の断熱の備えのある住宅の人口当たりの戸数は町によって大きく違います。2023年の23市町村を比べ、大和町を軸に市町村差の読み方を示します。
 slug: miyagi-double-glazed-dwellings-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

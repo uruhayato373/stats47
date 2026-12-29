@@ -4,7 +4,7 @@ seoTitle: "神奈川県と埼玉県の違い 食料の物価(全国=100)・農�
 description: 全国での順番が大きく離れても、値の差は小さいことがあります。神奈川県と埼玉県を、物価・収入・住まい・産業の指標で比べ、違う点と似ている点を整理します。
 slug: kanagawa-vs-saitama-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

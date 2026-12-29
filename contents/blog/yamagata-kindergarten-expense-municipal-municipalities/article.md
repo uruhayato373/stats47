@@ -4,7 +4,7 @@ seoTitle: "幼稚園費 山形県 市町村別 人口1人当たりの幼稚園�
 description: 山形県の市町村では幼稚園費が0万円の市町村が半数を超える一方、寒河江市は1.69万円です。市町村財政の決算額に差が出る読み方と、確かめ方を整理します。
 slug: yamagata-kindergarten-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

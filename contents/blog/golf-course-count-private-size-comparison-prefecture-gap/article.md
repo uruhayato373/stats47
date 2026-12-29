@@ -4,7 +4,7 @@ seoTitle: "ゴルフ場数 都道府県ランキング｜練習場数と比べ�
 description: 2021年のゴルフ場数1位は千葉県の233施設です。ゴルフ練習場数と比べると32地域でゴルフ場が多く、東京都は0.43倍と逆向きです。47都道府県で差の大きい地域を読み解きます。
 slug: golf-course-count-private-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

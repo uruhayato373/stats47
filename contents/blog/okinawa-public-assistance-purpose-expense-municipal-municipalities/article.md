@@ -4,7 +4,7 @@ seoTitle: "生活保護費 沖縄県 市町村別の人口1人当たり決算額
 description: 沖縄県の生活保護費は、市町村によって人口1人当たりの値が大きく違います。那覇市と沖縄市が高く、町村は0万円が並ぶ落差を、2022年度の決算額と全国の分布から読み解きます。
 slug: okinawa-public-assistance-purpose-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

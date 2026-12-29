@@ -4,7 +4,7 @@ seoTitle: "国民年金受給権者数 都道府県別ランキング｜被保�
 description: 東京都は国民年金受給権者数で1位でも、被保険者数に対する倍率は最小です。2022年度の都道府県別データで、受給権者数と被保険者数の差と倍率を比べます。
 slug: national-pension-beneficiary-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

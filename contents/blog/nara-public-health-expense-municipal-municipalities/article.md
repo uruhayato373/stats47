@@ -4,7 +4,7 @@ seoTitle: "保健衛生費｜奈良県｜市町村別 人口1人当たりの保�
 description: 奈良県内で住民1人当たりの保健衛生費が最も大きいのは御所市です。県内21市町村の差と、金額の中身を確かめる手順を、全国の分布と比べて明らかにします。
 slug: nara-public-health-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

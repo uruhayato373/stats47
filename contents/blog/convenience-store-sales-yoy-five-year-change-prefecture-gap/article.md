@@ -4,7 +4,7 @@ seoTitle: "コンビニエンスストア販売額（確報旧表）都道府県
 description: 増加45地域、減少0地域という集計の裏で、2014年度は全県が0でした。2019年度の1位東京都と推移から、増減をどこまで読めるかを整理します。
 slug: convenience-store-sales-yoy-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

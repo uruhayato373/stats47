@@ -4,7 +4,7 @@ seoTitle: "民生委員（児童委員）数 都道府県ランキング｜児�
 description: 民生委員数が近い県どうしでも、児童扶養手当の受給者数には最大2万6,577人の開きがあります。2023年度の47都道府県で、近い組の差と傾向から外れる県を読み解きます。
 slug: welfare-commissioner-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

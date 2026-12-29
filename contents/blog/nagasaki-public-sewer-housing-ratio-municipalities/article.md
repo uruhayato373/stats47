@@ -4,7 +4,7 @@ seoTitle: "公共下水道のある住宅の割合 長崎県 市町村別の差�
 description: 長崎県で公共下水道のある住宅が100％なのは長与町と時津町です。県内13市町の差の形と、100％という値の読み方、住まい探しでの確かめ方を整理します。
 slug: nagasaki-public-sewer-housing-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

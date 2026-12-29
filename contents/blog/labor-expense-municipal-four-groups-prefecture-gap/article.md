@@ -4,7 +4,7 @@ seoTitle: "労働費の都道府県ランキング｜商工費との比較で見
 description: 労働費が高い県は商工費も高いとは限りません。2022年度の市町村財政で労働費1位の東京都と商工費1位の福岡県を比べ、京都府や鳥取県など片方だけ高い県を探します。
 slug: labor-expense-municipal-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

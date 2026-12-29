@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる世帯人員数 都道府県ランキ
 description: 人数で1位の東京都が、割合では最下位になります。65歳以上の世帯員のいる世帯人員数と世帯割合の順位を2020年の47都道府県で比べ、食い違いの大きい県と読み方を整理します。
 slug: household-members-with-65plus-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

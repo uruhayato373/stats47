@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数（男）広島県の
 description: 広島県の男性が住む市町の中で働く度合いは、市町によって大きく割れます。北広島町は239.9人、坂町は74.13人で約3.2倍の開きがあります。2020年の20市町村の分布から、県内の高い側と低い側を読み解きます。
 slug: hiroshima-workers-in-own-municipality-male-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

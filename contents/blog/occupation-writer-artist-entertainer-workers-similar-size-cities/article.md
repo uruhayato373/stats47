@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数の市区町村ランキング｜人口1,000人�
 description: 人口20万〜30万人未満という同じ規模の市区でも、文筆家・芸術家・芸能家の人口当たりの多さは最大11.9倍開きます。48市区を比べ、差の大きさと読み方を整理します。
 slug: occupation-writer-artist-entertainer-workers-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

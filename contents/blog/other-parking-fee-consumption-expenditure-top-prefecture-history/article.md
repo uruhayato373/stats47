@@ -4,7 +4,7 @@ seoTitle: "他の駐車場借料への支出 推移 都道府県ランキング 
 description: 他の駐車場借料への支出で、1位の市は2000年から2025年の26年間に16回入れ替わりました。2025年の1位は広島市の7,796円です。長い変化と、上位・下位の顔ぶれの偏りを県庁所在市の値で読み解きます。
 slug: other-parking-fee-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

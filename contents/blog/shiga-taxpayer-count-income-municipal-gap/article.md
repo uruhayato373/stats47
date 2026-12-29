@@ -4,7 +4,7 @@ seoTitle: "納税義務者数 滋賀県 市町村別 所得割の人口1,000人�
 description: 滋賀県内で住民税を納める人の多さは、市町でどこまで開くのでしょうか。湖南市と高島市を軸に、人口1,000人当たりの所得割の納税義務者数を読み解きます。
 slug: shiga-taxpayer-count-income-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "百貨店、総合スーパー数 山形県 市町村別の分布"
 description: 山形県内で百貨店・総合スーパーが統計上ゼロの市町村は、米沢市や鶴岡市を含めて大半です。値がある3市町のうち山形市だけが全国の第3四分位を下回る点と、ゼロの読み方を整理します。
 slug: yamagata-department-supermarket-count-per-100k-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

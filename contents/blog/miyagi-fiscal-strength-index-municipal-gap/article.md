@@ -4,7 +4,7 @@ seoTitle: "財政力指数 宮城県 市町村別の差を比較（市町村財�
 description: 同じ宮城県の中でも、自前の税収で行政をまかなう力には大きな開きがあります。2024年度の財政力指数を35市町村で比べ、高い町と低い町、全国と比べた差の大きさを読み解きます。
 slug: miyagi-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

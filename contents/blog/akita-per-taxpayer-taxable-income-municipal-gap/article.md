@@ -4,7 +4,7 @@ seoTitle: "課税対象所得 秋田県 市町村別 所得割の納税義務者
 description: 秋田県内の納税者1人当たり課税対象所得は、大潟村の365.4万円から藤里町の249.4万円まで開きがあります。25市町村の分布を全国と比べ、読み方を整理します。
 slug: akita-per-taxpayer-taxable-income-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

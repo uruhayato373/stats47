@@ -4,7 +4,7 @@ seoTitle: "死亡数 新潟県 市町村別の人口1,000人当たりの死亡�
 description: 新潟県内で人口当たりの死亡数が最も高い佐渡市は、最も低い聖籠町の2.34倍でした。22市町村の分布と全国での位置を確かめ、年齢構成で読むべき範囲を整理します。
 slug: niigata-death-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 福島県 市町村別 医療機関まで�
 description: 人口の減り方が大きい市ほど、医療機関まで歩ける世帯が多い傾向が、比べられる18市町村では見えます。福島県の市町村別の人口増減数と医療機関の近さの並びを、いわき市を中心に読み解きます。
 slug: fukushima-census-population-change-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

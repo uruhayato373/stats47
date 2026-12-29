@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 茨城県 市町村別 人口1,000人当たりの�
 description: 茨城県の市町村で人口当たりの小学生の多さに開きがあります。人口1,000人当たりの小学校児童数を市町村別に比べ、つくばみらい市の位置と読み方を整理します。
 slug: ibaraki-elementary-school-children-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

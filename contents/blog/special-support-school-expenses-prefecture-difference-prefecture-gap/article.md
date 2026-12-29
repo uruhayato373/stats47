@@ -4,7 +4,7 @@ seoTitle: "特別支援学校費 都道府県ランキング｜小学校費と�
 description: 東京都の特別支援学校費は2022年度に1位でしたが、小学校費との差も全国最大でした。47都道府県すべてで特別支援学校費が小学校費を下回る実態を倍率で比べます。
 slug: special-support-school-expenses-prefecture-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "老人福祉費 三重県 市町村別の差（市町村財政・人�
 description: 三重県内で住民1人当たりの老人福祉費が最も多い南伊勢町は8.01万円、最も少ない東員町は2.28万円で約3.5倍です。市町ごとの差と読み方を2022年度の決算から整理します。
 slug: mie-elderly-welfare-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "住宅に住む高齢夫婦世帯数 都道府県ランキング|神�
 description: 高齢夫婦世帯が近い県どうしの多くは単身世帯の差も小さい一方、神奈川県と大阪府は10万世帯以上開きます。2020年の都道府県別データで、その差を比べます。
 slug: elderly-couple-only-households-in-dwellings-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

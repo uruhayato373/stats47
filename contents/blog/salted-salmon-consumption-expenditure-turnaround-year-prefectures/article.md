@@ -4,7 +4,7 @@ seoTitle: "塩さけへの支出 推移 都道府県 塩さけ消費支出額で
 description: 長野市が5,232円で1位に立った2025年。塩さけへの支出は2000年から下がって2010年に底を打ち、その後に戻しました。首位が秋田市から長野市へ移るまでの25年を読み解きます。
 slug: salted-salmon-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

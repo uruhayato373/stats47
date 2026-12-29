@@ -4,7 +4,7 @@ seoTitle: "岡山県の転入・転出 2025年 住民基本台帳人口移動報
 description: 岡山県は2025年、転入より転出が5,594人多い流出超過でした。転出先と転入元の上位、差し引きで増える相手と減る相手を、住民票の移動から読み解きます。
 slug: okayama-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

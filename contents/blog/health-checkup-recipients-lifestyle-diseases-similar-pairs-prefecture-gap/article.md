@@ -4,7 +4,7 @@ seoTitle: "健康診断受診者数（保健所及び市区町村実施分）の
 description: 生活習慣病健診の受診者数が近い県どうしでも、市町村実施分の健診受診者数には最大 867,659 人の開きがあります。東京都と兵庫県を中心に、近い組の差を読み解きます。
 slug: health-checkup-recipients-lifestyle-diseases-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

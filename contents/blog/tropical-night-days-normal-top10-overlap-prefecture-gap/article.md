@@ -4,7 +4,7 @@ seoTitle: "日最低気温25℃以上の日数（平年値）の都道府県ラ�
 description: 熱帯夜が1位の沖縄県は、猛暑日では46位でした。日最低気温25℃以上の日数と猛暑日の日数を47都道府県で比べ、上位10位で重なるのは大阪府だけという食い違いを読み解きます。
 slug: tropical-night-days-normal-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校数 鳥取県 市町村別の人口10万人当たり比�
 description: 鳥取県の12市町村のうち4町は人口10万人当たりの高等学校数が0校です。県の中央値は全国より高く、市町村ごとの開きと数字の読み方を整理します。
 slug: tottori-high-school-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

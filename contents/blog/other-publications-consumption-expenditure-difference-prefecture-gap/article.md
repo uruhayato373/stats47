@@ -4,7 +4,7 @@ seoTitle: "他の印刷物への支出 都道府県ランキング 2025年|書�
 description: 他の印刷物への支出で6位でも、書籍込みでは34位という都市があります。2025年の家計調査から、長野市の1位、差が大きい都市と小さい都市、順位が食い違う大阪市・富山市・熊本市を読み解きます。
 slug: other-publications-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

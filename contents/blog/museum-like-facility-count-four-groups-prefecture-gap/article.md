@@ -4,7 +4,7 @@ seoTitle: "博物館類似施設数 都道府県ランキング｜博物館数�
 description: 博物館類似施設数は北海道が268施設で1位ですが、青森県のように博物館数が最下位の県もあります。2021年の2つの指標を比べ、食い違う県を整理します。
 slug: museum-like-facility-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

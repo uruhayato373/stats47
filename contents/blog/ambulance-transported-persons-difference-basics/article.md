@@ -4,7 +4,7 @@ seoTitle: "救急自動車による搬送人員 都道府県ランキング｜�
 description: 救急搬送の多い県は重症者も多いのでしょうか。2024年の都道府県別データで搬送人員と重症者数を比べ、倍率が5.03倍から51.26倍まで開く実態と、順位が食い違う県の読み方を示します。
 slug: ambulance-transported-persons-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

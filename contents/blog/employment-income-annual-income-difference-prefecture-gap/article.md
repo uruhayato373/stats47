@@ -4,7 +4,7 @@ seoTitle: "勤め先収入 都道府県ランキング 世帯主収入との倍�
 description: 勤め先収入の1位は神奈川県でも、世帯主収入との開きは県ごとに大きく違います。2019年の47都道府県で、倍率と差の両面から比べます。
 slug: employment-income-annual-income-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

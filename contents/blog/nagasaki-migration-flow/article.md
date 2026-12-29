@@ -4,7 +4,7 @@ seoTitle: "長崎県の転入・転出 2025年 都道府県間の人口移動 (�
 description: 長崎県は2025年、転入より転出が5,608人多い状態でした。人が減る相手は36、増える相手は10です。福岡県との出入りと、大分県など差し引きでプラスの相手の違いを読み解きます。
 slug: nagasaki-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

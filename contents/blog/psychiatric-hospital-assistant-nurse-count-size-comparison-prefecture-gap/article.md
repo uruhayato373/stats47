@@ -4,7 +4,7 @@ seoTitle: "精神科病院准看護師数の都道府県ランキング｜看護
 description: 精神科病院の准看護師が看護師を上回る県は、2023年には1つもありませんでした。福岡県が1位の准看護師数を看護師数と並べ、47都道府県の差と傾向から外れる県を読み解きます。
 slug: psychiatric-hospital-assistant-nurse-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

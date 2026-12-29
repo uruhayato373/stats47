@@ -4,7 +4,7 @@ seoTitle: "都市計画区域指定面積 都道府県ランキング｜都市�
 description: 都市計画区域が広い県ほど都市緑地も多いとは限りません。2023年度の都市計画区域指定面積と都市緑地面積を47都道府県で比べ、山口県や宮崎県など順位が大きく食い違う県を読み解きます。
 slug: urban-planning-area-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

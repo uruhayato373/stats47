@@ -4,7 +4,7 @@ seoTitle: "3次活動の平均時間 都道府県ランキング 家事時間(2�
 description: 非有業の女性で自由時間が最も長い福島県は、家事時間では41位です。2021年の47都道府県で、2つの時間の逆向きの関係と、順位が大きく食い違う県を読み解きます。
 slug: tertiary-activity-avg-time-unemployed-female-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

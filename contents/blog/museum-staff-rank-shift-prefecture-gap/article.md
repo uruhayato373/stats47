@@ -4,7 +4,7 @@ seoTitle: "博物館職員数 都道府県ランキング｜図書館職員数�
 description: 博物館職員数で13位の和歌山県は、図書館職員数では43位に落ちます。2021年の47都道府県で、2つの職員数の順位がどこで食い違うかを読み解きます。
 slug: museum-staff-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

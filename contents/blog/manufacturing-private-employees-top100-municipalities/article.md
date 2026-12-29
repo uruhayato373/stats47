@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング｜人口1,000人当たり�
 description: 製造業の従業者が住民に比べて多い市区町村は、どの県に集まるのでしょうか。2021年の上位100市区町村を県別に数え、数では愛知県、県内の割合では滋賀県が目立つ点を読み解きます。
 slug: manufacturing-private-employees-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

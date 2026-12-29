@@ -4,7 +4,7 @@ seoTitle: "火災保険住宅物件・一般物件新契約保険金額 都道�
 description: 新契約の保険金額が大きい県と支払額が大きい県は、上位では重なっても一部の県で大きくずれます。2023年度の1位は東京都で、秋田県や愛媛県の順位差を読みます。
 slug: fire-insurance-housing-general-new-contract-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般病院数 宮崎県 市町村別 人口10万人当たりの一�
 description: 宮崎県には町内に一般病院が0施設の町が2つあります。人口10万人当たりの一般病院数を市町村別に比べ、県内の差の大きさと、受診先を調べる手順を整理します。
 slug: miyazaki-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

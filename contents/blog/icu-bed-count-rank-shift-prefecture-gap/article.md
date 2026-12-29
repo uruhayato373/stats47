@@ -4,7 +4,7 @@ seoTitle: "ICUの病床数 都道府県ランキング｜三重県はNICUの順�
 description: ICUの病床数が多い県はNICUも多い傾向ですが、三重県や高知県のように順位が大きく食い違う県があります。2023年の47都道府県で、ICUとNICUの順位がどこでずれるのかを確かめます。
 slug: icu-bed-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

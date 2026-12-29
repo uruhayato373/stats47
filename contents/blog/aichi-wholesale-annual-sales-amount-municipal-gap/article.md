@@ -4,7 +4,7 @@ seoTitle: "卸売業年間商品販売額 愛知県 市町村別の人口1人当
 description: 人口1人当たりの卸売業の販売額は、愛知県内で市町村によって大きく割れます。豊山町や名古屋市など高い側と県内の低い側を、全国の市区町村と比べて読み解きます。
 slug: aichi-wholesale-annual-sales-amount-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

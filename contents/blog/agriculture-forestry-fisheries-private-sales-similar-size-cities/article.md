@@ -4,7 +4,7 @@ seoTitle: "人口1人当たりの売上金額（民営・農林漁業）の市�
 description: 同じ人口10万人台の市でも、農林漁業の売上は住民1人当たりで最大1106.7倍も開きます。96市区を比べ、差の大きさと読み方を整理します。
 slug: agriculture-forestry-fisheries-private-sales-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

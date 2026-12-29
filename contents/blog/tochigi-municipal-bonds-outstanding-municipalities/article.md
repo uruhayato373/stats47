@@ -4,7 +4,7 @@ seoTitle: "地方債を栃木県の市町村別に比較｜人口1人当たり�
 description: 栃木県で住民1人当たりの地方債が最も大きい芳賀町は、全国1212市区町村の中でも5番目に高い水準です。人口1万人以上の25市町村を2022年度の値で比べ、県内の分布と全国での位置、数字の読み方を整理します。
 slug: tochigi-municipal-bonds-outstanding-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

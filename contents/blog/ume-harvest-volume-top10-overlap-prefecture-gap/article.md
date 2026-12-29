@@ -4,7 +4,7 @@ seoTitle: "梅の収穫量 都道府県ランキング|ぶどうの上位県と�
 description: 梅の収穫量1位の和歌山県は、ぶどうでは23位でした。2020年の47都道府県で、梅とぶどうの上位10県が重なる県と食い違う県を比べます。
 slug: ume-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

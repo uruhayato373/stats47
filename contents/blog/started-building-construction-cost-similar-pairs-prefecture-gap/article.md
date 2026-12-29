@@ -4,7 +4,7 @@ seoTitle: "着工建築物工事費予定額 都道府県ランキング｜金�
 description: 工事費予定額の順位が並んでいても、床面積が大きく違う組があります。2024年度の着工建築物工事費予定額と床面積を47都道府県で比べ、埼玉県と千葉県など例外の組を読み解きます。
 slug: started-building-construction-cost-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "博物館数（総数）の都道府県ランキング｜人口当た
 description: 博物館数（総数）で1位の東京都は、人口100万人当たりでは36位まで下がります。2021年の47都道府県を総数と人口当たりで比べ、順位が大きく動く県と、2つの指標の関係の弱さを読み解きます。
 slug: museum-facility-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

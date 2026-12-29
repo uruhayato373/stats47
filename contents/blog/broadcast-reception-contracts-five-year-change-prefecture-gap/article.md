@@ -4,7 +4,7 @@ seoTitle: "テレビ放送受信契約数 都道府県ランキング 2019年度
 description: 5年間で47都道府県のうち46地域でテレビの受信契約が減りました。2024年度の1位東京都の減少幅や、増えた沖縄県まで、件数と増減率の地域差を読み解きます。
 slug: broadcast-reception-contracts-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "介護療養型医療施設従事者数 都道府県ランキング�
 description: 介護療養型医療施設の従事者が在院者より少ない県は13都道府県あります。2023年の従事者数と在院者数の差を47都道府県で比べ、香川県の141人差や東京都、埼玉県の逆転を読み解きます。
 slug: long-term-care-medical-facility-staff-fulltime-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

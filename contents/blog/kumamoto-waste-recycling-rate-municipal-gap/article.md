@@ -4,7 +4,7 @@ seoTitle: "熊本県の市町村のごみのリサイクル率 市町村別の�
 description: 最も高い南阿蘇村は58.6％、最も低い美里町は6％。熊本県内の市町村でごみのリサイクル率がどれほど開くのかを、分布と両端、荒尾市の先の段差から読みます。
 slug: kumamoto-waste-recycling-rate-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

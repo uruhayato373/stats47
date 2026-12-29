@@ -4,7 +4,7 @@ seoTitle: "公立博物館数 都道府県ランキング|人口100万人当た�
 description: 公立博物館数が多い県は、人口100万人当たりの博物館数でも多いのでしょうか。2021年の47都道府県で2つの順位を比べ、愛知県や香川県など食い違いの大きい県を読み解きます。
 slug: public-museum-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

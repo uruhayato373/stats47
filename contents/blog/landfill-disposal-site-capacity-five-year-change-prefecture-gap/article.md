@@ -4,7 +4,7 @@ seoTitle: "最終処分場埋立容量 都道府県ランキング 2018年度か
 description: 最終処分場の埋立容量は、5年間で38地域が減り、福島県は大きく縮みました。2023年度の1位と最下位の127.34倍の差と、増減の偏りを読み解きます。
 slug: landfill-disposal-site-capacity-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

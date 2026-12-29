@@ -4,7 +4,7 @@ seoTitle: "生活保護扶助人員 都道府県ランキング｜介護扶助�
 description: 生活扶助の人数で2位の東京都は、介護扶助では12位です。2023年度の生活保護扶助人員と介護扶助の順位を47都道府県で比べ、上位10位が重なる4地域と食い違う県を実数で確かめます。
 slug: public-assistance-aided-persons-living-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

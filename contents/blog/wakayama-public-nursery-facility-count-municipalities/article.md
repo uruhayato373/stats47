@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 和歌山県 市町村別 人口10万人当た�
 description: 和歌山県には公営保育所等がゼロの町が2つあり、最多の那智勝浦町との開きは大きくなっています。公営の数の差と読み方を、市町村別に整理します。
 slug: wakayama-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保護施設在所者数 都道府県ランキング 定員との差�
 description: 保護施設の在所者数は多くの県で定員を下回っています。2023年の在所者数1位は東京都の2,038人で、大阪府だけが大きく定員を上回る姿を、定員との差から読み解きます。
 slug: protective-facility-residents-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

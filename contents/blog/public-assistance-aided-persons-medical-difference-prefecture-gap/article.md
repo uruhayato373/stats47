@@ -4,7 +4,7 @@ seoTitle: "生活保護扶助人員（医療）の都道府県ランキング｜
 description: 医療扶助を受ける人は、全47都道府県で介護扶助より多くなっています。2023年度の生活保護扶助人員（医療）と（介護）の差と倍率を比べ、倍率が最大の滋賀県と最小の和歌山県の違いを実数で読み解きます。
 slug: public-assistance-aided-persons-medical-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "ソフトボール投げの平均記録 都道府県ランキング�
 description: 投げる力が強い県は、跳ぶ力も強いとは限りません。小5男子の2024年度の記録で、大分県が1位のソフトボール投げと立ち幅跳びの関係を比べ、埼玉県や宮城県など傾向から外れる県を読み解きます。
 slug: softball-throw-elementary5-male-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

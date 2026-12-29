@@ -4,7 +4,7 @@ seoTitle: "病院病床数 大阪府 市町村別の分布と病床がない町�
 description: 大阪府には病院の病床が0床の町村が6つ並ぶ一方、大阪市には30,625床があります。2023年の市町村別の値から、府内の落差と読み方を確かめます。
 slug: osaka-hospital-bed-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

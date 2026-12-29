@@ -4,7 +4,7 @@ seoTitle: "高等学校等就学費受給人員 都道府県ランキング｜�
 description: 高校就学費の受給人員が近い県は、児童扶養手当の受給者数も近いのでしょうか。2022年度の47都道府県で、近い27組の差が最大9,312人に及ぶ実態を確かめます。
 slug: high-school-tuition-aid-recipients-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

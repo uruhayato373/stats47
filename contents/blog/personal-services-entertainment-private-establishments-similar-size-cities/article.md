@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 同じ人口規模の市でも、生活関連サービス・娯楽業の事業所数は人口当たりで2.9倍も開きます。人口10万以上15万未満の99市区を比べ、開業を考える人が数字をどう読むかを整理します。
 slug: personal-services-entertainment-private-establishments-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

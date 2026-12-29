@@ -4,7 +4,7 @@ seoTitle: "女性パートタイムの給与 都道府県ランキング｜男�
 description: 女性パートタイムの給与は全47都道府県で男性より低く、岡山県では287円の開きがありました。2019年の都道府県別データから、男女差の大きい県と小さい県、2つの給与の関係を読み解きます。
 slug: female-parttime-wage-upto2019-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

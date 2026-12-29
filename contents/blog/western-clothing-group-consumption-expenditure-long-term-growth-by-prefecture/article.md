@@ -4,7 +4,7 @@ seoTitle: "洋服への支出 推移 都道府県|洋服消費支出額の2002�
 description: 洋服への支出は2002年から2025年の23年間で、47地域のどこも増えませんでした。増減率は名古屋市の-9.2%から高松市の-63.1%まで開き、減り方に大きな差があります。
 slug: western-clothing-group-consumption-expenditure-long-term-growth-by-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

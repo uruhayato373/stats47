@@ -4,7 +4,7 @@ seoTitle: "宮崎県の市町村の第1次産業就業者比率を市町村別�
 description: 農業の村ほど若者が集まるとは言い切れません。宮崎県の26市町村で、第1次産業就業者比率と20代の転入超過数の並びを、県内と全国の市区町村で比べて読み解きます。
 slug: miyazaki-employed-people-ratio-primary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "幼保連携型認定こども園在園者数 大分県の市町村�
 description: 子どもが通う園の型は市町村で大きく違います。大分県の幼保連携型認定こども園の在園者を比べ、津久見市の0人が全国でどんな位置にあるかを読み解きます。
 slug: oita-integrated-kindergarten-enrollment-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

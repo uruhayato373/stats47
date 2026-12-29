@@ -4,7 +4,7 @@ seoTitle: "小売店数 兵庫県 市町村別|兵庫県の市町村の人口1,0
 description: 同じ兵庫県の中でも、人口1,000人当たりの小売店数には大きな開きがあります。2021年の41市町村を比べ、香美町を軸に、店が多い地域と少ない地域の読み方を整理します。
 slug: hyogo-retail-store-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

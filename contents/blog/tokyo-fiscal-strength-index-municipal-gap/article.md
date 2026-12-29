@@ -4,7 +4,7 @@ seoTitle: "財政力指数 東京都 市区町村別の差（市町村財政）"
 description: 同じ東京都でも財政力指数は武蔵野市の1.57から御蔵島村の0.11まで開きます。全国の市区町村と分布を比べ、都内の差の大きさと読み方を整理します。
 slug: tokyo-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

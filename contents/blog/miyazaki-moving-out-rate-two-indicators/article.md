@@ -4,7 +4,7 @@ seoTitle: "転出率 宮崎県 市町村別の違いと未婚者割合（外国�
 description: 未婚者が多い町ほど人は出ていかないのか。宮崎県の26市町村で転出率と未婚者割合の並びを比べ、全国の市区町村とは逆向きになる傾向をどこまで言えるかを確かめます。
 slug: miyazaki-moving-out-rate-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 福岡県 市町村別で見る北九州市
 description: 福岡県の人口は福岡市に集まる一方、北九州市は全国の市区町村で最も大きく減りました。2020年から2025年の国勢調査で、増えた市町村と減った市町村の分かれ目を読み解きます。
 slug: fukuoka-census-population-change-5y-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

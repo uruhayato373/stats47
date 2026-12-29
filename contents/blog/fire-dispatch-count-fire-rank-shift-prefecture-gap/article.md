@@ -4,7 +4,7 @@ seoTitle: "消防機関出動回数 都道府県ランキング｜総数1位の�
 description: 消防機関出動回数で1位の東京都が、火災の人口10万人当たりでは36位まで下がります。2021年の総数と火災出動の順位が県ごとにどうずれるかを読み解きます。
 slug: fire-dispatch-count-fire-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

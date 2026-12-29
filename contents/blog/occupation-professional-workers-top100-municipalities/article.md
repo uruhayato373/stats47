@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数の市区町村ランキング 人口1,000人当
 description: 専門職業者が多い街は東京都の区だけではありません。2020年の人口1,000人当たりの専門職業者数で、上位100市区町村の分布と県内の割合を読み解きます。
 slug: occupation-professional-workers-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "家計を主に支える者が雇用者である主世帯数（通勤
 description: 通勤1時間台の世帯が最も多いのは東京都、最も少ないのは鳥取県で237.22倍の開きがあります。30分未満との順位を比べ、奈良県や滋賀県など食い違う県を読み解きます。
 slug: main-households-with-employee-head-commute-60-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

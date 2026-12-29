@@ -4,7 +4,7 @@ seoTitle: "火災保険住宅物件・一般物件保険金支払件数 都道�
 description: 火災保険の保険金支払件数は、新契約件数のわずか0.03倍から0.15倍にとどまります。2023年度の都道府県別の件数を比べ、沖縄県や秋田県の食い違いを読み解きます。
 slug: fire-insurance-housing-general-claims-paid-count-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

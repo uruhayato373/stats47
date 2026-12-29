@@ -4,7 +4,7 @@ seoTitle: "小学校学級数（特別支援学級）の都道府県ランキン
 description: 特別支援学級数がほぼ同じでも、単式学級数は大きく食い違う県があります。2024年度の公立小学校の学級数を比べ、鹿児島県と東京都の差など、近い組の開きを読み解きます。
 slug: elementary-school-classes-special-needs-public-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

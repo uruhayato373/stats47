@@ -4,7 +4,7 @@ seoTitle: "可住地面積割合 岐阜県 市町村別 (岐阜県の市町村�
 description: 同じ岐阜県の中で、総面積に占める住める土地の割合は100％から7.5％まで開いています。42市町村の分布をもとに、数字の開きの大きさと、住まい探しで読み違えやすい点を整理します。
 slug: gifu-habitable-area-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

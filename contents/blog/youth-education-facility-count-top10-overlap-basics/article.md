@@ -4,7 +4,7 @@ seoTitle: "青少年教育施設数（総数）の都道府県ランキング｜
 description: 総数1位の大阪府が人口当たりでは29位に下がります。2021年の青少年教育施設数を総数と人口100万人当たりで比べ、上位10位の重なりと食い違う県を読み解きます。
 slug: youth-education-facility-count-top10-overlap-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

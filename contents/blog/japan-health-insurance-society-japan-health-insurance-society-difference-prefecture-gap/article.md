@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険給付金額（診療費・
 description: 協会けんぽの診療費は被保険者分が47都道府県すべてで被扶養者分を上回ります。東京都は最大2.02倍、中央値は1.63倍でした。2023年度の都道府県別の差を読み解きます。
 slug: japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

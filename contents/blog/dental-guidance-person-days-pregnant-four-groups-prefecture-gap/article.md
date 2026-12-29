@@ -4,7 +4,7 @@ seoTitle: "歯科保健指導延人員 都道府県ランキング|歯科健診�
 description: 妊産婦の歯科保健指導延人員は愛知県が最多ですが、健診の多さと順位が食い違う県があります。2023年度の47都道府県で、香川県など順位差の大きい県を読み解きます。
 slug: dental-guidance-person-days-pregnant-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

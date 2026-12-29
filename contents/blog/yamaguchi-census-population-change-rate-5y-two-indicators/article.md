@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率 山口県の市町村別、30代転入超�
 description: 30代の転入超過が県内で最も多い美祢市でも、5年間の人口は13.4％減っていました。国勢調査の人口増減率と30代の転入超過数を19市町で並べ、県内の並びの特徴を読み解きます。
 slug: yamaguchi-census-population-change-rate-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

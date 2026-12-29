@@ -4,7 +4,7 @@ seoTitle: "京都府の転入・転出 都道府県別の人口移動 住民基�
 description: 京都府は2025年に転入より転出が3,753人多い状態でした。46都道府県のうち37では人が増えているのに全体では減る理由を、相手別の差し引きと行き来の多さから読み解きます。
 slug: kyoto-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

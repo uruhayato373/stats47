@@ -4,7 +4,7 @@ seoTitle: "就業者数（卸売業、小売業）都道府県ランキング｜
 description: 東京都は卸売・小売業の就業者数で1位でも、農林業では36位にとどまります。2020年の47都道府県で2つの就業者数の順位がどれだけ食い違うかを、散布図と順位差から読み解きます。
 slug: employed-persons-wholesale-retail-from2010-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

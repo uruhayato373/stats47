@@ -4,7 +4,7 @@ seoTitle: "土木費 栃木県 市町村別｜人口1人当たりの土木費（
 description: 栃木県の住民1人当たり土木費は、芳賀町ひとつが全国の市区町村の中で最も高く、県の最大値を押し上げています。県内25市町村の分布と、人口当たりの値の読み方を整理します。
 slug: tochigi-civil-engineering-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

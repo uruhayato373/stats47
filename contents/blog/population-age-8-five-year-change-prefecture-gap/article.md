@@ -4,7 +4,7 @@ seoTitle: "8歳人口 都道府県ランキング 2015年から2020年の増減�
 description: 8歳の子どもが増えた県は全国で2地域だけでした。2020年の8歳人口と2015年からの増減を比べ、減少が多数を占める中で例外となった東京都と沖縄県の数字を確かめます。
 slug: population-age-8-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

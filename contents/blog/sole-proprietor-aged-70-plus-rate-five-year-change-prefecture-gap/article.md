@@ -4,7 +4,7 @@ seoTitle: "70歳以上の事業主の割合 都道府県ランキング 2025年�
 description: 個人事業主の高齢化は全国一律には進んでいません。70歳以上の事業主の割合を2020年と2025年で比べ、佐賀県や岩手県の上昇と和歌山県の低下を読み解きます。
 slug: sole-proprietor-aged-70-plus-rate-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

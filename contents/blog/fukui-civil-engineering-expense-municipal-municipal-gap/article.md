@@ -4,7 +4,7 @@ seoTitle: "福井県の土木費 市町村別の比較｜人口1人当たりの�
 description: 福井県内の12市町で住民1人当たりの土木費を比べると、多くの市町は中央付近に固まる一方、あわら市は全国でも上位に入る高さです。2022年度の決算から、両端の開きの読み方と、理由を確かめるために見るべき内訳を整理します。
 slug: fukui-civil-engineering-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

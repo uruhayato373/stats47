@@ -4,7 +4,7 @@ seoTitle: "揚げかまぼこへの支出 推移 都道府県 揚げかまぼこ
 description: 揚げかまぼこへの支出は25年で細ったのか。2000年から2025年の家計調査をたどり、47市の中央値が底を付けた年と、県庁所在市ごとに回復が大きく分かれる様子を読み解きます。
 slug: deep-fried-fish-cake-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

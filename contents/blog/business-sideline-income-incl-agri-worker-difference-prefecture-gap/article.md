@@ -4,7 +4,7 @@ seoTitle: "事業・内職収入（農林漁業収入を含む・二人以上の
 description: 事業・内職収入の1位は高知県の21,938円です。農林漁業収入を含む指標が含まない指標を下回る地域は47のうち37あり、福島市や滋賀県で順位が大きく食い違う2024年の実態を読み解きます。
 slug: business-sideline-income-incl-agri-worker-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

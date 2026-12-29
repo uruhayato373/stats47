@@ -4,7 +4,7 @@ seoTitle: "鳥取県の転入・転出 2025年 都道府県別の人口移動(�
 description: 鳥取県は2025年に差し引き2,028人の転出超過でした。大阪府や東京都との移動と、島根県など人が増える相手を、転入と転出の人数から読み解きます。
 slug: tottori-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

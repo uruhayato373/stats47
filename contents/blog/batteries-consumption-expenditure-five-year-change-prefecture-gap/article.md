@@ -4,7 +4,7 @@ seoTitle: "電池への支出 都道府県ランキング 2020年から2025年�
 description: 電池への支出で2025年に最も多いのは高松市の世帯です。2020年から2025年に、低かった市が上がり高かった市が下がった動きを、県庁所在市ごとに読み解きます。
 slug: batteries-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

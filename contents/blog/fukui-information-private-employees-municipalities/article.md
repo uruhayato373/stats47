@@ -4,7 +4,7 @@ seoTitle: "情報通信業従業者数（民営）福井県の市町村別の分
 description: 福井県の情報通信業は、福井市と坂井市に厚く集まる一方、0人の町もあります。2021年の人口1万人当たりの従業者数から、IT系の転職者が市町の差をどう読めばよいかを整理します。
 slug: fukui-information-private-employees-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

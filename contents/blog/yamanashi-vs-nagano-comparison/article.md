@@ -4,7 +4,7 @@ seoTitle: "山梨県と長野県の違い 年間の日照時間・有効求人�
 description: 隣り合う山梨県と長野県は、日照時間・求人・農業で全国での順番が分かれます。一方で空き家率や外国人の宿泊者数は近く、移住や転勤を考える人向けに違いと共通点を整理します。
 slug: yamanashi-vs-nagano-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

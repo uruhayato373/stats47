@@ -4,7 +4,7 @@ seoTitle: "新規学卒者初任給（高卒・女性）都道府県ランキン
 description: 高卒女性の初任給が男性を上回るのは47都道府県のうち3都県だけでした。2019年のデータで、男女の差が大きい県と小さい県を実数で比べます。
 slug: new-graduate-starting-salary-highschool-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

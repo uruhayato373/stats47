@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング｜人口1,000人当たり�
 description: 同じ人口規模なのに、卸売・小売業の従業者数は最大17.6倍も開きます。人口20万人以上30万人未満の47市区を人口1,000人当たりで比べ、差の大きさと読み方、出店や転職での使い方を整理します。
 slug: wholesale-retail-private-employees-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "追加就業希望者数 都道府県ランキング|同水準の県�
 description: 追加就業希望者数が同じ県どうしでも、転職希望者数が54千人開く組があります。ただし近い組の差は中央値8千人で、多くは小さい差です。2022年の47都道府県で例外の県を整理します。
 slug: additional-work-seekers-job-hunting-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

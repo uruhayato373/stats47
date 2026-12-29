@@ -4,7 +4,7 @@ seoTitle: "腎不全による死亡者数の都道府県ランキング｜肺炎
 description: 腎不全の死亡者数がほぼ同じでも、肺炎の死亡者数が大きく離れる県があります。2024年の47都道府県で、近い組の差の幅と傾向から外れる県を読み解きます。
 slug: kidney-failure-death-count-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

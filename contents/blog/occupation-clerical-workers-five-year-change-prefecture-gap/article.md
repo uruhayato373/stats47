@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数 都道府県ランキング|事務職の2015→
 description: 事務職の就業者は東京都で15.1%増えた一方、23地域では減少しました。2015年から2020年の増減を都道府県別に比べ、変化の偏りを読み解きます。
 slug: occupation-clerical-workers-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

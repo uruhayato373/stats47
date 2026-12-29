@@ -4,7 +4,7 @@ seoTitle: "精神科病院医師数 都道府県ランキング 医師数が近�
 description: 医師数がほぼ同じなのに、看護師数が1,000人以上も開く県があります。2023年の精神科病院医師数が近い県同士で、看護師数がどれだけ違うかを、北海道と埼玉県などの実数で確かめます。
 slug: psychiatric-hospital-physician-count-fulltime-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

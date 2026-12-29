@@ -4,7 +4,7 @@ seoTitle: "専門的・技術的職業従事者数 都道府県ランキング�
 description: 専門的・技術的職業が最も多い東京都は、農林漁業では37位です。2020年の都道府県別の人数で上位10地域の重なりを調べ、片方だけ上位の地域を整理します。
 slug: professional-technical-workers-from2010-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

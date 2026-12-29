@@ -4,7 +4,7 @@ seoTitle: "公民館職員数 都道府県ランキング｜東京都と徳島�
 description: 公民館職員数がほぼ同じでも、図書館職員数が大きく開く組があります。2021年の47都道府県で、順位が近い48組の図書館職員数の差と、東京都と徳島県の食い違いを読み解きます。
 slug: community-center-staff-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

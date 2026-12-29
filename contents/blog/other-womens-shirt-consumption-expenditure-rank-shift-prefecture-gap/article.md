@@ -4,7 +4,7 @@ seoTitle: "他の婦人用シャツへの支出 都道府県ランキング|支�
 description: 高知市は支出が7位なのに購入数量は34位です。2025年の家計調査から、他の婦人用シャツの支出と購入数量の順位がずれる県庁所在市を探り、単価が高い可能性は仮説として検討します。
 slug: other-womens-shirt-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

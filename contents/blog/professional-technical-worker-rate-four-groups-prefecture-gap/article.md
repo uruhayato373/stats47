@@ -4,7 +4,7 @@ seoTitle: "専門的・技術的職業に就く人の割合 都道府県ラン�
 description: 専門的・技術的職業が多い県は事務の仕事も多いのか。2020年の国勢調査で、東京都の1位から徳島県・高知県の食い違いまで、47都道府県の関係を読み解きます。
 slug: professional-technical-worker-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

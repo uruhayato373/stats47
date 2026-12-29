@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1,000人当たり�
 description: 同じ県の中で、建設業の事業所の多さは最大でどこまで開くのでしょうか。市区町村を1つずつ比べ、差が大きい県と小さい県を2021年の値で読み解きます。
 slug: construction-private-establishments-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

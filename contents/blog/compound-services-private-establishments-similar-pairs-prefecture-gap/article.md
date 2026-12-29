@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・複合サービス事業）都道府県ラン
 description: 複合サービス事業の事業所数が5事業所しか違わない埼玉県と鹿児島県で、飲食・宿泊業は14,458事業所も開きます。2021年の47都道府県で、近い県どうしの差を読み解きます。
 slug: compound-services-private-establishments-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

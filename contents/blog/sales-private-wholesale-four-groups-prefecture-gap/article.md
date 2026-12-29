@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・卸売業）都道府県ランキング：鉱
 description: 卸売業で2位の大阪府が、鉱業では35位です。2020年の47都道府県で卸売業と鉱業の売上を比べ、両方大きい県、片方だけ大きい県、両方小さい県に分けて整理します。
 slug: sales-private-wholesale-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

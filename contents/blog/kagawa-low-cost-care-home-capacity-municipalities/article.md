@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数 香川県 市町村別の差と定員�
 description: 宇多津町は54.19人、三木町・綾川町・多度津町は0人。香川県の人口1万人以上の15市町村で、軽費老人ホームの定員がどこに厚く、どこにないかを2023年の値で読み解きます。
 slug: kagawa-low-cost-care-home-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "滋賀県と京都府の違い 住居の物価 (全国=100)・収入�
 description: 住居の物価は中央値をはさんで反対側に分かれ、農業産出額はほぼ並ぶ滋賀県と京都府。お金・住まい・気候・産業のどこが違い、どこが似ているかを実データで読み分けます。
 slug: shiga-vs-kyoto-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "テレビ・ラジオ・新聞・雑誌の平均時間（女性・非
 description: 非有業の女性のテレビ・新聞などの時間は、2021年は全47都道府県で男性より短い結果でした。女性1位の富山県から、男女の比が最も低い愛知県と最も高い熊本県まで、実数で比べます。
 slug: media-avg-time-unemployed-female-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

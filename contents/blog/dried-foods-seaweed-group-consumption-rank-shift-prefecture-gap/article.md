@@ -4,7 +4,7 @@ seoTitle: "乾物・海藻への支出の都道府県ランキング｜佐賀市
 description: 乾物・海藻への支出で1位の佐賀市は、野菜・海藻への支出では26位でした。2025年の県庁所在市の二人以上世帯で、2つの支出の順位がどこで食い違うのかを明らかにします。
 slug: dried-foods-seaweed-group-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

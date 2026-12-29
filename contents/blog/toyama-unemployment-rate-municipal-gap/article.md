@@ -4,7 +4,7 @@ seoTitle: "完全失業率 富山県 市町村別の違いを比較|富山県の
 description: 富山県内の完全失業率は、高い市町村と低い市町村でどこまで開いているのでしょうか。2020年の15市町村を全国の分布と並べ、仕事探しでの読み方を整理します。
 slug: toyama-unemployment-rate-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "刑法犯認知件数に占める風俗犯の割合 都道府県ラ�
 description: 風俗犯の割合の上位10地域は、窃盗犯の割合の上位10地域と1つも重なりません。2023年の47都道府県で、島根県の1位や茨城県・栃木県の食い違いを見ながら、2つの割合の関係を確かめます。
 slug: criminal-recognition-count-of-prostitution-crime-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

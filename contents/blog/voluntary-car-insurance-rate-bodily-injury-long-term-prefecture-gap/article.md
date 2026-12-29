@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険普及率 推移 都道府県別|1975年度か�
 description: 沖縄県は1975年度から2023年度まで最下位のままです。任意自動車保険普及率の県の差が48年でどれだけ縮んだかを、中央値と最大・最小の倍率、東京都・大阪府・愛知県の動きから読み解きます。
 slug: voluntary-car-insurance-rate-bodily-injury-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "売上金額の市区町村ランキング｜人口1人当たりの�
 description: 売上の総額で1位でも、人口当たりでは順位が大きく入れ替わる市区町村があります。2020年の民営の卸売業・小売業を、総数と人口1人当たりの二つの物差しで比べて顔ぶれの違いを読み解きます。
 slug: wholesale-retail-private-sales-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "事業所数 市区町村ランキング｜人口1,000人当たりの
 description: 総数1位の神奈川県横浜市は、人口1,000人当たりでは1025位です。建設業の事業所数を総数と人口当たりで比べ、上位の顔ぶれが入れ替わる読み方を、2021年の1218市区町村で確かめます。
 slug: construction-private-establishments-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

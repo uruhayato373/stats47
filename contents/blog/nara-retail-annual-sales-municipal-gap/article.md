@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額 奈良県 市町村別の小売業の差 (人�
 description: 奈良県内で小売の販売額が人口に対して最も大きいのは橿原市の124.9万円です。最も小さい三郷町の15.91万円との開きから、買い物の場の偏りを読み解きます。
 slug: nara-retail-annual-sales-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

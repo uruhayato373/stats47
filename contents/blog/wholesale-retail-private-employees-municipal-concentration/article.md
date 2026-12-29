@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・卸売業、小売業）の市区町村ラン
 description: 卸売業・小売業の働き手は、県内で最大の市区町村にどこまで偏るのでしょうか。1741市区町村の2021年のデータで、最大の市区町村が占める割合が11.1%から68.2%まで開くことを示し、集中の強い県と弱い県の違いを読み解きます。
 slug: wholesale-retail-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

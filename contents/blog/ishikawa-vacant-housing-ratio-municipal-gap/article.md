@@ -4,7 +4,7 @@ seoTitle: "空き家比率 石川県 市町村別 石川県の市町村の空き
 description: 同じ石川県でも、空き家比率は志賀町の32.96％から白山市の8.06％まで開きます。16市町の差の読み方を、移住・住まい探しの視点で整理します。
 slug: ishikawa-vacant-housing-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

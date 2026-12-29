@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・不動産業、物品賃貸業）の市区町
 description: 不動産業・物品賃貸業の事業所は、県内で最大の市区町村にどれだけ偏るのか。2021年の1741市区町村を比べ、集中が強い県と弱い県の違いと、自分の地域の調べ方を読み解きます。
 slug: real-estate-leasing-private-establishments-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

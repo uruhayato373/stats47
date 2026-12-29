@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 神奈川県 市町村別｜�
 description: 通勤者が集まる街は、昼間も人が多いのか。神奈川県の33市町村で他市区町村からの通勤者比率と昼夜間人口比率を並べ、そろって動く街と食い違う街を読み解きます。
 slug: kanagawa-commuter-ratio-from-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

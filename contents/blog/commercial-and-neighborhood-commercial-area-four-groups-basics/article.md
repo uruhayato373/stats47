@@ -4,7 +4,7 @@ seoTitle: "商業・近隣商業地域面積 都道府県ランキング｜工�
 description: 商業・近隣商業地域面積が最も広い東京都は、工業地域面積では13位です。2023年度の2つの用途地域面積を比べ、片方だけが中央値を超える8県と、順位差の大きい県を明らかにします。
 slug: commercial-and-neighborhood-commercial-area-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

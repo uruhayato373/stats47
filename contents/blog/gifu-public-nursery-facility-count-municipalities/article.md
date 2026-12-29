@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 岐阜県 市町村別の人口10万人当た�
 description: 岐阜県の33市町村のうち7市町は公営保育所等数が0所でした。揖斐川町の31.48所を最高に、市町村ごとの開きと自町の値の読み方を確かめます。
 slug: gifu-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

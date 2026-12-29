@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者数 青森県 市町村別 人口1,000人当た
 description: 同じ青森県でも、第1次産業に就く住民の厚みは市町村で大きく違います。人口1,000人当たりで見た2020年の値から、県内で最も高い板柳町の位置と、県内24市町村の開きを読み解きます。
 slug: aomori-primary-industry-workers-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

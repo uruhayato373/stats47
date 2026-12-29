@@ -4,7 +4,7 @@ seoTitle: "就業者数（宿泊業、飲食サービス業）都道府県ラン
 description: 宿泊・飲食業の就業者数は東京都が最多で、鳥取県の24.09倍です。複合サービス事業の就業者数と並べ、両方が多い県と食い違う県を2020年のデータで読み解きます。
 slug: employed-persons-accommodation-food-services-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

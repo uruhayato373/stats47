@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等（総額）岩手県の市町村別｜人口1�
 description: 岩手県の製造業の出荷は、ひとつの町に極端に偏っているのでしょうか。2023年の23市町村を人口1人当たりで比べ、金ケ崎町の位置と、働く場を探すときの値の読み方を整理します。
 slug: iwate-manufacturing-shipment-amount-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

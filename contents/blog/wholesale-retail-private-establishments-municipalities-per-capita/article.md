@@ -4,7 +4,7 @@ seoTitle: "事業所数 市区町村ランキング 人口1,000人当たりの�
 description: 総数で並べた上位の市は、人口当たりでは順位が大きく入れ替わります。人口1万人以上の1218市区町村で、卸売・小売業の事業所数が総数と人口当たりでどう食い違うかを読み解きます。
 slug: wholesale-retail-private-establishments-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

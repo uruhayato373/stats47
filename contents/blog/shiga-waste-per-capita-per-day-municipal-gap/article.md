@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 滋賀県 市町村別の差と�
 description: 滋賀県で1人が1日に出すごみは、市町によって877gから624gまで開きます。この差が全国や他県と比べて大きいのか小さいのかを、市町村別の値で確かめます。
 slug: shiga-waste-per-capita-per-day-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

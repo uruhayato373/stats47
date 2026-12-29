@@ -4,7 +4,7 @@ seoTitle: "労働者災害補償保険給付件数 都道府県ランキング�
 description: 労災の給付件数が近い県どうしでも、適用労働者数には最大447,014人の差があります。2023年度の47都道府県を比べ、件数と労働者数の関係、傾向から外れる県を読み解きます。
 slug: workers-compensation-insurance-benefit-case-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般病院数 香川県 市町村別の比較|香川県の市町村
 description: 香川県の小豆島には、一般病院の値が県内で最も高い町と0の町が並んでいます。人口1万人以上の15市町を人口10万人当たりの一般病院数で比べ、島しょ部の数字の読み方を整理します。
 slug: kagawa-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

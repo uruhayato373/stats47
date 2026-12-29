@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合 静岡県 市町村別｜静岡県の市町�
 description: 同じ静岡県で、子どもの割合は最大で約3.2倍も違います。長泉町を軸に、県内35市町村の15歳未満人口割合の差と読み方を整理します。
 slug: shizuoka-young-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小規模保育事業所在所児数 都道府県ランキング｜�
 description: 小規模保育の在所児が最も多い埼玉県は、認定こども園では下位です。2023年の47都道府県を中央値で四つに分け、二つの在所児数が同じ側に入る県と食い違う県を読み解きます。
 slug: small-scale-nursery-enrolled-children-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

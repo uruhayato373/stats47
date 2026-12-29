@@ -4,7 +4,7 @@ seoTitle: "被服及び履物の都道府県ランキング：食料との増減
 description: 被服及び履物の支出は減った地域が多いのに、食料は全県で増えていました。2019年から2024年の勤労者世帯の増減を47都道府県で比べ、向きが分かれた県を読み解きます。
 slug: clothing-footwear-worker-households-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

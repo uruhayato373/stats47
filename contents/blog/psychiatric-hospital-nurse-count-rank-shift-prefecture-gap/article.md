@@ -4,7 +4,7 @@ seoTitle: "精神科病院看護師数 都道府県ランキング｜退院患�
 description: 精神科病院の看護師数が最も多いのは大阪府ですが、看護師が多い県は退院患者も多いのでしょうか。2023年の47都道府県で、順位が大きくずれる宮崎県や高知県も含めて比べます。
 slug: psychiatric-hospital-nurse-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

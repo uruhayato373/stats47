@@ -4,7 +4,7 @@ seoTitle: "転入率 沖縄県 市町村別（外国人移動者を含む）と�
 description: 転入が多い町ほど空き家が少ない、という全国の並びが沖縄県では逆になります。市町村別の転入率と空き家比率を重ね、食い違う町の読み方と、住まい探しで確かめる値を示します。
 slug: okinawa-moving-in-rate-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

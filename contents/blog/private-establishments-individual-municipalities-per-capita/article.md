@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・個人事業所）の市区町村ランキン
 description: 個人事業所の総数1位と人口当たり1位は別の市区町村でした。人口1万人以上の1218市区町村で、総数と人口当たりの順位がどれほど食い違うかを明らかにします。
 slug: private-establishments-individual-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "就業者数（製造業）都道府県ランキング｜運輸業・
 description: 製造業の就業者が最も多いのは愛知県の898,273人です。運輸業・郵便業の就業者との関係を47都道府県で比べ、両方が多い県と、順位が食い違う沖縄県・青森県・山形県を読み解きます。
 slug: employed-persons-manufacturing-from2010-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

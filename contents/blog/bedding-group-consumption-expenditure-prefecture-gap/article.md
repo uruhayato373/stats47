@@ -5,7 +5,7 @@ description: "2025年の家計調査で、寝具への支出は滋賀県が15,89
 slug: bedding-group-consumption-expenditure-prefecture-gap
 publishedAt: 未定
 updatedAt: 2026-12-29
-published: false
+published: true
 tags: ["家計調査", "家計", "都道府県比較"]
 ---
 

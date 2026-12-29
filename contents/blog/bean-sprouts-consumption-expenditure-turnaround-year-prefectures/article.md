@@ -4,7 +4,7 @@ seoTitle: "もやしへの支出 推移 都道府県 ― 家計調査・もや�
 description: もやしへの支出は2000年から2025年でどう動いたのでしょうか。県庁所在市の中央値は2007年に底を打ち、回復の度合いは地域で大きく分かれます。底の年と増え方の違いを読み解きます。
 slug: bean-sprouts-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

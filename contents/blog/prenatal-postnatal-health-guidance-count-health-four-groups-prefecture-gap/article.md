@@ -4,7 +4,7 @@ seoTitle: "妊産婦保健指導数 都道府県ランキング 乳幼児との�
 description: 保健所の保健指導は東京都に集中し、0人の県も並びます。妊産婦保健指導数と乳幼児保健指導数を2019年度で比べ、両方が多い県と、中央値の境で分かれた県を明らかにします。
 slug: prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

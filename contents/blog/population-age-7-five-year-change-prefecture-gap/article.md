@@ -4,7 +4,7 @@ seoTitle: "7歳人口 都道府県ランキング｜2015年から2020年の増�
 description: 7歳人口が増えた都道府県は47のうち2つだけでした。2020年の1位東京都の増加と、減少率が中央値の約2倍に達した東北3県を、2015年からの変化で読み解きます。
 slug: population-age-7-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

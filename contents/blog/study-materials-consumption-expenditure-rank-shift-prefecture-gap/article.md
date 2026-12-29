@@ -4,7 +4,7 @@ seoTitle: "学習参考教材への支出 都道府県別ランキング 教科�
 description: 学習参考教材への支出が多い市は、教科書を含めても多いとは限りません。2025年の家計調査で2つの指標の順位が最大29動く県庁所在市を、松山市や高知市の実数で読み解きます。
 slug: study-materials-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

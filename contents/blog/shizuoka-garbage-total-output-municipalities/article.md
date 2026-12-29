@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 静岡県 市町村別の人口1,000人当たり�
 description: 静岡県で人口当たりのごみ総排出量が多いのは、伊豆半島の市町です。熱海市は全国1186市区町村の中で2番目に高く、県内30市町村の差と数字の読み方を整理します。
 slug: shizuoka-garbage-total-output-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

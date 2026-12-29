@@ -4,7 +4,7 @@ seoTitle: "地方交付税 長崎県 市町村別｜人口1人当たりの地方
 description: 同じ長崎県内でも、住民1人当たりの地方交付税は対馬市の50.21万円から時津町の6.3万円まで大きく開きます。市町村ごとの開きと全国での位置、数字を読み違えないための注意点を整理します。
 slug: nagasaki-local-allocation-tax-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保護施設従事者数 都道府県ランキング 在所者数と�
 description: 保護施設従事者数は東京都が568人で1位ですが、在所者に対する比が最も高いのは高知県です。従事者数と在所者数の比から、人手が厚い県を読み解きます。
 slug: protective-facility-staff-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

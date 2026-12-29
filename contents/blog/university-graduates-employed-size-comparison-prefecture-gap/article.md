@@ -4,7 +4,7 @@ seoTitle: "大学卒業者のうち就職者数 都道府県ランキング｜�
 description: 大学卒の就職者は全47地域で短大卒を上回ります。倍率は東京都の44.91倍から長野県の2.88倍まで開き、差と倍率で見え方が変わる県もあります。2023年度の値で県ごとの違いを読み解きます。
 slug: university-graduates-employed-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

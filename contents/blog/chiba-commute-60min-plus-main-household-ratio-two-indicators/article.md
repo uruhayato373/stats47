@@ -4,7 +4,7 @@ seoTitle: "通勤時間が1時間以上の世帯の割合 千葉県 市町村別
 description: 通勤に片道1時間以上かかる世帯が多い千葉県の市は、子どもの割合も高いのか。県内40市町村では右上がりに並ぶ一方、全国の市区町村では関係が弱くなります。子育て世帯と移住検討者に向けて読み解きます。
 slug: chiba-commute-60min-plus-main-household-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

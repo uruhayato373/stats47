@@ -4,7 +4,7 @@ seoTitle: "軽自動車等台数 千葉県 市町村別の人口1,000人当た�
 description: 千葉県内の軽自動車は、市町村によって人口当たりの台数が大きく開いています。多古町を起点に46市町村の差を読み、車が前提の地域を探す手がかりを整理します。
 slug: chiba-kei-car-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

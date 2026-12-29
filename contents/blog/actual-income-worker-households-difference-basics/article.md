@@ -4,7 +4,7 @@ seoTitle: "実収入 都道府県ランキング|勤め先収入との差が最�
 description: 実収入の1位は東京都でも、勤め先収入を引いた差が最大なのは富山県です。2024年の勤労者世帯で、勤め先以外の収入の分が県でどれだけ違うかを比べます。
 slug: actual-income-worker-households-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

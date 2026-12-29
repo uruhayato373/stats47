@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 群馬県 市町村別（可住地面積100km²当
 description: 診療所が多い市ほど高齢者は集まるのか。群馬県の35市町村で診療所の密度と65歳以上の転入超過の並びを比べ、全国の市区町村と違う傾向や、並びが食い違う町を読み解きます。
 slug: gunma-general-clinic-count-per-100km2-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

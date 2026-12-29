@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 神奈川県 市町村別�
 description: 人口が密集する市ほど、ごみは少ないのか。神奈川県の33市町村を並べると、順位では逆向きの関係がはっきり見える一方、値では弱く、箱根町が大きく外れます。全国の市区町村との並び方の違いも読み解きます。
 slug: kanagawa-population-density-per-km2-inhabitable-area-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "単独世帯数 滋賀県 市町村別の違い|人口1,000人当た�
 description: 草津市は人口1,000人当たり231世帯と県内で最も高く、米原市は96.81世帯です。滋賀県の16市町の差を読み、単独世帯の多い市町とその読み方を整理します。
 slug: shiga-single-person-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

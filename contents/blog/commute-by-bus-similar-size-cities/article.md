@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（乗合バス）の市区町村ラン
 description: 人口が同じくらいでも、バスで通勤・通学する人の多さは大きく開きます。人口10万人以上15万人未満の103市区を2020年の人口1,000人当たりで比べ、差の大きさと読み方を整理します。
 slug: commute-by-bus-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

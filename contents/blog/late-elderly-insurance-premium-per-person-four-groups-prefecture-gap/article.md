@@ -4,7 +4,7 @@ seoTitle: "後期高齢者医療の1人当たり保険料 都道府県ランキ�
 description: 後期高齢者医療の保険料は東京都が1位で、医療費の1位は高知県です。2020年度の47都道府県を比べ、保険料と医療費の関係が弱い正の関係にとどまることを示します。
 slug: late-elderly-insurance-premium-per-person-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

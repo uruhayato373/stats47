@@ -4,7 +4,7 @@ seoTitle: "三重県の転入・転出 2025年 都道府県別の差し引き(�
 description: 三重県は2025年、転入より転出が5,986人多い状態でした。どの都道府県との間で人が減り、どこから増えているのかを、転入・転出の人数から読み解きます。
 slug: mie-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

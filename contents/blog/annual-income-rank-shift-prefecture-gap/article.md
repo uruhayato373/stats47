@@ -4,7 +4,7 @@ seoTitle: "年間収入 都道府県ランキング2019年｜世帯主収入と�
 description: 世帯の年間収入が高い県と世帯主の収入が高い県は、上位では重なっても全部は一致しません。2019年の47都道府県で、富山県や山形県、京都府の順位のずれを確かめます。
 slug: annual-income-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "協会けんぽの1人当たり医療費 都道府県ランキング|
 description: 協会けんぽの1人当たり医療費は2023年度、佐賀県が全国より高い水準で1位です。5年間で全国との差が広がった県と縮んだ県を、年度ごとの推移とあわせて読み解きます。
 slug: health-insurance-association-medical-cost-gap-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

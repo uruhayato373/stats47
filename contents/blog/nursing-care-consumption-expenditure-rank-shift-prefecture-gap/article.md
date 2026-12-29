@@ -4,7 +4,7 @@ seoTitle: "介護サービスへの支出 都道府県ランキング｜家事�
 description: 介護サービスへの支出が多い都市は、家事サービスへの支出も多いとは限りません。2025年の県庁所在市の家計調査から、2つの順位が大きく食い違う水戸市・和歌山市・静岡市の例を読み解きます。
 slug: nursing-care-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

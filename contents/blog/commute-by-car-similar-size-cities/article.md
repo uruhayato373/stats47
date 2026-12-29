@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）の市区町村ラン
 description: 人口が同じ規模でも、自家用車で通勤・通学する人の多さは36.5倍も開きます。人口20万人以上30万人未満の48市区を比べ、市区町村の差の読み方を整理します。
 slug: commute-by-car-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

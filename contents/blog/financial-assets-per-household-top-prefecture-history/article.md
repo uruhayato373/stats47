@@ -4,7 +4,7 @@ seoTitle: "金融資産残高 推移 都道府県ランキング｜2004年から
 description: 福井県は2004年の1位から2024年に21位へ下がりました。金融資産残高の1位が2004年から2024年に4回交代した流れを、5回の調査から読みます。
 slug: financial-assets-per-household-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

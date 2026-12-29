@@ -4,7 +4,7 @@ seoTitle: "有価証券 都道府県ランキング 2019年｜住宅・土地の
 description: 有価証券が最も多いのは愛知県で233.2万円です。住宅・土地のための負債との間には正の関係がありますが、徳島県のように大きく食い違う県もあります。両方の分布から読み解きます。
 slug: securities-worker-households-national-household-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

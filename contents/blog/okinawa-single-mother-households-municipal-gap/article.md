@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 沖縄県 市町村別|沖縄県の市町村の人口
 description: 沖縄県の母子世帯は人口当たりで恩納村が最も多く、最も少ない読谷村でも全国の中央値を上回ります。23市町村の差の読み方と、自分の市町村の調べ方を整理します。
 slug: okinawa-single-mother-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

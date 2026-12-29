@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 石川県の市町村別 製造業の町
 description: 製造業の町ほど子どもは集まるのか。石川県の19市町村で、第2次産業就業者比率と0〜14歳の転入超過数を並べ、県内で見える並びと、食い違う市町を読み解きます。
 slug: ishikawa-employed-people-ratio-secondary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

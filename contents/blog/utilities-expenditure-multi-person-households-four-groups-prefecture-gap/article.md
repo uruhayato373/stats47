@@ -4,7 +4,7 @@ seoTitle: "光熱・水道費 都道府県ランキング｜食料費（二人�
 description: 光熱・水道費が最も高い青森県は、食料費では42位にとどまります。2025年の2つの家計費を47都道府県で比べ、上位が入れ替わる地域と散布図の傾向を読み解きます。
 slug: utilities-expenditure-multi-person-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

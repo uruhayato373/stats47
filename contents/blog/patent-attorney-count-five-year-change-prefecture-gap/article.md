@@ -4,7 +4,7 @@ seoTitle: "弁理士の人数 都道府県ランキング 2020年から2025年�
 description: 弁理士の人数は東京都に偏る一方、多くの県は20人前後以下と小さな規模です。2020年から2025年の増減を47都道府県で比べ、増える県と減る県の違いを読み解きます。
 slug: patent-attorney-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

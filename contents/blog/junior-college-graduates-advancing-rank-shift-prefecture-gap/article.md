@@ -4,7 +4,7 @@ seoTitle: "短期大学卒業者のうち進学者数｜都道府県ランキン
 description: 短大の進学者が多い県は、卒業者数が多い県と同じとは限りません。2023年度の47都道府県で、卒業者数との順位差が最大23の宮城県など、大きくずれる県を確かめます。
 slug: junior-college-graduates-advancing-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

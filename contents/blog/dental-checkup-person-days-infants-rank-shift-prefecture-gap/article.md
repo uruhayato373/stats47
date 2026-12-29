@@ -4,7 +4,7 @@ seoTitle: "歯科健診受診延人員 都道府県ランキング｜予防処�
 description: 乳幼児の歯科健診で4位の神奈川県は、予防処置では32位に下がります。2023年度の47都道府県で、健診と予防処置の順位がどこで食い違うかを明らかにします。
 slug: dental-checkup-person-days-infants-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

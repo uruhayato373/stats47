@@ -4,7 +4,7 @@ seoTitle: "65歳以上の世帯員のいる親族のみの世帯数 都道府県
 description: 親族のみ世帯の数が近い県を並べても、高齢夫婦のみの世帯数は広島県と新潟県で60,578世帯も開きます。2020年の47都道府県で、近い県どうしの差の大きさと小ささを読み解きます。
 slug: households-with-65plus-relatives-only-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

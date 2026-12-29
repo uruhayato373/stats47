@@ -4,7 +4,7 @@ seoTitle: "現住居敷地以外の宅地など所有件数 都道府県ラン�
 description: 宅地の所有件数がほぼ同じなのに、貸家用住宅の戸数が73,000戸も開く県の組があります。2023年の宅地など所有件数と貸家用住宅数を47都道府県で比べ、近い組の差と傾向から外れる地域を読み解きます。
 slug: other-residential-land-holdings-main-households-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

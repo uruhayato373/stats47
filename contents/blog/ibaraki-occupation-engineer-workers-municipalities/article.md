@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数 茨城県 市町村別｜人口1,000人当た�
 description: 茨城県の市町村ごとに、住民1,000人当たりの技術者の数を比べます。東海村が県内で最も高い一方、県の中央値は全国より低く、市町村の間の開きは大きいことを2020年の値で読みます。
 slug: ibaraki-occupation-engineer-workers-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "医師数 栃木県 市町村別 人口1,000人当たりの医師数�
 description: 栃木県の市町村では、人口1,000人当たりの医師数が壬生町で17.44人、茂木町で0.501人と開きます。2022年の市町ごとの値から、数字の読み方を整理します。
 slug: tochigi-physicians-in-medical-facilities-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

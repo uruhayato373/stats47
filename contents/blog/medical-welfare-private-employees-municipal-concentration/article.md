@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・医療、福祉）の市区町村ランキン
 description: 県内の医療・福祉の働き手は、1つの市区町村にどこまで偏るのでしょうか。京都府京都市の62.7%と東京都板橋区の5.5%を軸に、2021年の市区町村別データで県内の集中度を比べます。
 slug: medical-welfare-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

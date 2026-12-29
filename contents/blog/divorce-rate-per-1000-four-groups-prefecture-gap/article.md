@@ -4,7 +4,7 @@ seoTitle: "離婚率 都道府県ランキング 2022年｜婚姻率との関係
 description: 離婚率が最も高いのは沖縄県の2.13‰です。婚姻率が高い県で離婚率も高いのか、片方だけ高い県はどこかを、2022年の47都道府県で比べます。
 slug: divorce-rate-per-1000-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

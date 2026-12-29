@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・運輸業、郵便業）の市区町村ラン
 description: 運輸業・郵便業の従業者は県内の1市区町村にどれほど偏るのでしょうか。宮城県仙台市が55.1%を占める一方、茨城県水戸市は9.9%にとどまる差を、2021年の市区町村別データから読み解きます。
 slug: transport-postal-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

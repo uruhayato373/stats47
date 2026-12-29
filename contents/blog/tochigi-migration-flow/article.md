@@ -4,7 +4,7 @@ seoTitle: "栃木県の転入・転出｜住民基本台帳人口移動報告で
 description: 栃木県は2025年に転出が転入を2,011人上回りました。福島県との間では増え、東京都や埼玉県との間では減っています。都道府県別の転入・転出から、増える相手と減る相手を読み解きます。
 slug: tochigi-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

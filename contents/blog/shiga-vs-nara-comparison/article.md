@@ -4,7 +4,7 @@ seoTitle: "滋賀県 奈良県 比較｜森林の割合・製造品出荷額等�
 description: 滋賀県と奈良県は同じ近畿でも、森林・工業・高齢化で大きく分かれます。一方で求人倍率や外国人宿泊者数は近い値です。収入や住まいの違いも読み解きます。
 slug: shiga-vs-nara-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

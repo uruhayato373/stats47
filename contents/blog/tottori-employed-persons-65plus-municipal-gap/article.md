@@ -4,7 +4,7 @@ seoTitle: "就業者数 鳥取県 市町村別 人口1,000人当たりの就業�
 description: 鳥取県の65歳以上の就業者の多さは、市町村で大きく開いています。大山町が県内で最も高く、市は下位に集まります。12市町村の差と全国での位置を、人口1,000人当たりの値で読み解きます。
 slug: tottori-employed-persons-65plus-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

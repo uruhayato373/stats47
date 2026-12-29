@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の延べ面積 大分県 市町村別の違い (1住�
 description: 大分県で持ち家が最も広い日田市と最も狭い別府市には開きがあります。それでも県内の中央の市町村はそろっています。全国や兵庫県・沖縄県と比べ、住まい選びでの読み方を整理します。
 slug: oita-floor-area-per-dwelling-owner-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

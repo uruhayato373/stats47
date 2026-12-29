@@ -4,7 +4,7 @@ seoTitle: "軽自動車台数 都道府県ランキング 2024年度|近い県�
 description: 軽自動車台数がほぼ並ぶ県どうしでも、90cc超の原付は最大40,761台開きます。2024年度の47都道府県を比べ、二輪の台数の近さと違いを読み解きます。
 slug: two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

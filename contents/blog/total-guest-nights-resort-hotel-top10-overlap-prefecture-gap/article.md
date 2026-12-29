@@ -4,7 +4,7 @@ seoTitle: "延べ宿泊者数 都道府県ランキング:リゾートホテル�
 description: 延べ宿泊者数1位の千葉県と、台湾客の外国人延べ宿泊者数1位の東京都は一致しません。2024年の47都道府県で、上位10位の重なりが5地域にとどまる姿を読み解きます。
 slug: total-guest-nights-resort-hotel-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

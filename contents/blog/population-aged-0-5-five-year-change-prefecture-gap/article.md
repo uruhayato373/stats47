@@ -4,7 +4,7 @@ seoTitle: "0～5歳人口 都道府県ランキング 2020年→2025年の減少
 description: 0～5歳人口は2020年から2025年にかけて47都道府県すべてで減りました。人数で最も減った県と、増減率で最も減った県は別です。2025年の1位と減り方の地域差を整理します。
 slug: population-aged-0-5-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

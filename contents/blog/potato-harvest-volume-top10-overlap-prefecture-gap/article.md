@@ -4,7 +4,7 @@ seoTitle: "じゃがいもの収穫量 都道府県ランキング: なす上位
 description: じゃがいもの収穫量1位の北海道は、なすでは47位でした。2022年の上位10県を比べ、重なる3県と、順位が大きく食い違う県を読み解きます。
 slug: potato-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

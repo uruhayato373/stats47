@@ -4,7 +4,7 @@ seoTitle: "財政力指数 島根県 市町村別 転入率との関係"
 description: 島根県で財政力指数が高い市町村ほど転入率も高いとは言えませんでした。19市町村の財政力指数と転入率の並びを読み、知夫村など離島の町村の動きを確かめます。
 slug: shimane-fiscal-strength-index-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

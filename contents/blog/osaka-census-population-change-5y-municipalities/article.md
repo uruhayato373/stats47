@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 大阪府 市町村別の分布と大阪市
 description: 大阪府で5年間に人口が増えた市町村は7つだけです。増加は大阪市に大きく偏り、堺市などで大きく減った様子を、国勢調査の市町村別の値から読み解きます。
 slug: osaka-census-population-change-5y-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

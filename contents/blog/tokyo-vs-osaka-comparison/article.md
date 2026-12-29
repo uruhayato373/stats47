@@ -4,7 +4,7 @@ seoTitle: "東京都と大阪府の違い 世帯の年間収入・食料の物�
 description: 同じ大都市でも、東京都と大阪府では世帯の年間収入と食料の物価の全国での順番が大きく離れます。暮らしのお金、住まい、気候、産業を比べ、違いが出る点と似ている点を整理します。
 slug: tokyo-vs-osaka-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

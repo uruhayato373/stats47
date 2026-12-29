@@ -4,7 +4,7 @@ seoTitle: "富山県の転入・転出 都道府県間人口移動 住民基本�
 description: 富山県は2025年に差し引き2,324人の転出超過でした。東京都へ流れ出る一方、岐阜県や三重県からは入ってくる。相手別の転入と転出から、行き来の多い県と差し引きの向きを読み解きます。
 slug: toyama-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

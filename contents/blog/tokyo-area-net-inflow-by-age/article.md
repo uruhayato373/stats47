@@ -4,7 +4,7 @@ seoTitle: "東京一極集中は何歳が中心？転入超過を年齢別に分
 description: "2025年の東京圏の日本人の転入超過を年齢で分けると、差し引きで増える人の大半は20代です。2019年から超過は約3.3万人減りましたが、減った分の8割近くは20代ではなく、30代以上と子どもの年代でした。"
 slug: tokyo-area-net-inflow-by-age
 publishedAt: 未定
-published: false
+published: true
 tags: ["東京一極集中", "人口移動", "転入超過", "若者流出", "地方創生"]
 ---
 

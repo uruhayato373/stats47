@@ -4,7 +4,7 @@ seoTitle: "ビスケットへの支出 推移 都道府県ランキング|2000�
 description: 首位が安定しないビスケットへの支出。2000年から2025年の26回分で1位は19回入れ替わりました。奈良市が2025年に8,343円で1位となるまでの変化と、地域差を読み解きます。
 slug: biscuit-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

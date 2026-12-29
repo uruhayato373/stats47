@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 青森県 市町村別と課税�
 description: 他の市町村へ通勤する人が多い青森県の町村ほど、納税義務者1人当たりの所得は低いのでしょうか。全国の市区町村とは順位の関係が逆向きになる点を、田舎館村と六ヶ所村を軸に読み解きます。
 slug: aomori-commuter-ratio-to-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

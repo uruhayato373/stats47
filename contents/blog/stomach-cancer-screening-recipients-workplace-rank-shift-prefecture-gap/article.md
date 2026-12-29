@@ -4,7 +4,7 @@ seoTitle: "胃がん検診受診者数 都道府県ランキング｜健康診�
 description: 胃がん検診の受診者数で41位の山梨県が、市町村実施の健康診断では6位に入ります。2021年度の2指標を47都道府県で比べ、順位が食い違う県と相関の読み方を示します。
 slug: stomach-cancer-screening-recipients-workplace-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

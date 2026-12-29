@@ -4,7 +4,7 @@ seoTitle: "事業所数 茨城県 市町村別の差（民営・運輸業、郵�
 description: 茨城県内で運輸業・郵便業の事業所が人口に対して最も多いのは神栖市で、最も少ない牛久市との差は大きく開いています。市町村別の分布と読み方を整理します。
 slug: ibaraki-transport-postal-private-establishments-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

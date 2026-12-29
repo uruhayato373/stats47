@@ -4,7 +4,7 @@ seoTitle: "民生費はどの分野で増えた？老人福祉・児童福祉な
 description: "2012年度から2022年度の都道府県の民生費の増加を分野に分けました。老人福祉費・児童福祉費・社会福祉費が中心で、2019年度までで区切ると分野の順番が入れ替わります。"
 slug: prefecture-welfare-expense-growth-by-field
 publishedAt: 未定
-published: false
+published: true
 tags: ["地方財政", "歳出", "福祉", "社会保障", "高齢化"]
 ---
 

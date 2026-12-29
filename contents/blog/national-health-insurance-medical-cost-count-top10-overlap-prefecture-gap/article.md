@@ -4,7 +4,7 @@ seoTitle: "国民健康保険医療費件数 都道府県ランキング｜受�
 description: 国保の医療費件数で全国1位でも、受診率では下位に沈む県があります。2023年度の件数と受診率を47都道府県で比べ、上位10位が1県も重ならない実態と、東京都・島根県・千葉県の食い違いを読み解きます。
 slug: national-health-insurance-medical-cost-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

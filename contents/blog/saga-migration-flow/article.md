@@ -4,7 +4,7 @@ seoTitle: "佐賀県の転入・転出を都道府県別に比較|住民基本�
 description: 佐賀県は2025年に差し引き1,151人の転出超過でした。福岡県との差し引きは-840人です。転出先と転入元の上位、人が増える相手と減る相手を都道府県別に読み解きます。
 slug: saga-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

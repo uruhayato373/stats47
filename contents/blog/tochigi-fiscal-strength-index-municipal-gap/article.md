@@ -4,7 +4,7 @@ seoTitle: "財政力指数 栃木県 市町村別 栃木県の市町村の財政
 description: 同じ県内でも、自前の税収で行政をまかなう力は市町村でここまで違うのでしょうか。2024年度の栃木県の25市町村を全国の市区町村と並べ、差の大きさと読み方を整理します。
 slug: tochigi-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "クリーニング業数 都道府県ランキング 2018年度→202
 description: 5年間で増えた県は1つもありませんでした。クリーニング業数の1位は東京都ですが、減り方は県ごとに大きく違います。2018年度から2023年度の変化を、実数と増減率の両面から読み解きます。
 slug: laundry-business-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

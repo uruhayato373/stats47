@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数（婦人科）都道府県ランキ
 description: 婦人科の診療所数がほぼ同じでも、産婦人科は最大41施設も開く組があります。2023年の47都道府県で、婦人科の1位と、産婦人科との食い違いを確かめます。
 slug: general-clinic-count-gynecology-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

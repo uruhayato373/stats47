@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 山口県 市町村別の転入率との
 description: 山口県では第2次産業の比率が高い市町ほど転入率も高い傾向が見えます。全国の市区町村とは逆の並びになる19市町の関係を、防府市や山口市などの例から読み解きます。
 slug: yamaguchi-employed-people-ratio-secondary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

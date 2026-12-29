@@ -4,7 +4,7 @@ seoTitle: "たまねぎへの支出 推移 都道府県|2002年の底から2025�
 description: 2025年のたまねぎへの支出は、47都道府県庁所在市すべてで2000年を上回りました。中央値は2002年の底から2,137円増え、市ごとの伸び方には大きな差があります。
 slug: onion-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

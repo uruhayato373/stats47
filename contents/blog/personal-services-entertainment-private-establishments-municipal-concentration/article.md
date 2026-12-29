@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・生活関連サービス業、娯楽業）の
 description: 理美容や娯楽業の事業所は、県内の最大都市にどれほど偏っているのでしょうか。2021年の市区町村別の事業所数から、京都府京都市の58.2%から東京都渋谷区の6.8%までの集中度の差を読み解きます。
 slug: personal-services-entertainment-private-establishments-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

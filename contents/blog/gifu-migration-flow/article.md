@@ -4,7 +4,7 @@ seoTitle: "岐阜県の転入・転出 2025年 住民基本台帳人口移動報
 description: 岐阜県は2025年に転入より転出が4,528人多い状態でした。愛知県や東京都との差し引き、増えた相手の長野県や滋賀県まで、住民票の移動から相手先別に読み解きます。
 slug: gifu-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

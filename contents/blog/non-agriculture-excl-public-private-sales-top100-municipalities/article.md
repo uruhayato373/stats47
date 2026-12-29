@@ -4,7 +4,7 @@ seoTitle: "売上金額の市区町村ランキング｜人口1人当たりの�
 description: 人口1人当たりの売上金額が高い100市区町村は、一部の県に偏っていました。東京都15、愛知県13という県別の数と、住民1人当たりの値を読むときの注意点を、2020年のデータで整理します。
 slug: non-agriculture-excl-public-private-sales-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

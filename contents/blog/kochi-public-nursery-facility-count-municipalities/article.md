@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 高知県 市町村別: 高知県の市町村�
 description: 公営保育所が1所もない市が、高知県にあります。人口10万人当たりの公営保育所等数を15市町村で比べ、土佐市の0所と安芸市の44.03所の開きから、子育て世帯が保育の受け皿をどう見ればよいかを解説します。
 slug: kochi-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

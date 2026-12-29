@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 奈良県 市町村別の差(社会・人口統
 description: 同じ奈良県でも、昼間に人が増える村と減る町が混在します。市町村別の昼夜間人口比率から、川上村と平群町の差と、大阪方面へ出る暮らしの読み方を整理します。
 slug: nara-day-time-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "かつお節・削り節への支出 推移 都道府県ランキン�
 description: 2000年に10.26倍あった県庁所在市どうしの差は、2025年に3.27倍まで縮みました。かつお節・削り節への支出の25年間の推移を、那覇市・高知市・青森市・金沢市の動きから読み解きます。
 slug: katsuobushi-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

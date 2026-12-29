@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額（民営・情報通信業）都道府
 description: 情報通信業の付加価値は東京都に極端に集まる一方、複合サービス事業は別の顔ぶれになります。2020年の47都道府県を比べ、香川県・富山県・山形県など順位が食い違う県を読み解きます。
 slug: information-communication-private-net-value-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

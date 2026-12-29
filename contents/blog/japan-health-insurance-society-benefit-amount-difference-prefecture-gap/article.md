@@ -4,7 +4,7 @@ seoTitle: "全国健康保険協会管掌健康保険給付金額の都道府県
 description: 全国健康保険協会管掌健康保険給付金額は47都道府県のすべてで国民健康保険給付金額を下回りました。2023年度の1位東京都と、差が大きい神奈川県などの傾向を読み解きます。
 slug: japan-health-insurance-society-benefit-amount-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

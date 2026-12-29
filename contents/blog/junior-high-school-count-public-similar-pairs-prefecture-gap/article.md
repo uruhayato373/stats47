@@ -4,7 +4,7 @@ seoTitle: "中学校数 都道府県ランキング|校数が近い県の学級�
 description: 中学校数が近い県でも、学級数には最大1,042学級もの開きが出ます。2024年度の公立中学を使い、校数が近い47組の学級数の差と、埼玉県と愛知県の食い違いを確かめます。
 slug: junior-high-school-count-public-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

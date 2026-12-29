@@ -4,7 +4,7 @@ seoTitle: "粉ミルクへの支出 都道府県ランキング｜出生数と�
 description: 粉ミルクへの支出が2位の高知市がある高知県は、出生数では46位です。2023年の47都道府県で、支出と出生数の順位がどれだけずれるかを読み解きます。
 slug: powdered-milk-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数 富山県 市町村別の差と読み�
 description: 同じ富山県内でも、人口1万人当たりの軽費老人ホーム定員は朝日町の55.99人から0人まで開きます。2023年の14市町村を比べ、親の住まい探しでの読み方を整理します。
 slug: toyama-low-cost-care-home-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

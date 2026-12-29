@@ -4,7 +4,7 @@ seoTitle: "国民健康保険医療費金額 都道府県ランキング 総額�
 description: 医療費総額が最も大きい東京都は、受診率では43位です。国民健康保険の医療費総額と受診率を47都道府県で比べ、総額上位に受診率の高い県が1つもないことを確認します。
 slug: national-health-insurance-medical-cost-treatment-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

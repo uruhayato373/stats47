@@ -4,7 +4,7 @@ seoTitle: "悩みやストレスを家族に相談している人の割合 都�
 description: 悩みを抱える人が多い県ほど家族に相談するとは限りません。2022年の国民生活基礎調査で、家族に相談する割合の1位は鹿児島県の58.5％、ストレスがある人の割合は47位でした。47都道府県の関係を読み解きます。
 slug: worry-consult-family-rate-12plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

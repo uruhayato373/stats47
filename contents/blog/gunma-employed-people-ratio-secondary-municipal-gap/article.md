@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 群馬県 市町村別の差(社会・�
 description: 群馬県内で第2次産業の就業者比率が最も高い大泉町は50.89％、最も低い草津町は7.37％でした。同じ県の中で町ごとに大きく開く産業構成を、住んでいる人ベースで読み解きます。
 slug: gunma-employed-people-ratio-secondary-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

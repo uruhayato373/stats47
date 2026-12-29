@@ -4,7 +4,7 @@ seoTitle: "舗装道路実延長（一般都道府県道）の都道府県ラン
 description: 舗装道路実延長（一般都道府県道）は北海道が1位ですが、主要地方道のほうが長い県も9県あります。2023年度の両区分を比べ、差が大きい県と逆転する県を読み解きます。
 slug: paved-road-length-general-prefectural-road-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 東京都 市区町村別�
 description: 東京都の中には、住める土地1km²に2万人超が暮らす区と、50人ほどの村が並びます。62市区町村の可住地面積当たり人口密度の幅と、移住先を探すときの読み方をまとめました。
 slug: tokyo-population-density-per-km2-inhabitable-area-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

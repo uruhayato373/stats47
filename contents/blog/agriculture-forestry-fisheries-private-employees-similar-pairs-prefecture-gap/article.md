@@ -4,7 +4,7 @@ seoTitle: "従業者数 都道府県ランキング 2021年｜近い県どうし
 description: 従業者数がほぼ同じでも、事業所数は大きく食い違います。農林漁業(民営)の2021年データで、従業者数が近い県の事業所数の差と、鹿児島県と長野県の開きを読み解きます。
 slug: agriculture-forestry-fisheries-private-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

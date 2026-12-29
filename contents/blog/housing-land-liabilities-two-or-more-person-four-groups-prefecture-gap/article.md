@@ -4,7 +4,7 @@ seoTitle: "住宅・土地のための負債 都道府県ランキング｜生�
 description: 住宅・土地のための負債が多い県は、生命保険などの保有も多いのか。2019年の二人以上世帯の値で、神奈川県の1位から大阪府の食い違いまで47都道府県を確かめます。
 slug: housing-land-liabilities-two-or-more-person-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

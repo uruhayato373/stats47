@@ -4,7 +4,7 @@ seoTitle: "預貯金 都道府県ランキング｜有価証券との比較で�
 description: 預貯金が上位でも有価証券は下位という県があります。2019年の二人以上世帯の1世帯当たり金額で、両方が多い県と片方だけ多い県を比べ、傾向から外れる県を探しました。
 slug: deposits-multi-person-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

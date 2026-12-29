@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（個人サービス人）の市区町村別ラ
 description: 個人サービス職の就業者は県内の最大の市区町村にどこまで集まるのでしょうか。2020年の市区町村別データから、京都府京都市に集まる割合の高さと、割合が低い県の特徴を読み解きます。
 slug: occupation-personal-service-workers-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

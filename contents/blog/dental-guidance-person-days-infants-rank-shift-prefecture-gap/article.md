@@ -4,7 +4,7 @@ seoTitle: "歯科保健指導延人員 都道府県ランキング|乳幼児保�
 description: 乳幼児の歯科保健指導が多い県は、保健指導全体も多いのでしょうか。2023年度の歯科保健指導延人員と乳幼児保健指導数を47都道府県で比べ、順位が20ずれる沖縄県・富山県・和歌山県を示します。
 slug: dental-guidance-person-days-infants-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

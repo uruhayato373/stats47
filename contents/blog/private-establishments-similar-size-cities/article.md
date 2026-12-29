@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング：人口20万〜30万人�
 description: 人口がほぼ同じでも、住民1人当たりの事業所数には大きな開きがあります。人口20万人以上30万人未満の47市区で、民営事業所数の差と読み方を明らかにします。
 slug: private-establishments-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自転車）の市区町村ランキ
 description: 同じ県の中でも、自転車で通勤・通学する人の多さは市区町村で大きく違います。2020年の市区町村別データから、県内の差が大きい県と小さい県を比べます。
 slug: commute-by-bicycle-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "柔道整復師数 都道府県ランキング｜実数と人口10万
 description: 柔道整復師数の1位は東京都でも、人口当たりでは大阪府が1位です。実数と人口10万対で順位が大きく食い違う徳島県や愛知県を、2020年の数値で読み解きます。
 slug: judo-therapist-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

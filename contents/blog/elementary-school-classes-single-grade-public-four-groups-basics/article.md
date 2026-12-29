@@ -4,7 +4,7 @@ seoTitle: "小学校学級数（単式学級）の都道府県ランキング｜
 description: 東京都の単式学級は19,894学級、複式学級は5学級にとどまります。2024年度の公立小学校の学級数を県別に比べ、少子化や過疎の影響が出やすい地域を読み解きます。
 slug: elementary-school-classes-single-grade-public-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

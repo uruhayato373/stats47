@@ -4,7 +4,7 @@ seoTitle: "窃盗犯検挙人員 都道府県ランキング｜人員が近い�
 description: 検挙人員がほぼ同じでも、検挙件数が2,234件開く県の組があります。窃盗犯検挙人員1位は東京都の8,661人です。2023年の47都道府県で、人員が近い県どうしの件数差を読み解きます。
 slug: theft-arrestees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

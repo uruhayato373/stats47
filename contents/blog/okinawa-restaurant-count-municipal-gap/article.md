@@ -4,7 +4,7 @@ seoTitle: "飲食店数 沖縄県 市町村別|人口1,000人当たりの飲食�
 description: 沖縄県内で人口当たりの飲食店数に大きな開きがあります。最も多い本部町と最も少ない中城村、観光との関係をどこまで言えるかを、2021年の市町村別データで読み解きます。
 slug: okinawa-restaurant-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

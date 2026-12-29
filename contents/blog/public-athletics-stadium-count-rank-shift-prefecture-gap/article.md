@@ -4,7 +4,7 @@ seoTitle: "陸上競技場数 都道府県ランキング｜野球場・ソフ�
 description: 陸上競技場数で4位の沖縄県は、野球場・ソフトボール場数では40位です。2021年の47都道府県を比べ、順位が大きくずれる県と重なる県を明らかにします。
 slug: public-athletics-stadium-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

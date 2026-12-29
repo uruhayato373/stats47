@@ -4,7 +4,7 @@ seoTitle: "精神保健福祉相談、デイ・ケア、訪問指導実人員 �
 description: 東京都は精神保健の相談・訪問も妊産婦訪問も1位ですが、岡山県は精神保健が5位でも妊産婦訪問は34位です。2023年度の2つの人数を47都道府県で比べ、重なる県と食い違う県を読み解きます。
 slug: mental-health-consultation-persons-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

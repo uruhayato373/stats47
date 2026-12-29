@@ -4,7 +4,7 @@ seoTitle: "財産収入 沖縄県 市町村別の人口1人当たり比較 (市�
 description: 沖縄県の市町村で、住民1人当たりの財産収入は最大18.83万円から最小0.022万円まで開いています。金武町と恩納村の高さ、県内の差の大きさを2022年度の値で読み解きます。
 slug: okinawa-property-income-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

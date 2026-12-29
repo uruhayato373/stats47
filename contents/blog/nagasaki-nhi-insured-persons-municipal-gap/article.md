@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者数 長崎県 市町村別の人口当�
 description: 長崎県内で人口1,000人当たりの国保加入者が最も多い南島原市と最も少ない大村市には1.9倍の開きがあります。県内19市町村の分布を全国と比べ、数字の読み方を整理します。
 slug: nagasaki-nhi-insured-persons-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

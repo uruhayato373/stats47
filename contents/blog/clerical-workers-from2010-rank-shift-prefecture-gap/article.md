@@ -4,7 +4,7 @@ seoTitle: "事務従事者数 都道府県ランキング|農林漁業従事者�
 description: 事務従事者数が多い県は農林漁業でも多いとは限りません。2020年の47都道府県で順位差は最大39、大阪府と青森県の食い違いを読み解きます。
 slug: clerical-workers-from2010-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

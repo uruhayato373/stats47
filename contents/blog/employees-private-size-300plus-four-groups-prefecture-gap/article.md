@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・従業者300人以上）都道府県ランキ
 description: 300人以上の事業所で働く人が最も多いのは東京都です。漁業の従業者が多い県と重なるのかを、2021年の47都道府県で比べ、食い違う県を具体的に示します。
 slug: employees-private-size-300plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

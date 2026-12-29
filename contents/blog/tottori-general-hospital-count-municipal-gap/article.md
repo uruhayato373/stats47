@@ -4,7 +4,7 @@ seoTitle: "一般病院数 鳥取県 市町村別の差と通院事情 人口10�
 description: 鳥取県内の一般病院数は、人口当たりで町ごとに大きく割れています。伯耆町の19.42施設から5町の0施設まで、2023年の市町村別の値から読み方を整理します。
 slug: tottori-general-hospital-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

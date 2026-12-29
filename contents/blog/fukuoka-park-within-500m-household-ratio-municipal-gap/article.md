@@ -4,7 +4,7 @@ seoTitle: "公園まで500m未満の世帯の割合 福岡県の市町村別の�
 description: 公園が500m未満の世帯がほぼ全世帯の市もあれば、ごく一部の町もあります。福岡県の46市町村を比べ、県内の差の大きさと、子育て世帯が数字を読むときの注意点を整理します。
 slug: fukuoka-park-within-500m-household-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

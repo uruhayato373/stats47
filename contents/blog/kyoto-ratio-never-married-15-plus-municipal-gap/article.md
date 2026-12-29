@@ -4,7 +4,7 @@ seoTitle: "未婚者割合 京都府 市町村別の差 (京都府の市町村�
 description: 京都市の34.4％から南山城村の17％まで、京都府内の未婚者割合は大きく開きます。中央値は全国並みでも中央50％の幅が広い府内の差を、26市町村の分布から読み解きます。
 slug: kyoto-ratio-never-married-15-plus-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

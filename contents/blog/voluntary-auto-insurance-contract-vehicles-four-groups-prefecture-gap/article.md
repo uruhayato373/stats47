@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険契約台数 都道府県ランキング｜台�
 description: 契約台数が多い県でも対物の普及率が低いことがあります。2023年度の任意自動車保険契約台数と対物の普及率を47都道府県で比べ、北海道や奈良県など傾向から外れる県を確認します。
 slug: voluntary-auto-insurance-contract-vehicles-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

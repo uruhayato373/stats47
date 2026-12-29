@@ -4,7 +4,7 @@ seoTitle: "クリーニング業数 推移 都道府県ランキング 1975年�
 description: クリーニング業数の中央値は1998年度の2,450施設から2023年度の953施設へ下がりました。1975年度からの推移と、県ごとにピークの年も減り方も違う様子を読みます。
 slug: laundry-business-count-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

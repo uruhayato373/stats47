@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設従事者数 都道府県ランキング｜�
 description: 施設で働く人と通いで働く人は同じ県に集まるのでしょうか。2023年の介護老人福祉施設従事者数と通所介護従事者数を比べ、上位10地域の重なりと、沖縄県など順位が食い違う県を確かめます。
 slug: special-nursing-home-staff-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

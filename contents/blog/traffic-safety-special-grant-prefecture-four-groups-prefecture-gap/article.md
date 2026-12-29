@@ -4,7 +4,7 @@ seoTitle: "交通安全対策特別交付金 都道府県ランキング｜災�
 description: 交通安全対策特別交付金の1位は東京都ですが、災害救助費の1位は福島県です。2022年度の47都道府県を中央値で4つに分け、両方が多い県と食い違う県を整理します。
 slug: traffic-safety-special-grant-prefecture-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

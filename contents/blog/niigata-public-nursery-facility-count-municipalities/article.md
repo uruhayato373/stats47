@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 新潟県 市町村別で見る阿賀野市の0
 description: 新潟県内で公営保育所等が人口当たり0所の市町は3つあります。県内22市町村の差と、0所が示す範囲を整理します。
 slug: niigata-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

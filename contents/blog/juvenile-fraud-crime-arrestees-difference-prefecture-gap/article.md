@@ -4,7 +4,7 @@ seoTitle: "少年知能犯検挙人員の都道府県ランキング｜福島県
 description: 少年の知能犯検挙は、47都道府県すべてで知能犯全体を下回ります。2023年の福島県は全体で18位なのに少年は37位でした。県ごとの食い違いを実数で読み解きます。
 slug: juvenile-fraud-crime-arrestees-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

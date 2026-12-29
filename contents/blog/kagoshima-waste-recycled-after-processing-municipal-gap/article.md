@@ -4,7 +4,7 @@ seoTitle: "中間処理後再生利用量 鹿児島県 市町村別の人口1,00
 description: 同じ鹿児島県内でも、ごみの再生利用量は市町村で大きく開いています。大崎町を軸に、人口1,000人当たりの中間処理後再生利用量の高低と、県内の差の大きさを読み解きます。
 slug: kagoshima-waste-recycled-after-processing-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

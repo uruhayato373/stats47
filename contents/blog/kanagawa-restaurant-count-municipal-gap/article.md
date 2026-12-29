@@ -4,7 +4,7 @@ seoTitle: "飲食店数 神奈川県 市町村別 神奈川県の市町村の人
 description: 人口当たりで見ると、箱根町は神奈川県の中で別の水準にあります。県内29市町村の差と、観光地の値の読み方を2021年の数字で整理します。
 slug: kanagawa-restaurant-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

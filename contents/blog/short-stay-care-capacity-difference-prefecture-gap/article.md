@@ -4,7 +4,7 @@ seoTitle: "短期入所生活介護定員数 都道府県ランキング 定員�
 description: 定員が最も多い秋田県と、従事者が最も多い東京都は別の県です。2021年の短期入所生活介護について、定員数と従事者数の差を47都道府県で比べ、順位が食い違う県を読み解きます。
 slug: short-stay-care-capacity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "秋田県の転入・転出 2025年 都道府県間の人口移動 (�
 description: 秋田県は2025年、住民票の移動で3,836人の転出超過でした。46都道府県のうち40で減り、増えたのは6にとどまります。行き来の多い相手と差し引きの内訳を読み解きます。
 slug: akita-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

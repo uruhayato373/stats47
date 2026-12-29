@@ -4,7 +4,7 @@ seoTitle: "食料費（二人以上の世帯）の都道府県ランキング｜
 description: 食料費が多い県は教育費も多い傾向がありますが、群馬県のように食い違う県もあります。2025年の食料費と教育費を並べ、両方多い県と片方だけ高い県を探します。
 slug: food-expenditure-two-or-more-person-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

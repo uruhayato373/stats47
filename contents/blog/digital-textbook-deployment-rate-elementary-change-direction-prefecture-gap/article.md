@@ -4,7 +4,7 @@ seoTitle: "デジタル教科書の整備率（小学校）都道府県ランキ
 description: 小学校で整備が進んだ県は中学校でも進んだのか。2018年度から2023年度に47都道府県すべてで上がる一方、小学校43位の新潟県が中学校で18県同率の100％に入るなど、学校種で位置が入れ替わる県を整理します。
 slug: digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

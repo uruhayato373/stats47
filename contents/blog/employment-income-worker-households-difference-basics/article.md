@@ -4,7 +4,7 @@ seoTitle: "勤め先収入 都道府県ランキング 2024年｜食料支出と
 description: 勤め先収入が食料の4.95倍しかない沖縄県は、47都道府県で最小の倍率です。2024年の勤労者世帯で、収入と食料の関係を県別に読み解きます。
 slug: employment-income-worker-households-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

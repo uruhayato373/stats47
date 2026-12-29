@@ -4,7 +4,7 @@ seoTitle: "香川県の転入・転出 2025年 住民基本台帳人口移動報
 description: 香川県は2025年に転入より転出が2,238人多い状態でした。愛媛県や高知県からは増え、大阪府や東京都へは減る、相手ごとの差し引きを明らかにします。
 slug: kagawa-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

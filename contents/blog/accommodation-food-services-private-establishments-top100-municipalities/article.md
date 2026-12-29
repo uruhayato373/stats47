@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1,000人当たり�
 description: 宿泊・飲食業の事業所が人口に比べて多い市区町村は、少数の道都県に偏っています。2021年の上位100市区町村を県別に数え、県内での割合や上位の顔ぶれから、出店を考える読み方を解説します。
 slug: accommodation-food-services-private-establishments-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

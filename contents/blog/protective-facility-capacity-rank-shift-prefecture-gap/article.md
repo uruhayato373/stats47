@@ -4,7 +4,7 @@ seoTitle: "保護施設定員数 都道府県ランキング｜保育所等の�
 description: 保護施設の定員は東京都が2,457人で1位です。保育所等の定員数との相関係数は0.81で、同じ向きの関係がある一方、京都府や青森県のように順位が大きく食い違う県もあります。2023年の47都道府県で確かめます。
 slug: protective-facility-capacity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

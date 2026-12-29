@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 滋賀県 市町村別と可住地面積割
 description: 滋賀県で5年間に人口が増えたのは19市町村のうち3市だけでした。人口増減数と可住地面積割合の並びを市町ごとに見て、住宅に使える土地の広さとの関係を読み解きます。
 slug: shiga-census-population-change-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

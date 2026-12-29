@@ -4,7 +4,7 @@ seoTitle: "従業者数 市区町村ランキング 人口1,000人当たりの�
 description: 人口がほぼ同じ規模でも、専門・技術サービス業で働く人の数は市区で最大96.1倍も開きます。人口20万〜30万人未満の47市区を2021年の人口当たりで比べ、数字の読み違えやすい点を整理します。
 slug: professional-services-private-employees-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

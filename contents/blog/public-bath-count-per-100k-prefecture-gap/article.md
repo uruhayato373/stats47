@@ -5,7 +5,7 @@ description: "銭湯などの一般公衆浴場が人口比で最も多いのは
 slug: public-bath-count-per-100k-prefecture-gap
 publishedAt: 2026-10-28
 updatedAt: 2026-12-26
-published: false
+published: true
 tags: []
 ---
 

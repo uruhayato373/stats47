@@ -4,7 +4,7 @@ seoTitle: "自動車損害賠償責任保険自家用乗用車保険金支払金
 description: 自賠責の支払額が多い県は対物の加入率も高いのか。2023年度の47都道府県で正の関係を確かめ、福井県・北海道・奈良県など順位が大きく食い違う県と、その地域の偏りを読み解きます。
 slug: compulsory-auto-insurance-private-car-claims-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

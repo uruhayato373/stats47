@@ -4,7 +4,7 @@ seoTitle: "地方債 岡山県 市町村別｜人口1人当たりの地方債（
 description: 岡山県の市町村で、人口1人当たりの地方債は美咲町の14.87万円から里庄町の1.97万円まで7.5倍も開きます。県内の差の読み方と、この数字を住民の負担と読んでよいかを2022年度の値で確かめます。
 slug: okayama-municipal-bonds-outstanding-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

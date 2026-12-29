@@ -4,7 +4,7 @@ seoTitle: "従業者数 長野県 市町村別ランキング 人口1,000人当�
 description: 長野県内には、医療・福祉の働き手が人口1,000人当たり118.7人の町もあれば、22.14人の町もあります。人口1万人以上の34市町村について、高い町と低い町の位置と、数字の読み方を整理します。
 slug: nagano-medical-welfare-private-employees-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

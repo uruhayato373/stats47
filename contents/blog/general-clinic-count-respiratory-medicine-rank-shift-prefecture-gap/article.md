@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング|呼吸�
 description: 呼吸器内科を標榜する診療所が最も多いのは東京都の975施設です。病院数との相関は0.90と強い一方、高知県や和歌山県のように順位が大きく食い違う県もあります。その差を読み解きます。
 slug: general-clinic-count-respiratory-medicine-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

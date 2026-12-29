@@ -4,7 +4,7 @@ seoTitle: "開廃業率の基準事業所数 都道府県ランキング｜消�
 description: 雇用保険の事業所は、県によって消滅数に対する基準数の倍率が大きく違います。2024年度の開廃業率の基準事業所数と保険関係消滅事業所数を、差と倍率の両面から読み解きます。
 slug: business-opening-base-establishments-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

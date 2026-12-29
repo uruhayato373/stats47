@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング 人口1,000人当たりの
 description: 人口が同じ10万人台の市でも、農業・林業で働く人の割合には大きな開きがあります。人口1,000人当たりの従業者数を99市区で比べ、差の大きさと読み方を整理します。
 slug: agriculture-forestry-private-employees-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "教育費 富山県 市町村別の人口1人当たり比較（市町
 description: 住民1人当たりの教育費は、富山県内で黒部市の10.44万円から入善町の3.5万円まで開いています。2022年度の決算を市町村別に比べ、差の読み方と調べ方を整理します。
 slug: toyama-education-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

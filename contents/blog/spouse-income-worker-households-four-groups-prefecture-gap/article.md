@@ -4,7 +4,7 @@ seoTitle: "世帯主の配偶者の収入 都道府県ランキング|勤め先�
 description: 世帯主の配偶者の収入が多い県は、勤め先収入も多いのでしょうか。2024年の県庁所在市の勤労者世帯で、富山県の順位差と沖縄県・島根県・埼玉県の食い違いを確かめます。
 slug: spouse-income-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

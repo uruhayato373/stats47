@@ -4,7 +4,7 @@ seoTitle: "普通教室の大型提示装置整備率 都道府県ランキン�
 description: 機器は整っているのに、教科書は整っていない県があります。小学校の大型提示装置とデジタル教科書の整備率を2023年度で比べ、京都府や神奈川県の食い違いを読み解きます。
 slug: large-display-classroom-rate-elementary-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

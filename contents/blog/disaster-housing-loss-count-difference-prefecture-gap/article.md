@@ -4,7 +4,7 @@ seoTitle: "災害住宅戸数 都道府県ランキング: 滅失住宅戸数と
 description: 災害住宅戸数が滅失住宅戸数を上回る県はゼロでした。2024年度の1位は大阪府の268戸で、差は全47都道府県でマイナスです。2つの戸数の関係と、傾向から外れる県を読み解きます。
 slug: disaster-housing-loss-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

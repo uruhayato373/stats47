@@ -4,7 +4,7 @@ seoTitle: "交通・通信 都道府県ランキング 2024年｜実収入との
 description: 勤労者世帯の交通・通信費は山梨県が最も高く、最下位の大阪府の2.03倍でした。収入が高いのに交通・通信費が低い地域はどこかを、2024年のデータで比べます。
 slug: transport-communication-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "消防機関出動回数（総数）の都道府県ランキング｜
 description: 出動回数が最も多い東京都は、人口10万人当たりでは20位にとどまります。2021年の消防機関出動回数を総数と人口当たりで比べ、神奈川県や島根県など順位が大きく食い違う県を読み解きます。
 slug: fire-dispatch-count-total-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

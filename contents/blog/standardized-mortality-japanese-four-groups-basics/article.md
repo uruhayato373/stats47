@@ -4,7 +4,7 @@ seoTitle: "標準化死亡率〔日本人〕 都道府県ランキング 人口�
 description: 年齢をそろえた死亡率が最も高いのは青森県です。人口の多い県と少ない県のどちらに高い県が多いのか、2020年の47都道府県で確かめます。
 slug: standardized-mortality-japanese-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

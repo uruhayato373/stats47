@@ -4,7 +4,7 @@ seoTitle: "有床一般診療所数 大分県 市町村別の人口10万人当�
 description: 豊後高田市は0施設、宇佐市は32.23施設です。大分県の16市町村で人口10万人当たりの有床一般診療所数を比べ、入院できる身近な診療所の偏りと、ゼロの読み方を整理します。
 slug: oita-clinics-with-beds-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

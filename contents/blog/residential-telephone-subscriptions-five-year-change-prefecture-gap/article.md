@@ -4,7 +4,7 @@ seoTitle: "電話加入数 都道府県ランキング 2019年度比で47都道�
 description: 住宅用の固定電話は、5年で全国どこでも減りました。2024年度の電話加入数は東京都が1位で、2019年度と比べた減り方の違いを都道府県別に確かめます。
 slug: residential-telephone-subscriptions-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

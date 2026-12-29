@@ -4,7 +4,7 @@ seoTitle: "小学校数 都道府県ランキング｜児童数との順位の�
 description: 小学校数の1位は東京都の1,259校ですが、順位が児童数と食い違う県もあります。2024年度の公立小学校数と児童数を47都道府県で比べ、規模の小さい県を読み解きます。
 slug: elementary-school-count-public-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

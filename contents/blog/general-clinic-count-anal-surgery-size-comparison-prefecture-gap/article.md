@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜肛�
 description: 肛門外科を標榜する診療所は多くの県で病院を上回りますが、高知県は病院のほうが14施設多い県です。2023年の診療所数と病院数を県ごとに比べ、差が開く地域と逆転する地域を読み解きます。
 slug: general-clinic-count-anal-surgery-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

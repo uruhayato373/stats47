@@ -4,7 +4,7 @@ seoTitle: "労働者災害補償保険適用労働者数 都道府県ランキ�
 description: 労災保険の適用労働者数が近い県どうしは、多くの組で事業場数の差も小さくなります。2023年度の47都道府県で、例外の北海道と兵庫県を含む近い組の差を調べました。
 slug: workers-compensation-insurance-covered-workers-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

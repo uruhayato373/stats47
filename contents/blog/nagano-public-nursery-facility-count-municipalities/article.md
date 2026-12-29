@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 長野県 市町村別の人口10万人当た�
 description: 長野県の34市町村で、人口10万人当たりの公営保育所等数は最大43.87所から0所まで開きます。山ノ内町を軸に、県内の分布の広さと低い側の読み方を整理します。
 slug: nagano-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

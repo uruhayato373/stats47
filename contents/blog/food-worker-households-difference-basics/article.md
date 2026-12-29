@@ -4,7 +4,7 @@ seoTitle: "食料の都道府県ランキング 実収入に対する割合は�
 description: 食料の金額は東京都が1位でも、実収入に対する割合が最大なのは沖縄県です。2024年の勤労者世帯の食料と実収入を47都道府県で比べ、割合は0.14倍から0.18倍の範囲にあることと、傾向から外れる県を読み解きます。
 slug: food-worker-households-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

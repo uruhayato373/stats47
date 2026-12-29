@@ -4,7 +4,7 @@ seoTitle: "雇用者数（派遣社員）の市区町村ランキング｜人口
 description: 派遣社員の多さは、同じ県の中でも市区町村で大きく割れます。群馬県大泉町とみなかみ町の差を軸に、人口1,000人当たりの雇用者数（派遣社員）の県内差を2020年のデータで読み解きます。
 slug: dispatched-workers-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

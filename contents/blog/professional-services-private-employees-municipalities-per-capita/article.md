@@ -4,7 +4,7 @@ seoTitle: "従業者数 市区町村ランキング 人口1,000人当たりの�
 description: 専門・技術サービス業の従業者数は、総数の上位と人口当たりの上位で顔ぶれが入れ替わります。人口1万人以上の1218市区町村を比べ、両方で上位に入る市区町村と、人口当たりで目立つ小さな町を読み解きます。
 slug: professional-services-private-employees-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

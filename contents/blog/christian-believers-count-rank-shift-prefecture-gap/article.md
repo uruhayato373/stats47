@@ -4,7 +4,7 @@ seoTitle: "キリスト教系信者数 都道府県ランキング｜仏教系�
 description: 同じ県なのに、2つの宗教の信者数で順位が36も食い違う県があります。2023年の47都道府県で、キリスト教系と仏教系の信者数が重なる県と離れる県、相関係数0.60の読み方を整理します。
 slug: christian-believers-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

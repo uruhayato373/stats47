@@ -4,7 +4,7 @@ seoTitle: "2次活動の平均時間（男性・非有業者）都道府県ラ�
 description: 非有業の男性で2次活動が最も長い香川県は、有業の男性では17位です。2021年の47都道府県で2つの時間を比べ、島根県や神奈川県など食い違う県を読み解きます。
 slug: secondary-activity-avg-time-unemployed-male-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

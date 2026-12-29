@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等 三重県 市町村別の人口1人当たりの
 description: 同じ三重県の中で、住民1人当たりの製造品出荷額等が3,812万円の市と27.47万円の町に分かれています。県内24市町村の分布から、大きい市町と小さい市町の位置を読み解きます。
 slug: mie-manufacturing-shipment-amount-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

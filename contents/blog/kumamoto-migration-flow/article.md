@@ -4,7 +4,7 @@ seoTitle: "熊本県の転入・転出 2025年 都道府県間の人口移動(�
 description: 熊本県は2025年、転出が転入を2,333人上回りました。福岡県との差し引きが最大の減少で、宮崎県や鹿児島県とは逆に増えています。移動の相手先を読み解きます。
 slug: kumamoto-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

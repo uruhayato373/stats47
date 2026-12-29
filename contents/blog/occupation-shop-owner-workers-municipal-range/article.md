@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（商店主）の市区町村ランキング｜
 description: 同じ県の中でも商店主の多さは大きく違います。人口1,000人当たりの職業別就業者数（商店主）を2020年の市区町村別に比べ、県内の差が大きい県と小さい県を読み解きます。
 slug: occupation-shop-owner-workers-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

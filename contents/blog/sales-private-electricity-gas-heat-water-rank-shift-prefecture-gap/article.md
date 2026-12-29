@@ -4,7 +4,7 @@ seoTitle: "売上金額 都道府県ランキング 2020年: 電気・ガス・�
 description: 電気・ガス・水道業の売上が大きい県は付加価値も大きいのか。2020年の売上金額と純付加価値額を47都道府県で比べ、売上最下位の岩手県や付加価値最下位の石川県など順位が食い違う県を読み解きます。
 slug: sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

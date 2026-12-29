@@ -4,7 +4,7 @@ seoTitle: "成人一般学級・講座数（総数）都道府県ランキング
 description: 成人一般学級・講座数は総数1位が兵庫県、人口100万人当たりでは鳥取県が1位です。総数と人口当たりで上位10地域がどこまで重なるかを2020年度のデータで確かめます。
 slug: adult-general-class-lecture-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

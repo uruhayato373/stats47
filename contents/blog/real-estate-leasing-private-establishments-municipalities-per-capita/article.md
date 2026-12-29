@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1,000人当たり�
 description: 総数1位の大阪市は人口当たりでは21位に下がります。不動産業・物品賃貸業の事業所数を総数と人口当たりで比べ、順位が入れ替わる市区町村の読み方を示します。
 slug: real-estate-leasing-private-establishments-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

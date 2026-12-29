@@ -4,7 +4,7 @@ seoTitle: "新入院患者数 都道府県ランキング2023｜在院患者延�
 description: 精神科病院の新入院患者数が多い県は、入院中の延べ人数も多いのでしょうか。2023年の47都道府県で、大分県・栃木県・京都府など順位が大きく動く県を実数で確かめます。
 slug: new-inpatients-psychiatric-hospital-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

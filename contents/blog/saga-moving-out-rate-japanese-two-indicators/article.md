@@ -4,7 +4,7 @@ seoTitle: "転出率 佐賀県 市町村別 日本人移動者と高齢単身世
 description: 転出が多い町ほど高齢の単身世帯は少ないのか。佐賀県の20市町で、吉野ヶ里町と大町町の対照的な並びを手がかりに、転出率と65歳以上の単身世帯の割合の関係を読みます。
 slug: saga-moving-out-rate-japanese-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

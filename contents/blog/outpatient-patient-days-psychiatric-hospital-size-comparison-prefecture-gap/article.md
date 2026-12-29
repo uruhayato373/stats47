@@ -4,7 +4,7 @@ seoTitle: "外来患者延数（精神科病院）都道府県ランキング：
 description: 精神科病院の外来は、一般病院にどこまで迫るのか。2023年の47都道府県で、北海道の1位、山形県の最大倍率、奈良県や京都府の順位のずれを読み解きます。
 slug: outpatient-patient-days-psychiatric-hospital-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

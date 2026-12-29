@@ -4,7 +4,7 @@ seoTitle: "子供が1人の母子世帯数 富山県の市町村別 人口1,000�
 description: 富山県内の子供が1人の母子世帯は、市町村の間でどこまで開くのか。中位は近い値に集まる一方、最も低い南砺市は最も高い富山市の半分以下です。全国の市区町村の分布と並べて位置を読み解きます。
 slug: toyama-single-mother-households-1-child-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

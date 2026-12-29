@@ -4,7 +4,7 @@ seoTitle: "公営保育所等数 愛媛県 市町村別の人口10万人当た�
 description: 公営保育所が0所の町が、愛媛県にあります。愛媛県の15市町村で人口10万人当たりの公営保育所等数を比べ、内子町の位置と数字の読み方、預け先の確かめ方を整理します。
 slug: ehime-public-nursery-facility-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般病院准看護師数 都道府県ランキング｜一般診�
 description: 准看護師が病院より診療所に多い地域は47都道府県中45に上ります。2023年の一般病院准看護師数は大阪府が1位で、病院が上回る北海道と高知県との違いも整理します。
 slug: general-hospital-assistant-nurse-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

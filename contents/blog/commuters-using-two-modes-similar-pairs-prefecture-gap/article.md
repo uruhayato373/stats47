@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 都道府県ランキング|広島県�
 description: 自宅外へ通う人の数がほぼ同じでも、自市区町村内に通う人の数は最大22万人超も開きます。2020年の47都道府県で、広島県と静岡県を中心にその差を読み解きます。
 slug: commuters-using-two-modes-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

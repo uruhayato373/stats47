@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）｜新潟県の市町
 description: 最多の聖籠町でも、新潟県内の市町村はほぼ同じ水準にそろっています。2020年の市町村別の値から、自家用車で通う人が住民に対して多い町と少ない市の違いを読み解きます。
 slug: niigata-commute-by-car-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

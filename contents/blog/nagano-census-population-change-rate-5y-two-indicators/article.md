@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率 長野県 市町村別 小学校までの�
 description: 小学校が近い世帯が多い町ほど人口が増える、とは限りません。長野県の市町村で2020年から2025年の増減率と小学校までの距離を比べると、全国とは逆向きの並びが見えます。辰野町と御代田町の対照を軸に、その読み方を整理します。
 slug: nagano-census-population-change-rate-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

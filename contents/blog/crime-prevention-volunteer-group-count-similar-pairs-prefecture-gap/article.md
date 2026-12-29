@@ -4,7 +4,7 @@ seoTitle: "防犯ボランティア団体数 都道府県ランキング|団体�
 description: 防犯ボランティアの団体数が近い県どうしでも、構成員数が大きく開く組があります。2024年の47都道府県で、団体数が近い32組の人数差を比べ、東京都と神奈川県の食い違いを読み解きます。
 slug: crime-prevention-volunteer-group-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

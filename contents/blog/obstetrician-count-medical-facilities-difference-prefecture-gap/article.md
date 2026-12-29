@@ -4,7 +4,7 @@ seoTitle: "医療施設産科医師数 都道府県ランキング 産婦人科�
 description: 産科医師数が0人の県が5つある一方、東京都は65人で1位です。2022年の産科医師数と産婦人科医師数を47都道府県で比べ、差の大きさと傾向から外れる県を読み解きます。
 slug: obstetrician-count-medical-facilities-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

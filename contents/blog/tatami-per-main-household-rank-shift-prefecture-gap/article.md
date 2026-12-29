@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり畳数（主世帯）の都道府県ランキング�
 description: 主世帯の畳数で全国1位の富山県は、借家だけで見ると30位まで下がります。2023年の47都道府県で、全体の広さと借家の広さがどこまで重なるのかを明らかにします。
 slug: tatami-per-main-household-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

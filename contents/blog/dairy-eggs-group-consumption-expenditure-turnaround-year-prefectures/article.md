@@ -4,7 +4,7 @@ seoTitle: "乳卵類への支出 推移 都道府県 2000年から2025年の底�
 description: 乳卵類への支出は2007年に中央値の底を迎え、2025年には53,115円まで増えました。2000年から2025年の県庁所在市の値で、底の時期と増え方が市ごとに異なる様子を読み解きます。
 slug: dairy-eggs-group-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

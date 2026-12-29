@@ -4,7 +4,7 @@ seoTitle: "自動車教習料への支出 都道府県別ランキング|自動�
 description: 教習料の支出が増えた市で、車の購入費は減っていることがあります。2020年から2025年の変化を県庁所在市で比べ、同じ向きに動いた市と逆向きの市を明らかにします。
 slug: driving-school-consumption-expenditure-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

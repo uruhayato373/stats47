@@ -4,7 +4,7 @@ seoTitle: "有床一般診療所数 佐賀県 市町村別の差と入院の備�
 description: 佐賀県には入院できる診療所が一つもない町があります。人口10万人当たりの有床一般診療所数を市町村別に比べ、嬉野市の28.27施設から多久市・基山町の0施設までの差を読み解きます。
 slug: saga-clinics-with-beds-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

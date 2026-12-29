@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜消�
 description: 消化器外科を標榜する診療所は、病院より多い県があるのでしょうか。2023年の47都道府県を比べると、診療所が病院を上回るのは4県だけで、大阪府では89施設もの差が開いています。
 slug: general-clinic-count-gastroenterological-surgery-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

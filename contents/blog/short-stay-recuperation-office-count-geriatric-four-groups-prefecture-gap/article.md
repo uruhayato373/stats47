@@ -4,7 +4,7 @@ seoTitle: "短期入所療養介護事業所数 都道府県ランキング 老�
 description: 老健の短期入所を探しても、県によって事業所の数は大きく違います。2023年の短期入所療養介護事業所数は大阪府が227所で最多です。生活介護との重なりと、食い違う県を読み解きます。
 slug: short-stay-recuperation-office-count-geriatric-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

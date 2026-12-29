@@ -4,7 +4,7 @@ seoTitle: "転出者数 岐阜県 市町村別｜人口1,000人当たりの転�
 description: 岐阜県内の転出には、市町村ごとに2倍超の開きがあります。人口1,000人当たりの転出者数を市町村別に比べ、岐南町を先頭にした県内の偏りと、自分の町の値の読み方を整理します。
 slug: gifu-japanese-movers-out-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "趣味・娯楽行動者率 都道府県ランキング|旅行行動�
 description: 趣味・娯楽をする人が多い県は旅行も多いとは限りません。2021年の趣味・娯楽行動者率と旅行行動者率を47都道府県で比べ、多くの県は両方が連動する一方、愛媛県など四国の食い違いを読み解きます。
 slug: hobby-leisure-annual-participation-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

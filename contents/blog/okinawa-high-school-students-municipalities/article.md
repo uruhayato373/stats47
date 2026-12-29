@@ -4,7 +4,7 @@ seoTitle: "高等学校生徒数 沖縄県 市町村別の人口1,000人当た�
 description: 沖縄県の23市町村で、人口1,000人当たりの高校の在籍生徒数は与那原町の47.84人から4町村の0人まで開きます。通学や進学環境と合わせた読み方を解説します。
 slug: okinawa-high-school-students-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

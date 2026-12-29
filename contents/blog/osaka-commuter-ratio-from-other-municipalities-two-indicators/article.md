@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 大阪府の市町村別と0�
 description: 大阪市は通勤者を府内で最も多く受け入れながら、0〜14歳は大きな転出超過です。大阪府43市町村で2つの指標の並びを読み、全国の市区町村との違いと、大阪市1点に左右されている可能性、確かめられない点を示します。
 slug: osaka-commuter-ratio-from-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

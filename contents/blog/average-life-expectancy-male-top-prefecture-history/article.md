@@ -4,7 +4,7 @@ seoTitle: "平均余命 推移 都道府県｜1975年から2020年、東京都�
 description: 首位は東京都から沖縄県、長野県へと渡り、2020年には滋賀県が並びました。1975年から2020年の男性20歳時点の平均余命で、1位の移り変わりと順位が大きく動いた県を読み解きます。
 slug: average-life-expectancy-male-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

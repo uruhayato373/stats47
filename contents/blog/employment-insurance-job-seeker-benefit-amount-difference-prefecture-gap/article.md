@@ -4,7 +4,7 @@ seoTitle: "雇用保険求職者給付支給額の都道府県ランキング｜
 description: 失業時の給付は、47都道府県のすべてで労災の給付を上回っていました。2023年度の雇用保険求職者給付支給額を労災保険給付と比べ、差が最も大きい県と小さい県、順位が食い違う県を整理します。
 slug: employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

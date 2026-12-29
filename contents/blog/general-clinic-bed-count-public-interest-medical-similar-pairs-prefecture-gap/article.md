@@ -4,7 +4,7 @@ seoTitle: "一般診療所病床数 都道府県ランキング|病床が近い�
 description: 診療所の病床数がほぼ同じでも、病院の病床数は大きく食い違います。大分県と大阪府の組を中心に、2023年の47都道府県で、近い組の一般病院病床数の差を確かめます。
 slug: general-clinic-bed-count-public-interest-medical-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "いわしへの支出 推移 都道府県ランキング｜いわし�
 description: 2000年と2025年を比べると、いわしへの支出は47地域すべてで減りました。中央値の底は2022年で、底から大きく戻した市と戻っていない市の違いを、3市の推移とあわせて読みます。
 slug: sardine-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

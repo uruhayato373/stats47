@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 建設業の事業所が人口に比べて多い町は、一部の県に偏っています。2014年の上位100市区町村を県別に数え、件数と県内の割合の違いから読み方を示します。
 slug: number-of-establishments-construction-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

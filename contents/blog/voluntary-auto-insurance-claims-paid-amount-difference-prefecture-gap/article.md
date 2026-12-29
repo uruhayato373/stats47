@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険保険金支払金額 都道府県ランキン�
 description: 任意自動車保険の保険金支払額が保険料を上回ったのは47都道府県のうち群馬県だけでした。2023年度の支払額と契約保険料を比べ、差が大きい県と小さい県、傾向から外れる県を整理します。
 slug: voluntary-auto-insurance-claims-paid-amount-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

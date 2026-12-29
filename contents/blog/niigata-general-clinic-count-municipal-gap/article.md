@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 新潟県 市町村別の差と少ない5市町"
 description: 新潟県の診療所は、人口当たりで見るとどの市町村で少ないのでしょうか。人口1万人当たりの一般診療所数を22市町村で比べ、中央の半数が狭くそろう一方で、下位5市町が離れる様子を読み解きます。
 slug: niigata-general-clinic-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

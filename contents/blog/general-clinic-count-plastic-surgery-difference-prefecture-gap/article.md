@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜形�
 description: 形成外科を標榜する施設は、診療所より病院が多い都道府県が16あります。2023年の47都道府県で、東京都の診療所651施設を含め、診療所と病院の差を実数で比べます。
 slug: general-clinic-count-plastic-surgery-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "地方債現在高 長野県 市町村別の人口1人当たり比較
 description: 長野県内で住民1人当たりの地方債残高が突き抜けて重いのは木曽町です。34市町村の分布から、県内の重い町村と軽い町村の差と、読み違えやすい点を整理します。
 slug: nagano-local-bond-balance-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

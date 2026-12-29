@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数 青森県 市町村別の分布と六�
 description: 全国1219市区町村で最も高い値が、青森県の六ヶ所村に出ました。県内24市町村の分布を全国と並べ、この値から言えることと言えないことを整理します。
 slug: aomori-commuters-total-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

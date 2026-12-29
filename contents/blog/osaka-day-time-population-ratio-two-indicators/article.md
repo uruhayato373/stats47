@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 大阪府 市町村別 高齢夫婦のみ世帯
 description: 昼に人が集まる市ほど高齢夫婦のみ世帯は少ないのか。大阪府の43市町村で昼夜間人口比率と高齢夫婦のみの世帯の割合を重ね、全国とは違う並びを読み解きます。
 slug: osaka-day-time-population-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

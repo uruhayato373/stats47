@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング｜人口1,000人当たり�
 description: 同じ県の中で、人口当たりの事業所数がここまで違うのか。2021年の1218市区町村を比べ、最大と最小の差と中央50%の幅で県の順番がどう入れ替わるか、出店や創業を考える人の読み方まで明らかにします。
 slug: non-agriculture-excl-public-private-establishments-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

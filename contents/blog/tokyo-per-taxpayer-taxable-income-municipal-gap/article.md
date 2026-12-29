@@ -4,7 +4,7 @@ seoTitle: "課税対象所得 東京都 市区町村別（所得割の納税義�
 description: 東京都内でも納税者1人当たりの課税対象所得は、港区の1,781万円から檜原村の291.4万円まで開いています。62市区町村の分布と全国の中での位置を読み解きます。
 slug: tokyo-per-taxpayer-taxable-income-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

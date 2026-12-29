@@ -4,7 +4,7 @@ seoTitle: "持ち家比率 山梨県 市町村別｜山梨県の市町村の持�
 description: 同じ山梨県でも、北杜市は83.9％、昭和町は49.1％と持ち家比率が大きく分かれます。県内15市町村の分布を全国と比べ、移住先の住まい探しでの読み方を整理します。
 slug: yamanashi-owner-occupied-housing-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

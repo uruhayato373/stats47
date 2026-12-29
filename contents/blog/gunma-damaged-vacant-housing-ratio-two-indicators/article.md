@@ -4,7 +4,7 @@ seoTitle: "腐朽・破損のある空き家の割合 群馬県の市町村別 �
 description: 傷んだ空き家が多い地域ほど人は出ていくのか。群馬県内の18市町村で、腐朽・破損のある空き家の割合と転出率を重ねると、予想と逆の向きの並びが見えてきました。
 slug: gunma-damaged-vacant-housing-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

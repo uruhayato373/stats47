@@ -4,7 +4,7 @@ seoTitle: "医師数 宮崎県 市町村別｜人口1,000人当たりの医師�
 description: 宮崎県内の人口当たり医師数は、最多の市と最少の町で6.8倍の開きがあります。2022年の17市町村を比べ、宮崎市が離れた位置にある一方で中央の町は近い値に固まる様子と、通える範囲で医療を受けるときの見方を読み解きます。
 slug: miyazaki-physicians-in-medical-facilities-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

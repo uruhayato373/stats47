@@ -4,7 +4,7 @@ seoTitle: "売上金額の市区町村ランキング 運輸業・郵便業 人�
 description: 東京都千代田区の3,818万円が際立つ一方、上位100市区町村はどの県に集まるのでしょうか。運輸業・郵便業の売上を住民1人当たりに直し、県別の数、県内の割合、埼玉県の市区町村差を読み解きます。
 slug: transport-postal-private-sales-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

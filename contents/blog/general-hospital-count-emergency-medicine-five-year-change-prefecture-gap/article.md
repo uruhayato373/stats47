@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般病院数 都道府県ランキング｜救急�
 description: 救急科を標榜する病院は、2018年から2023年に41地域で増え、減った地域はありませんでした。一方で6地域は横ばいのままです。東京都の推移や増減率の差から地域差を読み解きます。
 slug: general-hospital-count-emergency-medicine-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

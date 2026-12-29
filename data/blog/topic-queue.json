@@ -4,9 +4,9 @@
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
     "total": 378,
-    "pending": 65,
-    "inProgress": 12,
-    "done": 301,
+    "pending": 50,
+    "inProgress": 1,
+    "done": 327,
     "mustWritePending": 8,
     "byArchetype": {
       "A": 48,
@@ -445,8 +445,10 @@
       "suggestedTitle": "京都府の人はどこへ移住する",
       "combinedScore": 0.58,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 11
+      "status": "done",
+      "priority": 11,
+      "done_at": "2026-12-29",
+      "published_slug": "kyoto-migration-flow"
     },
     {
       "topicKey": "migration-04000",
@@ -607,8 +609,10 @@
       "suggestedTitle": "鹿児島県の人はどこへ移住する",
       "combinedScore": 0.561,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 15
+      "status": "done",
+      "priority": 15,
+      "done_at": "2026-12-29",
+      "published_slug": "kagoshima-migration-flow"
     },
     {
       "topicKey": "migration-09000",
@@ -632,8 +636,10 @@
       "suggestedTitle": "栃木県の人はどこへ移住する",
       "combinedScore": 0.557,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 16
+      "status": "done",
+      "priority": 16,
+      "done_at": "2026-12-29",
+      "published_slug": "tochigi-migration-flow"
     },
     {
       "topicKey": "migration-47000",
@@ -657,8 +663,10 @@
       "suggestedTitle": "沖縄県の人はどこへ移住する",
       "combinedScore": 0.557,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 17
+      "status": "done",
+      "priority": 17,
+      "done_at": "2026-12-29",
+      "published_slug": "okinawa-migration-flow"
     },
     {
       "topicKey": "migration-29000",
@@ -682,8 +690,10 @@
       "suggestedTitle": "奈良県の人はどこへ移住する",
       "combinedScore": 0.554,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 18
+      "status": "done",
+      "priority": 18,
+      "done_at": "2026-12-29",
+      "published_slug": "nara-migration-flow"
     },
     {
       "topicKey": "migration-16000",
@@ -707,8 +717,10 @@
       "suggestedTitle": "富山県の人はどこへ移住する",
       "combinedScore": 0.545,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 19
+      "status": "done",
+      "priority": 19,
+      "done_at": "2026-12-29",
+      "published_slug": "toyama-migration-flow"
     },
     {
       "topicKey": "migration-36000",
@@ -732,8 +744,10 @@
       "suggestedTitle": "徳島県の人はどこへ移住する",
       "combinedScore": 0.545,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 20
+      "status": "done",
+      "priority": 20,
+      "done_at": "2026-12-29",
+      "published_slug": "tokushima-migration-flow"
     },
     {
       "topicKey": "migration-11000",
@@ -757,8 +771,10 @@
       "suggestedTitle": "埼玉県の人はどこへ移住する",
       "combinedScore": 0.54,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 21
+      "status": "done",
+      "priority": 21,
+      "done_at": "2026-12-29",
+      "published_slug": "saitama-migration-flow"
     },
     {
       "topicKey": "migration-05000",
@@ -782,8 +798,10 @@
       "suggestedTitle": "秋田県の人はどこへ移住する",
       "combinedScore": 0.534,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 22
+      "status": "done",
+      "priority": 22,
+      "done_at": "2026-12-29",
+      "published_slug": "akita-migration-flow"
     },
     {
       "topicKey": "migration-35000",
@@ -807,8 +825,10 @@
       "suggestedTitle": "山口県の人はどこへ移住する",
       "combinedScore": 0.534,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 23
+      "status": "done",
+      "priority": 23,
+      "done_at": "2026-12-29",
+      "published_slug": "yamaguchi-migration-flow"
     },
     {
       "topicKey": "migration-38000",
@@ -1173,8 +1193,10 @@
       "suggestedTitle": "東京都 財政が厳しい市町村",
       "combinedScore": 0.445,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 31
+      "status": "done",
+      "priority": 31,
+      "done_at": "2026-12-29",
+      "published_slug": "tokyo-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-23000",
@@ -1196,8 +1218,10 @@
       "suggestedTitle": "愛知県 財政が厳しい市町村",
       "combinedScore": 0.359,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 32
+      "status": "done",
+      "priority": 32,
+      "done_at": "2026-12-29",
+      "published_slug": "aichi-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-27000",
@@ -1219,8 +1243,10 @@
       "suggestedTitle": "大阪府 財政が厳しい市町村",
       "combinedScore": 0.35,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 33
+      "status": "done",
+      "priority": 33,
+      "done_at": "2026-12-29",
+      "published_slug": "osaka-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-14000",
@@ -1268,8 +1294,10 @@
       "suggestedTitle": "群馬県 財政が厳しい市町村",
       "combinedScore": 0.334,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 34
+      "status": "done",
+      "priority": 34,
+      "done_at": "2026-12-29",
+      "published_slug": "gunma-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-road-peak-travel-speed",
@@ -1320,8 +1348,10 @@
       "suggestedTitle": "京都府 財政が厳しい市町村",
       "combinedScore": 0.33,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 36
+      "status": "done",
+      "priority": 36,
+      "done_at": "2026-12-29",
+      "published_slug": "kyoto-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-commuters-to-other-prefecture",
@@ -1398,8 +1428,10 @@
       "suggestedTitle": "宮城県 財政が厳しい市町村",
       "combinedScore": 0.323,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 38
+      "status": "done",
+      "priority": 38,
+      "done_at": "2026-12-29",
+      "published_slug": "miyagi-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-01000",
@@ -1421,8 +1453,10 @@
       "suggestedTitle": "北海道 財政が厳しい市町村",
       "combinedScore": 0.32,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 39
+      "status": "done",
+      "priority": 39,
+      "done_at": "2026-12-29",
+      "published_slug": "hokkaido-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-22000",
@@ -1444,8 +1478,10 @@
       "suggestedTitle": "静岡県 財政が厳しい市町村",
       "combinedScore": 0.32,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 40
+      "status": "done",
+      "priority": 40,
+      "done_at": "2026-12-29",
+      "published_slug": "shizuoka-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-08000",
@@ -1467,8 +1503,10 @@
       "suggestedTitle": "茨城県 財政が厳しい市町村",
       "combinedScore": 0.317,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 41
+      "status": "done",
+      "priority": 41,
+      "done_at": "2026-12-29",
+      "published_slug": "ibaraki-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-30000",
@@ -1490,8 +1528,10 @@
       "suggestedTitle": "和歌山県 財政が厳しい市町村",
       "combinedScore": 0.317,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 42
+      "status": "done",
+      "priority": 42,
+      "done_at": "2026-12-29",
+      "published_slug": "wakayama-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-natural-disaster-destroyed-houses",
@@ -1540,8 +1580,10 @@
       "suggestedTitle": "鹿児島県 財政が厳しい市町村",
       "combinedScore": 0.311,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 44
+      "status": "done",
+      "priority": 44,
+      "done_at": "2026-12-29",
+      "published_slug": "kagoshima-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-09000",
@@ -1563,8 +1605,10 @@
       "suggestedTitle": "栃木県 財政が厳しい市町村",
       "combinedScore": 0.307,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 45
+      "status": "done",
+      "priority": 45,
+      "done_at": "2026-12-29",
+      "published_slug": "tochigi-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-47000",
@@ -1612,8 +1656,10 @@
       "suggestedTitle": "奈良県 財政が厳しい市町村",
       "combinedScore": 0.304,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 46
+      "status": "done",
+      "priority": 46,
+      "done_at": "2026-12-29",
+      "published_slug": "nara-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-16000",
@@ -1661,8 +1707,10 @@
       "suggestedTitle": "徳島県 財政が厳しい市町村",
       "combinedScore": 0.295,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 47
+      "status": "done",
+      "priority": 47,
+      "done_at": "2026-12-29",
+      "published_slug": "tokushima-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-high-school-students",
@@ -1713,8 +1761,10 @@
       "suggestedTitle": "埼玉県 財政が厳しい市町村",
       "combinedScore": 0.29,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 49
+      "status": "done",
+      "priority": 49,
+      "done_at": "2026-12-29",
+      "published_slug": "saitama-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-abortion-rate",
@@ -4215,8 +4265,10 @@
       "suggestedTitle": "年収が高い世帯ほど、貯金も借金も多いのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "in-progress",
-      "priority": 124
+      "status": "done",
+      "priority": 124,
+      "done_at": "2026-12-29",
+      "published_slug": "income-quintile-savings-and-debt"
     },
     {
       "topicKey": "issue-e11",

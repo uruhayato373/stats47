@@ -4,7 +4,7 @@ seoTitle: "親族のみの世帯数 都道府県ランキング 高齢夫婦の�
 description: 親族のみの世帯数は高齢夫婦のみの世帯数の3.70〜6.40倍で、倍率に開きがあります。2025年の国勢調査から、47都道府県の差と倍率、順位が食い違う県を整理します。
 slug: relatives-only-households-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

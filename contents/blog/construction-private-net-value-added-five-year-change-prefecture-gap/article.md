@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額 都道府県ランキング｜建設�
 description: 建設業の付加価値は5年で45地域が伸びたのに、福島県と宮城県は減りました。2020年の1位は東京都で、2015年からの増減を地域ごとに読み解きます。
 slug: construction-private-net-value-added-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

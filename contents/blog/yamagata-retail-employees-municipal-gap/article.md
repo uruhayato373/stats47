@@ -4,7 +4,7 @@ seoTitle: "小売業従業者数 山形県 市町村別の人口1,000人当た�
 description: 山形県内で小売業の働き手が人口に比べて多い市町村はどこか。21市町村を比べ、新庄市を軸に商圏との関係と読み方を整理します。
 slug: yamagata-retail-employees-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

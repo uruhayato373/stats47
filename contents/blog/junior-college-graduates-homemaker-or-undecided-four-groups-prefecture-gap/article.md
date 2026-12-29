@@ -4,7 +4,7 @@ seoTitle: "短期大学卒業者のうち家事手伝い・進路未定者数 �
 description: 短大卒業後の進路未定者数は大阪府が312人で1位です。進学者数との相関は0.93と強く、埼玉県の順位差も数字で読み解きます。
 slug: junior-college-graduates-homemaker-or-undecided-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

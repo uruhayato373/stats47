@@ -4,7 +4,7 @@ seoTitle: "消防関係人員数 都道府県ランキング 2022年度 消防�
 description: 消防関係人員数で1位の佐賀県は、消防吏員数では24位です。2022年度の2指標で上位10位に共通する5県と、片方だけ上位の10県を実数で読み解きます。
 slug: fire-related-personnel-count-per-100k-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

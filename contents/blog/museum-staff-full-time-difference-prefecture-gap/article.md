@@ -4,7 +4,7 @@ seoTitle: "博物館職員数（専任）の都道府県ランキング｜総数
 description: 専任職員が最多の東京都でも、総数との差は1,592人に達します。2021年の博物館職員数（専任）と総数の差を47都道府県で比べ、専任以外の職員が多い地域と少ない地域を読み解きます。
 slug: museum-staff-full-time-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

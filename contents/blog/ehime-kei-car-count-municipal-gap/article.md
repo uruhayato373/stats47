@@ -4,7 +4,7 @@ seoTitle: "軽自動車等台数 愛媛県 市町村別の人口1,000人当た�
 description: 軽自動車が少ない側の松山市でも、全国の市区町村の中央値に近い水準です。愛媛県の15市町の人口当たり台数を全国と並べ、県内の差の小ささと読み方を整理します。
 slug: ehime-kei-car-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

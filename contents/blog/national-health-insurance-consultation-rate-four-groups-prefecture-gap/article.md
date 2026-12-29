@@ -4,7 +4,7 @@ seoTitle: "国民健康保険被保険者受診率 都道府県ランキング�
 description: 国保加入者が最も多い沖縄県は、受診率では47位でした。2023年度の47都道府県で、国保の受診率と加入者数の関係を散布図と中央値の4分類で比べます。
 slug: national-health-insurance-consultation-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

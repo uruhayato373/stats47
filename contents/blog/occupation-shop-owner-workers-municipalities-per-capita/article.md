@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（商店主）の市区町村ランキング 20
 description: 商店主の総数が多い大都市は、人口当たりでは上位に入りません。2020年の市区町村別データから、総数と人口1,000人当たりで顔ぶれがどう分かれるかを明らかにします。
 slug: occupation-shop-owner-workers-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

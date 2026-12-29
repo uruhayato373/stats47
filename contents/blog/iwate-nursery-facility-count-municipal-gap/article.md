@@ -4,7 +4,7 @@ seoTitle: "保育所等数 岩手県 市町村別｜岩手県の市町村の人�
 description: 同じ岩手県でも、保育所等の数は市町村で大きく開いています。2023年の23市町村を比べ、県内の差の幅が都道府県で最も大きいことと、数字を読むときの注意点を整理します。
 slug: iwate-nursery-facility-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

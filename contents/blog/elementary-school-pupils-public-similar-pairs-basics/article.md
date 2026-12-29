@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 都道府県ランキング 児童数が近い県�
 description: 児童数がほぼ同じでも学級数が大きく開く組があります。2024年度の公立小学校を47都道府県で比べ、近い組の多くは差が小さいことと、大阪府と愛知県の例外を示します。
 slug: elementary-school-pupils-public-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

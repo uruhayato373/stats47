@@ -4,7 +4,7 @@ seoTitle: "一般病院病床数（公的医療機関）の都道府県ランキ
 description: 公的医療機関の病床は減る地域が大半ですが、茨城県と滋賀県では公立が増えて向きが逆でした。2018年から2023年の増減を公立と並べて読みます。
 slug: general-hospital-bed-count-public-interest-change-direction-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

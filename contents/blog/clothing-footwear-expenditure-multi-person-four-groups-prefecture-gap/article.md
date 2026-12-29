@@ -4,7 +4,7 @@ seoTitle: "被服及び履物費の都道府県ランキング｜食料費（二
 description: 被服及び履物費が高い県は食料費も高いのでしょうか。2025年の1位は埼玉県の13,209円です。両方が高い県と、愛媛県や島根県のように片方だけ高い県を分けて読みます。
 slug: clothing-footwear-expenditure-multi-person-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

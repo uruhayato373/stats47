@@ -4,7 +4,7 @@ seoTitle: "65歳以上人口 都道府県ランキング|5歳人口との順位�
 description: 高齢男性の多い県は5歳男児も多いのか。2025年の65歳以上人口と5歳人口を47都道府県で比べると、多くの県は順位がほぼ重なる一方、沖縄県と秋田県は大きくずれます。そのずれを順位で確かめます。
 slug: population-aged-65-plus-male-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

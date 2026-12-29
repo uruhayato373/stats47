@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額 栃木県 市町村別｜人口1人当たり（
 description: 中央は全国並みなのに、県内の差は市町村が10以上ある47都道府県で3番目の大きさです。栃木県の25市町村を人口1人当たりの小売販売額で比べ、上位7市町と8番目のあいだの段差や低い側の開きを読み解きます。
 slug: tochigi-retail-annual-sales-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

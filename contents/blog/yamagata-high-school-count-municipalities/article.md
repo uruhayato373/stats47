@@ -4,7 +4,7 @@ seoTitle: "高等学校数 山形県 市町村別の人口10万人当たり比�
 description: 山形県の中山町は人口10万人当たりの高等学校数が0校です。市町村別の値から、県内の開きと、通学圏で読むときの注意点を整理します。
 slug: yamagata-high-school-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

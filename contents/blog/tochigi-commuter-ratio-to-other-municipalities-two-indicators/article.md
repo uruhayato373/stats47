@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 栃木県 市町村別 百貨店
 description: 栃木県内で他の市町へ通勤する人が多い地域ほど、大型スーパーは少ないのでしょうか。25市町村の2020年と2021年のデータで、店舗数との並び方の特徴と、全国の市区町村との違いを読み解きます。
 slug: tochigi-commuter-ratio-to-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "運転免許保有者数 都道府県ランキング 2024年｜高齢
 description: 免許保有者が多い県は高齢者の事故死傷者も多いのか。運転免許保有者数の1位は東京都で1,494,083人です。2024年の上位10位を比べ、北海道と群馬県の食い違いを読み解きます。
 slug: driver-license-holders-class1-semi-medium-under-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

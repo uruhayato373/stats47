@@ -4,7 +4,7 @@ seoTitle: "完全失業率 北海道 市町村別ランキング(北海道の市
 description: 上砂川町の完全失業率は10.6％で、道内179市町村で最も高く、全国の市区町村でも1番目に高い値です。道内の分布と、市町村ごとの率の読み方を確かめます。
 slug: hokkaido-unemployment-rate-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

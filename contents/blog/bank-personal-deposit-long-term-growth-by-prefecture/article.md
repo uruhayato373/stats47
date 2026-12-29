@@ -4,7 +4,7 @@ seoTitle: "国内銀行個人預金残高 推移 都道府県別 1989年度か�
 description: 個人の預金は35年で全47都道府県が増えた一方、増え方には大きな開きがありました。国内銀行個人預金残高を1989年度と2024年度で比べ、東京都や和歌山県など増減率の差を読み解きます。
 slug: bank-personal-deposit-long-term-growth-by-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

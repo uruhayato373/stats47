@@ -4,7 +4,7 @@ seoTitle: "医療施設推計入院患者数 都道府県ランキング 外来�
 description: 入院患者数の1位は東京都の97.2千人でしたが、外来との差は47都道府県すべてでマイナスでした。2023年の入院と外来の差と倍率を県別に比べます。
 slug: patient-survey-inpatients-total-facility-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

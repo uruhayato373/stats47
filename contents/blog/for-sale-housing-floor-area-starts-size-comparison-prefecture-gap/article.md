@@ -4,7 +4,7 @@ seoTitle: "着工新設分譲住宅床面積 都道府県ランキング 持家�
 description: 東京都の新築分譲住宅の着工床面積は持家の2.51倍に達します。一方で40地域は持家が上回ります。2024年度の分譲住宅と持家の着工床面積を47都道府県で比べ、入れ替わる地域を読み解きます。
 slug: for-sale-housing-floor-area-starts-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

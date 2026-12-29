@@ -4,7 +4,7 @@ seoTitle: "認可外保育施設利用児童数 都道府県ランキング｜�
 description: 利用児童数がほぼ同じなのに、施設数は766施設も違う組があります。2021年の認可外保育施設利用児童数と施設数を47都道府県で比べ、近い組での食い違いを読み解きます。
 slug: unlicensed-nursery-children-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

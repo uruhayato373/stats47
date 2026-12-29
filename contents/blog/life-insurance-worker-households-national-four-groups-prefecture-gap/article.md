@@ -4,7 +4,7 @@ seoTitle: "生命保険など 都道府県ランキング 2019年｜預貯金と
 description: 勤労者世帯の生命保険などが多い県は、預貯金も多いのでしょうか。2019年の47都道府県を比べると、長崎県のように保険は上位でも預貯金は下位の県がありました。
 slug: life-insurance-worker-households-national-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

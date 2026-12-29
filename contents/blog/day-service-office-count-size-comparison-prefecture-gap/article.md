@@ -4,7 +4,7 @@ seoTitle: "通所介護事業所数 都道府県ランキング 訪問介護事�
 description: デイサービスが訪問介護を上回る県は少数派です。2023年の通所介護事業所数の1位と、訪問介護事業所数との差が県ごとにどう入れ替わるかを確かめます。
 slug: day-service-office-count-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

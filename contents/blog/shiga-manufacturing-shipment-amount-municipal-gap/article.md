@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等 滋賀県 市町村別の人口1人当たりの
 description: 住民1人当たりの製造品出荷額等で、滋賀県内の竜王町は5,769万円、大津市は129.2万円でした。市町ごとの開きと県全体の水準を、2023年の値で読み解きます。
 slug: shiga-manufacturing-shipment-amount-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

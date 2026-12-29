@@ -4,7 +4,7 @@ seoTitle: "最低居住面積水準以上世帯割合 都道府県ランキン�
 description: 住まいの広さの基準を満たす世帯は増えたのでしょうか。最低居住面積水準以上世帯割合の2023年1位と、2018年から2023年に増えた8都道府県、減った37都道府県の違いを整理します。
 slug: household-ratio-above-minimum-housing-area-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

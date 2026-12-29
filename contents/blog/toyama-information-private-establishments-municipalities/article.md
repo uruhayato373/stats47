@@ -4,7 +4,7 @@ seoTitle: "情報通信業事業所数（民営）富山県の市町村別、人
 description: 富山市は人口1万人当たり6.42事業所なのに、入善町は0事業所。2021年の富山県内14市町村で情報通信業の事業所がどれだけ偏っているかを、全国の中央値と比べて読み解きます。
 slug: toyama-information-private-establishments-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額（民営・宿泊業、飲食サービ
 description: 宿泊・飲食業で上位の県は情報通信業でも上位か。2020年の純付加価値額で上位10地域の重なりを調べ、兵庫県・静岡県・京都府・広島県のずれを、境目の差と大きな差に分けて読みます。
 slug: accommodation-food-services-private-net-value-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

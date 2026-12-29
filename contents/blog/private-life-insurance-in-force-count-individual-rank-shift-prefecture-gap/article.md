@@ -4,7 +4,7 @@ seoTitle: "民間生命保険保有契約件数 都道府県ランキング 件�
 description: 生命保険の契約件数が多い県は保障額も大きいのか。2024年度の件数と保険金額の47都道府県の順位を比べ、富山県など順位が大きく動く県と、範囲の違いに注意すべき点を読み解きます。
 slug: private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

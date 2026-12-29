@@ -4,7 +4,7 @@ seoTitle: "最高気温 都道府県ランキング 2024年｜最低気温との
 description: 夏の暑さで1位でも、冬の冷え込みで差が開くとは限りません。2024年の最高気温は熊本県が36.2℃で1位ですが、最低気温との差が最も大きいのは長野県でした。47都道府県の両端の値と順位を比べます。
 slug: highest-monthly-mean-daily-max-temperature-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

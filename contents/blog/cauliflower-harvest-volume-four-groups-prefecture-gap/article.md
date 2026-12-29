@@ -4,7 +4,7 @@ seoTitle: "カリフラワーの収穫量 都道府県ランキング｜レタ�
 description: 茨城県が2,660tで1位のカリフラワーも、レタスの産地とは重ならない県があります。2022年産の収穫量を中央値で4区分し、新潟県や東京都など順位が食い違う県を読み解きます。
 slug: cauliflower-harvest-volume-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

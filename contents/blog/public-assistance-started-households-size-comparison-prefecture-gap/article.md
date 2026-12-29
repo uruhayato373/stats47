@@ -4,7 +4,7 @@ seoTitle: "保護開始世帯数 都道府県ランキング 2023年度:生業�
 description: 多くの県では生業扶助の世帯数のほうが大きいのに、富山県は保護開始世帯数が2.13倍です。2023年度の47都道府県で、倍率の散らばりと順位の食い違いから外れ方を読みます。
 slug: public-assistance-started-households-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "高等学校生徒数 山梨県 市町村別|人口1,000人当たり�
 description: 山梨県の人口当たり高校生徒数は、市町村によって大きく開いています。高校が市内や町内にあるかどうかで、子育て世帯の通学環境がどう変わるのかを、2024年度の値で読み解きます。
 slug: yamanashi-high-school-students-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

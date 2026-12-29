@@ -4,7 +4,7 @@ seoTitle: "一般世帯平均人員数 都道府県ランキング 施設等の�
 description: 世帯の人数が多い県ほど、施設で暮らす人の実数は少ない傾向があります。一般世帯平均人員数1位の山形県から、東京都と福井県の逆向きの並びまで、2020年の47都道府県で確かめます。
 slug: avg-general-household-size-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

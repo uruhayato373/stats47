@@ -4,7 +4,7 @@ seoTitle: "外国人人口（人口10万人当たり）大阪府 市町村別と
 description: 大阪府の外国人人口が多い市区町村では、賃貸用の空き家率も高いのでしょうか。43市町村の外国人人口と38市町村の空き家率を並べ、全国の市区町村とは違う並び方と、食い違う市を読み解きます。
 slug: osaka-foreign-population-per-100k-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

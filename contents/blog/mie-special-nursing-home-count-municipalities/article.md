@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設数 三重県 市町村別|人口10万人当�
 description: 三重県で介護老人福祉施設がない市町村は川越町だけです。2023年の人口10万人当たりの施設数で24市町村を比べ、所在地ベースの数の読み方と、住民の利用先を調べる手順を整理します。
 slug: mie-special-nursing-home-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "自市区町村内通勤・通学者数の市区町村ランキング
 description: 同じ県でも、住んでいる町の中で通う人の多さは大きく違います。人口1,000人当たりの自市区町村内通勤・通学者数について、県内の最大と最小の差が大きい県と小さい県を市区町村別に読み解きます。
 slug: commuters-within-own-municipality-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

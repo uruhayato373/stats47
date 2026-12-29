@@ -4,7 +4,7 @@ seoTitle: "地方交付税割合 都道府県ランキング｜5〜9人事業所
 description: 地方交付税割合が高い県ほど、5〜9人の小さな事業所で働く人の割合も高い傾向があります。2021年度と2021年の47都道府県を比べ、傾向から外れる県も確かめます。
 slug: local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

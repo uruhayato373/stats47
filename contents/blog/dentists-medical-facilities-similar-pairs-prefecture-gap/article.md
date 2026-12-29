@@ -4,7 +4,7 @@ seoTitle: "医療施設歯科医師数 都道府県ランキング｜歯科医�
 description: 歯科医師数がほぼ並ぶ県でも、産科医師数に最大19人の開きが出る組があります。2022年の都道府県別データで、近い組の差と散布図で傾向から外れる県を読み解きます。
 slug: dentists-medical-facilities-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

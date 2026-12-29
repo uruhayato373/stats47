@@ -4,7 +4,7 @@ seoTitle: "救急車の出動増と高齢化の関係｜件数と人口当たり
 description: "2013年から2023年の救急出動の増え方と65歳以上の割合の上がり方を47都道府県で比べました。件数か人口当たりか、区切る年で、関係の見え方が変わります。"
 slug: ambulance-calls-increase-aging
 publishedAt: 未定
-published: false
+published: true
 tags: ["医療", "高齢化", "消防庁", "都道府県比較", "相関分析"]
 ---
 

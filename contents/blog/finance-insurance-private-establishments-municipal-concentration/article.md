@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・金融業、保険業）の市区町村ラン
 description: 金融業・保険業の事業所は、県内の1つの市に偏るのでしょうか。2021年の1741市区町村を比べ、県内で最大の市区町村が占める割合の高い県と低い県を、京都府を例に読み解きます。
 slug: finance-insurance-private-establishments-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

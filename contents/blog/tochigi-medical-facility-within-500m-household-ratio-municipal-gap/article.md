@@ -4,7 +4,7 @@ seoTitle: "医療機関まで500m未満の世帯の割合 栃木県の市町村�
 description: 医療機関が徒歩圏にある世帯の割合は、同じ栃木県内でも市町によって大きく違います。県内の分布の広がりを全国の市区町村と比べ、移住や高齢世帯の住まい選びでどの値を見ればよいかを読み解きます。
 slug: tochigi-medical-facility-within-500m-household-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

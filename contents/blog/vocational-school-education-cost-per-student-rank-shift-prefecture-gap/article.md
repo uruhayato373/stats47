@@ -4,7 +4,7 @@ seoTitle: "在学者1人当たり学校教育費（専修学校）の都道府�
 description: 専修学校で1位の福岡県は、小学校では44位にとどまります。2022年度の在学者1人当たり学校教育費を専修学校と小学校で比べ、順位が食い違う県と相関の弱さを読み解きます。
 slug: vocational-school-education-cost-per-student-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

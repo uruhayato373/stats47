@@ -4,7 +4,7 @@ seoTitle: "プロパンガス消費量 推移 都道府県別 2007年から2025�
 description: 家庭のプロパンガス消費量は2011年をピークに中央値が下がりました。2007年から2025年の県庁所在市の変化と、減り方が都市ごとに大きく異なる様子を読み解きます。
 slug: propane-gas-consumption-quantity-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

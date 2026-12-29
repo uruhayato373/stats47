@@ -4,7 +4,7 @@ seoTitle: "医療施設推計入院患者数 都道府県ランキング|入院�
 description: 入院患者数が近い県どうしでも、外来患者数が大きく開く組があります。2023年の生活習慣病の推計患者数で、近い39組の外来の差を調べ、愛知県と埼玉県の例を実数で読み解きます。
 slug: patient-survey-inpatients-lifestyle-disease-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

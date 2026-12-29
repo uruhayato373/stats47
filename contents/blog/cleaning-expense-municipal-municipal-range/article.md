@@ -4,7 +4,7 @@ seoTitle: "清掃費の市区町村ランキング 人口1人当たりの清掃�
 description: 同じ県の中で、人口1人当たりの清掃費が10万円以上開く県があります。2022年度の市区町村別の差を県ごとに比べ、島根県と富山県の分布から差の読み方を明らかにします。
 slug: cleaning-expense-municipal-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

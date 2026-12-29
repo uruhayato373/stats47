@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム従事者数 都道府県ランキング｜在�
 description: 軽費老人ホームの従事者数は、全47都道府県で在所者数を下回っています。従事者数1位の兵庫県と在所者数1位の北海道の食い違い、倍率の最大と最小の県から、人手の厚みを読み解きます。
 slug: low-cost-care-home-staff-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

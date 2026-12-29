@@ -4,7 +4,7 @@ seoTitle: "小規模保育事業所数 都道府県ランキング 2018年→202
 description: 小規模保育事業所は多くの県で増える一方、減った県もあります。2023年の1位は埼玉県の640所。2018年からの5年間で、どの県が増えたかを数字で確かめます。
 slug: small-scale-nursery-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

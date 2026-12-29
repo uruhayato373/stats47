@@ -4,7 +4,7 @@ seoTitle: "労働者数（一般）｜都道府県ランキング｜女性パー
 description: 労働者数が多い県ほどパートの給与も高いのか。2019年の47都道府県で、両方が上位の県と、奈良県・島根県のように食い違う県を比べて確かめます。
 slug: workers-general-upto2019-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

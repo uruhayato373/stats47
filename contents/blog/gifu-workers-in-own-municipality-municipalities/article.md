@@ -4,7 +4,7 @@ seoTitle: "自市区町村で従業している就業者数 岐阜県 市町村�
 description: 住んでいる市町村の中で働く人は、岐阜県内でどこまで差があるのか。高山市を軸に、34市町村の違いと人口当たりの値の読み方を2020年の数字で確かめます。
 slug: gifu-workers-in-own-municipality-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

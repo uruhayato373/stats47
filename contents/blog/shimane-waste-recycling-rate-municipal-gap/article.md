@@ -4,7 +4,7 @@ seoTitle: "ごみのリサイクル率 島根県 市町村別 島根県の市町
 description: 島根県内のごみのリサイクル率は、最も高い飯南町が55％、最も低い出雲市が8.2％です。県内の市町村がどれだけ散らばり、数字をどう読めばよいかを整理します。
 slug: shimane-waste-recycling-rate-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

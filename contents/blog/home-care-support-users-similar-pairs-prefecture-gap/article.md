@@ -4,7 +4,7 @@ seoTitle: "居宅介護支援事業利用者数 都道府県ランキング 近�
 description: 居宅介護支援の利用者数がほぼ同じでも、訪問介護の利用者数が1万人近く開く県の組があります。2023年の47都道府県で、千葉県と埼玉県などの食い違いを読み解きます。
 slug: home-care-support-users-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

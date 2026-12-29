@@ -4,7 +4,7 @@ seoTitle: "養護老人ホーム従事者数 都道府県ランキング 在所�
 description: 職員が多い県は入所者も多いのか。2023年の養護老人ホーム従事者数と在所者数を47都道府県で比べ、相関係数0.94の関係と、順位が最大10動く県を読み解きます。
 slug: care-home-yogo-staff-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

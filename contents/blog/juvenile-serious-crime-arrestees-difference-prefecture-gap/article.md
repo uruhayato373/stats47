@@ -4,7 +4,7 @@ seoTitle: "少年凶悪犯検挙人員 都道府県ランキング|少年以外�
 description: 凶悪犯の検挙人員のうち少年以外の分は、東京都の681人から徳島県の7人まで開きます。2023年の47都道府県で、少年の人数との関係と傾向から外れる県を読み解きます。
 slug: juvenile-serious-crime-arrestees-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

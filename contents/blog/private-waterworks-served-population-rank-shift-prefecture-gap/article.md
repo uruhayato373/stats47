@@ -4,7 +4,7 @@ seoTitle: "専用水道給水人口の都道府県ランキング 上水道給�
 description: 専用水道給水人口は福岡県が1位でも、上水道給水人口では8位にとどまります。2023年度の47都道府県で、2つの順位のずれと相関係数0.37の読み方を確かめます。
 slug: private-waterworks-served-population-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

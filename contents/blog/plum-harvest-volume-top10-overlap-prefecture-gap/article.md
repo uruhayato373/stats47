@@ -4,7 +4,7 @@ seoTitle: "すもも（プラム）の収穫量 都道府県ランキング｜�
 description: すももの産地は梅の産地と同じとは限りません。2020年の都道府県別の収穫量を比べ、上位10位以内が重なる5県と、福井県や北海道のように順位が大きく食い違う県、地方ごとの偏りを読み解きます。
 slug: plum-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

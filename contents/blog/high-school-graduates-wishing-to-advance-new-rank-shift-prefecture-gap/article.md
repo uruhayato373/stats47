@@ -4,7 +4,7 @@ seoTitle: "高等学校卒業者の進学希望者数 都道府県ランキン�
 description: 進学希望者数の1位は東京都の76,354人です。中学校卒業者の就職者数と並べると正の関係がありますが、規模と少数の揺れが読みを難しくします。2023年度の47都道府県で確かめます。
 slug: high-school-graduates-wishing-to-advance-new-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

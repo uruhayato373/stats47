@@ -4,7 +4,7 @@ seoTitle: "病院病床数 北海道 市町村別の分布(札幌市への集中
 description: 病院が1つもない町村が、北海道には71もあります。札幌市に集まる病床と、道内179市町村の分布を、全国や東京都・奈良県と見比べて読み解きます。
 slug: hokkaido-hospital-bed-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

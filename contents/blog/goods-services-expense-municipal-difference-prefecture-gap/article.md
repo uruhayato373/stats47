@@ -4,7 +4,7 @@ seoTitle: "物件費 都道府県ランキング 2022年度|土木費との差�
 description: 市町村の物件費は全47都道府県で土木費を上回りました。差の金額は東京都が最大で、差が小さい県は物件費の規模が小さい県と中規模の県に分かれます。2022年度の数値で読み解きます。
 slug: goods-services-expense-municipal-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

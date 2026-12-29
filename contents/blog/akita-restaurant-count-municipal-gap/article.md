@@ -4,7 +4,7 @@ seoTitle: "飲食店数 秋田県 市町村別｜秋田県の市町村の人口1
 description: 秋田県の飲食店の密度は、中ほどの市が横並びで、離れているのは両端だけです。仙北市と能代市の高さ、潟上市など低い側の町との距離を、2021年の市町村別データで読み解きます。
 slug: akita-restaurant-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

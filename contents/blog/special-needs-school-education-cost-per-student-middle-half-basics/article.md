@@ -4,7 +4,7 @@ seoTitle: "在学者1人当たり学校教育費（特別支援学校）の都�
 description: 特別支援学校の在学者1人当たり学校教育費は、1位の秋田県が13,740,626円で、小学校より両端の開きが大きい指標です。2022年度の47都道府県で、小学校との差と順位の食い違いを読み解きます。
 slug: special-needs-school-education-cost-per-student-middle-half-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

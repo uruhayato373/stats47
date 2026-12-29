@@ -4,7 +4,7 @@ seoTitle: "教育費を熊本県の市町村別に比較 人口1人当たりの�
 description: 熊本県内で教育費の開きは大きく、最も高い嘉島町と最も低い宇土市では3倍以上の差があります。27市町村の人口1人当たりの値から、県内の幅と読み違えやすい点を整理します。
 slug: kumamoto-education-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

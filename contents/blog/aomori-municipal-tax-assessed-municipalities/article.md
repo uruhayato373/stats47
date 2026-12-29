@@ -4,7 +4,7 @@ seoTitle: "市町村税徴収決定済額 青森県 市町村別|人口1人当�
 description: 人口1人当たりの市町村税で、六ヶ所村は青森県のほかの市町村から大きく離れています。県内26市町村の分布と全国での位置、読み違えやすい点を2018年度の値で整理します。
 slug: aomori-municipal-tax-assessed-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

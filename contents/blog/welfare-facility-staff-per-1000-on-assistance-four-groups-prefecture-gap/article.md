@@ -4,7 +4,7 @@ seoTitle: "保護施設従事者数 都道府県ランキング｜介護扶助�
 description: 保護施設従事者数の1位は島根県の18.6人ですが、介護扶助人員では41位でした。2023年度の47都道府県を比べ、従事者が手厚い県と介護扶助の多い県の重なりと食い違いを読み解きます。
 slug: welfare-facility-staff-per-1000-on-assistance-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

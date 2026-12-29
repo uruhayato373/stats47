@@ -4,7 +4,7 @@ seoTitle: "自給的農家数 岡山県 市町村別|岡山県の市町村の人
 description: 同じ岡山県でも自給的農家の多さには大きな開きがあります。人口1,000人当たりの自給的農家数を2019年の23市町村で比べ、小規模に農ある暮らしを探す人の読み方を整理します。
 slug: okayama-subsistence-farm-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "プロパンガスへの支出 推移 都道府県別 2000年から20
 description: 2000年に1位だった盛岡市は2025年に3位へ下がり、那覇市が1位になりました。プロパンガスへの支出の県庁所在市間の差が、2000年から2025年でどう変わったかを中央値と中央50%の幅で確かめます。
 slug: propane-gas-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

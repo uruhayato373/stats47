@@ -4,7 +4,7 @@ seoTitle: "マンモグラフィーの検査をする病院数 都道府県別�
 description: 検査病院数がほぼ同じなのに、分娩を扱う病院数が大きく違う県があります。マンモグラフィーの検査をする病院数が近い県どうしで分娩取扱病院数の差を比べ、最大の差と中央値の両方を2023年のデータで確かめます。
 slug: mammography-hospital-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

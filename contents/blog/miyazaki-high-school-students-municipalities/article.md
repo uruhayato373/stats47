@@ -4,7 +4,7 @@ seoTitle: "高等学校生徒数 宮崎県 市町村別の人口1,000人当た�
 description: 宮崎県には、町内の高校生徒数が0人と数えられる町が3つあります。人口1,000人当たりの値を市町村別に比べ、0人の意味と、住民の通学先と取り違えやすい点を整理します。
 slug: miyazaki-high-school-students-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

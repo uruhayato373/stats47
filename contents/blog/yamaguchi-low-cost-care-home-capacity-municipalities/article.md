@@ -4,7 +4,7 @@ seoTitle: "軽費老人ホーム定員数 山口県 市町村別 人口1万人�
 description: 山口県の軽費老人ホームの定員は、人口1万人当たり0人から45.89人まで開いています。定員が0人の市町と多い町の違いを、県内16市町村の比較から読み解きます。
 slug: yamaguchi-low-cost-care-home-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

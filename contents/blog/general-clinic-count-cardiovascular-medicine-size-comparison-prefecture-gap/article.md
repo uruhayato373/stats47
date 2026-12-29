@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング|循環�
 description: 循環器内科を標榜する診療所と病院は、どちらが多いのでしょうか。2023年の47都道府県では、診療所が多い県が46地域、病院が多い県は高知県の1県でした。差と倍率の両面から県ごとの違いを読み解きます。
 slug: general-clinic-count-cardiovascular-medicine-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

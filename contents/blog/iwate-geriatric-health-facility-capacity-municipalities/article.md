@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設定員数 岩手県 市町村別の比較｜�
 description: 岩手県の23市町村で、老健の定員が人口の割に最も多い八幡平市は12.23人、紫波町はゼロです。同じ県内で施設の近さがどれだけ違うかを、2023年の値から読み解きます。
 slug: iwate-geriatric-health-facility-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

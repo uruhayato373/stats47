@@ -4,7 +4,7 @@ seoTitle: "専用住宅の1畳当たり家賃（給与住宅）都道府県ラ�
 description: 給与住宅の1畳当たり家賃は、2023年の47都道府県すべてで民営借家を下回りました。差が最大の東京都から最小の宮崎県まで、住まい探しの目安になる開きを読み解きます。
 slug: rent-per-tatami-company-housing-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

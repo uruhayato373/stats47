@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（徒歩）の市区町村ランキン
 description: 人口が同じ規模でも、歩いて通う人の多さは大きく分かれます。人口20万人以上30万人未満の48市区を2020年の人口1,000人当たりで比べ、最大と最小の開きと読み方を整理します。
 slug: commute-on-foot-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

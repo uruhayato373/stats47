@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり畳数（持ち家・主世帯）の都道府県ラ�
 description: 持ち家と借家の広さの差は、県によって大きく違います。2023年の1世帯当たり畳数を比べ、差が最大の富山県と最小の鹿児島県の違いを、持ち家の畳数を軸に読み解きます。
 slug: tatami-per-main-household-owner-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

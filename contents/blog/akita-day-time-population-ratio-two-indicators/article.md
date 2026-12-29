@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 秋田県 市町村別の分布と財政力指�
 description: 昼間に人が集まる市町村は、財政にも余力があるのでしょうか。秋田県の25市町村で昼夜間人口比率と財政力指数を並べ、県内では比較的はっきり連動して見える一方で例外もあること、全国の市区町村とは並び方が違うことを確かめます。
 slug: akita-day-time-population-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

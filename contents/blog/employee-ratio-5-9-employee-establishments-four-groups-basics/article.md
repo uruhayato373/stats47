@@ -4,7 +4,7 @@ seoTitle: "5〜9人事業所の従業者割合 都道府県ランキング｜事
 description: 東京都は5〜9人事業所の従業者割合が最下位なのに、事業所の割合では12位です。2021年の47都道府県で、働く人の分布と事業所の分布がどれだけずれるかを比べます。
 slug: employee-ratio-5-9-employee-establishments-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

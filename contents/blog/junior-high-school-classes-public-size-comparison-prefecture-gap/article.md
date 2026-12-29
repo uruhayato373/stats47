@@ -4,7 +4,7 @@ seoTitle: "中学校学級数（公立）の都道府県ランキング｜私立
 description: 公立中学の学級数は、47都道府県のどこでも私立を上回ります。2024年度の1位は東京都、最下位は鳥取県です。公立と私立の差が大きい県と小さい県を比べ、中学受験を考える保護者向けに読み方を整理します。
 slug: junior-high-school-classes-public-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

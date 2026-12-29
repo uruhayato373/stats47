@@ -4,7 +4,7 @@ seoTitle: "ブロッコリーの収穫量 都道府県ランキング｜カリ�
 description: ブロッコリーの収穫量で1位の北海道が、カリフラワーでは20位にとどまります。多くの県が小さな産地である2022年の47都道府県を比べ、重なる産地と順位が食い違う県を整理します。
 slug: broccoli-harvest-volume-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

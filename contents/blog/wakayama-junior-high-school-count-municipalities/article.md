@@ -4,7 +4,7 @@ seoTitle: "中学校数 和歌山県 市町村別 人口10万人当たりの中�
 description: 中央値は高いのに、岩出市の値は県内で最も低い。和歌山県の17市町村で人口10万人当たりの中学校数を比べ、市町村差の読み方を確かめます。
 slug: wakayama-junior-high-school-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

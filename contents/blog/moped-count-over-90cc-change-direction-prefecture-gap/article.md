@@ -4,7 +4,7 @@ seoTitle: "90cc超の原動機付自転車台数 都道府県ランキング｜5
 description: 90cc超の原付は全47都道府県で増え、50cc以下は全県で減っています。2019年度から2024年度の変化を、福井県・石川県・富山県の例とあわせて読み解きます。
 slug: moped-count-over-90cc-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

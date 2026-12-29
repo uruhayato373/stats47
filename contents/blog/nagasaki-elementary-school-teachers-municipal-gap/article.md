@@ -4,7 +4,7 @@ seoTitle: "小学校教員数 長崎県 市町村別|長崎県の市町村の人
 description: 長崎県内で人口当たりの小学校教員数を市町村別に比べると、島の市と県庁所在市の間に大きな開きがあります。県内の分布を全国の市区町村と並べ、差の読み方と自分の町の調べ方を整理します。
 slug: nagasaki-elementary-school-teachers-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

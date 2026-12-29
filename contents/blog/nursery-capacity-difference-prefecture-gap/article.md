@@ -4,7 +4,7 @@ seoTitle: "保育所等の定員数 都道府県ランキング｜保育士数�
 description: 保育所の定員は、47都道府県のすべてで保育士数を上回っています。2023年の保育所等の定員数と保育士数を比べ、倍率が最大の岐阜県と最小の宮城県の違いを実数で示します。
 slug: nursery-capacity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

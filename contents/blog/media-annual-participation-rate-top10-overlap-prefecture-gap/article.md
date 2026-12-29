@@ -4,7 +4,7 @@ seoTitle: "テレビ・ラジオ・新聞・雑誌行動者率 都道府県ラ�
 description: 上位10が重なるのは北海道だけです。テレビ・新聞などの行動者率が高い県ほど旅行をする人の割合は低い傾向があり、相関係数は -0.64 です。東京都や青森県の正反対の並びと、傾向から外れる北海道を実数で読み解きます。
 slug: media-annual-participation-rate-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

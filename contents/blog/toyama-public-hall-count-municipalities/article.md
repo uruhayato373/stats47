@@ -4,7 +4,7 @@ seoTitle: "公民館数 富山県 市町村別の人口10万人当たりの比�
 description: 富山県の14市町村で、人口10万人当たりの公民館数に大きな開きがありました。南砺市と射水市が0館となった背景を、市町村の値の分布から読み解きます。
 slug: toyama-public-hall-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

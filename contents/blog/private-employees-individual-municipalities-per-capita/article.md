@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・個人事業所）の市区町村ランキン
 description: 総数1位でも人口当たりでは168位に下がります。2021年の民営・個人事業所の従業者数を市区町村別に、総数と人口1,000人当たりで比べ、開業を考える人の読み方を整理します。
 slug: private-employees-individual-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

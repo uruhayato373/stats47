@@ -4,7 +4,7 @@ seoTitle: "建設・採掘従事者数 都道府県ランキング 農林漁業�
 description: 建設・採掘従事者数で1位の東京都は、農林漁業従事者数では37位です。2020年の47都道府県で、2つの職業の人数の順位がどれだけ食い違うかを、相関係数0.35と県ごとの順位差から読み解きます。
 slug: construction-mining-workers-from2010-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "社会福祉費 岩手県 市町村別｜人口1人当たりの社会
 description: 岩手県内で住民1人当たりの社会福祉費が最も高い一戸町は11.01万円で、最も低い滝沢市の2.38倍でした。23市町村の分布と、県内の差の大きさを読み解きます。
 slug: iwate-social-welfare-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

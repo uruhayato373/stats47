@@ -4,7 +4,7 @@ seoTitle: "雇用者数 三重県 市町村別 正規の職員・従業員の人
 description: 三重県内でも正規で働く人の多さには大きな開きがあります。川越町を軸に、24市町の2020年の人口1,000人当たりの正規の職員・従業員数の差を読み解きます。
 slug: mie-regular-employees-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

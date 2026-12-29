@@ -4,7 +4,7 @@ seoTitle: "生まれたときから同じ場所に住む人の割合 宮城県 �
 description: 宮城県の中でも、生まれた土地に住み続ける人の割合は町ごとに大きく開いています。2025年の国勢調査から、35市町村の定着度の差と、数字の読み方を整理します。
 slug: miyagi-residence-since-birth-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

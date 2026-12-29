@@ -4,7 +4,7 @@ seoTitle: "ほうれんそうへの支出 推移 都道府県別 ほうれんそ
 description: 山形市が4,316円で1位だった2000年から、2025年の富山市まで、ほうれんそうへの支出の1位は7回入れ替わりました。25年間の推移と、県庁所在市ごとの動きの違いを読み解きます。
 slug: spinach-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

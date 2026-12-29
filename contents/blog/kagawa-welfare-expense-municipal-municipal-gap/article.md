@@ -4,7 +4,7 @@ seoTitle: "民生費 香川県 市町村別 人口1人当たりの民生費(市�
 description: 香川県内の民生費は、まんのう町が22.67万円、宇多津町が14.86万円と両端で大きく離れる一方、中央50%はわずか0.88万円の幅でした。県内の位置と全国の位置から、福祉負担の差の読み方を確かめます。
 slug: kagawa-welfare-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

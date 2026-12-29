@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数 佐賀県 市町村別の人口1,000�
 description: 佐賀県内に有料老人ホームの定員が0人の町はあるのか。2023年の人口1,000人当たり定員数を市町村別に比べ、県内の分布の形と、定員が少ない町の数字の読み方を整理します。
 slug: saga-paid-nursing-home-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

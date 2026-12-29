@@ -4,7 +4,7 @@ seoTitle: "持ち家比率 山形県 市町村別 (社会・人口統計体系)"
 description: 山形県内の持ち家比率は、尾花沢市の89.8％から山形市の62.5％まで広がっています。県内16市町村の分布を読み、住まい探しでどの値を確かめるべきかを明らかにします。
 slug: yamagata-owner-occupied-housing-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

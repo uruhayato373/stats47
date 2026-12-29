@@ -4,7 +4,7 @@ seoTitle: "山梨県の市町村別ごみ処理量｜人口1,000人当たりの�
 description: 山梨県内でも、人口1,000人当たりのごみ処理量には市町村ごとに大きな開きがあります。人口1万人以上の18市町村を比べ、観光地の数字の読み方と県内の分布を整理します。
 slug: yamanashi-waste-treated-total-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

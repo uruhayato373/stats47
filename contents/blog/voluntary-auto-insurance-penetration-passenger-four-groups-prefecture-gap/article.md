@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険普及率（搭乗者傷害）都道府県ラン
 description: 搭乗者傷害で上位なのに、車両では最下位になる県があります。2021年度の任意自動車保険普及率を47都道府県で比べ、2つの特約で順位が食い違う県を中央値と散布図から読み解きます。
 slug: voluntary-auto-insurance-penetration-passenger-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

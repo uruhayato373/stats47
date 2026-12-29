@@ -4,7 +4,7 @@ seoTitle: "財政力指数 京都府 市町村別の差と全国との比較(市
 description: 京都府の市町村では、自前の税収で行政をまかなう力に大きな開きがあります。最も高い久御山町は1.16、最も低い伊根町は0.1です。府内の差を全国の市区町村と比べて読み解きます。
 slug: kyoto-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

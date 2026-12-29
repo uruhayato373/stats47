@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 福岡県 市町村別の比較 人口1,000人�
 description: 埋め立てるごみが0tの市町村が13ある一方、福岡市は46.96tです。人口1,000人当たりの最終処分量を、県内の分布と全国の市区町村との比較から読み解きます。
 slug: fukuoka-garbage-final-disposal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

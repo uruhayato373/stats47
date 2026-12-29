@@ -4,7 +4,7 @@ seoTitle: "転入超過数（65歳以上）の市区町村ランキング｜県�
 description: 高齢者の転入超過は、同じ県の中でも市区町村で正負が大きく分かれます。2025年の65歳以上の転入超過数を市区町村別に比べ、県内の差が大きい県と小さい県を明らかにします。
 slug: net-migration-aged-65-plus-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

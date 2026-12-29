@@ -4,7 +4,7 @@ seoTitle: "世帯主こづかいへの支出 都道府県ランキング 使途�
 description: 世帯主こづかいへの支出は、2025年の家計調査で全47市が使途不明のこづかいを下回りました。差が最大の盛岡市と最小の福井市を比べ、自分の地域の読み方を示します。
 slug: household-head-allowance-consumption-expenditure-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "健康診断受診者数（保健所及び市区町村実施分）の
 description: 結核健診の受診者数がほぼ同じでも、乳幼児保健指導数が大きく違う県があります。2023年度の47都道府県で、受診者数が近い組の差の幅と、傾向から外れる県を読み解きます。
 slug: health-checkup-recipients-tuberculosis-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

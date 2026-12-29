@@ -4,7 +4,7 @@ seoTitle: "売上金額 都道府県ランキング｜複合サービス事業�
 description: 売上1位の北海道は、付加価値では東京都に首位を譲ります。2020年の複合サービス事業を47都道府県で比べ、順位が大きくずれた沖縄県や鹿児島県も取り上げます。
 slug: compound-services-private-sales-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合 奈良県 市町村別�
 description: 奈良県内で高齢者の一人暮らしが多い村と少ない町は、同じ県なのにどれほど違うのでしょうか。上北山村の34％から広陵町の10.1％まで、39市町村の差と読み方を整理します。
 slug: nara-single-person-household-old-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・卸売業）都道府県ランキング｜小
 description: 東京都だけが卸売業の従業者数で小売業を上回ります。2021年の民営事業所の従業者数を47都道府県で比べ、卸売業が小売業の何倍かと、県ごとの違いを読み解きます。
 slug: wholesale-private-employees-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

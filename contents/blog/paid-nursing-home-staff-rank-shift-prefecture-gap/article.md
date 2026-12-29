@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム従事者数 都道府県ランキング｜介�
 description: 有料老人ホームで働く常勤の人が多い県が、特別養護老人ホームなどでも多いとは限りません。2023年の47都道府県で、沖縄県や新潟県など順位が大きくずれる県を確かめます。
 slug: paid-nursing-home-staff-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

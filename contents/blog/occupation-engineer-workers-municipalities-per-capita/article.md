@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（技術者）の市区町村ランキング 20
 description: 技術者の総数1位と人口1,000人当たり1位は別の市町でした。2020年の市区町村別データから、総数と人口当たりで顔ぶれが入れ替わる様子と、規模帯ごとの傾向を読み解きます。
 slug: occupation-engineer-workers-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

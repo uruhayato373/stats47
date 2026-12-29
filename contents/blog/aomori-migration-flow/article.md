@@ -4,7 +4,7 @@ seoTitle: "青森県の転入・転出 2025年 住民基本台帳人口移動報
 description: 青森県は2025年、転出が転入を4,542人上回りました。減少が大きい相手と、わずかに増える相手はどこかを、47都道府県間の転入・転出から読み解きます。
 slug: aomori-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

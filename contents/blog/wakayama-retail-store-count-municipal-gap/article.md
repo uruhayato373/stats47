@@ -4,7 +4,7 @@ seoTitle: "小売店数 和歌山県 市町村別の差 人口1,000人当たり�
 description: 同じ和歌山県でも、店の多さは御坊市の18.23店と岩出市の6.35店で大きく開きます。県内の順番と全国の順番を分けて、市町村ごとの小売店数の読み方を整理します。
 slug: wakayama-retail-store-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

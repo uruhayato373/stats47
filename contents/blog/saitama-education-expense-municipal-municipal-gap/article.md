@@ -4,7 +4,7 @@ seoTitle: "教育費 埼玉県 市町村別｜埼玉県の市町村の人口1人
 description: さいたま市と上尾市では、住民1人当たりの教育費に大きな開きがあります。2022年度の59市町村を比べ、真ん中の半分の差が全国の都道府県で最も狭い点と、数字の読み方を整理します。
 slug: saitama-education-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

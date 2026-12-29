@@ -4,7 +4,7 @@ seoTitle: "ごぼうの収穫量 都道府県ランキング|ほうれんそう�
 description: ごぼうの主産地とほうれんそうの主産地は同じ県なのでしょうか。2022年産の収穫量で、上位10県の重なりと、青森県など順位が大きく食い違う県を確かめます。
 slug: burdock-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

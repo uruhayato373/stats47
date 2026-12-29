@@ -4,7 +4,7 @@ seoTitle: "保健衛生費の市区町村ランキング 人口1人当たりの�
 description: 同じ20万人台の市区でも、住民1人当たりの保健衛生費は1.75万円から5.25万円まで開きます。2022年度の47市区を比べ、差の大きさと分布の読み方を整理します。
 slug: public-health-expense-municipal-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

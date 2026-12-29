@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者比率 山口県の市町村別ランキング�
 description: 山口県内で第3次産業の就業者比率が最も高い山口市と最も低い阿武町の間には大きな開きがあります。県内19市町村の分布を全国の市区町村や静岡県・大阪府と比べ、市町ごとの差の読み方を解説します。
 slug: yamaguchi-employed-people-ratio-tertiary-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

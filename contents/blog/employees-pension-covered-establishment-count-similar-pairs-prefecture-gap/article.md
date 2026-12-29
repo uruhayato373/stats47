@@ -4,7 +4,7 @@ seoTitle: "厚生年金保険適用事業所数 都道府県ランキング｜�
 description: 厚生年金の適用事業所数がほぼ同じ県でも、訪問介護事業所数は376所も開くことがあります。2022年度と2022年の47都道府県を比べ、近い組での差と傾向から外れる県を読み解きます。
 slug: employees-pension-covered-establishment-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

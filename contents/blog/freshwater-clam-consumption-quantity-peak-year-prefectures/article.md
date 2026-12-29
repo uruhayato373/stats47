@@ -4,7 +4,7 @@ seoTitle: "しじみ消費量 推移 都道府県｜2007年から2025年の中�
 description: しじみの購入量は本当に減ったのでしょうか。47地域の中央値は2010年の421gから2025年の188gへ下がり、都市ごとのピークや減り方には差があります。2007年から2025年の推移を読み解きます。
 slug: freshwater-clam-consumption-quantity-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

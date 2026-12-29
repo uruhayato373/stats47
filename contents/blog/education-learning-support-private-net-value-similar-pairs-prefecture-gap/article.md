@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額（民営・教育、学習支援業）
 description: 教育・学習支援業の付加価値額が近い県どうしでも、千葉県と京都府は医療・福祉が643,490百万円開きます。近い34組の差の中央値は74,301百万円で、この1組は例外です。2020年の47都道府県を実数で読み解きます。
 slug: education-learning-support-private-net-value-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "大型小売店数 鳥取県 市町村別の差と人口1万人当た
 description: 鳥取県内には大型店が多い市と、1つもない町が並んでいます。米子市の1.91事業所から5町の0事業所まで、2021年の人口1万人当たりの市町村別の段差を読み解きます。
 slug: tottori-large-retail-store-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

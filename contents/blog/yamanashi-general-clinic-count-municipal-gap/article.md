@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 山梨県 市町村別の人口1万人当たり施
 description: 同じ山梨県でも、身近な診療所の数は市町村でここまで違います。人口1万人当たりの一般診療所数を市町村別に比べ、多い町と少ない市の顔ぶれ、数字を読み違えやすい点を整理します。
 slug: yamanashi-general-clinic-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

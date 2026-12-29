@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自家用車）埼玉県の市町村
 description: 埼玉県の中で、自家用車通勤・通学の多さは小鹿野町と蕨市で大きく開きます。2020年の市町村別の値から、秩父地域と県南部の違いを読み解きます。
 slug: saitama-commute-by-car-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

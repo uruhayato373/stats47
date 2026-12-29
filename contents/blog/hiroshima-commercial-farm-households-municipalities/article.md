@@ -4,7 +4,7 @@ seoTitle: "販売農家数 広島県 市町村別の人口1,000人当たり比�
 description: 広島県の中で、販売農家が人口に対して多い地域と少ない地域の開きは想像以上です。庄原市を中心に、20市町の2019年の値から県内の差の読み方を明らかにします。
 slug: hiroshima-commercial-farm-households-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

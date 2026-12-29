@@ -4,7 +4,7 @@ seoTitle: "飲食料品小売業売場面積 都道府県ランキング 各種�
 description: 飲食料品小売業と各種商品小売業の売場面積は、県によって大小が入れ替わるのでしょうか。2021年の47都道府県を比べ、差の大きさと倍率、順位が食い違う県を読み解きます。
 slug: food-retail-floor-area-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

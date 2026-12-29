@@ -4,7 +4,7 @@ seoTitle: "就業者数（電気・ガス・熱供給・水道業）都道府県
 description: 34地域で就業者が減るなか、東京都は2,461人増え、福島県は1,407人減りました。2015年から2020年にかけて、電気・ガス・熱供給・水道業の就業者数が47都道府県でどう動いたかを比べます。
 slug: employed-persons-utilities-from2010-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

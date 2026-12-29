@@ -4,7 +4,7 @@ seoTitle: "人工死産率の都道府県ランキング【2023年】死産率�
 description: 47都道府県のすべてで人工死産率は死産率を下回りました。2023年の人工死産率1位は北海道の14.9出産千対で、死産に占める人工死産の割合は県ごとに0.37倍から0.62倍まで開きます。
 slug: induced-stillbirth-rate-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

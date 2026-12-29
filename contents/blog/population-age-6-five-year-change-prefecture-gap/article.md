@@ -4,7 +4,7 @@ seoTitle: "6歳人口 都道府県ランキング 2020年: 2015年からの増�
 description: 6歳人口が増えた地域は全国で1つだけでした。2015年から2020年の変化を47都道府県で比べ、人数では都市圏、率では中位以下の県で減少が目立つことを読み解きます。
 slug: population-age-6-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

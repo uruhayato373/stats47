@@ -4,7 +4,7 @@ seoTitle: "柔道・剣道・柔剣道場数 都道府県ランキング｜野�
 description: 柔道・剣道場の数がほぼ同じ県でも、野球場・ソフトボール場の数が大きく開く組があります。2021年の47都道府県で、順位差2以内の近い組の差と2指標の相関を読み解きます。
 slug: judo-kendo-hall-count-public-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

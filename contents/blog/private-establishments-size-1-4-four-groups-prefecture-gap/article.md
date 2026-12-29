@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・従業者1～4人）都道府県ランキン�
 description: 零細事業所の数が多い県ほど、医療・福祉の事業所も多いのでしょうか。2021年の47都道府県を比べると、東京都の24.29倍という開きと、ほぼ一直線に並ぶ関係が見えてきます。
 slug: private-establishments-size-1-4-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

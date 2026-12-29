@@ -4,7 +4,7 @@ seoTitle: "カーテンへの支出 都道府県ランキング 寝具類との�
 description: カーテンに多く使う市が、寝具では下位に回ることがあります。2025年の県庁所在市で、カーテンへの支出と寝具類への支出の順位がどれだけずれるかを、宮崎市・奈良市・岡山市の例とともに読み解きます。
 slug: curtain-consumption-expenditure-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

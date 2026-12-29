@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・従業者50～99人）都道府県ランキ�
 description: 規模別の事業所数がほぼ同じでも、小売業は5,021事業所開く組があります。近い県の差は中央値1,031事業所と小さい組が多く、2021年の47都道府県で傾向から外れる県を読み解きます。
 slug: private-establishments-size-50-99-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

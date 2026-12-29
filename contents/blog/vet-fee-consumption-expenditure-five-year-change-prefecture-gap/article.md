@@ -4,7 +4,7 @@ seoTitle: "動物病院代への支出 都道府県別ランキング 2025年と
 description: 動物病院代への支出が1位の北海道は18,939円、最下位の富山県は1,891円でした。2020年から2025年の県庁所在市の増減と、青森市や横浜市の大きな変動を読み解きます。
 slug: vet-fee-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・学術研究、専門・技術サービス業
 description: 専門・技術サービス業の売上は、県内で最大の市区町村にどこまで偏るのでしょうか。2020年の市区町村別の値から、大阪府大阪市や山口県山口市などの違いを読み解きます。
 slug: professional-services-private-sales-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯の割合 埼玉県の市町村別
 description: 埼玉県内で高齢の単独世帯の割合が最も高いのは東秩父村の20.8％、最も低いのは戸田市の7％です。2025年の63市町村を比べ、高い町村と低い市、全国での位置、数字の読み方を明らかにします。
 slug: saitama-single-person-household-old-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

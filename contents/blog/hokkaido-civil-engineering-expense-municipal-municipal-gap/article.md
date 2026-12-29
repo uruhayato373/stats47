@@ -4,7 +4,7 @@ seoTitle: "土木費 北海道 市町村別の差|人口1人当たりの土木�
 description: 最も高い砂川市と最も低い七飯町の間で、住民1人当たりの土木費が大きく開いています。2022年度の北海道54市町村を比べ、道内の差の大きさと数字の読み方を整理します。
 slug: hokkaido-civil-engineering-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

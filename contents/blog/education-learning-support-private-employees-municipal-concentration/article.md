@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・教育、学習支援業）の市区町村ラ
 description: 教育・学習支援業の民営従業者は県内の最大都市に集まるのか、分散するのか。県内で最大の市区町村が占める割合を2021年の値で比べ、集中する県と分散する県の違いと読み方を明らかにします。
 slug: education-learning-support-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "保護開始世帯数（その他の世帯）都道府県ランキン
 description: 保護開始世帯数（その他の世帯）が近い県どうしでも、高齢者世帯の保護開始は最大54世帯離れます。2023年度の47都道府県で、近い組の差の中央値と、順位が食い違う県を読み解きます。
 slug: public-assistance-started-households-other-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "睡眠が6時間未満の人の割合 都道府県ランキング｜�
 description: 睡眠が6時間未満の人が最も多いのは大阪府の38.6％です。悩みやストレスがある人の割合と並べると、両方が高い地域と食い違う地域が見えてきます。2022年の47都道府県で確かめます。
 slug: sleep-under-6hours-rate-12plus-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

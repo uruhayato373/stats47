@@ -4,7 +4,7 @@ seoTitle: "感冒薬への支出 都道府県別ランキング 2020年から202
 description: 感冒薬への支出は5年で40地域が増え、高知市は2,000円も上がりました。2020年から2025年の県庁所在市の変化と、2020年の水準による伸びの違いを読み解きます。
 slug: cold-medicine-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

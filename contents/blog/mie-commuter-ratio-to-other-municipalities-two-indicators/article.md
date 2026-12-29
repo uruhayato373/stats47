@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 三重県 市町村別と持ち�
 description: 通勤が多い町ほど家は広いのか。三重県の19市町村で見ると、全国の市区町村とは逆向きの弱い右上がりでした。伊賀市といなべ市の例外も、散布図と順位から読み解きます。
 slug: mie-commuter-ratio-to-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "15歳未満人口割合（男女計）石川県 市町村別の差を
 description: 石川県の市町で子どもの割合は大きく開いています。川北町の14.77％から珠洲市の5.93％までの差を全国の分布と並べ、能登の市町に低い側が集まる点まで読み解きます。
 slug: ishikawa-young-population-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

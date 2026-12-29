@@ -4,7 +4,7 @@ seoTitle: "奈良県の転入・転出 2025年 都道府県間の人口移動と
 description: 奈良県は2025年に差し引き1,070人の転出超過でした。大阪府とはほぼ釣り合う一方、東京都では転出が転入を846人上回り、三重県からは173人増えています。相手先ごとの収支を読み解きます。
 slug: nara-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

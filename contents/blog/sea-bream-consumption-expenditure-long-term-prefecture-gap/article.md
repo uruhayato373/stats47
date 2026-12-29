@@ -4,7 +4,7 @@ seoTitle: "たいへの支出 推移 都道府県ランキング｜2000年から
 description: 2000年に18.5倍あったたいへの支出の最大と最小の比は、2025年に7.39倍まで縮みました。ただし中央値も下がっています。県庁所在市の佐賀市・福岡市・静岡市の動きと、増えた5市から、縮小の中身を読みます。
 slug: sea-bream-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

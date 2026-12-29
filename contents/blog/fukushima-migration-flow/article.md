@@ -4,7 +4,7 @@ seoTitle: "福島県の転入・転出 都道府県間の人口移動 2025年(�
 description: 2025年、福島県は他の都道府県との住民票の移動で差し引き7,197人の減となりました。東京都との差し引きは-2,174人です。転入・転出の相手先ごとの向きを読み解きます。
 slug: fukushima-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

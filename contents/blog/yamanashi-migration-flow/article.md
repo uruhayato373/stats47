@@ -4,7 +4,7 @@ seoTitle: "山梨県の転入・転出 2025年｜山梨県からの転出者数�
 description: 山梨県は2025年に862人の転出超過でした。住民票の移動を相手の都道府県別に見て、人が減る相手と増える相手がどこにあるかを明らかにします。
 slug: yamanashi-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

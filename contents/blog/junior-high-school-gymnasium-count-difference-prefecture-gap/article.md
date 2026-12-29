@@ -4,7 +4,7 @@ seoTitle: "中学校体育館設置箇所数 都道府県ランキング｜小�
 description: 中学校の体育館は、どの都道府県でも小学校より少ないのでしょうか。2024年の中学校体育館設置箇所数で1位の東京都を起点に、小学校との差と比率を47都道府県で比べ、傾向から外れる県も確かめます。
 slug: junior-high-school-gymnasium-count-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

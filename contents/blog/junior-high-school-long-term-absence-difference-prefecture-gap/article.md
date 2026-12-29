@@ -4,7 +4,7 @@ seoTitle: "中学校長期欠席生徒数 都道府県ランキング｜病気�
 description: 東京都の中学校長期欠席は2023年度に25,796人で1位です。病気以外の理由による人数と、病気による欠席の何倍かという倍率が都道府県でどれだけ散らばるかを、倍率の高い県と低い県の実数で読み解きます。
 slug: junior-high-school-long-term-absence-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

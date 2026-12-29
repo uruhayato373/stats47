@@ -4,7 +4,7 @@ seoTitle: "茨城県と栃木県の違い｜住居の物価 (全国=100)・空�
 description: 住居の物価の順番は、茨城県と栃木県で大きく分かれます。暮らしのお金・住まい・気候・産業を比べ、違う点と似ている点を整理します。
 slug: ibaraki-vs-tochigi-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

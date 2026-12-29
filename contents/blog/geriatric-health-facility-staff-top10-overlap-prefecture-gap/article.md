@@ -4,7 +4,7 @@ seoTitle: "介護老人保健施設従事者数 都道府県ランキング 老�
 description: 老健で東京都が12,085人の1位でも、介護療養型では香川県が3位に入ります。2023年の2指標を比べ、上位10位の重なりと順位が食い違う県を読み解きます。
 slug: geriatric-health-facility-staff-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

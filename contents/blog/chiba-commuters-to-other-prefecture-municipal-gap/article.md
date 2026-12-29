@@ -4,7 +4,7 @@ seoTitle: "他県への通勤・通学者数 千葉県 市町村別の人口1,00
 description: 同じ千葉県でも、他県へ通う人の多さは市町村で大きく割れます。県内で最も高い浦安市と最も低い鴨川市の開きを、全国の市区町村の分布と比べて読み解き、住まい選びでの見方を整理します。
 slug: chiba-commuters-to-other-prefecture-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

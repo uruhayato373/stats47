@@ -4,7 +4,7 @@ seoTitle: "中華麺消費量 推移 都道府県|2007年から2025年、中央�
 description: 中華麺の購入量は、47地域の中央値で見ると2020年の9,510gから2025年は8,203gへ下がりました。2007年から2025年の推移で、転換の年と地域ごとの違いを読み解きます。
 slug: chinese-noodles-consumption-quantity-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

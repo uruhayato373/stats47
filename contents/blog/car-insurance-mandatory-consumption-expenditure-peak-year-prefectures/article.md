@@ -4,7 +4,7 @@ seoTitle: "自動車保険料(自賠責)への支出 推移 都道府県 2000年
 description: 自賠責保険料への支出は、47地域の中央値で2019年に山を迎え、2020年と2025年はそれより低くなりました。2000年からの推移を県庁所在市ごとに追い、高知市の急減と鹿児島市の上昇という食い違いを読み解きます。
 slug: car-insurance-mandatory-consumption-expenditure-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

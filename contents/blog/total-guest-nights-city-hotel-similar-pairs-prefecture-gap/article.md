@@ -4,7 +4,7 @@ seoTitle: "延べ宿泊者数（シティーホテル）都道府県ランキン
 description: シティーホテルの宿泊者数が近い県どうしでも、リゾートホテルでは最大9,744,560人泊の差がつきます。2024年の47都道府県で近い26組を調べ、兵庫県と千葉県の食い違いを読み解きます。
 slug: total-guest-nights-city-hotel-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

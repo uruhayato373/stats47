@@ -4,7 +4,7 @@ seoTitle: "消火栓数 都道府県別ランキング2022年度｜5年で増減
 description: 消火栓数は5年で37地域が増え、10地域が減りました。1位の大阪府と最下位の島根県の差、高知県の急増と山形県・和歌山県の減少を、2017年度との比較で読み解きます。
 slug: fire-hydrant-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

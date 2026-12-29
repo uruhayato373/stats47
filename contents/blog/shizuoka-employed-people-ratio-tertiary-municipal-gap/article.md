@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者比率 静岡県 市町村別の差と熱海市
 description: 静岡県内で働く人のサービス業中心の度合いは、市町によって大きく異なります。熱海市から牧之原市まで、35市町の第3次産業就業者比率の開きを読み解きます。
 slug: shizuoka-employed-people-ratio-tertiary-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

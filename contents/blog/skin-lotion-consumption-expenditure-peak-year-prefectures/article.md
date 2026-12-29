@@ -4,7 +4,7 @@ seoTitle: "化粧水への支出 推移 都道府県 2000年から2025年の変�
 description: 化粧水への支出は2000年から2025年でどう動いたのか。中央値は2007年に最も高く、2025年は山形市が1位でした。宮崎市・東京都区部・福島市の対照的な推移も読み解きます。
 slug: skin-lotion-consumption-expenditure-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

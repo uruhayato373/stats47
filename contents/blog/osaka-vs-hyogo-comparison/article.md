@@ -4,7 +4,7 @@ seoTitle: "大阪府と兵庫県の違い 昼夜間人口比率・持ち家比�
 description: 隣り合う大阪府と兵庫県は、昼夜間人口比率で全国での順番が大きく開きます。収入、住居の物価、持ち家、森林、農業、宿泊者数で、両者がどこで分かれどこが似ているかを整理します。
 slug: osaka-vs-hyogo-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "干しあじへの支出 推移 都道府県 ー 干しあじ消費�
 description: 干しあじへの支出は2000年から2025年の25年間で47地域すべてが減りました。中央値は1,236円から409円へ下がる一方、地域間の開きは物差しによって逆の動きを見せます。長い変化と地域差の変わり方を読み解きます。
 slug: dried-mackerel-consumption-expenditure-long-term-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

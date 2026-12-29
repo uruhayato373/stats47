@@ -4,7 +4,7 @@ seoTitle: "保健医療 都道府県ランキング 2024年｜保険料の支出
 description: 保健医療の支出が多い県は、保険料の支出も多いのでしょうか。2024年の勤労者世帯の家計調査で、保健医療1位の群馬県と保険料の順位を比べ、2つの指標の関係を読み解きます。
 slug: healthcare-worker-households-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

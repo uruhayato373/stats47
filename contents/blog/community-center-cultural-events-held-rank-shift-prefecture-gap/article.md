@@ -4,7 +4,7 @@ seoTitle: "公民館文化事業実施件数 都道府県ランキング｜参�
 description: 件数が多い県ほど参加者も多いとは限りません。2020年度の公民館文化事業実施件数で1位の徳島県は、参加者数では17位でした。47都道府県で件数と参加者数の関係を調べ、傾向から外れる県を読み解きます。
 slug: community-center-cultural-events-held-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

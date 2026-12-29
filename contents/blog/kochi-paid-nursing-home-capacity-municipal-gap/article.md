@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数 高知県の市町村別 人口1,000�
 description: 同じ高知県でも、有料老人ホームの定員は須崎市の14.22人から5市町の0人まで開きます。人口1,000人当たりの市町村差の読み方と、施設を探すときに見る値を整理します。
 slug: kochi-paid-nursing-home-capacity-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

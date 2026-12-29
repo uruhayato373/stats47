@@ -4,7 +4,7 @@ seoTitle: "公民館体育事業実施参加者数の都道府県ランキング
 description: 公民館のスポーツ事業で1位の愛媛県は、図書館登録者数では31位でした。2020年度の47都道府県で2つの人数を比べ、順位が大きく食い違う県と重なる県を読み解きます。
 slug: community-center-sports-event-participants-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

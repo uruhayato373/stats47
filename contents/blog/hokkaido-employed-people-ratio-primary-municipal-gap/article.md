@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 北海道 市町村別 (社会・人口�
 description: 同じ北海道でも、農林漁業で働く人の割合は浜中町と最も低い札幌市で約106倍も開きます。179市町村を比べ、道内の差の大きさと数字の読み方を整理します。
 slug: hokkaido-employed-people-ratio-primary-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "他市区町村への通勤者比率 佐賀県の市町村別 20代�
 description: 他の市町へ通う人が多い町ほど、若い女性は本当に集まるのでしょうか。佐賀県の20市町を通勤者比率と20代女性の転入超過数の並びで比べ、全国をひとまとめにした値とは違う様子と、並びが食い違う町を読み解きます。
 slug: saga-commuter-ratio-to-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

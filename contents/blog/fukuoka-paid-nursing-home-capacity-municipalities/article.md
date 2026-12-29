@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム定員数|福岡県|市町村別 人口1,000人�
 description: 福岡県内で定員が最も多いのは行橋市、まったくないのは大木町です。51市町村を人口1,000人当たりで比べ、首位争いの近さと県内の幅、ゼロの読み方を整理します。
 slug: fukuoka-paid-nursing-home-capacity-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

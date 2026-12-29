@@ -4,7 +4,7 @@ seoTitle: "小児科の医師数 都道府県ランキング｜近い県どう�
 description: 小児科の医師数が近い県どうしでも、救急科の医師数は最大40人開きます。近い36組の差は中央値14人で、全1081組の中央値43人より小さい一方、2024年の岐阜県と沖縄県のように大きく外れる組もあります。
 slug: medical-physicians-pediatrics-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

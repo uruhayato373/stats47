@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数 都道府県ランキング｜個人サービ�
 description: 個人サービス職で働く人は5年間で36都道府県が減り、増えたのは11都道府県でした。東京都の増加幅と、減少が広く小幅だった実態を2015年と2020年の比較で読み解きます。
 slug: occupation-personal-service-workers-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

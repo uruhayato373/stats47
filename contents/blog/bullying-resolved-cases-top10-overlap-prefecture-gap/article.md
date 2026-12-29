@@ -4,7 +4,7 @@ seoTitle: "都道府県別いじめの現在の状況|都道府県ランキン�
 description: いじめの解消件数が多い県は、暴力行為の発生件数も多いのでしょうか。2023年度の47都道府県で上位10位を比べ、重なる7県と食い違う6県を整理します。
 slug: bullying-resolved-cases-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

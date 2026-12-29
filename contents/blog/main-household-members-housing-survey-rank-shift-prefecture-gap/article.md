@@ -4,7 +4,7 @@ seoTitle: "主世帯人員 都道府県ランキング|東京都1位でも畳数
 description: 人員で1位の東京都が、1世帯当たり畳数では47位でした。2023年の47都道府県で、総数の多さと住まいの広さの順位がどう食い違うかを、相関係数と具体的な県名で読み解きます。
 slug: main-household-members-housing-survey-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

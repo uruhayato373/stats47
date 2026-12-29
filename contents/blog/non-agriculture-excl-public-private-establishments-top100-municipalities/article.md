@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング 人口1,000人当たりの
 description: 住民1,000人当たりの事業所数が最も多い東京都千代田区は536.5事業所です。上位100市区町村がどの県に入るのかを、県内の割合や上位の顔ぶれから2021年の市区町村別データで読み解きます。
 slug: non-agriculture-excl-public-private-establishments-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

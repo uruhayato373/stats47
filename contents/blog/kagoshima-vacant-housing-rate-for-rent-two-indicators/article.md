@@ -4,7 +4,7 @@ seoTitle: "賃貸用の空き家率を鹿児島県の市町村別に比較|15歳
 description: 賃貸用の空き家が多い市に子どもは少ないのか。鹿児島県の20市町村を並べると、関係が見えない全国とは違う並びが県内で見えました。賃貸用の空き家率と15歳未満人口割合の並びから、県内の読み方を解説します。
 slug: kagoshima-vacant-housing-rate-for-rent-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

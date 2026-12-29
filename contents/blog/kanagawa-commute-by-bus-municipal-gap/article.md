@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（乗合バス）神奈川県の市町
 description: 同じ神奈川県でも、バスで通う住民の多さは市町村で大きく開きます。2020年の人口1,000人当たりの値で県内29市町村を比べ、箱根町を手がかりに差の読み方を整理します。
 slug: kanagawa-commute-by-bus-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

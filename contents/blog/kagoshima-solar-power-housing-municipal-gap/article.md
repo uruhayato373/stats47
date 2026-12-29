@@ -4,7 +4,7 @@ seoTitle: "太陽光を利用した発電機器のある住宅数 鹿児島県�
 description: 同じ鹿児島県でも、太陽光発電機器のある住宅は市町村で大きく違います。人口1,000人当たりの戸数が多い町と少ない市を比べ、県内の差の読み方を整理します。
 slug: kagoshima-solar-power-housing-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

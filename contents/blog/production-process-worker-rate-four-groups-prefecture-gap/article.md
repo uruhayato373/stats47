@@ -4,7 +4,7 @@ seoTitle: "生産工程の仕事に就く人の割合 都道府県ランキン�
 description: 製造業の色が濃い県ほど専門職は少ないのか。生産工程の仕事に就く人の割合は2020年に三重県が1位で、専門的・技術的職業の割合と47都道府県で並べ、傾向から外れる県も読み解きます。
 slug: production-process-worker-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

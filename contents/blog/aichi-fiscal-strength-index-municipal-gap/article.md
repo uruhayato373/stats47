@@ -4,7 +4,7 @@ seoTitle: "財政力指数 愛知県 市町村別の差｜愛知県の市町村�
 description: 愛知県の市町村には、自前の収入で行政をまかなう力に開きがあります。2024年度の財政力指数を54市町村で比べ、県内の中心部と両端の位置を全国の市区町村の分布と照らして読みます。
 slug: aichi-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

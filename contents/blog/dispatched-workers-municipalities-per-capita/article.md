@@ -4,7 +4,7 @@ seoTitle: "雇用者数（派遣社員）市区町村ランキング 人口1,000
 description: 派遣社員の数で並べた順位と、人口で割った順位は大きくずれます。2020年の市区町村別データから、群馬県大泉町など人口当たりで上位の町と、総数で上位の大都市の違いを読み解きます。
 slug: dispatched-workers-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

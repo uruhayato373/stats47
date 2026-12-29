@@ -4,7 +4,7 @@ seoTitle: "土地家屋借金返済 都道府県ランキング｜住居との�
 description: 土地家屋借金返済で9位の石川県は、住居では最下位の47位です。2024年の上位10地域は4地域しか重ならず、返済と住居の順位は大きく食い違います。
 slug: land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

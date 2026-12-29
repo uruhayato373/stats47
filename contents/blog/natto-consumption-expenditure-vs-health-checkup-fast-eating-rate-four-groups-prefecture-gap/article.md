@@ -4,7 +4,7 @@ seoTitle: "納豆への支出 都道府県ランキング【納豆消費支出�
 description: 納豆に最もお金を使う盛岡市がある岩手県は、食べる速度が速い人の割合が下位に沈みます。納豆への支出と食べる速度の関係を47都道府県で比べ、中央値の近くに集まる市まで読み解きます。
 slug: natto-consumption-expenditure-vs-health-checkup-fast-eating-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

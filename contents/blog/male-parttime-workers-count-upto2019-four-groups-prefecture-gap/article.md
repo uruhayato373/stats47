@@ -4,7 +4,7 @@ seoTitle: "男性パートタイム労働者数 都道府県ランキング|人�
 description: 男性パートの人数が多い県は給与も高いのでしょうか。2019年の47都道府県を比べると、人数と給与の両方で上位の東京都がある一方、北海道や徳島県のように食い違う県もあります。
 slug: male-parttime-workers-count-upto2019-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

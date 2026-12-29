@@ -4,7 +4,7 @@ seoTitle: "少年保護事件新受入人員 都道府県ランキング|窃盗�
 description: 受入人員が近い県どうしでも、少年窃盗の検挙人員が最大132人開く組があります。2023年の47都道府県で、家庭裁判所の受入と警察の検挙の食い違いを読み解きます。
 slug: juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

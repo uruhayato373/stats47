@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 徳島県 市町村別の人口1,000人当た�
 description: 徳島県内の幼稚園在園者数には大きな市町村差があり、藍住町は人口1,000人当たり13.39人、吉野川市と阿波市は0人でした。県内の幅と読み方を、未就学児の保護者向けに整理します。
 slug: tokushima-kindergarten-enrollment-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

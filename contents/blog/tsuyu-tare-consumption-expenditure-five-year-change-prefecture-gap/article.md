@@ -4,7 +4,7 @@ seoTitle: "つゆ・たれへの支出 都道府県別 長崎市が増え佐賀�
 description: 2025年のつゆ・たれへの支出は秋田市が1位で、最下位の那覇市の1.56倍でした。2020年から2025年に増えた長崎市と減った佐賀市を軸に、県庁所在市ごとの増減の偏りを読み解きます。
 slug: tsuyu-tare-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

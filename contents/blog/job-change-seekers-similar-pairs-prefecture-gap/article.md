@@ -4,7 +4,7 @@ seoTitle: "転職希望者数 都道府県ランキング 2022年｜近い県の
 description: 転職希望者数がほぼ同じでも、離職者数が大きく開く県があります。2022年の近い組は多くが小さな差でしたが、埼玉県と愛知県は17千人開きました。近い県どうしの食い違いを読み解きます。
 slug: job-change-seekers-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

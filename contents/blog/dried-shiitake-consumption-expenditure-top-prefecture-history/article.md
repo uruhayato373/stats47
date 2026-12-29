@@ -4,7 +4,7 @@ seoTitle: "干ししいたけへの支出 推移 都道府県ランキング 1�
 description: 干ししいたけへの支出の1位は、2000年から2025年のデータのある26回の間に13回入れ替わりました。中央値の変化と1位の移り変わりから、九州を中心に食べ続けられてきた様子を読み解きます。
 slug: dried-shiitake-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

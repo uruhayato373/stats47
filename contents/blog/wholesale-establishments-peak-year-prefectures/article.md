@@ -4,7 +4,7 @@ seoTitle: "卸売業事業所数 推移 都道府県別 1976年から2021年の�
 description: 卸売業の事業所数は、2021年に東京都が1位でも、多くの地域で1991年のピークから大きく減っています。1976年から2021年の変化と、減り方の地域差を読み解きます。
 slug: wholesale-establishments-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

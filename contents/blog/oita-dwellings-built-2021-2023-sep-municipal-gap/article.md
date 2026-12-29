@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数 大分県 市町村別の人口1,000人当�
 description: 大分県の15市町村で、2021年以降に建った住宅の多さには大きな開きがあります。別府市を中心に、県内の高低と全国での位置、読むときの注意点を整理します。
 slug: oita-dwellings-built-2021-2023-sep-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

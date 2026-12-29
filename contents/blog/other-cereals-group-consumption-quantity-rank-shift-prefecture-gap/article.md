@@ -4,7 +4,7 @@ seoTitle: "他の穀類消費量 都道府県ランキング｜購入量1位の�
 description: 他の穀類の購入量で1位の長野市は、支出額では24位です。順位差の中央値は6ですが最大は28に達します。2025年の家計調査から、食い違いの大きい市と読み方を整理します。
 slug: other-cereals-group-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

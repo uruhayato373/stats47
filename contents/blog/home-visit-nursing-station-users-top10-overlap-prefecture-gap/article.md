@@ -4,7 +4,7 @@ seoTitle: "訪問看護ステーション利用者数 都道府県ランキン�
 description: 訪問看護の利用者数は東京都が15万4,766人、鳥取県は3,874人と大きな開きがあります。2023年の利用者数とステーション数の順位を比べ、上位10地域の重なりと、順位がずれる沖縄県・鹿児島県・滋賀県を読み解きます。
 slug: home-visit-nursing-station-users-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

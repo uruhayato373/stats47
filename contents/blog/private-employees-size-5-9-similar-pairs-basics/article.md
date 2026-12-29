@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・従業者5～9人）都道府県ランキン�
 description: 小規模事業所で働く人の数がほぼ同じでも、会社事業所の従業者数は最大439,122人開きます。2021年の47都道府県で、近い組の差を確かめます。
 slug: private-employees-size-5-9-similar-pairs-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

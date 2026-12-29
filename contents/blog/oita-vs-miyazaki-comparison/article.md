@@ -4,7 +4,7 @@ seoTitle: "大分県と宮崎県の違い 住居の物価 (全国=100)・農業�
 description: 同じ九州の隣り合う県なのに、住居の物価は全国での順番が大きく離れています。大分県と宮崎県のお金・住まい・産業の違いと、ほとんど差がない点を整理し、移住・転勤・進学で確かめたい値を示します。
 slug: oita-vs-miyazaki-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

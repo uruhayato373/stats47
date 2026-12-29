@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり居住室数 福井県 市町村別（借家・主世
 description: 福井県の借家で、越前町は1世帯当たり4.3室と県内で最も多い値です。値のある11市町を比べ、段差が越前町の手前だけにあるのか、それとも他にもあるのかを読み解きます。
 slug: fukui-rooms-per-main-household-rented-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "同じ場所に20年以上住む人の割合 市区町村ランキン
 description: 人口が近い市でも、同じ場所に20年以上住む人の割合は最大で最小の1.9倍に開きます。人口10万〜15万人未満の97市区で、上位と下位の顔ぶれ、人口規模別の分布、自分の市区町村の調べ方を整理します。
 slug: residence-20-years-plus-ratio-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

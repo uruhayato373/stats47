@@ -4,7 +4,7 @@ seoTitle: "つゆ・たれへの支出 推移 都道府県ランキング 2000�
 description: 盛岡市が長く守った首位は、25年で12回入れ替わりました。つゆ・たれへの支出が2000年と2025年でどう変わり、上位がどう混戦になったかを県庁所在市の値で読み解きます。
 slug: tsuyu-tare-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

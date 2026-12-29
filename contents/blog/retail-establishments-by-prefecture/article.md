@@ -14,7 +14,7 @@ tags:
   - 経済センサス
 publishedAt: 2026-06-14
 updatedAt: 2026-12-29
-published: false
+published: true
 ogImage: /blog/retail-establishments-by-prefecture/og.png
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "航空運賃への支出 都道府県ランキング 2020年から202
 description: 航空運賃への支出は5年で43地域が増え、松山市は267円から21,154円に。一方で静岡市は0円に落ちました。1年の値のぶれも踏まえ、県庁所在市の世帯で変化を読み解きます。
 slug: air-fare-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

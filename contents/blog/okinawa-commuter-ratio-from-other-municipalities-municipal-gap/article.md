@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 沖縄県の市町村別 県�
 description: 同じ沖縄県の中で、他市区町村からの通勤者比率は94.9％から0.8％まで開きます。41市町村の分布と両端の読み方、仕事を探す町の選び方を整理します。
 slug: okinawa-commuter-ratio-from-other-municipalities-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

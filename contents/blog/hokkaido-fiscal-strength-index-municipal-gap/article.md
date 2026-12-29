@@ -4,7 +4,7 @@ seoTitle: "財政力指数 北海道 市町村別の差を読む 北海道の市
 description: 北海道の市町村で財政力指数が全国の中央値を超えるのは、179のうち23にとどまります。泊村の頂点から島牧村の底までの開きと、大半の町村が低い水準に固まる様子を、全国の分布と比べて読みます。
 slug: hokkaido-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

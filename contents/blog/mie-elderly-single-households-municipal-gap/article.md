@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数 三重県 市町村別 人口1
 description: 三重県内では、65歳以上の一人暮らし世帯が人口1,000人当たり125.3世帯に達する市がある一方、37.27世帯の町もあります。県内24市町村の差と、数字の読み方を整理します。
 slug: mie-elderly-single-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

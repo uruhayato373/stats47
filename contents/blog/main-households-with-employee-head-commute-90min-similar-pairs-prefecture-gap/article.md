@@ -4,7 +4,7 @@ seoTitle: "家計を主に支える者が雇用者である主世帯数（通勤
 description: 長時間通勤の世帯数がほぼ同じでも、短時間通勤の世帯数は和歌山県と福島県で12.3万世帯も開きます。2023年の47都道府県で、通勤1時間30分以上と30分未満の関係を読み解きます。
 slug: main-households-with-employee-head-commute-90min-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

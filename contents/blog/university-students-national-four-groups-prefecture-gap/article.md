@@ -4,7 +4,7 @@ seoTitle: "大学学生数 都道府県ランキング|東京都と茨城県で�
 description: 大学の学生数が最も多い東京都は、国立の割合では45位です。2024年度の大学学生数と国立大学学生数割合を比べ、規模と国立の割合が逆向きになる県と、両方が高い茨城県を読み解きます。
 slug: university-students-national-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

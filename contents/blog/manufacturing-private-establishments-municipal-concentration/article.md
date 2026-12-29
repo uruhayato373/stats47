@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・製造業）の市区町村ランキング �
 description: 製造業の事業所は県内の最大都市にどれだけ偏るのか。1741市区町村の2021年の値から、京都府京都市と茨城県古河市の対照を中心に、県内の集中度の違いを読み解きます。
 slug: manufacturing-private-establishments-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

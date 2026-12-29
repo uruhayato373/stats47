@@ -4,7 +4,7 @@ seoTitle: "妊産婦保健指導数（総数）都道府県ランキング｜出
 description: 件数で1位の東京都は、出産数100当たりでは27位に下がります。2023年度の妊産婦保健指導数を総数と出産数100当たりで比べ、埼玉県や島根県など順位が大きく動く県を読み解きます。
 slug: prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "医療施設推計入院患者数 都道府県ランキング 外来�
 description: 生活習慣病の入院患者数は東京都が25.8千人で1位です。外来患者数との差が県ごとにどれだけ開くのかを、2023年の47都道府県で読み解きます。
 slug: patient-survey-inpatients-lifestyle-disease-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

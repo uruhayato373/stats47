@@ -4,7 +4,7 @@ seoTitle: "5年間の世帯増減率 島根県 市町村別 世帯が増えた�
 description: 島根県の19市町村のうち、世帯数が増えたのは2つだけでした。離島の海士町と出雲市の増え方の違いと、数字の読み方を解説します。
 slug: shimane-census-household-change-rate-5y-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

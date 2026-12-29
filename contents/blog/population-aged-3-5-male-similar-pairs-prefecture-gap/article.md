@@ -4,7 +4,7 @@ seoTitle: "3～5歳人口 都道府県ランキング|人数が近い県で65歳
 description: 幼児の数がほぼ同じでも、高齢男性の数は県によって大きく違います。3～5歳人口が近い37組を2025年の国勢調査で比べ、沖縄県と宮城県の違いを読み解きます。
 slug: population-aged-3-5-male-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

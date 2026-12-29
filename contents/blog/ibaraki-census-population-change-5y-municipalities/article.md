@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 茨城県 市町村別の分布(国勢調�
 description: 茨城県で2020年から2025年に人口が増えた市町村は44のうち4つだけでした。つくば市の増加が県内の他の市町村とどれだけ違うのかを、実数の分布と減少の大きい日立市まで読み解きます。
 slug: ibaraki-census-population-change-5y-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

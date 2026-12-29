@@ -4,7 +4,7 @@ seoTitle: "就業者数（農業、林業）都道府県ランキング｜漁業
 description: 農林業の就業者が多い県は漁業も多いのでしょうか。2020年の47都道府県で、北海道の1位から長野県・埼玉県・栃木県の食い違いまで、両指標の重なりと外れ方を調べます。
 slug: employed-persons-agriculture-forestry-from2010-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

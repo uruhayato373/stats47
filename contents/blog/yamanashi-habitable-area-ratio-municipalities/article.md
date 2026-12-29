@@ -4,7 +4,7 @@ seoTitle: "可住地面積割合 山梨県 市町村別の差｜山梨県の市�
 description: 山の多い山梨県で、平地に恵まれた市町村はごく一部です。27市町村の可住地面積割合を2024年のデータで比べ、昭和町と山あいの町村の開きを移住・住まい探しの目線で読み解きます。
 slug: yamanashi-habitable-area-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

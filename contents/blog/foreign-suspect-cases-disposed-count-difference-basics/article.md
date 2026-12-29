@@ -4,7 +4,7 @@ seoTitle: "外国人被疑事件既済人員 都道府県ランキング 未済�
 description: 外国人が被疑者となった事件の既済人員は東京都が6,206人で最多です。2024年の既済と未済の差を47都道府県で比べ、千葉県など順位が食い違う県を読み解きます。
 slug: foreign-suspect-cases-disposed-count-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

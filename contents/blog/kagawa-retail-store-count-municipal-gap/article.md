@@ -4,7 +4,7 @@ seoTitle: "小売店数 香川県 市町村別|香川県の市町村の人口1,0
 description: 人口当たりの小売店数は、香川県内で土庄町と三木町の間に大きな開きがあります。香川県の15市町村を比べ、店の数から買い物環境の違いがどこまで読み取れるかを整理します。
 slug: kagawa-retail-store-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

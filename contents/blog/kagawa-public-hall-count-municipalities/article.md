@@ -4,7 +4,7 @@ seoTitle: "公民館数 香川県 市町村別の違い 高松市が0館と出�
 description: 高松市の公民館数は人口10万人当たり0館と出ます。香川県の15市町で2021年の値を比べ、0館という数字が何を表し、何を表さないかを整理します。
 slug: kagawa-public-hall-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "可住地面積1km²当たり人口密度 大阪府 市町村別の�
 description: 大阪市の12,216人と能勢町の426.6人。同じ大阪府でも、人が住める土地1km²当たりの人口には大きな開きがあります。2020年の43市町村を府内の並びと全国の中央値の両方から読み解きます。
 slug: osaka-population-density-per-km2-inhabitable-area-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

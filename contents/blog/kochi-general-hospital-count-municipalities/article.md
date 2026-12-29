@@ -4,7 +4,7 @@ seoTitle: "一般病院数 高知県 市町村別の人口10万人当たりの�
 description: 病院が1つもない町が高知県にはあります。高知県の15市町村で人口10万人当たりの一般病院数を比べ、少ない町と多い町の差と、数字の読み方を整理します。
 slug: kochi-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

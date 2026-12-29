@@ -4,7 +4,7 @@ seoTitle: "寄附金 鹿児島県 市町村別 人口1人当たりの寄附金�
 description: 鹿児島県の市町村で人口1人当たりの寄附金が飛び抜けて高いのはどこか。大崎町を中心に、県内24市町村の分布を全国と比べて読み解きます。
 slug: kagoshima-donations-received-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

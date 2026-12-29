@@ -4,7 +4,7 @@ seoTitle: "ほうれんそう消費量 推移 都道府県別 2007年から2025�
 description: 2007年から2025年の18年間で、ほうれんそうの購入量は47地域すべてで減りました。減り方は市によって大きく違います。鳥取市と大分市の差から、その開きを読み解きます。
 slug: spinach-consumption-quantity-long-term-growth-by-prefecture
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

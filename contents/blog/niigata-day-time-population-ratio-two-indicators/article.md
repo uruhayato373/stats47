@@ -4,7 +4,7 @@ seoTitle: "昼夜間人口比率 新潟県の市町村別｜長く住む人の�
 description: 新潟県で昼間に人が集まる町ほど、20年以上同じ場所に住む人は少ないのでしょうか。30市町村の昼夜間人口比率と長期居住の割合を並べ、全国の市区町村とは並び方が違うことを読み解きます。
 slug: niigata-day-time-population-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "母子世帯数 福島県 市町村別|福島県の市町村の人口
 description: 福島県内の母子世帯は、市町村によって人口1,000人当たりの値が大きく開きます。白河市の6.81世帯から浪江町の1.16世帯まで、27市町村の分布を全国の市区町村と比べて読み解きます。
 slug: fukushima-single-mother-households-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

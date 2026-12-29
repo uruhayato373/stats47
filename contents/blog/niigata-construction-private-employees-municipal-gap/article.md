@@ -4,7 +4,7 @@ seoTitle: "建設業従業者数（民営）新潟県の市町村別、人口当
 description: 新潟県内の建設業従業者は、人口比で町によって大きく割れています。2021年の市町村別の値を比べ、聖籠町だけが特別なのか、県内の差はどこにあるのかを整理します。
 slug: niigata-construction-private-employees-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

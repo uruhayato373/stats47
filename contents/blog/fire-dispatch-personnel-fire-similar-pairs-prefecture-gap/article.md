@@ -4,7 +4,7 @@ seoTitle: "消防機関出動延人員 都道府県ランキング｜火災り�
 description: 火災の出動延人員が近い県どうしでも、被災者の数は大きく食い違います。2021年の47都道府県で、出動延人員の順位が近い40組のり災人員数の差を比べ、傾向から外れる地域を読みます。
 slug: fire-dispatch-personnel-fire-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

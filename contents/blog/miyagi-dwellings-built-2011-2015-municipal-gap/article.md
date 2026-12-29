@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数 宮城県の市町村別 人口1,000人当�
 description: 宮城県の2011〜2015年築の住宅は、市町村ごとに大きく偏っています。亘理町など多い町と加美町など少ない町を人口1,000人当たりの値で比べ、読み方の注意点も整理します。
 slug: miyagi-dwellings-built-2011-2015-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

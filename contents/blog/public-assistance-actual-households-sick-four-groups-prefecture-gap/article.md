@@ -4,7 +4,7 @@ seoTitle: "現に保護を受けた生活保護被保護実世帯数 都道府�
 description: 傷病・障害者世帯の保護世帯数は東京都が5万9,210世帯で最多です。医療扶助だけを受ける世帯との関係を47都道府県で比べ、傾向から外れる県も確認します。
 slug: public-assistance-actual-households-sick-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

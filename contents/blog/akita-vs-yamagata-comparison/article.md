@@ -4,7 +4,7 @@ seoTitle: "秋田県と山形県の違い 世帯の年間収入・住居の物�
 description: 隣り合う秋田県と山形県は、暮らしのお金と住まいで順番が分かれる一方、持ち家比率では並びます。世帯の年間収入、住居の物価、空き家率の違いと似ている点を読み解きます。
 slug: akita-vs-yamagata-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "在学者1人当たり学校教育費（幼稚園）の都道府県�
 description: 幼稚園で高い県は中学校でも高いのでしょうか。石川県は幼稚園で1位、中学校で24位でした。2022年度の47都道府県で、両方の上位に入る県と片方だけ高い県を比べます。
 slug: school-education-cost-per-pupil-kindergarten-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

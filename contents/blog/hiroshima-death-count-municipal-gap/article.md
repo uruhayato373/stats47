@@ -4,7 +4,7 @@ seoTitle: "死亡数 広島県 市町村別|広島県の市町村の人口1,000�
 description: 同じ広島県でも、人口に対する死亡数は市町村で大きく違います。2023年の人口1,000人当たりの値を20市町村で比べ、差の読み方と年齢構成の見方を整理します。
 slug: hiroshima-death-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

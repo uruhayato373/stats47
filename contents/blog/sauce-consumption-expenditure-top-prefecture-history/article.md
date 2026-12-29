@@ -4,7 +4,7 @@ seoTitle: "ソースへの支出 推移 都道府県 ランキング 2000年か�
 description: 広島市が19回守ってきたソース支出の首位が、2025年に神戸市へ移りました。2000年から2025年に1位が11回入れ替わった経緯と、4つの県庁所在市の値の動きを読み解きます。
 slug: sauce-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

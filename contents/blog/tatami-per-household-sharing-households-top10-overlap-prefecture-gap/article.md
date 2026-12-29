@@ -4,7 +4,7 @@ seoTitle: "1世帯当たり畳数 都道府県ランキング 1人当たりと�
 description: 1世帯当たり畳数で36位の岩手県が、1人当たり畳数では9位に入ります。2023年の47都道府県で、世帯あたりと1人あたりの畳数の順位がどこで食い違うのかを比べます。
 slug: tatami-per-household-sharing-households-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

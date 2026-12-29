@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング 2023年
 description: 糖尿病内科を掲げる診療所は46地域で病院を上回り、高知県だけが逆になります。2023年の診療所数と病院数を都道府県別に比べ、差と倍率、傾向から外れる県を読み解きます。
 slug: general-clinic-count-diabetes-metabolic-medicine-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

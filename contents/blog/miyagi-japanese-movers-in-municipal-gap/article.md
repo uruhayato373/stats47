@@ -4,7 +4,7 @@ seoTitle: "転入者数 宮城県 市町村別｜宮城県の市町村の人口1
 description: 人口に対する転入者の多さは、宮城県内の市町村で大きく開いています。2024年の日本人移動者の転入者数を28市町村で比べ、多賀城市と仙台市がほぼ並ぶ最上位と、全国の市区町村と比べた県内の開きの大きさを読み解きます。
 slug: miyagi-japanese-movers-in-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

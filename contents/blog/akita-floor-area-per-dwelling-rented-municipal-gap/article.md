@@ -4,7 +4,7 @@ seoTitle: "借家住宅の延べ面積 秋田県 市町村別の差と住まい�
 description: 秋田県内の借家は、市町村によって広さが約2倍も違います。1住宅当たりの延べ面積を市町村別に比べ、三種町を軸に住まい探しでの読み方を整理します。
 slug: akita-floor-area-per-dwelling-rented-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

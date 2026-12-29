@@ -4,7 +4,7 @@ seoTitle: "地方税 愛知県 市町村別の人口1人当たり地方税（市
 description: 同じ愛知県でも、住民1人当たりの地方税は市町村で大きく開いています。2022年度の決算を人口で割り、県内で多い市町村と少ない市町村、全国の中での位置を読み解きます。
 slug: aichi-local-tax-revenue-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "平均余命 推移 都道府県ランキング|1975年から2020年�
 description: 平均余命の1位は2010年まで沖縄県でしたが、2015年に長野県、2020年に岡山県へ入れ替わりました。1975年から2020年の45年間で47都道府県の順位がどう動いたかを読み解きます。
 slug: average-life-expectancy-female-20-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

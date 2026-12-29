@@ -4,7 +4,7 @@ seoTitle: "第2次産業就業者比率 島根県の市町村別 20代男性の�
 description: 第2次産業の就業者比率が島根県内で最も高い安来市では、20代男性の転入超過が -67人でした。島根県の19市町村で比率と転入超過を比べ、全国の市区町村との並び方の違いを読み解きます。
 slug: shimane-employed-people-ratio-secondary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

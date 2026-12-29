@@ -4,7 +4,7 @@ seoTitle: "任意自動車保険契約保険料 都道府県ランキング｜�
 description: 保険料総額の多い県と普及率の高い県は、必ずしも同じではありません。2023年度の任意自動車保険を比べ、長野県や鳥取県など順位が大きく食い違う県を読み解きます。
 slug: voluntary-auto-insurance-premiums-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

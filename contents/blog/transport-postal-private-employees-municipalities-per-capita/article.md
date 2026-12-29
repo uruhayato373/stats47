@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・運輸業、郵便業）の市区町村ラン
 description: 運輸・郵便業の従業者は、総数1位の市でも人口当たりでは順位が下がります。2021年の民営事業所の従業者数を、総数と人口1,000人当たりで市区町村別に読み比べ、東京都千代田区や町の値の読み方を示します。
 slug: transport-postal-private-employees-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

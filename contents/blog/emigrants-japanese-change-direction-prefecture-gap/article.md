@@ -4,7 +4,7 @@ seoTitle: "出国者数 都道府県ランキング 2024年｜転出者数との
 description: 出国者数は2019年から2024年に43地域で減りましたが、東京都など3地域は出国者数が増えたのに転出者数が減りました。熊本県と和歌山県の動きも取り上げ、2つの指標の増減を比べます。
 slug: emigrants-japanese-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

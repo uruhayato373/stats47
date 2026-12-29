@@ -4,7 +4,7 @@ seoTitle: "寄附金 千葉県 市町村別｜人口1人当たりの寄附金（
 description: 千葉県の市町村で住民1人当たりの寄附金が最も多いのは勝浦市の34.44万円です。県内の分布と全国の市区町村を比べ、財政への効き方と読み違えやすい点、自分の市町村の調べ方を整理します。
 slug: chiba-donations-received-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

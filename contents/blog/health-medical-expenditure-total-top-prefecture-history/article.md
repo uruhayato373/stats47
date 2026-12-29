@@ -4,7 +4,7 @@ seoTitle: "保健医療費 推移 都道府県ランキング 2011年から2025�
 description: 家計の保健医療費で1位は2011年から2025年に11回入れ替わりました。県庁所在市の二人以上世帯の支出を追い、2025年に1位の東京都区部と、順位が戻らなかった奈良市の違いを読み解きます。
 slug: health-medical-expenditure-total-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

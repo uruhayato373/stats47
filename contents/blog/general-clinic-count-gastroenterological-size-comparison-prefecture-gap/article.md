@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜消�
 description: 消化器内科を標榜する施設は、2023年に全47都道府県で診療所が病院を上回ります。診療所数1位は東京都の1,939施設です。山形県の倍率の高さと高知県の食い違いも確かめます。
 slug: general-clinic-count-gastroenterological-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

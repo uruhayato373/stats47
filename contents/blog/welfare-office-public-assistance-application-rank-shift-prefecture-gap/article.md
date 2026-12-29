@@ -4,7 +4,7 @@ seoTitle: "福祉事務所生活保護申請件数（総数）都道府県ラン
 description: 申請件数が最多の大阪府は、被保護世帯当たりでは28位です。総数と世帯当たりで順位が大きく入れ替わる富山県・東京都などを、2023年度の47都道府県で比べます。
 slug: welfare-office-public-assistance-application-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

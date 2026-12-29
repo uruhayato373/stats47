@@ -4,7 +4,7 @@ seoTitle: "有床一般診療所数 長崎県 市町村別の分布と壱岐市�
 description: 長崎県壱岐市は、人口10万人当たりの有床診療所が0施設です。県内で最も高い24.64施設との差を軸に、離島の入院医療との関わりと市町村差の読み方を2023年の値で整理します。
 slug: nagasaki-clinics-with-beds-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

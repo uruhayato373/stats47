@@ -4,7 +4,7 @@ seoTitle: "就業者比率 鳥取県 市町村別|社会・人口統計体系で
 description: 就業者比率が高い町には若い男性も集まるのでしょうか。鳥取県の19市町村を比べると順位では関係が見えますが、人数の値では弱く、鳥取市の-276人が相関を下げている可能性があります。
 slug: tottori-employed-people-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

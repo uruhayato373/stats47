@@ -4,7 +4,7 @@ seoTitle: "消防団数 都道府県ランキング 2024年度|愛知県は団�
 description: 消防団数が多い県は団員数も多いのでしょうか。2024年度の消防団数1位は愛知県の344団ですが、団員数は11位でした。大阪府や岡山県など、団数と団員数が食い違う県を読み解きます。
 slug: volunteer-fire-corps-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

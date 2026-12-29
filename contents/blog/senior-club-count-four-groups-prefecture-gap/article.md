@@ -4,7 +4,7 @@ seoTitle: "老人クラブ数 都道府県ランキング｜会員数との食�
 description: 老人クラブ数と会員数は多くの県で同じ側にそろうのに、岩手県は老人クラブ数21位から会員数32位へ下がります。2023年度の47都道府県で、順位が食い違う県を確かめます。
 slug: senior-club-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

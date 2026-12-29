@@ -4,7 +4,7 @@ seoTitle: "町村数 都道府県ランキング 2024年度|市町村数との�
 description: 町村数が多い県は市町村数も多いのか。北海道は144町村で1位、相関係数は0.92ですが、大阪府や鳥取県のように順位が大きく動く県もあります。2024年度の2指標を比べ、読み方を示します。
 slug: town-and-village-count-rank-shift-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

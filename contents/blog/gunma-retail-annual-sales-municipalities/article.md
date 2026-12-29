@@ -4,7 +4,7 @@ seoTitle: "年間商品販売額 群馬県 市町村別 人口1人当たりの�
 description: 住民1人当たりの小売販売額が県内で最も低い明和町は、買い物を町外に頼っているのでしょうか。群馬県の24市町村を比べ、数字からどこまで言えるかを整理します。
 slug: gunma-retail-annual-sales-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

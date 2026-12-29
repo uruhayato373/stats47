@@ -4,7 +4,7 @@ seoTitle: "情報通信業事業所数（民営）鳥取県の市町村別の差
 description: 鳥取県の岩美町は、情報通信業の事業所が人口1万人当たり0事業所です。県内12市町村の差と、リモートワーク移住の目安としての読み方を整理します。
 slug: tottori-information-private-establishments-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

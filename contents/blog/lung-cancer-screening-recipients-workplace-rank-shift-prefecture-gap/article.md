@@ -4,7 +4,7 @@ seoTitle: "肺がん検診受診者数 都道府県ランキング｜健康診�
 description: 勤め先の肺がん検診では40位なのに、市町村の健康診断では6位に入る県があります。2021年度の47都道府県で2つの順位を比べ、食い違いの大きい県と、両方で上位に入る県を読み解きます。
 slug: lung-cancer-screening-recipients-workplace-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

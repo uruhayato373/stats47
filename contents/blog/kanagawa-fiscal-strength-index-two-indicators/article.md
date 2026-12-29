@@ -4,7 +4,7 @@ seoTitle: "財政力指数（市町村財政）神奈川県の市町村別ラン
 description: 財政に余裕のある市町村ほど、20代は集まるのでしょうか。神奈川県の33市町村で財政力指数と20代の転入超過を比べ、県内では同じ向きに並び、全国の市区町村とは並び方が違うことを確かめます。
 slug: kanagawa-fiscal-strength-index-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

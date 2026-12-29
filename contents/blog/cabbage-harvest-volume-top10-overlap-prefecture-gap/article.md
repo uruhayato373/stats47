@@ -4,7 +4,7 @@ seoTitle: "キャベツの収穫量 都道府県ランキング|ねぎの主産�
 description: キャベツの主産地とねぎの主産地は同じに見えて、上位10県の重なりは半分にとどまります。2022年産の収穫量で、愛知県や埼玉県など食い違う県を実数で比べます。
 slug: cabbage-harvest-volume-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

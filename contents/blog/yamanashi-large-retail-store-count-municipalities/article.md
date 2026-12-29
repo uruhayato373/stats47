@@ -4,7 +4,7 @@ seoTitle: "大型小売店数 山梨県 市町村別の人口1万人当たり比
 description: 大型店が0の町は、山梨県の18市町村で身延町だけです。県内で最も多い都留市との開きと、大型店のない町の買い物環境の読み方を整理します。
 slug: yamanashi-large-retail-store-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

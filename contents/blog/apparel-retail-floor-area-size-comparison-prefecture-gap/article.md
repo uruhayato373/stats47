@@ -4,7 +4,7 @@ seoTitle: "織物・衣服・身の回り品小売業売場面積 都道府県�
 description: 衣料品の売場面積が飲食料品を上回る県は、47都道府県のどこにもありません。2021年の北海道や沖縄県の実数から、差の絶対値の大きさと県ごとの順位の食い違いを読み解きます。
 slug: apparel-retail-floor-area-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "病院病床数 兵庫県 市町村別の違い｜兵庫県の市町�
 description: 兵庫県の41市町村のうち、町内の病院に病床が0床の町が2つあります。市町村別の病院病床数を全国と比べ、0床の町の位置づけと、数字の読み方を整理します。
 slug: hyogo-hospital-bed-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

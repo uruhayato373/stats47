@@ -4,7 +4,7 @@ seoTitle: "ミニカー台数 香川県 市町村別の差|人口1万人当た�
 description: 香川県内でミニカーが最も多い土庄町は人口1万人当たり57.33台、最も少ない多度津町は5.5台です。15市町村の差の広がりと、島の足の事情をどこまで読めるかを整理します。
 slug: kagawa-minicar-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

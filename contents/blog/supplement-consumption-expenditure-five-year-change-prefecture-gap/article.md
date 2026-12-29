@@ -4,7 +4,7 @@ seoTitle: "栄養剤への支出 都道府県ランキング2025｜栄養剤消�
 description: 栄養剤への支出で1位に立った富山市は、2020年は42位でした。2020年から2025年の増減を県庁所在市ごとに比べ、順位の入れ替わりと途中の年の振れを読みます。
 slug: supplement-consumption-expenditure-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

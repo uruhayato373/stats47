@@ -4,7 +4,7 @@ seoTitle: "事業所数 兵庫県 市町村別｜人口1,000人当たりの事�
 description: 兵庫県の市町の間には、人口当たりの製造業事業所に大きな開きがあります。2021年の民営・製造業を41市町村で比べ、県内で最も多い多可町と少ない地域の違い、読み違えやすい点を整理します。
 slug: hyogo-manufacturing-private-establishments-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

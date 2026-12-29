@@ -4,7 +4,7 @@ seoTitle: "埼玉県の転入・転出 2025年|埼玉県からの転出者数と
 description: 埼玉県は2025年、転入が転出を22,427人上回りました。なぜ人が増える相手と減る相手が分かれるのか、都道府県間の転入・転出を相手別に読み解き、移住や転勤の下調べに使える見方を示します。
 slug: saitama-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

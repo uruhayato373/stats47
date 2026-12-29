@@ -4,7 +4,7 @@ seoTitle: "事務の仕事に就く人の割合 都道府県ランキング 生�
 description: 事務の仕事に就く人の割合が最も高い東京都は、生産工程の仕事では最下位でした。2020年の国勢調査から、2つの職業の割合が地域でどう分かれ、両方が高い県や低い県があるかを読み解きます。
 slug: clerical-worker-rate-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

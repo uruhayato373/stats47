@@ -4,7 +4,7 @@ seoTitle: "小学校児童数 推移 都道府県別|1975年度から2024年度�
 description: 小学校児童数は1975年度から2024年度までに47都道府県すべてで減りました。ピーク後の減り方が県によってどれだけ違うのか、秋田県と沖縄県などの推移から読み解きます。
 slug: elementary-school-pupils-public-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

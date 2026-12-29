@@ -4,7 +4,7 @@ seoTitle: "小学校数の市区町村ランキング 可住地面積100km²当�
 description: 小学校の密度が高い市区町村は、一部の都府県に偏っています。可住地面積100km²当たりの小学校数で上位100市区町村を県別に分け、県内の割合の違いと境目の値の読み方を2024年度の数字で整理します。
 slug: elementary-school-count-per-100km2-habitable-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "たけのこへの支出 推移 都道府県別 1位が16回入れ替
 description: たけのこへの支出の1位は、2000年から2025年の間に16回入れ替わりました。県庁所在市の二人以上世帯の値を追い、京都市と山形市の首位争い、47地域すべてで金額が減った長い変化を読みます。
 slug: bamboo-shoot-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

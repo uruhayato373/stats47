@@ -4,7 +4,7 @@ seoTitle: "従業者数 市区町村ランキング 人口1,000人当たりの�
 description: 人口がほぼ同じでも、農林漁業で働く人の多さは15.13人も開きます。人口10万人以上15万人未満の106市区を2014年の値で比べ、移住や就農を考える人向けに読み方を整理します。
 slug: workers-agriculture-forestry-fishery-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

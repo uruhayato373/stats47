@@ -4,7 +4,7 @@ seoTitle: "農林水産業費 鳥取県 市町村別|人口1人当たりの農�
 description: 同じ鳥取県の中でも、住民1人当たりの農林水産業費は大山町の9.89万円から境港市の0.625万円まで開きます。12市町村の差を全国の分布と比べ、読み方を明らかにします。
 slug: tottori-agriculture-forestry-fisheries-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

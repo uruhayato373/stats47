@@ -4,7 +4,7 @@ seoTitle: "交通事故死傷者数 都道府県ランキング｜乳幼児と�
 description: 乳幼児の交通事故死傷者数は、全47都道府県で高齢者を下回りました。2024年の福岡県や東京都の実数から、県ごとの差と順位の食い違いを読み解きます。
 slug: traffic-accident-casualties-infants-0-6-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "選挙人名簿登録者数 都道府県ランキング 2019年→202
 description: 東京都は5年で12万人超増えた一方、42地域で有権者が減っています。2019年から2024年の選挙人名簿登録者数の増減を都道府県別に読み解きます。
 slug: voter-list-registrants-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

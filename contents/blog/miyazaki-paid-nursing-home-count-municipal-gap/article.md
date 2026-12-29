@@ -4,7 +4,7 @@ seoTitle: "有料老人ホーム数 宮崎県 市町村別の人口1万人当た
 description: 同じ宮崎県でも、人口1万人当たりの有料老人ホーム数は国富町と都農町で約10倍の開きがあります。県内の差の読み方と、親の施設探しで数字が示す範囲を整理します。
 slug: miyazaki-paid-nursing-home-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

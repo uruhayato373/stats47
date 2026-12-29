@@ -4,7 +4,7 @@ seoTitle: "舗装道路実延長（一般国道）都道府県ランキング｜
 description: 国道では全国最下位でも、県道では中位に上がる県があります。舗装道路実延長（一般国道）の2023年度の都道府県別ランキングを県道と比べ、順位が食い違う県を読み解きます。
 slug: paved-road-length-national-highway-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

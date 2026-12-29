@@ -4,7 +4,7 @@ seoTitle: "大学入学者数 都道府県ランキング｜地元高校出身�
 description: 大学入学者数が多い県と、地元の高校出身者が多い県は同じではありません。2024年度の47都道府県で、京都府や茨城県など入学者数と地元出身者数の食い違いを読み解きます。
 slug: university-entrants-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

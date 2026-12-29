@@ -4,7 +4,7 @@ seoTitle: "売上金額（民営・農林漁業）の市区町村別ランキン
 description: 農林漁業の売上は県庁所在市に集まるとは限りません。県内で最大の市区町村が県内の合計の何割を占めるかを2020年の市区町村データで比べ、割合の高い県と低い県の違いを読み解きます。
 slug: agriculture-forestry-fisheries-private-sales-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

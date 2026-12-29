@@ -4,7 +4,7 @@ seoTitle: "業種別の純付加価値額（民営・医療、福祉）都道府
 description: 医療・福祉の純付加価値額は東京都が最下位の鳥取県の266.97倍に達します。複合サービス事業では東京都と北海道が並びます。2020年の47都道府県で、2つの指標の位置がずれる県を確かめます。
 slug: medical-welfare-private-net-value-added-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

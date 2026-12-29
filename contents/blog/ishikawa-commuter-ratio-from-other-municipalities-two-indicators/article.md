@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 石川県の市町村別 30�
 description: 通勤者が集まる市町は、30代も増えているのか。石川県の19市町村で他市区町村からの通勤者比率と30代の転入超過を重ね、県内で見られた傾向と、金沢市・津幡町のような食い違いを確かめます。
 slug: ishikawa-commuter-ratio-from-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

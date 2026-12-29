@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜麻�
 description: 麻酔科を標榜する診療所は病院より多いのか。2023年は45地域で病院が上回り、診療所が多いのは栃木県と山口県だけです。差は北海道が最大ですが、比率では新潟県が最も病院寄りです。
 slug: general-clinic-count-anesthesiology-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

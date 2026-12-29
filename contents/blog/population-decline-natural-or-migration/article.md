@@ -4,7 +4,7 @@ seoTitle: "人口減少の原因は自然減か転出か｜2015〜2020年の都�
 description: "2015〜2020年の都道府県の人口の変化を、出生と死亡の差と移動などに分けました。人口が減った39道府県のすべてで、国内の転出超過より自然減のほうが大きくなっています。"
 slug: population-decline-natural-or-migration
 publishedAt: 未定
-published: false
+published: true
 tags: ["人口減少", "人口移動", "死亡", "出生", "都道府県比較"]
 ---
 

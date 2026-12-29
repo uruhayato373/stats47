@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 愛媛県 市町村別 転出
 description: 通勤者を多く受け入れる市町ほど人が出ていくのか。愛媛県の20市町村で、他市区町村からの通勤者比率と転出率の並びを比べ、東温市を中心に県内の傾向と例外を読み解きます。
 slug: ehime-commuter-ratio-from-other-municipalities-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

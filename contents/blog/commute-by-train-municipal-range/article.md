@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（鉄道・電車）の市区町村ラ
 description: 同じ県の中で、電車で通う人の多さに200人を超える開きがある都府県があります。人口1,000人当たりの自宅外通勤・通学者数（鉄道・電車）を市区町村別に比べ、県内の差が大きい県と小さい県を明らかにします。
 slug: commute-by-train-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

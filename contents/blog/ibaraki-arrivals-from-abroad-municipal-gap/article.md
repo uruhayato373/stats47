@@ -4,7 +4,7 @@ seoTitle: "国外からの転入者数 茨城県 市町村別の差（日本人�
 description: 茨城県内の国外からの転入者数は、市町村によって桁違いに差があります。人口1,000人当たりで県内のどこが多くどこが少ないのかを、全国の市区町村の分布と比べて読み解きます。
 slug: ibaraki-arrivals-from-abroad-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

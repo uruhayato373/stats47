@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年｜教育・学習支
 description: 教育・学習支援業は事業所数でも従業者数でも東京都が1位です。2021年の民営を対象に、2つの順位のずれと、長野県や三重県など従業者数で順位を下げる県を読み解きます。
 slug: education-learning-support-private-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

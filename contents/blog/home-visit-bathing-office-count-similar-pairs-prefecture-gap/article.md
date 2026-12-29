@@ -4,7 +4,7 @@ seoTitle: "訪問入浴介護事業所数 都道府県ランキング|近い県�
 description: 訪問入浴介護の事業所数がほぼ同じ県でも、通所介護の事業所数は最大908所開きます。2023年の47都道府県で、近い組29組の差の中央値と、傾向から外れる県を示します。
 slug: home-visit-bathing-office-count-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

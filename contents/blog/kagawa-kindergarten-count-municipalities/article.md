@@ -4,7 +4,7 @@ seoTitle: "幼稚園数 香川県 市町村別 人口10万人当たりの幼稚�
 description: 香川県には人口10万人当たりの幼稚園数が0園の市町が3つあります。0園は預け先がないことなのかを、小豆島町の45.95園との開きとあわせて、2024年度の市町村別データから読み解きます。
 slug: kagawa-kindergarten-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

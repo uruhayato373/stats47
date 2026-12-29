@@ -4,7 +4,7 @@ seoTitle: "預貯金 都道府県ランキング 2019年｜可処分所得との
 description: 勤労者世帯の預貯金は所得が高い県ほど多いのでしょうか。2019年の預貯金1位は滋賀県です。可処分所得との関係を47都道府県で比べ、岩手県・長崎県・徳島県の食い違いを読み解きます。
 slug: deposits-worker-households-national-household-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "小学校数 鹿児島県 市町村別|鹿児島県の市町村の人
 description: 同じ鹿児島県でも、住む市町村によって人口当たりの小学校数は大きく開きます。屋久島町の7.95校から鹿児島市の1.39校まで、23市町村の2024年度の値から県内の差と読み方を整理します。
 slug: kagoshima-elementary-school-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "幼稚園数 静岡県 市町村別｜静岡県の市町村の人口1
 description: 静岡県の30市町村のうち、幼稚園が0園の市町は4つありました。人口10万人当たりの幼稚園数から、0園の意味と読み違えやすい点、下田市の子どもの就園先を調べる手順を整理します。
 slug: shizuoka-kindergarten-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

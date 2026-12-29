@@ -4,7 +4,7 @@ seoTitle: "ごみ最終処分量 和歌山県 市町村別の差と田辺市・�
 description: 和歌山県で人口1,000人当たりのごみ最終処分量が最も多いのは田辺市の67.72tです。県内17市町村の差と、0tの読み方を整理します。
 slug: wakayama-garbage-final-disposal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

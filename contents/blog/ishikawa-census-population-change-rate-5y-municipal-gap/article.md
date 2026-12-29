@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減率 石川県 市町村別の差と下位5の�
 description: 同じ石川県でも、5年間で人口が増えた市と3割を超えて減った市が同居します。19市町の人口増減率を比べ、県内の差の大きさと、数字の読み方を整理します。
 slug: ishikawa-census-population-change-rate-5y-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

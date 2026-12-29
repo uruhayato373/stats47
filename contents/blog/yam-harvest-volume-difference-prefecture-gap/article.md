@@ -4,7 +4,7 @@ seoTitle: "やまのいも（長いも・自然薯など）の収穫量 都道�
 description: 46地域でじゃがいもが上回る中、青森県だけが逆転します。2022年のやまのいもとじゃがいもの収穫量を県ごとに比べ、逆転の規模と傾向から外れる県を読み解きます。
 slug: yam-harvest-volume-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

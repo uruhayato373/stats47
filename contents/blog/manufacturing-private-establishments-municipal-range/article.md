@@ -4,7 +4,7 @@ seoTitle: "事業所数の市区町村ランキング|人口1,000人当たりの
 description: 同じ県の中で、製造業の事業所数がここまで離れることがあります。人口1,000人当たりの民営・製造業の事業所数を、1218市区町村の県内差から読み解きます。
 slug: manufacturing-private-establishments-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

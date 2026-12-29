@@ -4,7 +4,7 @@ seoTitle: "1住宅当たり敷地面積 都道府県ランキング｜持ち家�
 description: 敷地が広いのに家は大きくない県があります。1住宅当たり敷地面積の1位は茨城県の395ｍ2で、持ち家の延べ面積との差と倍率を47都道府県で比べ、敷地と建物の釣り合いを読み解きます。
 slug: site-area-per-dwelling-detached-owner-occupied-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

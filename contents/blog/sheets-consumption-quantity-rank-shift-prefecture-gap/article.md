@@ -4,7 +4,7 @@ seoTitle: "敷布購入数量 都道府県ランキング 2025年｜購入数量
 description: 敷布を最も多く買う大分市は、支出額では20位にとどまります。県庁所在市の二人以上世帯で、敷布の購入数量と支出の順位がどこでずれるのかを2025年のデータで確かめます。
 slug: sheets-consumption-quantity-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

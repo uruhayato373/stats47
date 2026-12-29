@@ -4,7 +4,7 @@ seoTitle: "ポリ袋・ラップへの支出 推移 都道府県 1位交代の25
 description: 2025年の1位は山形市の6,548円で、2位とは18円差でした。ポリ袋・ラップへの支出で1位が2000年から2025年に11回入れ替わった経緯と、全体の水準の変化を読み解きます。
 slug: plastic-bags-wrap-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

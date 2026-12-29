@@ -4,7 +4,7 @@ seoTitle: "公的借家数の市区町村ランキング｜人口1,000人当た�
 description: 人口10万人以上15万人未満の100市区で、公営・UR・公社の借家は人口1,000人当たりで最大74.1倍の開きがありました。両端と真ん中の半分を分けて、住まい探しでの読み方を示します。
 slug: public-ur-corporation-rented-dwellings-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

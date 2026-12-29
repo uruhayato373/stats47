@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング｜人口1,000人当たり�
 description: 人口10万人台前半の市どうしでも、製造業の従業者数は人口1,000人当たりで30.6倍の開きがあります。99市区を比べ、同じ人口規模の中での差の読み方を明らかにします。
 slug: manufacturing-private-employees-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "公共下水道のある住宅の割合 神奈川県 市町村別と�
 description: 下水道が普及した市町村ほど借金返済の負担は重いのか。神奈川県の27市町村で、公共下水道のある住宅の割合と実質公債費比率の並びを確かめ、大半が同じ側に並ぶ一方、三浦市のような例外があることを示します。
 slug: kanagawa-public-sewer-housing-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

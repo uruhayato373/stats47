@@ -4,7 +4,7 @@ seoTitle: "鉄道通学定期代への支出 推移 都道府県 | 2003年から
 description: 中央値は2003年の2,091円から2020年の1,213円まで落ちました。鉄道通学定期代への支出は戻ったのか、2003年から2025年の長い変化と、静岡市・宮崎市・高知市の動きの違いを、県庁所在市の二人以上世帯の値で読み解きます。
 slug: train-student-pass-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

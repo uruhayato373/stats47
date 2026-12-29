@@ -4,7 +4,7 @@ seoTitle: "交通・通信費 都道府県ランキング2025: 住居費が低�
 description: 交通・通信費の1位は富山県ですが、住居費では28位にとどまります。2025年の47都道府県で2つの家計支出の順位を重ね、食い違いが大きい県と両方が上位の県を読み解きます。
 slug: transport-communication-expenditure-multi-person-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

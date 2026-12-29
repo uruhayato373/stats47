@@ -4,7 +4,7 @@ seoTitle: "高等学校数（公立）の都道府県ランキング｜総数に
 description: 公立高校数の1位は東京都ではなく北海道です。総数との差と倍率を県別に比べ、東京都と徳島県で公立の位置づけがどう違うかを読み解きます。
 slug: high-school-count-public-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

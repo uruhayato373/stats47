@@ -4,7 +4,7 @@ seoTitle: "一般病院数 広島県 市町村別の比較｜熊野町ゼロと�
 description: 広島県内で一般病院が町内にないと数えられたのは熊野町だけでした。20市町村の人口10万人当たりの一般病院数を比べ、県内の開きと読み方を整理します。
 slug: hiroshima-general-hospital-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

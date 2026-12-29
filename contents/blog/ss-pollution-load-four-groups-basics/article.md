@@ -4,7 +4,7 @@ seoTitle: "SS汚濁負荷量 都道府県ランキング 2019年度:CODとの食
 description: SS汚濁負荷量の1位は愛知県で273,397.7kg/日、最下位の山梨県の371.51倍です。CODとの食い違いが大きい新潟県・島根県などを、散布図と中央値の分類で読み解きます。
 slug: ss-pollution-load-four-groups-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

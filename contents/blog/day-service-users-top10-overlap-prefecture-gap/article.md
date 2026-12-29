@@ -4,7 +4,7 @@ seoTitle: "通所介護利用者数 都道府県ランキング2021年｜訪問�
 description: 通所介護の利用者数1位は東京都の101,979人です。訪問介護との上位10地域は9地域が共通し、静岡県と京都府だけが入れ替わります。和歌山県や沖縄県など、傾向から外れる県も取り上げます。
 slug: day-service-users-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

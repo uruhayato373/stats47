@@ -4,7 +4,7 @@ seoTitle: "短期大学卒業者数 都道府県ランキング｜大学卒業�
 description: 短大卒業者の多い県は大学卒業者も多いのか。2023年度の短期大学卒業者数と大学卒業者数を47都道府県で比べ、茨城県や鹿児島県など順位が大きく食い違う県を読み解きます。
 slug: junior-college-graduates-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

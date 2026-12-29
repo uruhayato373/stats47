@@ -4,7 +4,7 @@ seoTitle: "沖縄県の転入・転出 2025年｜相手先別の人数と差し�
 description: 沖縄県は2025年、転入より転出が559人多い結果でした。増える相手が26あるのに全体で減る理由を、転入・転出の人数と差し引きから読み解き、減る相手と増える相手を整理します。
 slug: okinawa-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

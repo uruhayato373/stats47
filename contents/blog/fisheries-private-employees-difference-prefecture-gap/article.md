@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・漁業）都道府県ランキング｜農林
 description: 漁業の従業者が最も多いのは北海道ですが、農林漁業に占める比重では長崎県が最大です。2021年の民営事業所の従業者数から、漁業の量と比重の違いを読み解きます。
 slug: fisheries-private-employees-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "体育館数（民間）の都道府県ランキング｜公共との
 description: 民間の体育館が最も多いのは東京都の129施設ですが、公共と比べると47都道府県のすべてで民間が少ない結果でした。差が小さい県と大きい県を2021年のデータで確かめます。
 slug: gymnasium-count-private-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

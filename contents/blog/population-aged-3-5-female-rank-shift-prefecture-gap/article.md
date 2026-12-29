@@ -4,7 +4,7 @@ seoTitle: "3～5歳人口 都道府県ランキング｜85歳以上人口との�
 description: 幼児が多い県は高齢の女性も多いとは限りません。3～5歳人口で14位の沖縄県は85歳以上人口で37位になり、順位差は23と全国で最も大きく開きました。2025年の国勢調査をもとに、順位の食い違う県を読み解きます。
 slug: population-aged-3-5-female-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

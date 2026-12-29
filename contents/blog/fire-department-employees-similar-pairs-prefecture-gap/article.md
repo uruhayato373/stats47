@@ -4,7 +4,7 @@ seoTitle: "消防部門職員数 都道府県ランキング｜消防が近い�
 description: 消防部門職員数がほぼ同じでも、警察部門職員数が大きく開く県があります。2024年の47都道府県で、近い組の差の中央値は367人です。最大の組も実数で確かめます。
 slug: fire-department-employees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

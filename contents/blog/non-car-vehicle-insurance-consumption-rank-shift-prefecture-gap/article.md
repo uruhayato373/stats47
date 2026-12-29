@@ -4,7 +4,7 @@ seoTitle: "自動車以外の輸送機器保険料への支出 都道府県ラ�
 description: 輸送機器保険料1位の岐阜市は、任意の自動車保険では28位。2025年の家計調査をもとに、2つの保険料の順位が県庁所在市でどれだけずれるかを読み解きます。
 slug: non-car-vehicle-insurance-consumption-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

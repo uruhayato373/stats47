@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・非農林漁業（公務を除く））市区
 description: 県内の従業者は1つの市区町村にどこまで偏るのか。2021年の従業者数を1741市区町村で比べ、県内で最大の市区町村が占める割合が半分を超える4府県と、2割に満たない県との違いを読み解きます。
 slug: non-agriculture-excl-public-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

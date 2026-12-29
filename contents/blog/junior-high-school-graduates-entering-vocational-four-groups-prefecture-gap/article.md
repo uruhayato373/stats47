@@ -4,7 +4,7 @@ seoTitle: "中学校卒業者のうち専修学校等入学者数 都道府県�
 description: 中学卒業後に専修学校へ進む人が最も多いのは東京都の611人です。高校進学が多い県と重なるのか、新潟県や秋田県、徳島県の食い違いも含めて2023年度の数字で確かめます。
 slug: junior-high-school-graduates-entering-vocational-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

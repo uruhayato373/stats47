@@ -4,7 +4,7 @@ seoTitle: "自然災害による負傷者数 都道府県ランキング｜救�
 description: 2024年の自然災害で負傷者が最も多かったのは石川県の1,317人ですが、救急搬送人員は35位でした。東京都や秋田県の例から、2つの指標の食い違いを読み解きます。
 slug: natural-disaster-injured-persons-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

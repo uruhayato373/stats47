@@ -4,7 +4,7 @@ seoTitle: "通所介護定員数 都道府県別｜定員と利用者数の差�
 description: 通所介護の定員は、47都道府県のすべてで利用者数を下回っていました。2021年の定員数1位の東京都を起点に、定員と利用者数の差と倍率が県でどう違うかを読み解きます。
 slug: day-service-capacity-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

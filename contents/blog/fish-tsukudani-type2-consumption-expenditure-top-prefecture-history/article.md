@@ -4,7 +4,7 @@ seoTitle: "魚介のつくだ煮への支出 推移 都道府県ランキング 
 description: 魚介のつくだ煮への支出は、2000年から2025年の25年間で1位が17回入れ替わり、中央値も下がりました。2025年の1位は静岡市です。顔ぶれと水準の変化を読み解きます。
 slug: fish-tsukudani-type2-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

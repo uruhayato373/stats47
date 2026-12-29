@@ -13,7 +13,7 @@ tags:
 category: population
 publishedAt: 2026-03-11
 updatedAt: 2026-12-29
-published: false
+published: true
 ---
 
 2050年の人口が2020年より多くなると推計されているのは、47都道府県のうち**東京都だけ**です。ただし、東京都も増え続けるわけではなく、2040年代には減り始める見通しです。

@@ -4,7 +4,7 @@ seoTitle: "医療施設推計外来患者数 都道府県ランキング｜和�
 description: 外来で中位なのに入院では下位へ沈む県があります。2023年のがん患者数で東京都が外来1位の19.1千人となる中、外来と入院で順位が食い違う和歌山県・山形県・鹿児島県を読み解きます。
 slug: patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

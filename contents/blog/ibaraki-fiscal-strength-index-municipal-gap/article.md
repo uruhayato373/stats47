@@ -4,7 +4,7 @@ seoTitle: "財政力指数 茨城県 市町村別の差（市町村財政）"
 description: 茨城県の市町村では、自前の税収で行政をまかなう力に東海村から大子町まで大きな開きがあります。2024年度の財政力指数を市町村別に比べ、県内の高い所と低い所、差が全国と比べて大きいのかを明らかにします。
 slug: ibaraki-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "生活保護費 神奈川県 市町村別の人口1人当たり（市
 description: 神奈川県の29市町村のうち10町が0万円と並びます。川崎市の4.05万円から町の0万円まで、市町村財政の生活保護費の差と読み方を整理します。
 slug: kanagawa-public-assistance-purpose-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

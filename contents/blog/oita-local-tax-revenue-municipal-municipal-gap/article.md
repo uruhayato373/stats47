@@ -4,7 +4,7 @@ seoTitle: "地方税 大分県 市町村別の人口1人当たり地方税（市
 description: 大分県内で住民1人当たりの地方税が最も高い大分市は16.93万円、最も低い竹田市は9.95万円です。県内16市町村の分布から、税収の差と自治体の財政の余裕との関係を読み解きます。
 slug: oita-local-tax-revenue-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

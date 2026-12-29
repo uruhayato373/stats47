@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（技術者）の市区町村ランキング｜
 description: 人口がほぼ同じ市区でも、技術者が住む割合は大きく開きます。人口20万人以上30万人未満の48市区で、人口1,000人当たりの技術者数の差と、規模別の分布の重なりを確かめます。
 slug: occupation-engineer-workers-similar-size-cities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

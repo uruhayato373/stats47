@@ -4,7 +4,7 @@ seoTitle: "滋賀県の転入・転出を相手の都道府県別に比較|住�
 description: 京都府からは1,026人の転入超過なのに、東京都へは860人の転出超過。滋賀県の2025年の転入・転出を相手の都道府県別に読み、人が増える相手と減る相手を整理します。
 slug: shiga-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

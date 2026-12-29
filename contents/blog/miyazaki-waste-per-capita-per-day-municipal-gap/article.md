@@ -4,7 +4,7 @@ seoTitle: "1人1日当たりのごみ排出量 宮崎県の市町村別の差と
 description: 宮崎県は中央値が低いのに、市町村ごとの1人1日当たりのごみ排出量には大きな開きがあります。日南市のように全国の高い側に届く市町村と、小林市のように全国で最下位に近い市町村が同居する姿を、市町村別の分布から読み解きます。
 slug: miyazaki-waste-per-capita-per-day-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

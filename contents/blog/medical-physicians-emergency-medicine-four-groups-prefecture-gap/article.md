@@ -4,7 +4,7 @@ seoTitle: "救急科の医師数 都道府県ランキング|産婦人科系と�
 description: 救急科の医師が多い県は、産婦人科系の医師も多いのでしょうか。2024年の47都道府県を比べると、両者の相関係数は0.98で、東京都が両方で1位でした。食い違う県も確認します。
 slug: medical-physicians-emergency-medicine-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

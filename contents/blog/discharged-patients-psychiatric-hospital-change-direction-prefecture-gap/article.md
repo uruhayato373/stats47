@@ -4,7 +4,7 @@ seoTitle: "退院患者数 都道府県ランキング 2023年と外来患者延
 description: 精神科病院の退院患者数は36地域で減りましたが、外来患者延数が増えた地域もあります。2018年から2023年の動きを都道府県別に比べ、入院と外来の動きが食い違う県を確かめます。
 slug: discharged-patients-psychiatric-hospital-change-direction-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

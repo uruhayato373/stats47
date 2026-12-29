@@ -4,7 +4,7 @@ seoTitle: "居住世帯なし住宅数 佐賀県の市町村別比較と県内�
 description: 住んでいない住宅が多い町を選べば、住まいは見つかるのか。佐賀県の人口1,000人当たりの居住世帯なし住宅数を2023年の市町別に比べ、県内の差の小ささと、移住先の住まい探しでの使い方を整理します。
 slug: saga-unoccupied-dwellings-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

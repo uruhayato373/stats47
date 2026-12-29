@@ -4,7 +4,7 @@ seoTitle: "歯科予防処置延人員 都道府県ランキング｜神奈川�
 description: 歯科予防処置が32位でも歯科保健指導は3位に入る神奈川県があります。2023年度の47都道府県で2指標を比べると、順位差の中央値は7で多くは小さく、20以上開く県は3県です。
 slug: dental-preventive-treatment-person-days-infants-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "一般診療所病床数 愛媛県 市町村別ランキング 上島
 description: 町内の診療所に入院用のベッドが1床もない。愛媛県の上島町にはそんな数字が付いています。県内20市町村の分布と全国の市区町村との比較から、0床の意味と確かめ方を整理します。
 slug: ehime-clinic-bed-count-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

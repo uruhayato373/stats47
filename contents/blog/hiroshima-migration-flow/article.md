@@ -4,7 +4,7 @@ seoTitle: "広島県の転入・転出 2025年 都道府県間人口移動(住�
 description: 広島県は2025年に差し引き9,921人の転出超過でした。東京都や大阪府へ減る一方、愛媛県など増える相手もあります。転入・転出の相手先を整理します。
 slug: hiroshima-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

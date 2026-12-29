@@ -4,7 +4,7 @@ seoTitle: "売上金額 鹿児島県 市町村別の人口1人当たりの売上
 description: 鹿児島県の市町村は、農林漁業の売上が人口1人当たりで大きく開いています。大崎町から奄美市まで25市町村の分布を、全国の市区町村と比べて読み解きます。
 slug: kagoshima-agriculture-forestry-fisheries-private-sales-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "公共下水道のある住宅の割合 群馬県 市町村別の差�
 description: 群馬県の住宅が公共下水道につながる割合は、市町村で大きく割れています。100％と出た中之条町と玉村町から邑楽町の28.9％まで、住まい探しで確かめたい点を整理します。
 slug: gunma-public-sewer-housing-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

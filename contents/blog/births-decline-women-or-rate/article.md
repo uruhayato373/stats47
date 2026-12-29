@@ -4,7 +4,7 @@ seoTitle: "出生数の減少の原因は？母親の年齢別の人数と出生
 description: "2015〜16年と2019〜21年の出生数の減少を、母の年齢5区分で女性の人数と年齢ごとの出生率に分けました。女性の人数と年齢構成が53%、出生率の低下が47%で、ほぼ半々です。"
 slug: births-decline-women-or-rate
 publishedAt: 未定
-published: false
+published: true
 tags: ["出生", "少子化", "女性", "出生率", "都道府県比較"]
 ---
 

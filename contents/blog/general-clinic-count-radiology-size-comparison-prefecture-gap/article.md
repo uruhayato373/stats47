@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング｜放�
 description: 放射線科を掲げる診療所が病院を上回るのは47都道府県のうち8地域だけです。2023年のデータで、和歌山県の2.76倍という逆転の大きさと、順位が食い違う県を読み解きます。
 slug: general-clinic-count-radiology-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

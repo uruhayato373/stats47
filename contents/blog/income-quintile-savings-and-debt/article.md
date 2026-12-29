@@ -4,7 +4,7 @@ seoTitle: "年収が高いほど貯金も借金も多い？家計調査の5階�
 description: "2025年の家計調査で、年収の五分位階級ごとの貯蓄と負債を比べました。負債は収入の高い階級ほど大きくなりますが、貯蓄は中の3階級でほぼ同じです。"
 slug: income-quintile-savings-and-debt
 publishedAt: 未定
-published: false
+published: true
 tags: ["家計", "家計調査", "金融資産", "負債", "貯蓄"]
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "財政力指数 静岡県 市町村別の差を比較(市町村財政
 description: 静岡県の35市町村の間には、自前の税収で行政をまかなう力に大きな開きがあります。長泉町の1.16から松崎町と西伊豆町の0.26まで、全国の市区町村と比べて県内の差がどれほどかを読み解きます。
 slug: shizuoka-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

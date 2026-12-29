@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者比率 愛媛県 市町村別と診療所数の
 description: 農林漁業の就業者が多い町ほど医療は手薄になるのか。愛媛県20市町の第1次産業就業者比率と人口10万人当たりの一般診療所数を比べ、全国の市区町村との違いを読み解きます。
 slug: ehime-employed-people-ratio-primary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

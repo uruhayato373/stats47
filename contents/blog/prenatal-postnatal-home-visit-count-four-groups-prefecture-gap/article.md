@@ -4,7 +4,7 @@ seoTitle: "妊産婦訪問指導数 都道府県ランキング 歯科健診受�
 description: 妊産婦訪問指導数が多い県は歯科健診受診延人員も多いのでしょうか。2023年度の47都道府県を比べ、東京都の1位と、茨城県・沖縄県など順位が食い違う県を探します。
 slug: prenatal-postnatal-home-visit-count-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

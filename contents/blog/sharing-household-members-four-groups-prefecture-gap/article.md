@@ -4,7 +4,7 @@ seoTitle: "同居世帯人員 都道府県ランキング 2023年｜同居世帯
 description: 同居世帯人員の多い県は、同居世帯の畳数も少ないのでしょうか。2023年の同居世帯人員と1世帯当たり畳数を重ね、大阪府と福岡県の食い違いを示します。人数の総数であることに注意して読み解きます。
 slug: sharing-household-members-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

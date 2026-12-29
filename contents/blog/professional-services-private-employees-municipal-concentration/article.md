@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・学術研究、専門・技術サービス業
 description: 研究や専門サービスの働き手は県内の1市区町村に偏るのでしょうか。2021年の市区町村別の従業者数から、県内で最大の市区町村が占める割合を読み解きます。
 slug: professional-services-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

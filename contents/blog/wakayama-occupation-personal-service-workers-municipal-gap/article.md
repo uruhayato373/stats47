@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数 和歌山県 市町村別（個人サービス�
 description: 同じ和歌山県でも、個人サービス職の人口1,000人当たりの人数は白浜町で100人、紀の川市で37.48人と大きく開きます。2020年の17市町村を比べ、観光で知られる町が上位に並ぶのかを読みます。
 slug: wakayama-occupation-personal-service-workers-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

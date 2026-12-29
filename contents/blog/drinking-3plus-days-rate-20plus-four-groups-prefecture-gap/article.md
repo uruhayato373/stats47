@@ -4,7 +4,7 @@ seoTitle: "週に3日以上お酒を飲む人の割合 都道府県ランキン�
 description: 週に3日以上お酒を飲む人の割合は秋田県が32.9％で1位です。喫煙率との間には弱い正の関係があり、東京都のように飲酒は中央値を超えるのに喫煙が最も少ない地域もあることを、2022年の47都道府県で確かめます。
 slug: drinking-3plus-days-rate-20plus-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "転出率 兵庫県 市町村別 人口密度との並び（日本人
 description: 兵庫県内で人が密集する市ほど転出が多いのでしょうか。芦屋市を軸に、県内41市町の転出率と可住地面積当たり人口密度の並びを調べ、全国の市区町村とは並び方が違うことを確かめます。
 slug: hyogo-moving-out-rate-japanese-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

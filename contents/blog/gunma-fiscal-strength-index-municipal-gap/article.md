@@ -4,7 +4,7 @@ seoTitle: "財政力指数 群馬県 市町村別の分布（市町村財政）"
 description: 群馬県内の市町村の財政力指数を、2024年度の値で全国の市区町村の分布と比べます。県内で高い市町村と低い市町村はどこか、県内の差は全国と比べて大きいのかを読み解きます。
 slug: gunma-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

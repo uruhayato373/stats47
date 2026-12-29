@@ -4,7 +4,7 @@ seoTitle: "通勤時間が1時間以上の世帯の割合 大阪府 市町村別
 description: 通勤に1時間以上かける世帯が多い大阪府の市町村ほど、未婚者は少ないのでしょうか。38市町村の並びを調べ、全国の市区町村と逆向きになる関係を読み解きます。
 slug: osaka-commute-60min-plus-main-household-ratio-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

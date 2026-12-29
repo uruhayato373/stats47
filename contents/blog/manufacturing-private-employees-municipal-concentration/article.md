@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営・製造業）の市区町村別ランキング
 description: 製造業の働き手は、県内の1つの市にどこまで偏るのでしょうか。2021年の従業者数（民営・製造業）を市区町村別に見て、県内で最大の市区町村が占める割合を比べます。
 slug: manufacturing-private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

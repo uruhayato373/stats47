@@ -4,7 +4,7 @@ seoTitle: "愛知県と静岡県の違い 空き家率・65歳以上の割合・
 description: 隣り合う愛知県と静岡県は、住まいと人口の姿が大きく分かれます。収入、空き家率、気候、農業の値を並べ、違う点と似ている点を整理します。
 slug: aichi-vs-shizuoka-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

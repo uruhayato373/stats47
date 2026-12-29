@@ -4,7 +4,7 @@ seoTitle: "他市区町村からの通勤者比率 大分県 市町村別の差�
 description: 大分県内で他の市町村から働きに来る人の割合は、市町村で大きく割れています。由布市を中心に、県内の分布と全国の市区町村との位置関係、数字の読み方を整理します。
 slug: oita-commuter-ratio-from-other-municipalities-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

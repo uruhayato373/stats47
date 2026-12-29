@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 香川県 市町村別の人口1,000人当たり�
 description: 香川県で住民1人当たりのごみが最も多いのはどの町か。小豆島町と土庄町が県内の上位を占める背景と、数字の読み方を市町村別に整理します。
 slug: kagawa-garbage-total-output-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

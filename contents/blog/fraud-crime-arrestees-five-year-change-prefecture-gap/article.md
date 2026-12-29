@@ -4,7 +4,7 @@ seoTitle: "知能犯検挙人員 都道府県ランキング 2023年|人数と�
 description: 知能犯検挙人員の1位は東京都ですが、2018年から2023年に増えたのは20地域、減ったのは26地域でした。人数と増減率で顔ぶれが変わる様子と、4都道府県の推移を読み解きます。
 slug: fraud-crime-arrestees-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

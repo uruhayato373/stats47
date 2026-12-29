@@ -4,7 +4,7 @@ seoTitle: "テレビ・ラジオ・新聞・雑誌の平均時間 都道府県�
 description: テレビや新聞に向かう時間が長い県は、仕事の時間が短いのでしょうか。2021年の男性の平均時間を47都道府県で比べ、傾向に沿う県と逆向きの県を読み解きます。
 slug: media-avg-time-male-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

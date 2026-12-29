@@ -4,7 +4,7 @@ seoTitle: "2次活動の平均時間 都道府県ランキング｜仕事の平�
 description: 男性の家事・育児時間が長い県は、仕事時間も長いのでしょうか。2021年の47都道府県で、2次活動の平均時間と仕事の平均時間の関係を調べ、青森県や香川県など傾向から外れる県も確かめます。
 slug: secondary-activity-avg-time-male-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

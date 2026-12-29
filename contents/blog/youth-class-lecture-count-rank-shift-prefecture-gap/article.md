@@ -4,7 +4,7 @@ seoTitle: "青少年学級・講座数 都道府県ランキング｜高齢者�
 description: 青少年学級・講座数の1位は北海道の3,039学級・講座です。高齢者向けとの相関係数は0.68でも、東京都や愛知県、秋田県のように順位が大きく食い違う県があります。2020年度の47都道府県で比べます。
 slug: youth-class-lecture-count-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

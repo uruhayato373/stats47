@@ -4,7 +4,7 @@ seoTitle: "鳥取県と島根県の違い 昼夜間人口比率・空き家率�
 description: 隣り合う2県は同じ山陰に見えて、数字では分かれる点があります。鳥取県と島根県を、収入・住まい・人口・気候・産業の指標で比べ、違いの大きい点と近い点を整理します。
 slug: tottori-vs-shimane-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

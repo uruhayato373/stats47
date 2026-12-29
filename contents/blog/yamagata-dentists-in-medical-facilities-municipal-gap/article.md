@@ -4,7 +4,7 @@ seoTitle: "歯科医師数 山形県 市町村別の差（医療施設に従事�
 description: 中央の市町村はほぼ同水準なのに、両端は大きく離れています。山形県の21市町村の歯科医師数から、県内の差がどこで生まれているかと数字の読み方を明らかにします。
 slug: yamagata-dentists-in-medical-facilities-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

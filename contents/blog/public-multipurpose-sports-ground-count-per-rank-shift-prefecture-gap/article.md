@@ -4,7 +4,7 @@ seoTitle: "多目的運動広場数（人口100万人当たり）都道府県ラ
 description: 人口当たり1位の県が、総数では33位にとどまります。多目的運動広場数を2021年の人口100万人当たりと公共の総数で比べ、順位が大きく入れ替わる県と自県の読み方を整理します。
 slug: public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

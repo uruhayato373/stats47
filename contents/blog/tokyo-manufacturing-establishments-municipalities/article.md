@@ -4,7 +4,7 @@ seoTitle: "製造業事業所数 東京都 市区町村別|人口1,000人当た�
 description: 都内の中央値は全国の中央値を大きく下回るのに、瑞穂町だけは8.5事業所まで伸びます。東京都の51市区町村を比べ、町・区・市で値がどう分かれるかと、人口当たりの値の読み方を整理します。
 slug: tokyo-manufacturing-establishments-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

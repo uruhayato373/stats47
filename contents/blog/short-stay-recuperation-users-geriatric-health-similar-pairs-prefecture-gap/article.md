@@ -4,7 +4,7 @@ seoTitle: "短期入所療養介護利用者数 都道府県ランキング｜�
 description: 短期入所療養介護の利用者数が近い県同士でも、老健の在所者数には最大9,626人の差があります。2021年の47都道府県データから、愛知県と長野県の組を中心に違いを読み解きます。
 slug: short-stay-recuperation-users-geriatric-health-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

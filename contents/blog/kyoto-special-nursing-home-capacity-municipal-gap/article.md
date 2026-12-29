@@ -4,7 +4,7 @@ seoTitle: "介護老人福祉施設定員数 京都府 市町村別の差と宮�
 description: 京都府内では、特別養護老人ホームの定員が手厚い市町村と薄い市町村がはっきり分かれています。人口1,000人当たりの定員を2023年の市町村別に比べ、宮津市を中心に府内の差と読み違えやすい点を整理します。
 slug: kyoto-special-nursing-home-capacity-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

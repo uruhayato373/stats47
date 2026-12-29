@@ -4,7 +4,7 @@ seoTitle: "少年窃盗犯検挙人員 都道府県ランキング｜近い県�
 description: 少年の窃盗犯検挙人員が12人しか違わない東京都と大阪府で、窃盗犯全体の検挙人員は1,692人も開いています。2023年の47都道府県で、近い県どうしの差を調べました。
 slug: juvenile-theft-arrestees-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

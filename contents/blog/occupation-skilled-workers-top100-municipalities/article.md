@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（技能者）の市区町村ランキング 20
 description: 技能者の多い町は、一部の県に集まっているのでしょうか。人口1,000人当たりの上位100市区町村を県別に数え、最も多い静岡県の顔ぶれを見ながら、製造業の就職先を探すときの読み方を整理します。
 slug: occupation-skilled-workers-top100-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

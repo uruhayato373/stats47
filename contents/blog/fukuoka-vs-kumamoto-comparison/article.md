@@ -4,7 +4,7 @@ seoTitle: "福岡県と熊本県の違い|食料の物価・最低賃金・有�
 description: 隣り合う福岡県と熊本県でも、食料の物価は全国での順番が大きく離れます。物価・賃金・求人・人口・産業・気候を並べ、違う点と似ている点を整理します。
 slug: fukuoka-vs-kumamoto-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

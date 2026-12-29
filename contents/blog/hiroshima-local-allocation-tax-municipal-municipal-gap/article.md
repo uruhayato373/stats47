@@ -4,7 +4,7 @@ seoTitle: "地方交付税の広島県市町村別比較｜人口1人当たり�
 description: 同じ広島県でも、住民1人当たりの地方交付税は市町村で大きく開きます。庄原市の44.25万円から東広島市の3.1万円まで、県内20市町村の差と読み方を2022年度の値で整理します。
 slug: hiroshima-local-allocation-tax-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

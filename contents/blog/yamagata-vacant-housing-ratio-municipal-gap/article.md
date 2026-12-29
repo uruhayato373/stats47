@@ -4,7 +4,7 @@ seoTitle: "空き家比率 山形県 市町村別｜山形県の市町村の空�
 description: 同じ山形県の中で、空き家比率が全国の市区町村の中央値を上回るのは16市町村のうち4つだけです。高畠町だけが低い側へ離れる県内の分布から、移住や住宅活用で数字をどう読めばよいかを整理します。
 slug: yamagata-vacant-housing-ratio-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "第1次産業就業者数 愛知県 市町村別｜人口1,000人当�
 description: 愛知県の中で、第1次産業に就く人が際立って多いのはどこでしょうか。2020年の人口1,000人当たりの第1次産業就業者数を50市町村で比べ、県内の差と全国の中での位置を読み解きます。
 slug: aichi-primary-industry-workers-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

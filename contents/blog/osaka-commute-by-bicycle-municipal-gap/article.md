@@ -4,7 +4,7 @@ seoTitle: "自宅外通勤・通学者数（自転車）大阪府 市町村別�
 description: 大阪府の自転車通勤・通学は、門真市の134人から豊能町の5.5人まで市町村で大きく開きます。2020年の人口1,000人当たりの値から、府内の差と全国の中での位置を読み解きます。
 slug: osaka-commute-by-bicycle-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

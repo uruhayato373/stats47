@@ -4,7 +4,7 @@ seoTitle: "職業別就業者数（文筆家・芸術家・芸能家）の市区
 description: 文筆家・芸術家・芸能家の就業者は、県内で最大の市区町村にどこまで偏るのでしょうか。2020年の1741市区町村を比べ、集中度が高い県と低い県の違いを読み解きます。
 slug: occupation-writer-artist-entertainer-workers-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

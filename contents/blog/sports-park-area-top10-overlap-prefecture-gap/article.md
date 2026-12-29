@@ -4,7 +4,7 @@ seoTitle: "運動公園面積の都道府県ランキング｜都市緑地面積
 description: 運動公園面積の1位は北海道の1,627.45ｈａです。2023年度の47都道府県を都市緑地面積と並べ、上位10地域の重なりと、鹿児島県や大阪府など順位が食い違う地域を読み解きます。
 slug: sports-park-area-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "消防本部・署数 都道府県ランキング 消防分団数と�
 description: 消防署の数が全国4位の大阪府は、消防分団数では28位です。消防本部・署数と消防分団数の上位10地域の重なりと、片方だけ上位の8地域を2024年度の数値で読み解きます。
 slug: fire-station-count-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

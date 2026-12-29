@@ -4,7 +4,7 @@ seoTitle: "利子割交付金 都道府県ランキング 2017年度から2022�
 description: 利子割交付金は2017年度から2022年度にかけて47都道府県のすべてで減りました。東京都の減少は小さく、熊本県や岐阜県は8割超減っています。増減の地域差を読み解きます。
 slug: interest-tax-grant-municipal-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

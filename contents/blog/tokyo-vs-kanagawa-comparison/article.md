@@ -4,7 +4,7 @@ seoTitle: "東京都と神奈川県の違い|昼夜間人口比率・有効求�
 description: 東京都と神奈川県は同じ首都圏なのに、昼夜間人口比率や求人倍率、持ち家比率では差が出ます。収入や食料の物価は近い値です。暮らしのお金、住まい、気候、産業の違いを移住・転勤・進学の目線で整理します。
 slug: tokyo-vs-kanagawa-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

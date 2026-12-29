@@ -4,7 +4,7 @@ seoTitle: "5年間の人口増減数 群馬県 市町村別の比較と通勤時
 description: 群馬県で人口が最も減った高崎市は、通勤1時間以上の世帯の割合も比べられる18市町村で最も高い市でした。18市町村のうち12が同じ向きに並び、6が外れる様子を確かめます。
 slug: gunma-census-population-change-5y-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

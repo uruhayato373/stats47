@@ -4,7 +4,7 @@ seoTitle: "女性パートタイム労働者数 都道府県別 一般労働者�
 description: 女性パートタイム労働者数は2019年、全47都道府県で労働者数（一般）を下回りました。ただし差は県の規模に引っ張られるため、人数比と順位のずれから東京都や山形県、奈良県の位置を読みます。
 slug: female-parttime-workers-count-upto2019-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

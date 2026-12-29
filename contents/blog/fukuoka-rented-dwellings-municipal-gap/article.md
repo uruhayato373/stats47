@@ -4,7 +4,7 @@ seoTitle: "借家数 福岡県 市町村別|福岡県の市町村の人口1,000�
 description: 福岡県の借家は、市町村で人口1,000人当たりの戸数が大きく開いています。借家が多い市と少ない市の顔ぶれと、賃貸で住む前提の地域の探し方を2023年のデータで整理します。
 slug: fukuoka-rented-dwellings-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

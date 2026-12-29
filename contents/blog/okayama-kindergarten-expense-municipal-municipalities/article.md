@@ -4,7 +4,7 @@ seoTitle: "幼稚園費 岡山県 市町村別 人口1人当たりの幼稚園�
 description: 岡山県には人口1人当たりの幼稚園費が0万円の町が3つあり、県内で最も高い総社市は1.01万円です。2022年度の市町村財政の値から、ゼロの読み方と県内の差の見方を整理します。
 slug: okayama-kindergarten-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

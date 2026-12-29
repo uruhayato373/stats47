@@ -4,7 +4,7 @@ seoTitle: "長屋建住宅数 福岡県 市町村別の差|人口1,000人当た�
 description: 福岡県の長屋建住宅は、川崎町が県内で最も多く、広川町との間には大きな開きがあります。人口1,000人当たりの戸数を市町村別に比べ、町ごとの差の読み方を整理します。
 slug: fukuoka-row-houses-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

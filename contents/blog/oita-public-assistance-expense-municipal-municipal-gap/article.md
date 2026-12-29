@@ -4,7 +4,7 @@ seoTitle: "扶助費 大分県 市町村別の差｜人口1人当たりの扶助
 description: 大分県の市町村で、住民1人当たりの扶助費は別府市が18.12万円と抜けています。県内16市町村の分布を全国の市区町村と並べ、差がどこに出ているかを読み解きます。
 slug: oita-public-assistance-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

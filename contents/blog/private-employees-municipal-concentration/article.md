@@ -4,7 +4,7 @@ seoTitle: "従業者数（民営）の市区町村ランキング 県内最大�
 description: 働く場所は県内のどこに集まっているのでしょうか。2021年の民営の従業者数を1741市区町村で比べ、県内で最大の市区町村が県内合計に占める割合から、集中の度合いを読み解きます。
 slug: private-employees-municipal-concentration
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

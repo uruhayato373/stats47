@@ -4,7 +4,7 @@ seoTitle: "児童福祉施設等の従事者数 都道府県ランキング｜�
 description: 児童福祉施設の従事者数が47位の島根県は、保育士数では29位です。2023年の2つの指標を比べ、順位差が最大18の新潟県・島根県と、多くの県で順位が近い全体像を読み解きます。
 slug: child-welfare-facility-staff-count-excl-nursery-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

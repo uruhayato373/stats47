@@ -4,7 +4,7 @@ seoTitle: "緑道面積の都道府県ランキング｜近い県どうしで街
 description: 緑道面積が近いのに、街区公園面積は300ha以上開く県の組があります。2023年度の47都道府県で、緑道面積が近い組の街区公園面積の差を読み解きます。
 slug: greenway-area-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "事業所数（民営・卸売業）の都道府県ランキング｜
 description: 卸売業の事業所数が最も多い東京都は、漁業では45位にとどまります。上位10地域が重なるのは北海道と静岡県だけ。都市型の県と沿岸の県の食い違いを2021年のデータで読み解きます。
 slug: wholesale-private-establishments-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

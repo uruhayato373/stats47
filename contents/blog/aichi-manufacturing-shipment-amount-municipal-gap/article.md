@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等（総額）｜愛知県の市町村別ランキ
 description: 愛知県の市町村で人口1人当たりの製造品出荷額等を比べると、豊田市と田原市が群を抜く一方、県の中央値は全国の市区町村を上回ります。県内の差と読み方を2023年のデータで整理します。
 slug: aichi-manufacturing-shipment-amount-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

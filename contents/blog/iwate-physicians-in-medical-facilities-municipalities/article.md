@@ -4,7 +4,7 @@ seoTitle: "医師数 岩手県 市町村別の人口1,000人当たり医師数�
 description: 医師が少ない岩手県で、矢巾町だけが全国の上端に入っています。市町村別の分布から、県の低さと町の高さをどう読み分けるか、読み違えやすい点を整理します。
 slug: iwate-physicians-in-medical-facilities-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

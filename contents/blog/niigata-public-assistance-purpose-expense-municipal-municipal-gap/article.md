@@ -4,7 +4,7 @@ seoTitle: "生活保護費 新潟県 市町村別の人口1人当たりの生活
 description: 新潟市の2.35万円に対し、聖籠町と田上町は0万円です。2022年度の市町村財政の値から、新潟県内の差の形と、0万円をどう読めばよいかを整理します。
 slug: niigata-public-assistance-purpose-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

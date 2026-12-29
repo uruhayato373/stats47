@@ -4,7 +4,7 @@ seoTitle: "自動車等維持への支出 推移 都道府県 ランキング｜
 description: 車の維持費で首位を守り続けた都市はありません。2000年から2025年の自動車等維持への支出で1位が21回入れ替わり、長野市が2025年に初めて首位に立つまでの変化を読み解きます。
 slug: automobile-maintenance-group-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

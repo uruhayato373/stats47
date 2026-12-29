@@ -4,7 +4,7 @@ seoTitle: "国民年金受給権者年金総額 都道府県ランキング｜�
 description: 国民年金の受給総額が近い県どうしでも、現役の被保険者数が大きく食い違う組があります。2022年度の47都道府県で、千葉県と北海道を中心に差の大きさを確かめます。
 slug: national-pension-benefit-total-amount-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

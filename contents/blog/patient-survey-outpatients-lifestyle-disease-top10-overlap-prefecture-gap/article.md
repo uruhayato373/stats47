@@ -4,7 +4,7 @@ seoTitle: "医療施設推計外来患者数 都道府県ランキング｜入�
 description: 生活習慣病の外来患者数は東京都が116.7千人で1位です。入院患者数との相関は0.98と強く、上位10地域は重なります。その中で山形県、石川県、鹿児島県は順位が大きく動きます。
 slug: patient-survey-outpatients-lifestyle-disease-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

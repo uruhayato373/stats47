@@ -4,7 +4,7 @@ seoTitle: "山口県の転入・転出 2025年 山口県からの転出者数と
 description: 山口県は2025年に転入より転出が4,907人多い状態でした。福岡県との差し引きが最も大きい一方、島根県など人が増える相手もあります。転入・転出の相手先を比べ、人の動きの向きを明らかにします。
 slug: yamaguchi-migration-flow
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

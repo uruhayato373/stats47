@@ -4,7 +4,7 @@ seoTitle: "青森県と岩手県の違い|食料の物価(全国=100)など社�
 description: 隣り合う青森県と岩手県は、同じ北東北でも食料の物価や森林、製造業で大きく分かれます。気温や通勤時間がほぼ同じ点も含め、暮らしと産業の違いを整理します。
 slug: aomori-vs-iwate-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

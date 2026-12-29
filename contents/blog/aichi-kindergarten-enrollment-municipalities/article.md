@@ -4,7 +4,7 @@ seoTitle: "幼稚園在園者数 愛知県 市町村別の違い 人口1,000人�
 description: 愛知県には幼稚園在園者数がゼロの市町村が7つあります。みよし市の17.21人から0人まで、人口1,000人当たりの差を市町村別に読み解きます。
 slug: aichi-kindergarten-enrollment-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

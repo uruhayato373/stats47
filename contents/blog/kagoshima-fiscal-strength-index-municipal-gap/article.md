@@ -4,7 +4,7 @@ seoTitle: "財政力指数 鹿児島県 市町村別｜鹿児島県の市町村�
 description: 鹿児島県の43市町村のうち、全国の市区町村の中央値を上回る財政力を持つのは5市だけです。県内で最も高い鹿児島市と最も低い三島村を軸に、市町村間の差を全国と比べて読み解きます。
 slug: kagoshima-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

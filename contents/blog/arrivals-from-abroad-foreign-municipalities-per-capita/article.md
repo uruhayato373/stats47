@@ -4,7 +4,7 @@ seoTitle: "国外からの転入者数（外国人）の市区町村ランキン
 description: 外国人の国外からの転入は、総数の多い大都市と人口当たりの多い町で顔ぶれが大きく違います。2025年の人口1万人以上の1198市区町村で、総数と人口1,000人当たりの2つの見方を比べます。
 slug: arrivals-from-abroad-foreign-municipalities-per-capita
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

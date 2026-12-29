@@ -4,7 +4,7 @@ seoTitle: "第3次産業就業者比率 滋賀県 市町村別 診療所数と�
 description: サービス業で働く人が多い市町ほど診療所も多いのか。滋賀県の19市町で第3次産業就業者比率と人口10万人当たりの一般診療所数を並べ、県内と全国の市区町村で並びが違うことを読み解きます。
 slug: shiga-employed-people-ratio-tertiary-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

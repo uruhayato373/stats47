@@ -4,7 +4,7 @@ seoTitle: "核家族世帯割合 宮城県 市町村別の高い町と低い町"
 description: 宮城県では核家族世帯の割合が60％を超える町が4つあり、県内で抜けています。富谷市を軸に35市町村の分布と高低の差を読み解き、核家族世帯の多い町を探す手がかりをまとめます。
 slug: miyagi-nuclear-family-households-ratio-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

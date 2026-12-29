@@ -4,7 +4,7 @@ seoTitle: "世帯１人当たり居住室の畳数 都道府県ランキング�
 description: 住宅以外の建物に住む世帯の畳数は、全47都道府県で借家の畳数を下回ります。差の中央値は9.82畳です。2023年の高知県1位から宮崎県の最大差まで、借家との開きを読み解きます。
 slug: tatami-per-household-member-households-in-non-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

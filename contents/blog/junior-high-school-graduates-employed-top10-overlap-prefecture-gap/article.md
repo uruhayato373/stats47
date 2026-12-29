@@ -4,7 +4,7 @@ seoTitle: "中学校卒業者のうち就職者数 都道府県ランキング�
 description: 中卒就職者が多い県は高卒でも多いのか。2023年度の都道府県別データで、上位10地域のうち9地域が重なる一方、沖縄県が大きくずれる点を確かめます。
 slug: junior-high-school-graduates-employed-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング(2023年
 description: リウマチ科の診療所は東京都が452施設で1位です。病院との順位は三重県で20も開きます。47都道府県の2023年の値で、診療所と病院の順位のずれと相関を読み解きます。
 slug: general-clinic-count-rheumatology-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "転入超過数 広島県 市町村別｜広島県の市町村の転�
 description: 広島県で若い女性の転入が多い町は、借家も広いのでしょうか。海田町と大竹市を軸に、23市町村の転入超過数と19市町村の借家の畳数を県内の順位で並べ、全国との違いと偶然の可能性まで読み解きます。
 slug: hiroshima-net-migration-aged-20s-female-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

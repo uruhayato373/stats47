@@ -4,7 +4,7 @@ seoTitle: "65歳以上世帯員の単独世帯数（男）岐阜県の市町村�
 description: 岐阜県で高齢男性の単独世帯が人口に対して最も多いのは郡上市です。県内の市町村を人口1,000人当たりで比べ、全国の中での位置と県内の差の読み方を整理します。
 slug: gifu-elderly-single-households-male-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

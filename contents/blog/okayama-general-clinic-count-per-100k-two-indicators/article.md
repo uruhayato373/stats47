@@ -4,7 +4,7 @@ seoTitle: "一般診療所数 岡山県 市町村別の人口10万人当たり�
 description: 診療所が多い町ほど子どもは少ないのか。岡山県の27市町村で一般診療所数と15歳未満割合の並びを調べ、全国との違いと、傾向に当てはまらない町を読みます。
 slug: okayama-general-clinic-count-per-100k-two-indicators
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

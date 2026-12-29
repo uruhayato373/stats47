@@ -4,7 +4,7 @@ seoTitle: "純付加価値額（民営・小売業）都道府県ランキング
 description: 東京都の小売業は1位でも、卸売業はそれをはるかに上回ります。2020年の民営小売業と卸売業の純付加価値額を47都道府県で比べ、小売が上回る39地域と下回る8地域の違いを読み解きます。
 slug: net-value-added-private-retail-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

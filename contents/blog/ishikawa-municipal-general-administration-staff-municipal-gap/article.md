@@ -4,7 +4,7 @@ seoTitle: "一般行政部門職員数 石川県 市町村別の人口当たり�
 description: 同じ石川県でも、人口当たりの行政職員数は最大で約3.9倍開きます。能登町を中心に17市町の差を、全国の分布と比べて読み解きます。
 slug: ishikawa-municipal-general-administration-staff-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

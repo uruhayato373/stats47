@@ -4,7 +4,7 @@ seoTitle: "高等学校生徒数 山口県 市町村別の人口1,000人当た�
 description: 山口県で人口に対して高校生徒数が多い市町はどこか。柳井市を軸に、2024年度の16市町の差と読み方を整理し、子育て世帯が自分の市町を調べる手順も示します。
 slug: yamaguchi-high-school-students-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "交通事故死傷者数（小学生：7～12歳）都道府県ラン
 description: 小学生の交通事故死傷者数が全国で最も多い東京都は、事故100件当たりでは47位でした。2024年の47都道府県で2つの指標の順位がどれだけずれるかを、散布図と順位差から読み解きます。
 slug: traffic-accident-casualties-elementary-pupils-7-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

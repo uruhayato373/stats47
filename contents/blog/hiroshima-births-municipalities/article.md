@@ -4,7 +4,7 @@ seoTitle: "出生数 広島県 市町村別｜広島県の市町村の人口1,00
 description: 同じ広島県でも、人口当たりの出生数は市町によって大きく違います。20市町の2023年の値を県内と全国の両方の順番で比べ、海田町を中心に読み方を整理します。
 slug: hiroshima-births-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

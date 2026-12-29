@@ -4,7 +4,7 @@ seoTitle: "転入超過率 熊本県 市町村別の分布と嘉島町｜熊本�
 description: 熊本県内で日本人の転入が転出を上回る市町村は、県の一部にとどまります。嘉島町を中心に、県内の差と全国での位置、低い側の人吉球磨地域を読み解きます。
 slug: kumamoto-moving-in-excess-rate-japanese-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

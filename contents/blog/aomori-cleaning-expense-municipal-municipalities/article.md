@@ -4,7 +4,7 @@ seoTitle: "清掃費 青森県 市町村別の比較（市町村財政）三沢�
 description: 青森県の市町村で人口1人当たりの清掃費に大きな開きがあります。三沢市の16.98万円を軸に、県内23市町村の分布と読み方を明らかにします。
 slug: aomori-cleaning-expense-municipal-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

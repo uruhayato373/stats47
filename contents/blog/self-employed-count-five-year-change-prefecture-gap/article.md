@@ -4,7 +4,7 @@ seoTitle: "自営業主数 都道府県ランキング|2017年から2022年で�
 description: 46地域で減り、増えたのは1地域だけでした。2017年から2022年の自営業主数の変化を、東京都や大阪府の実数とともに読み解きます。
 slug: self-employed-count-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

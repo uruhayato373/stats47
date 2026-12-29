@@ -4,7 +4,7 @@ seoTitle: "デジタル教科書の整備率 都道府県ランキング｜大�
 description: 高校のデジタル教科書の整備率は富山県・徳島県・佐賀県が100％で並びますが、大型提示装置が100％の栃木県は39位にとどまります。2023年度の47都道府県で、装置と教材の整備のずれを比べます。
 slug: digital-textbook-deployment-rate-high-school-four-groups-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

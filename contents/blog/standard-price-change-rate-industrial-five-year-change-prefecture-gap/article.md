@@ -4,7 +4,7 @@ seoTitle: "標準価格対前年平均変動率 都道府県ランキング｜�
 description: 工業地の地価変動率は2024年に福岡県が11.6％で1位でした。2019年から2024年の5年間で大きく上がった県、下がった県、動き出した時期の違いを比べます。
 slug: standard-price-change-rate-industrial-five-year-change-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

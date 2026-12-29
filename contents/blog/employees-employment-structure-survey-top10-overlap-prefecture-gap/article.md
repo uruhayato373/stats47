@@ -4,7 +4,7 @@ seoTitle: "雇用者数 都道府県ランキング|追加就業希望者数と�
 description: 雇用者数の上位10地域は、追加就業希望者数でも全て上位10位に入ります。規模の順位に収まらない沖縄県・宮崎県・新潟県を、2022年の47都道府県の実数で読み解き、自分の県の確かめ方を示します。
 slug: employees-employment-structure-survey-top10-overlap-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

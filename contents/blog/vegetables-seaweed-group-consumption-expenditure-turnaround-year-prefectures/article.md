@@ -4,7 +4,7 @@ seoTitle: "野菜・海藻への支出 推移 都道府県 2000年から2025年�
 description: 野菜・海藻への支出は2000年代に下がり、47地域の中央値は2013年に底を打ちました。2000年から2025年の25年間の推移と、県庁所在市ごとの回復の差を読み解きます。
 slug: vegetables-seaweed-group-consumption-expenditure-turnaround-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

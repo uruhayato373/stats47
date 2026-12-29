@@ -4,7 +4,7 @@ seoTitle: "財政力指数 奈良県 市町村別の比較｜奈良県の市町�
 description: 県内で最も高い市でも、全国の市区町村の中では上位に届きません。奈良県39市町村の財政力指数を2024年度で比べ、県内の差が全国と比べて大きいのか、市と村でどう分かれるのかを読み解きます。
 slug: nara-fiscal-strength-index-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

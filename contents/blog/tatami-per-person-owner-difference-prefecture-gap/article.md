@@ -4,7 +4,7 @@ seoTitle: "持ち家住宅の畳数 都道府県ランキング 秋田県で借�
 description: 持ち家は広く借家は狭い、その開きが最も大きいのはどこか。2023年の1人当たり畳数で、持ち家と借家の差を47都道府県で比べ、差の上位5県がすべて北海道・東北と中部に入ることを確かめます。
 slug: tatami-per-person-owner-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

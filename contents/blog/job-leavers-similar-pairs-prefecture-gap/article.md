@@ -4,7 +4,7 @@ seoTitle: "離職者数 都道府県ランキング 2022年｜近い県の転職
 description: 離職者数がほぼ同じでも、転職者数が大きく開く県があります。2022年の47都道府県で近い組36組を調べ、差の中央値と最大の組を確かめます。
 slug: job-leavers-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

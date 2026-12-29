@@ -4,7 +4,7 @@ seoTitle: "転出者数 秋田県 市町村別の人口1,000人当たりの転�
 description: 秋田県内で転出者数が最も多い秋田市でも、全国の市区町村の中央値には届きません。2024年の市町村別の値から、県内の差の所在と全国との水準差を読み解きます。
 slug: akita-japanese-movers-out-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

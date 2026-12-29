@@ -4,7 +4,7 @@ seoTitle: "児童福祉費 福島県 市町村別の人口1人当たり額（市
 description: 子どもに使われる費用は、同じ福島県でも住む市町村で大きく変わります。2022年度の人口1人当たりの児童福祉費を28市町村で比べ、高い町と低い町の位置、読み違えやすい点を整理します。
 slug: fukushima-child-welfare-expense-municipal-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

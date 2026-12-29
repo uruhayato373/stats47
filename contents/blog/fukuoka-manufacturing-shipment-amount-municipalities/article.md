@@ -4,7 +4,7 @@ seoTitle: "製造品出荷額等 福岡県 市町村別の人口1人当たり（
 description: 福岡県で工場の出荷額が人口に比べて極端に大きい町はどこか。県内51市町村の2023年の値を全国の市区町村と比べ、値が大きい町と小さい町、数字の読み方を整理します。
 slug: fukuoka-manufacturing-shipment-amount-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

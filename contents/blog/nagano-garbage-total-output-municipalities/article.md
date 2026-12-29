@@ -4,7 +4,7 @@ seoTitle: "ごみ総排出量 長野県 市町村別 人口1,000人当たりの�
 description: 軽井沢町の人口1,000人当たりごみ総排出量は567.7tで、長野県内で最も高い値です。県内の市町村の差を読み、別荘や観光客の影響が数字から言える範囲と言えない範囲を整理します。
 slug: nagano-garbage-total-output-municipalities
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

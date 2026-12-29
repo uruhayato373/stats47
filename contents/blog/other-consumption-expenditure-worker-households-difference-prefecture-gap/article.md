@@ -4,7 +4,7 @@ seoTitle: "その他の消費支出 都道府県ランキング 2024年 消費�
 description: 消費支出が全国1位の東京都は、その他の消費支出では35位です。2024年の勤労者世帯を比べ、島根県の0.22倍から東京都の0.12倍まで開く割合の差を読みます。
 slug: other-consumption-expenditure-worker-households-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

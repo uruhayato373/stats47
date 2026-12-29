@@ -4,7 +4,7 @@ seoTitle: "診療科目別一般診療所数 都道府県ランキング|乳腺�
 description: 乳腺外科を掲げる診療所は病院より多いのか。2023年の47都道府県で比べると、診療所が上回る県は少数派でした。東京都と愛知県の大きな差や、同数になる3県を実数で読み解きます。
 slug: general-clinic-count-breast-surgery-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

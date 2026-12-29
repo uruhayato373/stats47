@@ -4,7 +4,7 @@ seoTitle: "死産数（妊娠22週以後）都道府県ランキング｜総数�
 description: 妊娠22週以後の死産は、総数のごく一部にすぎません。2023年の47都道府県で、総数との差から22週未満の死産数を読み解きます。
 slug: stillbirths-after-22-weeks-difference-basics
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

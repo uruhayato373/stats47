@@ -4,7 +4,7 @@ seoTitle: "建築時期別住宅数 熊本県 市町村別ランキング|人口
 description: 熊本地震後の再建や新築は県内のどこで進んだのか。益城町と大津町が県内で目立つ一方、下位の4市町は全国の第1四分位を下回ります。市町村差の読み方を解説します。
 slug: kumamoto-dwellings-built-2016-2020-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

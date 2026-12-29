@@ -4,7 +4,7 @@ seoTitle: "大学卒業者のうち進学者数 都道府県ランキング｜�
 description: 大学卒業者のうち進学者数の1位は東京都の16,620人です。高校卒業後の進学者数と順位が大きく食い違う沖縄県・徳島県・福島県を、2023年度の47都道府県で比べます。
 slug: university-graduates-advancing-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

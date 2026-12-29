@@ -4,7 +4,7 @@ seoTitle: "年極・月極駐車場借料への支出 推移 都道府県ラン�
 description: 駐車場の借料で首位に立つ都市は固定されていません。2000年から2025年の25年間で1位は13回入れ替わり、2025年は高知市が34,329円で最上位です。長い変化と地域差を読み解きます。
 slug: monthly-parking-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

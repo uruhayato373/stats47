@@ -4,7 +4,7 @@ seoTitle: "だいこんへの支出 推移 都道府県 ― 2000年から2025年
 description: 1位の座は2000年から2025年の間に22回入れ替わりました。だいこんへの支出の推移から、横浜市から京都市へ首位が移るまでの道筋と、市ごとの動きの違いを読み解きます。
 slug: daikon-consumption-expenditure-top-prefecture-history
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

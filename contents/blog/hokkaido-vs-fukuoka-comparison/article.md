@@ -4,7 +4,7 @@ seoTitle: "北海道 福岡県 比較 年平均気温・物価・65歳以上の�
 description: 北海道と福岡県で違いが最も大きく出るのは気温ですが、食料の物価や高齢化にも差があります。一方で有効求人倍率はほぼ同じで、外国人宿泊者数は順位が近い関係です。暮らしのお金・住まい・気候・産業の違いと似た点を統計で読み解きます。
 slug: hokkaido-vs-fukuoka-comparison
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

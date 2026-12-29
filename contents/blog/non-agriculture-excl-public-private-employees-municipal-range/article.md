@@ -4,7 +4,7 @@ seoTitle: "従業者数の市区町村ランキング｜人口1,000人当たり�
 description: 同じ県の中でも、働く場所の多さは市区町村で大きく違います。人口1,000人当たりの民営従業者数の県内差が大きい県と小さい県を、分布の形から読み解きます。
 slug: non-agriculture-excl-public-private-employees-municipal-range
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

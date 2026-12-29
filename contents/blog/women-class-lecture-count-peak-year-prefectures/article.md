@@ -4,7 +4,7 @@ seoTitle: "女性学級・講座数 推移 都道府県 1986年度のピーク�
 description: 女性向けの学級・講座は、増加から減少へどの年に転じたのでしょうか。1977年度から2020年度の15回分の値を使い、中央値の転換点と、県ごとに減り方が大きく違う点を読み解きます。
 slug: women-class-lecture-count-peak-year-prefectures
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

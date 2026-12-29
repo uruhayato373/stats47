@@ -4,7 +4,7 @@ seoTitle: "水泳プール数（屋内、屋外）の都道府県ランキング
 description: 民間プールが公共を大きく上回る県と、逆に公共が圧倒する道県はどこか。2021年の水泳プール数（屋内、屋外）と公共を比べ、差の大きさと傾向から外れる県を整理します。
 slug: swimming-pool-count-private-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

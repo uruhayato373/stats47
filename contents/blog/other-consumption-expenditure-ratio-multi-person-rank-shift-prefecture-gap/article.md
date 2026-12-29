@@ -4,7 +4,7 @@ seoTitle: "その他の消費支出割合 都道府県ランキング 2024年｜
 description: 雑費にあたるその他の消費支出が1位の長崎県は、教養娯楽費の割合では47位でした。2024年の二人以上世帯の家計で、2つの割合の順位がどれだけ食い違うかを都道府県別に確かめます。
 slug: other-consumption-expenditure-ratio-multi-person-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

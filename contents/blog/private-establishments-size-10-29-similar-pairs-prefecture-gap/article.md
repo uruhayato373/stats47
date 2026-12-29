@@ -4,7 +4,7 @@ seoTitle: "事業所数 都道府県ランキング 2021年|近い県でも従�
 description: 事業所数が近い県でも、従業者数の差は555人から61,420人まで開きます。2021年の47都道府県で、10〜29人規模の事業所数と100〜299人規模の従業者数を比べ、近い38組の差を読み解きます。
 slug: private-establishments-size-10-29-similar-pairs-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

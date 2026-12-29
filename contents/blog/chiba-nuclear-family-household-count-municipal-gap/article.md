@@ -4,7 +4,7 @@ seoTitle: "核家族世帯数 千葉県 市町村別|千葉県の市町村の人
 description: 千葉県内でも核家族世帯の多さには開きがあります。印西市の271.9世帯から多古町の189.9世帯まで、2025年の人口1,000人当たりの値で46市町村を比べ、読み方を整理します。
 slug: chiba-nuclear-family-household-count-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

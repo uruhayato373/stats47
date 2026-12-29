@@ -11,7 +11,7 @@ tags:
   - 自治体
   - 行政
 publishedAt: 2026-08-29
-published: false
+published: true
 updatedAt: 2026-12-26
 ---
 

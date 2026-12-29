@@ -4,7 +4,7 @@ seoTitle: "その他の消費支出 都道府県別ランキング：金額と�
 description: 名古屋市は金額で3位なのに割合では17位です。その他の消費支出の金額と割合の順位のずれを、2025年の県庁所在市の値で読み解き、自分の地域の確かめ方も示します。
 slug: other-living-expenditure-total-rank-shift-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

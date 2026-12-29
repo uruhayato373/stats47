@@ -4,7 +4,7 @@ seoTitle: "延べ宿泊者数（県外）の都道府県ランキング 県内�
 description: 県外からの宿泊者が最も多いのは東京都ですが、県内客との比では京都府が15.30倍で最大です。2024年の延べ宿泊者数を県外と県内で比べ、47都道府県の違いを読み解きます。
 slug: total-guest-nights-out-of-prefecture-size-comparison-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

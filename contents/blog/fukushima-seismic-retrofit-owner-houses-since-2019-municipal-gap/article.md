@@ -4,7 +4,7 @@ seoTitle: "耐震改修工事をした持ち家数 福島県 市町村別の差"
 description: 同じ福島県でも耐震改修をした持ち家の多さは市町村で大きく割れます。矢吹町を中心に、人口1,000人当たりの戸数が県内でどれだけ開いているかを読み解きます。
 slug: fukushima-seismic-retrofit-owner-houses-since-2019-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

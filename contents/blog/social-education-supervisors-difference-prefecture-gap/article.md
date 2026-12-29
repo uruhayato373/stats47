@@ -4,7 +4,7 @@ seoTitle: "社会教育主事数（総数）の都道府県ランキング｜専
 description: 北海道の社会教育主事は総数241人で、専任との差は73人あります。2021年の都道府県別に総数と専任の差を比べ、連動から外れる県を明らかにします。
 slug: social-education-supervisors-difference-prefecture-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 

@@ -4,7 +4,7 @@ seoTitle: "就業者数 兵庫県 市町村別 人口1,000人当たりの就業�
 description: 兵庫県の女性の就業者数は、人口1,000人当たりで見ると市町ごとに177.1人から242人まで開いています。南あわじ市を軸に、県内の差の読み方を整理します。
 slug: hyogo-employed-persons-female-municipal-gap
 publishedAt: 未定
-published: false
+published: true
 tags: []
 ---
 
