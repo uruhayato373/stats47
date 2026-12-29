@@ -5,7 +5,7 @@
  */
 import assert from 'node:assert/strict';
 import ExcelJS from 'exceljs';
-import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
+import { PREFECTURES, to5DigitPrefCode } from '../../../../area/mirror/prefectures.cjs';
 
 const shortName = (name) => (name === '北海道' ? name : name.replace(/[都府県]$/, ''));
 /** 「青 森」「兵 庫」「北海道」「千葉県」などの表記から県コードを引く */
@@ -152,7 +152,7 @@ export async function parseIslandCounts(bytes) {
   for (let row = 9; row <= 33; row += 1) {
     for (const [no, name, islands, both] of [['A', 'B', 'D', 'E'], ['F', 'G', 'I', 'J']]) {
       // 県名のセルはふりがなが付くことがある (「東京都トウキョウト」) ので、番号で引いて名前の先頭を照らす
-      const prefecture = PREFECTURES.find((p) => p.prefCode === `${text(`${no}${row}`).padStart(2, '0')}000`);
+      const prefecture = PREFECTURES.find((p) => p.prefCode === to5DigitPrefCode(text(`${no}${row}`)));
       if (!prefecture) continue;
       assert.ok(text(`${name}${row}`).startsWith(prefecture.prefName), `${name}${row}: 番号と県が合わない`);
       const code = prefecture.prefCode;
