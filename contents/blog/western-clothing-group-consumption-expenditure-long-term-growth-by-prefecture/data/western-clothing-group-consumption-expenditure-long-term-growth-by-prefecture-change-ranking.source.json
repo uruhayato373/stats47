@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "western-clothing-group-consumption-expenditure",
+      "year": "2002",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "western-clothing-group-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    }
+  ],
+  "formula": "(2025 − 2002) ÷ 2002 × 100",
+  "label": "洋服消費支出額の増減率",
+  "unit": "％",
+  "year": "2025"
+}
