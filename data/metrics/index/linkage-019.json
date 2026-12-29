@@ -2015,6 +2015,33 @@
       ]
     },
     {
+      "metricKey": "important-intangible-folk-cultural-property-count",
+      "pageId": null,
+      "title": "重要無形民俗文化財の件数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/excel/94472101_03.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "bee59464d675e44f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:important-intangible-folk-cultural-property-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "information-private-establishments",
       "pageId": "ranking:information-private-establishments",
       "title": "情報通信業事業所数（民営）",

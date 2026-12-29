@@ -2420,6 +2420,7 @@ import { highestMonthlyMeanDailyMaxTemperature } from "../../../data/metrics/hig
 import { highestPointElevation } from "../../../data/metrics/highest-point-elevation";
 import { hillyAreaDirectPaymentArea } from "../../../data/metrics/hilly-area-direct-payment-area";
 import { hireTaxiOperators } from "../../../data/metrics/hire-taxi-operators";
+import { historicSiteCount } from "../../../data/metrics/historic-site-count";
 import { historicSiteScenicNaturalMonumentCount } from "../../../data/metrics/historic-site-scenic-natural-monument-count";
 import { historicalParkCount } from "../../../data/metrics/historical-park-count";
 import { historyMuseumCount } from "../../../data/metrics/history-museum-count";
@@ -2602,6 +2603,7 @@ import { icuBedCount } from "../../../data/metrics/icu-bed-count";
 import { immigrationControlActReferralCount } from "../../../data/metrics/immigration-control-act-referral-count";
 import { immigrationControlActReferralPersons } from "../../../data/metrics/immigration-control-act-referral-persons";
 import { importantCulturalPropertyCount } from "../../../data/metrics/important-cultural-property-count";
+import { importantIntangibleFolkCulturalPropertyCount } from "../../../data/metrics/important-intangible-folk-cultural-property-count";
 import { inPrefUniversityEntranceRatioByHighschoolOrigin } from "../../../data/metrics/in-pref-university-entrance-ratio-by-highschool-origin";
 import { inPrefectureEmployedPeopleRatio } from "../../../data/metrics/in-prefecture-employed-people-ratio";
 import { inPrefectureGraduatesEnteringInPrefectureJuniorCollege } from "../../../data/metrics/in-prefecture-graduates-entering-in-prefecture-junior-college";
@@ -3466,6 +3468,7 @@ import { naturalDisasterMissingPersons } from "../../../data/metrics/natural-dis
 import { naturalDisasterPartiallyDamagedHouses } from "../../../data/metrics/natural-disaster-partially-damaged-houses";
 import { naturalEnvironmentConservationArea } from "../../../data/metrics/natural-environment-conservation-area";
 import { naturalIncreaseRate } from "../../../data/metrics/natural-increase-rate";
+import { naturalMonumentCount } from "../../../data/metrics/natural-monument-count";
 import { naturalStillbirths } from "../../../data/metrics/natural-stillbirths";
 import { natureParkAreaRatio } from "../../../data/metrics/nature-park-area-ratio";
 import { natureParkArea } from "../../../data/metrics/nature-park-area";
@@ -4136,6 +4139,7 @@ import { pigCount } from "../../../data/metrics/pig-count";
 import { pigSlaughterCount } from "../../../data/metrics/pig-slaughter-count";
 import { pilotAnnualIncome } from "../../../data/metrics/pilot-annual-income";
 import { pineWiltDamageVolume } from "../../../data/metrics/pine-wilt-damage-volume";
+import { placeOfScenicBeautyCount } from "../../../data/metrics/place-of-scenic-beauty-count";
 import { plannedConstructionCostPerM2 } from "../../../data/metrics/planned-construction-cost-per-m2";
 import { plasticBagsWrapConsumptionExpenditure } from "../../../data/metrics/plastic-bags-wrap-consumption-expenditure";
 import { plumHarvestVolume } from "../../../data/metrics/plum-harvest-volume";
@@ -8544,6 +8548,7 @@ const METRICS: readonly MetricConfig[] = [
   highestPointElevation,
   hillyAreaDirectPaymentArea,
   hireTaxiOperators,
+  historicSiteCount,
   historicSiteScenicNaturalMonumentCount,
   historicalParkCount,
   historyMuseumCount,
@@ -8726,6 +8731,7 @@ const METRICS: readonly MetricConfig[] = [
   immigrationControlActReferralCount,
   immigrationControlActReferralPersons,
   importantCulturalPropertyCount,
+  importantIntangibleFolkCulturalPropertyCount,
   inPrefUniversityEntranceRatioByHighschoolOrigin,
   inPrefectureEmployedPeopleRatio,
   inPrefectureGraduatesEnteringInPrefectureJuniorCollege,
@@ -9590,6 +9596,7 @@ const METRICS: readonly MetricConfig[] = [
   naturalDisasterPartiallyDamagedHouses,
   naturalEnvironmentConservationArea,
   naturalIncreaseRate,
+  naturalMonumentCount,
   naturalStillbirths,
   natureParkAreaRatio,
   natureParkArea,
@@ -10260,6 +10267,7 @@ const METRICS: readonly MetricConfig[] = [
   pigSlaughterCount,
   pilotAnnualIncome,
   pineWiltDamageVolume,
+  placeOfScenicBeautyCount,
   plannedConstructionCostPerM2,
   plasticBagsWrapConsumptionExpenditure,
   plumHarvestVolume,

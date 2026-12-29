@@ -6474,6 +6474,14 @@
       "published": true
     },
     {
+      "id": "ranking:historic-site-count",
+      "kind": "ranking",
+      "key": "historic-site-count",
+      "title": "史跡の件数",
+      "href": "/ranking/historic-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:historic-site-scenic-natural-monument-count",
       "kind": "ranking",
       "key": "historic-site-scenic-natural-monument-count",
@@ -7928,6 +7936,14 @@
       "title": "重要文化財の件数",
       "href": "/ranking/important-cultural-property-count",
       "published": true
+    },
+    {
+      "id": "ranking:important-intangible-folk-cultural-property-count",
+      "kind": "ranking",
+      "key": "important-intangible-folk-cultural-property-count",
+      "title": "重要無形民俗文化財の件数",
+      "href": "/ranking/important-intangible-folk-cultural-property-count",
+      "published": false
     },
     {
       "id": "ranking:in-pref-university-entrance-ratio-by-highschool-origin",
@@ -14840,6 +14856,14 @@
       "title": "自然増減率",
       "href": "/ranking/natural-increase-rate",
       "published": true
+    },
+    {
+      "id": "ranking:natural-monument-count",
+      "kind": "ranking",
+      "key": "natural-monument-count",
+      "title": "天然記念物の件数",
+      "href": "/ranking/natural-monument-count",
+      "published": false
     },
     {
       "id": "ranking:natural-stillbirths",
