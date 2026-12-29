@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "grape-harvest-volume",
+  "yKey": "winery-count",
+  "year": "x:2020/y:2024",
+  "source": "r2:app/stats/{grape-harvest-volume,winery-count}/values.json",
+  "pearsonR": 0.87,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 ぶどうの収穫量・縦軸 ワイナリーの数) で計算した",
+  "upstream": "社会・人口統計体系、国税庁「酒類製造業及び酒類卸売業の概況」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "grape-harvest-volume",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "winery-count",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

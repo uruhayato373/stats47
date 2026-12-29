@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "bathing-beach-count",
+  "year": "2026",
+  "unit": "か所",
+  "label": "水浴場の数",
+  "readerLabel": "水浴場の数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/bathing-beach-count/values.json",
+  "upstream": "環境省「水浴場の水質調査結果」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bathing-beach-count-prefecture-gap --keys bathing-beach-count --data-name bathing-beach-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-29T00:37:03.914Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}
