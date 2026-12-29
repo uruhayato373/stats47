@@ -3,16 +3,19 @@
   "inputs": [
     {
       "rankingKey": "retail-establishments-by-prefecture",
-      "role": "numerator"
+      "year": "2021",
+      "role": "小売業事業所数 (分子)"
     },
     {
       "rankingKey": "total-population",
-      "role": "denominator"
+      "year": "2021",
+      "role": "総人口 (分母)"
     }
   ],
-  "formula": "小売業事業所数 ÷ 総人口 × 100000",
+  "formula": "小売業事業所数 ÷ 総人口 × 100000 (小数1桁)",
+  "source": "r2:app/stats/{retail-establishments-by-prefecture,total-population}/values.json",
   "year": "2021",
-  "unit": "事業所/10万人",
-  "chartType": "ranking",
-  "dataFile": "retail-establishments-density-prefecture-rankings.json"
+  "unit": "事業所",
+  "label": "小売業事業所数（人口10万人当たり）",
+  "fetchedAt": "2026-12-29"
 }

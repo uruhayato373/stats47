@@ -1,0 +1,13 @@
+{
+  "kind": "metric",
+  "metricKey": "bedding-group-consumption-expenditure",
+  "metricKeys": [
+    "bedding-group-consumption-expenditure"
+  ],
+  "source": "r2:app/stats/bedding-group-consumption-expenditure/values.json",
+  "year": "2016-2025",
+  "unit": "円",
+  "chartType": "line",
+  "dataFile": "bedding-trend-timeseries.json",
+  "fetchedAt": "2026-12-29"
+}

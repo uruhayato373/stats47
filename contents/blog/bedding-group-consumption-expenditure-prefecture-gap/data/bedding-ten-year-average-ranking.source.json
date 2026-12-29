@@ -1,0 +1,16 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "bedding-group-consumption-expenditure",
+      "year": "2016-2025",
+      "role": "各年の寝具類消費支出額"
+    }
+  ],
+  "formula": "2016〜2025年の10年分の値の単純平均 (円未満を四捨五入)",
+  "source": "r2:app/stats/bedding-group-consumption-expenditure/values.json",
+  "year": "2016-2025",
+  "unit": "円",
+  "label": "寝具類消費支出額（10年平均）",
+  "fetchedAt": "2026-12-29"
+}
