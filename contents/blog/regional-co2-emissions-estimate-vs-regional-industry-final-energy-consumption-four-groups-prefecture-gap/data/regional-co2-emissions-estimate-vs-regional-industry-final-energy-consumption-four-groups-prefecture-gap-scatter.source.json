@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "regional-co2-emissions-estimate",
+  "yKey": "regional-industry-final-energy-consumption",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千t-CO₂ × TJ",
+  "source": "r2:app/ranking/regional-co2-emissions-estimate/values.json × r2:app/ranking/regional-industry-final-energy-consumption/values.json",
+  "label": "地域のCO₂排出量推計と産業部門の最終エネルギー消費量",
+  "pearsonR": 0.7592603246112342,
+  "axes": {
+    "x": {
+      "metricKey": "regional-co2-emissions-estimate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "regional-industry-final-energy-consumption",
+      "year": "2023年度（暫定値）",
+      "proof": "values"
+    }
+  }
+}

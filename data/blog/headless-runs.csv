@@ -5558,3 +5558,12 @@ b3001-gC02-a1-12291004,2026-12-29,outpatient-patient-days-psychiatric-hospital-s
 b3001-gC02-a1-12291004,2026-12-29,nursery-capacity-difference-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35683,15236,0.2951,pass,PASS,114
 b3001-gC02-a1-12291004,2026-12-29,paid-nursing-home-staff-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37777,12150,0.2726,pass,REVISE,86
 b3001-gC02-a1-12291004,2026-12-29,patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,low,4,3,69094,22375,0.5001,pass,PASS,167
+b3004-gC11-a1-12291042,2026-12-29,public-school-closures-cumulative-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36522,9519,0.2413,pass,REVISE,68
+b3004-gC11-a1-12291042,2026-12-29,curtain-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,60412,16070,0.4023,pass,PASS,108
+b3004-gC11-a1-12291042,2026-12-29,powdered-milk-consumption-expenditure-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37459,16533,0.3151,pass,REVISE,125
+b3004-gC11-a1-12291042,2026-12-29,natto-consumption-expenditure-vs-health-checkup-fast-eating-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,40188,12589,0.2866,pass,REVISE,88
+b3004-gC11-a1-12291042,2026-12-29,bread-consumption-quantity-vs-health-checkup-daily-snacking-rate-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,38854,16268,0.3181,pass,PASS,114
+b3004-gC11-a1-12291042,2026-12-29,local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37438,14579,0.2955,pass,PASS,102
+b3004-gC11-a1-12291042,2026-12-29,regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,3,3,62582,21130,0.4616,pass,PASS,146
+b3004-gC11-a1-12291042,2026-12-29,day-time-population-ratio-vs-elderly-general-worker-old-population-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,37375,12433,0.2738,pass,PASS,89
+b3004-gC11-a1-12291042,2026-12-29,pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,low,2,0,19342,11677,0.1941,reject,,89

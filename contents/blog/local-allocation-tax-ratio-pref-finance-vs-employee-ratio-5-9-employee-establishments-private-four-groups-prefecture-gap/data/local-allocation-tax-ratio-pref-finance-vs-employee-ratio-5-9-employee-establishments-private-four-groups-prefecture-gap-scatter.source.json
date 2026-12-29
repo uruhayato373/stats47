@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "local-allocation-tax-ratio-pref-finance",
+  "yKey": "employee-ratio-5-9-employee-establishments-private",
+  "xYear": "2021年度",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/local-allocation-tax-ratio-pref-finance/values.json × r2:app/ranking/employee-ratio-5-9-employee-establishments-private/values.json",
+  "label": "地方交付税割合と5〜9人事業所の従業者割合",
+  "pearsonR": 0.8839323454236523,
+  "axes": {
+    "x": {
+      "metricKey": "local-allocation-tax-ratio-pref-finance",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employee-ratio-5-9-employee-establishments-private",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

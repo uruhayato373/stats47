@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "local-allocation-tax-ratio-pref-finance",
+  "year": "2021",
+  "unit": "％",
+  "label": "地方交付税割合",
+  "source": "r2:app/ranking/local-allocation-tax-ratio-pref-finance/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap --keys local-allocation-tax-ratio-pref-finance --year 2021"
+}
