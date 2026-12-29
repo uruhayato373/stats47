@@ -331,6 +331,8 @@ async function main() {
     ...each('region', [...REGION_KEYS, ...PREFS.filter((c) => !isOkinawaAreaCode(c))], (k) => region(load, k)),
     ...each('local', PREFS, (k) => local(load, k)),
     ...each('flow', others, (k) => flow(load, k)),
+    ...each('ages', PREFS, (k) => ages(load, k)),
+    ...each('paths', PREFS, (k) => paths(load, k)),
     ...each('zoom', others, (k) => zoom(k)),
     ...each('flood', PREFS.filter((c) => c !== TOYAMA), (k) => flood(k, PREFS)),
     ...each('quiz', Object.keys(QUIZZES).filter((k) => k !== 'zaisei'), quiz),

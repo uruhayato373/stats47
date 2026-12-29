@@ -6,10 +6,10 @@ type Spot = { x: number; y: number; name: string };
 type Land = { code: string; d: string }[];
 export type SwarmProps = { land: Land; spots: Spot[]; flows: [number, number, number][]; total: number; perDot: number; year: number; gain: string[]; gainNames: string[] };
 export type HubsProps = { land: Land; spots: Spot[]; links: { from: number; to: number; n: number }[]; ranks: { name: string; n: number }[]; year: number };
-export type AgesProps = { land: Land; spots: Spot[]; home: number; perDot: number; year: string; ages: { label: string; net: number; partners: number[] }[] };
+export type AgesProps = { land: Land; spots: Spot[]; home: number; code: string; headline: [string, string]; up: boolean; perDot: number; year: string; ages: { label: string; net: number; partners: number[] }[] };
 export type MorningProps = { land: Land; focus: string; scale: number; origin: [number, number]; into: number[][]; out: number[][]; inflow: number; outflow: number; perDot: number; year: number };
 export type CargoProps = { land: Land; spots: Spot[]; flows: [number, number, number][]; perDot: number; year: string };
-export type PathsProps = { labels: string[]; stages: { name: string; counts: number[] }[]; year: number };
+export type PathsProps = { labels: string[]; stages: { name: string; counts: number[] }[]; year: number; versus?: { group: number; rank: number } };
 
 const Note = ({ children }: { children: React.ReactNode }) => <text x={60} y={1636} fontSize={30} fontWeight={400} fill={c.ink2}>{children}</text>;
 const Shapes = ({ land, lit = [], glow = 0 }: { land: Land; lit?: string[]; glow?: number }) => (
@@ -127,9 +127,10 @@ export function Ages({ data, t }: { data: AgesProps; t: number }) {
   const now = Math.max(0, Math.min(data.ages.length - 1, Math.floor((t - from) / step)));
   const home = data.spots[data.home];
   const flows = { into: '', out: '' };
+  const counts = React.useMemo(() => data.ages.map((a) => dotCounts(a.partners.map((net, p) => [p, p, Math.abs(net)]), data.perDot)), [data]);
   data.ages.forEach((age, g) => {
     age.partners.forEach((net, p) => {
-      const n = Math.round(Math.abs(net) / data.perDot);
+      const n = counts[g][p];
       for (let i = 0; i < n; i++) {
         const u = (t - from - g * step - ((i + ((p * GOLDEN) % 1)) / n) * step * 0.6) / 0.75;
         if (u <= 0 || u >= 1) continue;
@@ -140,39 +141,42 @@ export function Ages({ data, t }: { data: AgesProps; t: number }) {
     });
   });
   const age = data.ages[now];
-  const top = Math.max(...data.ages.map((a) => a.net));
-  const plus = data.ages.filter((a) => a.net > 0).map((a) => a.label);
+  const above = Math.max(0, ...data.ages.map((a) => a.net));
+  const span = above + Math.max(0, ...data.ages.map((a) => -a.net));
+  const most = data.ages.reduce((m, a) => (Math.abs(a.net) > Math.abs(m.net) ? a : m));
   const signed = (v: number) => (v > 0 ? '＋' : '−') + Math.abs(v).toLocaleString();
-  const zero = 1410;
+  const zero = 1270 + (above / span) * 160;
   return (
     <>
       <InsetFrame />
       <Shapes land={data.land} />
+      {data.land.filter((p) => p.code === data.code).map((p, i) => <path key={i} d={p.d} fill="#4a6f9c" stroke="#fff" strokeWidth={1.2} />)}
       <Dots d={flows.into} color={gold} size={7} />
       <Dots d={flows.out} color={blue} size={9} />
-      <circle cx={home.x} cy={home.y} r={15} fill="#fff" />
-      <Title opacity={during(t, 0, from)} lines={['東京に来る人、出る人', <tspan key="a" fill={gold}>年代で分けると？</tspan>]} />
+      <circle cx={home.x} cy={home.y} r={10} fill="#fff" />
+      <Title opacity={during(t, 0, from)} lines={[`${home.name}に来る人、出る人`, <tspan key="a" fill={gold}>年代で分けると？</tspan>]} />
       <g opacity={during(t, from, end)}>
         <text x={60} y={300} fontSize={130}>{age.label}</text>
         <text x={60} y={420} fontSize={84} fill={age.net > 0 ? gold : blue}>{signed(age.net)}人</text>
       </g>
-      <Title opacity={during(t, end)} lines={[<tspan key="a" fill={gold}>増えるのは{plus.join('と')}だけ</tspan>, <tspan key="b" fill={blue}>ほかは出る人が多い</tspan>]} size={80} />
+      <Title opacity={during(t, end)} lines={data.headline.map((line, i) => <tspan key={i} fill={/^ほか/.test(line) === data.up ? blue : gold}>{line}</tspan>)} size={80} />
+      <text x={60} y={462} fontSize={44} opacity={during(t, end)} stroke={c.sea} strokeWidth={12} paintOrder="stroke">差が一番大きいのは{most.label}　{signed(most.net)}人</text>
       <g>
         {data.ages.map((a, i) => {
           const grow = ramp(t, from + i * step + 0.3, from + i * step + 1);
-          const h = (Math.abs(a.net) / top) * 140 * grow;
+          const h = (Math.abs(a.net) / span) * 160 * grow;
           const x = 560 + i * 60;
           return (
             <g key={a.label}>
               <rect x={x} y={a.net > 0 ? zero - h : zero} width={44} height={h} fill={a.net > 0 ? gold : blue} />
-              <text x={x + 22} y={zero + 76} fontSize={30} textAnchor="middle" opacity={grow}>{a.label.replace(/代|以上/g, '').replace('10歳未満', '0')}</text>
+              <text x={x + 22} y={1486} fontSize={30} textAnchor="middle" opacity={grow}>{a.label.replace(/代|以上/g, '').replace('10歳未満', '0')}</text>
             </g>
           );
         })}
         <path d={`M548 ${zero}H1036`} stroke={c.ink2} strokeWidth={2} opacity={ramp(t, from, from + 0.3)} />
       </g>
-      <Source>1つの点＝差し引き{data.perDot}人　金＝東京へ　青＝東京から</Source>
-      <Note>総務省「住民基本台帳人口移動報告」{data.year}年</Note>
+      <Source>1つの点＝差し引き{data.perDot}人　金＝{home.name}へ　青＝{home.name}から</Source>
+      <Note>総務省「住民基本台帳人口移動報告」{data.year}年　都道府県をまたぐ移動</Note>
     </>
   );
 }
@@ -260,6 +264,19 @@ export function Cargo({ data, t }: { data: CargoProps; t: number }) {
 }
 
 const PATH_COLORS = [gold, pink, blue, '#9fb3c8'];
+/** 県別の版の見出し。県 → 全国 → 県の順に並べ替え、全国との差が一番大きい進路を言う。 */
+function Versus({ data, versus, t, starts }: { data: PathsProps; versus: NonNullable<PathsProps['versus']>; t: number; starts: number[] }) {
+  const label = data.labels[versus.group];
+  const [mine, all] = data.stages.map((s) => s.counts[versus.group]);
+  const color = PATH_COLORS[versus.group];
+  return (
+    <>
+      <Title opacity={during(t, starts[1], starts[2])} lines={['全国だと', <tspan key="a" fill={color}>{label}は{all}人</tspan>]} />
+      <Title opacity={during(t, starts[2])} lines={[`${data.stages[0].name}は${label}が`, <tspan key="a" fill={color}>全国より{Math.abs(mine - all)}人{mine > all ? '多い' : '少ない'}</tspan>]} />
+      <text x={60} y={480} fontSize={44} opacity={during(t, starts[2])}>{label}の割合は高い順で47都道府県中{versus.rank}位</text>
+    </>
+  );
+}
 export function Paths({ data, t }: { data: PathsProps; t: number }) {
   const starts = [1.8, 6, 9.6];
   // 前の場面と同じ列に残れる点は動かさず、増減の分だけを隣へ動かす。
@@ -301,8 +318,9 @@ export function Paths({ data, t }: { data: PathsProps; t: number }) {
           <text x={166 + g * 245} y={1522} fontSize={66} fill={PATH_COLORS[g]}>{data.stages[stage].counts[g]}</text>
         </g>
       ))}
-      <Title opacity={during(t, 0, starts[1])} lines={['高校を卒業した人が', <tspan key="a" fill={gold}>100人だとしたら</tspan>]} />
-      {data.stages.slice(1).map((s, i) => (
+      <Title opacity={during(t, 0, starts[1])} lines={[data.versus ? data.stages[0].name + 'の高校を出た人が' : '高校を卒業した人が', <tspan key="a" fill={gold}>100人だとしたら</tspan>]} />
+      {data.versus && <Versus data={data} versus={data.versus} t={t} starts={starts} />}
+      {!data.versus && data.stages.slice(1).map((s, i) => (
         <Title key={s.name} opacity={i ? during(t, starts[2]) : during(t, starts[1], starts[2])} lines={[i ? <tspan key="a" fill={blue}>{s.name}だと</tspan> : <tspan key="a" fill={gold}>{s.name}だと</tspan>, i ? `就職が${s.counts[2]}人` : `${s.counts[0]}人が大学などへ`]} />
       ))}
       <Source>全日制・定時制の高校を卒業した直後の進路</Source>

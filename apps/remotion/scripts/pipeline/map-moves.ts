@@ -16,12 +16,13 @@ const sum = (list: number[]) => list.reduce((s, v) => s + v, 0);
 
 type Demographics = { period: string; ages: { code: string; label: string }[]; areas: { areaCode: string; areaName: string }[]; flows: { originAreaCode: string; destinationAreaCode: string; counts: number[][] }[] };
 /** 2025年の県をまたぐ移動。男女計にし、県ごとの公開ファイルの合計と照合する。 */
-async function migration(load: Load) {
+async function migration(load: Load, focus = TOKYO) {
   const data = json(await load('app/themes/population-dynamics/migration-demographics.json')) as Demographics;
   need(data.flows.length === PREFECTURE_COUNT * (PREFECTURE_COUNT - 1) && data.areas.length === PREFECTURE_COUNT, '県の組の数');
   const flows = data.flows.map((f) => ({ from: at(f.originAreaCode), to: at(f.destinationAreaCode), ages: f.counts[0].map((v, i) => v + f.counts[1][i]) }));
-  const tokyo = json(await load('app/migration-flow/' + TOKYO + '.json'));
-  need(String(tokyo.year) === data.period && sum(flows.filter((f) => f.to === at(TOKYO)).map((f) => f.ages[0])) === tokyo.totals.inflow, '東京の転入が公開値と違います');
+  const known = json(await load('app/migration-flow/' + focus + '.json'));
+  const all = (side: 'from' | 'to') => sum(flows.filter((f) => f[side] === at(focus)).map((f) => f.ages[0]));
+  need(String(known.year) === data.period && all('to') === known.totals.inflow && all('from') === known.totals.outflow, focus + ' の転入・転出が公開値と違います');
   const names = data.areas.map((a) => prefectureShortName(a.areaName));
   const { land, place } = base('916');
   return { data, flows, land, spots: codes.map((c, i) => ({ ...spotOf(place, c), name: names[i] })) };
@@ -42,9 +43,21 @@ export async function hubs(load: Load): Promise<HubsProps> {
   return { land, spots, links, ranks: ranks.slice(0, 3), year: Number(data.period) };
 }
 
-export async function ages(load: Load): Promise<AgesProps> {
-  const { data, flows, land, spots } = await migration(load);
-  const home = at(TOKYO);
+/** 年代の並びを「50代以上」「40〜60代」のような短い言い方にまとめる。 */
+function ageWords(labels: string[], picked: number[]) {
+  const runs: number[][] = [];
+  picked.forEach((i) => (runs.at(-1)?.at(-1) === i - 1 ? runs.at(-1)!.push(i) : runs.push([i])));
+  return runs.map((r) => {
+    const [a, b] = [labels[r[0]], labels[r.at(-1)!]];
+    if (r.length === 1) return a;
+    if (r.at(-1) === labels.length - 1) return a + '以上';
+    if (r[0] === 0) return b + '以下';
+    return r.length === 2 && runs.length === 1 ? a + 'と' + b : a.replace('代', '') + '〜' + b;
+  });
+}
+export async function ages(load: Load, code = TOKYO): Promise<AgesProps> {
+  const { data, flows, land, spots } = await migration(load, code);
+  const home = at(code);
   const groups: [string, number, number][] = [['10歳未満', 0, 9], ['10代', 10, 19], ['20代', 20, 29], ['30代', 30, 39], ['40代', 40, 49], ['50代', 50, 59], ['60代', 60, 69], ['70代以上', 70, 200]];
   const first = data.ages.map((a) => Number(a.label.match(/^(\d+)(～|歳以上)/)?.[1] ?? -1));
   const list = groups.map(([label, lo, hi]) => {
@@ -54,7 +67,19 @@ export async function ages(load: Load): Promise<AgesProps> {
   });
   const total = sum(flows.map((f) => (f.to === home ? f.ages[0] : f.from === home ? -f.ages[0] : 0)));
   need(Math.abs(sum(list.map((a) => a.net)) - total) <= 2, '年代の合計が総数と違います');
-  return { land, spots, home, perDot: 50, year: data.period, ages: list };
+  need(list.every((a) => a.net !== 0), '差し引き0の年代があります');
+  const labels = list.map((a) => a.label);
+  const pick = (up: boolean) => ageWords(labels, list.flatMap((a, i) => (a.net > 0 === up ? [i] : [])));
+  const [plus, minus] = [pick(true), pick(false)];
+  // 年代のまとまりが少ないほうを言う。同じなら増えるほう。
+  const up = plus.length <= minus.length;
+  const words = up ? plus : minus;
+  need(words.length <= 2 && minus.length, code + ' 見出しの形に合いません');
+  const verb = up ? '増えるのは' : '減るのは';
+  const headline: [string, string] = !words.length ? ['どの年代も', '出る人のほうが多い']
+    : words.length === 1 ? [verb + words[0] + 'だけ', up ? 'ほかは出る人が多い' : 'ほかは来る人が多い'] : [verb + words[0] + 'と', words[1] + 'だけ'];
+  const most = Math.max(...list.map((a) => sum(a.partners.map(Math.abs))));
+  return { land, spots, home, code, headline, up: up && words.length > 0, perDot: [1, 2, 5, 10, 20].find((v) => most / v <= 1600) ?? 50, year: data.period, ages: list };
 }
 
 export async function morning(load: Load): Promise<MorningProps> {
@@ -114,8 +139,8 @@ export async function cargo(load: Load): Promise<CargoProps> {
   return { land, spots: codes.map((c, i) => ({ ...spotOf(place, c), name: prefectureShortName(data.prefectures[i].areaName) })), flows, perDot: 200, year: data.period };
 }
 
-export async function paths(load: Load): Promise<PathsProps> {
-  type Row = { areaName: string; total: number; categories: { key: string; count: number }[] };
+export async function paths(load: Load, code?: string): Promise<PathsProps> {
+  type Row = { areaCode: string; areaName: string; total: number; categories: { key: string; count: number }[] };
   const data = json(await load('app/themes/education-culture/graduation-paths.json')) as { period: string; rows: Row[]; national: Row };
   const count = (r: Row, key: string) => r.categories.find((c) => c.key === key)!.count;
   const hundred = (r: Row) => {
@@ -126,8 +151,23 @@ export async function paths(load: Load): Promise<PathsProps> {
     return whole;
   };
   const most = (key: string) => data.rows.reduce((m, r) => (count(r, key) / r.total > count(m, key) / m.total ? r : m));
+  const labels = ['大学など', '専門学校', '就職', 'その他'];
+  const year = Number(data.period.slice(0, 4));
+  if (code) {
+    const row = data.rows[at(code)];
+    need(data.rows.length === PREFECTURE_COUNT && to2DigitPrefCode(row.areaCode) === code, code + ' の行');
+    const share = (r: Row, key: string) => count(r, key) / r.total;
+    const keys = ['university', 'specialized', 'employment'];
+    // 全国との差が一番大きい進路を見出しにする。
+    const group = keys.map((k, i) => ({ i, gap: Math.abs(share(row, k) - share(data.national, k)) })).sort((a, b) => b.gap - a.gap)[0].i;
+    const [mine, all] = [hundred(row), hundred(data.national)];
+    need(mine[group] !== all[group], code + ' 全国と同じ人数です');
+    const rank = 1 + data.rows.filter((r) => share(r, keys[group]) > share(row, keys[group])).length;
+    const name = prefectureShortName(row.areaName);
+    return { labels, year, stages: [{ name, counts: mine }, { name: '全国', counts: all }, { name, counts: mine }], versus: { group, rank } };
+  }
   return {
-    labels: ['大学など', '専門学校', '就職', 'その他'], year: Number(data.period.slice(0, 4)),
+    labels, year,
     stages: [data.national, most('university'), most('employment')].map((r) => ({ name: prefectureShortName(r.areaName), counts: hundred(r) })),
   };
 }
