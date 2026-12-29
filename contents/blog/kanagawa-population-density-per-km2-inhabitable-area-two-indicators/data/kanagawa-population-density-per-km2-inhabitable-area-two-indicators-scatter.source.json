@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "population-density-per-km2-inhabitable-area",
+  "yKey": "waste-per-capita-per-day",
+  "xYear": "2020年",
+  "yYear": "2023年度",
+  "year": "2020",
+  "unit": "人 × g",
+  "source": "r2:app/municipalities/ranking/population-density-per-km2-inhabitable-area/values.json × r2:app/municipalities/ranking/waste-per-capita-per-day/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "可住地面積1km²当たり人口密度と1人1日当たりのごみ排出量",
+  "pearsonR": -0.34013455279957533,
+  "expectedPointCount": 33,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}
