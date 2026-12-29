@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-aged-0-15-female",
+  "year": "2020",
+  "unit": "人",
+  "label": "0～15歳人口",
+  "source": "r2:app/ranking/population-aged-0-15-female/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-0-15-female-five-year-change-prefecture-gap --keys population-aged-0-15-female --year 2020"
+}

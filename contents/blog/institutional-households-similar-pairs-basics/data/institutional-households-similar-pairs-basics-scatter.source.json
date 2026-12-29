@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "institutional-households",
+  "yKey": "non-nuclear-family-households",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/institutional-households/values.json × r2:app/ranking/non-nuclear-family-households/values.json",
+  "label": "施設等の世帯数と核家族以外の世帯数",
+  "pearsonR": 0.8222422413176119,
+  "axes": {
+    "x": {
+      "metricKey": "institutional-households",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "non-nuclear-family-households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

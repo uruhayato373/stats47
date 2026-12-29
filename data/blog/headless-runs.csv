@@ -6619,3 +6619,9 @@ b3002-gP03-b1-12291410,2026-12-29,kumamoto-waste-recycling-rate-municipal-gap,cl
 b3002-gP03-b1-12291410,2026-12-29,ibaraki-occupation-engineer-workers-municipalities,claude-sonnet,claude-sonnet,medium,2,2,33348,16745,0.3008,pass,REVISE,120
 b3004-gC11-b1-12291410,2026-12-29,pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40752,21478,0.3778,pass,REVISE,157
 b3007-gP07-b1-12291410,2026-12-29,gunma-retail-annual-sales-municipalities,claude-sonnet,claude-sonnet,medium,3,3,43709,22976,0.4046,pass,PASS,167
+b3001-gC04-c1-12291406,2026-12-29,population-aged-12-14-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,18874,10625,0.1817,reject,,81
+b3001-gC04-c1-12291406,2026-12-29,population-aged-14-19-male-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,33466,18858,0.3224,pass,REVISE,138
+b3001-gC04-c1-12291406,2026-12-29,population-aged-0-15-female-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,54058,34921,0.5654,pass,PASS,260
+b3001-gC04-c1-12291406,2026-12-29,population-aged-10-13-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,42551,35368,0.5239,pass,PASS,271
+b3001-gC04-c1-12291406,2026-12-29,institutional-households-similar-pairs-basics,claude-sonnet,claude-sonnet,medium,4,3,74569,40657,0.7048,pass,PASS,286
+b3001-gC04-c1-12291406,2026-12-29,population-aged-40-plus-female-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,45501,49185,0.6738,pass,PASS,376

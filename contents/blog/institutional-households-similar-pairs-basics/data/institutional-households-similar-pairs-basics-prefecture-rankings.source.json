@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "institutional-households",
+  "year": "2025",
+  "unit": "世帯",
+  "label": "施設等の世帯数",
+  "source": "r2:app/ranking/institutional-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug institutional-households-similar-pairs-basics --keys institutional-households --year 2025"
+}
