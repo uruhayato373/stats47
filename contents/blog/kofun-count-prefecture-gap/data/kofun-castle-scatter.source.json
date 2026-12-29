@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "castle-ruin-count",
+  "yKey": "kofun-count",
+  "year": "2021",
+  "source": "r2:app/stats/{castle-ruin-count,kofun-count}/values.json",
+  "pearsonR": 0.28,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 城館跡の数・縦軸 古墳の数 (横穴を含む)) で計算した",
+  "upstream": "文化庁「周知の埋蔵文化財包蔵地数」令和3年度 → R2 app/stats",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "castle-ruin-count",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kofun-count",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}
