@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "census-population-change-5y",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "人"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "大阪府の5年間の人口増減数",
+  "unit": "人",
+  "year": "2025"
+}

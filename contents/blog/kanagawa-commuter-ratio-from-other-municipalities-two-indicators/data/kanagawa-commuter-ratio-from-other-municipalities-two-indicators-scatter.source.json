@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "commuter-ratio-from-other-municipalities",
+  "yKey": "day-time-population-ratio",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/commuter-ratio-from-other-municipalities/values.json × r2:app/municipalities/ranking/day-time-population-ratio/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "神奈川県 他市区町村からの通勤者比率と昼夜間人口比率",
+  "pearsonR": 0.8845544214232863,
+  "expectedPointCount": 33,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}

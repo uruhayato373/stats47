@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "census-population-change-5y",
+      "year": "2025",
+      "sourceName": "国勢調査",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "5年間の人口増減数の県内の分布",
+  "unit": "人",
+  "year": "2025"
+}
