@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "household-head-allowance-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "世帯主こづかい消費支出額",
+  "source": "r2:app/ranking/household-head-allowance-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-head-allowance-consumption-expenditure-difference-prefecture-gap --keys household-head-allowance-consumption-expenditure --year 2025"
+}

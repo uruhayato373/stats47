@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "apartment-with-elevator-non-wooden",
+  "year": "2023",
+  "unit": "戸",
+  "label": "エレベーター付き共同住宅数",
+  "source": "r2:app/ranking/apartment-with-elevator-non-wooden/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug apartment-with-elevator-non-wooden-four-groups-prefecture-gap --keys apartment-with-elevator-non-wooden --year 2023"
+}

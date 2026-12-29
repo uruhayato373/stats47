@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-furniture-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "他の家具消費支出額",
+  "source": "r2:app/ranking/other-furniture-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-furniture-group-consumption-expenditure-four-groups-prefecture-gap --keys other-furniture-consumption-expenditure --year 2025"
+}

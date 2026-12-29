@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "labor-administration-expenses-prefecture",
+  "yKey": "vocational-training-expenses-prefecture",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/labor-administration-expenses-prefecture/values.json × r2:app/ranking/vocational-training-expenses-prefecture/values.json",
+  "label": "労政費と職業訓練費",
+  "pearsonR": 0.8576343457544437,
+  "axes": {
+    "x": {
+      "metricKey": "labor-administration-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "vocational-training-expenses-prefecture",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "compound-services-private-establishments",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数（民営・複合サービス事業）",
+  "source": "r2:app/ranking/compound-services-private-establishments/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug compound-services-private-establishments-similar-pairs-prefecture-gap --keys compound-services-private-establishments --year 2021"
+}

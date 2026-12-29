@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vet-fee-consumption-expenditure",
+  "year": "2020",
+  "unit": "円",
+  "label": "動物病院代消費支出額",
+  "source": "r2:app/ranking/vet-fee-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vet-fee-consumption-expenditure-five-year-change-prefecture-gap --keys vet-fee-consumption-expenditure --year 2020"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-furniture-group-consumption-expenditure",
+  "yKey": "other-furniture-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/general-furniture-group-consumption-expenditure/values.json × r2:app/ranking/other-furniture-consumption-expenditure/values.json",
+  "label": "一般家具への支出と他の家具への支出",
+  "pearsonR": 0.5358984556740225,
+  "axes": {
+    "x": {
+      "metricKey": "general-furniture-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-furniture-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

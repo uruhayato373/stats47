@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-establishments-size-1-4",
+  "yKey": "medical-welfare-private-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/private-establishments-size-1-4/values.json × r2:app/ranking/medical-welfare-private-establishments/values.json",
+  "label": "事業所数（民営・従業者1～4人）と事業所数（民営・医療、福祉）",
+  "pearsonR": 0.9891392381221003,
+  "axes": {
+    "x": {
+      "metricKey": "private-establishments-size-1-4",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "medical-welfare-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
