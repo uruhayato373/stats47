@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "health-checkup-recipients-municipality",
+  "year": "2021",
+  "unit": "人",
+  "label": "健康診断受診者数",
+  "source": "r2:app/ranking/health-checkup-recipients-municipality/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug stomach-cancer-screening-recipients-workplace-rank-shift-prefecture-gap --keys health-checkup-recipients-municipality --year 2021"
+}

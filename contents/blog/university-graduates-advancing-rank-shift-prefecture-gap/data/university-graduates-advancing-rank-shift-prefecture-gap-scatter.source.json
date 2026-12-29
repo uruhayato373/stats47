@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "university-graduates-advancing",
+  "yKey": "high-school-graduates-advancing",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/university-graduates-advancing/values.json × r2:app/ranking/high-school-graduates-advancing/values.json",
+  "label": "大学卒業者のうち進学者数と高等学校卒業者のうち進学者数",
+  "pearsonR": 0.8779853269175766,
+  "axes": {
+    "x": {
+      "metricKey": "university-graduates-advancing",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "high-school-graduates-advancing",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

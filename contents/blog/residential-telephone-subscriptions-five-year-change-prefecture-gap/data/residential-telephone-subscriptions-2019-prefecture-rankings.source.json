@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "residential-telephone-subscriptions",
+  "year": "2019",
+  "unit": "加入",
+  "label": "電話加入数",
+  "source": "r2:app/ranking/residential-telephone-subscriptions/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug residential-telephone-subscriptions-five-year-change-prefecture-gap --keys residential-telephone-subscriptions --year 2019"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "special-support-school-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "特別支援学校費",
+  "source": "r2:app/ranking/special-support-school-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug special-support-school-expenses-prefecture-difference-prefecture-gap --keys special-support-school-expenses-prefecture --year 2022"
+}

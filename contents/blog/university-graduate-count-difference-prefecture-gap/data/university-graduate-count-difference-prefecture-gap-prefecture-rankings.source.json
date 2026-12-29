@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "university-graduate-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "大学卒業者数",
+  "source": "r2:app/ranking/university-graduate-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-graduate-count-difference-prefecture-gap --keys university-graduate-count --year 2023"
+}

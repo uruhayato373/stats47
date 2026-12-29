@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sharing-household-members",
+  "yKey": "tatami-per-household-sharing-households",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 畳",
+  "source": "r2:app/ranking/sharing-household-members/values.json × r2:app/ranking/tatami-per-household-sharing-households/values.json",
+  "label": "同居世帯人員と1世帯当たり畳数",
+  "pearsonR": -0.22830695701094528,
+  "axes": {
+    "x": {
+      "metricKey": "sharing-household-members",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tatami-per-household-sharing-households",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

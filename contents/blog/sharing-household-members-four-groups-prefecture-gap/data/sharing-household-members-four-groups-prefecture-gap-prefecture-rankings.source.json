@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sharing-household-members",
+  "year": "2023",
+  "unit": "人",
+  "label": "同居世帯人員",
+  "source": "r2:app/ranking/sharing-household-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sharing-household-members-four-groups-prefecture-gap --keys sharing-household-members --year 2023"
+}

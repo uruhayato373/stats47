@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "traffic-accident-casualties-elementary-pupils-7-12",
+  "yKey": "traffic-accident-casualties-per-100-accidents",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/traffic-accident-casualties-elementary-pupils-7-12/values.json × r2:app/ranking/traffic-accident-casualties-per-100-accidents/values.json",
+  "label": "交通事故死傷者数（小学生：7～12歳）と交通事故死傷者数（事故100件当たり）",
+  "pearsonR": -0.01884232730594733,
+  "axes": {
+    "x": {
+      "metricKey": "traffic-accident-casualties-elementary-pupils-7-12",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "traffic-accident-casualties-per-100-accidents",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sports-park-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "運動公園面積",
+  "source": "r2:app/ranking/sports-park-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-park-area-top10-overlap-prefecture-gap --keys sports-park-area --year 2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vocational-school-education-cost-per-student",
+  "year": "2022",
+  "unit": "円",
+  "label": "在学者1人当たり学校教育費（専修学校）",
+  "source": "r2:app/ranking/vocational-school-education-cost-per-student/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vocational-school-education-cost-per-student-rank-shift-prefecture-gap --keys vocational-school-education-cost-per-student --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "special-needs-school-students-elementary-division-public",
+  "yKey": "special-needs-school-teachers-public",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/special-needs-school-students-elementary-division-public/values.json × r2:app/ranking/special-needs-school-teachers-public/values.json",
+  "label": "特別支援学校生徒数（小学部）と特別支援学校教員数",
+  "pearsonR": 0.938012671848441,
+  "axes": {
+    "x": {
+      "metricKey": "special-needs-school-students-elementary-division-public",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "special-needs-school-teachers-public",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}
