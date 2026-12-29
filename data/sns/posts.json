@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "SNS 投稿台帳 (完全DBレス doc12 Phase E)。SQLite から移行。書込専用運用ログ。store: packages/ops/src/sns/sns-posts-store.cjs",
-    "count": 1247,
-    "nextId": 1433
+    "count": 1341,
+    "nextId": 1527
   },
   "posts": [
     {
@@ -52881,6 +52881,3813 @@
       ],
       "post_url": "https://www.youtube.com/watch?v=1w4Hr65GKTM",
       "posted_at": "2026-12-29T00:46:10.000Z"
+    },
+    {
+      "id": 1433,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.329Z",
+      "updated_at": "2026-12-29T11:15:01.125Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-15",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-15.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "新潟の高校を出た100人のうち、専門学校へ進むのは23人。\n全国は15人で、割合は沖縄に次ぐ2位です。新潟の人、周りに専門学校へ行った人は多いですか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/15000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-15&utm_content=mar27\n#新潟 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/15000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-15&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-02-27T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1433/video-1.mp4",
+          "sha256": "66c9bb46584412d90e8dfb6718ecb2ca4df4bebf492fa7781f67aadc6adf1e23",
+          "bytes": 1179440,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-15.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1434,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.341Z",
+      "updated_at": "2026-12-29T11:33:08.208Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-32",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-32.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "島根の高校を出た100人は、専門学校が20人、就職も20人。\nちょうど同じ人数になりました。大学などへは52人が進みます。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/32000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-32&utm_content=mar27\n#島根 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/32000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-32&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-02-28T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1434/video-1.mp4",
+          "sha256": "86ed21b9fdc390e2dd659576fab2011594b8bec01aca53b70ba36483f4906dc4",
+          "bytes": 1223659,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-32.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1435,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.352Z",
+      "updated_at": "2026-12-29T11:33:08.340Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-03",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-03.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "岩手の高校生100人のうち、卒業して就職するのは25人。\nおよそ4人に1人です。大学などへは50人、専門学校へは19人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/03000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-03&utm_content=mar27\n#岩手 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/03000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-03&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-01T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1435/video-1.mp4",
+          "sha256": "19e2b9708beab9d226f695f6a252030e3e65e2f41a4f55415eb3742213656209",
+          "bytes": 1268978,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-03.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1436,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.360Z",
+      "updated_at": "2026-12-29T11:33:08.460Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-25",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-25.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "滋賀の高校を出た100人は、大学などへ63人、専門学校へ15人、就職が15人。\n全国とほとんど同じ分かれ方でした。滋賀の人、実感と合っていますか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/25000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-25&utm_content=mar27\n#滋賀 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/25000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-25&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-02T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1436/video-1.mp4",
+          "sha256": "d25d30421189a113580ae732460cd8b4b6869bad83d00002bc6ed8bb07231968",
+          "bytes": 1097671,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-25.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1437,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.369Z",
+      "updated_at": "2026-12-29T11:33:08.608Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-14",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-14.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "神奈川の高校生は、100人のうち69人が大学などへ進みます。\n就職は6人だけ。就職の割合は、高い順で45位でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/14000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-14&utm_content=mar27\n#神奈川 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/14000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-14&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-03T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1437/video-1.mp4",
+          "sha256": "34a1d9744fb10caa2db99b6c1843651cb6a643f21a96f306413e88d6f2c10e3f",
+          "bytes": 1227451,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-14.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1438,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.377Z",
+      "updated_at": "2026-12-29T11:33:08.733Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-42",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-42.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "長崎の高校を出た100人のうち、およそ4人に1人の26人が就職します。\n大学などへは50人。全国の62人と比べて見てください。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/42000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-42&utm_content=mar27\n#長崎 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/42000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-42&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-04T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1438/video-1.mp4",
+          "sha256": "58c1fc5ae24cb35a9be3da36e50b30a05de304900e98d23d02fa397b95350bd4",
+          "bytes": 1253044,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-42.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1439,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.385Z",
+      "updated_at": "2026-12-29T11:33:08.861Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-36",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-36.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "徳島の高校を出た100人のうち、就職は20人。5人に1人です。\n全国は14人。大学などへは60人が進みました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/36000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-36&utm_content=mar27\n#徳島 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/36000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-36&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-05T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1439/video-1.mp4",
+          "sha256": "2825f751b29d772d066dd305bfc4858d313e3374918ff14aacbb7944b0f90017",
+          "bytes": 1139223,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-36.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1440,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.395Z",
+      "updated_at": "2026-12-29T11:33:09.025Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-02",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-02.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "青森の高校を出た人が100人だとしたら、就職は24人。\n全国は14人なので、かなり多めです。就職の割合は高い順で8位でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/02000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-02&utm_content=mar27\n#青森 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/02000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-02&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-06T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1440/video-1.mp4",
+          "sha256": "0fafd89fcabea7424545c35916f53e7b01286c61ef6aa224877f6c0cfdbcd91b",
+          "bytes": 1186836,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-02.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1441,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.404Z",
+      "updated_at": "2026-12-29T11:33:09.228Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-21",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-21.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "岐阜の高校生100人の進路は、大学などが61人、就職が19人。\n大学などは全国より1人少ないだけなのに、就職は5人多くなります。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/21000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-21&utm_content=mar27\n#岐阜 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/21000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-21&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-07T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1441/video-1.mp4",
+          "sha256": "7f69711944c06e450c077c7d2cde9e05de06e4d22e7e24a60c4d783be772af60",
+          "bytes": 1123320,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-21.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1442,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.412Z",
+      "updated_at": "2026-12-29T11:33:09.420Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-08",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-08.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "茨城の高校を出た100人は、大学などへ57人、専門学校へ16人、就職が18人。\n全国と比べると、大学などが62人より少し少なめでした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/08000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-08&utm_content=mar27\n#茨城 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/08000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-08&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-08T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1442/video-1.mp4",
+          "sha256": "9e590adba9e63383220cb8b5e0331e9933812156271b3122334648f671ad9187",
+          "bytes": 1146823,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-08.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1443,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.420Z",
+      "updated_at": "2026-12-29T11:33:09.607Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-35",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-35.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "山口では、高校を出た100人のうち26人が就職します。\n全国は14人です。大学などへは49人、専門学校へは16人が進みました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/35000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-35&utm_content=mar27\n#山口 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/35000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-35&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-09T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1443/video-1.mp4",
+          "sha256": "f5917e731b11c68f8960de213a9e241d73958034ce1c7196f76fae68faddcdde",
+          "bytes": 1215796,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-35.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1444,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.429Z",
+      "updated_at": "2026-12-29T11:33:09.866Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-29",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-29.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "奈良の高校を出た100人のうち、就職は9人、専門学校は14人。\n大学などへは66人が進みました。残りの11人はその他で、全国の9人より多めです。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/29000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-29&utm_content=mar27\n#奈良 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/29000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-29&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-10T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1444/video-1.mp4",
+          "sha256": "ecf89dcb06238f02855290b823e69c236495ad9f904cabcccf653f4c0c50a665",
+          "bytes": 1199679,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-29.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1445,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.437Z",
+      "updated_at": "2026-12-29T11:33:10.185Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-16",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-16.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "富山の高校を出た100人のうち、就職は18人、大学などは58人。\n全国と比べると、就職が4人多くなります。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/16000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-16&utm_content=mar27\n#富山 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/16000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-16&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-11T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1445/video-1.mp4",
+          "sha256": "d29a7112ca21b6e00b4ba7b8646e4eb35917afc6c88f1ad80726680403919e6a",
+          "bytes": 1158048,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-16.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1446,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.446Z",
+      "updated_at": "2026-12-29T11:33:10.504Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-45",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-45.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "宮崎の高校を出た100人は、大学などが50人、就職が26人。\nおよそ4人に1人が、卒業してすぐ働き始めています。宮崎の人、周りはどうでしたか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/45000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-45&utm_content=mar27\n#宮崎 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/45000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-45&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-12T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1446/video-1.mp4",
+          "sha256": "7fe1514e3a16dd167d256739ed4d2b915e07982151599d5c26191d8cba16d35b",
+          "bytes": 1252475,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-45.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1447,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.454Z",
+      "updated_at": "2026-12-29T11:33:10.646Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-07",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-07.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "福島では、100人のうち25人が高校を出て就職します。\n全国は14人です。大学などへは51人、専門学校へは17人が進みました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/07000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-07&utm_content=mar27\n#福島 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/07000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-07&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-13T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1447/video-1.mp4",
+          "sha256": "a2223c48ee5de4deef4c273c9ab158d1ddf90f0e37d93c5ac94cc223b7fc8815",
+          "bytes": 1241526,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-07.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1448,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.464Z",
+      "updated_at": "2026-12-29T11:33:10.785Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-39",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-39.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "高知の高校を出た100人のうち、大学などへは58人、就職は16人。\n専門学校は14人で、全国の15人とほぼ同じです。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/39000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-39&utm_content=mar27\n#高知 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/39000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-39&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-14T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1448/video-1.mp4",
+          "sha256": "ac4191cbebedfd159f48d408742f1ad77b9af9583ffc67996aeb791d11d03d5f",
+          "bytes": 1130203,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-39.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1449,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.473Z",
+      "updated_at": "2026-12-29T11:33:10.919Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-24",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-24.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "三重では、高校を出た100人のうち23人が就職します。\n高い順で12位。大学などは57人、専門学校は14人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/24000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-24&utm_content=mar27\n#三重 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/24000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-24&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-15T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1449/video-1.mp4",
+          "sha256": "bc088f78570e435cd6f9b17575e69e193457605eaf839960d8dde257b7bc4e06",
+          "bytes": 1174109,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-24.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1450,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.481Z",
+      "updated_at": "2026-12-29T11:33:11.052Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-12",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-12.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "千葉の高校を出た100人のうち、就職は9人だけ。\n専門学校は17人、大学などは65人です。高校の同級生、どの進路が多かったですか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/12000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-12&utm_content=mar27\n#千葉 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/12000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-12&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-16T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1450/video-1.mp4",
+          "sha256": "e05ea994a674155cef4200b10dcefa54416224225398858d011003ac968dd7a2",
+          "bytes": 1143517,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-12.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1451,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.490Z",
+      "updated_at": "2026-12-29T11:33:11.170Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-31",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-31.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "鳥取の高校を出た100人のうち、大学などへは53人。全国は62人です。\n就職が20人、専門学校が16人で、3つの進路に広く分かれました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/31000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-31&utm_content=mar27\n#鳥取 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/31000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-31&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-17T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1451/video-1.mp4",
+          "sha256": "75bfcb81e3d4cf4b0227e99a297f1ee1de9f09ad5e58030b0b5ae6d249060f7c",
+          "bytes": 1192059,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-31.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1452,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.499Z",
+      "updated_at": "2026-12-29T11:33:11.289Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-18",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-18.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "福井の高校生は、大学などへ進む人が100人のうち61人で、全国とほぼ同じ。\n違うのは就職で、全国14人に対して18人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/18000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-18&utm_content=mar27\n#福井 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/18000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-18&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-18T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1452/video-1.mp4",
+          "sha256": "330720ddf5a660d71ae2b2dc9dee8f86158f30b5a971a2d38d7aaae340f7500f",
+          "bytes": 1107088,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-18.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1453,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.509Z",
+      "updated_at": "2026-12-29T11:33:11.409Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-44",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-44.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "大分の高校生100人のうち、卒業して就職するのは23人。\n全国より9人多くなります。専門学校へは19人が進みました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/44000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-44&utm_content=mar27\n#大分 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/44000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-44&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-19T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1453/video-1.mp4",
+          "sha256": "51014340559d4c7510fbbc40a28e60aebb50f04cf85b954548fbb43d785d08c3",
+          "bytes": 1247348,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-44.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1454,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.517Z",
+      "updated_at": "2026-12-29T11:33:11.529Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-06",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-06.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "山形の高校を出た人が100人だとしたら、大学などへ52人、就職が23人。\n全国では大学などが62人。同じ100人でも、分かれ方が変わります。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/06000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-06&utm_content=mar27\n#山形 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/06000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-06&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-20T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1454/video-1.mp4",
+          "sha256": "19ff835714870ef5dd53ca291da985d9a2457cbf9d51fd7fd6a6a4fef68331b6",
+          "bytes": 1245957,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-06.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1455,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.525Z",
+      "updated_at": "2026-12-29T11:33:11.650Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-37",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-37.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "香川の高校を出た人の進路は、100人なら大学などが60人、就職が16人、専門学校が14人。\n全国ととてもよく似た分かれ方です。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/37000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-37&utm_content=mar27\n#香川 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/37000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-37&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-21T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1455/video-1.mp4",
+          "sha256": "e0e9f0dc7c67f5e2d7d2413e502b3a305bd0dd1b807746ff0ef48acb63b14c1f",
+          "bytes": 1065143,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-37.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1456,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.533Z",
+      "updated_at": "2026-12-29T11:33:11.767Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-33",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-33.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "岡山の高校を出た人が100人だとしたら、就職は19人、専門学校は16人。\n大学などは58人で、全国は62人です。あなたのクラスはどうでしたか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/33000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-33&utm_content=mar27\n#岡山 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/33000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-33&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-22T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1456/video-1.mp4",
+          "sha256": "fbf38a6ca7b215c1dced3940bf5fa307cbc4971edb4495d89c2d785fab4340ce",
+          "bytes": 1139382,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-33.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1457,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.542Z",
+      "updated_at": "2026-12-29T11:33:11.886Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-13",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-13.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "東京の高校を出た人は、100人のうち74人が大学などへ。\n京都に次ぐ2位でした。就職は4人で、全国の14人よりずっと少なくなりました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/13000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-13&utm_content=mar27\n#東京 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/13000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-13&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-23T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1457/video-1.mp4",
+          "sha256": "65e3fef41d3fa6ef3336bf21d4fd4a46827ed95bd0d096b29817801a56bd26e5",
+          "bytes": 1292021,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-13.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1458,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.550Z",
+      "updated_at": "2026-12-29T11:33:12.007Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-47",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-47.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "専門学校へ進む高校生の割合がいちばん高いのは、沖縄でした。\n100人なら23人で、全国は15人です。就職は14人で、全国と同じでした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/47000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-47&utm_content=mar27\n#沖縄 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/47000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-47&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-24T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1458/video-1.mp4",
+          "sha256": "4ecb39c124bbc5d073405aabf33fe155a7aec8ef2bc2040db24086f5cc545a72",
+          "bytes": 1209687,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-47.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1459,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.559Z",
+      "updated_at": "2026-12-29T11:33:12.125Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-23",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-23.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "愛知の高校を出た100人のうち、大学などへは65人。\n全国は62人です。それでいて就職も15人と、全国の14人を上回りました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/23000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-23&utm_content=mar27\n#愛知 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/23000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-23&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-25T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1459/video-1.mp4",
+          "sha256": "d6fa6368c65f5df5fa0eafbe0fbe9062674da255ccafa12dc9b81701aa580698",
+          "bytes": 1179211,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-23.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1460,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.568Z",
+      "updated_at": "2026-12-29T11:33:12.244Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-01",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-01.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "北海道の高校を出た人が100人だとしたら、専門学校へ進むのは22人。\n全国の15人より多めです。大学などへは54人、就職は17人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/01000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-01&utm_content=mar27\n#北海道 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/01000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-01&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-26T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1460/video-1.mp4",
+          "sha256": "c5a7550efb1fb816b8ff5aaf7a759eee6fd8e44550b5f4fc2fb0a0658b5a0b24",
+          "bytes": 1216698,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-01.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1461,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.576Z",
+      "updated_at": "2026-12-29T11:33:12.363Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-26",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-26.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "京都の高校生は、100人のうち74人が大学などへ。\n47都道府県で1位です。就職は6人で、全国の半分以下でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/26000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-26&utm_content=mar27\n#京都 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/26000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-26&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-27T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1461/video-1.mp4",
+          "sha256": "27f668f9d5034bf203a53c857d121710bc763f8543bf70073d355661e3ab209b",
+          "bytes": 1264885,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-26.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1462,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.588Z",
+      "updated_at": "2026-12-29T11:33:12.502Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-40",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-40.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "福岡の高校を出た人が100人だとしたら、大学などへ59人、専門学校へ16人、就職が15人。\nどれも全国と近い数字です。大学などへ進む割合は、九州・沖縄でいちばん高くなりました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/40000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-40&utm_content=mar27\n#福岡 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/40000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-40&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-28T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1462/video-1.mp4",
+          "sha256": "26704548f1a478a3f2b0b435b8376070d80f3f870ec4f0ca0ef562f6de27896d",
+          "bytes": 1103552,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-40.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1463,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.597Z",
+      "updated_at": "2026-12-29T11:33:12.620Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-04",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-04.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "宮城の高校を出た人を100人にすると、大学などへ57人、就職が17人。\n全国より就職が少し多くなります。あなたのクラスは、どの進路が多かったですか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/04000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-04&utm_content=mar27\n#宮城 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/04000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-04&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-29T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1463/video-1.mp4",
+          "sha256": "67f8a4d3ffb070d25d07df3fdcef33f1920177c20f7a1cea934c40dd7215cf07",
+          "bytes": 1124050,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-04.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1464,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.605Z",
+      "updated_at": "2026-12-29T11:33:12.737Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-28",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-28.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "兵庫の高校を出た人が100人だとしたら、68人が大学などへ進みます。\n高い順で5位です。専門学校は12人、就職は11人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/28000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-28&utm_content=mar27\n#兵庫 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/28000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-28&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-30T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1464/video-1.mp4",
+          "sha256": "60a65be8324024296ce00264de000433f0be4085f34baf8a22cfcdfe4f9de077",
+          "bytes": 1217468,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-28.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1465,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.613Z",
+      "updated_at": "2026-12-29T11:33:12.856Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-20",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-20.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "長野の高校を出た100人のうち、専門学校へ進むのは20人。\n全国は15人です。大学などは56人、就職は15人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/20000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-20&utm_content=mar27\n#長野 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/20000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-20&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-03-31T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1465/video-1.mp4",
+          "sha256": "589288e64173ca5a178889a046775e187d597685a7b39295f246f0867aa9fdac",
+          "bytes": 1150787,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-20.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1466,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.621Z",
+      "updated_at": "2026-12-29T11:33:12.975Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-46",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-46.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "鹿児島は、専門学校へ19人、就職が23人。高校を出た100人の数です。\n大学などは48人で、全国は62人でした。進路が大きく3つに分かれています。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/46000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-46&utm_content=mar27\n#鹿児島 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/46000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-46&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-01T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1466/video-1.mp4",
+          "sha256": "2737eea19977ae91e8e275e1975c52398ab02535a23fb073029f0ba6a12cdaca",
+          "bytes": 1257827,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-46.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1467,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.630Z",
+      "updated_at": "2026-12-29T11:33:13.094Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-10",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-10.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "群馬の高校を出た人の進路は、全国とよく似ています。\n大学などは100人のうち59人で、全国は62人。割合は高い順で19位でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/10000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-10&utm_content=mar27\n#群馬 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/10000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-10&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-02T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1467/video-1.mp4",
+          "sha256": "869bd3d9345a466552548271cdfcbdaf1d2b935079138f886fd239cad09cb080",
+          "bytes": 1104226,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-10.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1468,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.639Z",
+      "updated_at": "2026-12-29T11:33:13.213Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-17",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-17.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "石川の高校を出た人が100人だとしたら、大学などへ64人。\n全国の62人を少し上回りました。就職も17人で、全国より多めです。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/17000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-17&utm_content=mar27\n#石川 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/17000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-17&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-03T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1468/video-1.mp4",
+          "sha256": "22b6e7626ca6f61c083c7ad516bef1617b2bc97e27336d4215c515e926db62fa",
+          "bytes": 1168277,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-17.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1469,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.647Z",
+      "updated_at": "2026-12-29T11:33:13.330Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-11",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-11.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "埼玉で高校を出てすぐ就職するのは、100人のうち9人。\n全国の14人より少なめです。大学などへは67人が進みました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/11000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-11&utm_content=mar27\n#埼玉 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/11000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-11&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-04T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1469/video-1.mp4",
+          "sha256": "64158ebb1dc6f83f45f4dec9b5b4f4a96c58c9b4d47703d4b987f79c6b2248f2",
+          "bytes": 1147859,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-11.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1470,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.656Z",
+      "updated_at": "2026-12-29T11:33:13.450Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-34",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-34.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "広島の高校生は、100人のうち67人が大学などへ進みます。\n高い順で6位。就職と専門学校は、どちらも12人でした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/34000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-34&utm_content=mar27\n#広島 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/34000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-34&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-05T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1470/video-1.mp4",
+          "sha256": "d517110195fa54f4519f51aeb8f8676e88c76891a3872569472e2d744aa1b369",
+          "bytes": 1212130,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-34.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1471,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.665Z",
+      "updated_at": "2026-12-29T11:33:13.567Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-05",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-05.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "就職する高校生の割合がいちばん高いのは、秋田でした。\n100人なら28人で、全国は14人。およそ2倍です。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/05000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-05&utm_content=mar27\n#秋田 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/05000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-05&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-06T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1471/video-1.mp4",
+          "sha256": "70d6503f135e63b0526640106eb0ac74c30199b61ff9821bc504e6e3a3b1fec8",
+          "bytes": 1229460,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-05.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1472,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.676Z",
+      "updated_at": "2026-12-29T11:33:13.684Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-30",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-30.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "和歌山の高校を出た100人の進路は、大学などが58人、就職が18人、専門学校が17人。\n就職も専門学校も、全国より少しずつ多くなっています。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/30000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-30&utm_content=mar27\n#和歌山 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/30000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-30&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-07T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1472/video-1.mp4",
+          "sha256": "b4b2836223d6a02d62185c48002dc370faf0a9a787e1689903f47fb05572cbcb",
+          "bytes": 1171487,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-30.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1473,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.685Z",
+      "updated_at": "2026-12-29T11:33:13.801Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-22",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-22.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "静岡の高校を出た人が100人だとしたら、就職は18人。\n全国は14人です。就職の割合は高い順で22位、大学などへは58人が進みました。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/22000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-22&utm_content=mar27\n#静岡 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/22000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-22&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-08T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1473/video-1.mp4",
+          "sha256": "0de43e166617acbba3af196aee27be3814909e182e809eb04fe961addc6059ef",
+          "bytes": 1097131,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-22.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1474,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.694Z",
+      "updated_at": "2026-12-29T11:33:13.919Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-41",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-41.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "佐賀の高校を出た100人のうち、就職するのは27人。\n全国は14人で、割合は秋田に次ぐ2位です。佐賀の人、同級生はどうでしたか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/41000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-41&utm_content=mar27\n#佐賀 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/41000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-41&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-09T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1474/video-1.mp4",
+          "sha256": "575544503fe0dc8985f9f6b3a4bc3a2097936a275a75c5c869d248bc5dd5da82",
+          "bytes": 1295534,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-41.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1475,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.703Z",
+      "updated_at": "2026-12-29T11:33:14.037Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-19",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-19.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "山梨の高校を出た100人のうち、専門学校へは19人。\n割合は高い順で7位です。大学などへは61人で、全国とほぼ同じでした。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/19000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-19&utm_content=mar27\n#山梨 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/19000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-19&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-10T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1475/video-1.mp4",
+          "sha256": "0926e11e73eb1017792727f0e2de82a62b1b33c904b29de781a8eff6bf583ddc",
+          "bytes": 1148100,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-19.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1476,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.712Z",
+      "updated_at": "2026-12-29T11:33:14.155Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-38",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-38.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "愛媛の高校生100人は、大学などへ58人、就職が20人、専門学校へ16人。\n就職は全国より6人多くなりました。愛媛の人、クラスはこんな感じでしたか？\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/38000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-38&utm_content=mar27\n#愛媛 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/38000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-38&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-11T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1476/video-1.mp4",
+          "sha256": "932dbf09df5b92f6be9e624a0f4cba22e5183d835e63415ec070bac0e6902388",
+          "bytes": 1162261,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-38.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1477,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.720Z",
+      "updated_at": "2026-12-29T11:33:14.272Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-27",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-27.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "大阪の高校を出た100人のうち、大学などへ進むのは69人。\n高い順で4位でした。就職は8人、専門学校は13人です。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/27000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-27&utm_content=mar27\n#大阪 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/27000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-27&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-12T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1477/video-1.mp4",
+          "sha256": "721a99c7223426059fa538d544247514ba0d19eac79e6e9d389b95b6e2ae7655",
+          "bytes": 1249665,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-27.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1478,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.729Z",
+      "updated_at": "2026-12-29T11:33:14.390Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-09",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-09.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "栃木の高校生が100人だとしたら、就職は19人、専門学校は17人。\n大学などは56人で、全国は62人です。どこが違うか、動く点で見られます。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/09000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-09&utm_content=mar27\n#栃木 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/09000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-09&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-13T11:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1478/video-1.mp4",
+          "sha256": "2166d547520927796ce4d464a5c559b592f8bbd3e37a1084ea031be20055410f",
+          "bytes": 1176551,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-09.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1479,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.738Z",
+      "updated_at": "2026-12-29T11:33:14.516Z",
+      "platform": "x",
+      "post_type": "original",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-43",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-43.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "熊本の高校を出た人が100人だとしたら、大学などへ51人、就職が23人。\n全国では就職は14人です。同じ100人の分かれ方の違いを、点の動きで見られます。\n（2026年3月に卒業した人）\nhttps://stats47.jp/areas/43000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-43&utm_content=mar27\n#熊本 #高校生 #進路",
+      "utm_url": "https://stats47.jp/areas/43000/education-culture?utm_source=x&utm_medium=social&utm_campaign=map-motion-paths-43&utm_content=mar27",
+      "has_link": 1,
+      "scheduled_at": "2027-04-14T03:15:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/x/1479/video-1.mp4",
+          "sha256": "b04da4ef9f1fd86fec429d3e57f62468f51ec13cf271d71738edf231efe4c41f",
+          "bytes": 1239690,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-43.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1480,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.747Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-15",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-15.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "新潟の高校を出た100人のうち、専門学校へ進むのは23人。\n全国は15人で、割合は沖縄に次ぐ2位です。新潟の人、周りに専門学校へ行った人は多いですか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#新潟 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-06T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1480/video-1.mp4",
+          "sha256": "66c9bb46584412d90e8dfb6718ecb2ca4df4bebf492fa7781f67aadc6adf1e23",
+          "bytes": 1179440,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-15.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1481,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.755Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-32",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-32.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "島根の高校を出た100人は、専門学校が20人、就職も20人。\nちょうど同じ人数になりました。大学などへは52人が進みます。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#島根 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-07T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1481/video-1.mp4",
+          "sha256": "86ed21b9fdc390e2dd659576fab2011594b8bec01aca53b70ba36483f4906dc4",
+          "bytes": 1223659,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-32.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1482,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.763Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-03",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-03.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "岩手の高校生100人のうち、卒業して就職するのは25人。\nおよそ4人に1人です。大学などへは50人、専門学校へは19人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#岩手 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-08T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1482/video-1.mp4",
+          "sha256": "19e2b9708beab9d226f695f6a252030e3e65e2f41a4f55415eb3742213656209",
+          "bytes": 1268978,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-03.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1483,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.773Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-25",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-25.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "滋賀の高校を出た100人は、大学などへ63人、専門学校へ15人、就職が15人。\n全国とほとんど同じ分かれ方でした。滋賀の人、実感と合っていますか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#滋賀 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-09T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1483/video-1.mp4",
+          "sha256": "d25d30421189a113580ae732460cd8b4b6869bad83d00002bc6ed8bb07231968",
+          "bytes": 1097671,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-25.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1484,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.781Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-14",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-14.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "神奈川の高校生は、100人のうち69人が大学などへ進みます。\n就職は6人だけ。就職の割合は、高い順で45位でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#神奈川 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-10T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1484/video-1.mp4",
+          "sha256": "34a1d9744fb10caa2db99b6c1843651cb6a643f21a96f306413e88d6f2c10e3f",
+          "bytes": 1227451,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-14.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1485,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.789Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-42",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-42.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "長崎の高校を出た100人のうち、およそ4人に1人の26人が就職します。\n大学などへは50人。全国の62人と比べて見てください。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#長崎 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-11T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1485/video-1.mp4",
+          "sha256": "58c1fc5ae24cb35a9be3da36e50b30a05de304900e98d23d02fa397b95350bd4",
+          "bytes": 1253044,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-42.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1486,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.798Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-36",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-36.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "徳島の高校を出た100人のうち、就職は20人。5人に1人です。\n全国は14人。大学などへは60人が進みました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#徳島 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-12T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1486/video-1.mp4",
+          "sha256": "2825f751b29d772d066dd305bfc4858d313e3374918ff14aacbb7944b0f90017",
+          "bytes": 1139223,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-36.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1487,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.807Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-02",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-02.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "青森の高校を出た人が100人だとしたら、就職は24人。\n全国は14人なので、かなり多めです。就職の割合は高い順で8位でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#青森 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-13T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1487/video-1.mp4",
+          "sha256": "0fafd89fcabea7424545c35916f53e7b01286c61ef6aa224877f6c0cfdbcd91b",
+          "bytes": 1186836,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-02.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1488,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.815Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-21",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-21.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "岐阜の高校生100人の進路は、大学などが61人、就職が19人。\n大学などは全国より1人少ないだけなのに、就職は5人多くなります。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#岐阜 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-14T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1488/video-1.mp4",
+          "sha256": "7f69711944c06e450c077c7d2cde9e05de06e4d22e7e24a60c4d783be772af60",
+          "bytes": 1123320,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-21.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1489,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.824Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-08",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-08.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "茨城の高校を出た100人は、大学などへ57人、専門学校へ16人、就職が18人。\n全国と比べると、大学などが62人より少し少なめでした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#茨城 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-15T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1489/video-1.mp4",
+          "sha256": "9e590adba9e63383220cb8b5e0331e9933812156271b3122334648f671ad9187",
+          "bytes": 1146823,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-08.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1490,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.833Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-35",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-35.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "山口では、高校を出た100人のうち26人が就職します。\n全国は14人です。大学などへは49人、専門学校へは16人が進みました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#山口 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-16T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1490/video-1.mp4",
+          "sha256": "f5917e731b11c68f8960de213a9e241d73958034ce1c7196f76fae68faddcdde",
+          "bytes": 1215796,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-35.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1491,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.841Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-29",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-29.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "奈良の高校を出た100人のうち、就職は9人、専門学校は14人。\n大学などへは66人が進みました。残りの11人はその他で、全国の9人より多めです。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#奈良 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-17T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1491/video-1.mp4",
+          "sha256": "ecf89dcb06238f02855290b823e69c236495ad9f904cabcccf653f4c0c50a665",
+          "bytes": 1199679,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-29.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1492,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.848Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-16",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-16.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "富山の高校を出た100人のうち、就職は18人、大学などは58人。\n全国と比べると、就職が4人多くなります。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#富山 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-18T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1492/video-1.mp4",
+          "sha256": "d29a7112ca21b6e00b4ba7b8646e4eb35917afc6c88f1ad80726680403919e6a",
+          "bytes": 1158048,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-16.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1493,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.859Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-45",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-45.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "宮崎の高校を出た100人は、大学などが50人、就職が26人。\nおよそ4人に1人が、卒業してすぐ働き始めています。宮崎の人、周りはどうでしたか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#宮崎 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-19T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1493/video-1.mp4",
+          "sha256": "7fe1514e3a16dd167d256739ed4d2b915e07982151599d5c26191d8cba16d35b",
+          "bytes": 1252475,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-45.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1494,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.868Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-07",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-07.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "福島では、100人のうち25人が高校を出て就職します。\n全国は14人です。大学などへは51人、専門学校へは17人が進みました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#福島 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-20T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1494/video-1.mp4",
+          "sha256": "a2223c48ee5de4deef4c273c9ab158d1ddf90f0e37d93c5ac94cc223b7fc8815",
+          "bytes": 1241526,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-07.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1495,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.877Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-39",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-39.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "高知の高校を出た100人のうち、大学などへは58人、就職は16人。\n専門学校は14人で、全国の15人とほぼ同じです。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#高知 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-21T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1495/video-1.mp4",
+          "sha256": "ac4191cbebedfd159f48d408742f1ad77b9af9583ffc67996aeb791d11d03d5f",
+          "bytes": 1130203,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-39.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1496,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.886Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-24",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-24.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "三重では、高校を出た100人のうち23人が就職します。\n高い順で12位。大学などは57人、専門学校は14人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#三重 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-22T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1496/video-1.mp4",
+          "sha256": "bc088f78570e435cd6f9b17575e69e193457605eaf839960d8dde257b7bc4e06",
+          "bytes": 1174109,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-24.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1497,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.895Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-12",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-12.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "千葉の高校を出た100人のうち、就職は9人だけ。\n専門学校は17人、大学などは65人です。高校の同級生、どの進路が多かったですか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#千葉 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-23T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1497/video-1.mp4",
+          "sha256": "e05ea994a674155cef4200b10dcefa54416224225398858d011003ac968dd7a2",
+          "bytes": 1143517,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-12.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1498,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.903Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-31",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-31.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "鳥取の高校を出た100人のうち、大学などへは53人。全国は62人です。\n就職が20人、専門学校が16人で、3つの進路に広く分かれました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#鳥取 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-24T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1498/video-1.mp4",
+          "sha256": "75bfcb81e3d4cf4b0227e99a297f1ee1de9f09ad5e58030b0b5ae6d249060f7c",
+          "bytes": 1192059,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-31.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1499,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.911Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-18",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-18.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "福井の高校生は、大学などへ進む人が100人のうち61人で、全国とほぼ同じ。\n違うのは就職で、全国14人に対して18人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#福井 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-25T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1499/video-1.mp4",
+          "sha256": "330720ddf5a660d71ae2b2dc9dee8f86158f30b5a971a2d38d7aaae340f7500f",
+          "bytes": 1107088,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-18.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1500,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.919Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-44",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-44.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "大分の高校生100人のうち、卒業して就職するのは23人。\n全国より9人多くなります。専門学校へは19人が進みました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#大分 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-26T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1500/video-1.mp4",
+          "sha256": "51014340559d4c7510fbbc40a28e60aebb50f04cf85b954548fbb43d785d08c3",
+          "bytes": 1247348,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-44.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1501,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.929Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-06",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-06.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "山形の高校を出た人が100人だとしたら、大学などへ52人、就職が23人。\n全国では大学などが62人。同じ100人でも、分かれ方が変わります。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#山形 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-27T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1501/video-1.mp4",
+          "sha256": "19ff835714870ef5dd53ca291da985d9a2457cbf9d51fd7fd6a6a4fef68331b6",
+          "bytes": 1245957,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-06.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1502,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.938Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-37",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-37.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "香川の高校を出た人の進路は、100人なら大学などが60人、就職が16人、専門学校が14人。\n全国ととてもよく似た分かれ方です。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#香川 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-28T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1502/video-1.mp4",
+          "sha256": "e0e9f0dc7c67f5e2d7d2413e502b3a305bd0dd1b807746ff0ef48acb63b14c1f",
+          "bytes": 1065143,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-37.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1503,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.947Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-33",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-33.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "岡山の高校を出た人が100人だとしたら、就職は19人、専門学校は16人。\n大学などは58人で、全国は62人です。あなたのクラスはどうでしたか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#岡山 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-29T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1503/video-1.mp4",
+          "sha256": "fbf38a6ca7b215c1dced3940bf5fa307cbc4971edb4495d89c2d785fab4340ce",
+          "bytes": 1139382,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-33.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1504,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.955Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-13",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-13.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "東京の高校を出た人は、100人のうち74人が大学などへ。\n京都に次ぐ2位でした。就職は4人で、全国の14人よりずっと少なくなりました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#東京 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-30T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1504/video-1.mp4",
+          "sha256": "65e3fef41d3fa6ef3336bf21d4fd4a46827ed95bd0d096b29817801a56bd26e5",
+          "bytes": 1292021,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-13.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1505,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.964Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-47",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-47.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "専門学校へ進む高校生の割合がいちばん高いのは、沖縄でした。\n100人なら23人で、全国は15人です。就職は14人で、全国と同じでした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#沖縄 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-03-31T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1505/video-1.mp4",
+          "sha256": "4ecb39c124bbc5d073405aabf33fe155a7aec8ef2bc2040db24086f5cc545a72",
+          "bytes": 1209687,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-47.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1506,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.973Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-23",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-23.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "愛知の高校を出た100人のうち、大学などへは65人。\n全国は62人です。それでいて就職も15人と、全国の14人を上回りました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#愛知 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-01T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1506/video-1.mp4",
+          "sha256": "d6fa6368c65f5df5fa0eafbe0fbe9062674da255ccafa12dc9b81701aa580698",
+          "bytes": 1179211,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-23.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1507,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.981Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-01",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-01.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "北海道の高校を出た人が100人だとしたら、専門学校へ進むのは22人。\n全国の15人より多めです。大学などへは54人、就職は17人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#北海道 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-02T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1507/video-1.mp4",
+          "sha256": "c5a7550efb1fb816b8ff5aaf7a759eee6fd8e44550b5f4fc2fb0a0658b5a0b24",
+          "bytes": 1216698,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-01.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1508,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:53.996Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-26",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-26.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "京都の高校生は、100人のうち74人が大学などへ。\n47都道府県で1位です。就職は6人で、全国の半分以下でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#京都 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-03T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1508/video-1.mp4",
+          "sha256": "27f668f9d5034bf203a53c857d121710bc763f8543bf70073d355661e3ab209b",
+          "bytes": 1264885,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-26.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1509,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.007Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-40",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-40.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "福岡の高校を出た人が100人だとしたら、大学などへ59人、専門学校へ16人、就職が15人。\nどれも全国と近い数字です。大学などへ進む割合は、九州・沖縄でいちばん高くなりました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#福岡 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-04T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1509/video-1.mp4",
+          "sha256": "26704548f1a478a3f2b0b435b8376070d80f3f870ec4f0ca0ef562f6de27896d",
+          "bytes": 1103552,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-40.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1510,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.014Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-04",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-04.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "宮城の高校を出た人を100人にすると、大学などへ57人、就職が17人。\n全国より就職が少し多くなります。あなたのクラスは、どの進路が多かったですか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#宮城 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-05T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1510/video-1.mp4",
+          "sha256": "67f8a4d3ffb070d25d07df3fdcef33f1920177c20f7a1cea934c40dd7215cf07",
+          "bytes": 1124050,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-04.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1511,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.022Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-28",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-28.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "兵庫の高校を出た人が100人だとしたら、68人が大学などへ進みます。\n高い順で5位です。専門学校は12人、就職は11人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#兵庫 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-06T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1511/video-1.mp4",
+          "sha256": "60a65be8324024296ce00264de000433f0be4085f34baf8a22cfcdfe4f9de077",
+          "bytes": 1217468,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-28.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1512,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.034Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-20",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-20.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "長野の高校を出た100人のうち、専門学校へ進むのは20人。\n全国は15人です。大学などは56人、就職は15人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#長野 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-07T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1512/video-1.mp4",
+          "sha256": "589288e64173ca5a178889a046775e187d597685a7b39295f246f0867aa9fdac",
+          "bytes": 1150787,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-20.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1513,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.043Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-46",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-46.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "鹿児島は、専門学校へ19人、就職が23人。高校を出た100人の数です。\n大学などは48人で、全国は62人でした。進路が大きく3つに分かれています。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#鹿児島 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-08T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1513/video-1.mp4",
+          "sha256": "2737eea19977ae91e8e275e1975c52398ab02535a23fb073029f0ba6a12cdaca",
+          "bytes": 1257827,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-46.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1514,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.055Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-10",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-10.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "群馬の高校を出た人の進路は、全国とよく似ています。\n大学などは100人のうち59人で、全国は62人。割合は高い順で19位でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#群馬 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-09T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1514/video-1.mp4",
+          "sha256": "869bd3d9345a466552548271cdfcbdaf1d2b935079138f886fd239cad09cb080",
+          "bytes": 1104226,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-10.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1515,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.064Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-17",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-17.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "石川の高校を出た人が100人だとしたら、大学などへ64人。\n全国の62人を少し上回りました。就職も17人で、全国より多めです。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#石川 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-10T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1515/video-1.mp4",
+          "sha256": "22b6e7626ca6f61c083c7ad516bef1617b2bc97e27336d4215c515e926db62fa",
+          "bytes": 1168277,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-17.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1516,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.073Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-11",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-11.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "埼玉で高校を出てすぐ就職するのは、100人のうち9人。\n全国の14人より少なめです。大学などへは67人が進みました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#埼玉 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-11T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1516/video-1.mp4",
+          "sha256": "64158ebb1dc6f83f45f4dec9b5b4f4a96c58c9b4d47703d4b987f79c6b2248f2",
+          "bytes": 1147859,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-11.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1517,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.080Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-34",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-34.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "広島の高校生は、100人のうち67人が大学などへ進みます。\n高い順で6位。就職と専門学校は、どちらも12人でした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#広島 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-12T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1517/video-1.mp4",
+          "sha256": "d517110195fa54f4519f51aeb8f8676e88c76891a3872569472e2d744aa1b369",
+          "bytes": 1212130,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-34.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1518,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.088Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-05",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-05.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "就職する高校生の割合がいちばん高いのは、秋田でした。\n100人なら28人で、全国は14人。およそ2倍です。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#秋田 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-13T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1518/video-1.mp4",
+          "sha256": "70d6503f135e63b0526640106eb0ac74c30199b61ff9821bc504e6e3a3b1fec8",
+          "bytes": 1229460,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-05.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1519,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.097Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-30",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-30.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "和歌山の高校を出た100人の進路は、大学などが58人、就職が18人、専門学校が17人。\n就職も専門学校も、全国より少しずつ多くなっています。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#和歌山 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-14T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1519/video-1.mp4",
+          "sha256": "b4b2836223d6a02d62185c48002dc370faf0a9a787e1689903f47fb05572cbcb",
+          "bytes": 1171487,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-30.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1520,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.105Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-22",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-22.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "静岡の高校を出た人が100人だとしたら、就職は18人。\n全国は14人です。就職の割合は高い順で22位、大学などへは58人が進みました。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#静岡 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-15T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1520/video-1.mp4",
+          "sha256": "0de43e166617acbba3af196aee27be3814909e182e809eb04fe961addc6059ef",
+          "bytes": 1097131,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-22.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1521,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.113Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-41",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-41.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "佐賀の高校を出た100人のうち、就職するのは27人。\n全国は14人で、割合は秋田に次ぐ2位です。佐賀の人、同級生はどうでしたか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#佐賀 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-16T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1521/video-1.mp4",
+          "sha256": "575544503fe0dc8985f9f6b3a4bc3a2097936a275a75c5c869d248bc5dd5da82",
+          "bytes": 1295534,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-41.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1522,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.121Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-19",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-19.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "山梨の高校を出た100人のうち、専門学校へは19人。\n割合は高い順で7位です。大学などへは61人で、全国とほぼ同じでした。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#山梨 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-17T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1522/video-1.mp4",
+          "sha256": "0926e11e73eb1017792727f0e2de82a62b1b33c904b29de781a8eff6bf583ddc",
+          "bytes": 1148100,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-19.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1523,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.131Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-38",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-38.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "愛媛の高校生100人は、大学などへ58人、就職が20人、専門学校へ16人。\n就職は全国より6人多くなりました。愛媛の人、クラスはこんな感じでしたか？\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#愛媛 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-18T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1523/video-1.mp4",
+          "sha256": "932dbf09df5b92f6be9e624a0f4cba22e5183d835e63415ec070bac0e6902388",
+          "bytes": 1162261,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-38.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1524,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.140Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-27",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-27.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "大阪の高校を出た100人のうち、大学などへ進むのは69人。\n高い順で4位でした。就職は8人、専門学校は13人です。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#大阪 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-19T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1524/video-1.mp4",
+          "sha256": "721a99c7223426059fa538d544247514ba0d19eac79e6e9d389b95b6e2ae7655",
+          "bytes": 1249665,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-27.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1525,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.149Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-09",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-09.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "栃木の高校生が100人だとしたら、就職は19人、専門学校は17人。\n大学などは56人で、全国は62人です。どこが違うか、動く点で見られます。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#栃木 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-20T08:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1525/video-1.mp4",
+          "sha256": "2166d547520927796ce4d464a5c559b592f8bbd3e37a1084ea031be20055410f",
+          "bytes": 1176551,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-09.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1526,
+      "status": "scheduled",
+      "approval": {
+        "state": "approved",
+        "by": "owner",
+        "at": "2026-12-29T11:13:54.236Z",
+        "via": "approve-posts",
+        "note": "2026-12-29 オーナーがチャットで「その進め方で、高校卒業後の47本を登録・予約して」と指示。進め方には、新しい統計が出ていれば作り直すことを含む。公表済みの2026年3月卒業分で動画と投稿文を作り直した版 (作り直し後の文面は個別には未確認)。X 2/27〜4/14・Instagram 3/6〜4/21。"
+      },
+      "created_at": "2026-12-29T11:13:54.156Z",
+      "updated_at": "2026-12-29T11:34:00.136Z",
+      "platform": "instagram",
+      "post_type": "reel",
+      "domain": "buzz-map",
+      "content_key": "motion-paths-43",
+      "media_path": ".local/r2/sns/motion-paths-2027-02/motion-paths-43.mp4",
+      "planning": {
+        "origin": "new-format",
+        "batch": "2027-02-27",
+        "title": "高校卒業後の100人",
+        "preview_only": false,
+        "note": "出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数"
+      },
+      "caption": "熊本の高校を出た人が100人だとしたら、大学などへ51人、就職が23人。\n全国では就職は14人です。同じ100人の分かれ方の違いを、点の動きで見られます。\n（2026年3月に卒業した人）\n\nくわしい数字は、プロフィールのリンク「統計で見る都道府県」から見られます。\n\n出典：文部科学省「学校基本調査」2026年3月卒業。全日制・定時制の高校。100人あたりに直した人数\n#熊本 #高校生 #進路 #都道府県 #統計",
+      "has_link": 0,
+      "scheduled_at": "2027-04-21T01:00:00.000Z",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/instagram/1526/video-1.mp4",
+          "sha256": "b04da4ef9f1fd86fec429d3e57f62468f51ec13cf271d71738edf231efe4c41f",
+          "bytes": 1239690,
+          "mime": "video/mp4",
+          "source": ".local/r2/sns/motion-paths-2027-02/motion-paths-43.mp4"
+        }
+      ]
     }
   ]
 }

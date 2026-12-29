@@ -50,6 +50,17 @@ test('79作品は 1/25〜3/5 だけ配信し、別の回の期間や名前では
   ]) assert.throws(() => motionSlot({ ...r, ...patch }), JSON.stringify(patch));
 });
 
+test('高校卒業後の47作品は 3/6〜4/21 だけ配信し、未予約の年代の流れは通さない', () => {
+  const r = { ...row, content_key: 'motion-paths-05', planning: { batch: '2027-02-27' } };
+  for (const at of ['2027-03-06T01:00:00.000Z', '2027-04-21T01:00:00.000Z']) assert.equal(motionSlot({ ...r, scheduled_at: at }).post.id, 9001);
+  for (const patch of [
+    { scheduled_at: '2027-03-05T01:00:00.000Z' },
+    { scheduled_at: '2027-04-22T01:00:00.000Z' },
+    { content_key: 'motion-ages-05', scheduled_at: '2027-03-06T01:00:00.000Z' },
+    { planning: { batch: '2027-01-04' }, scheduled_at: '2027-03-06T01:00:00.000Z' },
+  ]) assert.throws(() => motionSlot({ ...r, ...patch }), JSON.stringify(patch));
+});
+
 test('予約時刻を過ぎた当日の自動実行だけが通る (18:48 に早く動いても夜枠を出せる)', () => {
   const at = (t) => Date.parse(t);
   assert.equal(scheduledReel([slot], slot.entry, at('2027-01-04T18:48:00+09:00')).post.id, 9001);

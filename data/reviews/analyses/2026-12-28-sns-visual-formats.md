@@ -101,6 +101,16 @@ Xは12:15と20:00。本文の後に計測用の値を付けたリンクとタグ
 - 56本の反応を待たずに続ける。型を先に広げて作る、というオーナーの方針による。
 - 生成は `apps/remotion/scripts/pipeline/formats.ts`、Instagramの配信の範囲は `packages/ops/src/sns/lib/motion-trial.cjs`、予約表は `data/sns/instagram-w04-schedule.json` から `instagram-w09-schedule.json`。
 
+## 高校卒業後の100人の47作品
+
+2026-12-29 にオーナーが、47都道府県分の登録と予約を指示した。投稿台帳の1433〜1479がX、1480〜1526がInstagramで、本文・リンク・日時は台帳を正とする。
+
+- 数値は2026年3月に卒業した人。文部科学省「学校基本調査」令和8年度の[表283](https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040547615&fileKind=0) (2026-12-16 公表) から取り、同じ調査の都道府県別の別表 (statInfId 000040547629) と47県の全項目が一致した。
+- 最初の案は2025年3月の卒業生だったため、動画47本を描き直し、数値が変わった38県の投稿文を直した。「専門学校の割合が1位」は新潟から沖縄へ、「大学などの割合が1位」は東京から京都へ変わった。
+- Xは2027年2月27日〜4月14日、Instagramは1週間後の3月6日〜4月21日。どちらもこの型は1日1本。
+- 「年代の流れ」の47作品は登録していない。人の移動の2026年分が公表されてから作り直す。残りの作業は `SNS-MOTION-47-01`。
+- 生成は `apps/remotion/scripts/pipeline/map-moves.ts`、予約表は `data/sns/instagram-w09-schedule.json` から `instagram-w16-schedule.json`。
+
 ## 素材の利用条件
 
 - 空撮は国土地理院の「全国最新写真（シームレス）」を使い、出典とLandsat8などの表記を画面に入れた。写真の利用に測量法の申請は不要（[利用規約](https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html)、[タイル一覧](https://maps.gsi.go.jp/development/ichiran.html)、2026-12-28確認）。
