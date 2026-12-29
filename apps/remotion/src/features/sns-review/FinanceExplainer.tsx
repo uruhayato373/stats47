@@ -637,7 +637,42 @@ function FinanceExplainer(props: FinanceProps) {
     </div>
   );
 }
+/** 一覧で小さく見えるサムネイル (1280x720)。a = 赤字ゼロの意外さ、b = 黒字と財政難の対比。右下は再生時間が重なるので空ける。 */
+function FinanceThumbnail({ data, variant }: { data: FinanceData; variant: 'a' | 'b' }) {
+  if (!useBuzzMapFonts()) return null;
+  return (
+    <svg viewBox="0 0 1280 720" width={1280} height={720} fontFamily="BuzzMapSans" fontWeight={700}>
+      <rect width={1280} height={720} fill={ink} />
+      {variant === 'a' ? (
+        <>
+          {Array.from({ length: data.total }, (_, k) => <circle key={k} cx={17 + (k % 58) * 21.5} cy={18 + Math.floor(k / 58) * 23.5} r={6} fill={green} opacity={0.5} />)}
+          <rect x={50} y={50} width={1180} height={380} rx={28} fill={paper} />
+          <T x={100} y={205} size={118}>赤字のまち</T>
+          <T x={100} y={365} size={88} fill={sub}>全国{num(data.total)}のうち</T>
+          <T x={1060} y={378} size={400} a="middle" fill={green}>0</T>
+          <rect x={50} y={466} width={930} height={204} rx={28} fill={red} />
+          <T x={515} y={612} size={122} a="middle" fill="#fff">なのに財政難？</T>
+        </>
+      ) : (
+        <>
+          <path d="M0 0H720L560 720H0Z" fill={green} />
+          <path d="M740 0H1280V720H580Z" fill={red} />
+          <T x={320} y={250} size={92} a="middle" fill="#fff">決算は</T>
+          <T x={315} y={480} size={220} a="middle" fill="#fff">黒字</T>
+          <T x={965} y={250} size={92} a="middle" fill="#fff">なのに</T>
+          <T x={950} y={455} size={165} a="middle" fill="#fff">お金が</T>
+          <T x={915} y={630} size={165} a="middle" fill="#fff">ない？</T>
+        </>
+      )}
+    </svg>
+  );
+}
 registerRoot(() => {
   const p = getInputProps<FinanceProps>();
-  return <Composition id="FinanceExplainer" component={FinanceExplainer} defaultProps={p} width={W} height={H} fps={FPS} durationInFrames={Math.max(1, Math.round((p.seconds ?? 1) * FPS))} />;
+  return (
+    <>
+      <Composition id="FinanceThumbnail" component={FinanceThumbnail} defaultProps={{ data: p.data, variant: 'a' as const }} width={1280} height={720} fps={FPS} durationInFrames={1} />
+      <Composition id="FinanceExplainer" component={FinanceExplainer} defaultProps={p} width={W} height={H} fps={FPS} durationInFrames={Math.max(1, Math.round((p.seconds ?? 1) * FPS))} />
+    </>
+  );
 });

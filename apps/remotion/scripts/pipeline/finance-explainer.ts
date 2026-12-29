@@ -1,6 +1,6 @@
 /**
  * 地方財政の解説動画 (横長・音声つき) の内部見本を作る。投稿・予約・投稿台帳には触れない。
- *   npm run review-finance --workspace stats47-remotion [-- --stills | --audio]
+ *   npm run review-finance --workspace stats47-remotion [-- --stills | --audio | --thumbs]
  * 語りは手元の VOICEVOX (127.0.0.1:50021)。画面の数字は決算カードから計算し、台本の文にもその値を差し込む。
  */
 import { execFileSync } from 'node:child_process';
@@ -223,10 +223,10 @@ function track(wavs: { file: string; at: number }[], seconds: number) {
 
 async function main() {
   const data = facts();
-  const lines = script(data);
-  const { scenes, seconds, wavs, kana } = await speak(lines);
-  fs.writeFileSync(path.join(cache, 'kana.txt'), kana.join('\n'));
-  console.log('長さ', (seconds / 60).toFixed(2) + '分', scenes.map((s) => `${s.id} ${s.from.toFixed(0)}`).join(' / '));
+  const thumbs = process.argv.includes('--thumbs');
+  const { scenes, seconds, wavs, kana } = thumbs ? { scenes: [], seconds: 1, wavs: [], kana: [] } : await speak(script(data));
+  if (!thumbs) fs.writeFileSync(path.join(cache, 'kana.txt'), kana.join('\n'));
+  if (!thumbs) console.log('長さ', (seconds / 60).toFixed(2) + '分', scenes.map((s) => `${s.id} ${s.from.toFixed(0)}`).join(' / '));
   if (process.argv.includes('--audio')) return;
   // --stills は全段階、--stills=quiz,why-2 は名指しした段階だけを静止画にする。
   const stills = process.argv.find((a) => a.startsWith('--stills'));
@@ -238,6 +238,15 @@ async function main() {
   const browser = await openBrowser('chrome', { browserExecutable: process.env.CHROME_PATH ?? null, chromiumOptions: { gl: 'angle' } });
   try {
     const options = { serveUrl, inputProps, puppeteerInstance: browser, chromiumOptions: { gl: 'angle' as const } };
+    if (thumbs) {
+      for (const variant of ['a', 'b'] as const) {
+        const props = { ...options, inputProps: { data, variant } };
+        const output = path.join(out, `finance-black-but-tight-thumb-${variant}.png`);
+        await renderStill({ ...props, composition: await selectComposition({ ...props, id: 'FinanceThumbnail' }), output });
+        console.log('OK', output);
+      }
+      return;
+    }
     const composition = await selectComposition({ ...options, id: 'FinanceExplainer' });
     if (stills) {
       const dir = path.join(cache, 'stills');

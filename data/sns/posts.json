@@ -1,8 +1,8 @@
 {
   "_meta": {
     "description": "SNS 投稿台帳 (完全DBレス doc12 Phase E)。SQLite から移行。書込専用運用ログ。store: packages/ops/src/sns/sns-posts-store.cjs",
-    "count": 1246,
-    "nextId": 1432
+    "count": 1247,
+    "nextId": 1433
   },
   "posts": [
     {
@@ -52835,6 +52835,41 @@
           "bytes": 402750,
           "mime": "video/mp4",
           "source": ".local/r2/sns/format-2027-01/format-receipt-21000.mp4"
+        }
+      ]
+    },
+    {
+      "id": 1432,
+      "status": "draft",
+      "approval": {
+        "state": "pending"
+      },
+      "created_at": "2026-12-29T00:07:38.694Z",
+      "updated_at": "2026-12-29T00:08:14.003Z",
+      "platform": "youtube",
+      "post_type": "long",
+      "domain": "theme",
+      "content_key": "finance-black-but-tight",
+      "caption": "赤字のまちはゼロ。なのに、なぜ財政難？｜全国1,741市区町村の決算でわかる3つの数字",
+      "media_path": ".local/video-review/finance-black-but-tight.mp4",
+      "thumbnail_path": ".local/video-review/finance-black-but-tight-thumb-a.png",
+      "template": "explainer",
+      "metric_keys": [
+        "current-balance-ratio-city"
+      ],
+      "provenance_urls": "[\"https://www.soumu.go.jp/main_content/001042797.pdf\",\"https://www.soumu.go.jp/main_content/001042795.pdf\",\"https://www.soumu.go.jp/main_content/001041364.pdf\",\"https://www.soumu.go.jp/menu_seisaku/hakusyo/chihou/r05data/2023data/r05czb01-02.html\",\"https://www.city.echizen.lg.jp/office/120/010/kessannsinnsa_d/fil/R6kakukaikei.pdf\",\"https://www.city.chiba.jp/kansa/gyoseikansa/documents/ippantokubetsu_gaiyou.pdf\",\"https://www.city.chiba.jp/sogoseisaku/shichokoshitsu/hisho/hodo/documents/250901-2-2.pdf\"]",
+      "scheduled_at": null,
+      "script_path": "data/sns/scripts/1432.json",
+      "assets": [
+        {
+          "role": "video",
+          "order": 1,
+          "state": "archived",
+          "drive_path": "SNS素材/youtube/1432/video-1.mp4",
+          "sha256": "f667f6fd77c2a2ea62e12a285a81f1d0042947950a3ff53fd3a23c386ad16aa6",
+          "bytes": 28481530,
+          "mime": "video/mp4",
+          "source": ".local/video-review/finance-black-but-tight.mp4"
         }
       ]
     }

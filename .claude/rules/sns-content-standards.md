@@ -20,6 +20,8 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 
 ## 0. チャネル別の位置づけ (2026-12-20 更新)
 
+> **2026-12-29 オーナー決定**　YouTube は撤退のまま、地方財政の長い解説動画 **1本だけ** を例外として公開準備する。対象は投稿台帳の1432 (`finance-black-but-tight`) で、公開はオーナーが題名・説明文・サムネイルを確認した後。公開から28日間は次の動画を足さず、反応を見てから再開するかをオーナーが決める。測るものと基準は[実験の台帳](../../data/business/experiments.json)の EXP-018。ショート・投稿の自動化・量産は復活させない。
+
 > **2026-12-28 オーナー決定**　1月の次週案の自動制作を止め、見せ方の違う動画の見本作りに切り替える。朝の定例から `sns-next-week` の段を外した (12月の21本の計測は続ける)。
 > 最初に作るのは **GIS重ね・寄る地図・地図クイズ** の内部見本。同日の追加指示で、立体・人の流れ・年ごとの変化・1枚画像など動画と画像の両方へ広げる。`.local/video-review/` で確認するまでとし、投稿・予約・投稿台帳への登録はしない (承認した56本は下の追加指示に従う)。型の採用と配信はオーナーが見本を見てから決める。
 > 直下の 2026-12-20 追加決定は、この決定で実行しない (経緯として残す)。
@@ -60,7 +62,7 @@ SNS 投稿を企画・生成・投稿・計測する agent / skill / 人間は�
 
 | ルール | 値 | 根拠 |
 |---|---|---|
-| **TikTok・YouTube に投稿しない** | 0 | 撤退恒久 (YouTube は 2026-12-03・収益化の見込みが無い) |
+| **TikTok・YouTube に投稿しない** | 0 | 撤退恒久 (YouTube は 2026-12-03・収益化の見込みが無い)。例外は §0 の1本 (EXP-018) だけ |
 | **X は 1 日 3 本まで** (`X_DAILY_MAX=3`) | ≤ 3 / 日 | スパム判定回避。予約 + 引用RT + ニュース連動の合算 |
 | **X 定型ストックは 1 日 3 本** (`X_WEEKLY_TARGET_MIN=21` / `X_WEEKLY_TARGET_MAX=21`) | 21 / 週 | 2026-09-23 夕方のオーナー判断で同日朝の「週 2-3 本」を撤回。1 日の 3 枠は時間をずらし、ランキング・地域・テーマなど型を混ぜる。同じ指標・同じ県・同じテーマを再投稿しない |
 | **X 引用RT は 1 日 3 本まで** | ≤ 3 / 日 | 上記 1 日上限の内数。スパム判定回避 |
@@ -377,7 +379,7 @@ Instagramは同じ入力から表紙・データ本体・出典/案内の3枚を
   quote_url / media_path / status / scheduled_at / posted_at / impressions / likes / reposts /
   replies / bookmarks / metrics_updated_at / template / metric_keys / parent_post_id / source_timecode /
   survey_ids / provenance_urls / ...`
-- `parent_post_id` / `source_timecode` と `platform=youtube` の行は、撤退前 (〜2026-12-03) の履歴行だけが持つ。新規行では使わない。
+- `parent_post_id` / `source_timecode` と `platform=youtube` の行は、撤退前 (〜2026-12-03) の履歴行だけが持つ。新規行では使わない (例外は §0 の1432 だけ)。
   使用した調査と出典は全行で `survey_ids` / `provenance_urls` を引き継ぐ
 - メトリクスは投稿後に `/update-sns-metrics` が UPDATE。時系列 snapshot は
   `data/sns/metric-snapshots/` が SSOT
@@ -390,7 +392,7 @@ Instagram は予約表のエントリを `register-ig-schedule.cjs` で登録し
 
 | たどる先 | 置き場 |
 |---|---|
-| 台本 | 短文・カルーセル = 行の `caption`。長尺 (撤退前の YouTube 履歴行のみ) = `script_path` → `data/sns/scripts/<id>.json` (`scripts.schema.json`) |
+| 台本 | 短文・カルーセル = 行の `caption`。長尺 (撤退前の YouTube 履歴行と §0 の1432) = `script_path` → `data/sns/scripts/<id>.json` (`scripts.schema.json`) |
 | 状態 | `status` (draft / scheduled / posted / deleted。store が語彙外を拒否) |
 | 承認 | `approval` = `{state: pending/approved/rejected/unrecorded, by, at, via, note}` |
 | 外部 ID | `store.externalIdOf(row)` が `post_url` から導出。導出できない Instagram の media_id だけ `external_id` に保存 |
