@@ -49,6 +49,7 @@ source bundle manifestは
 | 型 | `packages/data-configs/src/area-databook/types.ts` | `AreaDatabookTemplate` / `DatabookSection` / `DatabookBlock` / `AreaEditorial` 等 |
 | **生成物** (手編集禁止) | `apps/web/scripts/data/page-components/area/<code>.json` | chart ブロックのみを PageComponent 行に codegen (47 県同一・byte 一致) |
 | **派生** (焼き込み) | R2 `app/areas/<code>/databook.json` | ranked-kpi の値+全国順位+全国との対比値+年次、農業 top10。exporter が R2 values.json から生成。対比値は同じ年の公式の全国値 (`app/japan/<key>/series.json`) を使い、無ければ 47 都道府県の単純平均を「47都道府県平均」と表示する (`nationalAvgKind`) |
+| **派生** (デプロイ時に作る) | R2 `app/areas/<code>/top-ranks.json` | 県が全国 1〜3 位の公開中の指標。選び方 (値の大きい順だけ・2019 年以降・全県そろい・同順位 3 県まで・病気や事故などの題材を除く・分野ごとの上限) は `packages/area-profile/src/exporters/area-top-ranks.ts` |
 | 特産品イラスト | R2 `app/areas/<code>/specialty/<slug>.webp` | **Codex セッション (OpenAI 画像) で生成** (2026-07-18 に Gemini から変更・§5)。欠損時はイニシャル代替タイルに degrade |
 
 ```
@@ -91,6 +92,8 @@ SNS 地域カルーセルは、**同じ選定関数 `selectAreaHighlights` / `se
   非公開指標があれば止まる。R2 を書かずに確かめるのは `npm run check:highlights --workspace=@stats47/area-profile`。
   テンプレから指標を外すときもこのコマンドで 47 県が埋まることを確認する。
 - 県の profile.json は当面生成を続けるが Web の読み手は 0 (廃止は別判断)。
+
+県のページの「全国1位」(`top-ranks.json`) は「特徴」とは別の問い (何で日本一か) に答える一覧で、上の選定関数の結果を置き換えない。
 
 ### 2.1b 家計調査で全国 3 位以内の品目 (CONTENT-KAKEI-EXPANSION-01・2026-11-02)
 
@@ -160,8 +163,17 @@ SNS 地域カルーセルは、**同じ選定関数 `selectAreaHighlights` / `se
 `civic-living` / `civic-economy` / `civic-industry` / `household` / `climate` / `gender` / `land-price` /
 `tourism` / `education-facility` / `consumption`。
 
-- ページは **1 ページ長尺 + ページ内目次** (`DatabookToc` が sectionKey をアンカーに)。
-- `sortOrder` でセクション順・chart 順を決める (テンプレ内一意)。
+- **節をどのページに出すかは `apps/web/src/config/area-child-pages.ts` の `AREA_DATABOOK_SECTION_KEYS` が決める** (AREA-PAGE-SPLIT-01・2026-12-29。
+  1 ページに全ての節を並べていた形は、スマホで約 2 万 px になっていたので分けた)。1 つの節は 1 つのページだけに出し、テンプレートに節を足したら必ずどれかに入れる (`area-child-pages.test.ts` が漏れと重複を止める)。
+
+  | ページ | 出すもの |
+  |---|---|
+  | `/areas/<県>` (概要) | 特徴と解説、基本データ 8 件、全国1位の抜粋、特産品の品名と産地、テーマの入口、シンボル、昔話と伝説、市区町村 |
+  | `/areas/<県>/no1` (全国1位) | `top-ranks.json` の全国 1〜3 位の指標と、載せた条件 |
+  | `/areas/<県>/food` (特産品と食) | 特産品 (解説は全文)、農業、食の生産、食の消費 |
+  | `/areas/<県>/databook` (データブック) | 残りの節とページ内目次 |
+- 4 ページは h1 の直後の `AreaPageNav` で行き来する。
+- ページの中の節の並びは `AREA_DATABOOK_SECTION_KEYS` の順、chart 順は `sortOrder` (テンプレ内一意) で決める。
 
 ---
 

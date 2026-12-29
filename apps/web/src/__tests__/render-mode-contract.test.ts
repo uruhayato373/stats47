@@ -122,6 +122,9 @@ describe("page.tsx の描画方式の契約", () => {
     for (const file of [
       "ranking/[rankingKey]/page.tsx",
       "areas/[areaCode]/page.tsx",
+      "areas/[areaCode]/no1/page.tsx",
+      "areas/[areaCode]/food/page.tsx",
+      "areas/[areaCode]/databook/page.tsx",
       "areas/[areaCode]/[themeSlug]/page.tsx",
       "municipalities/ranking/[rankingKey]/page.tsx",
       // 2026-12-28: force-dynamic のまま約 2.7 万 URL を毎回描き、CPU の 66% を占めていた (CF-CPU-FOLLOWUP-01)

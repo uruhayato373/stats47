@@ -28,8 +28,23 @@ import type {
 interface Props {
   areaCode: string;
   areaName: string;
+  /** 出す節 (sectionKey) を並べる順で渡す。県のページと子ページで分ける (config/area-child-pages.ts) */
+  sectionKeys: readonly string[];
+  /** 節の並びの上に置く見出し。ページの題と同じになる子ページでは渡さない */
+  title?: string;
+  /** 特産品の解説を省略せずに出す */
+  fullDescriptions?: boolean;
   /** 節の前に差し込むもの (節キー → 要素)。県のページの広告の段に使う。節が無い県では出ない */
   insertBefore?: Readonly<Record<string, ReactNode>>;
+}
+
+/** 上に見出し (title) があるページでは h3、節が最上段の見出しになる子ページでは h2 */
+function SectionTitle({ id, as: Heading, children }: { id: string; as: "h2" | "h3"; children: ReactNode }) {
+  return (
+    <Heading id={id} className="text-base font-semibold text-foreground">
+      {children}
+    </Heading>
+  );
 }
 
 /** editorial 依存ブロック (symbol/specialty/folktale) しか無く editorial が無いセクションは隠す。 */
@@ -66,6 +81,7 @@ function renderBlock(
   data: AreaDatabookViewData,
   areaCode: string,
   areaName: string,
+  fullDescriptions: boolean,
 ) {
   switch (block.blockType) {
     case "ranked-kpi-grid":
@@ -85,7 +101,7 @@ function renderBlock(
         />
       );
     case "specialty-list":
-      return <SpecialtyList key={block.blockKey} editorial={data.editorial} />;
+      return <SpecialtyList key={block.blockKey} editorial={data.editorial} full={fullDescriptions} />;
     case "symbol-card":
       return <PrefSymbolPanel key={block.blockKey} editorial={data.editorial} />;
     case "folktale-list":
@@ -161,27 +177,24 @@ function renderBlock(
  * - databook 未生成 (本番で exporter 未反映) の県は従来チャート表示にフォールバックする
  *   (段階展開の安全弁)。正典: .claude/rules/area-databook-standards.md
  */
-export async function AreaDatabookSection({ areaCode, areaName, insertBefore }: Props) {
+export async function AreaDatabookSection({ areaCode, areaName, sectionKeys, title, fullDescriptions = false, insertBefore }: Props) {
   const data = await getAreaDatabook(areaCode);
 
   // databook 未生成 → 従来のチャートセクションにフォールバック (無挙動変化)
-  if (!data.databook) {
+  // 数値を持たない節 (シンボル・昔話・特産品) は databook が無くても出せる
+  if (!data.databook && sectionKeys.includes("civic-population")) {
     return <AreaChartSection areaCode={areaCode} areaName={areaName} />;
   }
 
   const sections = [...data.template.sections]
-    .sort((a, b) => a.sortOrder - b.sortOrder)
-    .filter((s) => sectionHasContent(s, data));
+    .filter((s) => sectionKeys.includes(s.sectionKey) && sectionHasContent(s, data))
+    .sort((a, b) => sectionKeys.indexOf(a.sectionKey) - sectionKeys.indexOf(b.sectionKey));
+  if (sections.length === 0) return null;
   const kakeiTopItems = renderKakeiTopItems(data.databook);
 
   return (
-    <PanelGrid as="section" aria-labelledby="area-databook-title">
-      {/* 見出しは「特徴」など他の節と同じ SectionHeader の型で描く */}
-      <SectionHeader
-        icon={<BookOpen aria-hidden />}
-        title={<span id="area-databook-title">{areaName}のデータブック</span>}
-        className="mb-0"
-      />
+    <PanelGrid>
+      {title && <SectionHeader icon={<BookOpen aria-hidden />} title={title} className="mb-0" />}
 
       {sections.map((section) => {
         const useHalfWidthCharts = hasMultipleHalfWidthCharts(section);
@@ -194,12 +207,9 @@ export async function AreaDatabookSection({ areaCode, areaName, insertBefore }: 
             className="scroll-mt-24"
           >
             <div>
-              <h3
-                id={`databook-${section.sectionKey}-title`}
-                className="text-base font-semibold text-foreground"
-              >
+              <SectionTitle id={`databook-${section.sectionKey}-title`} as={title ? "h3" : "h2"}>
                 {section.title}
-              </h3>
+              </SectionTitle>
               {section.description && (
                 <p className="mt-0.5 text-sm text-muted-foreground">
                   {section.description}
@@ -208,6 +218,8 @@ export async function AreaDatabookSection({ areaCode, areaName, insertBefore }: 
             </div>
             <PanelGrid className="@container grid-cols-12">
               {section.blocks.map((block) => {
+              const content = renderBlock(block, data, areaCode, areaName, fullDescriptions);
+              if (!content) return null;
               const useHalfWidth =
                 block.blockType === "chart" &&
                 (block.chart.gridColumnSpan ?? 12) <= 6 &&
@@ -225,7 +237,7 @@ export async function AreaDatabookSection({ areaCode, areaName, insertBefore }: 
                       : "col-span-12"
                   }
                 >
-                  {renderBlock(block, data, areaCode, areaName)}
+                  {content}
                 </div>
               );
               })}

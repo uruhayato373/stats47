@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 
 import { lookupArea } from '@stats47/area';
 import { selectAreaHighlights } from '@stats47/area-profile';
+import { readAreaTopRanksFromR2 } from '@stats47/area-profile/server';
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -12,8 +13,7 @@ import {
   BreadcrumbPage,
   BreadcrumbSeparator,
 } from '@stats47/components/atoms/ui/breadcrumb';
-import { Skeleton } from '@stats47/components/atoms/ui/skeleton';
-import { AREA_DATABOOK_TEMPLATE, AREA_EDITORIALS, getMetricConfig } from '@stats47/data-configs';
+import { getMetricConfig } from '@stats47/data-configs';
 import { hrefFor } from '@stats47/data-configs/content/href';
 import { MUNICIPALITY_PREFECTURE_RANKING_KEYS, isMunicipalityPrefectureRankingPage } from '@stats47/data-configs/geo-scope';
 import { normalizeUnitsInText } from '@stats47/data-configs/unit';
@@ -21,7 +21,6 @@ import { AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP, AREA_OVERVIEW_THEME_KEY, municipali
 
 import Link from '@/components/atoms/SiteLink';
 import { PageShell, PanelGrid } from '@/components/layout';
-import { LinkRowNav } from '@/components/navigation/StatisticsScopeNav';
 import { RailLinksCard } from '@/components/rail';
 
 import {
@@ -29,12 +28,14 @@ import {
   composeAdRows,
   InFeedAdSlot,
 } from '@/features/ads';
-import { AreaDatabookSection } from '@/features/area-databook';
+import { AreaDatabookSection, AreaKeyFacts, SpecialtyPreview } from '@/features/area-databook';
 import { getAreaDatabook } from '@/features/area-databook/server';
 import {
+  AreaPageNav,
   AreaProfilePageClient,
   AreaRelatedRankingsCard,
   AreaRelatedBlogArticles,
+  AreaTopRanksPreview,
   CitiesNavCard,
   RelatedAreas,
   generateAreaMetadata,
@@ -51,28 +52,13 @@ import {
 
 import {
   AREA_AFTER_DATABOOK,
-  AREA_DATABOOK_ROW_1,
-  AREA_DATABOOK_ROW_2,
-  AREA_DATABOOK_ROW_3,
   AREA_END,
   AREA_INFEED,
 } from '@/lib/google-adsense';
 
+import { AREA_DATABOOK_SECTION_KEYS } from '@/config/area-child-pages';
+
 import type { Metadata } from 'next';
-
-const AREA_DATABOOK_TOC_ITEMS = [...AREA_DATABOOK_TEMPLATE.sections]
-  .sort((a, b) => a.sortOrder - b.sortOrder)
-  .map((section) => ({
-    key: section.sectionKey,
-    label: section.title,
-    href: `#databook-${section.sectionKey}`,
-  }));
-
-/** 昔話と伝説は書いた県にだけ節が出るので、書いていない県の目次からは外す (行き先の無い項目を作らない)。 */
-function areaDatabookTocItems(areaCode: string) {
-  const hasFolktales = (AREA_EDITORIALS[areaCode]?.folktales?.length ?? 0) > 0;
-  return AREA_DATABOOK_TOC_ITEMS.filter((item) => item.key !== 'folktales' || hasFolktales);
-}
 
 /** 特別区を持つのは東京都だけ (カードの見出しの「市区町村 / 市町村」) */
 const TOKYO_AREA_CODE = '13000';
@@ -136,13 +122,10 @@ export async function generateMetadata({
     };
   }
 
-  // title / description 差別化（#77 Phase 4）。「特徴」カードと同じ選定関数の上位だけを使うので、
-  // title は databook.json (選定入力) が変わるときにしか変わらない。
+  // description は「特徴」カードと同じ選定関数の上位で県ごとに変える。題は全県共通の型にする (AREA-PAGE-SPLIT-01。
+  // 旧題は「教養娯楽費割合 … 全国3位」のような指標名を入れていたが、その語での検索は県のトップに来ていなかった)
   const { top } = selectAreaHighlights(profile.databook, { perGroup: METADATA_HIGHLIGHTS });
-  const topStrength = top[0];
-  const title = topStrength
-    ? `${profile.areaName}の統計データ｜${topStrength.label} 全国${topStrength.rank}位｜47都道府県比較`
-    : `${profile.areaName}の統計データ｜47都道府県比較`;
+  const title = `${profile.areaName}の特徴｜統計データと全国順位でわかる人口・産業・暮らし`;
   const descriptionHighlights = top
     .map((s) => `${s.label} 全国${s.rank}位`)
     .join('、');
@@ -156,9 +139,11 @@ export async function generateMetadata({
 export default async function AreaProfilePage({ params }: PageProps) {
   const { areaCode } = await params;
   // 県のトップの解説 (「特徴」から書いたもの。デプロイ時に databook で監査を通ったものだけ)。無ければ出さない
-  const [profile, commentary] = await Promise.all([
+  const [profile, commentary, topRanks] = await Promise.all([
     loadArea(areaCode),
     readAreaThemeCommentary(areaCode, AREA_OVERVIEW_THEME_KEY),
+    // 読めなくても抜粋の節が消えるだけにする
+    readAreaTopRanksFromR2(areaCode).catch(() => null),
   ]);
 
   if (!profile) {
@@ -176,24 +161,7 @@ export default async function AreaProfilePage({ params }: PageProps) {
         commentary.faq.map((entry) => ({ q: normalizeUnitsInText(entry.question), a: normalizeUnitsInText(entry.answer) })),
       )
     : null;
-  // 広告の段 (2026-11-12 提案): どれも AdSense 1 つを本文の幅いっぱいに出し、PR を外す。データブックはスマホで約 15,800px
-  // 続くので、節の前に 3 段を差し込む (暮らし・気候・消費の前。スマホで広告の間が約 4,500px にそろう位置。どの県も同じ節の前)
-  const [databookRow1, databookRow2, databookRow3, areaRow1, areaRow2] = composeAdRows(
-    [['adsense'], ['adsense'], ['adsense'], ['adsense'], ['adsense']],
-    [AREA_DATABOOK_ROW_1, AREA_DATABOOK_ROW_2, AREA_DATABOOK_ROW_3, AREA_AFTER_DATABOOK, AREA_END],
-    [],
-  );
-  const databookAdRows = {
-    'civic-living': databookRow1.length > 0 && (
-      <AdRow cells={databookRow1} position="area-databook-row-1" trackingCategory={`area-${areaCode}`} wide />
-    ),
-    climate: databookRow2.length > 0 && (
-      <AdRow cells={databookRow2} position="area-databook-row-2" trackingCategory={`area-${areaCode}`} wide />
-    ),
-    consumption: databookRow3.length > 0 && (
-      <AdRow cells={databookRow3} position="area-databook-row-3" trackingCategory={`area-${areaCode}`} wide />
-    ),
-  };
+  const [areaRow1, areaRow2] = composeAdRows([['adsense'], ['adsense']], [AREA_AFTER_DATABOOK, AREA_END], []);
   return (
     <>
       {/* 構造化データ */}
@@ -214,7 +182,7 @@ export default async function AreaProfilePage({ params }: PageProps) {
         />
       )}
 
-      {/* 右レールは持たない。目次は h1 の直後に折り返すリンクの並びで全ての節を出す (AREA-TOC-MOBILE-01) */}
+      {/* 右レールは持たない。このページは県の要点と入口だけを置き、一覧は子ページに分ける (AREA-PAGE-SPLIT-01) */}
       <PageShell>
         <Breadcrumb className="mb-4">
           <BreadcrumbList>
@@ -234,12 +202,7 @@ export default async function AreaProfilePage({ params }: PageProps) {
 
         <AreaProfilePageClient profile={profile} />
 
-        <LinkRowNav
-          label={`${profile.areaName}の目次`}
-          items={areaDatabookTocItems(areaCode)}
-          className="mb-4"
-          wrap
-        />
+        <AreaPageNav areaCode={areaCode} areaName={profile.areaName} current="area" />
 
         <PanelGrid>
           <AreaRelatedRankingsCard areaName={profile.areaName} highlights={highlights} />
@@ -249,47 +212,11 @@ export default async function AreaProfilePage({ params }: PageProps) {
             <AreaThemeCommentarySection areaName={profile.areaName} themeTitle="特徴" content={commentary} />
           )}
 
-          {/* 関連ブログ記事 (P0-AREAS-01 内部リンク強化) */}
-          <Suspense fallback={null}>
-            {/* 2026-11-12 オーナー決定: 記事を 6 件 (PC は 3 列 × 2 行) にし、一覧が 1 列の幅だけ 3 件目の後にインフィード広告を 1 つ入れる */}
-            <AreaRelatedBlogArticles
-              areaCode={areaCode}
-              highlights={highlights}
-              limit={6}
-              inFeedAd={<InFeedAdSlot slot={AREA_INFEED} />}
-            />
-          </Suspense>
+          <AreaKeyFacts areaCode={areaCode} areaName={profile.areaName} />
 
-          {/* 県データブック (値+全国順位 + 特産品 + 推移チャート)。
-                        databook 未生成の県は従来チャート表示にフォールバックする。 */}
-          <Suspense
-            fallback={
-              <Skeleton
-                className="h-64 w-full"
-                aria-label={`${profile.areaName}のデータブックを読み込んでいます`}
-              />
-            }
-          >
-            <AreaDatabookSection
-              areaCode={areaCode}
-              areaName={profile.areaName}
-              insertBefore={databookAdRows}
-            />
-          </Suspense>
+          <AreaTopRanksPreview areaCode={areaCode} areaName={profile.areaName} snapshot={topRanks} />
 
-          <Suspense fallback={null}>
-            <AreaGeoInsightsSection
-              areaCode={areaCode}
-              areaName={profile.areaName}
-            />
-          </Suspense>
-
-          {/* AdSense再開時にだけ共通枠を戻す。県別の収益導線は上の返礼品リンクへ集約する。 */}
-          {areaRow1.length > 0 && (
-            <AdRow cells={areaRow1} position="area-row-1" trackingCategory={`area-${areaCode}`} wide />
-          )}
-
-          <CitiesNavCard areaCode={areaCode} areaName={profile.areaName} />
+          <SpecialtyPreview areaCode={areaCode} areaName={profile.areaName} />
 
           <div className="@container">
             <PanelGrid className="grid-cols-1 @min-[40rem]:grid-cols-2">
@@ -318,6 +245,42 @@ export default async function AreaProfilePage({ params }: PageProps) {
                 collapsible
                 trackingSurface="area_sidebar"
               />
+            </PanelGrid>
+          </div>
+
+          {areaRow1.length > 0 && (
+            <AdRow cells={areaRow1} position="area-row-1" trackingCategory={`area-${areaCode}`} wide />
+          )}
+
+          {/* 県のシンボルと昔話 */}
+          <AreaDatabookSection
+            areaCode={areaCode}
+            areaName={profile.areaName}
+            sectionKeys={AREA_DATABOOK_SECTION_KEYS.profile}
+          />
+
+          {/* 関連ブログ記事 (P0-AREAS-01 内部リンク強化) */}
+          <Suspense fallback={null}>
+            {/* 2026-11-12 オーナー決定: 記事を 6 件 (PC は 3 列 × 2 行) にし、一覧が 1 列の幅だけ 3 件目の後にインフィード広告を 1 つ入れる */}
+            <AreaRelatedBlogArticles
+              areaCode={areaCode}
+              highlights={highlights}
+              limit={6}
+              inFeedAd={<InFeedAdSlot slot={AREA_INFEED} />}
+            />
+          </Suspense>
+
+          <Suspense fallback={null}>
+            <AreaGeoInsightsSection
+              areaCode={areaCode}
+              areaName={profile.areaName}
+            />
+          </Suspense>
+
+          <CitiesNavCard areaCode={areaCode} areaName={profile.areaName} />
+
+          <div className="@container">
+            <PanelGrid className="grid-cols-1 @min-[40rem]:grid-cols-2">
               <RelatedAreas areaCode={areaCode} />
               <RailLinksCard
                 title={`${profile.areaName}の${municipalityPrefectureAreaLabel(areaCode === TOKYO_AREA_CODE)}ランキング`}

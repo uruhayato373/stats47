@@ -30,6 +30,9 @@ const PROJECT_ROOT = path.resolve(__dirname, "../../../..");
 const R2_DEPENDENT_ROUTES = [
   "apps/web/src/app/ranking/[rankingKey]/page.tsx",
   "apps/web/src/app/areas/[areaCode]/page.tsx",
+  "apps/web/src/app/areas/[areaCode]/no1/page.tsx",
+  "apps/web/src/app/areas/[areaCode]/food/page.tsx",
+  "apps/web/src/app/areas/[areaCode]/databook/page.tsx",
   "apps/web/src/app/areas/[areaCode]/cities/[cityCode]/page.tsx",
   // 2026-07-06: /survey 一覧が build 時 R2 不可で空 prerender 固着した事故に伴い ƒ 化。
   // [surveyKey] は 2026-11-21 から空配列を返す generateStaticParams を持つ (実行時 ISR のため)。

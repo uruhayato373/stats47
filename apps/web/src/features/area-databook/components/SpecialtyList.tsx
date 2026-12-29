@@ -1,3 +1,4 @@
+import { cn } from "@stats47/components";
 import { normalizeUnitsInText } from "@stats47/data-configs/unit";
 
 import { getSurfaceCardClassName } from "@/components/surface";
@@ -14,6 +15,8 @@ const R2_PUBLIC_BASE = R2_PUBLIC_BASE_URL;
 
 interface Props {
   editorial: AreaEditorial | null;
+  /** 解説を 2 行で切らずに全文を出す */
+  full?: boolean;
 }
 
 /**
@@ -22,7 +25,7 @@ interface Props {
  * R2 に生成配置 (`app/areas/<code>/specialty/<slug>.webp`)。未生成の県は
  * SpecialtyImage の onError でイニシャルの代替タイルに degrade する。
  */
-export function SpecialtyList({ editorial }: Props) {
+export function SpecialtyList({ editorial, full = false }: Props) {
   if (!editorial || editorial.specialties.length === 0) return null;
 
   return (
@@ -47,7 +50,7 @@ export function SpecialtyList({ editorial }: Props) {
                   <h4 className="text-sm font-bold text-foreground">{sp.name}</h4>
                   <span className="text-[11px] text-muted-foreground">{sp.municipality}</span>
                 </div>
-                <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-muted-foreground">
+                <p className={cn("mt-1 text-xs leading-relaxed text-muted-foreground", !full && "line-clamp-2")}>
                   {normalizeUnitsInText(sp.description)}
                 </p>
                 <a
