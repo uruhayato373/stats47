@@ -1,0 +1,4 @@
+run_id,date,slug,author,critic,effort,author_calls,critic_calls,input_tokens,output_tokens,cost_usd,gate,verdict,seconds
+blog-20261210021049,2026-12-10,housing-budget-share-kakei-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,32388,14421,0.2737,pass,PASS,110
+blog-20261210021049,2026-12-10,commute-car-train-share-prefecture-gap,claude-sonnet,claude-sonnet,low,3,0,25616,15004,0.2525,reject,,113
+blog-20261210021251,2026-12-10,commute-car-train-share-prefecture-gap,claude-sonnet,claude-sonnet,low,2,1,23716,19758,0.2924,pass,PASS,153

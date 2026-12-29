@@ -82,13 +82,13 @@ npx tsx packages/ai-content/src/scripts/write-blog-headless.ts --limit 3 --concu
 - 流れ: author (sonnet・effort low) → `quality-gate.mjs` + `ci-factual-gate.mjs` (落ちたら blocker を添えて
   `--retries` 回まで書き直し) → 別プロセスの critic → REVISE なら blocker / major の指摘と原稿を author に返して
   `--revise-rounds` 回 (既定 1) まで書き直す。**ゲートと critic は緩めない**
-- 記録: `data/blog/headless-runs.csv` (slug ごとの呼び出し数・トークン・API 換算費用・ゲート・verdict) と
+- 記録: `data/blog/headless-runs/<日付>.csv` (slug ごとの呼び出し数・トークン・API 換算費用・ゲート・verdict) と
   `.local/ci/<run-id>.json`。費用は CLI の `total_cost_usd` (Pro/Max の OAuth では実請求ではない)
 - **公開しない。** PASS 分も `published: false` のまま残る。確定は下の 5 (`--ingest`) と push を人が行い、
   本数は週次計画と `data/blog/seo-strategy.json` が決める。Claude を CI の cron で回さない
 - NotebookLM の調査材料 (`contents/blog/<slug>/research.md`) があれば author prompt に足す
   (`/notebooklm-research` の「新規記事の調査段」)
-- **型ごとの実測と既定の運転設定 (2026-12-17。`data/blog/headless-runs.csv` の slug 単位の累計)**:
+- **型ごとの実測と既定の運転設定 (2026-12-17。`data/blog/headless-runs/<日付>.csv` の slug 単位の累計)**:
 
   | 型 | 書いた本数 | 合格 | 合格 1 本の費用 (API 換算) | 使い方 |
   |---|---:|---:|---:|---|
