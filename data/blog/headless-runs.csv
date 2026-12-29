@@ -5366,3 +5366,6 @@ b3001-gC01-b1-12290953,2026-12-29,community-center-staff-similar-pairs-prefectur
 b3001-gC01-b1-12290953,2026-12-29,day-service-capacity-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,1,50443,22654,0.4283,pass,PASS,153
 b3001-gC01-b1-12290953,2026-12-29,average-life-expectancy-female-20-difference-basics,claude-sonnet,claude-sonnet,medium,3,3,61957,32773,0.5755,pass,PASS,229
 b3001-gC01-b1-12290953,2026-12-29,digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,44476,26547,0.4434,pass,PASS,194
+b3001-gC01-c1-12291001,2026-12-29,population-aged-0-5-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,19026,15550,0.1962,reject,,118
+b3001-gC01-c1-12291001,2026-12-29,junior-high-club-per100-swimming-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,26295,18729,0.1928,reject,,142
+b3001-gC01-c1-12291001,2026-12-29,ss-pollution-load-four-groups-basics,claude-sonnet,claude-sonnet,medium,3,1,50230,26477,0.4208,pass,PASS,196
