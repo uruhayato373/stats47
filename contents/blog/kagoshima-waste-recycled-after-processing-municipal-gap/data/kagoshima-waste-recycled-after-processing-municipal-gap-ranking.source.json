@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "waste-recycled-after-processing",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "鹿児島県の中間処理後再生利用量",
+  "unit": "t",
+  "year": "2023"
+}
