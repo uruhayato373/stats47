@@ -162,6 +162,7 @@ import { appleConsumptionQuantity } from "../../../data/metrics/apple-consumptio
 import { appleHarvestVolume } from "../../../data/metrics/apple-harvest-volume";
 import { aquacultureHarvest } from "../../../data/metrics/aquaculture-harvest";
 import { aquariumCount } from "../../../data/metrics/aquarium-count";
+import { archaeologicalSiteCount } from "../../../data/metrics/archaeological-site-count";
 import { architectAnnualIncome } from "../../../data/metrics/architect-annual-income";
 import { areaRatioOfTotal } from "../../../data/metrics/area-ratio-of-total";
 import { arrivalsFromAbroadForeign } from "../../../data/metrics/arrivals-from-abroad-foreign";
@@ -413,6 +414,7 @@ import { carrotHarvestVolume } from "../../../data/metrics/carrot-harvest-volume
 import { carryoverIncomePrefecture } from "../../../data/metrics/carryover-income-prefecture";
 import { carryoverMunicipal } from "../../../data/metrics/carryover-municipal";
 import { castellaConsumptionExpenditure } from "../../../data/metrics/castella-consumption-expenditure";
+import { castleRuinCount } from "../../../data/metrics/castle-ruin-count";
 import { cauliflowerHarvestVolume } from "../../../data/metrics/cauliflower-harvest-volume";
 import { cemeteryParkCount } from "../../../data/metrics/cemetery-park-count";
 import { censusHouseholdChangeRate5y } from "../../../data/metrics/census-household-change-rate-5y";
@@ -2915,6 +2917,7 @@ import { kitchenDetergentConsumptionExpenditure } from "../../../data/metrics/ki
 import { kiwiConsumptionExpenditure } from "../../../data/metrics/kiwi-consumption-expenditure";
 import { kiwiConsumptionQuantity } from "../../../data/metrics/kiwi-consumption-quantity";
 import { kiwifruitHarvestVolume } from "../../../data/metrics/kiwifruit-harvest-volume";
+import { kofunCount } from "../../../data/metrics/kofun-count";
 import { komatsunaHarvestVolume } from "../../../data/metrics/komatsuna-harvest-volume";
 import { konbuConsumptionExpenditure } from "../../../data/metrics/konbu-consumption-expenditure";
 import { konbuConsumptionQuantity } from "../../../data/metrics/konbu-consumption-quantity";
@@ -5123,6 +5126,7 @@ import { sharingHouseholdMembers } from "../../../data/metrics/sharing-household
 import { sharingHouseholds } from "../../../data/metrics/sharing-households";
 import { sheetsConsumptionExpenditure } from "../../../data/metrics/sheets-consumption-expenditure";
 import { sheetsConsumptionQuantity } from "../../../data/metrics/sheets-consumption-quantity";
+import { shellMoundCount } from "../../../data/metrics/shell-mound-count";
 import { shellfishConsumptionQuantity } from "../../../data/metrics/shellfish-consumption-quantity";
 import { shellfishGroupConsumptionExpenditure } from "../../../data/metrics/shellfish-group-consumption-expenditure";
 import { shellfishGroupConsumptionQuantity } from "../../../data/metrics/shellfish-group-consumption-quantity";
@@ -6278,6 +6282,7 @@ const METRICS: readonly MetricConfig[] = [
   appleHarvestVolume,
   aquacultureHarvest,
   aquariumCount,
+  archaeologicalSiteCount,
   architectAnnualIncome,
   areaRatioOfTotal,
   arrivalsFromAbroadForeign,
@@ -6529,6 +6534,7 @@ const METRICS: readonly MetricConfig[] = [
   carryoverIncomePrefecture,
   carryoverMunicipal,
   castellaConsumptionExpenditure,
+  castleRuinCount,
   cauliflowerHarvestVolume,
   cemeteryParkCount,
   censusHouseholdChangeRate5y,
@@ -9031,6 +9037,7 @@ const METRICS: readonly MetricConfig[] = [
   kiwiConsumptionExpenditure,
   kiwiConsumptionQuantity,
   kiwifruitHarvestVolume,
+  kofunCount,
   komatsunaHarvestVolume,
   konbuConsumptionExpenditure,
   konbuConsumptionQuantity,
@@ -11239,6 +11246,7 @@ const METRICS: readonly MetricConfig[] = [
   sharingHouseholds,
   sheetsConsumptionExpenditure,
   sheetsConsumptionQuantity,
+  shellMoundCount,
   shellfishConsumptionQuantity,
   shellfishGroupConsumptionExpenditure,
   shellfishGroupConsumptionQuantity,

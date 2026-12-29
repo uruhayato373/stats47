@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "kofun-count",
+  "year": "2021",
+  "unit": "か所",
+  "label": "古墳の数",
+  "readerLabel": "古墳の数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/kofun-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kofun-count-prefecture-gap --keys kofun-count --data-name kofun-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-29T00:00:13.746Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

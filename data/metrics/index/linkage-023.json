@@ -236,6 +236,33 @@
       ]
     },
     {
+      "metricKey": "archaeological-site-count",
+      "pageId": null,
+      "title": "遺跡の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/93717701_02.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3063f874f397ff3f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:archaeological-site-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "automobile-purchases-group-consumption-expenditure",
       "pageId": "ranking:automobile-purchases-group-consumption-expenditure",
       "title": "自動車等購入消費支出額",

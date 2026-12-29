@@ -1258,6 +1258,14 @@
       "published": true
     },
     {
+      "id": "ranking:archaeological-site-count",
+      "kind": "ranking",
+      "key": "archaeological-site-count",
+      "title": "遺跡の数",
+      "href": "/ranking/archaeological-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:architect-annual-income",
       "kind": "ranking",
       "key": "architect-annual-income",
@@ -3264,6 +3272,14 @@
       "title": "カステラ消費支出額",
       "href": "/ranking/castella-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:castle-ruin-count",
+      "kind": "ranking",
+      "key": "castle-ruin-count",
+      "title": "城館跡の数",
+      "href": "/ranking/castle-ruin-count",
+      "published": false
     },
     {
       "id": "ranking:cauliflower-harvest-volume",

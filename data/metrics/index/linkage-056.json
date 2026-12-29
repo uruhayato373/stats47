@@ -5994,6 +5994,33 @@
       "themes": []
     },
     {
+      "metricKey": "shell-mound-count",
+      "pageId": null,
+      "title": "貝塚の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/93717701_02.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3063f874f397ff3f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:shell-mound-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-father-households-age-25-34",
       "pageId": null,
       "title": "父子世帯数",

@@ -1199,6 +1199,33 @@
       "themes": []
     },
     {
+      "metricKey": "castle-ruin-count",
+      "pageId": null,
+      "title": "城館跡の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.bunka.go.jp/seisaku/bunkazai/shokai/pdf/93717701_02.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "3063f874f397ff3f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:castle-ruin-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cervical-cancer-screening-recipients-workplace",
       "pageId": "ranking:cervical-cancer-screening-recipients-workplace",
       "title": "子宮頸がん検診受診者数",
