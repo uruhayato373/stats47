@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "day-time-population-ratio",
+  "yKey": "elderly-couple-only-household-ratio",
+  "xYear": "2020年",
+  "yYear": "2025年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/day-time-population-ratio/values.json × r2:app/municipalities/ranking/elderly-couple-only-household-ratio/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "大阪府 昼夜間人口比率と高齢夫婦のみの世帯の割合",
+  "pearsonR": -0.5645710899196575,
+  "expectedPointCount": 43,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}
