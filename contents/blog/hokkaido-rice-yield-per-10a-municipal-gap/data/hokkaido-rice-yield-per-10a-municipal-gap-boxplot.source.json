@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rice-yield-per-10a",
+      "year": "2024",
+      "sourceName": "作物統計調査",
+      "unit": "kg"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "水稲10a当たり収量の県内の分布",
+  "unit": "kg",
+  "year": "2024"
+}
