@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "facility-equipment-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "設備器具消費支出額",
+  "source": "r2:app/ranking/facility-equipment-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug facility-equipment-consumption-expenditure-rank-shift-prefecture-gap --keys facility-equipment-consumption-expenditure --year 2025"
+}

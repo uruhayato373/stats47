@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "non-labor-force-housework",
+  "year": "2020",
+  "unit": "人",
+  "label": "非労働力人口",
+  "source": "r2:app/ranking/non-labor-force-housework/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug non-labor-force-housework-similar-pairs-prefecture-gap --keys non-labor-force-housework --year 2020"
+}

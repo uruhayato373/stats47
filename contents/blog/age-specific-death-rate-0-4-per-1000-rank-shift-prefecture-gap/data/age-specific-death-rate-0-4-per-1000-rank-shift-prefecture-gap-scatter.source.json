@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "age-specific-death-rate-0-4-per-1000",
+  "yKey": "crude-birth-rate",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人口千対 × 人口千対",
+  "source": "r2:app/ranking/age-specific-death-rate-0-4-per-1000/values.json × r2:app/ranking/crude-birth-rate/values.json",
+  "label": "年齢別死亡率と粗出生率",
+  "pearsonR": -0.0913141506723511,
+  "axes": {
+    "x": {
+      "metricKey": "age-specific-death-rate-0-4-per-1000",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "crude-birth-rate",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

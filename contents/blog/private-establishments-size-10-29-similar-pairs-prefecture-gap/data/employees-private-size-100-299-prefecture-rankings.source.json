@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employees-private-size-100-299",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数",
+  "source": "r2:app/ranking/employees-private-size-100-299/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-establishments-size-10-29-similar-pairs-prefecture-gap --keys employees-private-size-100-299 --year 2021"
+}

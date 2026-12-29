@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "compound-services-private-sales",
+  "yKey": "compound-services-private-net-value-added",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/compound-services-private-sales/values.json × r2:app/ranking/compound-services-private-net-value-added/values.json",
+  "label": "売上金額と業種別の純付加価値額",
+  "pearsonR": 0.9630168145977969,
+  "axes": {
+    "x": {
+      "metricKey": "compound-services-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "compound-services-private-net-value-added",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}
