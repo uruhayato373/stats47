@@ -5737,6 +5737,17 @@
       ]
     },
     {
+      "id": "sns:1432",
+      "kind": "sns",
+      "key": "1432",
+      "title": "赤字のまちはゼロ。なのに、なぜ財政難？｜全国1,741市区町村の決算でわかる3つの数字",
+      "href": "https://www.youtube.com/watch?v=1w4Hr65GKTM",
+      "published": true,
+      "rankingKeys": [
+        "current-balance-ratio-city"
+      ]
+    },
+    {
       "id": "sns:145",
       "kind": "sns",
       "key": "145",
@@ -15182,6 +15193,11 @@
     {
       "from": "sns:142",
       "to": "ranking:gyoza-frozen-consumption-expenditure",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1432",
+      "to": "ranking:current-balance-ratio-city",
       "relation": "uses"
     },
     {
