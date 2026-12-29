@@ -54,5 +54,71 @@
       "question": "奈良県の野菜摂取量は全国で何位？",
       "answer": "2024年10〜11月の奈良県の野菜摂取量は年齢調整で男性が1日251g、女性が1日235gです。順位はどちらも47都道府県中37位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "奈良県は健診の受診、メタボ該当割合、保健指導の実施のいずれも、全国の中では値が小さい方に並んでいます。受診率は53.16%、保健指導の実施率は24.8%で、メタボ該当割合は健診を受けた人の中での割合です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は人口千人当たりで見て全国の中では小さい方にあり、2021年度から減っています。2021年度の16.7人が最も大きく、2023年度は15.9人でした。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "夜遅い夕食は全国の中ほどですが、朝食を抜く人の割合は小さい方で、2つの食習慣で位置が異なります。朝食を抜くことが週3回以上の人は16%で、47都道府県中38位です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜は男女とも全国の中では摂取量が小さい方で、食塩も男女とも小さい方にあります。とくに男性の食塩摂取量は9.4g/日で、47都道府県中44位です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

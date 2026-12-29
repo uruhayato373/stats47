@@ -54,5 +54,57 @@
       "question": "広島県の百貨店・総合スーパーは人口に対してどのくらいある？",
       "answer": "2021年の広島県の百貨店・総合スーパー数は、人口10万人あたり0.9店で、47都道府県中24位です。2009年は人口10万人あたり2.48店でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "店舗の数は全国の中で大きい方ですが、人口あたりの百貨店・総合スーパーは中ほどで、大型店は2009年の2.48店から2021年は0.9店に減りました。コンビニ店舗数は2022年度の1,187店から2024年度は1,181店へ減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "小売業の販売額は全国で大きい方ですが、売場面積は中ほどです。商業の1事業所あたり販売額は1975年の1.3億円から2022年は4.9億円に増え、全国でも大きい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業従業者数は全国で大きい方で、商業の従業者1人あたり販売額も6位と上位です。ただし1人あたり販売額は1990年の5,792万円が最も大きく、2022年は5,566万円と、その水準より下です。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

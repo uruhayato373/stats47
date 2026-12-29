@@ -54,5 +54,57 @@
       "question": "福島県の商業の1事業所あたり年間商品販売額は？",
       "answer": "福島県の商業の1事業所あたり年間商品販売額は、2022年に2.7億円で、47都道府県中28位です。1975年は7,010万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "小売業事業所数とコンビニ店舗数はどちらも全国の中ほどですが、百貨店・総合スーパーは人口10万人あたり0.44店で小さい方にあります。百貨店・総合スーパーは2014年の1.61店が最も大きく、そこから下がってきました。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "小売業の年間商品販売額と売場面積はどちらも全国の中ほどで、規模は並んでいます。商業の1事業所あたり年間商品販売額は1975年の7,010万円から増え、2022年は2.7億円で最も大きくなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業従業者数も、商業の従業者1人あたり年間商品販売額も、全国の中ほどに位置しています。1人あたりの販売額は1975年の1,751万円から増えましたが、最も大きかったのは1990年の3,602万円で、2022年は3,556万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

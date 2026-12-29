@@ -54,5 +54,71 @@
       "question": "福島県の歯科健診の受診は全国で何位?",
       "answer": "2023年度の歯科健診受診延人員は人口千人あたり17.5人で、47都道府県中39位です。2021年度も人口千人あたり17.5人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診の受診率と保健指導の実施率は全国の中ほどですが、メタボ該当割合だけは大きい方に位置しています。受診者に占めるメタボ該当割合は19.26%で、5位です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "福島県の歯科健診の受診延人員は、人口千人当たりでは全国の小さい方に位置します。2021年度と2023年度はともに17.5人で、間の2022年度だけが16.9人と最も低くなっていました。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食も朝食抜きも、週3回以上の人の割合は、どちらも全国の中ほどにあります。いずれも特定健診の質問票に「はい」と答えた人の割合で、対象は40〜74歳です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜は男女とも全国の最上位ですが、食塩は男性が大きい方、女性は中ほどと、男女で位置が分かれます。野菜は男性が356g/日、女性が297g/日で、いずれも年齢調整値です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

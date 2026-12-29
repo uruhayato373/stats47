@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "東京都の県庁所在市の貯蓄現在高は2025年に2,924万円で、47都道府県中2位です。有価証券の現在高は986万円で1位となっています。負債現在高は1,020万円で2位、住宅・土地のための負債は942万円で2位です。一方、2019年の預貯金が金融資産に占める割合は61.3%で、47都道府県中45位と低い位置にあります。",
+  "summary": "東京都の有価証券の現在高（県庁所在市）は2025年に986万円で、47都道府県中1位（最も多い）です。2002年は291万円でした。貯蓄現在高（県庁所在市）は2025年に2,924万円で2位、2002年の1,948万円から増えています。負債現在高（県庁所在市）も2025年は1,020万円で2位です。一方、預貯金が金融資産に占める割合は2019年に61.3%で、45位と低い水準です。",
   "faq": [
     {
       "question": "東京都の貯蓄現在高は全国で何位？",
       "answer": "県庁所在市の貯蓄現在高は2025年に2,924万円で、47都道府県中2位です。2002年は1,948万円でした。"
     },
     {
-      "question": "東京都の有価証券の現在高は全国で何位？",
-      "answer": "県庁所在市の有価証券の現在高は2025年に986万円で、47都道府県中1位です。2002年の291万円から数字が大きくなっています。"
-    },
-    {
       "question": "東京都の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に1,020万円で、47都道府県中2位です。住宅・土地のための負債は942万円で、こちらも2位です。"
+      "answer": "県庁所在市の負債現在高は2025年に1,020万円で、47都道府県中2位です。2002年は709万円でした。住宅・土地のための負債は942万円で、こちらも2位です。"
     },
     {
-      "question": "東京都の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "2019年の預貯金が金融資産に占める割合は61.3%で、47都道府県中45位です。全国でも低い方に入ります。"
+      "question": "東京都の預貯金の割合は全国で何位？",
+      "answer": "預貯金が金融資産に占める割合は2019年に61.3%で、47都道府県中45位です。全国で割合が低い方に入ります。"
+    },
+    {
+      "question": "東京都の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に36.6%で、47都道府県中22位です。1975年は12.6%でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "二人以上世帯の1世帯当たりの金融資産残高は1,756万円で、全国の中では大きい方です。ただ中身を見ると、預貯金と生命保険の割合はともに小さい方で、有価証券の割合は19.1%と2位です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄・負債・住宅・土地のための負債がいずれも全国の大きい方で、有価証券の現在高は1位です。有価証券は2002年の291万円から2025年の986万円へ増え、2025年が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、全国の中では中ほどです。1975年の12.6%から増え、最も小さかった1981年の6.4%を経て、2025年の36.6%が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "二人以上世帯の金融負債残高は全国で2位と大きい方ですが、そのうち住宅・土地のための負債が占める割合は中ほどです。割合は81.8%で、32位です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

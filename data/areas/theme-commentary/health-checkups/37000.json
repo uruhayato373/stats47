@@ -54,5 +54,71 @@
       "question": "香川県の歯科健診受診延人員は増えている？",
       "answer": "歯科健診受診延人員は人口千人あたりで、2021年度が25.1人、2023年度が24.1人です。2023年度の順位は47都道府県中18位でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診の受診率とメタボ該当割合はどちらも全国の中ほどですが、特定保健指導実施率だけは大きい方に位置します。指導の対象になった人が最後まで終えている割合が高い点が、この章の特徴です。実施率は3位です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は、人口千人当たりでは全国の中ほどで、2021年度の25.1人から減りました。最も小さかったのは2022年度の22.9人で、2023年度の24.1人はそこから戻した水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食も朝食抜きも、週3回以上の人の割合は全国の中ほどで、どちらか一方が目立つ形ではありません。どちらも40〜74歳の特定健診受診者への質問票で「はい」と答えた人の割合です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜摂取量は男性が中ほどなのに対し、女性は全国で小さい方で、男女の位置に差があります。女性は232g/日で40位です。食塩摂取量は男女とも中ほどに収まっています。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

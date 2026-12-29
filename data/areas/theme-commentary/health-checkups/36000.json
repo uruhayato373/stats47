@@ -54,5 +54,71 @@
       "question": "徳島県の野菜摂取量は全国で何位？",
       "answer": "2024年10〜11月の年齢調整した野菜摂取量は、女性が1日282gで47都道府県中6位、男性が1日276gで19位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診を受ける人の割合は全国の中で小さい方ですが、指導対象者のうち保健指導を終えた割合は大きい方で、2つの位置は逆になっています。特定保健指導実施率は37.28%で5位、メタボ該当割合は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は、人口千人当たりで見ると2021年度の16.3人から2023年度の14.8人へ減り、示された年のなかで最も小さい値になっています。全国の中でも小さい方で、47位です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "就寝前2時間以内の夕食が週3回以上の割合は全国の中で小さい方、朝食を抜くことが週3回以上の割合は中ほどで、どちらも全国の上位には入っていません。夕食は24.62%、朝食は16.56%です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜摂取量は女性の方が全国での位置が高く、女性は6位、男性は中ほどです。食塩摂取量は男性が9.6g/日で全国の中では小さい方、女性は中ほどで、男女で位置が異なります。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

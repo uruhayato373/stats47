@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "徳島県は、2019年の金融負債残高（二人以上世帯）が347万円で、47都道府県中47位と最も少ない県です。2025年の県庁所在市の住宅・土地のための負債は430万円で38位、負債現在高は505万円で37位でした。一方、2024年の勤労者世帯の平均貯蓄率は38.5%で13位、2025年の有価証券の現在高は408万円で14位です。貯蓄現在高は2002年の2,135万円から2025年は1,741万円で、31位でした。",
+  "summary": "徳島県の金融負債残高（二人以上世帯）は2019年に347万円で、47都道府県中47位と最も少ない水準です。住宅・土地のための負債（県庁所在市）は2025年に430万円で38位、負債現在高（県庁所在市）は505万円で37位でした。一方、有価証券の現在高（県庁所在市）は2025年に408万円で14位、金融資産残高（二人以上世帯1世帯当たり）は2019年に1,477万円で15位です。貯蓄現在高（県庁所在市）は2025年に1,741万円で31位でした。",
   "faq": [
     {
-      "question": "徳島県の貯蓄現在高は全国で何位？",
-      "answer": "2025年の県庁所在市の貯蓄現在高は1,741万円で、47都道府県中31位です。2002年は2,135万円でした。"
-    },
-    {
       "question": "徳島県の金融負債残高は全国で何位？",
-      "answer": "2019年の二人以上世帯の金融負債残高は347万円で、47都道府県中47位です。全国で最も少ない水準です。"
+      "answer": "徳島県の金融負債残高（二人以上世帯）は2019年に347万円で、47都道府県中47位です。大きい順で最も下にあたり、全国で最も少ない水準です。"
     },
     {
-      "question": "徳島県の平均貯蓄率は全国で何位？",
-      "answer": "2024年の勤労者世帯の平均貯蓄率は38.5%で、47都道府県中13位です。1975年は19.6%でした。"
+      "question": "徳島県の貯蓄現在高は全国で何位？",
+      "answer": "徳島県の貯蓄現在高（県庁所在市）は2025年に1,741万円で、47都道府県中31位です。2002年は2,135万円でした。"
     },
     {
       "question": "徳島県の有価証券の現在高は全国で何位？",
-      "answer": "2025年の県庁所在市の有価証券の現在高は408万円で、47都道府県中14位です。2002年は266万円でした。"
+      "answer": "徳島県の有価証券の現在高（県庁所在市）は2025年に408万円で、47都道府県中14位です。2002年は266万円でした。"
+    },
+    {
+      "question": "徳島県の平均貯蓄率は全国で何位？",
+      "answer": "徳島県の勤労者世帯の平均貯蓄率は2025年に37.5%で、47都道府県中20位です。1975年は19.6%でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "金融資産の総額は全国の中ほどですが、中身を見ると生命保険などの割合は小さい方で、有価証券の割合は大きい方に入ります。預貯金の割合は中ほどで、有価証券の割合は13.8%、生命保険などの割合は19.5%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄と負債はどちらも2002年より減った一方、有価証券だけは増えています。有価証券は2002年の266万円から2025年は408万円で、全国の中では中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、最初の1975年の19.6%から増え、2025年は37.5%と全国の中ほどです。最も大きかった2022年の38.8%に近い水準にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "二人以上世帯の金融負債残高は347万円で全国47位と最も小さい水準ですが、その中で住宅・土地のための負債が占める割合は82.7%で、全国の中ほどです。負債の額が小さくても、中身の大半は住宅・土地のための借入です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

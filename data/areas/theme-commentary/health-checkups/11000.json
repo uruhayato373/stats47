@@ -54,5 +54,49 @@
       "question": "埼玉県の歯科健診受診延人員は増えている？",
       "answer": "歯科健診受診延人員は人口千人あたり、2021年度の17.6人に対して2023年度は16.7人でした。2023年度の順位は47都道府県中43位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診の受診率とメタボ該当割合はどちらも全国の中ほどですが、受診後の特定保健指導の実施率だけは全国で最も小さい位置にあります。実施率は指導対象者のうち終了した割合で、受診した人全体の割合ではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は、人口千人当たりで見ると全国の中で小さい方にあり、2021年度の17.6人から2023年度の16.7人へ減りました。比較できる期間では2023年度が最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食も朝食抜きも、週3回以上の人の割合は全国で大きい方にそろっています。夕食は4位、朝食は7位です。どちらも40〜74歳の健診受診者の質問票への回答にもとづく割合です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

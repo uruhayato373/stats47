@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "宮城県の平均貯蓄率（勤労者世帯）は2024年に39.1%で、47都道府県中11位と上位です。負債では、県庁所在市の住宅・土地のための負債が2025年に717万円で12位、負債現在高が787万円で14位です。一方、預貯金が金融資産に占める割合は2019年に62.6%で40位と低い順位です。県庁所在市の貯蓄現在高は2025年に1,802万円で27位で、2002年の1,541万円から増えています。",
+  "summary": "宮城県の平均貯蓄率（勤労者世帯）は2025年に44.9%で、47都道府県中3位と全国で最も高い水準の一つです。1975年は13.6%でした。一方、預貯金が金融資産に占める割合は2019年に62.6%で40位です。県庁所在市の負債現在高は2025年に787万円で14位、住宅・土地のための負債は717万円で12位でした。貯蓄現在高は1,802万円で27位です。",
   "faq": [
     {
+      "question": "宮城県の平均貯蓄率は全国で何位？",
+      "answer": "宮城県の平均貯蓄率（勤労者世帯）は2025年に44.9%で、47都道府県中3位です。全国で最も高い水準の一つです。1975年は13.6%でした。"
+    },
+    {
       "question": "宮城県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に1,802万円で、47都道府県中27位です。2002年は1,541万円でした。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,802万円で、47都道府県中27位です。2002年は1,541万円でした。有価証券の現在高は2025年に323万円で25位です。"
     },
     {
       "question": "宮城県の負債現在高は全国で何位？",
       "answer": "県庁所在市の負債現在高は2025年に787万円で、47都道府県中14位です。2002年は423万円でした。住宅・土地のための負債は717万円で12位です。"
     },
     {
-      "question": "宮城県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2024年に39.1%で、47都道府県中11位です。1975年は13.6%でした。"
+      "question": "宮城県は預貯金が金融資産に占める割合は高いの？",
+      "answer": "預貯金が金融資産に占める割合は2019年に62.6%で、47都道府県中40位です。全国では低い側に位置します。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "貯蓄の平均額は全国の中ほどですが、中身では預貯金の割合が小さい方で、生命保険や有価証券の割合は中ほどです。預貯金の割合は62.6%で、保有する金融資産のうち預貯金以外の形が相対的に多いことが分かります。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     },
     {
-      "question": "宮城県は預貯金が金融資産に占める割合は高い？",
-      "answer": "預貯金が金融資産に占める割合は2019年に62.6%で、47都道府県中40位です。大きい順では下位にあたります。"
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄も負債も2002年より増えています。貯蓄現在高は2019年の1,950万円が最大で、2025年は1,802万円です。負債現在高は2023年の842万円が最大で、2025年は787万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "貯蓄率は収入のうち貯蓄に回った割合で、2025年の44.9%は調べた期間で最も大きく、全国でも大きい方です。最も小さかったのは2002年の0.9%で、最初の1975年は13.6%でした。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額は全国の中ほどで、その大半を住宅・土地のための負債が占めますが、その割合も全国では中ほどです。金融負債残高は550万円、住宅・土地のための負債の割合は86.2%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

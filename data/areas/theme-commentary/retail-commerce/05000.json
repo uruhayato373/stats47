@@ -54,5 +54,57 @@
       "question": "秋田県の商業の1事業所あたり年間商品販売額は何位？",
       "answer": "2022年の秋田県の商業の1事業所あたり年間商品販売額は2.2億円で、47都道府県中39位です。1975年は7,440万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "人口あたりで見た百貨店・総合スーパーは全国で大きい方(9位)ですが、小売業事業所数とコンビニ店舗数は総数で、いずれも小さい方です。百貨店・総合スーパーは2009年の1.73店から2021年は1.16店に減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "小売業の販売額は全国の中で小さい方、売場面積は中ほどで、規模は全国では小さめから中ほどの位置です。商業の1事業所あたり年間商品販売額は1975年の7,440万円から2022年の2.2億円へ増えましたが、全国では小さい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業従業者数は全国の中で小さい方で、従業者1人あたり年間商品販売額も小さい方です。人数も1人あたりの販売額も全国では下位側にあります。1人あたりは1996年の3,618万円を最高に、2022年は3,214万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

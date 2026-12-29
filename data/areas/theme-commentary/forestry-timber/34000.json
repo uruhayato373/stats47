@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "広島県は製材品出荷量が2024年（確報）で1,123千m³となり、47都道府県中1位で最も多い県です。森林面積は2019年に610,059haで10位、ひのきの素材生産量は2024年（確報）に102千m³で12位と上位に入ります。一方、製材工場数（7.5kW以上）は55工場で33位です。林野面積割合は2019年に71.9%で14位、林道延長は2022年度に3,068kmで15位です。",
+  "summary": "広島県は製材品出荷量が2024年（確報）で1,123千m³あり、47都道府県中1位で最も多い県です。森林面積は2019年に610,059haで10位、林業経営体数は2025年2月1日調査で741経営体の10位と、上位に入っています。林野面積割合は2019年に71.9%で14位です。一方、製材工場数（7.5kW以上）は55工場で33位です。森林面積は1980年の623,276haから2019年の610,059haになりました。",
   "faq": [
     {
       "question": "広島県の製材品出荷量は全国で何位？",
-      "answer": "広島県の製材品出荷量は2024年（確報）で1,123千m³です。47都道府県中1位で、最も多くなっています。"
+      "answer": "広島県の製材品出荷量は2024年（確報）で1,123千m³で、47都道府県中1位です。全国で最も多い水準にあります。"
     },
     {
       "question": "広島県の森林面積は全国で何位？",
       "answer": "広島県の森林面積は2019年に610,059haで、47都道府県中10位です。1980年は623,276haでした。"
     },
     {
-      "question": "広島県の素材生産量は全国で何位？",
-      "answer": "広島県の素材生産量は2024年（確報）で329千m³、47都道府県中19位です。すぎは131千m³で24位、ひのきは102千m³で12位です。"
+      "question": "広島県の林業経営体数や雇用者数は全国で何位？",
+      "answer": "広島県の林業経営体数は2025年2月1日調査で741経営体、47都道府県中10位です。林業経営体の雇用者数は754人で19位です。"
     },
     {
-      "question": "広島県の林道延長はどのくらい？",
-      "answer": "広島県の林道延長は2022年度に3,068kmで、47都道府県中15位です。1980年度は2,064kmでした。"
+      "question": "広島県の素材生産量と製材工場数は全国で何位？",
+      "answer": "広島県の素材生産量は2024年（確報）で329千m³、47都道府県中19位です。製材工場数（7.5kW以上）は55工場で33位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額と素材生産量は、いずれも全国の中ほどに収まる一方、栽培きのこ類産出額だけは大きい方に入っています。林業の産出額のうち、木材生産より栽培きのこ類の位置が高いのが特徴です。栽培きのこ類産出額は47.6億円で11位です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積は全国で大きい方ですが、林野面積割合と林道延長は中ほどです。森林面積は1980年の623,276haから2019年は610,059haに減りました。林道延長は1980年度より増え、最も長かったのは2010年度の3,218kmです。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数は全国の中ほどですが、製材品出荷量は全国1位で、工場の数と出荷量の位置が大きく離れています。製材品出荷量は2024年（確報）で1,123千m³です。工場数は7.5kW以上の工場が対象です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数は全国で大きい方ですが、その雇用者数は中ほどにとどまります。経営体数は741経営体で10位、雇用者数は754人で19位です。どちらも2025年2月1日の調査の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

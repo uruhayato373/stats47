@@ -54,5 +54,101 @@
       "question": "鳥取県の介護職員の年収は全国で何位？",
       "answer": "鳥取県の介護職員の年収は2023年で331万円、47都道府県中39位です。2020年は333万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師は全国で大きい方にある一方、看護師と介護職員は小さい方にあり、同じ医療・介護の現場でも位置が大きく分かれています。看護師は2020年の497万円から、2023年は469万円に減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "大学教授と准教授は全国の中ほどですが、小中学校教員は小さい方で、教育の職種でも位置に差があります。小中学校教員は2020年の661万円から2023年は354万円へ減り、最も小さかった2021年は327万円でした。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "大工とタクシー運転手は全国の中ほどで、いずれも2020年から増えました。一方、営業用大型貨物自動車運転者は小さい方で、2020年の433万円から減っています。大工は2020年の344万円から2023年は452万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルとソフトウェア作成者は、全国の位置はどちらも小さい方ですが、動きは逆です。SIer/コンサルは2020年の538万円から減り、ソフトウェア作成者は2020年の426万円から増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "理容・美容師は全国で最も小さい位置にあり、調理従事者も小さい方です。警備員は中ほどにあり、2020年の293万円から2023年は326万円へ増えています。理容・美容師は2023年の1年分だけの値です。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

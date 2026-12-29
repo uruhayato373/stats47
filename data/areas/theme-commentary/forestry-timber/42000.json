@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "長崎県の森林・林業・木材産業では、ひのきの素材生産量が2024年（確報）に59千m³で、47都道府県中18位と比較的上位です。素材生産量全体は132千m³で31位、すぎの素材生産量は64千m³で34位です。一方、製材工場数（7.5kW以上）は41工場で39位、製材品出荷量は20千m³で38位と下位にあります。森林面積は2019年に241,657haで、1980年の237,084haより増えています。",
+  "summary": "長崎県の林業・木材産業は、全国の中では順位が下位に寄る指標が目立ちます。林業経営体数は2025年2月1日調査で127経営体、47都道府県中40位です。製材工場数（7.5kW以上）は2024年（確報）で41工場の39位、製材品出荷量は20千m³の38位です。林業経営体の雇用者数は324人で36位でした。一方、素材生産量は2024年（確報）で132千m³、31位と中位に近い位置です。",
   "faq": [
     {
-      "question": "長崎県のひのきの素材生産量は全国で何位？",
-      "answer": "長崎県のひのきの素材生産量は2024年（確報）で59千m³で、47都道府県中18位です。すぎの素材生産量は64千m³で34位となっています。"
-    },
-    {
-      "question": "長崎県の製材工場数は全国で何位？",
-      "answer": "長崎県の製材工場数（7.5kW以上）は2024年（確報）で41工場で、47都道府県中39位です。製材品出荷量は20千m³で38位です。"
-    },
-    {
       "question": "長崎県の森林面積は全国で何位？",
-      "answer": "長崎県の森林面積は2019年で241,657haで、47都道府県中34位です。1980年は237,084haでした。林野面積割合は58.5%で32位です。"
+      "answer": "長崎県の森林面積は2019年で241,657haで、47都道府県中34位です。1980年は237,084haでした。林野面積割合は2019年に58.5%で、32位でした。"
     },
     {
       "question": "長崎県の素材生産量は全国で何位？",
-      "answer": "長崎県の素材生産量は2024年（確報）で132千m³で、47都道府県中31位です。内訳はすぎが64千m³、ひのきが59千m³です。"
+      "answer": "長崎県の素材生産量は2024年（確報）で132千m³で、47都道府県中31位です。同じ年の製材品出荷量は20千m³で、38位となっています。"
+    },
+    {
+      "question": "長崎県の林業経営体数は全国で何位？",
+      "answer": "2025年2月1日調査で、長崎県の林業経営体数は127経営体で、47都道府県中40位です。林業経営体の雇用者数は324人で、36位でした。"
+    },
+    {
+      "question": "長崎県の林道延長はどのくらい？",
+      "answer": "長崎県の林道延長は2022年度で1,551kmで、47都道府県中35位です。1980年度は1,086kmでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額も素材生産量も、全国の中では中ほどにそろっています。その中で栽培きのこ類産出額は44.4億円で13位と、4つの指標のうち最も上位に位置しています。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積・林野面積割合・林道延長はいずれも全国の中ほどで、3つの指標の位置にほとんど差がありません。森林面積は1980年の237,084haから増え、2000年の242,952haが最も大きい値でした。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数も製材品出荷量も、全国の中では小さい方にそろっています。工場数は41工場で39位、出荷量は20千m³で38位です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "経営体数より雇用者数の方が、全国での位置はやや上ですが、どちらも小さい方です。経営体数は40位、雇用者数は36位で、いずれも2025年2月1日調査の1時点だけなので、増減は読み取れません。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

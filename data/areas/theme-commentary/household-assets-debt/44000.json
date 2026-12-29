@@ -29,14 +29,14 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "大分県は、預貯金が金融資産に占める割合が67.8%（2019年）で47都道府県中7位と高く、県庁所在市の負債現在高も829万円（2025年）で8位です。住宅・土地のための負債は743万円で10位です。一方、貯蓄現在高は1,471万円で40位、勤労者世帯の平均貯蓄率は31.8%（2024年）で37位と、貯蓄面は下位にあります。貯蓄現在高は2002年の1,376万円から2025年の1,471万円になりました。",
+  "summary": "大分県は、預貯金が金融資産に占める割合が67.8%（2019年）で全国47都道府県中7位、勤労者世帯の平均貯蓄率が41.8%（2025年）で8位と、上位に入っています。県庁所在市の負債現在高も829万円（2025年）で8位です。一方、県庁所在市の貯蓄現在高は1,471万円（2025年）で40位にとどまります。2002年は1,376万円でした。",
   "faq": [
     {
       "question": "大分県の貯蓄現在高は全国で何位？",
@@ -44,15 +44,85 @@
     },
     {
       "question": "大分県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に829万円で、47都道府県中8位と高い水準です。2002年は565万円でした。住宅・土地のための負債は743万円で10位です。"
-    },
-    {
-      "question": "大分県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "2019年の預貯金が金融資産に占める割合は67.8%で、47都道府県中7位です。全国でも預貯金の割合が高い県の一つです。"
+      "answer": "県庁所在市の負債現在高は2025年に829万円で、47都道府県中8位です。2002年は565万円でした。住宅・土地のための負債は743万円で10位です。"
     },
     {
       "question": "大分県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2024年に31.8%で、47都道府県中37位です。1975年は14.4%でした。"
+      "answer": "勤労者世帯の平均貯蓄率は2025年に41.8%で、47都道府県中8位です。1975年は14.4%でした。"
+    },
+    {
+      "question": "大分県は預貯金が金融資産に占める割合が高い？",
+      "answer": "預貯金が金融資産に占める割合は2019年に67.8%で、47都道府県中7位です。全国でも高い水準にあります。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "金融資産の平均額は全国の中で小さい方ですが、その中身では預貯金の割合が大きい方に入っています。生命保険と有価証券の割合はどちらも中ほどで、預貯金の割合は67.8%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄は全国の中で小さい方なのに、負債は大きい方に入っています。負債の829万円は2002年の565万円から増え、2025年が最も大きい値です。住宅・土地のための負債も同じ年に最大でした。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、最も小さかった1983年の9.3%から上がり、2025年の41.8%が最も大きい値です。全国の中でも大きい方に入っています。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "二人以上世帯の金融負債の平均額も、その中で住宅・土地のための負債が占める割合も、全国の中では中ほどです。住宅・土地のための負債は金融負債の83.4%を占めています。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

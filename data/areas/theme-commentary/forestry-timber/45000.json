@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "宮崎県は、すぎの素材生産量が2024年（確報）で1,733千m³と47都道府県中1位で、最も多い県です。素材生産量全体は1,899千m³で2位、製材品出荷量も882千m³で2位と上位にあります。林野面積割合は2019年に75.5%で7位、林道延長は2022年度に4,739kmで7位です。製材工場数は117工場で9位です。",
+  "summary": "宮崎県の素材生産量は2024年（確報）で1,899千m³あり、47都道府県中2位で、最も多い水準の一つです。製材品出荷量も882千m³で2位です。林業経営体数は2025年2月1日調査で1,545経営体、雇用者数は2,974人で、いずれも2位です。林野面積割合は2019年に75.5%で7位、林道延長は2022年度に4,739kmで7位でした。",
   "faq": [
     {
-      "question": "宮崎県のすぎの素材生産量は全国で何位？",
-      "answer": "宮崎県のすぎの素材生産量は2024年（確報）で1,733千m³となり、47都道府県中1位で最も多い県です。素材生産量全体は1,899千m³で2位です。"
+      "question": "宮崎県の素材生産量は全国で何位？",
+      "answer": "宮崎県の素材生産量は2024年（確報）で1,899千m³あり、47都道府県中2位です。全国でも最も多い水準の一つに入っています。"
     },
     {
-      "question": "宮崎県の製材品出荷量は全国で何位？",
-      "answer": "宮崎県の製材品出荷量は2024年（確報）で882千m³となり、47都道府県中2位です。製材工場数（7.5kW以上）は117工場で9位です。"
+      "question": "宮崎県の林業経営体数は全国で何位？",
+      "answer": "宮崎県の林業経営体数は2025年2月1日調査で1,545経営体あり、47都道府県中2位です。林業経営体の雇用者数も2,974人で2位となっています。"
     },
     {
-      "question": "宮崎県の林野面積割合はどのくらい？",
-      "answer": "宮崎県の林野面積割合は2019年で75.5%となり、47都道府県中7位です。1980年は75.3%でした。森林面積は2019年に584,379haで13位です。"
+      "question": "宮崎県の森林面積はどのくらい？",
+      "answer": "宮崎県の森林面積は2019年で584,379haあり、47都道府県中13位です。1980年は582,484haでした。林野面積割合は2019年に75.5%で7位です。"
     },
     {
-      "question": "宮崎県の林道延長はどのくらい伸びた？",
-      "answer": "宮崎県の林道延長は1980年度の3,017kmから、2022年度には4,739kmになりました。2022年度の順位は47都道府県中7位です。"
+      "question": "宮崎県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "宮崎県の製材工場数（7.5kW以上）は2024年（確報）で117工場あり、47都道府県中9位です。製材品出荷量は882千m³で2位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "木材を伐り出す生産の面では、素材生産量も木材生産産出額も全国の大きい方で、いずれも2位です。栽培きのこ類産出額は50.5億円で9位と、木材生産に比べると位置は下がります。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積そのものは全国の中ほどですが、林野面積割合と林道延長はどちらも大きい方です。森林面積は1980年の582,484haから2019年の584,379haへ増え、最も大きかった1984年の588,328haよりは小さくなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材品の出荷量は882千m³で2位と、工場数の9位より全国での位置が上です。製材工場数は7.5kW以上の工場だけの数で、それ以下の規模の工場は含まれません。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も、そこで働く雇用者数も、全国で大きい方から2番目に位置しています。経営体は1,545、雇用者は2,974人で、いずれも2025年2月1日調査の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

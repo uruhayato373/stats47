@@ -54,5 +54,71 @@
       "question": "和歌山県の歯科健診の受診者数は増えましたか？",
       "answer": "歯科健診受診延人員は人口千人あたり、2021年度が17.5人、2023年度が17.9人です。2023年度は47都道府県中36位でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診を受ける人の割合は全国の小さい方で、保健指導の実施率も小さい方ですが、受けた人のメタボ該当割合は中ほどです。受診率は53.15%（46位）で、メタボ該当割合は健診を受けた人だけが対象です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は人口千人当たりで全国の小さい方ですが、2021年度から増えました。2023年度は17.9人で、最も大きかった2022年度は18.1人です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食も朝食抜きも、週3回以上の人の割合は全国の小さい方に位置しています。就寝前2時間以内の夕食は44位で、朝食を抜くことは40位です。どちらも40〜74歳の特定健診受診者への質問票の回答です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜の摂取量は男女とも全国で最も少なく、食塩の摂取量も男性は最も少ない一方、女性は小さい方ですが最下位ではありません。男性の野菜は220g/日、食塩は9.1g/日で、いずれも年齢調整値です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

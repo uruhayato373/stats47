@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "静岡県の製材工場数（7.5kW以上）は2024年（確報）で126工場あり、47都道府県中4位です。ひのきの素材生産量は137千m³で8位、林道延長は2022年度に3,530kmで12位でした。森林面積は2019年に488,352haで16位です。一方、林野面積割合は62.8%で30位、製材品出荷量は75千m³で25位となっています。",
+  "summary": "静岡県の製材工場数（7.5kW以上）は2024年（確報）で126工場あり、47都道府県中4位で、全国の上位に位置します。林道延長は2022年度に3,530kmで12位、林業経営体数は2025年2月1日調査で549経営体の14位です。1980年度の林道延長は2,239kmで、2022年度の3,530kmと並べると長くなっています。森林面積は2019年に488,352haで16位ですが、1980年の496,396haと並べると少なくなっています。素材生産量は2024年（確報）で285千m³の23位、製材品出荷量は75千m³の25位で、ともに中位です。",
   "faq": [
     {
       "question": "静岡県の製材工場数は全国で何位？",
-      "answer": "静岡県の製材工場数（7.5kW以上）は2024年（確報）で126工場あり、47都道府県中4位です。県の指標のなかでも順位が高い項目です。"
-    },
-    {
-      "question": "静岡県のひのきの素材生産量は全国で何位？",
-      "answer": "静岡県のひのきの素材生産量は2024年（確報）で137千m³、47都道府県中8位です。すぎの素材生産量は140千m³で21位でした。"
+      "answer": "静岡県の製材工場数（7.5kW以上）は2024年（確報）で126工場で、47都道府県中4位です。この分野で取り上げた指標の中では最も順位が高く、全国の上位に位置します。"
     },
     {
       "question": "静岡県の森林面積は全国で何位？",
-      "answer": "静岡県の森林面積は2019年で488,352haあり、47都道府県中16位です。1980年は496,396haでした。林野面積割合は2019年に62.8%で、30位です。"
+      "answer": "静岡県の森林面積は2019年に488,352haで、47都道府県中16位です。1980年は496,396haでした。林野面積割合は2019年に62.8%で30位です。"
     },
     {
-      "question": "静岡県の林道延長はどのくらい？",
-      "answer": "静岡県の林道延長は2022年度に3,530kmで、47都道府県中12位です。1980年度の2,239kmと比べて、最新の値のほうが長くなっています。"
+      "question": "静岡県の林業経営体数は全国で何位？",
+      "answer": "静岡県の林業経営体数は2025年2月1日調査で549経営体あり、47都道府県中14位です。林業経営体の雇用者数は904人で15位でした。"
+    },
+    {
+      "question": "静岡県の素材生産量は全国で何位？",
+      "answer": "静岡県の素材生産量は2024年（確報）で285千m³で、47都道府県中23位です。同じ年の製材品出荷量は75千m³で25位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "静岡県では、栽培きのこ類産出額が全国の大きい方なのに対し、木材生産産出額と素材生産量は中ほどです。林業産出額の中身は、木材よりきのこ類の位置が高い構成です。栽培きのこ類産出額は5位、木材生産産出額は20位です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積と林道延長はともに全国の中ほどで、森林が占める割合も中ほどです。森林面積は1980年の496,396haから減った一方、林道延長は2,239kmから3,530kmへ増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場の数は全国の大きい方ですが、製材品出荷量は中ほどで、2つの指標の位置は離れています。製材工場数は4位で126工場、製材品出荷量は25位で75千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も、そこで働く雇用者数も、全国では中ほどで、2つの指標の位置はほぼ重なっています。経営体数は14位、雇用者数は15位で、どちらも2025年2月1日調査の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

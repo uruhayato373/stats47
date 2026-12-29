@@ -16,10 +16,6 @@
       "yearCode": "2021"
     },
     {
-      "rankingKey": "construction-employed-residents",
-      "yearCode": "2020"
-    },
-    {
       "rankingKey": "construction-employed-under30",
       "yearCode": "2020"
     },
@@ -34,25 +30,103 @@
     {
       "rankingKey": "architect-annual-income",
       "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-construction-contract-count",
+      "yearCode": "2024"
     }
   ],
-  "summary": "高知県の建設業は、全国の中で規模が小さい側に位置しています。2023年度の元請完成工事高は3,165億円で47都道府県中46位、2020年の建設業就業者総数（常住地別）は2.5万人で46位、55歳以上の就業者は1.1万人で46位、女性の就業者は3,904人で46位です。元請完成工事高は1975年度の1,227億円から3,165億円になりました。2023年度の許可業者数は2,670業者で44位、2000年度は2,593業者でした。",
+  "summary": "高知県の建設業は、全国の中で規模が小さい側に位置します。2023年度の元請完成工事高は3,165億円で、47都道府県中46位です。1975年度は1,227億円でした。2020年の女性の建設業就業者は3,904人で46位、55歳以上の建設業就業者は1.1万人で46位です。30歳未満の建設業就業者は2,145人で45位です。2021年の従業者数は2.2万人で44位で、2011年は2.4万人でした。",
   "faq": [
     {
       "question": "高知県の建設業の元請完成工事高は全国で何位？",
-      "answer": "2023年度の高知県の元請完成工事高は3,165億円で、47都道府県中46位です。順位は少ない側にあたります。1975年度は1,227億円でした。"
+      "answer": "2023年度の高知県の元請完成工事高は3,165億円で、47都道府県中46位です。最も少ない側に近い順位です。1975年度は1,227億円でした。"
     },
     {
-      "question": "高知県の建設業の許可業者数は何業者で、全国で何位？",
+      "question": "高知県の建設業の許可業者数は全国で何位？",
       "answer": "2023年度の高知県の建設業許可業者数は2,670業者で、47都道府県中44位です。2000年度は2,593業者でした。"
     },
     {
-      "question": "高知県の建設業で働く女性や若い人は全国で何位？",
-      "answer": "2020年の高知県の女性の建設業就業者は3,904人で46位です。30歳未満の建設業就業者は2,145人で45位となっています。"
+      "question": "高知県の建設業で働く女性は何人で、全国で何位？",
+      "answer": "2020年の高知県の女性の建設業就業者は3,904人で、47都道府県中46位です。全国で最も少ない側に近い順位です。"
     },
     {
-      "question": "高知県の建築技術者の推計年収は全国で何位？",
-      "answer": "2023年の高知県の建築技術者の推計年収（2022年）は494万円で、47都道府県中43位です。2020年は504万円でした。"
+      "question": "高知県の公共工事の請負契約件数は全国で何位？",
+      "answer": "2024年度の高知県の公共工事の請負契約件数（施工地別）は4,050件で、47都道府県中31位です。2014年度は2,124件でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "architect-wages",
+      "body": "大工と電気工事従事者の年収は全国の中ほど、建築技術者は小さい方に位置します。2020年からの変化は、大工と建築技術者で減り、電気工事従事者では増えました。大工は2020年の434万円から2023年は377万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electrician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "architect-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "construction-demand",
+      "body": "公共工事は件数が中ほどなのに、契約額と新設住宅の着工戸数は全国で小さい方にあります。公共工事の契約件数は2014年度の2,124件から2024年度の4,050件へ増えました。件数は1件500万円以上の工事の数で、金額とは別の指標です。",
+      "basedOn": [
+        {
+          "rankingKey": "new-housing-starts",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-amount",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "construction-output",
+      "body": "元請完成工事高も許可業者数も、全国では小さい方に位置します。元請完成工事高は1995年度の3,763億円が最も大きく、2023年度は3,165億円です。1975年度の1,227億円と比べると増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "prime-contractor-completed-construction",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "construction-industry-count",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "workforce-demographics",
+      "body": "30歳未満、55歳以上、女性のいずれの建設業就業者も全国では小さい方で、人数の順位は45位から46位に並びます。ただし示されているのは実数だけで、各層の割合や年ごとの推移は無いため、高齢化が進んでいるかは読み取れません。従業者数は2011年の2.4万人から2021年は2.2万人へ減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "construction-employed-under30",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-age55plus",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-female",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-private-employees",
+          "yearCode": "2021"
+        }
+      ]
     }
   ]
 }

@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "鹿児島県の1人当たり最終エネルギー消費量は2022年度に80.05GJで、47都道府県中41位と低い側にあります。2007年度は88.39GJでした。最終エネルギー消費量は2022年度に127,423TJで32位、2007年度は153,151TJでした。一方、太陽光発電機のある住宅率は2023年に7.6%で16位、家庭乗用車の最終エネルギー消費量は2023年度（暫定値）に15,536.81TJで21位と、中位より上に位置します。",
+  "summary": "鹿児島県の太陽光発電機のある住宅率は2023年に7.6%で、47都道府県中16位でした。FIT・FIP導入設備容量の合計は2026年3月31日時点で3,015,020.07kWと13位です。一方、2022年度の1人当たり最終エネルギー消費量は80.05GJで41位と少ない側にあります。最終エネルギー消費量は127,423TJで32位、2007年度の153,151TJから2022年度の127,423TJになりました。",
   "faq": [
     {
       "question": "鹿児島県の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の最終エネルギー消費量は127,423TJで、47都道府県中32位です。2007年度は153,151TJでした。"
+      "answer": "鹿児島県の2022年度の最終エネルギー消費量は127,423TJで、47都道府県中32位です。2007年度は153,151TJでした。"
     },
     {
-      "question": "鹿児島県の1人当たりエネルギー消費量は全国で何位？",
-      "answer": "2022年度の1人当たり最終エネルギー消費量は80.05GJで、47都道府県中41位です。2007年度は88.39GJでした。"
+      "question": "鹿児島県の1人当たりエネルギー消費量は多い？少ない？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は80.05GJで、47都道府県中41位です。2007年度の88.39GJと比べて、数値は低くなっています。"
     },
     {
       "question": "鹿児島県の太陽光発電機のある住宅率は全国で何位？",
       "answer": "2023年の太陽光発電機のある住宅率は7.6%で、47都道府県中16位です。"
     },
     {
-      "question": "鹿児島県の電力需要量は全国で何位？",
-      "answer": "2023年度の電力需要量は9,667,163MWhで、47都道府県中27位です。2016年度は9,954,478MWhでした。"
+      "question": "鹿児島県のFIT・FIP導入設備容量は全国で何位？",
+      "answer": "2026年3月31日時点のFIT・FIP導入設備容量の合計は3,015,020.07kWで、47都道府県中13位です。制度開始後の新規認定分は2,704,054.76kWで、こちらも13位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "エネルギー消費の総量は全国の中ほどですが、1人あたりでは小さい方に位置します。最終エネルギー消費量は2007年度の153,151TJが最大で、2022年度は127,423TJでした。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "世帯あたりの電気使用量とガソリン消費量は、県庁所在市ではどちらも全国の中ほどで、動きは逆でした。電気は2007年の4,781.24kWhから増えて2025年に5,338.09kWhと最大になり、ガソリンは2007年の587.69lから減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "部門別では、運輸部門が全国の中ほどなのに対し、産業部門と家庭部門は小さい方です。運輸部門(航空を除く)は3,948.43千t-CO2で、産業部門の1,695.9千t-CO2、家庭部門の1,118.35千t-CO2より大きな値です。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIP導入容量と太陽光発電機のある住宅率は、全国ではどちらも中ほどです。これに対し風力発電の導入量は、2017年度の263,005kWが全国で4位と大きい方で、2010年度の198,415kWから増えました。風力は年度が古く、他の指標とは年が異なります。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }
