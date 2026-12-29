@@ -4,7 +4,7 @@
   "linkage": {
     "auditedAt": "2026-12-29",
     "metrics": 6052,
-    "resolved": 5768,
+    "resolved": 5773,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -4005,6 +4005,40 @@
       "nextReviewAt": "2026-10-01"
     },
     {
+      "surveyId": "liquor-industry-survey",
+      "name": "酒類業実態調査",
+      "organization": "国税庁",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "inactive-only",
+      "editorialStatus": "fallback",
+      "itemCount": 1,
+      "activeItemCount": 0,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
       "surveyId": "livestock-distribution-survey",
       "name": "畜産物流通調査",
       "organization": "農林水産省",
@@ -5825,7 +5859,7 @@
       "lifecycleStatus": "observe",
       "linkageStatus": "ok",
       "editorialStatus": "implemented",
-      "itemCount": 10,
+      "itemCount": 14,
       "activeItemCount": 10,
       "liveItemCount": 10,
       "latestDataYear": null,

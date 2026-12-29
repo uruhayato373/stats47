@@ -673,6 +673,15 @@
         "knownAdjacentReason": "ソースでは 3 段を並べて書くが、描画ではデータブックの節 (insertBefore) の前に別々に入り、間に節の内容が入る"
       },
       {
+        "slot": "adsense-body-responsive",
+        "region": "body",
+        "position": "テーマの一覧の後・県のシンボルの前",
+        "source": "apps/web/src/app/areas/[areaCode]/page.tsx",
+        "marker": "position=\"area-row-1\"",
+        "adsenseSlot": "AREA_AFTER_DATABOOK",
+        "condition": "AdSense 1 つを本文の幅いっぱい (上限 580px) に出す。PR は出さない (2026-11-12 オーナー決定)。AdSense を止めているときは出さない"
+      },
+      {
         "slot": "adsense-infeed",
         "region": "body",
         "position": "「この県の特徴を読み解く記事」の 3 件目の後",
@@ -683,15 +692,6 @@
         "devices": [
           "mobile"
         ]
-      },
-      {
-        "slot": "adsense-body-responsive",
-        "region": "body",
-        "position": "テーマの一覧の後・県のシンボルの前",
-        "source": "apps/web/src/app/areas/[areaCode]/page.tsx",
-        "marker": "position=\"area-row-1\"",
-        "adsenseSlot": "AREA_AFTER_DATABOOK",
-        "condition": "AdSense 1 つを本文の幅いっぱい (上限 580px) に出す。PR は出さない (2026-11-12 オーナー決定)。AdSense を止めているときは出さない"
       },
       {
         "slot": "adsense-body-responsive",
