@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "media-annual-participation-rate",
+  "yKey": "travel-annual-participation-rate",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/media-annual-participation-rate/values.json × r2:app/ranking/travel-annual-participation-rate/values.json",
+  "label": "テレビ・ラジオ・新聞・雑誌行動者率と旅行行動者率",
+  "pearsonR": -0.6419654229225713,
+  "axes": {
+    "x": {
+      "metricKey": "media-annual-participation-rate",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "travel-annual-participation-rate",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}
