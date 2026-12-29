@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fraud-crime-arrestees",
+  "year": "2018",
+  "unit": "人",
+  "label": "知能犯検挙人員",
+  "source": "r2:app/ranking/fraud-crime-arrestees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fraud-crime-arrestees-five-year-change-prefecture-gap --keys fraud-crime-arrestees --year 2018"
+}

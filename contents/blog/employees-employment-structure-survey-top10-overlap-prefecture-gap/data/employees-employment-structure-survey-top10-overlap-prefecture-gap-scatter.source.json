@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employees-employment-structure-survey",
+  "yKey": "additional-work-seekers",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/employees-employment-structure-survey/values.json × r2:app/ranking/additional-work-seekers/values.json",
+  "label": "雇用者数と追加就業希望者数",
+  "pearsonR": 0.9893552262881052,
+  "axes": {
+    "x": {
+      "metricKey": "employees-employment-structure-survey",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "additional-work-seekers",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}
