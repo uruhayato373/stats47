@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "compound-services-private-net-value-added",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "業種別の純付加価値額（民営・複合サービス事業）",
+  "source": "r2:app/ranking/compound-services-private-net-value-added/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-welfare-private-net-value-added-four-groups-prefecture-gap --keys compound-services-private-net-value-added --year 2020"
+}
