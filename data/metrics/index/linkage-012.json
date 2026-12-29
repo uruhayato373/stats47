@@ -5703,6 +5703,32 @@
       "themes": []
     },
     {
+      "metricKey": "major-mountain-summit-count",
+      "pageId": null,
+      "title": "主な山の山頂の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv"
+        },
+        "fetcherKey": "manual",
+        "configHash": "302c3fc3af90c676"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:major-mountain-summit-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "manufacturing-shipment-amount-per-employee",
       "pageId": null,
       "title": "製造品出荷額等",

@@ -21,7 +21,9 @@ import { writeStatsValues } from '../data/lib/stats-values-writer.mjs';
 import { assertRows, loadMetricConfig } from './ingest-source-files.mjs';
 import { ROOT, sha256, writeJson } from './lib/contracts.mjs';
 import { pdfText } from './lib/parse-culture-tourism.mjs';
-import { parseBuriedCulturalProperty } from './lib/parse-prefecture-traits.mjs';
+import {
+  parseActiveVolcanoes, parseBuriedCulturalProperty, parseHighestPoints, parseIslandCounts, parseMountainSummits,
+} from './lib/parse-prefecture-traits.mjs';
 
 const { buildRecipe } = requireTs('../../../data-configs/src/recipe.ts', import.meta.url);
 const { parseStatsValuesPayload } = requireTs('../../../stats-r2/src/schemas.ts', import.meta.url);
@@ -35,6 +37,38 @@ export const GROUPS = {
     },
     metrics: ['archaeological-site-count', 'kofun-count', 'castle-ruin-count', 'shell-mound-count'],
     build: ({ file }) => parseBuriedCulturalProperty([1, 2, 3].map((page) => pdfText(file('buried-sites.pdf'), page))),
+  },
+  activeVolcano: {
+    year: '2026',
+    files: {
+      'active-volcanoes.pdf': { url: 'https://www.data.jma.go.jp/vois/data/filing/souran/main/kakkazanrisut_b.pdf', sha256: '4766a125ce081dbeddb8fc934dc6108c321214e2157691443c813c054639c6fe' },
+    },
+    metrics: ['active-volcano-count'],
+    build: ({ file }) => ({ 'active-volcano-count': parseActiveVolcanoes([1, 2].map((page) => pdfText(file('active-volcanoes.pdf'), page)).join('\n')) }),
+  },
+  mountainSummit: {
+    year: '2026',
+    files: {
+      'mountains.csv': { url: 'https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv', sha256: '461f7c5fddc3d4a947a6acb3335e5f73e3dfb3e1f0d8a8acb285e1bcac2ca8fc' },
+    },
+    metrics: ['major-mountain-summit-count'],
+    build: ({ file }) => ({ 'major-mountain-summit-count': parseMountainSummits(fs.readFileSync(file('mountains.csv')), 1059) }),
+  },
+  highestPoint: {
+    year: '2025',
+    files: {
+      'highest-points.pdf': { url: 'https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/todofuken.pdf', sha256: 'efadd5c0acc144d83cd2bc1ce81bf8ba3c13d299feacf66cca71c08dc25ed59b' },
+    },
+    metrics: ['highest-point-elevation'],
+    build: ({ file }) => ({ 'highest-point-elevation': parseHighestPoints(pdfText(file('highest-points.pdf'), 1)) }),
+  },
+  island: {
+    year: '2022',
+    files: {
+      'islands.xlsx': { url: 'https://www.stat.go.jp/data/nenkan/75nenkan/zuhyou/y750102000.xlsx', sha256: '039d1a6619c9bf6d5e7b95393fa488476d086872df39505af6c42c3468e664ad' },
+    },
+    metrics: ['island-count'],
+    build: async ({ file }) => ({ 'island-count': await parseIslandCounts(fs.readFileSync(file('islands.xlsx'))) }),
   },
 };
 export const METRIC_KEYS = Object.values(GROUPS).flatMap((g) => g.metrics);

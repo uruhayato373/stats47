@@ -19,6 +19,7 @@ import { accommodationFoodServicesPrivateNetValueAdded } from "../../../data/met
 import { accommodationFoodServicesPrivateSales } from "../../../data/metrics/accommodation-food-services-private-sales";
 import { accountantAnnualIncome } from "../../../data/metrics/accountant-annual-income";
 import { activeJobOpeningRatio } from "../../../data/metrics/active-job-opening-ratio";
+import { activeVolcanoCount } from "../../../data/metrics/active-volcano-count";
 import { actualExpenditureWorkerHouseholdsKakei } from "../../../data/metrics/actual-expenditure-worker-households-kakei";
 import { actualExpenditureWorkerHouseholdsNationalSurvey } from "../../../data/metrics/actual-expenditure-worker-households-national-survey";
 import { actualExpenditureWorkerHouseholds } from "../../../data/metrics/actual-expenditure-worker-households";
@@ -2416,6 +2417,7 @@ import { highSchoolTeachers } from "../../../data/metrics/high-school-teachers";
 import { highSchoolTuitionAidRecipients } from "../../../data/metrics/high-school-tuition-aid-recipients";
 import { highSchoolTutoringConsumptionExpenditure } from "../../../data/metrics/high-school-tutoring-consumption-expenditure";
 import { highestMonthlyMeanDailyMaxTemperature } from "../../../data/metrics/highest-monthly-mean-daily-max-temperature";
+import { highestPointElevation } from "../../../data/metrics/highest-point-elevation";
 import { hillyAreaDirectPaymentArea } from "../../../data/metrics/hilly-area-direct-payment-area";
 import { hireTaxiOperators } from "../../../data/metrics/hire-taxi-operators";
 import { historicSiteScenicNaturalMonumentCount } from "../../../data/metrics/historic-site-scenic-natural-monument-count";
@@ -2722,6 +2724,7 @@ import { investmentExpenditureMunicipal } from "../../../data/metrics/investment
 import { investmentExpenditureRatioPrefFinance } from "../../../data/metrics/investment-expenditure-ratio-pref-finance";
 import { investmentExpensesPrefecture } from "../../../data/metrics/investment-expenses-prefecture";
 import { investmentsAndCapitalMunicipal } from "../../../data/metrics/investments-and-capital-municipal";
+import { islandCount } from "../../../data/metrics/island-count";
 import { jamConsumptionExpenditure } from "../../../data/metrics/jam-consumption-expenditure";
 import { jamConsumptionQuantity } from "../../../data/metrics/jam-consumption-quantity";
 import { japanHealthInsuranceSocietyBenefitAmountMedicalFeeDependents } from "../../../data/metrics/japan-health-insurance-society-benefit-amount-medical-fee-dependents";
@@ -3116,6 +3119,7 @@ import { maintenanceOperators } from "../../../data/metrics/maintenance-operator
 import { maintenanceRepairExpenseMunicipal } from "../../../data/metrics/maintenance-repair-expense-municipal";
 import { maintenanceRepairExpensesPrefecture } from "../../../data/metrics/maintenance-repair-expenses-prefecture";
 import { majorLakeArea } from "../../../data/metrics/major-lake-area";
+import { majorMountainSummitCount } from "../../../data/metrics/major-mountain-summit-count";
 import { malePartTimeHourlyWagePre2019 } from "../../../data/metrics/male-part-time-hourly-wage-pre2019";
 import { malePartTimeHourlyWage } from "../../../data/metrics/male-part-time-hourly-wage";
 import { maleParttimeWageUpto2019 } from "../../../data/metrics/male-parttime-wage-upto2019";
@@ -6139,6 +6143,7 @@ const METRICS: readonly MetricConfig[] = [
   accommodationFoodServicesPrivateSales,
   accountantAnnualIncome,
   activeJobOpeningRatio,
+  activeVolcanoCount,
   actualExpenditureWorkerHouseholdsKakei,
   actualExpenditureWorkerHouseholdsNationalSurvey,
   actualExpenditureWorkerHouseholds,
@@ -8536,6 +8541,7 @@ const METRICS: readonly MetricConfig[] = [
   highSchoolTuitionAidRecipients,
   highSchoolTutoringConsumptionExpenditure,
   highestMonthlyMeanDailyMaxTemperature,
+  highestPointElevation,
   hillyAreaDirectPaymentArea,
   hireTaxiOperators,
   historicSiteScenicNaturalMonumentCount,
@@ -8842,6 +8848,7 @@ const METRICS: readonly MetricConfig[] = [
   investmentExpenditureRatioPrefFinance,
   investmentExpensesPrefecture,
   investmentsAndCapitalMunicipal,
+  islandCount,
   jamConsumptionExpenditure,
   jamConsumptionQuantity,
   japanHealthInsuranceSocietyBenefitAmountMedicalFeeDependents,
@@ -9236,6 +9243,7 @@ const METRICS: readonly MetricConfig[] = [
   maintenanceRepairExpenseMunicipal,
   maintenanceRepairExpensesPrefecture,
   majorLakeArea,
+  majorMountainSummitCount,
   malePartTimeHourlyWagePre2019,
   malePartTimeHourlyWage,
   maleParttimeWageUpto2019,
