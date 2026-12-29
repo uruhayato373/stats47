@@ -65,7 +65,5 @@ export const sakeLicenseCount: MetricConfig = {
       }
     ]
   },
-  "surveyScope": "not-applicable",
-  "surveyScopeReason": "国税庁が酒税法の免許の記録から数えた業務統計で、統計調査を原典としないため",
   "isActive": false
 };

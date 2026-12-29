@@ -3418,5 +3418,24 @@
     "isActive": true,
     "createdAt": "2026-12-25 00:00:00",
     "updatedAt": "2026-12-25 00:00:00"
+  },
+  {
+    "id": "liquor-industry-survey",
+    "sourceKind": "survey",
+    "externalId": null,
+    "parentSourceId": null,
+    "name": "酒類業実態調査",
+    "organization": "国税庁",
+    "url": "https://www.nta.go.jp/taxes/sake/shiori-gaikyo/seizo_oroshiuri/index.htm",
+    "description": "国税庁が酒類の製造者と卸売業者へ調査表を配り、回答を集計する調査。結果は「酒類製造業及び酒類卸売業の概況」として公表される。任意の回答のうち有効なものだけを数える。",
+    "attributionText": null,
+    "license": null,
+    "licenseUrl": null,
+    "baseUrl": null,
+    "linkTemplate": null,
+    "displayOrder": 0,
+    "isActive": true,
+    "createdAt": "2026-12-29 00:00:00",
+    "updatedAt": "2026-12-29 00:00:00"
   }
 ]

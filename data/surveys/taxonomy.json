@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-20T03:29:27.631Z",
-  "masterSurveyCount": 180,
+  "masterSurveyCount": 181,
   "ranking": {
     "metrics": 6052,
     "activeMetrics": 5883,
-    "applicableMetrics": 5768,
+    "applicableMetrics": 5773,
     "activeApplicableMetrics": 5620,
-    "notApplicable": 284,
+    "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 5768,
+    "resolved": 5773,
     "unresolved": 0,
     "coveragePct": 100,
     "activeResolved": 5620,
@@ -4104,6 +4104,12 @@
         "healthy-life-expectancy-male-female-gap",
         "unhealthy-period-gender-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "liquor-industry-survey",
+      "rankingCount": 0,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "livestock-distribution-survey",
