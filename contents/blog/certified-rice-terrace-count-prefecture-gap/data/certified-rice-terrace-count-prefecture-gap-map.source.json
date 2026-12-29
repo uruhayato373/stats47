@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "certified-rice-terrace-count",
+  "year": "2022",
+  "unit": "か所",
+  "label": "認定棚田の数",
+  "readerLabel": "認定棚田の数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/certified-rice-terrace-count/values.json",
+  "upstream": "農林水産省「つなぐ棚田遺産」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug certified-rice-terrace-count-prefecture-gap --keys certified-rice-terrace-count --with-map",
+  "fetchedAt": "2026-12-29T00:37:03.908Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

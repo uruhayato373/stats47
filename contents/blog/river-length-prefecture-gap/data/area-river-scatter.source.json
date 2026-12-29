@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "total-area-including-northern-territories-and-takeshima",
+  "yKey": "river-length",
+  "year": "x:2024/y:2025",
+  "source": "r2:app/stats/{total-area-including-northern-territories-and-takeshima,river-length}/values.json",
+  "pearsonR": 0.93,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 総面積・縦軸 川の長さの合計) で計算した",
+  "upstream": "社会・人口統計体系、国土交通省「河川データブック2026」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "total-area-including-northern-territories-and-takeshima",
+      "year": "2024年",
+      "scale": 0.01,
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "river-length",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "river-length",
+  "year": "2025",
+  "unit": "km",
+  "label": "川の長さの合計",
+  "readerLabel": "川の長さの合計",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/river-length/values.json",
+  "upstream": "国土交通省「河川データブック2026」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug river-length-prefecture-gap --keys river-length --data-name river-length-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-29T00:37:03.919Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

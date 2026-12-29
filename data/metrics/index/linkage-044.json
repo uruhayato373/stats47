@@ -369,6 +369,30 @@
       "themes": []
     },
     {
+      "metricKey": "bathing-beach-count",
+      "pageId": null,
+      "title": "水浴場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.env.go.jp/content/000409601.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "7974033f1229b580"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bathing-beach-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cabbage-harvest-volume",
       "pageId": "ranking:cabbage-harvest-volume",
       "title": "キャベツの収穫量",

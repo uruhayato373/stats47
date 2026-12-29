@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "cultivated-land-area-paddy",
+  "yKey": "certified-rice-terrace-count",
+  "year": "x:2024/y:2022",
+  "source": "r2:app/stats/{cultivated-land-area-paddy,certified-rice-terrace-count}/values.json",
+  "pearsonR": 0.2,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 水田の面積・縦軸 認定棚田の数) で計算した",
+  "upstream": "農林水産省「耕地及び作付面積統計」、農林水産省「つなぐ棚田遺産」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "cultivated-land-area-paddy",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "certified-rice-terrace-count",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

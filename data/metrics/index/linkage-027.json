@@ -7858,6 +7858,32 @@
       "themes": []
     },
     {
+      "metricKey": "whisky-license-count",
+      "pageId": null,
+      "title": "ウイスキーの製造免許場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.nta.go.jp/publication/statistics/kokuzeicho/sake2024/pdf/08_menkyojosu.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "026d0c62bf8d4bad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:whisky-license-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "widowed-population-female-age-70-74",
       "pageId": null,
       "title": "死別人口",

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "gi-product-count",
+  "year": "2026",
+  "unit": "件",
+  "label": "GI登録産品の数",
+  "readerLabel": "GI登録産品の数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/gi-product-count/values.json",
+  "upstream": "農林水産省「地理的表示 登録産品一覧」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug gi-product-count-prefecture-gap --keys gi-product-count --with-map",
+  "fetchedAt": "2026-12-29T00:41:29.110Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

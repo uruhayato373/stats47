@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sake-license-count",
+  "year": "2024",
+  "unit": "か所",
+  "label": "清酒の製造免許場の数",
+  "readerLabel": "清酒の製造免許場の数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/sake-license-count/values.json",
+  "upstream": "国税庁「国税庁統計年報」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sake-license-count-prefecture-gap --keys sake-license-count --data-name sake-license-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-29T00:37:03.900Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

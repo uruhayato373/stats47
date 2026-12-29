@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "shell-mound-count",
+  "year": "2021",
+  "unit": "か所",
+  "label": "貝塚の数",
+  "readerLabel": "貝塚の数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/shell-mound-count/values.json",
+  "upstream": "文化庁「周知の埋蔵文化財包蔵地数」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug shell-mound-count-prefecture-gap --keys shell-mound-count --data-name shell-mound-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-29T00:41:29.093Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

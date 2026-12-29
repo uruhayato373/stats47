@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "average-temperature",
+  "yKey": "bathing-beach-count",
+  "year": "x:2024/y:2026",
+  "source": "r2:app/stats/{average-temperature,bathing-beach-count}/values.json",
+  "pearsonR": 0,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 年平均気温・縦軸 水浴場の数) で計算した",
+  "upstream": "社会・人口統計体系、環境省「水浴場の水質調査結果」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "average-temperature",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "bathing-beach-count",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}

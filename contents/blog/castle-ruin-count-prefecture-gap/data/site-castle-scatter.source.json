@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "archaeological-site-count",
+  "yKey": "castle-ruin-count",
+  "year": "2021",
+  "source": "r2:app/stats/{archaeological-site-count,castle-ruin-count}/values.json",
+  "pearsonR": 0.5,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 遺跡の数・縦軸 城館跡の数) で計算した",
+  "upstream": "文化庁「周知の埋蔵文化財包蔵地数」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "archaeological-site-count",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "castle-ruin-count",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

@@ -9,7 +9,8 @@ import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
 import { GROUPS, METRIC_KEYS, ingest } from '../ingest-prefecture-traits.mjs';
 import { loadMetricConfig } from '../ingest-source-files.mjs';
 import {
-  columnWithTotal, parseActiveVolcanoes, parseHighestPoints, parseIslandCounts, parseMountainSummits, readPrefectureNumberRows,
+  columnWithTotal, parseActiveVolcanoes, parseBeaches, parseGiProducts, parseHighestPoints, parseIslandCounts, parseLiquorLicenses,
+  parseMeisui, parseMountainSummits, parseRiverLengths, parseTanada, parseWineryCounts, readPrefectureNumberRows,
 } from '../lib/parse-prefecture-traits.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../../../../..');
@@ -110,4 +111,60 @@ test('workflow から呼べて、PDF の読み取りも入る', () => {
   assert.match(text, /- prefecture-traits/);
   assert.match(text, /prefecture-traits\) script=packages\/ops\/src\/open-data\/ingest-prefecture-traits\.mjs/);
   assert.match(text, /if: .*inputs\.ingest == 'prefecture-traits'/);
+});
+
+const full = PREFECTURES.map((p) => p.prefName);
+
+test('製造免許場数は「-」を 0 とし、指定した列だけを全国計と照らす', () => {
+  const rows = PREFECTURES.map((p, i) => `  ${spaced(p.prefName)}   Pref    ${i === 0 ? '1,002' : 2}    -    3`);
+  const text = (total) => ['(5) 都道府県別の免許場数', ...rows, '     計    Total    5    -    6', `   全 国 計 Grand Total    ${total}    -    141`].join('\n');
+  const result = parseLiquorLicenses(text('1,094'), { sake: 0, other: 1 });
+  assert.equal(result.sake.values['01000'], 1002);
+  assert.equal(result.other.values['01000'], 0);
+  assert.throws(() => parseLiquorLicenses(text('1,095'), { sake: 0 }), /公表の合計/);
+});
+
+test('ワイナリーの数は 1 行に並ぶ 2 県を読み、「-」を 0 とする', () => {
+  const cells = full.map((name, i) => `${i + 1}   ${spaced(name).replace('県', '')}   ${i === 46 ? '-' : 2}`);
+  const lines = Array.from({ length: 24 }, (_, i) => `  ${cells[i]}   ${cells[i + 24] ?? '全    国       計        92'}`);
+  const text = `表 38   都道府県別のワイナリー数\n${lines.join('\n')}`;
+  assert.equal(parseWineryCounts(text).values['47000'], 0);
+  assert.throws(() => parseWineryCounts(text.replace(/92$/, '93')), /全国計と違う/);
+});
+
+test('GI は国全体の産品と海外の産品を県に数えず、件数が違えば落とす', () => {
+  const html = '<a>都道府県別</a><a>登録番号順</a><h2>日本国</h2><td>第9号</td><h2>北海道</h2><td>第1号</td><td>第2号</td><h2>沖縄県</h2><td>第3号</td><h2>海外産品</h2><td>第4号</td><h2>第1号 - 第25号</h2><td>第1号</td>';
+  const { values, total } = parseGiProducts(html, 4);
+  assert.deepEqual([values['01000'], values['47000'], values['13000'], total], [2, 1, 0, 4]);
+  assert.throws(() => parseGiProducts(html, 5), /産品が 4/);
+  assert.throws(() => parseGiProducts(html.replace('第3号', '第2号'), 4), /2 つの県/);
+});
+
+test('名水百選は昭和と平成がそれぞれ 100 か所のときだけ通す', () => {
+  const showa = (n) => Array.from({ length: n }, (_, i) => `<td>${full[i % 47]}／某市　水${i}</td>`).join('');
+  const heisei = Array.from({ length: 100 }, (_, i) => `${full[i % 47]}   某市   水${i}`).join('\n');
+  assert.equal(parseMeisui(showa(100), `都道府県   市町村名\n${heisei}`).values['01000'], 6);
+  assert.throws(() => parseMeisui(showa(99), heisei), /昭和の名水が 99/);
+});
+
+test('棚田は 2 段組の番号がすべてそろい、部首用の文字の県名も読む', () => {
+  const text = '認定棚⽥⼀覧（計4）\n1  北海道某市  甲の棚⽥      3 ⻑野県⻑野市  丙の棚⽥\n2  ⻘森県某市  乙の棚⽥     4 ⻑崎県某市  丁の棚⽥';
+  const { values } = parseTanada(text, 4);
+  assert.deepEqual([values['01000'], values['02000'], values['20000'], values['42000']], [1, 1, 1, 1]);
+  assert.throws(() => parseTanada(text.replace('2  ⻘', '5  ⻘'), 4), /番号がそろわない/);
+});
+
+test('水浴場は 2 行に割れた県名をつなげて数え、余りがあれば落とす', () => {
+  const page = '第２表\n名    号   \n\n北海\n     1     石狩市\n道\n\n神奈\n     2     鎌倉市\n川県\n北海\n     3     小樽市\n道';
+  const { values } = parseBeaches([page], 3);
+  assert.deepEqual([values['01000'], values['14000']], [2, 1]);
+  assert.throws(() => parseBeaches([`${page}\n沖縄`], 3), /余り/);
+});
+
+test('川の長さは 2 段組の合計の列を読み、丸めを超えるずれを落とす', () => {
+  const cell = (name) => `${spaced(name).replace(/   /g, ' ').replace('県', '')}   1.0   2.0   3.0   4.0   5.0   12.0`;
+  const lines = Array.from({ length: 24 }, (_, i) => ` ${cell(full[i])}   ${full[i + 24] ? cell(full[i + 24]) : '合 計   47.0   94.0   141.0   188.0   235.0   564.1'}`);
+  const text = `4-1-3 都道府県別河川延長\n${lines.join('\n')}`;
+  assert.equal(parseRiverLengths(text).values['47000'], 12);
+  assert.throws(() => parseRiverLengths(text.replace('564.1', '570.0')), /県の和/);
 });

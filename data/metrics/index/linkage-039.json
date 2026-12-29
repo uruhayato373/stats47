@@ -1610,6 +1610,32 @@
       "themes": []
     },
     {
+      "metricKey": "certified-rice-terrace-count",
+      "pageId": null,
+      "title": "認定棚田の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.maff.go.jp/j/nousin/tanada/attach/pdf/nintei-1.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "b12875c88060616b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:certified-rice-terrace-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "child-abuse-consultation-cases-age-16-18",
       "pageId": "ranking:child-abuse-consultation-cases-age-16-18",
       "title": "児童相談所における児童虐待相談の対応件数",
