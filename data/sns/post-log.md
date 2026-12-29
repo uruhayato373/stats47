@@ -3,10 +3,11 @@
 投稿済み全件。`posted_at` 降順。
 スクリプトで自動生成 — 手編集しない (`sns-posts-store.cjs` が `insert()`/`updateById()` のたびに再生成)。
 
-**778 件** (最終更新: 2026-12-29)
+**779 件** (最終更新: 2026-12-29)
 
 | 日付 | 媒体 | コンテンツ | キャプション | URL |
 |---|---|---|---|---|
+| 2026-12-29 | 📸 Instagram | buzz-map/motion-region-kinki | 江若鉄道、篠山線、淡路交通。 近畿で1950年より後に消えた線路です。名前を覚えている路線はありますか？  くわしい数字… | [🔗](https://www.instagram.com/p/Dhh4QTQlhZk/) |
 | 2026-12-29 | ▶️ YouTube | theme/finance-black-but-tight | 赤字のまちはゼロ。なのに、なぜ財政難？｜全国1,741市区町村の決算でわかる3つの数字 | [🔗](https://www.youtube.com/watch?v=1w4Hr65GKTM) |
 | 2026-12-28 | 📸 Instagram | buzz-map/motion-local-34 | 広島県の人口を山の高さにしました。 2050年の推計では、いま人が住む1km四方の区画の21%で人口が0になります。  … | [🔗](https://www.instagram.com/reel/DhghwFyuEsK/) |
 | 2026-12-26 | 𝕏 X | buzz-map/dec26-shrine-count | 初詣を前に、神社の数を地図にしました。 宗教法人の神社が4,000社を超えるのは新潟県だけ。4,656社で、2位の兵庫県… | [🔗](https://x.com/stats47jp373/status/2136779054665572661) |
