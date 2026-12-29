@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "general-clinic-count-cosmetic-surgery",
+  "yKey": "general-clinic-count-anal-surgery",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/general-clinic-count-cosmetic-surgery/values.json × r2:app/ranking/general-clinic-count-anal-surgery/values.json",
+  "label": "診療科目別一般診療所数（美容外科）と診療科目別一般診療所数（肛門外科）",
+  "pearsonR": 0.8701731256976792,
+  "axes": {
+    "x": {
+      "metricKey": "general-clinic-count-cosmetic-surgery",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "general-clinic-count-anal-surgery",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

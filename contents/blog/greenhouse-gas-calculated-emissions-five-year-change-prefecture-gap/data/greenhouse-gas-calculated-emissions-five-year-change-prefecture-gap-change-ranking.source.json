@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "greenhouse-gas-calculated-emissions",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "tCO2"
+    },
+    {
+      "rankingKey": "greenhouse-gas-calculated-emissions",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "tCO2"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "label": "温室効果ガス算定排出量の増減",
+  "unit": "tCO2",
+  "year": "2022"
+}

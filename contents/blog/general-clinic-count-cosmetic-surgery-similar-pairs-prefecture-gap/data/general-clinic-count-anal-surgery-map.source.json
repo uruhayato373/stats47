@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-clinic-count-anal-surgery",
+  "year": "2023",
+  "unit": "施設",
+  "label": "診療科目別一般診療所数（肛門外科）",
+  "source": "r2:app/ranking/general-clinic-count-anal-surgery/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-count-cosmetic-surgery-similar-pairs-prefecture-gap --keys general-clinic-count-anal-surgery --year 2023"
+}
