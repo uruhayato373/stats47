@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "special-nursing-home-staff",
+  "yKey": "day-service-staff-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/special-nursing-home-staff/values.json × r2:app/ranking/day-service-staff-count/values.json",
+  "label": "介護老人福祉施設従事者数と通所介護従事者数",
+  "pearsonR": 0.8857558821540433,
+  "axes": {
+    "x": {
+      "metricKey": "special-nursing-home-staff",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "day-service-staff-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

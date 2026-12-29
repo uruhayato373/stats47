@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cold-medicine-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "感冒薬消費支出額",
+  "source": "r2:app/ranking/cold-medicine-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cold-medicine-consumption-expenditure-five-year-change-prefecture-gap --keys cold-medicine-consumption-expenditure --year 2025"
+}

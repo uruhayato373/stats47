@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "university-students-public",
+  "year": "2024",
+  "unit": "人",
+  "label": "大学学生数",
+  "source": "r2:app/ranking/university-students-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-students-public-four-groups-prefecture-gap --keys university-students-public --year 2024"
+}

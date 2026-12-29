@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tropical-night-days-normal",
+  "year": "2020",
+  "unit": "日",
+  "label": "日最低気温25℃以上の日数（平年値）",
+  "source": "r2:app/ranking/tropical-night-days-normal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tropical-night-days-normal-top10-overlap-prefecture-gap --keys tropical-night-days-normal --year 2020"
+}

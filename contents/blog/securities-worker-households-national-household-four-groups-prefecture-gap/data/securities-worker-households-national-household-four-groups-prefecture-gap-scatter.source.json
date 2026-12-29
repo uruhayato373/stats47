@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "securities-worker-households-national-household-survey",
+  "yKey": "housing-land-liabilities-worker-households-national-household-survey",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/securities-worker-households-national-household-survey/values.json × r2:app/ranking/housing-land-liabilities-worker-households-national-household-survey/values.json",
+  "label": "有価証券と住宅・土地のための負債",
+  "pearsonR": 0.71066232503744,
+  "axes": {
+    "x": {
+      "metricKey": "securities-worker-households-national-household-survey",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "housing-land-liabilities-worker-households-national-household-survey",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

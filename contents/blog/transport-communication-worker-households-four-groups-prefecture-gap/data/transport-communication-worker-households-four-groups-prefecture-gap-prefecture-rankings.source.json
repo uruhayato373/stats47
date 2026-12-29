@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "transport-communication-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "交通・通信",
+  "source": "r2:app/ranking/transport-communication-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug transport-communication-worker-households-four-groups-prefecture-gap --keys transport-communication-worker-households --year 2024"
+}

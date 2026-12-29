@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "rent-per-tatami-company-housing",
+  "year": "2023",
+  "unit": "円",
+  "label": "専用住宅の1畳当たり家賃（給与住宅）",
+  "source": "r2:app/ranking/rent-per-tatami-company-housing/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug rent-per-tatami-company-housing-difference-prefecture-gap --keys rent-per-tatami-company-housing --year 2023"
+}

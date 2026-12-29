@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "stress-or-worry-rate-12plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "悩みやストレスがある人の割合",
+  "source": "r2:app/ranking/stress-or-worry-rate-12plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug worry-consult-family-rate-12plus-four-groups-prefecture-gap --keys stress-or-worry-rate-12plus --year 2022"
+}

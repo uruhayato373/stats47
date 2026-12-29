@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "production-process-worker-rate",
+  "year": "2020",
+  "unit": "％",
+  "label": "生産工程の仕事に就く人の割合",
+  "source": "r2:app/ranking/production-process-worker-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug production-process-worker-rate-four-groups-prefecture-gap --keys production-process-worker-rate --year 2020"
+}

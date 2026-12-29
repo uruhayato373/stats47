@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "voluntary-auto-insurance-premiums",
+  "yKey": "voluntary-car-insurance-rate-vehicle",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "千円 × ％",
+  "source": "r2:app/ranking/voluntary-auto-insurance-premiums/values.json × r2:app/ranking/voluntary-car-insurance-rate-vehicle/values.json",
+  "label": "任意自動車保険契約保険料と任意自動車保険普及率",
+  "pearsonR": 0.5628550193793282,
+  "axes": {
+    "x": {
+      "metricKey": "voluntary-auto-insurance-premiums",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "voluntary-car-insurance-rate-vehicle",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

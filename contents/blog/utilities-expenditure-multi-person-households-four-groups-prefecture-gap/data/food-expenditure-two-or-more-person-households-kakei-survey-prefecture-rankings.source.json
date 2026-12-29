@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-expenditure-two-or-more-person-households-kakei-survey",
+  "year": "2025",
+  "unit": "円",
+  "label": "食料費（二人以上の世帯）",
+  "source": "r2:app/ranking/food-expenditure-two-or-more-person-households-kakei-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug utilities-expenditure-multi-person-households-four-groups-prefecture-gap --keys food-expenditure-two-or-more-person-households-kakei-survey --year 2025"
+}

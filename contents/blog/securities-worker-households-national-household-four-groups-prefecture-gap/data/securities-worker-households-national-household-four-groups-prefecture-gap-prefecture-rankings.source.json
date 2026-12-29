@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "securities-worker-households-national-household-survey",
+  "year": "2019",
+  "unit": "千円",
+  "label": "有価証券",
+  "source": "r2:app/ranking/securities-worker-households-national-household-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug securities-worker-households-national-household-four-groups-prefecture-gap --keys securities-worker-households-national-household-survey --year 2019"
+}
