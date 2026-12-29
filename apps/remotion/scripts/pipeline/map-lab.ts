@@ -45,7 +45,8 @@ export function base(ratio: Ratio) {
     if (lon < 129.5 && lat < 28) return lon > 122 ? okinawa(lon, lat) : null;
     return lat < 30 ? null : main(lon, lat);
   };
-  return { prefs: [...geo.mainland, ...(geo.inset ?? [])].map((p) => p.d), place };
+  const shapes = [...geo.mainland, ...(geo.inset ?? [])];
+  return { prefs: shapes.map((p) => p.d), land: shapes.map((p) => ({ code: to2DigitPrefCode(p.code), d: p.d })), place };
 }
 
 type Cell = { w: number; s: number; e: number; n: number; now: number; next: number };
@@ -115,19 +116,22 @@ export async function half(load: Load): Promise<HalfProps> {
   return { prefs, ...d, areaShare: Math.round((area / 377975) * 1000) / 10 };
 }
 
+let centres: Map<string, [number, number]> | null = null;
+/** 県の動きの起点。沖縄県は島が離れているので那覇市、東京都は島しょ部を除くため都庁の位置を使う。 */
+export function spotOf(place: ReturnType<typeof base>['place'], code: string) {
+  centres ??= new Map((topologyFeatures(topology()).features as Feature[]).map((f) => [prefCodeFromTopoProperties(f.properties)!, geoCentroid(f)]));
+  const [lon, lat] = FLOW_SPOTS[code] ?? centres.get(code)!;
+  const p = place(lon, lat);
+  need(p, '位置 ' + code);
+  return { x: p![0], y: p![1] };
+}
+
 export async function flow(load: Load, code: string): Promise<FlowProps> {
   const data = json(await load('app/migration-flow/' + code + '.json'));
   const sum = (k: 'inflow' | 'outflow') => data.partners.reduce((s: number, p: Record<string, number>) => s + p[k], 0);
   need(data.partners.length === PREFECTURE_COUNT - 1 && sum('inflow') === data.totals.inflow && sum('outflow') === data.totals.outflow, '移動数の合計');
   const { prefs, place } = base('916');
-  const centres = new Map((topologyFeatures(topology()).features as Feature[]).map((f) => [prefCodeFromTopoProperties(f.properties)!, geoCentroid(f)]));
-  const at = (code: string) => {
-    // 沖縄県は島が離れているので那覇市、東京都は島しょ部を除くため都庁の位置を使う。
-    const [lon, lat] = FLOW_SPOTS[code] ?? centres.get(code)!;
-    const p = place(lon, lat);
-    need(p, '位置 ' + code);
-    return { x: p![0], y: p![1] };
-  };
+  const at = (code: string) => spotOf(place, code);
   return {
     prefs, year: data.year, inflow: data.totals.inflow, outflow: data.totals.outflow, name: data.focusName, tokyo: at(code),
     // 点の数が県の大きさによらず見やすい量になるよう、1点の人数を変える。

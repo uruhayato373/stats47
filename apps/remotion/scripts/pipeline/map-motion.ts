@@ -25,6 +25,7 @@ import { INSET } from '../../src/features/sns-review/inset';
 import { dense, hundred, HUNDRED_KEYS, networksRegion, terrain, TERRAIN_KEYS } from './map-expand';
 import { base, flow, gone, half, networksVideo, peaks, SIZE_KEYS, sizes, sizesOf } from './map-lab';
 import { aerial, AERIAL_KEYS, codeOf as cityCode, FRAME, local, PREF_NAMES, region, REGION_KEYS, STATION_KEYS, stations, versus, VERSUS_PAIRS, village } from './map-lab2';
+import { ages, cargo, hubs, morning, paths, swarm } from './map-moves';
 
 const root = path.resolve(import.meta.dirname ?? __dirname, '../../../..');
 const out = path.join(root, '.local/video-review');
@@ -312,6 +313,8 @@ async function quiz(id: string): Promise<QuizProps> {
 }
 
 async function main() {
+  // 途中で止まっても正常終了に見えないよう、最後まで進んだときだけ 0 にする。
+  process.exitCode = 1;
   fs.mkdirSync(cache, { recursive: true });
   fs.mkdirSync(out, { recursive: true });
   const only = process.argv.find((a) => a.startsWith('--only='))?.slice(7);
@@ -322,11 +325,14 @@ async function main() {
   const makers: Record<string, () => Promise<object>> = {
     flood: () => flood('16', ['16']), zoom: () => zoom('13'), quiz: () => quiz('zaisei'),
     peaks: () => peaks(load), flow: () => flow(load, '13'), networks: () => networksVideo(load),
+    swarm: () => swarm(load), hubs: () => hubs(load), ages: () => ages(load), morning: () => morning(load), cargo: () => cargo(load), paths: () => paths(load),
     half: () => half(load), sizes: () => sizes(load), gone: () => gone(load),
     stations: () => stations('tokyo'), versus: () => versus(load, '11-12'), village: () => village(load), aerial: () => aerial(load, cache, 'hidaka'),
     ...each('region', [...REGION_KEYS, ...PREFS.filter((c) => !isOkinawaAreaCode(c))], (k) => region(load, k)),
     ...each('local', PREFS, (k) => local(load, k)),
     ...each('flow', others, (k) => flow(load, k)),
+    ...each('ages', PREFS, (k) => ages(load, k)),
+    ...each('paths', PREFS, (k) => paths(load, k)),
     ...each('zoom', others, (k) => zoom(k)),
     ...each('flood', PREFS.filter((c) => c !== TOYAMA), (k) => flood(k, PREFS)),
     ...each('quiz', Object.keys(QUIZZES).filter((k) => k !== 'zaisei'), quiz),
@@ -353,6 +359,12 @@ async function main() {
         const data = await makers[name]();
         const options = { serveUrl, inputProps: { kind, data }, puppeteerInstance: browser, chromiumOptions: { gl: 'angle' as const } };
         const composition = await selectComposition({ ...options, id: 'MapMotion' });
+        const frames = process.argv.find((v) => v.startsWith('--frames='))?.slice(9).split(',').map(Number);
+        if (frames) {
+          for (const s of frames) if (s * composition.fps < composition.durationInFrames) await renderStill({ ...options, composition, frame: Math.round(s * composition.fps), output: path.join(cache, `check-${name}-${s}.png`), scale: 0.4 });
+          console.log('OK', name, '静止画');
+          continue;
+        }
         if (stills.includes(kind)) await renderStill({ ...options, composition, output: file });
         else await renderMedia({ ...options, composition, codec: 'h264', outputLocation: file, muted: true, concurrency: 4 });
         // 図形などの大きい入力を除いた、画面に出る数だけを残す。
@@ -369,6 +381,7 @@ async function main() {
       }
     }
     need(!failed.length, '作れなかったもの ' + failed.join());
+    process.exitCode = 0;
   } finally {
     await browser.close({ silent: true });
     fs.rmSync(serveUrl, { recursive: true, force: true });

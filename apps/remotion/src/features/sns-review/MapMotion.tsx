@@ -9,6 +9,8 @@ import { Flow, Gone, Half, Networks, Peaks, Sizes } from './MapLab';
 import type { FlowProps, HalfProps, NetworksProps, PeaksProps, SizesProps } from './MapLab';
 import { Aerial, Local, Region, Stations, Versus, Village } from './MapLab2';
 import type { AerialProps, LocalProps, RegionProps, StationsProps, VersusProps, VillageProps } from './MapLab2';
+import { Ages, Cargo, Hubs, Morning, Paths, Swarm } from './Moves';
+import type { AgesProps, CargoProps, HubsProps, MorningProps, PathsProps, SwarmProps } from './Moves';
 import { blue, c, during, FPS, gold, InsetFrame, pink, ramp, Source, Title } from './motion-kit';
 
 export type FloodProps = { name: string; omitted: string; land: string[]; zone: string; points: { x: number; y: number; hit: boolean; shown: boolean }[]; nationalShare: number };
@@ -31,7 +33,9 @@ type Props = { kind: 'flood'; data: FloodProps } | { kind: 'zoom'; data: ZoomPro
   | { kind: 'half'; data: HalfProps } | { kind: 'sizes'; data: SizesProps } | { kind: 'gone'; data: NetworksProps }
   | { kind: 'local'; data: LocalProps } | { kind: 'stations'; data: StationsProps } | { kind: 'versus'; data: VersusProps }
   | { kind: 'dense'; data: DenseProps } | { kind: 'hundred'; data: HundredProps } | { kind: 'terrain'; data: TerrainProps }
-  | { kind: 'village'; data: VillageProps } | { kind: 'aerial'; data: AerialProps } | { kind: 'region'; data: RegionProps };
+  | { kind: 'village'; data: VillageProps } | { kind: 'aerial'; data: AerialProps } | { kind: 'region'; data: RegionProps }
+  | { kind: 'swarm'; data: SwarmProps } | { kind: 'hubs'; data: HubsProps } | { kind: 'ages'; data: AgesProps }
+  | { kind: 'morning'; data: MorningProps } | { kind: 'cargo'; data: CargoProps } | { kind: 'paths'; data: PathsProps };
 /** 1枚画像は 4:5。X と Instagram の両方で切れずに出る。 */
 export const STILLS = ['half', 'sizes', 'gone', 'region', 'dense'];
 
@@ -179,9 +183,15 @@ function Quiz({ data, t }: { data: QuizProps; t: number }) {
   );
 }
 
-const seconds: Record<string, number> = { flood: 11, zoom: 10, quiz: 12, peaks: 14, flow: 12, networks: 14, local: 10, stations: 13, versus: 15, village: 12, aerial: 12, hundred: 11, terrain: 11 };
+const seconds: Record<string, number> = { flood: 11, zoom: 10, quiz: 12, peaks: 14, flow: 12, networks: 14, local: 10, stations: 13, versus: 15, village: 12, aerial: 12, hundred: 11, terrain: 11, swarm: 12.5, hubs: 11.5, ages: 15.5, morning: 14, cargo: 12.5, paths: 13.5 };
 function scene(props: Props, t: number) {
   switch (props.kind) {
+    case 'swarm': return <Swarm data={props.data} t={t} />;
+    case 'hubs': return <Hubs data={props.data} t={t} />;
+    case 'ages': return <Ages data={props.data} t={t} />;
+    case 'morning': return <Morning data={props.data} t={t} />;
+    case 'cargo': return <Cargo data={props.data} t={t} />;
+    case 'paths': return <Paths data={props.data} t={t} />;
     case 'flood': return <Flood data={props.data} t={t} />;
     case 'zoom': return <Zoom data={props.data} t={t} />;
     case 'quiz': return <Quiz data={props.data} t={t} />;
