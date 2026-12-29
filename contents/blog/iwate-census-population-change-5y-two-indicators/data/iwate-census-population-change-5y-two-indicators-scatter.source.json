@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "census-population-change-5y",
+  "yKey": "vacant-housing-rate-for-rent",
+  "xYear": "2025年",
+  "yYear": "2023年",
+  "year": "2025",
+  "unit": "人 × ％",
+  "source": "r2:app/municipalities/ranking/census-population-change-5y/values.json × r2:app/municipalities/ranking/vacant-housing-rate-for-rent/values.json",
+  "displaySources": [
+    {
+      "label": "国勢調査"
+    },
+    {
+      "label": "住宅・土地統計調査"
+    }
+  ],
+  "label": "岩手県 5年間の人口増減数と賃貸用の空き家率",
+  "pearsonR": -0.49577101001729573,
+  "expectedPointCount": 19,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

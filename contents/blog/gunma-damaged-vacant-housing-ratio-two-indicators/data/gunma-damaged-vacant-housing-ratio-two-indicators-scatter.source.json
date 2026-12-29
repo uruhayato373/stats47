@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "damaged-vacant-housing-ratio",
+  "yKey": "moving-out-rate",
+  "xYear": "2023年",
+  "yYear": "2020年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/damaged-vacant-housing-ratio/values.json × r2:app/municipalities/ranking/moving-out-rate/values.json",
+  "displaySources": [
+    {
+      "label": "住宅・土地統計調査"
+    },
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "群馬県 腐朽・破損のある空き家の割合と転出率",
+  "pearsonR": -0.44507884729620484,
+  "expectedPointCount": 18,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}
