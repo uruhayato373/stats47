@@ -1762,6 +1762,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 2026-12-26: data/metrics/suicides-per-100k.ts の題が「自殺者数」のため、率の図が件数の題で作られる。population-migration の未使用 social-vs-natural-scatter.json は縦軸が人口増減率なのに自然増減率と表示。overnight-guests-inbound-recovery に本文で使わない accommodation-type-trend.svg が残る
 - **観測 (2026-12-27)** 未公開2,800本の一括検査: 本文の金額が「1,091,434,717千円」のように統計の単位のまま残り、億円で描いた図と食い違う原稿が176本あった (機械で換算して修正済み)。執筆プロンプトにも quality-gate にも、桁の大きい千円・百万円表記を止める決まりが無いので、同じ書き方が再発しうる
 - **観測 (2026-12-29)** 12/26 の note の表紙計測が記事 0 件で終わっていた (cover-metrics-latest.json は status incomplete・metrics_invalid)。元の data/note/dashboard/latest.json は、台帳にある記事 8 件が一覧に無い (catalog_article_missing) のと、件数が null (invalid_count: null) の 2 種類の指摘を持つ。前回 12/19 の表紙の値は 1200270355 の版に残る。次の土曜の計測で再発するかを見て、読み取り側の null の扱いを直す
+- **観測 (2026-12-29)** 県×テーマの解説 2,379 件のうち 799 件 (少子高齢化・医療・地方財政・人口動態など 16 テーマの全県、県のトップ 38 件、建設業の全国版 1 件) が、配信値の年か指標の変更で監査に落ち、次のデプロイで更新されない。落ちた解説の古い本文は R2 に残り 200 を返す。確認: packages/ranking/src/scripts/generate-area-theme-commentary.ts を公開 R2 で実行。10 テーマの章ごとの解説 (2,187 章) は content/theme-chapter-commentary の 625d2c4891 にあり未公開。残る 14 テーマは 2027-01-07 (漁業は 02-11) の判定後に --chapters で広げる
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
@@ -1811,6 +1812,7 @@ updated: 2026-12-15
 - **観測 (2026-12-28)** 公開一覧を作る generate-known-ranking-keys.ts は app/stats の値だけを確かめ、ページが読む app/ranking/<key>/values.json を確かめない。値が無いまま一覧に載るとページは例外で500になる (population-weighted-density を手元で開いて確認)。配信用の値の有無も条件に足す。あわせて ranking-ogp-new-keys.yml が 2026-12-26 11:39 に定期実行6本とまとめて手動停止されていて、公開一覧を develop に入れても画像が自動で作られない。停止の理由の記録は見つからず、19指標の画像は generate-ogp-images.yml で作った
 - **観測 (2026-12-28)** 公開一覧の検査漏れは直した。generate-known-ranking-keys.ts は、ページが読む配信用の値 (app/ranking/<key>/values.json) も無ければ載せない (判定は r2-presence.ts の checkRankingPublishable、テスト5件)。公開中の5,294件で作り直して増減0件。残りは ranking-ogp-new-keys.yml の手動停止の扱い
 - **観測 (2026-12-29)** 2026-12-29: 管理画面 /site/rankings の HTML が 14.7MB あり (開発サーバーを curl で実測)、admin の e2e を並列で流すと 90 秒の時間切れで落ちた。単独なら 2〜7 秒で通る。一覧の渡し方を軽くする
+- **観測 (2026-12-29)** core.hooksPath が空で、Mac の本体と worktree のコミットで .husky/pre-commit が動いていない (git config core.hooksPath の出力が空、.git/hooks も空)。local-environment.md の記述と合わない。npm の prepare で設定するか、設定し忘れを検査で知らせる
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
