@@ -5719,3 +5719,11 @@ b3002-gP03-a1-12291056,2026-12-29,ibaraki-occupation-engineer-workers-municipali
 b3002-gP03-a1-12291056,2026-12-29,tochigi-municipal-bonds-outstanding-municipalities,claude-sonnet,claude-sonnet,low,2,2,27749,12158,0.2326,pass,REVISE,95
 b3002-gP03-a1-12291056,2026-12-29,yamagata-vacant-housing-ratio-municipal-gap,claude-sonnet,claude-sonnet,low,2,2,28222,15148,0.2644,pass,REVISE,117
 b3002-gP03-a1-12291056,2026-12-29,gunma-general-clinic-count-per-100km2-two-indicators,claude-sonnet,claude-sonnet,low,4,1,42772,28123,0.4523,reject,REVISE,204
+b3005-pilot2,2026-12-29,tokyo-vs-osaka-comparison,claude-sonnet,claude-sonnet,low,2,2,28483,11419,0.2281,pass,REVISE,81
+b3005-pilot2,2026-12-29,tottori-vs-shimane-comparison,claude-sonnet,claude-sonnet,low,2,2,27215,12418,0.2330,pass,PASS,89
+b3005-pilot2,2026-12-29,hokkaido-vs-okinawa-comparison,claude-sonnet,claude-sonnet,low,2,2,28046,12265,0.2348,pass,PASS,87
+b3005-pilot2,2026-12-29,saitama-vs-chiba-comparison,claude-sonnet,claude-sonnet,low,3,3,45625,26623,0.4487,pass,PASS,193
+b3003-gL01-c1-12291116,2026-12-29,bank-personal-deposit-long-term-growth-by-prefecture,claude-sonnet,claude-sonnet,medium,2,2,31907,15896,0.2512,pass,PASS,120
+b3001-gC02-c1-12291105,2026-12-29,general-clinic-count-diabetes-metabolic-medicine-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38672,19080,0.3017,pass,REVISE,148
+b3001-gC02-c1-12291105,2026-12-29,health-checkup-recipients-lifestyle-diseases-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37323,24646,0.3524,pass,PASS,186
+b3001-gC02-c1-12291105,2026-12-29,media-annual-participation-rate-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,2,72833,37442,0.6184,pass,PASS,261
