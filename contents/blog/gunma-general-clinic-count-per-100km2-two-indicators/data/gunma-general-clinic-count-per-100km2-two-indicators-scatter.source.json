@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "general-clinic-count-per-100km2",
+  "yKey": "net-migration-aged-65-plus",
+  "xYear": "2023年",
+  "yYear": "2025年",
+  "year": "2023",
+  "unit": "施設 × 人",
+  "source": "r2:app/municipalities/ranking/general-clinic-count-per-100km2/values.json × r2:app/municipalities/ranking/net-migration-aged-65-plus/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    },
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ],
+  "label": "群馬県 一般診療所数と転入超過数",
+  "pearsonR": 0.6999507612256879,
+  "expectedPointCount": 35,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}
