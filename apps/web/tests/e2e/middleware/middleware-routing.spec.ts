@@ -95,12 +95,8 @@ test.describe("Middleware ルーティング", () => {
     test("/ranking/healthy-life-expectancy-male は 200（known key）", async ({ request }) => {
       // dev server 初回レンダリングが重いページのため長めに取る
       test.setTimeout(90_000);
-      // D1 binding が無い環境では skip（local D1 にデータが必要）
       const res = await request.get(`${BASE}/ranking/healthy-life-expectancy-male`, { maxRedirects: 0, timeout: 60_000 });
-      expect([200, 410]).toContain(res.status());
-      if (res.status() === 410) {
-        test.skip(true, "known-ranking-keys.ts にデータが無いスキーマ差分の可能性。local DB を最新化してから再実行");
-      }
+      expect(res.status()).toBe(200);
     });
 
     test("/ranking/nonexistent-ranking-xxx は 410", async ({ request }) => {

@@ -33,6 +33,7 @@ updated: 2026-12-15
 - **完了条件** 期限切れの記録が 0 件で、日付を 2027-01-01 にして 3 つの検査が通る。
 - **起票元** content-week の検査 (2026-12-25)
 - **観測 (2026-12-26)** 2026-12-26 の調査結果 (書き換えは未着手。3 つの検査は今日の日付では全て合格)。**もう該当が無い (消す)**: backlog-loop-daily.yml の continue-on-error、product-factory の note-channel.test.ts の除外。**件数を下げる**: deploy-workers.yml 3→1、render-test-contract.mts 9→7、no-unit-on-pinned-axes 10→8。**設定の除外行ごと消せる**: category の integration の 2 行 (該当テスト 0 件)、gis の `**/integration.test.ts` (該当 0 件)、web の `**/tests/visual/**` (ディレクトリが無い)。**直せば消せる候補**: middleware-routing.spec.ts の飛ばし (廃止した D1 が前提。200 を必ず求める形に直す)、security-scan.yml の CodeQL (週次と手動だけになり、直近 4 回は成功)。**理由を確かめて期限を延ばす候補**: 残りの continue-on-error、admin の media.spec、responsive-layout、geoshape の実通信テスト、gis の `*.integration.test.ts` (手元の生成物が要る low-elevation も対象)、estat-api の manual-download、Playwright と描画テストの分担、meta-missing 7 件。**未確認**: 警告 9 件のうち no-adoption-criteria・polarity-unassigned・unit-vocab の今の実数 (検査は増加なしで合格)。検査は合計 3 分ほどかかるので背景で回す
+- **観測 (2026-12-29)** ブランチ content/blog1000-next で是正した。例外は26→19件 (該当の無い7件を消し、deploy-workers 3→1・描画テスト 9→7)、no-unit-on-pinned-axes 10→8、残りは理由を確かめて 2027-03-31 まで延長。日付を 2027-01-01 に見せて3つの検査が全て合格。develop へ送るまでこのカードは閉じない。middleware-routing の E2E (健康寿命のページは必ず 200) は CI で初めて走る
 
 ### [CONTENT-WEEK-RELEASE-01] コンテンツ拡充の成果 (指標100件・県内ランキング6,420ページ) を R2 と本番へ反映する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-24] [期日:2027-01-21] [領域:データ]
