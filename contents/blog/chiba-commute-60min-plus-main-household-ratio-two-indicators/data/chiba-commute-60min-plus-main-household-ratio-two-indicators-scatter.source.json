@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "commute-60min-plus-main-household-ratio",
+  "yKey": "young-population-ratio",
+  "xYear": "2023年",
+  "yYear": "2025年",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/commute-60min-plus-main-household-ratio/values.json × r2:app/municipalities/ranking/young-population-ratio/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "千葉県 通勤時間が1時間以上の世帯の割合と15歳未満人口割合",
+  "pearsonR": 0.6686474844781943,
+  "expectedPointCount": 40,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}
