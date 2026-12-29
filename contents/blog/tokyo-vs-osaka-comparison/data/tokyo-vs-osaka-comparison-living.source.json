@@ -1,0 +1,27 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "annual-income-per-household",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "consumer-price-difference-index-food",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "（全国=100）"
+    },
+    {
+      "rankingKey": "active-job-opening-ratio",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "倍"
+    }
+  ],
+  "formula": "指標ごとの2県の値 (単位の換算だけ)",
+  "label": "東京と大阪の暮らしのお金と時間",
+  "unit": "指標ごと",
+  "year": "2025"
+}

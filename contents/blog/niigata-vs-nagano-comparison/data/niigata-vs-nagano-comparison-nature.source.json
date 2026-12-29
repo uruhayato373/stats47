@@ -1,0 +1,27 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "annual-sunshine-duration",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "時間"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "total-overnight-guests-foreign",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人泊"
+    }
+  ],
+  "formula": "指標ごとの2県の値 (単位の換算だけ)",
+  "label": "新潟と長野の気候と産業",
+  "unit": "指標ごと",
+  "year": "2024"
+}
