@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "dental-checkup-guidance-person-days-pregnant",
-  "year": "2020",
-  "unit": "人",
-  "label": "歯科健診・保健指導延人員",
-  "source": "r2:app/ranking/dental-checkup-guidance-person-days-pregnant/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap --keys dental-checkup-guidance-person-days-pregnant --year 2020"
-}

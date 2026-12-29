@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "life-insurance-worker-households-national-household-survey",
-  "year": "2019",
-  "unit": "千円",
-  "label": "生命保険など（二人以上の世帯のうち勤労者世帯・全国家計構造調査）",
-  "source": "r2:app/ranking/life-insurance-worker-households-national-household-survey/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug life-insurance-two-or-more-person-households-similar-pairs-prefecture-gap --keys life-insurance-worker-households-national-household-survey --year 2019"
-}

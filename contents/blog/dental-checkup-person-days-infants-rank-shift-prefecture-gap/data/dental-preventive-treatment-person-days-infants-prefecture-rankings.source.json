@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "dental-preventive-treatment-person-days-infants",
-  "year": "2023",
-  "unit": "人",
-  "label": "歯科予防処置延人員",
-  "source": "r2:app/ranking/dental-preventive-treatment-person-days-infants/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-checkup-person-days-infants-rank-shift-prefecture-gap --keys dental-preventive-treatment-person-days-infants --year 2023"
-}

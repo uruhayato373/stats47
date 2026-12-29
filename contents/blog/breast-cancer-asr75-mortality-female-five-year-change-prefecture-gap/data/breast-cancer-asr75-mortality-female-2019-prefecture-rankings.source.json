@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "breast-cancer-asr75-mortality-female",
-  "year": "2019",
-  "unit": "人/10万人",
-  "label": "乳がん 75歳未満年齢調整死亡率",
-  "source": "r2:app/ranking/breast-cancer-asr75-mortality-female/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug breast-cancer-asr75-mortality-female-five-year-change-prefecture-gap --keys breast-cancer-asr75-mortality-female --year 2019"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "fire-related-personnel-count-per-100k",
-  "year": "2022",
-  "unit": "人",
-  "label": "消防関係人員数",
-  "source": "r2:app/ranking/fire-related-personnel-count-per-100k/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-related-personnel-count-per-100k-top10-overlap-prefecture-gap --keys fire-related-personnel-count-per-100k --year 2022"
-}

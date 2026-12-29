@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "icu-bed-count",
-  "year": "2023",
-  "unit": "床",
-  "label": "ICUの病床数",
-  "source": "r2:app/ranking/icu-bed-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug icu-bed-count-rank-shift-prefecture-gap --keys icu-bed-count --year 2023"
-}

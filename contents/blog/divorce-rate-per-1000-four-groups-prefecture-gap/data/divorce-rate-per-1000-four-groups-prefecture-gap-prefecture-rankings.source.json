@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "divorce-rate-per-1000",
-  "year": "2022",
-  "unit": "‰",
-  "label": "離婚率",
-  "source": "r2:app/ranking/divorce-rate-per-1000/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug divorce-rate-per-1000-four-groups-prefecture-gap --keys divorce-rate-per-1000 --year 2022"
-}

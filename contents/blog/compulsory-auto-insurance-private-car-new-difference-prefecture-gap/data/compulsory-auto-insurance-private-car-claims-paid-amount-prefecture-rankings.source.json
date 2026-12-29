@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "compulsory-auto-insurance-private-car-claims-paid-amount",
-  "year": "2023",
-  "unit": "円",
-  "label": "自動車損害賠償責任保険自家用乗用車保険金支払金額",
-  "source": "r2:app/ranking/compulsory-auto-insurance-private-car-claims-paid-amount/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug compulsory-auto-insurance-private-car-new-difference-prefecture-gap --keys compulsory-auto-insurance-private-car-claims-paid-amount --year 2023"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "national-health-insurance-consultation-rate",
-  "year": "2023",
-  "unit": "件/千人",
-  "label": "国民健康保険被保険者受診率",
-  "source": "r2:app/ranking/national-health-insurance-consultation-rate/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-health-insurance-medical-cost-count-top10-overlap-prefecture-gap --keys national-health-insurance-consultation-rate --year 2023"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "fire-station-count",
-  "year": "2024",
-  "unit": "署",
-  "label": "消防本部・署数",
-  "source": "r2:app/ranking/fire-station-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-station-count-top10-overlap-prefecture-gap --keys fire-station-count --year 2024"
-}

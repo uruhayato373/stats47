@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "daikon-harvest-volume",
-  "year": "2022",
-  "unit": "t",
-  "label": "だいこんの収穫量",
-  "source": "r2:app/ranking/daikon-harvest-volume/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carrot-harvest-volume-similar-pairs-prefecture-gap --keys daikon-harvest-volume --year 2022"
-}

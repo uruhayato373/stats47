@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "biscuit-consumption-expenditure",
-  "year": "2000",
-  "unit": "円",
-  "label": "ビスケット消費支出額",
-  "source": "r2:app/ranking/biscuit-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug biscuit-consumption-expenditure-top-prefecture-history --keys biscuit-consumption-expenditure --year 2000"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "national-pension-benefit-total-amount",
-  "year": "2022",
-  "unit": "千円",
-  "label": "国民年金受給権者年金総額",
-  "source": "r2:app/ranking/national-pension-benefit-total-amount/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-pension-benefit-total-amount-similar-pairs-prefecture-gap --keys national-pension-benefit-total-amount --year 2022"
-}

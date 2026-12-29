@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "city-planning-expense-municipal",
-  "year": "2022",
-  "unit": "千円",
-  "label": "都市計画費（市町村財政）",
-  "source": "r2:app/ranking/city-planning-expense-municipal/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug city-planning-expense-municipal-four-groups-prefecture-gap --keys city-planning-expense-municipal --year 2022"
-}

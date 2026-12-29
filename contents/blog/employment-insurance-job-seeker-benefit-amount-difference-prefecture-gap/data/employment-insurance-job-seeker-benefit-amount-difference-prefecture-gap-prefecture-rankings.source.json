@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "employment-insurance-job-seeker-benefit-amount",
-  "year": "2023",
-  "unit": "円",
-  "label": "雇用保険求職者給付支給額",
-  "source": "r2:app/ranking/employment-insurance-job-seeker-benefit-amount/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap --keys employment-insurance-job-seeker-benefit-amount --year 2023"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "bullying-resolved-cases",
-  "year": "2023",
-  "unit": "件",
-  "label": "都道府県別いじめの現在の状況",
-  "source": "r2:app/ranking/bullying-resolved-cases/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug bullying-resolved-cases-top10-overlap-prefecture-gap --keys bullying-resolved-cases --year 2023"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "convenience-store-sales-yoy",
-  "year": "2014",
-  "unit": "百万円",
-  "label": "コンビニエンスストア販売額（確報旧表）",
-  "source": "r2:app/ranking/convenience-store-sales-yoy/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug convenience-store-sales-yoy-five-year-change-prefecture-gap --keys convenience-store-sales-yoy --year 2014"
-}

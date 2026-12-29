@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "national-pension-insured-count",
-  "year": "2022",
-  "unit": "人",
-  "label": "国民年金被保険者数",
-  "source": "r2:app/ranking/national-pension-insured-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-pension-beneficiary-count-difference-prefecture-gap --keys national-pension-insured-count --year 2022"
-}

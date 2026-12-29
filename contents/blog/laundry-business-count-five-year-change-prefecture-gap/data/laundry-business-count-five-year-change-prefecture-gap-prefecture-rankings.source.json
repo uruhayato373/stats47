@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "laundry-business-count",
-  "year": "2023",
-  "unit": "施設",
-  "label": "クリーニング業数",
-  "source": "r2:app/ranking/laundry-business-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug laundry-business-count-five-year-change-prefecture-gap --keys laundry-business-count --year 2023"
-}

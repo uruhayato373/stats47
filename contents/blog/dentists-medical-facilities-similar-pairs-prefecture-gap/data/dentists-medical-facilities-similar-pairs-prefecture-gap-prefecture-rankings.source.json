@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "dentists-medical-facilities",
-  "year": "2022",
-  "unit": "人",
-  "label": "医療施設歯科医師数",
-  "source": "r2:app/ranking/dentists-medical-facilities/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dentists-medical-facilities-similar-pairs-prefecture-gap --keys dentists-medical-facilities --year 2022"
-}

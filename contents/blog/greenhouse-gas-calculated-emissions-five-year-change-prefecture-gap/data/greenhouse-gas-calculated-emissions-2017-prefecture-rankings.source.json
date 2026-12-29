@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "greenhouse-gas-calculated-emissions",
-  "year": "2017",
-  "unit": "tCO2",
-  "label": "温室効果ガス算定排出量",
-  "source": "r2:app/ranking/greenhouse-gas-calculated-emissions/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap --keys greenhouse-gas-calculated-emissions --year 2017"
-}

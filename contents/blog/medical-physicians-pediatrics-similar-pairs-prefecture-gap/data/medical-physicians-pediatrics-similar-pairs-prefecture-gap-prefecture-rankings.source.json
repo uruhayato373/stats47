@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "medical-physicians-pediatrics",
-  "year": "2024",
-  "unit": "人",
-  "label": "小児科の医師数",
-  "source": "r2:app/ranking/medical-physicians-pediatrics/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-physicians-pediatrics-similar-pairs-prefecture-gap --keys medical-physicians-pediatrics --year 2024"
-}

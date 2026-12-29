@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "medical-physicians-obstetrics-gynecology",
-  "year": "2024",
-  "unit": "人",
-  "label": "産婦人科系の医師数",
-  "source": "r2:app/ranking/medical-physicians-obstetrics-gynecology/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-physicians-emergency-medicine-four-groups-prefecture-gap --keys medical-physicians-obstetrics-gynecology --year 2024"
-}

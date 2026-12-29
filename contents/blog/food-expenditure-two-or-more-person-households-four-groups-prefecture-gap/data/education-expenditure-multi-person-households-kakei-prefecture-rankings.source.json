@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "education-expenditure-multi-person-households-kakei",
-  "year": "2025",
-  "unit": "円",
-  "label": "教育費",
-  "source": "r2:app/ranking/education-expenditure-multi-person-households-kakei/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug food-expenditure-two-or-more-person-households-four-groups-prefecture-gap --keys education-expenditure-multi-person-households-kakei --year 2025"
-}

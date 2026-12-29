@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "male-parttime-wage-upto2019",
-  "year": "2019",
-  "unit": "円",
-  "label": "男性パートタイムの給与",
-  "source": "r2:app/ranking/male-parttime-wage-upto2019/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug male-parttime-workers-count-upto2019-four-groups-prefecture-gap --keys male-parttime-wage-upto2019 --year 2019"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "job-leavers",
-  "year": "2022",
-  "unit": "千人",
-  "label": "離職者数",
-  "source": "r2:app/ranking/job-leavers/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug job-change-seekers-similar-pairs-prefecture-gap --keys job-leavers --year 2022"
-}

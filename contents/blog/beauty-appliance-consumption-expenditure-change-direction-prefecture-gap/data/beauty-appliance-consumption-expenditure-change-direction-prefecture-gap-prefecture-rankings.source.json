@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "beauty-appliance-consumption-expenditure",
-  "year": "2025",
-  "unit": "円",
-  "label": "理美容用電気器具消費支出額",
-  "source": "r2:app/ranking/beauty-appliance-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug beauty-appliance-consumption-expenditure-change-direction-prefecture-gap --keys beauty-appliance-consumption-expenditure --year 2025"
-}

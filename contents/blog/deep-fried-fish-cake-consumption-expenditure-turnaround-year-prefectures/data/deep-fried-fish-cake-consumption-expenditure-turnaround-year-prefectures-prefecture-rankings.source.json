@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "deep-fried-fish-cake-consumption-expenditure",
-  "year": "2025",
-  "unit": "円",
-  "label": "揚げかまぼこ消費支出額",
-  "source": "r2:app/ranking/deep-fried-fish-cake-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deep-fried-fish-cake-consumption-expenditure-turnaround-year-prefectures --keys deep-fried-fish-cake-consumption-expenditure --year 2025"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "high-school-correspondence-education-cost-per-student",
-  "year": "2022",
-  "unit": "円",
-  "label": "在学者1人当たり学校教育費（高等学校・通信制）",
-  "source": "r2:app/ranking/high-school-correspondence-education-cost-per-student/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-correspondence-education-cost-per-difference-prefecture-gap --keys high-school-correspondence-education-cost-per-student --year 2022"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "net-value-added-private-retail",
-  "year": "2020",
-  "unit": "百万円",
-  "label": "純付加価値額（民営・小売業）",
-  "source": "r2:app/ranking/net-value-added-private-retail/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug net-value-added-private-retail-size-comparison-prefecture-gap --keys net-value-added-private-retail --year 2020"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "low-cost-care-home-staff",
-  "year": "2023",
-  "unit": "人",
-  "label": "軽費老人ホーム従事者数",
-  "source": "r2:app/ranking/low-cost-care-home-staff/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug low-cost-care-home-staff-difference-prefecture-gap --keys low-cost-care-home-staff --year 2023"
-}

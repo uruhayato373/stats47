@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "kindergarten-count-city",
-  "year": "2024",
-  "unit": "園",
-  "label": "幼稚園数",
-  "source": "r2:app/ranking/kindergarten-count-city/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kindergarten-capacity-rank-shift-prefecture-gap --keys kindergarten-count-city --year 2024"
-}

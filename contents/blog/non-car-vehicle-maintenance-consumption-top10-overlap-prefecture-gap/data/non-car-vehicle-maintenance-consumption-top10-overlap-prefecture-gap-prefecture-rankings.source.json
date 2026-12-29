@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "non-car-vehicle-maintenance-consumption-expenditure",
-  "year": "2025",
-  "unit": "円",
-  "label": "自動車以外の輸送機器整備費消費支出額",
-  "source": "r2:app/ranking/non-car-vehicle-maintenance-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug non-car-vehicle-maintenance-consumption-top10-overlap-prefecture-gap --keys non-car-vehicle-maintenance-consumption-expenditure --year 2025"
-}

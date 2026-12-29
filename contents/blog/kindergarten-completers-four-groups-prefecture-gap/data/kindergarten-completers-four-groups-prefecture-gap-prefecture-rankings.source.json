@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "kindergarten-completers",
-  "year": "2023",
-  "unit": "人",
-  "label": "幼稚園修了者数",
-  "source": "r2:app/ranking/kindergarten-completers/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug kindergarten-completers-four-groups-prefecture-gap --keys kindergarten-completers --year 2023"
-}

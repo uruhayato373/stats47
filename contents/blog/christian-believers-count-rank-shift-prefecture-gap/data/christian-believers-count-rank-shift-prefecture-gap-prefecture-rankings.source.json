@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "christian-believers-count",
-  "year": "2023",
-  "unit": "人",
-  "label": "キリスト教系信者数",
-  "source": "r2:app/ranking/christian-believers-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug christian-believers-count-rank-shift-prefecture-gap --keys christian-believers-count --year 2023"
-}

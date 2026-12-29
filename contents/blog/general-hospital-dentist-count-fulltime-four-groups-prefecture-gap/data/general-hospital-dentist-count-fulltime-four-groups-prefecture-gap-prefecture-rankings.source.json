@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "general-hospital-dentist-count-fulltime",
-  "year": "2023",
-  "unit": "人",
-  "label": "一般病院歯科医師数",
-  "source": "r2:app/ranking/general-hospital-dentist-count-fulltime/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-hospital-dentist-count-fulltime-four-groups-prefecture-gap --keys general-hospital-dentist-count-fulltime --year 2023"
-}

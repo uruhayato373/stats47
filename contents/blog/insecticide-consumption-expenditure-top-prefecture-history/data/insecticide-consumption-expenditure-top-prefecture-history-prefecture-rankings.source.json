@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "insecticide-consumption-expenditure",
-  "year": "2025",
-  "unit": "円",
-  "label": "殺虫・防虫剤消費支出額",
-  "source": "r2:app/ranking/insecticide-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug insecticide-consumption-expenditure-top-prefecture-history --keys insecticide-consumption-expenditure --year 2025"
-}

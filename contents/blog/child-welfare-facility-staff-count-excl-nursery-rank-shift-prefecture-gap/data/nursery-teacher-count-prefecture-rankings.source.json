@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "nursery-teacher-count",
-  "year": "2023",
-  "unit": "人",
-  "label": "保育所等の保育士数",
-  "source": "r2:app/ranking/nursery-teacher-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug child-welfare-facility-staff-count-excl-nursery-rank-shift-prefecture-gap --keys nursery-teacher-count --year 2023"
-}

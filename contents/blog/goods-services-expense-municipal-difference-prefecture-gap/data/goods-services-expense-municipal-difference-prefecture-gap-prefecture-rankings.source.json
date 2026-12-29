@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "goods-services-expense-municipal",
-  "year": "2022",
-  "unit": "千円",
-  "label": "物件費",
-  "source": "r2:app/ranking/goods-services-expense-municipal/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug goods-services-expense-municipal-difference-prefecture-gap --keys goods-services-expense-municipal --year 2022"
-}

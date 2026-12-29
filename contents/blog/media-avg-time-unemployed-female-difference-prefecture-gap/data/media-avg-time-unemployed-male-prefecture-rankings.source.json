@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "media-avg-time-unemployed-male",
-  "year": "2021",
-  "unit": "分",
-  "label": "テレビ・ラジオ・新聞・雑誌の平均時間（男性・非有業者）",
-  "source": "r2:app/ranking/media-avg-time-unemployed-male/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug media-avg-time-unemployed-female-difference-prefecture-gap --keys media-avg-time-unemployed-male --year 2021"
-}

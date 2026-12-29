@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "housing-worker-households",
-  "year": "2024",
-  "unit": "円",
-  "label": "住居",
-  "source": "r2:app/ranking/housing-worker-households/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap --keys housing-worker-households --year 2024"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "information-communication-private-net-value-added",
-  "year": "2020",
-  "unit": "百万円",
-  "label": "業種別の純付加価値額（民営・情報通信業）",
-  "source": "r2:app/ranking/information-communication-private-net-value-added/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug accommodation-food-services-private-net-value-top10-overlap-prefecture-gap --keys information-communication-private-net-value-added --year 2020"
-}

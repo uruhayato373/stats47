@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "household-ratio-above-minimum-housing-area",
-  "year": "2023",
-  "unit": "％",
-  "label": "最低居住面積水準以上世帯割合",
-  "source": "r2:app/ranking/household-ratio-above-minimum-housing-area/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-ratio-above-minimum-housing-area-five-year-change-prefecture-gap --keys household-ratio-above-minimum-housing-area --year 2023"
-}

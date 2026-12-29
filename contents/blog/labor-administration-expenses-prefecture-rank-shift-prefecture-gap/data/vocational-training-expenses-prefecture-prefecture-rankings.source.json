@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "vocational-training-expenses-prefecture",
-  "year": "2022",
-  "unit": "千円",
-  "label": "職業訓練費",
-  "source": "r2:app/ranking/vocational-training-expenses-prefecture/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug labor-administration-expenses-prefecture-rank-shift-prefecture-gap --keys vocational-training-expenses-prefecture --year 2022"
-}

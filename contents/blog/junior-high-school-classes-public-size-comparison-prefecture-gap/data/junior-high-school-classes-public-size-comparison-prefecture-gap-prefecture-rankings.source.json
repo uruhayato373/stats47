@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "junior-high-school-classes-public",
-  "year": "2024",
-  "unit": "学級",
-  "label": "中学校学級数（公立）",
-  "source": "r2:app/ranking/junior-high-school-classes-public/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-classes-public-size-comparison-prefecture-gap --keys junior-high-school-classes-public --year 2024"
-}

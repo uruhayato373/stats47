@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "additional-work-seekers-job-hunting",
-  "year": "2022",
-  "unit": "千人",
-  "label": "追加就業希望者数",
-  "source": "r2:app/ranking/additional-work-seekers-job-hunting/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug additional-work-seekers-job-hunting-similar-pairs-prefecture-gap --keys additional-work-seekers-job-hunting --year 2022"
-}

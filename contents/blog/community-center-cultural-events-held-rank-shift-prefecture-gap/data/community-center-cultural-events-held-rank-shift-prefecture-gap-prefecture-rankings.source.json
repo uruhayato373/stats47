@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "community-center-cultural-events-held",
-  "year": "2020",
-  "unit": "件",
-  "label": "公民館文化事業実施件数",
-  "source": "r2:app/ranking/community-center-cultural-events-held/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug community-center-cultural-events-held-rank-shift-prefecture-gap --keys community-center-cultural-events-held --year 2020"
-}

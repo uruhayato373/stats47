@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "lettuce-harvest-volume",
-  "year": "2022",
-  "unit": "t",
-  "label": "レタスの収穫量",
-  "source": "r2:app/ranking/lettuce-harvest-volume/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug napa-cabbage-harvest-volume-top10-overlap-prefecture-gap --keys lettuce-harvest-volume --year 2022"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "age-specific-death-rate-0-4-per-1000",
-  "year": "2023",
-  "unit": "人口千対",
-  "label": "年齢別死亡率",
-  "source": "r2:app/ranking/age-specific-death-rate-0-4-per-1000/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap --keys age-specific-death-rate-0-4-per-1000 --year 2023"
-}

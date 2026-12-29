@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "induced-stillbirth-rate",
-  "year": "2023",
-  "unit": "出産千対",
-  "label": "人工死産率",
-  "source": "r2:app/ranking/induced-stillbirth-rate/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug induced-stillbirth-rate-difference-prefecture-gap --keys induced-stillbirth-rate --year 2023"
-}

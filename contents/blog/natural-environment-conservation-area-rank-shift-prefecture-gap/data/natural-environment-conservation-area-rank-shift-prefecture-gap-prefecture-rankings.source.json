@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "natural-environment-conservation-area",
-  "year": "2024",
-  "unit": "ｈａ",
-  "label": "自然環境保全地域面積",
-  "source": "r2:app/ranking/natural-environment-conservation-area/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug natural-environment-conservation-area-rank-shift-prefecture-gap --keys natural-environment-conservation-area --year 2024"
-}

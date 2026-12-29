@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "commuters-using-two-modes",
-  "year": "2020",
-  "unit": "人",
-  "label": "自宅外通勤・通学者数",
-  "source": "r2:app/ranking/commuters-using-two-modes/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug commuters-using-two-modes-similar-pairs-prefecture-gap --keys commuters-using-two-modes --year 2020"
-}

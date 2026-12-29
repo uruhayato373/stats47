@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "batteries-consumption-expenditure",
-  "year": "2020",
-  "unit": "円",
-  "label": "電池消費支出額",
-  "source": "r2:app/ranking/batteries-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug batteries-consumption-expenditure-five-year-change-prefecture-gap --keys batteries-consumption-expenditure --year 2020"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "volunteer-fire-corps-branch-count",
-  "year": "2024",
-  "unit": "団",
-  "label": "消防分団数",
-  "source": "r2:app/ranking/volunteer-fire-corps-branch-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-station-count-top10-overlap-prefecture-gap --keys volunteer-fire-corps-branch-count --year 2024"
-}

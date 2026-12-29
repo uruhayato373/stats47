@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "employed-persons-compound-services-from2010",
-  "year": "2020",
-  "unit": "人",
-  "label": "就業者数（複合サービス事業）",
-  "source": "r2:app/ranking/employed-persons-compound-services-from2010/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employed-persons-accommodation-food-services-four-groups-prefecture-gap --keys employed-persons-compound-services-from2010 --year 2020"
-}

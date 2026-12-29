@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "general-clinic-count-breast-surgery",
-  "year": "2023",
-  "unit": "施設",
-  "label": "診療科目別一般診療所数",
-  "source": "r2:app/ranking/general-clinic-count-breast-surgery/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-clinic-count-breast-surgery-size-comparison-prefecture-gap --keys general-clinic-count-breast-surgery --year 2023"
-}

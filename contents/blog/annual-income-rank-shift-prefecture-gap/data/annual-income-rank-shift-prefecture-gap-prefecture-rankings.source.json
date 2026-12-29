@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "annual-income",
-  "year": "2019",
-  "unit": "千円",
-  "label": "年間収入",
-  "source": "r2:app/ranking/annual-income/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug annual-income-rank-shift-prefecture-gap --keys annual-income --year 2019"
-}

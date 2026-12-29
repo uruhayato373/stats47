@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "housing-charges-consumption-expenditure",
-  "year": "2025",
-  "unit": "円",
-  "label": "住宅関係負担費消費支出額",
-  "source": "r2:app/ranking/housing-charges-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug housing-charges-consumption-expenditure-peak-year-prefectures --keys housing-charges-consumption-expenditure --year 2025"
-}

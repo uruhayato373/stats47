@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "department-supermarket-food-sales",
-  "year": "2024",
-  "unit": "百万円",
-  "label": "百貨店・スーパーの飲食料品の販売額",
-  "source": "r2:app/ranking/department-supermarket-food-sales/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug department-supermarket-apparel-sales-difference-prefecture-gap --keys department-supermarket-food-sales --year 2024"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "carrot-harvest-volume",
-  "year": "2022",
-  "unit": "t",
-  "label": "にんじんの収穫量",
-  "source": "r2:app/ranking/carrot-harvest-volume/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug carrot-harvest-volume-similar-pairs-prefecture-gap --keys carrot-harvest-volume --year 2022"
-}

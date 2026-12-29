@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "juvenile-theft-arrestees",
-  "year": "2023",
-  "unit": "人",
-  "label": "少年窃盗犯検挙人員",
-  "source": "r2:app/ranking/juvenile-theft-arrestees/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap --keys juvenile-theft-arrestees --year 2023"
-}

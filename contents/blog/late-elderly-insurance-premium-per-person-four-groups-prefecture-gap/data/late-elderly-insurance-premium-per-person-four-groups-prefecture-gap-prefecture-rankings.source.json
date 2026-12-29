@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "late-elderly-insurance-premium-per-person",
-  "year": "2020",
-  "unit": "円",
-  "label": "後期高齢者医療の1人当たり保険料",
-  "source": "r2:app/ranking/late-elderly-insurance-premium-per-person/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug late-elderly-insurance-premium-per-person-four-groups-prefecture-gap --keys late-elderly-insurance-premium-per-person --year 2020"
-}

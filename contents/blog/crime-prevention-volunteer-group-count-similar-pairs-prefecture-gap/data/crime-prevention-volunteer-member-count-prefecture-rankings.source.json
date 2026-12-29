@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "crime-prevention-volunteer-member-count",
-  "year": "2024",
-  "unit": "人",
-  "label": "防犯ボランティア構成員数",
-  "source": "r2:app/ranking/crime-prevention-volunteer-member-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug crime-prevention-volunteer-group-count-similar-pairs-prefecture-gap --keys crime-prevention-volunteer-member-count --year 2024"
-}

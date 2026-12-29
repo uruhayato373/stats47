@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "female-parttime-workers-count-upto2019",
-  "year": "2019",
-  "unit": "10人",
-  "label": "女性パートタイム労働者数",
-  "source": "r2:app/ranking/female-parttime-workers-count-upto2019/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug female-parttime-workers-count-upto2019-size-comparison-prefecture-gap --keys female-parttime-workers-count-upto2019 --year 2019"
-}

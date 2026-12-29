@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "food-worker-households",
-  "year": "2024",
-  "unit": "円",
-  "label": "食料",
-  "source": "r2:app/ranking/food-worker-households/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-income-worker-households-difference-basics --keys food-worker-households --year 2024"
-}

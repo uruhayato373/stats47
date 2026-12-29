@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "non-consumption-expenditure-worker-households",
-  "year": "2024",
-  "unit": "円",
-  "label": "非消費支出",
-  "source": "r2:app/ranking/non-consumption-expenditure-worker-households/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug non-consumption-expenditure-worker-households-four-groups-prefecture-gap --keys non-consumption-expenditure-worker-households --year 2024"
-}

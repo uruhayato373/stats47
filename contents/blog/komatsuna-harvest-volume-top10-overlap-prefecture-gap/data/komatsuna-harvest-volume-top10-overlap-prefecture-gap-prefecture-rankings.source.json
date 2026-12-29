@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "komatsuna-harvest-volume",
-  "year": "2022",
-  "unit": "t",
-  "label": "こまつなの収穫量",
-  "source": "r2:app/ranking/komatsuna-harvest-volume/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug komatsuna-harvest-volume-top10-overlap-prefecture-gap --keys komatsuna-harvest-volume --year 2022"
-}

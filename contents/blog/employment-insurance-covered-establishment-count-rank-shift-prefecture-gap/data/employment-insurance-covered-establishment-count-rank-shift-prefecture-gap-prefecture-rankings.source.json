@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "employment-insurance-covered-establishment-count",
-  "year": "2023",
-  "unit": "所",
-  "label": "雇用保険適用事業所数",
-  "source": "r2:app/ranking/employment-insurance-covered-establishment-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-insurance-covered-establishment-count-rank-shift-prefecture-gap --keys employment-insurance-covered-establishment-count --year 2023"
-}

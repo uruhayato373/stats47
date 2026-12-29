@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "adult-class-lecture-count-per-million",
-  "year": "2020",
-  "unit": "学級･講座",
-  "label": "成人一般学級・講座数（人口100万人当たり）",
-  "source": "r2:app/ranking/adult-class-lecture-count-per-million/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug adult-general-class-lecture-count-top10-overlap-prefecture-gap --keys adult-class-lecture-count-per-million --year 2020"
-}

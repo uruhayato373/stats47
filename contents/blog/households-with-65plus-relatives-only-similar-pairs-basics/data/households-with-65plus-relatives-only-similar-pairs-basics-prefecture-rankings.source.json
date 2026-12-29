@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "households-with-65plus-relatives-only",
-  "year": "2020",
-  "unit": "世帯",
-  "label": "65歳以上の世帯員のいる親族のみの世帯数",
-  "source": "r2:app/ranking/households-with-65plus-relatives-only/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug households-with-65plus-relatives-only-similar-pairs-basics --keys households-with-65plus-relatives-only --year 2020"
-}

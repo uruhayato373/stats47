@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "fire-affected-persons-count",
-  "year": "2021",
-  "unit": "人",
-  "label": "火災り災人員数",
-  "source": "r2:app/ranking/fire-affected-persons-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-dispatch-personnel-fire-similar-pairs-prefecture-gap --keys fire-affected-persons-count --year 2021"
-}

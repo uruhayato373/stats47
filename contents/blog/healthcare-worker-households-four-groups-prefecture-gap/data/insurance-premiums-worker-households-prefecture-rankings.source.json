@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "insurance-premiums-worker-households",
-  "year": "2024",
-  "unit": "円",
-  "label": "保険料",
-  "source": "r2:app/ranking/insurance-premiums-worker-households/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug healthcare-worker-households-four-groups-prefecture-gap --keys insurance-premiums-worker-households --year 2024"
-}
