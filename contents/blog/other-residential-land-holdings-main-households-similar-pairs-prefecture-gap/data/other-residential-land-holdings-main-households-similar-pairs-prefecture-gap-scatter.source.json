@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "other-residential-land-holdings-main-households",
+  "yKey": "other-owned-dwellings-main-households-for-rent",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "件 × 戸",
+  "source": "r2:app/ranking/other-residential-land-holdings-main-households/values.json × r2:app/ranking/other-owned-dwellings-main-households-for-rent/values.json",
+  "label": "現住居敷地以外の宅地など所有件数と現住居以外の所有住宅数（主世帯）",
+  "pearsonR": 0.8993892985479238,
+  "axes": {
+    "x": {
+      "metricKey": "other-residential-land-holdings-main-households",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "other-owned-dwellings-main-households-for-rent",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

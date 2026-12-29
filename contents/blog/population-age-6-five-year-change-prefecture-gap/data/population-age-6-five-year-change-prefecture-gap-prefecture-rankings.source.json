@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "population-age-6",
+  "year": "2020",
+  "unit": "人",
+  "label": "6歳人口",
+  "source": "r2:app/ranking/population-age-6/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-age-6-five-year-change-prefecture-gap --keys population-age-6 --year 2020"
+}

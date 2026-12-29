@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-life-insurance-in-force-count-individual",
+  "yKey": "private-life-insurance-in-force-amount",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "件 × 千円",
+  "source": "r2:app/ranking/private-life-insurance-in-force-count-individual/values.json × r2:app/ranking/private-life-insurance-in-force-amount/values.json",
+  "label": "民間生命保険保有契約件数と民間生命保険保有契約保険金額",
+  "pearsonR": 0.8400216748208953,
+  "axes": {
+    "x": {
+      "metricKey": "private-life-insurance-in-force-count-individual",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "private-life-insurance-in-force-amount",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "neighborhood-park-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "近隣公園面積",
+  "source": "r2:app/ranking/neighborhood-park-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug neighborhood-park-area-similar-pairs-prefecture-gap --keys neighborhood-park-area --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "non-car-vehicle-maintenance-consumption-expenditure",
+  "yKey": "car-maintenance-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/non-car-vehicle-maintenance-consumption-expenditure/values.json × r2:app/ranking/car-maintenance-consumption-expenditure/values.json",
+  "label": "自動車以外の輸送機器整備費への支出と自動車整備費への支出",
+  "pearsonR": -0.2840594549329295,
+  "axes": {
+    "x": {
+      "metricKey": "non-car-vehicle-maintenance-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "car-maintenance-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

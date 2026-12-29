@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-hospital-physician-count-fulltime",
+  "yKey": "psychiatric-hospital-nurse-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/psychiatric-hospital-physician-count-fulltime/values.json × r2:app/ranking/psychiatric-hospital-nurse-count/values.json",
+  "label": "精神科病院医師数と精神科病院看護師数",
+  "pearsonR": 0.9803691109825957,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-hospital-physician-count-fulltime",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "psychiatric-hospital-nurse-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

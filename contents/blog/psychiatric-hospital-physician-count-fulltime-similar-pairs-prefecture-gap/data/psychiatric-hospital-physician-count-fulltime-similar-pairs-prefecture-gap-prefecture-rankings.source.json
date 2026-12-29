@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "psychiatric-hospital-physician-count-fulltime",
+  "year": "2023",
+  "unit": "人",
+  "label": "精神科病院医師数",
+  "source": "r2:app/ranking/psychiatric-hospital-physician-count-fulltime/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-physician-count-fulltime-similar-pairs-prefecture-gap --keys psychiatric-hospital-physician-count-fulltime --year 2023"
+}

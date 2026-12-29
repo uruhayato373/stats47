@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "psychiatric-hospital-nurse-count",
+  "yKey": "discharged-patients-psychiatric-hospital",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/psychiatric-hospital-nurse-count/values.json × r2:app/ranking/discharged-patients-psychiatric-hospital/values.json",
+  "label": "精神科病院看護師数と退院患者数",
+  "pearsonR": 0.9809836374695001,
+  "axes": {
+    "x": {
+      "metricKey": "psychiatric-hospital-nurse-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "discharged-patients-psychiatric-hospital",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

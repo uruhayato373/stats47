@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "prenatal-postnatal-home-visit-count",
+  "yKey": "dental-checkup-person-days-pregnant",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/prenatal-postnatal-home-visit-count/values.json × r2:app/ranking/dental-checkup-person-days-pregnant/values.json",
+  "label": "妊産婦訪問指導数と歯科健診受診延人員",
+  "pearsonR": 0.8783307706605988,
+  "axes": {
+    "x": {
+      "metricKey": "prenatal-postnatal-home-visit-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-checkup-person-days-pregnant",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

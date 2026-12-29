@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "discharged-patients-psychiatric-hospital",
+  "year": "2023",
+  "unit": "人",
+  "label": "退院患者数",
+  "source": "r2:app/ranking/discharged-patients-psychiatric-hospital/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-nurse-count-rank-shift-prefecture-gap --keys discharged-patients-psychiatric-hospital --year 2023"
+}

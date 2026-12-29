@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "paved-road-length-general-prefectural-road",
+  "year": "2023",
+  "unit": "ｋｍ",
+  "label": "舗装道路実延長（一般都道府県道）",
+  "source": "r2:app/ranking/paved-road-length-general-prefectural-road/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug paved-road-length-general-prefectural-road-size-comparison-prefecture-gap --keys paved-road-length-general-prefectural-road --year 2023"
+}
