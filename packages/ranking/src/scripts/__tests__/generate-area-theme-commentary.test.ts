@@ -1,3 +1,8 @@
+import { readdirSync, readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import { THEME_CATALOGS } from '@stats47/data-configs/theme-catalog';
 import { describe, expect, it } from 'vitest';
 
 import { buildOverviewFactsFromDatabook, decideAreaThemeCommentary, themeCommentaryMetrics } from '../generate-area-theme-commentary';
@@ -59,6 +64,37 @@ describe('decideAreaThemeCommentary', () => {
     const decision = decide({ schemaVersion: 2 });
     expect(decision.status).toBe('blocked');
     expect(decision.audit.blockers).toHaveLength(1);
+  });
+});
+
+describe('章の解説の公開', () => {
+  it('監査に落ちた章だけを外し、本文は公開する', () => {
+    const decision = decide({
+      ...content('2024'),
+      chapters: [{ key: 'no-such-chapter', body: '出荷額は全国で最も大きい位置にあります。'.repeat(4), basedOn: [{ rankingKey: 'manufacturing-shipment-amount', yearCode: '2024' }] }],
+    });
+    expect(decision.status).toBe('written');
+    expect(decision.audit.chapterBlockers['no-such-chapter'].join()).toContain('カタログに無い章');
+    expect(decision.status === 'written' && decision.content).not.toHaveProperty('chapters');
+  });
+});
+
+describe('git に置いた章の解説', () => {
+  it('章の key はテーマのカタログの章にあり、カタログと同じ順に 1 つずつ並ぶ', () => {
+    const root = fileURLToPath(new URL('../../../../../data/areas/theme-commentary', import.meta.url));
+    const problems: string[] = [];
+    let count = 0;
+    for (const themeKey of readdirSync(root)) {
+      const sections = (THEME_CATALOGS[themeKey]?.sections ?? []).map((section) => section.key);
+      for (const name of readdirSync(path.join(root, themeKey))) {
+        const { chapters = [] } = JSON.parse(readFileSync(path.join(root, themeKey, name), 'utf8')) as { chapters?: Array<{ key: string }> };
+        const keys = chapters.map((chapter) => chapter.key);
+        count += keys.length;
+        if (keys.join() !== sections.filter((key) => keys.includes(key)).join()) problems.push(`${themeKey}/${name}: ${keys.join(',')}`);
+      }
+    }
+    expect(count).toBeGreaterThan(0);
+    expect(problems).toEqual([]);
   });
 });
 

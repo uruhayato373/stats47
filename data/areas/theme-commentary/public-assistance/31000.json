@@ -42,5 +42,41 @@
       "question": "鳥取県の保護施設の定員は全国で何位？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり23.3人で、47都道府県中13位です。1975年度は26.7人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人と世帯のどちらの割合も、全国の中では中ほどに位置しています。人口千人当たりの被保護実人員は1975年度の13.96人から減り、1998年度の5.61人を経て、2023年度は12人です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1985年度の26.3億円を最も大きい年として下がり、2019年度の4.7億円を最小に、2022年度は4.9億円です。全国の中では値が小さい方に位置しています。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員数は、1994年度の74.3人を最大に、2015年度の19.5人まで下がり、2023年度は23.3人です。全国の中では中ほどの位置で、最初の1975年度の26.7人からは減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

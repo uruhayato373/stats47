@@ -42,5 +42,41 @@
       "question": "大阪府の保護施設の定員は全国で何位？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり6.2人で、47都道府県中37位です。1975年度は16.6人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人でも世帯でも、受給の割合が全国で最も大きい水準にあります。人口千人あたりの被保護実人員は2013年度の34.22人が最も大きく、2023年度は30.42人とそこから下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は、2004年度の76.3億円が最も大きく、2022年度の54.7億円はそこから下がった位置にあり、全国では中ほどです。最初の1975年度は19.4億円で、それと比べると増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "保護施設の定員は、被保護実人員千人あたりで1996年度の29人を最も大きい年として下がってきており、全国では小さい方です。2023年度の6.2人は、最も小さかった2016年度の5.7人に近い水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

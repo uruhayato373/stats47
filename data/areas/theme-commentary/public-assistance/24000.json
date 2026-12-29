@@ -42,5 +42,41 @@
       "question": "三重県の生活保護費はいくらで全国何位?",
       "answer": "2022年度の生活保護費(都道府県財政)は29.2億円で、47都道府県中28位です。1975年度は33.7億円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では小さい方に位置し、どちらも最初の年から減っています。人口千人当たりの被保護実人員は1979年度の12.53人が最も大きく、1997年度の4.63人が最も小さい値でした。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は全国の中ほどで、1984年度の63億円を最も大きい値として、そこから下がってきました。最も小さかったのは2007年度の27.2億円で、2022年度の29.2億円はその水準に近い位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員は、全国の中ほどにあり、最初の年からは減っています。1996年度の32.3人が最も大きく、1982年度の8人が最も小さい値で、現在はその間にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

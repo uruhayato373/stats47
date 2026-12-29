@@ -42,5 +42,41 @@
       "question": "神奈川県の保護施設の定員は全国で何位？",
       "answer": "保護施設定員数は2023年度に被保護実人員千人あたり6.2人で、47都道府県中37位です。1975年度は15.4人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では中ほどの位置です。人員は2015年度の17.33人を最大に、今は16.62人と最大の年よりやや低い水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1975年度の18.2億円から増えましたが、最も大きかった2001年度の123億円からは下がっています。2022年度の88.1億円は、全国の中では大きい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人あたりの保護施設定員数は、1992年度の20.9人を最大に下がり、2014年度の5.5人が最小でした。今の6.2人は最小の年に近く、全国の中では小さい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

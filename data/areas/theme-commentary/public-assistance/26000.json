@@ -42,5 +42,41 @@
       "question": "京都府の生活困窮者支援の新規相談件数は全国で何位？",
       "answer": "2024年度の生活困窮者支援の新規相談受付件数は4,765件で、47都道府県中16位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人でも世帯でも、全国の中では大きい方に入っています。被保護実人員は2013年度の23.81人が最も大きく、2023年度は20.95人と、1975年度の15.21人より増えた水準にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1986年度の52.5億円が最も大きく、2009年度の28.5億円まで下がりました。2022年度は29.4億円で、最小の年に近い水準にあり、全国の中では中ほどです。都道府県財政の額であり、人口あたりではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "保護施設の定員は、被保護実人員千人当たりで1975年度の6.1人が最も大きく、2008年度の1人まで下がりました。2023年度は1.9人で、全国の中では小さい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

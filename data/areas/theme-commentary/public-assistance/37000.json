@@ -42,5 +42,41 @@
       "question": "香川県の保護施設の定員は全国で何位？",
       "answer": "2023年度の香川県の保護施設定員数は、被保護実人員千人あたり24.9人で、47都道府県中11位です。1975年度は30.9人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりの被保護実人員も、一般世帯あたりの被保護実世帯数も、全国では中ほどに位置し、どちらも最初の年より増えています。人員は2012年度の11.68人が最も大きく、2023年度は10.85人でその水準より低くなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "都道府県財政の生活保護費は、1985年度の39.4億円が最も大きく、2022年度の19.6億円は調べた期間で最も小さい値です。全国の中では中ほどの位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人あたりの保護施設定員数は、全国では大きい方ですが、最も大きかった1992年度の36.8人からは下がってきています。2012年度の22.5人が最も小さく、2023年度は24.9人です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

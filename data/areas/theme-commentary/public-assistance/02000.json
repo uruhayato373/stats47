@@ -42,5 +42,41 @@
       "question": "青森県の生活困窮者支援の新規相談受付件数は全国で何位？",
       "answer": "2024年度の生活困窮者支援の新規相談受付件数は2,114件で、47都道府県中34位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中で値が大きい方に位置しています。人員は2016年度の25.91人を最大に、1997年度の10.89人から大きく動いてきた指標で、2023年度は最大の年より低い水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1984年度の113億円を最大に、今は72.4億円となり、最大の年より低い位置にあります。それでも最初の1975年度の63.3億円よりは大きく、全国の中では大きい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "保護施設の定員は、被保護実人員千人あたりで全国の中ほどに位置しています。1997年度の24.8人を最大に、1977年度の11.5人を最小とする推移の中で、2023年度の13.9人は小さい方の側にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }
