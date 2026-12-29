@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "静岡県は、二人以上世帯の金融負債残高が2019年に652万円で47都道府県中6位（最も高い側）、金融資産残高も1,586万円で10位と上位です。県庁所在市の貯蓄現在高は2025年に1,887万円で23位、2002年の1,556万円から増えました。平均貯蓄率（勤労者世帯）は2024年に36.8%で20位、1975年は16.7%でした。負債現在高（県庁所在市）は2025年に606万円で27位です。",
+  "summary": "静岡県の金融負債残高（二人以上世帯）は2019年で652万円で、47都道府県中6位と上位です。同年の金融資産残高（貯蓄現在高・二人以上世帯1世帯当たり）は1,586万円で10位でした。県庁所在市の貯蓄現在高は2025年に1,887万円で23位となり、2002年の1,556万円から増えています。負債現在高は2025年に606万円で27位、2002年は597万円でした。平均貯蓄率（勤労者世帯）は2025年に36.4％で25位、1975年は16.7％でした。",
   "faq": [
     {
       "question": "静岡県の金融負債残高は全国で何位？",
-      "answer": "二人以上世帯の金融負債残高は2019年に652万円で、47都道府県中6位です。同じ年の金融資産残高は1,586万円で10位でした。"
+      "answer": "静岡県の金融負債残高（二人以上世帯）は2019年で652万円となり、47都道府県中6位です。大きい順で上位に入っています。"
     },
     {
       "question": "静岡県の貯蓄現在高は全国で何位？",
       "answer": "県庁所在市の貯蓄現在高は2025年に1,887万円で、47都道府県中23位です。2002年は1,556万円でした。"
     },
     {
-      "question": "静岡県の平均貯蓄率はどのくらい？",
-      "answer": "勤労者世帯の平均貯蓄率は2024年に36.8%で、47都道府県中20位です。1975年は16.7%でした。"
+      "question": "静岡県の金融資産残高は全国で何位？",
+      "answer": "2019年の金融資産残高（貯蓄現在高・二人以上世帯1世帯当たり）は1,586万円で、47都道府県中10位です。"
     },
     {
-      "question": "静岡県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に606万円で、47都道府県中27位です。2002年は597万円でした。住宅・土地のための負債は566万円で25位です。"
+      "question": "静岡県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に36.4％で、47都道府県中25位です。1975年は16.7％でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "貯蓄の平均額は全国の中で大きい方ですが、内訳を見ると生命保険などの割合は小さい方で、預貯金と有価証券の割合は中ほどです。預貯金は金融資産の65.8%を占め、有価証券は13%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄・負債・有価証券・住宅土地の負債のいずれも全国の中ほどで、2002年からはどれも増えています。貯蓄現在高は2013年の2,205万円が最も大きく、2025年の1,887万円はそこから下がった位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、全国の中では中ほどですが、最初の1975年からは増えています。最も大きかったのは2020年の42.6%で、2025年の36.4%はそこから下がった位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額は全国の中で大きい方ですが、そのうち住宅・土地のための負債が占める割合は小さい方です。負債の大きさは住宅・土地以外の借入の割合も含めて見る必要があります。割合は80.9%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

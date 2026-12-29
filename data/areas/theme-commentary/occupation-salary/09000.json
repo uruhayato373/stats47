@@ -54,5 +54,101 @@
       "question": "栃木県の保育士の年収はどのくらい？",
       "answer": "2023年の栃木県の保育士の年収は368万円で、47都道府県中28位です。2020年は435万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "同じ医療職でも、歯科医師は6位と全国で大きい方、医師は36位と小さい方で、位置が逆です。医師は2022年の1,436万円が最も大きく、2023年は1,303万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "教育・研究の職種では、大学教授が大きい方、小中学校教員が小さい方に位置し、同じ教育分野でも全国での位置が分かれています。保育士は2020年の435万円が最も大きく、2023年は368万円に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "運転手も大工も、全国の中では中ほどに位置しています。営業用大型貨物自動車運転者は2021年の539万円が最も大きく、2023年は452万円です。大工は1年分だけの値で、推移は分かりません。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルもソフトウェア作成者も、全国では大きい方に位置しています。SIer/コンサルは2021年の502万円が最も小さく、2023年の758万円が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者と理容・美容師は全国で中ほどに位置し、警備員も中ほどですが、警備員だけは2020年から減っています。警備員は2022年の393万円が最も大きく、2023年は324万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

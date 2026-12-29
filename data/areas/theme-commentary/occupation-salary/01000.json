@@ -54,5 +54,101 @@
       "question": "北海道の大学教授と大学准教授の年収は全国で何位？",
       "answer": "2023年の北海道の大学教授の年収は963万円で47都道府県中27位、大学准教授は773万円で35位です。2020年は教授が938万円、准教授が830万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師は全国で上位にある一方、歯科医師は小さい方、看護師と介護職員は中ほどで、医療・介護の職種の間で位置が大きく分かれます。医師は2023年の1,784万円が最も大きく、全国2位でした。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "小中学校教員だけが全国で大きい方にあり、保育士・大学教授・大学准教授は中ほどです。小中学校教員は2020年の436万円から2023年の796万円へ増えた一方、大学准教授は最初の年から減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "タクシー運転手は全国で大きい方、営業用大型貨物自動車運転者は小さい方、大工は中ほどと、運転の仕事の間でも位置が分かれます。タクシー運転手は全国7位で、2020年の232万円から2023年は366万円に増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルは全国で小さい方で、ソフトウェア作成者は中ほどです。SIer/コンサルは最初の年から減っており、2020年の772万円が最も大きく、2023年の482万円が最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者は全国で小さい方にあり、理容・美容師と警備員は中ほどです。理容・美容師は2023年も2020年と同じ298万円で、最も小さかったのは2022年の252万円でした。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

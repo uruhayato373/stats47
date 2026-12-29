@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "北海道は家庭部門の最終エネルギー消費量が2023年度（暫定値）で122,165.08TJあり、47都道府県中2位で、全国で2番目に多い水準です。家庭乗用車の最終エネルギー消費量は33,501.3TJで4位、業務他部門は78,885.52TJで6位と、いずれも上位に入ります。一方、太陽光発電機のある住宅率は2023年に1.9%で、47都道府県中46位と、2番目に低い水準です。最終エネルギー消費量は2007年度の751,635TJから、2022年度は573,609TJになりました。",
+  "summary": "北海道の家庭部門の最終エネルギー消費量は2023年度（暫定値）で122,165.08TJで、47都道府県中2位と、最も高い水準の一つです。FIT・FIP導入設備容量の合計も2026年3月31日時点で4,504,732.48kWと3位です。一方、太陽光発電機のある住宅率は2023年に1.9%で、46位でした。最終エネルギー消費量は2022年度に573,609TJで7位、2007年度の751,635TJより少なくなっています。",
   "faq": [
     {
       "question": "北海道の家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "北海道の家庭部門の最終エネルギー消費量は2023年度（暫定値）で122,165.08TJです。47都道府県中2位で、全国で2番目に多くなっています。"
+      "answer": "北海道の家庭部門の最終エネルギー消費量は、2023年度（暫定値）で122,165.08TJです。47都道府県中2位で、全国でも最も多い部類に入ります。"
     },
     {
       "question": "北海道の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "北海道の太陽光発電機のある住宅率は2023年に1.9%でした。47都道府県中46位で、全国で2番目に低い水準です。"
+      "answer": "北海道の太陽光発電機のある住宅率は、2023年に1.9%でした。47都道府県中46位で、全国で最も低い部類に入ります。"
     },
     {
-      "question": "北海道の最終エネルギー消費量は全国で何位？",
-      "answer": "北海道の最終エネルギー消費量は2022年度に573,609TJで、47都道府県中7位です。2007年度は751,635TJでした。1人当たりでは111.6GJで15位です。"
+      "question": "北海道のFIT・FIP導入設備容量は全国で何位？",
+      "answer": "北海道のFIT・FIP導入設備容量の合計は、2026年3月31日時点で4,504,732.48kWです。47都道府県中3位でした。制度開始後の新規認定分の導入容量も4,197,088.57kWで3位です。"
     },
     {
-      "question": "北海道の電力需要量は全国で何位？",
-      "answer": "北海道の電力需要量は2023年度に27,945,138MWhで、47都道府県中9位です。2016年度は29,836,620MWhでした。"
+      "question": "北海道の最終エネルギー消費量は以前より減った？",
+      "answer": "北海道の最終エネルギー消費量は、2007年度の751,635TJに対し、2022年度は573,609TJでした。2022年度は47都道府県中7位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "総量は全国で大きい方ですが、1人当たりでは中ほどにとどまります。最終エネルギー消費量は最も大きかった2011年度の760,114TJから、2022年度は573,609TJまで下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "部門別では、家庭部門が全国で大きい方なのに対し、産業部門は中ほどです。家庭部門は2023年度（暫定値）で122,165.08TJです。世帯あたりのガソリン消費量は県庁所在市では小さい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "CO₂排出量は合計で全国の大きい方にあり、部門のなかでは家庭部門の位置が最も上です。家庭部門は11,040.37千t-CO2で2位、産業部門は11位です。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "北海道は再エネの設備容量が全国で大きい方ですが、太陽光発電機のある住宅率は小さい方で、位置が逆です。FIT・FIP導入設備容量は3位、住宅率は1.9%で46位です。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

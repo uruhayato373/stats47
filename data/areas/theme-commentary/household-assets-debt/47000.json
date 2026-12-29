@@ -29,14 +29,14 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "沖縄県の県庁所在市では、2025年の貯蓄現在高が777万円で47都道府県中47位、有価証券の現在高が111万円、負債現在高が257万円、住宅・土地のための負債が200万円で、いずれも最も低い順位です。一方、2019年の預貯金が金融資産に占める割合は69.8%で4位と高くなっています。負債現在高は2002年の505万円から2025年の257万円へ、貯蓄現在高は2002年の740万円から2025年の777万円へ変わりました。",
+  "summary": "沖縄県の貯蓄と負債は、県庁所在市の2025年の値で、貯蓄現在高が777万円、有価証券の現在高が111万円、負債現在高が257万円、住宅・土地のための負債が200万円です。この4指標はいずれも47都道府県中47位で、最も少ない水準です。一方、2019年の預貯金が金融資産に占める割合は69.8%で4位でした。貯蓄現在高は2002年の740万円から777万円へ、負債現在高は2002年の505万円から257万円へ変わっています。",
   "faq": [
     {
       "question": "沖縄県の貯蓄現在高は全国で何位？",
@@ -44,15 +44,85 @@
     },
     {
       "question": "沖縄県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の2025年の負債現在高は257万円で、47都道府県中47位です。2002年の505万円から変わりました。住宅・土地のための負債も200万円で47位です。"
+      "answer": "県庁所在市の2025年の負債現在高は257万円で、47都道府県中47位、最も少ない水準です。2002年は505万円でした。住宅・土地のための負債は200万円で、こちらも47位です。"
     },
     {
-      "question": "沖縄県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "2019年の預貯金が金融資産に占める割合は69.8%で、47都道府県中4位です。全国でも高い順位にあります。"
+      "question": "沖縄県は預貯金の割合が高いのですか？",
+      "answer": "2019年の預貯金が金融資産に占める割合は69.8%で、47都道府県中4位です。同じ年の金融資産残高は602万円で、47位でした。"
     },
     {
       "question": "沖縄県の平均貯蓄率は全国で何位？",
-      "answer": "2024年の勤労者世帯の平均貯蓄率は32.2%で、47都道府県中36位です。1975年は16%でした。"
+      "answer": "勤労者世帯の2025年の平均貯蓄率は33.8%で、47都道府県中34位です。1975年は16%でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "沖縄県の貯蓄は、1世帯当たりの金額が全国で小さい方でも、預貯金の割合は大きい方に入ります。生命保険などと有価証券の割合は中ほどです。金融資産残高は602万円、預貯金の割合は69.8%で、いずれも2019年の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄現在高は2002年より増え、負債現在高は減っており、動きが逆向きです。貯蓄現在高は2002年の740万円から2025年は777万円に、負債現在高は505万円から257万円になりました。なお、いずれも二人以上世帯の1世帯当たりの値です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、1975年の16%から2025年の33.8%へ増え、全国の中では中ほどにあります。最も小さかったのは1989年の8.6%、最も大きかったのは2020年の35%で、今は最も大きかった年に近い水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "二人以上世帯の金融負債は全国で小さい方ですが、その中で住宅・土地のための負債が占める割合は中ほどです。2019年の金融負債残高は416万円で、住宅・土地のための負債の割合は84.6%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

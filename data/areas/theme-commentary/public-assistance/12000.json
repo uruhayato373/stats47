@@ -42,5 +42,41 @@
       "question": "千葉県の保護施設の定員は全国で何位？",
       "answer": "保護施設定員数は2023年度に被保護実人員千人あたり3.8人で、47都道府県中43位と下位です。1975年度は13.6人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人でも世帯でも、全国の中では中ほどの位置で、どちらも最初の年から増えて、今の値が最も大きくなっています。人数は1993年度に3.09人まで下がった後、2023年度は14.41人です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は最初の年から増え、2002年度の69.8億円が最も大きく、2022年度の55.5億円はそこから下がった水準です。全国の中では値が大きい方に入ります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "保護施設の定員は、被保護実人員千人当たりでは1992年度の24.3人をピークに下がり、2020年度の3.8人が最小で、2023年度も同じ3.8人です。全国の中では小さい方で、43位です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

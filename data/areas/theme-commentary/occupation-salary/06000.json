@@ -54,5 +54,97 @@
       "question": "山形県の小中学校教員の年収は全国で何位？",
       "answer": "山形県の小中学校教員の年収は2023年に719万円で、44都道府県中7位です。2020年は732万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "看護師と医師は全国の中で大きい方に入り、歯科医師と介護職員は中ほどです。看護師は2020年の460万円から2023年の539万円へ増え、いずれの職種も2020年より増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "小中学校教員は全国の中で大きい方ですが、保育士は最も小さい位置にあり、教育分野の中で差が大きく表れています。小中学校教員は2020年の732万円から719万円へ減っており、保育士は2021年の366万円が最も大きい値でした。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "営業用大型貨物自動車運転者と大工は全国の中ほどで、タクシー運転手だけが小さい方です。大工は最も小さかった2022年の278万円から2023年は436万円になっています。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "IT職種は2つとも全国の中で小さい方にあり、特にSIer/コンサルは最下位に近い位置です。SIer/コンサルは2021年の519万円から418万円に下がった一方、ソフトウェア作成者は2020年の438万円から439万円とほぼ同じ水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者と警備員は、どちらも全国の中で小さい方に位置します。調理従事者は2020年の289万円から増えたのに対し、警備員は326万円から301万円へ減り、動きは分かれています。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

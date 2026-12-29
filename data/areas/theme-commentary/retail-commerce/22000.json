@@ -54,5 +54,57 @@
       "question": "静岡県の商業の従業者1人あたり販売額は全国で何位?",
       "answer": "2022年の商業の従業者1人あたり年間商品販売額は4,583万円で、47都道府県中9位です。1975年は2,064万円でした。1事業所あたりでは3.7億円で12位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "店の数そのものは多く、コンビニも全国で大きい方に入る一方、人口あたりの百貨店・総合スーパーは小さい方です。百貨店・総合スーパーは2009年の1.56店から、2021年の0.64店まで下がり、この期間で最も小さい値になっています。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "小売業の年間商品販売額と売場面積は、どちらも全国で大きい方に位置します。商業の1事業所あたり年間商品販売額は3.7億円で中ほどですが、2022年が最も大きく、1975年の8,710万円から増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業の従業者数は全国で大きい方で、商業の従業者1人あたり年間商品販売額も大きい方です。ただし1人あたりの額は1990年の4,846万円が最も大きく、2022年は4,583万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

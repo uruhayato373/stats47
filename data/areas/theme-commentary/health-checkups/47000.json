@@ -54,5 +54,71 @@
       "question": "沖縄県の野菜摂取量は全国で何位？",
       "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日249gで47都道府県中38位、女性が1日247gで28位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診を受ける人の割合は全国の小さい方ですが、受けた人のメタボ該当割合は大きい方にあります。保健指導の実施率も大きい方で、受診率は54.29%、メタボ該当割合は20.77%です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "人口千人当たりの歯科健診受診延人員は、全国の中ほどに位置しています。2021年度の26.5人から2023年度は27.7人に増え、最も大きかったのは2022年度の28.3人です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食と朝食抜きは、どちらも全国で大きい方に位置しています。朝食を抜くことが週3回以上の人の割合は25.66%で、全国で1位です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "食塩の摂取量は男女とも全国の小さい方で、野菜の摂取量は男性が小さい方、女性が中ほどです。食塩は男性が9.3g/日、女性が7.8g/日で、いずれも年齢調整値です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

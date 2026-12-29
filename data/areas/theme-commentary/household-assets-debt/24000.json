@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "三重県の県庁所在市の負債現在高は2025年に379万円で、47都道府県中46位と、全国でも非常に少ない水準です。2002年は472万円でした。住宅・土地のための負債も344万円で46位で、2002年は423万円でした。勤労者世帯の平均貯蓄率は2024年に42.3%で6位と上位です。貯蓄現在高は2025年に2,083万円で16位、2002年は2,162万円でした。有価証券の現在高は417万円で13位です。",
+  "summary": "三重県の県庁所在市の負債現在高は2025年に379万円で、47都道府県中46位と、最も少ない側にあります。2002年は472万円でした。住宅・土地のための負債も344万円で46位です。一方、有価証券の現在高は417万円で13位、貯蓄現在高は2,083万円で16位と上位です。平均貯蓄率（勤労者世帯）は34.4%で33位、1975年の19.9%から上がっています。",
   "faq": [
     {
       "question": "三重県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に379万円で、47都道府県中46位です。全国でも非常に少ない水準にあたります。2002年は472万円でした。"
-    },
-    {
-      "question": "三重県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2024年に42.3%で、47都道府県中6位です。1975年は19.9%でした。"
+      "answer": "県庁所在市の負債現在高は2025年に379万円で、47都道府県中46位です。負債が最も少ない側に入ります。2002年の472万円と比べると、最新の値は低くなっています。"
     },
     {
       "question": "三重県の貯蓄現在高は全国で何位？",
       "answer": "県庁所在市の貯蓄現在高は2025年に2,083万円で、47都道府県中16位です。2002年は2,162万円でした。有価証券の現在高は417万円で13位です。"
     },
     {
-      "question": "三重県の預貯金が金融資産に占める割合は？",
-      "answer": "2019年の預貯金が金融資産に占める割合は65.5%で、47都道府県中22位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,448万円で、19位でした。"
+      "question": "三重県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に34.4%で、47都道府県中33位です。1975年は19.9%でした。"
+    },
+    {
+      "question": "三重県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は65.5%で、47都道府県中22位です。同じ年の金融資産残高（二人以上世帯1世帯当たり）は1,448万円で19位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "貯蓄の平均額も、預貯金・生命保険など・有価証券それぞれの割合も、全国の中では中ほどにあり、どれかに大きく偏った持ち方ではありません。預貯金が65.5%、有価証券が12.7%で、いずれも2019年の二人以上世帯の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄現在高と有価証券は全国の中ほどにある一方、負債現在高は46位と小さい方で、貯蓄に比べて負債が軽い位置にあります。負債は2008年の830万円が最大で、2025年は379万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、最初の1975年から増えましたが、全国の中では中ほどにとどまります。2014年の1.3%から2024年の42.3%まで大きく動いており、2025年は34.4%です。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額は全国の中ほどですが、そのうち住宅・土地のための負債が占める割合は大きい方で、借入の中身は住宅・土地に偏っています。住宅・土地負債の割合は87.2%で、二人以上世帯の2019年の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

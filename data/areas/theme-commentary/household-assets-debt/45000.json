@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "宮崎県の勤労者世帯の平均貯蓄率は2024年に23.2%で、47都道府県中47位と最も低い水準です。1975年は10.4%でした。二人以上世帯の金融資産残高は2019年に888万円で44位、住宅・土地のための負債（県庁所在市）は2025年に379万円で43位です。県庁所在市の貯蓄現在高は2025年に1,471万円で40位となり、2002年の1,160万円より増えています。",
+  "summary": "宮崎県の貯蓄と負債は、全国の中で下位に位置する指標が目立ちます。勤労者世帯の平均貯蓄率は2025年に28.6%で、47都道府県中45位です。1975年は10.4%でした。二人以上世帯1世帯当たりの金融資産残高は2019年に888万円で44位、住宅・土地のための負債（県庁所在市）は2025年に379万円で43位です。県庁所在市の貯蓄現在高は2025年に1,471万円で40位で、2002年の1,160万円から増えています。",
   "faq": [
     {
-      "question": "宮崎県の平均貯蓄率は全国で何位？",
-      "answer": "宮崎県の勤労者世帯の平均貯蓄率は2024年に23.2%で、47都道府県中47位です。順位は最も低く、1975年の値は10.4%でした。"
-    },
-    {
       "question": "宮崎県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に1,471万円で、47都道府県中40位です。2002年は1,160万円で、最新の値のほうが高くなっています。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,471万円で、47都道府県中40位です。2002年は1,160万円でした。有価証券の現在高は2025年に201万円で39位です。"
     },
     {
-      "question": "宮崎県の金融資産残高は全国で何位？",
-      "answer": "二人以上世帯1世帯当たりの金融資産残高は2019年に888万円で、47都道府県中44位です。同じ年の金融負債残高は389万円で42位でした。"
+      "question": "宮崎県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に28.6%で、47都道府県中45位です。1975年は10.4%でした。全国の中では低い側に位置しています。"
     },
     {
-      "question": "宮崎県の負債現在高はどのくらい？",
-      "answer": "県庁所在市の負債現在高は2025年に464万円で、47都道府県中39位です。2002年の491万円から、最新の値は低くなっています。住宅・土地のための負債は379万円で43位です。"
+      "question": "宮崎県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に464万円で、47都道府県中39位です。2002年の491万円から減っています。住宅・土地のための負債は379万円で43位です。"
+    },
+    {
+      "question": "宮崎県の預貯金が金融資産に占める割合は全国で何位？",
+      "answer": "預貯金が金融資産に占める割合は2019年に65%で、47都道府県中25位です。順位はちょうど中位あたりにあります。同じ年の金融資産残高は888万円で44位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "1世帯あたりの金融資産残高は全国の中で小さい方ですが、その内訳では生命保険などの割合が大きい方に入っています。預貯金の割合は中ほど、有価証券の割合は小さい方で、生命保険などは26%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄も負債も全国の中で小さい方にあります。貯蓄現在高は2002年の1,160万円から増え、負債現在高は2002年の491万円から減りました。有価証券の現在高は2025年に201万円で、最も大きかった2007年の320万円を下回っています。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "貯蓄率は1975年より高くなりましたが、全国の中では小さい方にとどまっています。2025年は28.6%で、最も大きかった2021年の36.7%より低く、最も小さかった2012年の8%より高い位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額は全国の中で小さい方で、負債のうち住宅・土地のための負債が占める割合も小さい方です。ただし割合は81.3%で、負債の大半を住宅・土地のための負債が占めています。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

@@ -54,5 +54,97 @@
       "question": "山口県の医師の年収は全国で何位？",
       "answer": "山口県の医師の年収は2023年で1,435万円、47都道府県中28位です。2020年は1,526万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "看護師と歯科医師は全国の中で大きい方、医師と介護職員は中ほどにあり、医療・介護の職種内で位置が分かれています。医師は2020年の1,526万円から減り、2023年の1,435万円は最も小さかった年にあたります。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "保育士だけが全国の中で値が大きい方にあり、小中学校教員と大学の教授・准教授は小さい方にあります。大学教授は2020年の896万円から減って862万円で、小中学校教員も減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "運転手の職種は全国の中でどちらも中ほどですが、大工は値が小さい方です。大工は2021年の497万円が最も大きく、2023年の335万円はそこから下がった位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "同じIT分野でも、ソフトウェア作成者は全国の中ほど、SIer/コンサルは値が小さい方で、位置が分かれています。SIer/コンサルは2021年の791万円から下がり、2023年の492万円が最も小さい年です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "警備員は全国の中で値が大きい方にあり、調理従事者は中ほどです。どちらも2020年から増え、2023年が最も大きい年で、警備員は411万円、調理従事者は324万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

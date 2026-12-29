@@ -54,5 +54,89 @@
       "question": "宮崎県のソフトウェア作成者の年収は全国で何位？",
       "answer": "宮崎県のソフトウェア作成者の年収は2023年に422万円で、47都道府県中45位です。2020年の356万円から上がりましたが、順位は下位にあります。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師は全国の中ほどですが、看護師は最も低く、介護職員も小さい方に入ります。医師は2020年の1,468万円から2023年は1,315万円へ減り、看護師も455万円から416万円へ減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "保育士と小中学校教員は全国の中ほどにある一方、大学教授と大学准教授はどちらも最下位です。大学教授は2020年の887万円から2023年は799万円へ、大学准教授は733万円から676万円へ減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "営業用大型貨物自動車運転者とタクシー運転手は、どちらも全国の中では値が小さい方です。タクシー運転手は2020年の220万円から2023年は249万円に増えた一方、営業用大型貨物自動車運転者は433万円から412万円に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルは全国の中ほどですが、ソフトウェア作成者は小さい方で、2つの職種で全国での位置に差があります。どちらも2020年から増えており、ソフトウェア作成者は356万円から422万円になりました。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者と警備員はどちらも全国では小さい方で、警備員は最下位です。調理従事者は2020年の274万円から2023年は298万円へ増えましたが、警備員は241万円から221万円へ減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

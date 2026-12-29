@@ -54,5 +54,61 @@
       "question": "静岡県の食事の習慣は全国でどのくらい？",
       "answer": "就寝前2時間以内の夕食が週3回以上の人は23.9%で41位です。朝食を抜くことが週3回以上の人は16.76%で31位でした。いずれも2023年度の値です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診は受けている人が多い一方で、メタボ該当割合は小さい方にあり、受診の位置と該当割合の位置は同じ方向ではありません。特定健診受診率は62.32%で15位、メタボ該当割合は15.99%です。指導の実施率は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食は全国で小さい方、朝食抜きは中ほどにあり、2つの習慣で位置が異なります。就寝前2時間以内の夕食が週3回以上の人は23.9%で、40〜74歳の特定健診質問票への回答にもとづく割合です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜は男性が中ほど、女性が小さい方で、男女で全国での位置に開きがあります。食塩は男女とも中ほどです。野菜摂取量は男性279g/日、女性237g/日で、いずれも年齢調整値です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

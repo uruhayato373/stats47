@@ -42,5 +42,41 @@
       "question": "兵庫県の保護施設の定員数は全国で何位？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり7.3人で、47都道府県中36位です。1975年度は10.6人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では大きい方に位置しています。人員の最も大きかった年は2015年度の19.49人、世帯の最も大きかった年は2014年度の34.56世帯で、どちらも今はその水準に近い位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は全国の中ほどで、最も大きかった2002年度の77.7億円から下がってきました。最も小さかった2019年度は30.2億円で、2022年度の33.1億円はそれに近い水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員に対する保護施設の定員は、全国の中では小さい方です。1993年度の14.2人を最大に下がり、2014年度の5.5人が最小で、2023年度の7.3人はその底からは戻した位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

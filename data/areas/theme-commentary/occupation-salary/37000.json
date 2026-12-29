@@ -54,5 +54,83 @@
       "question": "香川県のソフトウェア作成者の年収は全国で何位？",
       "answer": "2023年の香川県のソフトウェア作成者の年収は514万円で、47都道府県中21位です。2020年は401万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師・看護師・介護職員は全国で中ほどですが、歯科医師だけは小さい方です。医師と歯科医師は2020年から減り、看護師と介護職員は増えました。歯科医師は2020年の672万円から2023年は439万円で、この期間で最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "香川県で全国の中で値が小さい方なのは大学教授と小中学校教員で、保育士と大学准教授は中ほどです。大学教授は2020年の906万円から減って849万円、小中学校教員は2020年の404万円から増えて531万円でした。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "大工は2位と大きい方で、2020年の256万円から572万円へ増え、最も大きい年が2023年です。タクシー運転手は小さい方で、2020年の291万円から減りました。営業用大型貨物自動車運転者は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルとソフトウェア作成者はどちらも全国で中ほどですが、位置は少し違います。SIer/コンサルは15位、ソフトウェア作成者は21位です。ソフトウェア作成者は2020年の401万円から増え、2023年の514万円が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

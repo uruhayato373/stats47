@@ -18,12 +18,16 @@ import { areaDatabookKeyPath, type AreaDatabookSnapshot } from '../../../area-pr
 import {
   AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP,
   AREA_OVERVIEW_THEME_KEY,
+  areaThemeChapterPlans,
   auditAreaThemeCommentary,
   areaThemeCommentaryKeyPath,
   buildAreaOverviewFacts,
+  buildAreaThemeChapterFacts,
   buildAreaThemeFacts,
   nationalSeriesToValuesInput,
   parseAreaThemeCommentary,
+  withoutBlockedChapters,
+  type AreaThemeChapterFacts,
   type AreaThemeCommentary,
   type AreaThemeCommentaryAudit,
   type AreaThemeFacts,
@@ -39,6 +43,7 @@ import {
  * 全国 (`<テーマ>/00000.json`) はテーマのトップの解説で、公式の全国の系列 (app/japan/<key>/series.json) で監査して
  * app/themes/<テーマ>/commentary.json へ書く。県のトップ (`overview/<県>.json`) は県のデータブックの「特徴」
  * (selectAreaHighlights) で監査して app/areas/<県>/commentary.json へ書く。キーは areaThemeCommentaryKeyPath が決める。
+ * 章の解説 (chapters) は章ごとに監査し、落ちた章だけを外して残りを出す。
  * 監査に落ちたものは理由をログに残して出さない (デプロイは止めない)。市区町村ランキングの解説
  * (generate-municipality-ranking.ts の writeAuditedAiContent) と同じ扱い。年の一致は basedOn で監査済みなので、
  * 出力は本文そのまま (valuesGeneratedAt の印は持たない)。
@@ -85,10 +90,10 @@ export function decideCommentaryWithFacts(input: {
   try {
     content = parseAreaThemeCommentary(input.raw);
   } catch (error) {
-    return { status: 'blocked', audit: { blockers: [error instanceof Error ? error.message : String(error)], warnings: [] } };
+    return { status: 'blocked', audit: { blockers: [error instanceof Error ? error.message : String(error)], warnings: [], chapterBlockers: {} } };
   }
   const audit = auditAreaThemeCommentary(content, input.facts, input.metricText);
-  return audit.blockers.length > 0 ? { status: 'blocked', audit } : { status: 'written', content, audit };
+  return audit.blockers.length > 0 ? { status: 'blocked', audit } : { status: 'written', content: withoutBlockedChapters(content, audit.chapterBlockers), audit };
 }
 
 /** 県のトップの事実を databook から作る (I/O なし)。ページの「特徴」と同じ選定関数・件数 */
@@ -110,6 +115,7 @@ export function decideAreaThemeCommentary(input: {
   themeTitle: string;
   metrics: readonly AreaThemeMetricInput[];
   metricText: readonly string[];
+  chapterFacts?: AreaThemeChapterFacts[];
 }): AreaThemeCommentaryDecision {
   const facts = buildAreaThemeFacts({
     themeKey: input.themeKey,
@@ -117,7 +123,7 @@ export function decideAreaThemeCommentary(input: {
     areaCode: input.areaCode,
     metrics: input.metrics,
   });
-  return decideCommentaryWithFacts({ raw: input.raw, facts, metricText: input.metricText });
+  return decideCommentaryWithFacts({ raw: input.raw, facts: { ...facts, chapters: input.chapterFacts }, metricText: input.metricText });
 }
 
 /** 配信値を取る。404 は指標が配信されていない (null)。それ以外の失敗は例外 (配信値を読めずに判断しない) */
@@ -167,7 +173,7 @@ async function main(): Promise<void> {
     return cache.get(url)!;
   };
 
-  const counts = { written: 0, blocked: 0 };
+  const counts = { written: 0, blocked: 0, chapters: 0, blockedChapters: 0 };
   const itemText = (rankingKey: string) =>
     cached<RankingItemFile>(itemCache, `${sourceBase}/${rankingR2Key(rankingKey, 'item')}`).then(metricTextOf);
 
@@ -211,6 +217,20 @@ async function main(): Promise<void> {
           return { metric: values ? { label: metricLabel, values } : null, text: await itemText(rankingKey) };
         }),
       );
+      // 章の解説がある県だけ、章に並ぶ指標 (context も含む) を読む
+      let chapterFacts: AreaThemeChapterFacts[] | undefined;
+      if (!isNational && (raw as Partial<AreaThemeCommentary>).chapters) {
+        const plans = areaThemeChapterPlans(catalog);
+        const keys = [...new Set(plans.flatMap((plan) => plan.metrics.map((metric) => metric.rankingKey)))];
+        const sources = new Map<string, { values: AreaThemeValuesInput; text: string[] }>();
+        await Promise.all(
+          keys.map(async (rankingKey) => {
+            const values = await cached<AreaThemeValuesInput>(valuesCache, `${sourceBase}/${rankingR2Key(rankingKey, 'values')}`);
+            if (values) sources.set(rankingKey, { values, text: await itemText(rankingKey) });
+          }),
+        );
+        chapterFacts = buildAreaThemeChapterFacts({ areaCode, plans, sources });
+      }
       decision = decideAreaThemeCommentary({
         raw,
         themeKey,
@@ -218,6 +238,7 @@ async function main(): Promise<void> {
         themeTitle: catalog.title,
         metrics: fetched.flatMap(({ metric }) => (metric ? [metric] : [])),
         metricText: fetched.flatMap(({ text }) => text),
+        chapterFacts,
       });
     }
     for (const warning of decision.audit.warnings) console.warn(`⚠️ ${label}: ${warning}`);
@@ -226,6 +247,11 @@ async function main(): Promise<void> {
       counts.blocked++;
       continue;
     }
+    for (const [key, reasons] of Object.entries(decision.audit.chapterBlockers)) {
+      console.warn(`⛔ ${label} の章 ${key} は公開しない:\n  ${reasons.join('\n  ')}`);
+      counts.blockedChapters++;
+    }
+    counts.chapters += decision.content.chapters?.length ?? 0;
     const target = path.join(outputRoot, ...keyPath.split('/'));
     await mkdir(path.dirname(target), { recursive: true });
     await writeFile(target, JSON.stringify(decision.content), 'utf8');

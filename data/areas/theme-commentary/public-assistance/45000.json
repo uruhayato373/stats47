@@ -42,5 +42,41 @@
       "question": "宮崎県の生活困窮者支援の相談件数は全国で何位?",
       "answer": "2024年度の生活困窮者支援の新規相談受付件数は2,131件で、47都道府県中33位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では中ほどに位置しています。人員は最も多かった1975年度の20.43人から、2023年度は16.11人に下がりました。世帯数も最も多かった1980年度の31.49世帯から29.62世帯になっています。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "県財政の生活保護費は、最も大きかった1983年度の61.2億円から下がり、2022年度は最も小さい31.3億円でした。全国の中では中ほどの位置です。これは都道府県財政の額で、人口あたりの値ではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人あたりの保護施設定員は、最も大きかった1995年度の16.2人から下がり、2023年度は7.9人で全国の中では中ほどです。最も小さかったのは2022年度の7.8人で、今はその水準に近い位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

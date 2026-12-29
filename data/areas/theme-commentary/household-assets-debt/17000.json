@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "石川県の平均貯蓄率（勤労者世帯）は2024年に44.3%で、47都道府県中3位と最も高い水準に入ります。1975年は22.1%でした。県庁所在市の住宅・土地のための負債は2025年に809万円で4位、負債現在高は882万円で5位です。2002年はそれぞれ546万円、630万円でした。一方、有価証券の現在高は222万円で38位にとどまります。貯蓄現在高は1,853万円で24位です。",
+  "summary": "石川県（県庁所在市）の2025年の負債現在高は882万円で、47都道府県中5位と最も高い側に入ります。住宅・土地のための負債も809万円で4位です。勤労者世帯の平均貯蓄率は47.1%で2位で、1975年の22.1%から上がっています。一方、有価証券の現在高は222万円で38位です。貯蓄現在高は1,853万円で24位でした。",
   "faq": [
     {
-      "question": "石川県の平均貯蓄率は全国で何位？",
-      "answer": "石川県の勤労者世帯の平均貯蓄率は2024年に44.3%で、47都道府県中3位です。1975年は22.1%でした。"
+      "question": "石川県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の2025年の負債現在高は882万円で、47都道府県中5位です。2002年は630万円でした。住宅・土地のための負債は809万円で4位です。"
     },
     {
-      "question": "石川県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に882万円で、47都道府県中5位です。2002年は630万円でした。住宅・土地のための負債は809万円で4位です。"
+      "question": "石川県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に47.1%で、47都道府県中2位です。1975年は22.1%でした。"
     },
     {
       "question": "石川県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に1,853万円で、47都道府県中24位です。2002年は1,911万円でした。"
+      "answer": "県庁所在市の2025年の貯蓄現在高は1,853万円で、47都道府県中24位です。2002年は1,911万円でした。有価証券の現在高は222万円で38位です。"
     },
     {
-      "question": "石川県の有価証券の現在高は全国で何位？",
-      "answer": "県庁所在市の有価証券の現在高は2025年に222万円で、47都道府県中38位です。2002年は254万円でした。"
+      "question": "石川県の金融資産残高と預貯金の割合は？",
+      "answer": "2019年の二人以上世帯1世帯当たりの金融資産残高は1,482万円で14位です。預貯金が金融資産に占める割合は66.4%で17位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "金融資産残高も、預貯金・生命保険・有価証券それぞれの割合も、全国の中では中ほどに収まっています。持ち方に大きな偏りは見られません。預貯金が66.4%、生命保険などが21.8%、有価証券が10.2%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄現在高は中ほどですが、負債現在高と住宅・土地のための負債は大きい方で、貯蓄より借入の位置が高くなっています。負債は2002年の630万円から増え、2025年の882万円が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、2025年に調査期間で最も大きい値となり、全国でも大きい方にあります。1981年の6.1%を底に、1975年の22.1%を上回って47.1%まで上がりました。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "県全体の金融負債残高は全国の中ほどですが、そのうち住宅・土地のための負債が占める割合は大きい方です。負債の額は平均的でも、中身は住宅・土地の借入に寄っています。割合は87.9%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

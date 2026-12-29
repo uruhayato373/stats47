@@ -42,5 +42,41 @@
       "question": "埼玉県の保護施設の定員は全国で何位?",
       "answer": "保護施設定員数は2023年度に被保護実人員千人あたり2.8人で、47都道府県中45位と、全国で少ない側です。1975年度は12.9人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では中ほどに位置しています。人口千人当たりの被保護実人員は2023年度の13.43人が最も大きく、世帯の割合は2019年度の25.41世帯が最大でした。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1975年度の29億円から増え、全国では大きい方に入っています。最も大きかったのは2019年度の119億円で、2022年度の114億円はそこからやや下がった水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員は、1992年度の21.4人を最大に下がり、2011年度の0.6人まで小さくなりました。2023年度の2.8人は全国で小さい方で、45位です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

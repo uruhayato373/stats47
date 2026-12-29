@@ -54,5 +54,83 @@
       "question": "長野県の介護職員の年収は全国で何位？",
       "answer": "長野県の介護職員の年収は2023年に340万円で、47都道府県中34位です。2020年は349万円でした。2023年の値は2020年より低くなっています。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師・歯科医師・看護師・介護職員はいずれも全国の中では中ほどの順位ですが、動きは分かれ、看護師は増え、介護職員は減っています。介護職員は2020年の349万円から2023年は340万円になり、最も小さい年が今の年です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "保育士だけが全国の中で中ほどの上寄りで、小中学校教員と大学准教授は小さい方にあります。小中学校教員は2022年の663万円から2023年は520万円で、最も大きかった年からは下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "大工は全国の中で大きい方ですが、運転手の2つの職種は中ほどにとどまります。タクシー運転手は2020年の238万円から2023年は341万円へ増え、最も大きい年が今の年です。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルは全国の中で大きい方ですが、ソフトウェア作成者は中ほどで、2つの位置に差があります。SIer/コンサルは2020年の597万円から783万円に増え、ソフトウェア作成者は535万円から508万円に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

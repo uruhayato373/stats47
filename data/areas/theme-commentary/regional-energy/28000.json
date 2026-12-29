@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "兵庫県の最終エネルギー消費量は2022年度に662,757TJで、47都道府県中6位です。2007年度は817,851TJでした。電力需要量は2023年度に36,942,203MWhで5位にあたり、2016年度の38,749,374MWhから数字が下がっています。1人当たり最終エネルギー消費量は2022年度に121.39GJで12位、2007年度は146.23GJでした。一方、太陽光発電機のある住宅率は2023年に5%で、31位にとどまります。",
+  "summary": "兵庫県の2023年度の電力需要量は36,942,203MWhで、47都道府県中5位です。2022年度の最終エネルギー消費量は662,757TJで6位、FIT・FIP導入設備容量の合計も3,738,546.62kWで6位となっています。2023年度（暫定値）の産業部門の最終エネルギー消費量は328,832.82TJ、家庭部門は64,974.92TJで、いずれも8位です。一方、2023年の太陽光発電機のある住宅率は5%で、31位です。",
   "faq": [
     {
       "question": "兵庫県の最終エネルギー消費量は全国で何位？",
-      "answer": "兵庫県の最終エネルギー消費量は2022年度に662,757TJで、47都道府県中6位です。最初の年である2007年度は817,851TJでした。"
+      "answer": "2022年度の兵庫県の最終エネルギー消費量は662,757TJで、47都道府県中6位です。2007年度は817,851TJでした。"
     },
     {
       "question": "兵庫県の電力需要量は全国で何位？",
-      "answer": "兵庫県の電力需要量は2023年度に36,942,203MWhで、47都道府県中5位です。2016年度は38,749,374MWhでした。"
+      "answer": "2023年度の兵庫県の電力需要量は36,942,203MWhで、47都道府県中5位です。2016年度は38,749,374MWhでした。"
+    },
+    {
+      "question": "兵庫県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の兵庫県の1人当たり最終エネルギー消費量は121.39GJで、47都道府県中12位です。2007年度は146.23GJでした。"
     },
     {
       "question": "兵庫県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "兵庫県の太陽光発電機のある住宅率は2023年に5%で、47都道府県中31位です。順位は中位より下になります。"
+      "answer": "2023年の兵庫県の太陽光発電機のある住宅率は5%で、47都道府県中31位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "総量では全国の大きい方なのに、1人あたりの最終エネルギー消費量は中ほどにとどまります。最終エネルギー消費量は2007年度の817,851TJが最も大きく、2022年度は662,757TJまで下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
     },
     {
-      "question": "兵庫県の部門別のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の最終エネルギー消費量は、産業部門が328,832.82TJで8位、業務他部門が73,789.24TJで9位、家庭部門が64,974.92TJで8位です。家庭乗用車は26,708.35TJで10位です。"
+      "key": "sector-energy-breakdown",
+      "body": "部門別の総量では産業も家庭も全国の大きい方ですが、県庁所在市の世帯あたりでは電気もガソリンも小さい方です。県庁所在市の世帯あたりガソリン消費量は2025年に226.35lで、2008年の326.94lから下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "CO₂排出量の推計は合計で全国の大きい方で、部門では産業が4位と最も上位です。産業部門は25,059.16千t-CO2で、合計の42,461.55千t-CO2のうち大きな部分を占めています。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIPの導入容量は全国の大きい方ですが、太陽光発電機のある住宅率は中ほどで、住宅の側の普及は設備容量ほど目立ちません。FIT・FIPの合計は2026年3月末時点で3,738,546.62kW、住宅率は2023年の5%です。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

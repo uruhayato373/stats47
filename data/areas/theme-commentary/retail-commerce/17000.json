@@ -54,5 +54,57 @@
       "question": "石川県の従業者1人あたりの商品販売額は全国で何位？",
       "answer": "商業の従業者1人あたり年間商品販売額は2022年で4,410万円、47都道府県中12位です。1975年は2,490万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "百貨店・総合スーパーは人口10万人あたりで12位ですが、2009年の2.13店から2021年は1.07店に減っています。事業所数とコンビニ店舗数は、全国の中では中ほどです。コンビニは2022年度の491店から2024年度は484店でした。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "年間商品販売額と売場面積はどちらも全国の中では中ほどですが、商業の1事業所あたりでは16位と、やや大きい方です。1事業所あたり販売額は1975年の1.1億円から2022年の3.5億円へ増え、この年が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業従業者数は全国の中では中ほどですが、商業の従業者1人あたり販売額は12位で、大きい方に入ります。1人あたり販売額は1975年の2,490万円から増えたものの、最も大きかった1990年の4,797万円には届いていません。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "宮城県の業務他部門の最終エネルギー消費量は2023年度（暫定値）で32,912.49TJで、47都道府県中14位です。家庭部門は29,277.86TJで16位、産業部門は110,153.74TJで17位となっています。最終エネルギー消費量全体は2022年度に227,351TJで19位で、2007年度の278,676TJから減っています。1人当たりでは2022年度に100.71GJで27位、2007年度は118.41GJでした。",
+  "summary": "宮城県のFIT・FIP導入設備容量の合計は2026年3月31日時点で3,083,352.11kWで、47都道府県中11位です。制度開始後の新規認定分の導入容量は2,987,671.31kWで10位でした。2023年度（暫定値）の家庭部門の最終エネルギー消費量は29,277.86TJで16位、産業部門は110,153.74TJで17位です。最終エネルギー消費量は2022年度に227,351TJで19位となり、2007年度の278,676TJより少なくなっています。",
   "faq": [
     {
       "question": "宮城県の最終エネルギー消費量は全国で何位？",
-      "answer": "宮城県の2022年度の最終エネルギー消費量は227,351TJで、47都道府県中19位です。2007年度は278,676TJでした。"
+      "answer": "2022年度の宮城県の最終エネルギー消費量は227,351TJで、47都道府県中19位です。2007年度は278,676TJでした。"
     },
     {
-      "question": "宮城県の部門別のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）で、業務他部門は32,912.49TJで14位、家庭部門は29,277.86TJで16位、産業部門は110,153.74TJで17位です。"
+      "question": "宮城県の再生可能エネルギーの導入容量は全国で何位？",
+      "answer": "2026年3月31日時点で、FIT・FIP導入設備容量の合計は3,083,352.11kWで11位です。制度開始後の新規認定分の導入容量は2,987,671.31kWで10位です。"
     },
     {
-      "question": "宮城県の1人当たりエネルギー消費量はどのくらい？",
-      "answer": "宮城県の2022年度の1人当たり最終エネルギー消費量は100.71GJで、47都道府県中27位です。2007年度は118.41GJでした。"
+      "question": "宮城県の1人当たりのエネルギー消費量は全国で何位？",
+      "answer": "2022年度の1人当たり最終エネルギー消費量は100.71GJで、47都道府県中27位です。2007年度は118.41GJでした。"
     },
     {
-      "question": "宮城県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "宮城県の2023年の太陽光発電機のある住宅率は6.1%で、47都道府県中28位です。"
+      "question": "宮城県の太陽光発電機のある住宅率は何位？",
+      "answer": "2023年の宮城県の太陽光発電機のある住宅率は6.1%で、47都道府県中28位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "宮城県の最終エネルギー消費量は総量でも1人あたりでも全国の中ほどで、どちらも最も大きかった2007年度から下がっています。総量は2007年度の278,676TJから2022年度の227,351TJに減りました。一方、発電電力量は2016年度の10,450,781MWhから増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "部門別の最終エネルギー消費量は産業部門が17位、家庭部門が16位で、どちらも全国の中ほどです。世帯あたりの電気使用量とガソリン消費量も中ほどにあります。ただし後の2つは県庁所在市の値で、県全体ではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "合計も産業・家庭・運輸の各部門も、全国の中では大きい方と小さい方のどちらでもなく中ほどに位置しています。部門別では家庭部門が14位と最も上で、合計は15,060.06千t-CO2です。いずれも2023年度の値なので、推移は分かりません。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIPの導入設備容量は全国で大きい方ですが、太陽光発電機のある住宅率は中ほどで、位置に差があります。住宅率は6.1%です。風力発電の設備容量は2010年度の0kWから増えましたが、順位は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

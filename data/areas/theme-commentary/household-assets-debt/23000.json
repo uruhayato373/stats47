@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "愛知県は、2019年の金融資産残高（貯蓄現在高・二人以上世帯1世帯当たり）が1,769万円で47都道府県中2位と高い水準です。同年の金融負債残高（二人以上世帯）は700万円で4位です。一方、預貯金が金融資産に占める割合は61.9%で、47都道府県中44位と低い順位です。県庁所在市の2025年の貯蓄現在高は2,273万円で8位、負債現在高は838万円で7位でした。貯蓄現在高は2002年の1,933万円から増えています。",
+  "summary": "愛知県は、2019年の金融資産残高（二人以上世帯1世帯当たり）が1,769万円で47都道府県中2位と、全国でも上位です。同年の金融負債残高（二人以上世帯）は700万円で4位でした。2025年の県庁所在市の貯蓄現在高は2,273万円で8位、負債現在高は838万円で7位です。一方、預貯金が金融資産に占める割合は61.9%で44位と低い水準にあります。",
   "faq": [
     {
-      "question": "愛知県の金融資産残高は全国で何位？",
-      "answer": "2019年の愛知県の金融資産残高（貯蓄現在高・二人以上世帯1世帯当たり）は1,769万円で、47都道府県中2位です。全国でも最も高い水準の県の一つです。"
-    },
-    {
-      "question": "愛知県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "2019年の愛知県の預貯金が金融資産に占める割合は61.9%で、47都道府県中44位です。全国では低いほうの順位にあたります。"
+      "question": "愛知県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は、2025年で2,273万円、47都道府県中8位です。2002年は1,933万円でした。"
     },
     {
       "question": "愛知県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の2025年の負債現在高は838万円で、47都道府県中7位です。うち住宅・土地のための負債は785万円で6位です。2002年の負債現在高は587万円でした。"
+      "answer": "県庁所在市の負債現在高は、2025年で838万円、47都道府県中7位です。2002年は587万円でした。住宅・土地のための負債は785万円で6位です。"
     },
     {
-      "question": "愛知県の貯蓄現在高は昔と比べてどう変わった？",
-      "answer": "県庁所在市の貯蓄現在高は、2002年の1,933万円から2025年の2,273万円になりました。2025年の順位は47都道府県中8位です。"
+      "question": "愛知県の金融資産残高は全国で何位？",
+      "answer": "2019年の金融資産残高（貯蓄現在高・二人以上世帯1世帯当たり）は1,769万円で、47都道府県中2位です。"
+    },
+    {
+      "question": "愛知県の平均貯蓄率は全国で何位？",
+      "answer": "2025年の勤労者世帯の平均貯蓄率は33.1%で、47都道府県中36位です。1975年は10.5%でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "愛知県は金融資産の総額が全国の大きい方なのに、中身は預貯金と生命保険などの割合が小さい方で、有価証券の割合が大きい方に寄っています。生命保険などの割合は16.3%で47位、有価証券の割合は19%で3位です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄も負債も全国の大きい方にあり、2002年と比べてどちらも増えています。負債のうち住宅・土地のための負債は785万円で6位です。有価証券の現在高は371万円で、位置は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は、最も大きかった2024年の39.4%から下がり、2025年は33.1%で全国の小さい方です。最初の1975年の10.5%からは増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額は全国の大きい方で、その大半を住宅・土地のための負債が占めています。金融負債残高は700万円で4位、住宅・土地のための負債の割合は89.1%で6位です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

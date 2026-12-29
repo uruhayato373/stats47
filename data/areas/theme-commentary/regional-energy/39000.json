@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "高知県の最終エネルギー消費量は2022年度に64,610TJで、47都道府県中46位と、最も少ない側に入ります。2007年度は88,411TJでした。電力需要量も2023年度は3,753,874MWhで46位です。業務他部門と家庭部門の最終エネルギー消費量は、2023年度（暫定値）にそれぞれ9,127.36TJ、7,731.67TJで、どちらも46位です。一方、1人当たり最終エネルギー消費量は2022年度に94.33GJで33位、太陽光発電機のある住宅率は2023年に6.1%で28位と、中位に位置します。",
+  "summary": "高知県の2022年度の最終エネルギー消費量は64,610TJで、47都道府県中46位と最も低い側にあります。2007年度は88,411TJでした。2023年度の電力需要量は3,753,874MWhで46位、家庭部門の最終エネルギー消費量（暫定値）は7,731.67TJで46位です。一方、2022年度の1人当たり最終エネルギー消費量は94.33GJで33位、2023年の太陽光発電機のある住宅率は6.1%で28位と、中位に近い順位です。",
   "faq": [
     {
       "question": "高知県の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の最終エネルギー消費量は64,610TJで、47都道府県中46位です。全国でも少ない側にあたります。2007年度は88,411TJでした。"
+      "answer": "2022年度の高知県の最終エネルギー消費量は64,610TJで、47都道府県中46位です。2007年度は88,411TJでした。"
     },
     {
       "question": "高知県の1人当たり最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の1人当たり最終エネルギー消費量は94.33GJで、47都道府県中33位です。2007年度は112.95GJでした。"
+      "answer": "2022年度の高知県の1人当たり最終エネルギー消費量は94.33GJで、47都道府県中33位です。2007年度は112.95GJでした。"
     },
     {
       "question": "高知県の電力需要量は全国で何位？",
-      "answer": "2023年度の電力需要量は3,753,874MWhで、47都道府県中46位です。2016年度は4,288,676MWhでした。"
+      "answer": "2023年度の高知県の電力需要量は3,753,874MWhで、47都道府県中46位です。2016年度は4,288,676MWhでした。"
     },
     {
       "question": "高知県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "2023年の太陽光発電機のある住宅率は6.1%で、47都道府県中28位です。全国の中位に当たります。"
+      "answer": "2023年の高知県の太陽光発電機のある住宅率は6.1%で、47都道府県中28位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "総量は全国の中で小さい方ですが、1人あたりでは中ほどで、2つの指標の位置は違います。最終エネルギー消費量は2007年度の88,411TJが最も大きく、2022年度は64,610TJまで下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "部門別の最終エネルギー消費量は産業・家庭とも全国の中で小さい方ですが、県庁所在市の世帯あたりの電気とガソリンは中ほどです。電気使用量は2012年の5,840.94kWhが最も大きく、2025年は5,219.04kWhでした。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "部門別に見ると、産業部門が1,777.06千t-CO2で最も多く、運輸部門（航空を除く）の1,306.18千t-CO2が続き、家庭部門は662.3千t-CO2で最も少なくなっています。全国の中では、家庭部門が46位と特に小さい側にあります。数値は2023年度の推計排出量の総量で、人口あたりではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIPの導入容量は全国の中で小さい方ですが、太陽光発電機のある住宅率と風力発電の設備容量は中ほどです。風力発電は2010年度の36,450kWから、2017年度は最も大きい68,900kWになりました。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

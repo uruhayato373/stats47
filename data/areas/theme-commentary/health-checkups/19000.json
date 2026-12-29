@@ -54,5 +54,71 @@
       "question": "山梨県のメタボ該当割合や夕食の時間帯は全国でどのくらい？",
       "answer": "特定健診受診者のメタボ該当割合は2024年度に16.56%で、47都道府県中34位です。就寝前2時間以内の夕食が週3回以上の人の割合は2023年度に24.37%で38位です。どちらも割合は全国で低い側にあります。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診の受診率は全国の中で大きい方ですが、メタボ該当割合と保健指導の実施率は中ほどで、受診の多さがそのまま他の指標の位置に表れてはいません。受診率は65.23%、メタボ該当割合は16.56%で、メタボ該当割合は受診者が分母です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は、人口千人当たりで見ても全国の中で大きい方で、最初の年より増えています。2021年度の26.8人から、最も大きかった2023年度の31.4人になっています。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食の割合は全国の中で小さい方ですが、朝食を抜く割合は中ほどで、食生活の乱れは項目によって位置が異なります。朝食を抜くことが週3回以上の人は18.21%で、いずれも特定健診の質問票に「はい」と答えた人の割合です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜も食塩も、男女どちらの摂取量も全国の中で大きい方です。とくに男性の食塩摂取量は11.7g/日で1位です。いずれも年齢調整値で、男性の野菜摂取量は298g/日、女性の食塩摂取量は9.7g/日です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

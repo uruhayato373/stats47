@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "富山県の製材品出荷量は2024年（確報）で124千m³となり、47都道府県中19位と比較的上位にあります。一方、ひのきの素材生産量は1千m³で40位、素材生産量は75千m³で39位、すぎの素材生産量は62千m³で36位です。製材工場数（7.5kW以上）は51工場で35位でした。森林面積は2019年に240,531haで35位、1980年の241,110haとほぼ同じ水準です。林道延長は2022年度に1,810kmで、1980年度の1,123kmより長くなっています。",
+  "summary": "富山県の製材品出荷量は2024年（確報）で124千m³となり、47都道府県中19位と中位より上です。一方、林業経営体数は2025年2月1日調査で81経営体で44位、林業経営体の雇用者数は239人で40位と少ない側です。素材生産量は2024年（確報）で75千m³、39位です。森林面積は2019年に240,531haで35位、林野面積割合は56.6%で33位でした。",
   "faq": [
     {
       "question": "富山県の製材品出荷量は全国で何位？",
-      "answer": "富山県の製材品出荷量は2024年（確報）で124千m³で、47都道府県中19位です。素材生産量が39位であるのに比べ、順位が高くなっています。"
+      "answer": "富山県の製材品出荷量は2024年（確報）で124千m³で、47都道府県中19位です。今回の指標の中では最も順位が高い項目です。"
     },
     {
-      "question": "富山県の素材生産量は全国で何位？",
-      "answer": "富山県の素材生産量は2024年（確報）で75千m³、47都道府県中39位です。そのうちすぎは62千m³で36位、ひのきは1千m³で40位でした。"
+      "question": "富山県の林業経営体数は全国で何位？",
+      "answer": "富山県の林業経営体数は2025年2月1日調査で81経営体です。47都道府県中44位で、少ない側に位置します。林業経営体の雇用者数は239人で40位です。"
     },
     {
       "question": "富山県の森林面積は全国で何位？",
-      "answer": "富山県の森林面積は2019年に240,531haで、47都道府県中35位です。1980年は241,110haでした。林野面積割合は2019年に56.6%で33位です。"
+      "answer": "富山県の森林面積は2019年で240,531haで、47都道府県中35位です。1980年は241,110haでした。林野面積割合は2019年に56.6%で33位です。"
     },
     {
-      "question": "富山県の林道延長はどのくらい？",
-      "answer": "富山県の林道延長は2022年度に1,810kmで、47都道府県中32位です。1980年度の1,123kmと比べると、最新の値のほうが長くなっています。"
+      "question": "富山県の素材生産量と製材工場数は全国で何位？",
+      "answer": "富山県の素材生産量は2024年（確報）で75千m³で、47都道府県中39位です。製材工場数（7.5kW以上）は51工場で35位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "栽培きのこ類の産出額は全国の中ほどですが、木材生産産出額と素材生産量はいずれも小さい方です。木材を切り出す量よりも、きのこ類のほうが林業産出額の中で相対的に高い位置にあります。素材生産量は75千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積、林野面積割合、林道延長はいずれも全国の中ほどで、森林の広さと道の整備は同じくらいの位置にあります。森林面積は1980年の241,110haから減り、林道延長は1980年度の1,123kmから1,810kmに増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数は全国の中ほど(35位)ですが、製材品出荷量は19位とそれより上にあり、工場の数に比べて出荷量の位置が高くなっています。製材工場数は7.5kW以上の工場で数えた51工場です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も、全国では小さい方に入っています。経営体は81、雇用者は239人で、担い手の規模は全国の中で小さい側にあることが分かります。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

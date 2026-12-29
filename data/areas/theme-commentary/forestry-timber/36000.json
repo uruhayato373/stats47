@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "徳島県は林野面積割合が2019年に75.4%で、47都道府県中8位と、県土に占める森林の割合が高い県です。すぎの素材生産量は2024年（確報）に211千m³で15位、ひのきは57千m³で19位でした。製材品出荷量は104千m³で21位、素材生産量全体は280千m³で24位です。林道延長は2022年度に1,991kmで27位で、1980年度の1,036kmから延びています。",
+  "summary": "徳島県は、林野面積割合が2019年に75.4％で、47都道府県中8位と最も高い側に入ります。森林面積は2019年に312,858haで29位、1980年は311,968haでした。林道延長は2022年度に1,991kmで27位、1980年度は1,036kmでした。2024年（確報）の製材品出荷量は104千m³で21位、素材生産量は280千m³で24位です。2025年2月1日調査の林業経営体は184経営体で36位、雇用者数は619人で25位です。",
   "faq": [
     {
       "question": "徳島県の林野面積割合は全国で何位？",
-      "answer": "徳島県の林野面積割合は2019年に75.4%で、47都道府県中8位です。1980年は75.3%でした。県土に占める森林の割合が高い県の一つです。"
+      "answer": "徳島県の林野面積割合は2019年に75.4％で、47都道府県中8位です。1980年は75.3％でした。県土に占める林野の割合は全国でも高い側にあります。"
     },
     {
-      "question": "徳島県のすぎとひのきの素材生産量は全国で何位？",
-      "answer": "2024年（確報）の素材生産量は、すぎが211千m³で47都道府県中15位、ひのきが57千m³で19位です。素材生産量全体は280千m³で24位でした。"
+      "question": "徳島県の素材生産量は全国で何位？",
+      "answer": "徳島県の素材生産量は2024年（確報）で280千m³、47都道府県中24位です。同じ年の製材品出荷量は104千m³で21位です。"
     },
     {
-      "question": "徳島県の製材品出荷量と製材工場数は全国で何位？",
-      "answer": "2024年（確報）の製材品出荷量は104千m³で47都道府県中21位です。製材工場数（7.5kW以上）は70工場で26位となっています。"
+      "question": "徳島県の林業経営体数は全国で何位？",
+      "answer": "徳島県の林業経営体数は2025年2月1日調査で184経営体、47都道府県中36位です。林業経営体の雇用者数は619人で25位です。"
     },
     {
       "question": "徳島県の林道延長はどのくらい？",
       "answer": "徳島県の林道延長は2022年度に1,991kmで、47都道府県中27位です。1980年度は1,036kmでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "栽培きのこ類の産出額は全国で大きい方に入る一方、林業産出額、木材生産産出額、素材生産量はいずれも中ほどです。林業の産出額の中では、木材よりきのこ類が全国での位置を引き上げています。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積そのものは全国の中ほどですが、林野面積割合は8位で大きい方に入ります。林道延長は1980年度の1,036kmから2022年度は1,991kmへ増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数も製材品出荷量も全国の中ほどで、工場の数と出荷の量の位置はほぼそろっています。工場は70工場、出荷量は104千m³で、順位はそれぞれ26位と21位です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数は全国で小さい方ですが、雇用者数は中ほどで、2つの指標で位置が異なります。経営体数は184経営体、雇用者数は619人です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

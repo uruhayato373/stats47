@@ -54,5 +54,71 @@
       "question": "広島県で就寝前に夕食をとる人は多い？",
       "answer": "就寝前2時間以内の夕食が週3回以上と答えた人の割合は、2023年度に28.18%で47都道府県中9位です。朝食を抜くことが週3回以上の人は17.58%で27位でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診の受診率、メタボ該当割合、保健指導の実施率は、いずれも全国の中ほどに位置しています。受診から指導までのどの段階も、大きい方にも小さい方にも偏っていません。メタボ該当割合は健診を受けた人が分母です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "人口千人当たりの歯科健診受診延人員は、2021年度の17.2人から2023年度の21.7人へ増え、全国では中ほどです。ただ、最も多かったのは2022年度の22.5人で、2023年度はそこから少し下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "夕食の遅さと朝食抜きでは、全国での位置が分かれます。就寝前2時間以内の夕食が週3回以上の人の割合は9位と大きい方ですが、朝食を抜く人の割合は27位で中ほどです。どちらも40〜74歳の健診受診者への質問票の回答です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "男性は野菜も食塩も全国で小さい方ですが、女性は野菜が中ほど、食塩が小さい方です。野菜摂取量は男性が234g/日、女性が258g/日で、いずれも年齢調整値です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

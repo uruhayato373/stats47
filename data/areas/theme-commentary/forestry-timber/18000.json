@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "福井県は林野面積割合が2019年に73.9%で、47都道府県中12位と高い水準にあります。製材工場数（7.5kW以上）は2024年（確報）に92工場で14位です。林道延長は2022年度に2,242kmで20位、1980年度の1,019kmから延びています。一方、素材生産量は2024年（確報）に114千m³で34位、製材品出荷量は27千m³で36位です。森林面積は2019年に309,847haで30位でした。",
+  "summary": "福井県は林野面積割合が2019年に73.9%で、47都道府県中12位と高い水準です。製材工場数（7.5kW以上）は2024年（確報）で92工場、14位でした。林道延長は2022年度に2,242kmで20位です。一方、素材生産量は2024年（確報）で114千m³、34位にとどまります。森林面積は2019年に309,847haで30位で、1980年の310,681haと並べると、わずかに小さくなっています。",
   "faq": [
     {
       "question": "福井県の林野面積割合は全国で何位？",
-      "answer": "福井県の林野面積割合は2019年に73.9%で、47都道府県中12位です。1980年は74.2%でした。森林面積は2019年に309,847haで30位です。"
-    },
-    {
-      "question": "福井県の素材生産量は全国で何位？",
-      "answer": "福井県の素材生産量は2024年（確報）に114千m³で、47都道府県中34位です。内訳はすぎが96千m³で28位、ひのきが15千m³で30位です。"
+      "answer": "福井県の林野面積割合は2019年に73.9%で、47都道府県中12位です。県の面積に占める林野の割合が全国の中でも高い部類にあります。1980年は74.2%でした。"
     },
     {
       "question": "福井県の製材工場数は全国で何位？",
-      "answer": "福井県の製材工場数（7.5kW以上）は2024年（確報）に92工場で、47都道府県中14位です。製材品出荷量は27千m³で36位です。"
+      "answer": "福井県の製材工場数（7.5kW以上）は2024年（確報）で92工場で、47都道府県中14位です。製材品出荷量は27千m³で36位となっています。"
     },
     {
-      "question": "福井県の林道延長はどのくらい？",
-      "answer": "福井県の林道延長は2022年度に2,242kmで、47都道府県中20位です。1980年度は1,019kmでした。"
+      "question": "福井県の素材生産量は全国で何位？",
+      "answer": "福井県の素材生産量は2024年（確報）で114千m³で、47都道府県中34位です。順位は中位より下に位置しています。"
+    },
+    {
+      "question": "福井県の林業経営体数や雇用者数は全国でどのくらい？",
+      "answer": "2025年2月1日調査で、福井県の林業経営体数は241経営体で47都道府県中33位です。林業経営体の雇用者数は547人で、26位となっています。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "福井県の林業関係の産出額はいずれも全国の小さい方に入り、素材生産量だけは中ほどに位置します。素材生産量は114千m³で、産出額の3つの指標より全国での位置が上です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積は1980年からわずかに減った一方、林道延長は増え、2022年度が最も長い値です。林野面積割合は2019年に73.9%で、最も小さかった2014年と同じ水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場の数は全国の中ほどですが、製材品出荷量は小さい方で、2つの指標の位置に差があります。工場数は92工場、出荷量は27千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も、全国の中ほどに位置します。ただし経営体数は33位、雇用者数は26位で、雇用者数のほうがやや上です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

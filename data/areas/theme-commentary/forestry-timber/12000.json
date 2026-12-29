@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "千葉県の林野面積割合は2019年で30.1%で、47都道府県中46位と下位に位置します。林道延長は2022年度で669kmで43位、製材品出荷量は2024年（確報）で17千m³で41位です。森林面積は2019年に155,129haで40位で、1980年の168,780haから2019年の155,129haになっています。一方、製材工場数（7.5kW以上）は2024年（確報）で71工場で23位と中位にあります。",
+  "summary": "千葉県の林野面積割合は2019年に30.1%で、47都道府県中46位と全国で2番目に低い水準です。森林面積は155,129haで40位、林道延長は2022年度に669kmで43位でした。森林面積は1980年の168,780haから2019年には155,129haとなっています。一方、製材工場数（7.5kW以上）は2024年（確報）に71工場で23位と中位でした。",
   "faq": [
     {
       "question": "千葉県の森林面積は全国で何位？",
-      "answer": "千葉県の森林面積は2019年で155,129haで、47都道府県中40位です。1980年は168,780haでした。"
+      "answer": "千葉県の森林面積は2019年に155,129haで、47都道府県中40位です。1980年は168,780haで、2019年の値と並べると面積は小さくなっています。"
     },
     {
       "question": "千葉県の林野面積割合は全国で何位？",
-      "answer": "千葉県の林野面積割合は2019年で30.1%で、47都道府県中46位です。順位は下位にあり、1980年は32.8%でした。"
-    },
-    {
-      "question": "千葉県の素材生産量は全国で何位？",
-      "answer": "千葉県の素材生産量は2024年（確報）で67千m³で、47都道府県中40位です。すぎは39千m³で39位、ひのきは6千m³で34位です。"
+      "answer": "千葉県の林野面積割合は2019年に30.1%で、47都道府県中46位です。全国で2番目に低い割合です。1980年は32.8%でした。"
     },
     {
       "question": "千葉県の製材工場数は全国で何位？",
-      "answer": "千葉県の製材工場数（7.5kW以上）は2024年（確報）で71工場で、47都道府県中23位です。製材品出荷量は17千m³で41位です。"
+      "answer": "千葉県の製材工場数（7.5kW以上）は2024年（確報）に71工場で、47都道府県中23位です。製材品出荷量は17千m³で41位でした。"
+    },
+    {
+      "question": "千葉県の林業経営体数は全国で何位？",
+      "answer": "千葉県の林業経営体数は2025年2月1日調査で132経営体、47都道府県中38位です。林業経営体の雇用者数は253人で39位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "千葉県の林業は、産出額・素材生産量とも全国の小さい方ですが、栽培きのこ類産出額だけは中ほどに位置しています。木材そのものより、きのこ類の方が全国での位置は上です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積も林道延長も全国の小さい方で、林野面積割合は46位とさらに下位です。森林面積は1980年の168,780haから減っており、林道延長は1980年度の566kmから増えて2022年度は669kmです。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数は全国の中ほどですが、製材品出荷量は小さい方で、2つの指標の全国での位置に差があります。工場数は7.5kW以上の工場を数えたもので、出荷量は17千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も、全国では小さい方に位置します。2025年2月1日調査で経営体は132、雇用者は253人で、順位は38位と39位に並んでいます。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

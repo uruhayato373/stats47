@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "大阪府の金融負債残高（二人以上世帯）は2019年で611万円で、47都道府県中8位と上位です。住宅・土地のための負債（県庁所在市）は2025年に668万円で18位、負債現在高（県庁所在市）は695万円で21位でした。一方、貯蓄現在高（県庁所在市）は2025年に1,800万円で28位、2002年の1,842万円から低い値になっています。勤労者世帯の平均貯蓄率は2024年に38.2%で16位でした。",
+  "summary": "大阪府の勤労者世帯の平均貯蓄率は2025年に40.1%で、47都道府県中10位と上位です。1975年は12.3%でした。二人以上世帯の金融負債残高は2019年に611万円で8位と高い水準です。県庁所在市の住宅・土地のための負債は2025年に668万円で18位、負債現在高は695万円で21位でした。一方、貯蓄現在高は2025年に1,800万円で28位、2002年は1,842万円でした。預貯金が金融資産に占める割合は2019年に64%で31位です。",
   "faq": [
     {
+      "question": "大阪府の平均貯蓄率は全国で何位？",
+      "answer": "大阪府の勤労者世帯の平均貯蓄率は2025年に40.1%で、47都道府県中10位です。1975年は12.3%でした。"
+    },
+    {
       "question": "大阪府の金融負債残高は全国で何位？",
-      "answer": "大阪府の金融負債残高（二人以上世帯）は2019年で611万円で、47都道府県中8位です。この分野の指標の中で、最も順位が高い項目です。"
+      "answer": "大阪府の二人以上世帯の金融負債残高は2019年に611万円で、47都道府県中8位です。負債が多い方から数えて上位に入っています。"
     },
     {
       "question": "大阪府の貯蓄現在高は全国で何位？",
-      "answer": "大阪府の貯蓄現在高（県庁所在市）は2025年で1,800万円、47都道府県中28位です。2002年は1,842万円でした。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,800万円で、47都道府県中28位です。2002年は1,842万円でした。"
     },
     {
-      "question": "大阪府の平均貯蓄率は全国で何位？",
-      "answer": "大阪府の勤労者世帯の平均貯蓄率は2024年で38.2%、47都道府県中16位です。1975年は12.3%でした。"
+      "question": "大阪府の預貯金は金融資産の何割を占める？",
+      "answer": "預貯金が金融資産に占める割合は2019年に64%で、47都道府県中31位です。金融資産残高は1世帯当たり1,424万円で22位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "金融資産の中身を見ると、有価証券の割合は全国で大きい方、生命保険などの割合は小さい方で、預貯金は中ほどです。残高そのものも中ほどで、持ち方に特徴が出ています。有価証券は17.1%、生命保険などは17.9%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     },
     {
-      "question": "大阪府の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "大阪府の預貯金が金融資産に占める割合は2019年で64%、47都道府県中31位です。金融資産残高（二人以上世帯1世帯当たり）は1,424万円で22位でした。"
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄・負債・有価証券・住宅土地の負債のいずれも全国の中ほどです。貯蓄現在高は2002年の1,842万円から減った一方、負債現在高は509万円から増えて、2025年は695万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の貯蓄率は、1975年の12.3%から増え、2025年は全国で大きい方です。最も小さかった2003年は7%、最も大きかった2021年は44.2%で、今は高い側の年に近い位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "二人以上世帯の金融負債残高は全国で大きい方で、そのうち住宅・土地のための負債が占める割合も大きい方です。負債の大半が住宅・土地向けで、その割合は88.3%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

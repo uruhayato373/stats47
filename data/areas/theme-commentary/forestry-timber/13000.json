@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "東京都の森林面積は2019年で76,160haで、47都道府県中46位と全国で下位に位置します。製材工場数（7.5kW以上）は2024年（確報）で16工場、45位です。製材品出荷量は5千m³で44位、林道延長は2022年度で498kmで44位でした。林野面積割合は2019年に34.7%で、1980年の36.8%より低くなっています。",
+  "summary": "東京都の森林面積は2019年に76,160haで、47都道府県中46位と下位です。1980年は79,426haでした。林野面積割合は2019年に34.7%で43位、1980年は36.8%でした。2024年（確報）の製材工場数は16工場で45位、製材品出荷量は5千m³で44位、素材生産量は44千m³で43位です。林道延長は2022年度に498kmで44位、1980年度は378kmでした。",
   "faq": [
     {
       "question": "東京都の森林面積は全国で何位？",
-      "answer": "東京都の森林面積は2019年で76,160haで、47都道府県中46位です。全国では少ない側に位置します。1980年は79,426haでした。"
-    },
-    {
-      "question": "東京都の素材生産量は全国で何位？",
-      "answer": "東京都の素材生産量は2024年（確報）で44千m³で、47都道府県中43位です。内訳はすぎが23千m³で42位、ひのきが18千m³で29位です。"
+      "answer": "東京都の森林面積は2019年に76,160haで、47都道府県中46位です。1980年は79,426haでした。"
     },
     {
       "question": "東京都の製材工場数は全国で何位？",
-      "answer": "東京都の製材工場数（7.5kW以上）は2024年（確報）で16工場で、47都道府県中45位です。製材品出荷量は5千m³で44位でした。"
+      "answer": "東京都の製材工場数（7.5kW以上）は2024年（確報）に16工場で、47都道府県中45位です。製材品出荷量は5千m³で44位です。"
     },
     {
-      "question": "東京都の林道延長は以前と比べてどう変わった？",
-      "answer": "東京都の林道延長は1980年度の378kmから、2022年度には498kmになりました。2022年度の順位は47都道府県中44位です。"
+      "question": "東京都の林業経営体数は全国で何位？",
+      "answer": "東京都の林業経営体数は2025年2月1日調査で128経営体で、47都道府県中39位です。林業経営体の雇用者数は211人で42位です。"
+    },
+    {
+      "question": "東京都の林道延長は全国で何位？",
+      "answer": "東京都の林道延長は2022年度に498kmで、47都道府県中44位です。1980年度は378kmでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額も素材生産量も、全国の中では小さい方に並んでいます。木材生産産出額は3.3億円、素材生産量は44千m³で、どちらも43位です。栽培きのこ類産出額は2億円で46位です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積と林道延長はともに全国で小さい方ですが、林道延長は1980年度の378kmから増え、森林面積は1980年の79,426haから減りました。林野面積割合は2019年に34.7%で、最も大きかった1984年の37.4%より下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数と製材品出荷量は、どちらも全国の中で小さい方に位置しています。工場数は16工場で45位、出荷量は5千m³で44位です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も、全国の中では小さい方にあり、雇用者数の方がやや下の位置です。経営体数は128経営体で39位、雇用者数は211人で42位です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

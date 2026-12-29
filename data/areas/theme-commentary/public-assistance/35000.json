@@ -42,5 +42,41 @@
       "question": "山口県の生活困窮者支援の新規相談受付件数は全国で何位？",
       "answer": "2024年度の新規相談受付件数は2,518件で、47都道府県中30位です。大きい順で見ると中位より少し下の位置にあります。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では中ほどに位置しています。人員は最初の1975年度の11.43人から、2023年度は10.32人に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は最初の1975年度から減り、2022年度は調べた期間でいちばん小さい額になっています。最も大きかった1986年度は47.7億円で、2022年度は9.3億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "保護施設の定員は、被保護実人員千人あたりで全国の中でも大きい方にあります。最も大きかった1996年度の41.7人からは下がっていますが、最初の1975年度の23.6人よりは増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

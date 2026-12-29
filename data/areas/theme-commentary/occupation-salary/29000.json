@@ -54,5 +54,97 @@
       "question": "奈良県の大学准教授の年収は全国で何位？",
       "answer": "奈良県の大学准教授の年収は2023年で849万円、47都道府県中10位です。2020年は877万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "金額では医師、看護師、介護職員の順に高い一方、全国の中での位置は逆で、介護職員が大きい方、看護師が中ほど、医師が小さい方です。2023年の推計年収は医師1,292万円、看護師520万円、介護職員396万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "奈良県の教育分野では、大学准教授だけが全国の大きい方で、小中学校教員・保育士・大学教授は中ほどです。大学教授と大学准教授は2020年より減っており、大学准教授は2021年の1,182万円から2023年は849万円でした。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "奈良県では、営業用大型貨物自動車運転者も大工も、全国の中で値が大きい方にあります。運転者は2020年の447万円から2023年の521万円へ増えましたが、大工は1年分の値のみで推移は分かりません。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "奈良県のIT・専門職では、SIer/コンサルは全国2位と大きい方、ソフトウェア作成者は46位と小さい方で、位置が大きく分かれています。ソフトウェア作成者は2020年の486万円から2023年は408万円に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "3つの職種のうち、理容・美容師だけが全国の中で小さい方にあり、調理従事者と警備員は中ほどです。警備員は2020年の253万円から増えたものの、最も大きかった2022年の419万円から2023年は366万円に下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

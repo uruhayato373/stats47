@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "沖縄県の林業は、全国の中で規模の小さい分野が目立ちます。林道延長は2022年度で300kmにとどまり、47都道府県中47位で最も短い水準です。2024年（確報）の素材生産量は1千m³、製材工場数（7.5kW以上）は3工場で、いずれも47位です。製材品出荷量も0千m³で47位でした。森林面積は2019年に106,409haで43位、林野面積割合は46.7%で37位です。森林面積は1980年の114,409haから、林野面積割合は1980年の50.9%から、それぞれ低い値になっています。",
+  "summary": "沖縄県の森林・林業・木材産業は、多くの指標で全国の下位にあります。素材生産量は2024年（確報）で1千m³、製材工場数（7.5kW以上）は3工場、製材品出荷量は0千m³で、いずれも47都道府県中47位です。林業経営体数は2025年2月1日調査で6経営体、雇用者数は55人で、これも最も少ない47位です。林道延長は2022年度に300kmで、1980年度の146kmと並べると長くなっていますが、順位は47位です。",
   "faq": [
     {
       "question": "沖縄県の素材生産量は全国で何位？",
-      "answer": "沖縄県の2024年（確報）の素材生産量は1千m³で、47都道府県中47位です。順位は最も少ない側にあたります。すぎの素材生産量も0千m³で47位です。"
+      "answer": "沖縄県の素材生産量は2024年（確報）で1千m³です。47都道府県中47位で、全国で最も少ない値です。"
     },
     {
-      "question": "沖縄県の森林面積は全国で何位？",
-      "answer": "沖縄県の森林面積は2019年に106,409haで、47都道府県中43位です。1980年は114,409haでした。林野面積割合は2019年に46.7%で37位です。"
+      "question": "沖縄県の森林面積は全国で何位で、どう変わってきた？",
+      "answer": "沖縄県の森林面積は2019年に106,409haで、47都道府県中43位です。1980年は114,409haでした。林野面積割合は2019年に46.7%で37位、1980年は50.9%でした。"
     },
     {
-      "question": "沖縄県の林道延長は全国で何位？",
-      "answer": "沖縄県の林道延長は2022年度に300kmで、47都道府県中47位です。最も短い水準にあたります。1980年度は146kmでした。"
+      "question": "沖縄県の林業経営体は何経営体？",
+      "answer": "沖縄県の林業経営体数は、2025年2月1日調査で6経営体で、47都道府県中47位です。林業経営体の雇用者数は55人で、こちらも47位です。"
     },
     {
-      "question": "沖縄県の製材工場数や製材品出荷量は全国で何位？",
-      "answer": "沖縄県の2024年（確報）の製材工場数（7.5kW以上）は3工場で、47都道府県中47位です。製材品出荷量も0千m³で47位となっています。"
+      "question": "沖縄県の製材工場は何工場ある？",
+      "answer": "沖縄県の製材工場数（7.5kW以上）は2024年（確報）で3工場で、47都道府県中47位です。製材品出荷量は0千m³で、こちらも47位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額では栽培きのこ類が5.6億円で中ほどより下の37位ですが、木材生産産出額と素材生産量は47位です。木材を伐り出す面より、きのこ類の方が全国の中での位置が高い構成です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積と林野面積割合は1980年から減り、2000年に最も小さくなりました。一方、林道延長は増えて2008年度に303kmで最大となりましたが、2022年度の300kmでも全国では小さい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数は3工場で、製材品出荷量は0千m³と、どちらも全国で最も小さい方です。工場の数と出荷の量が、ともに全国の下端にそろっています。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も、そこで働く雇用者数も、全国で最も小さい方に並んでいます。経営体は6、雇用者は55人と、担い手の規模が小さいことが数から読み取れます。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }
