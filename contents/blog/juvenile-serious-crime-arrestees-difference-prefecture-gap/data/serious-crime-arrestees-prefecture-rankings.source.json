@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "serious-crime-arrestees",
+  "year": "2023",
+  "unit": "人",
+  "label": "凶悪犯検挙人員",
+  "source": "r2:app/ranking/serious-crime-arrestees/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug juvenile-serious-crime-arrestees-difference-prefecture-gap --keys serious-crime-arrestees --year 2023"
+}

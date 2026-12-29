@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "lung-cancer-screening-recipients-workplace",
+  "yKey": "health-checkup-recipients-municipality",
+  "xYear": "2021年度",
+  "yYear": "2021年度",
+  "year": "2021",
+  "unit": "千人 × 人",
+  "source": "r2:app/ranking/lung-cancer-screening-recipients-workplace/values.json × r2:app/ranking/health-checkup-recipients-municipality/values.json",
+  "label": "肺がん検診受診者数と健康診断受診者数",
+  "pearsonR": 0.80789461760822,
+  "axes": {
+    "x": {
+      "metricKey": "lung-cancer-screening-recipients-workplace",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-recipients-municipality",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}
