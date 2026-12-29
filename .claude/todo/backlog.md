@@ -1805,6 +1805,8 @@ updated: 2026-12-15
 - **観測 (2026-12-29)** quality-gate.mjs の CORRELATION_MISMATCH は、散布図に無い指標との相関 (例: 面積との相関 -0.13) も記事中の唯一の散布図の係数と比べて警告する。再現: contents/blog/kofun-count-prefecture-gap に quality-gate を当てる。警告だけで止まらない
 - **観測 (2026-12-29)** fetch-ranking-data-r2.mjs が書く *-map.source.json / *-prefecture-rankings.source.json の upstream は、e-Stat 由来でない外部指標でも「metric config → e-Stat → R2」になる。再現: contents/blog/island-count-prefecture-gap/data/*-map.source.json
 - **観測 (2026-12-29)** 順位カードの生成器は、道・都・府を含んでも「上位5県」「21県が同点」と書く。再現: contents/blog/active-volcano-count-prefecture-gap/data の順位の図
+- **観測 (2026-12-29)** quality-gate の VALUE_MISMATCH / RANK_MISMATCH が、図の無い指標の値を図の指標の値と比べて警告する。再現: node .claude/scripts/blog/quality-gate.mjs contents/blog/historic-site-count-prefecture-gap/article.md
+- **観測 (2026-12-29)** 都道府県の地図の「上位3位」の一覧は4行で切れ、同順位の5県目が出ない (重要無形民俗文化財で2位の鹿児島県が落ちた)。再現: contents/blog/important-intangible-folk-cultural-property-count-prefecture-gap/data の地図
 
 ### [CI-TOOLING-FOLLOWUP-04] CI の run の無駄と名前のずれ (2026-11-22 の全体の洗い出しで見つけた分)
 タグ: [インフラ・計測] [種類:改善] [実行:対話] [起票:2026-11-22] [領域:サイト] [待ち:判断]
