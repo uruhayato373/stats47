@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "commuter-ratio-to-other-municipalities",
+  "yKey": "department-supermarket-count-per-100k",
+  "xYear": "2020年",
+  "yYear": "2021年",
+  "year": "2020",
+  "unit": "％ × 店",
+  "source": "r2:app/municipalities/ranking/commuter-ratio-to-other-municipalities/values.json × r2:app/municipalities/ranking/department-supermarket-count-per-100k/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "栃木県 他市区町村への通勤者比率と百貨店、総合スーパー数",
+  "pearsonR": -0.5799731312810003,
+  "expectedPointCount": 25,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}
