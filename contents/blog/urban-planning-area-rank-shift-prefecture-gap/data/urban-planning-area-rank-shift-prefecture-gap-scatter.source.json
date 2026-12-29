@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "urban-planning-area",
+  "yKey": "urban-green-space-area",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ha × ｈａ",
+  "source": "r2:app/ranking/urban-planning-area/values.json × r2:app/ranking/urban-green-space-area/values.json",
+  "label": "都市計画区域指定面積と都市緑地面積",
+  "pearsonR": 0.6428309120798048,
+  "axes": {
+    "x": {
+      "metricKey": "urban-planning-area",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "urban-green-space-area",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

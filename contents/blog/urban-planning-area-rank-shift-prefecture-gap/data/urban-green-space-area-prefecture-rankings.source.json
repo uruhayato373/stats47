@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "urban-green-space-area",
+  "year": "2023",
+  "unit": "ｈａ",
+  "label": "都市緑地面積",
+  "source": "r2:app/ranking/urban-green-space-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug urban-planning-area-rank-shift-prefecture-gap --keys urban-green-space-area --year 2023"
+}

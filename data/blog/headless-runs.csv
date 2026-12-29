@@ -5984,3 +5984,7 @@ b3002-gP04-a1-12291142,2026-12-29,ibaraki-arrivals-from-abroad-municipal-gap,cla
 b3002-gP04-a1-12291142,2026-12-29,tochigi-retail-annual-sales-municipal-gap,claude-sonnet,claude-sonnet,low,2,2,28714,21768,0.3325,pass,REVISE,173
 b3002-gP04-a1-12291142,2026-12-29,tokyo-population-density-per-km2-inhabitable-area-municipal-gap,claude-sonnet,claude-sonnet,low,2,2,27706,14924,0.2600,pass,PASS,118
 b3002-gP04-a1-12291142,2026-12-29,chiba-donations-received-municipal-municipalities,claude-sonnet,claude-sonnet,low,4,3,54879,23979,0.4593,pass,PASS,182
+b3001-gC03-c1-12291203,2026-12-29,urban-planning-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37094,14051,0.2461,pass,PASS,102
+b3001-gC03-c1-12291203,2026-12-29,transport-communication-expenditure-multi-person-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,22229,14046,0.1456,reject,,107
+b3001-gC03-c1-12291203,2026-12-29,professional-technical-workers-from2010-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,38858,18954,0.3011,pass,PASS,137
+b3001-gC03-c1-12291203,2026-12-29,utilities-worker-households-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,37357,26504,0.3734,pass,PASS,199
