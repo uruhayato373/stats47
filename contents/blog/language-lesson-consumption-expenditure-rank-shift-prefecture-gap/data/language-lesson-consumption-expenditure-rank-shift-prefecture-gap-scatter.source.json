@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "language-lesson-consumption-expenditure",
+  "yKey": "lesson-fees-group-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/language-lesson-consumption-expenditure/values.json × r2:app/ranking/lesson-fees-group-consumption-expenditure/values.json",
+  "label": "語学月謝への支出と月謝類への支出",
+  "pearsonR": 0.4106895116345262,
+  "axes": {
+    "x": {
+      "metricKey": "language-lesson-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "lesson-fees-group-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

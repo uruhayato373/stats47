@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "life-insurance-two-or-more-person-households-national-household-survey",
+  "yKey": "life-insurance-worker-households-national-household-survey",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/life-insurance-two-or-more-person-households-national-household-survey/values.json × r2:app/ranking/life-insurance-worker-households-national-household-survey/values.json",
+  "label": "生命保険など（二人以上の世帯・全国家計構造調査）と生命保険など（二人以上の世帯のうち勤労者世帯・全国家計構造調査）",
+  "pearsonR": 0.8978043296003299,
+  "axes": {
+    "x": {
+      "metricKey": "life-insurance-two-or-more-person-households-national-household-survey",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "life-insurance-worker-households-national-household-survey",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

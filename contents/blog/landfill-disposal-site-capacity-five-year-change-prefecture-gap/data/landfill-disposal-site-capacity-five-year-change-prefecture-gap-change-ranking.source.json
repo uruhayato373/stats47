@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "landfill-disposal-site-capacity",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ3／年度"
+    },
+    {
+      "rankingKey": "landfill-disposal-site-capacity",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "ｍ3／年度"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "最終処分場埋立容量の増減",
+  "unit": "ｍ3／年度",
+  "year": "2023"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "main-households-with-employee-head-commute-60-90min",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "家計を主に支える者が雇用者である主世帯数（通勤時間1時間～1時間30分未満）",
+  "source": "r2:app/ranking/main-households-with-employee-head-commute-60-90min/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug main-households-with-employee-head-commute-60-rank-shift-prefecture-gap --keys main-households-with-employee-head-commute-60-90min --year 2023"
+}

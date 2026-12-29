@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "main-households-with-employee-head-commute-under-30min",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    },
+    {
+      "rankingKey": "main-households-with-employee-head",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "世帯"
+    }
+  ],
+  "formula": "A − B",
+  "label": "家計を主に支える者が雇用者である主世帯数（通勤時間30分未満）から家計を主に支える者が雇用者である主世帯数（総数）を引いた差",
+  "unit": "世帯",
+  "year": "2023"
+}

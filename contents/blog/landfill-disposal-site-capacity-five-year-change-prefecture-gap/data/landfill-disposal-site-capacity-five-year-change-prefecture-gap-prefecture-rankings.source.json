@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "landfill-disposal-site-capacity",
+  "year": "2023",
+  "unit": "ｍ3／年度",
+  "label": "最終処分場埋立容量",
+  "source": "r2:app/ranking/landfill-disposal-site-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug landfill-disposal-site-capacity-five-year-change-prefecture-gap --keys landfill-disposal-site-capacity --year 2023"
+}

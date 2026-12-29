@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "mental-health-consultation-persons-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "精神保健福祉相談、デイ・ケア、訪問指導実人員",
+  "source": "r2:app/ranking/mental-health-consultation-persons-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug mental-health-consultation-persons-count-four-groups-prefecture-gap --keys mental-health-consultation-persons-count --year 2023"
+}

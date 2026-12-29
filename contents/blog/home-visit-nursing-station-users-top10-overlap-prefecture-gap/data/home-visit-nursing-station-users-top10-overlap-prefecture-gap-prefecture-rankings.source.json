@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-visit-nursing-station-users",
+  "year": "2023",
+  "unit": "人",
+  "label": "訪問看護ステーション利用者数",
+  "source": "r2:app/ranking/home-visit-nursing-station-users/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-visit-nursing-station-users-top10-overlap-prefecture-gap --keys home-visit-nursing-station-users --year 2023"
+}

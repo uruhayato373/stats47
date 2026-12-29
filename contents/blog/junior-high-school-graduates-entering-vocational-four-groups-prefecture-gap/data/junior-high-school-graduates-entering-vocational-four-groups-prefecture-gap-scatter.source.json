@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-high-school-graduates-entering-vocational-school",
+  "yKey": "junior-high-school-graduates-advancing",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-high-school-graduates-entering-vocational-school/values.json × r2:app/ranking/junior-high-school-graduates-advancing/values.json",
+  "label": "中学校卒業者のうち専修学校等入学者数と中学校卒業者のうち進学者数",
+  "pearsonR": 0.8391160425465617,
+  "axes": {
+    "x": {
+      "metricKey": "junior-high-school-graduates-entering-vocational-school",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-school-graduates-advancing",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

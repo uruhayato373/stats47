@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "home-visit-care-office-count",
+  "yKey": "home-care-support-office-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/home-visit-care-office-count/values.json × r2:app/ranking/home-care-support-office-count/values.json",
+  "label": "訪問介護事業所数と居宅介護支援事業所数",
+  "pearsonR": 0.9626544732341406,
+  "axes": {
+    "x": {
+      "metricKey": "home-visit-care-office-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "home-care-support-office-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "全国健康保険協会管掌健康保険給付金額（診療費・被保険者）から全国健康保険協会管掌健康保険給付金額（診療費・被扶養者）を引いた差",
+  "unit": "千円",
+  "year": "2023"
+}
