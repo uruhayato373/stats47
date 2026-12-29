@@ -10,7 +10,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { bundle } from '@remotion/bundler';
 import { openBrowser, renderMedia, renderStill, selectComposition } from '@remotion/renderer';
-import { PREFECTURE_COUNT, prefectureShortName } from '@stats47/area';
+import { PREFECTURE_COUNT, prefectureShortName, to2DigitPrefCode } from '@stats47/area';
 import type { FinanceData, FinanceProps } from '../../src/features/sns-review/FinanceExplainer';
 import { makeWebpackOverride } from '../../src/webpack-override';
 
@@ -36,7 +36,7 @@ type City = { pref: string; name: string; years: Record<string, Card> };
 
 /** 決算カード (千円) から、動画に出す値を計算する。 */
 function facts(): FinanceData {
-  const cities: City[] = Array.from({ length: PREFECTURE_COUNT }, (_, i) => String(i + 1).padStart(2, '0')).flatMap((pref) =>
+  const cities: City[] = Array.from({ length: PREFECTURE_COUNT }, (_, i) => to2DigitPrefCode(i + 1)).flatMap((pref) =>
     Object.entries(json(`apps/web/public/finance-cards/cities/${pref}.json`) as Record<string, { years?: Record<string, Card> }>)
       .filter(([, v]) => v.years).map(([name, v]) => ({ pref, name, years: v.years! })));
   const prefs = json('apps/web/src/features/local-finance-dashboard/data/finance-cards.json') as Record<string, { name: string; years: Record<string, Card> }>;
@@ -52,7 +52,7 @@ function facts(): FinanceData {
     const n = list.filter((c) => c.years[LAST].currentBalanceRatio >= TIGHT).length;
     return { code: Number(code), name: prefectureShortName(prefs[code].name), n, of: list.length, share: (n / list.length) * 100 };
   });
-  const chiba = cities.filter((c) => c.pref === '12' && c.name === '千葉市');
+  const chiba = cities.filter((c) => prefs[c.pref].name === '千葉県' && c.name === '千葉市');
   need(chiba.length === 1, '千葉市が1つに決まりません');
   return {
     total: cities.length, median: last[(last.length - 1) / 2], bins, byPref,
@@ -270,7 +270,7 @@ async function main() {
     const upload = file.replace('.mp4', '-upload.mp4');
     execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', file, '-c:v', 'libsvtav1', '-preset', '5', '-crf', '47', '-g', '300', '-svtav1-params', 'scm=1:tune=0', '-af', 'volume=-2dB', '-c:a', 'aac', '-b:a', '56k', '-movflags', '+faststart', upload], { stdio: ['ignore', 'ignore', 'inherit'] });
     need(fs.statSync(upload).size < UPLOAD_LIMIT, 'アップロード用が大きすぎます ' + fs.statSync(upload).size);
-    const inputs = ['apps/web/src/features/local-finance-dashboard/data/finance-cards.json', ...Array.from({ length: PREFECTURE_COUNT }, (_, i) => `apps/web/public/finance-cards/cities/${String(i + 1).padStart(2, '0')}.json`)];
+    const inputs = ['apps/web/src/features/local-finance-dashboard/data/finance-cards.json', ...Array.from({ length: PREFECTURE_COUNT }, (_, i) => `apps/web/public/finance-cards/cities/${to2DigitPrefCode(i + 1)}.json`)];
     fs.writeFileSync(path.join(out, 'evidence/finance-black-but-tight.json'), JSON.stringify({ generatedAt: new Date().toISOString(), sha256: sha(file), seconds, credit: CREDIT, facts: data, scenes, inputs: Object.fromEntries(inputs.map((f) => [f, sha(path.join(root, f))])) }, null, 2) + '\n');
     console.log('OK', file);
   } finally {

@@ -859,7 +859,7 @@ export const DATASETS = [
   d("sns.image-replacements", "data/sns/image-replacements/{name}.json", "evidence", "channel", "data", "予約済み投稿の画像差し替えの記録 (決定・対象 ID・差し替え前後)"),
   d("sns.material-reconciliation", "data/sns/material-reconciliation-{date}.json", "series", "channel", "data", "素材キーから投稿IDへの照合証跡。候補の正本はposts.json"),
   d("sns.posts-schema", "data/sns/posts.schema.json", "schema", "channel", "data", "SNS 投稿台帳の JSON Schema"),
-  d("sns.scripts", "data/sns/scripts/{name}.json", "ledger", "channel", "data", "長尺投稿 (撤退前の YouTube の履歴行のみ) の台本。台帳の script_path から参照", { planned: true, schema: "data/sns/scripts.schema.json" }),
+  d("sns.scripts", "data/sns/scripts/{name}.json", "ledger", "channel", "data", "長尺投稿の台本 (YouTube。撤退後は例外の1本だけ)。台帳の script_path から参照", { schema: "data/sns/scripts.schema.json" }),
   d("sns.scripts-schema", "data/sns/scripts.schema.json", "schema", "channel", "data", "長尺投稿の台本の JSON Schema"),
   d("sns.buzz-map-attribution", "data/sns/buzz-map-attribution-{name}.json", "series", "channel", "data", "バズマップ投稿の流入の計測"),
   d("sns.buzz-map-curated-ideas", "data/sns/buzz-map-curated-ideas.json", "ledger", "channel", "data", "地図カード (buzz-map) の企画の台帳 (人が選んで足す。1 件 1 企画)。build-buzz-map-catalog.ts が機械の候補と統合して作例カタログを作る。読み込み口は .claude/scripts/sns/data/buzz-map-curated-ideas.ts", { schema: "config/schema/sns.buzz-map-curated-ideas.schema.json", refs: [
