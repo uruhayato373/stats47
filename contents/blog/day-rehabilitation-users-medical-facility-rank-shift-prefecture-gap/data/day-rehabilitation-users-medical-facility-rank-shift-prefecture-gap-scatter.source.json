@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "day-rehabilitation-users-medical-facility",
+  "yKey": "day-rehabilitation-office-count-medical-facility",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 所",
+  "source": "r2:app/ranking/day-rehabilitation-users-medical-facility/values.json × r2:app/ranking/day-rehabilitation-office-count-medical-facility/values.json",
+  "label": "通所リハビリテーション利用者数と通所リハビリテーション事業所数",
+  "pearsonR": 0.9830332011047269,
+  "axes": {
+    "x": {
+      "metricKey": "day-rehabilitation-users-medical-facility",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "day-rehabilitation-office-count-medical-facility",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

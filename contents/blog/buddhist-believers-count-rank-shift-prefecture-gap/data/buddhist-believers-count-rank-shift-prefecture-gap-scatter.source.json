@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "buddhist-believers-count",
+  "yKey": "shinto-believers-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/buddhist-believers-count/values.json × r2:app/ranking/shinto-believers-count/values.json",
+  "label": "仏教系信者数と神道系信者数",
+  "pearsonR": 0.6047334290287492,
+  "axes": {
+    "x": {
+      "metricKey": "buddhist-believers-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shinto-believers-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

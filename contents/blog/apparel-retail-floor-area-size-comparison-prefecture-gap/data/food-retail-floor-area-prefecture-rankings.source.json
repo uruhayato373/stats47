@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "food-retail-floor-area",
+  "year": "2021",
+  "unit": "ｍ2",
+  "label": "飲食料品小売業売場面積",
+  "source": "r2:app/ranking/food-retail-floor-area/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug apparel-retail-floor-area-size-comparison-prefecture-gap --keys food-retail-floor-area --year 2021"
+}

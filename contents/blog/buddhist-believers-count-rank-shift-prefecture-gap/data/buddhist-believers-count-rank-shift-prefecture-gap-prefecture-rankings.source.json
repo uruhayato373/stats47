@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "buddhist-believers-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "仏教系信者数",
+  "source": "r2:app/ranking/buddhist-believers-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug buddhist-believers-count-rank-shift-prefecture-gap --keys buddhist-believers-count --year 2023"
+}

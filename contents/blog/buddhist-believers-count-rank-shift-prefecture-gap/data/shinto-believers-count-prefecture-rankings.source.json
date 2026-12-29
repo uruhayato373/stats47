@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "shinto-believers-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "神道系信者数",
+  "source": "r2:app/ranking/shinto-believers-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug buddhist-believers-count-rank-shift-prefecture-gap --keys shinto-believers-count --year 2023"
+}

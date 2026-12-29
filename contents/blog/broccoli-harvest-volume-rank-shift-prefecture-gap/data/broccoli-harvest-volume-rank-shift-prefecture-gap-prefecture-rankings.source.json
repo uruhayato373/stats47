@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "broccoli-harvest-volume",
+  "year": "2022",
+  "unit": "t",
+  "label": "ブロッコリーの収穫量",
+  "source": "r2:app/ranking/broccoli-harvest-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug broccoli-harvest-volume-rank-shift-prefecture-gap --keys broccoli-harvest-volume --year 2022"
+}

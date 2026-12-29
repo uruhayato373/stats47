@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "disaster-housing-loss-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "housing-loss-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "A − B",
+  "label": "災害住宅戸数から滅失住宅戸数を引いた差",
+  "unit": "戸",
+  "year": "2024"
+}
