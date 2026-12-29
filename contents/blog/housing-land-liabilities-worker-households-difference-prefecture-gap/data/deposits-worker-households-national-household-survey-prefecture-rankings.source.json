@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "deposits-worker-households-national-household-survey",
+  "year": "2019",
+  "unit": "千円",
+  "label": "預貯金",
+  "source": "r2:app/ranking/deposits-worker-households-national-household-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug housing-land-liabilities-worker-households-difference-prefecture-gap --keys deposits-worker-households-national-household-survey --year 2019"
+}

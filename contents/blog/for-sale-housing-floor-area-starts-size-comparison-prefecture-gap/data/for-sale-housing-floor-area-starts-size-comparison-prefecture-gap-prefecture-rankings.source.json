@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "for-sale-housing-floor-area-starts",
+  "year": "2024",
+  "unit": "m²",
+  "label": "着工新設分譲住宅床面積",
+  "source": "r2:app/ranking/for-sale-housing-floor-area-starts/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug for-sale-housing-floor-area-starts-size-comparison-prefecture-gap --keys for-sale-housing-floor-area-starts --year 2024"
+}

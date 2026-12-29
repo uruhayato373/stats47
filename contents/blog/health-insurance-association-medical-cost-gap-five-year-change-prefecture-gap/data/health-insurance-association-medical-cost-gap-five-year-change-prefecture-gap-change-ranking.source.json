@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "health-insurance-association-medical-cost-gap",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "指数"
+    },
+    {
+      "rankingKey": "health-insurance-association-medical-cost-gap",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "指数"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "協会けんぽの1人当たり医療費の増減",
+  "unit": "指数",
+  "year": "2023"
+}

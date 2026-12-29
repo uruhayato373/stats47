@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "highest-monthly-mean-daily-max-temperature",
+  "year": "2024",
+  "unit": "℃",
+  "label": "最高気温",
+  "source": "r2:app/ranking/highest-monthly-mean-daily-max-temperature/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug highest-monthly-mean-daily-max-temperature-difference-prefecture-gap --keys highest-monthly-mean-daily-max-temperature --year 2024"
+}

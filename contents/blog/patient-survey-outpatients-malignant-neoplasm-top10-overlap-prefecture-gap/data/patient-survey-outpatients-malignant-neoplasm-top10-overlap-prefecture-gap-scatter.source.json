@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "patient-survey-outpatients-malignant-neoplasm-facility-location",
+  "yKey": "patient-survey-inpatients-malignant-neoplasm-facility-location",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/patient-survey-outpatients-malignant-neoplasm-facility-location/values.json × r2:app/ranking/patient-survey-inpatients-malignant-neoplasm-facility-location/values.json",
+  "label": "医療施設推計外来患者数と医療施設推計入院患者数",
+  "pearsonR": 0.9828414238699694,
+  "axes": {
+    "x": {
+      "metricKey": "patient-survey-outpatients-malignant-neoplasm-facility-location",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "patient-survey-inpatients-malignant-neoplasm-facility-location",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

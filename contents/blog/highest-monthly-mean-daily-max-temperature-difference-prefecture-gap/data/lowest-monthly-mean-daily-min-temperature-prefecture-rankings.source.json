@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "lowest-monthly-mean-daily-min-temperature",
+  "year": "2024",
+  "unit": "℃",
+  "label": "最低気温",
+  "source": "r2:app/ranking/lowest-monthly-mean-daily-min-temperature/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug highest-monthly-mean-daily-max-temperature-difference-prefecture-gap --keys lowest-monthly-mean-daily-min-temperature --year 2024"
+}

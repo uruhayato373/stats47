@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-school-classes-public",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級"
+    },
+    {
+      "rankingKey": "junior-high-school-classes-private",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "学級"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "中学校学級数（公立）と中学校学級数（私立）",
+  "unit": "学級",
+  "year": "2024"
+}

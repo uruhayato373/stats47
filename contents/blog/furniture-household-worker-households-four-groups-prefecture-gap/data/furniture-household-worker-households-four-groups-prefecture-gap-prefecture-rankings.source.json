@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "furniture-household-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "家具・家事用品",
+  "source": "r2:app/ranking/furniture-household-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug furniture-household-worker-households-four-groups-prefecture-gap --keys furniture-household-worker-households --year 2024"
+}

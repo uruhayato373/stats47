@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-dispatch-count-total",
+  "year": "2021",
+  "unit": "回",
+  "label": "消防機関出動回数（総数）",
+  "source": "r2:app/ranking/fire-dispatch-count-total/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-dispatch-count-total-rank-shift-prefecture-gap --keys fire-dispatch-count-total --year 2021"
+}
