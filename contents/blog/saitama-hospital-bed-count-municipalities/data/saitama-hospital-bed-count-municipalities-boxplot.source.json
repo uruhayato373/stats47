@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "hospital-bed-count-city",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "病院病床数の県内の分布",
+  "unit": "床",
+  "year": "2023"
+}
