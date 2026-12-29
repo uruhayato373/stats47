@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "nuclear-family-households-ratio",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "核家族世帯割合の県内の分布",
+  "unit": "％",
+  "year": "2025"
+}

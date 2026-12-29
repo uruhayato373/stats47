@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "day-time-population-ratio",
+  "yKey": "fiscal-strength-index",
+  "xYear": "2020年",
+  "yYear": "2024年度",
+  "year": "2020",
+  "unit": "％ × 指数",
+  "source": "r2:app/municipalities/ranking/day-time-population-ratio/values.json × r2:app/municipalities/ranking/fiscal-strength-index/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "秋田県 昼夜間人口比率と財政力指数",
+  "pearsonR": 0.5744314777595441,
+  "expectedPointCount": 25,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}
