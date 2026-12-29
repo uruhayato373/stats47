@@ -2827,6 +2827,30 @@
       "themes": []
     },
     {
+      "metricKey": "gi-product-count",
+      "pageId": null,
+      "title": "GI登録産品の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.maff.go.jp/j/shokusan/gi_act/register/index.html"
+        },
+        "fetcherKey": "manual",
+        "configHash": "d0c1375d2c9959ac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gi-product-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-checkup-smoking-rate",
       "pageId": "ranking:health-checkup-smoking-rate",
       "title": "習慣的に喫煙している人の割合",

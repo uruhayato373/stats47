@@ -130,6 +130,14 @@
       "published": true
     },
     {
+      "id": "ranking:famous-water-count",
+      "kind": "ranking",
+      "key": "famous-water-count",
+      "title": "名水百選の数",
+      "href": "/ranking/famous-water-count",
+      "published": false
+    },
+    {
       "id": "ranking:farm-expenditure-avg-propensity-to-consume",
       "kind": "ranking",
       "key": "farm-expenditure-avg-propensity-to-consume",
@@ -4120,6 +4128,14 @@
       "title": "介護老人保健施設従事者数",
       "href": "/ranking/geriatric-health-facility-staff",
       "published": true
+    },
+    {
+      "id": "ranking:gi-product-count",
+      "kind": "ranking",
+      "key": "gi-product-count",
+      "title": "GI登録産品の数",
+      "href": "/ranking/gi-product-count",
+      "published": false
     },
     {
       "id": "ranking:gift-money-group-consumption-expenditure",

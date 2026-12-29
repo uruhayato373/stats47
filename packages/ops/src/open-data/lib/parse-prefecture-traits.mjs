@@ -165,3 +165,135 @@ export async function parseIslandCounts(bytes) {
   assert.equal(sumOf(values) - shared / 2 + 3, total, '県の和とまたがる島の数から全国の数にならない');
   return { values, total };
 }
+
+const FULL_NAMES = PREFECTURES.map((p) => p.prefName).join('|');
+
+/**
+ * 国税庁統計年報 8-5 (5)「都道府県別の免許場数」。県名と英語名の後の数の並びのうち index 列。「-」は 0。
+ * 列は 清酒・合成清酒・連続式蒸留焼酎・単式蒸留焼酎・みりん・ビール・果実酒・甘味果実酒・ウイスキーの順。
+ */
+export function parseLiquorLicenses(text, columns) {
+  assert.match(text, /都道府県別の免許場数/);
+  const rows = new Map();
+  let total;
+  for (const line of text.split('\n')) {
+    const m = /^(.*?)\s([A-Z][A-Za-z ]+?)\s{2,}([\d,-]+(?:\s+[\d,-]+)*)\s*$/.exec(line);
+    if (!m) continue;
+    const cells = m[3].split(/\s+/).map((c) => (c === '-' ? 0 : Number(c.replaceAll(',', ''))));
+    if (m[2] === 'Grand Total') { total = cells; continue; }
+    const label = m[1].replace(/\s+/g, '');
+    const code = [...CODE_BY_NAME].find(([name]) => label.endsWith(name))?.[1];
+    if (!code) continue;
+    assert.ok(!rows.has(code), `${label}: 行が 2 つある`);
+    rows.set(code, cells);
+  }
+  assert.equal(rows.size, PREFECTURES.length, `県の行が ${rows.size}`);
+  assert.ok(total, '全国計の行がない');
+  return Object.fromEntries(Object.entries(columns).map(([key, index]) => [key, columnWithTotal({ rows, total }, index, key)]));
+}
+
+/** 国税庁「酒類製造業及び酒類卸売業の概況」表 38。1 行に 2 県が「順位 県名 数」で並ぶ。「-」は 0。 */
+export function parseWineryCounts(text) {
+  assert.match(text, /都道府県別のワイナリー数/);
+  const values = {};
+  let total;
+  for (const m of text.matchAll(/((?:[一-龥]\s*){2,4}?)\s+(\d[\d,]*|-)(?=\s|$)/g)) {
+    const label = m[1].replace(/\s+/g, '');
+    const count = m[2] === '-' ? 0 : Number(m[2].replaceAll(',', ''));
+    if (label === '全国計') { total = count; continue; }
+    const code = CODE_BY_NAME.get(label);
+    if (!code) continue;
+    assert.ok(!(code in values), `${label}: 2 つある`);
+    values[code] = count;
+  }
+  assert.equal(Object.keys(values).length, PREFECTURES.length, `県が ${Object.keys(values).length}`);
+  assert.equal(sumOf(values), total, '県の和が全国計と違う');
+  return { values, total };
+}
+
+/** 農林水産省「登録産品一覧」の「都道府県別」の節。産品は 1 つの県の下に 1 回だけ載る。「日本国」は県に数えない。 */
+export function parseGiProducts(html, expected) {
+  const text = html.replace(/<[^>]+>/g, '|');
+  const start = text.indexOf('都道府県別|');
+  assert.ok(start > 0, '都道府県別の節がない');
+  const parts = text.slice(start).split(new RegExp(`\\|\\s*(${FULL_NAMES}|日本国|海外産品)\\s*\\|`));
+  const values = emptyCounts();
+  const seen = new Set();
+  for (let i = 1; i < parts.length; i += 2) {
+    if (parts[i] === '海外産品') break;
+    for (const [, number] of parts[i + 1].matchAll(/第(\d+)号/g)) {
+      assert.ok(!seen.has(number), `第${number}号が 2 つの県にある`);
+      seen.add(number);
+      if (parts[i] !== '日本国') values[BY_NAME[parts[i]]] += 1;
+    }
+  }
+  assert.equal(seen.size, expected, `産品が ${seen.size}`);
+  return { values, total: seen.size };
+}
+
+/** 環境省の名水百選 (昭和) の一覧ページと、平成の名水百選の一覧表。どちらも 100 か所。 */
+export function parseMeisui(showaHtml, heiseiText) {
+  const values = emptyCounts();
+  const showa = [...showaHtml.replace(/<[^>]+>/g, '|').matchAll(new RegExp(`\\|\\s*(${FULL_NAMES})／[^|]+`, 'g'))];
+  const heisei = [...heiseiText.matchAll(new RegExp(`^\\s*(${FULL_NAMES})\\s`, 'gm'))];
+  assert.equal(showa.length, 100, `昭和の名水が ${showa.length}`);
+  assert.equal(heisei.length, 100, `平成の名水が ${heisei.length}`);
+  for (const [, name] of [...showa, ...heisei]) values[BY_NAME[name]] += 1;
+  return { values, total: 200 };
+}
+
+/** 農林水産省「つなぐ棚田遺産」の認定棚田一覧。番号と所在地が 2 段で並ぶ。番号が 1 から全部そろうことを確かめる。 */
+export function parseTanada(text, expected) {
+  // PDF の「長」「青」は部首用の文字で、NFKC でも直らない
+  const plain = text.normalize('NFKC').replaceAll('⻑', '長').replaceAll('⻘', '青');
+  const values = emptyCounts();
+  const numbers = [];
+  for (const [, number, name] of plain.matchAll(new RegExp(`(?:^|\\s)(\\d{1,3})\\s+(${FULL_NAMES})`, 'g'))) {
+    numbers.push(Number(number));
+    values[BY_NAME[name]] += 1;
+  }
+  assert.deepEqual(numbers.sort((a, b) => a - b), Array.from({ length: expected }, (_, i) => i + 1), '番号がそろわない');
+  return { values, total: expected };
+}
+
+/**
+ * 環境省「水浴場(開設前)の水質調査結果」第２表。左端の列に県名が 2 行に割れて (「北海」「道」) 入るので、
+ * 列の文字をつなげてから県名を数える。余った文字があれば落とす。
+ */
+export function parseBeaches(pages, expected) {
+  const fragments = [];
+  for (const page of pages) {
+    const lines = page.split('\n');
+    const header = lines.findIndex((l) => /^名\s+号/.test(l));
+    if (header < 0) continue;
+    for (const line of lines.slice(header + 1)) {
+      const m = /^\s{0,3}([一-龥]{1,3})(?=\s|$)/.exec(line);
+      if (m) fragments.push(m[1]);
+    }
+  }
+  const values = emptyCounts();
+  let total = 0;
+  const rest = fragments.join('').replace(new RegExp(FULL_NAMES, 'g'), (name) => { values[BY_NAME[name]] += 1; total += 1; return ''; });
+  assert.match(rest, /^(?:都道府県名)?$/, `県名に余りがある (${rest})`);
+  assert.equal(total, expected, `水浴場が ${total}`);
+  return { values, total };
+}
+
+/** 国土交通省「都道府県別河川延長」。2 段組で、県ごとに 6 つの延長 (km) が並び、最後が合計。 */
+export function parseRiverLengths(text) {
+  assert.match(text, /都道府県別河川延長/);
+  const values = {};
+  let total;
+  for (const m of text.matchAll(/([一-龥]+(?: [一-龥]+)*)((?:\s+[\d,]+\.\d){6})(?=\s|$)/g)) {
+    const label = m[1].replace(/\s+/g, '');
+    const length = Number(m[2].trim().split(/\s+/)[5].replaceAll(',', ''));
+    if (label === '合計') { total = length; continue; }
+    const code = CODE_BY_NAME.get(label);
+    assert.ok(code && !(code in values), `県名が読めないか 2 つある (${label})`);
+    values[code] = length;
+  }
+  assert.equal(Object.keys(values).length, PREFECTURES.length, `県が ${Object.keys(values).length}`);
+  // 原典の注「端数処理の関係上、合計値が合わない場合がある」。各県の丸めは 0.05 以内
+  assert.ok(Math.abs(sumOf(values) - total) <= 0.05 * 48, `県の和 ${sumOf(values)} と合計 ${total}`);
+  return { values, total };
+}

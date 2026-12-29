@@ -2074,6 +2074,14 @@
       "published": true
     },
     {
+      "id": "ranking:bathing-beach-count",
+      "kind": "ranking",
+      "key": "bathing-beach-count",
+      "title": "水浴場の数",
+      "href": "/ranking/bathing-beach-count",
+      "published": false
+    },
+    {
       "id": "ranking:bathroom-housing-ratio",
       "kind": "ranking",
       "key": "bathroom-housing-ratio",
@@ -2216,6 +2224,14 @@
       "title": "ビール消費量",
       "href": "/ranking/beer-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:beer-license-count",
+      "kind": "ranking",
+      "key": "beer-license-count",
+      "title": "ビールの製造免許場の数",
+      "href": "/ranking/beer-license-count",
+      "published": false
     },
     {
       "id": "ranking:bell-pepper-harvest-volume",
@@ -3392,6 +3408,14 @@
       "title": "幼保連携型認定こども園教育費",
       "href": "/ranking/certified-childcare-center-education-cost-per-student",
       "published": true
+    },
+    {
+      "id": "ranking:certified-rice-terrace-count",
+      "kind": "ranking",
+      "key": "certified-rice-terrace-count",
+      "title": "認定棚田の数",
+      "href": "/ranking/certified-rice-terrace-count",
+      "published": false
     },
     {
       "id": "ranking:cervical-cancer-screening-rate-20plus-female",

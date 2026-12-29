@@ -22,7 +22,8 @@ import { assertRows, loadMetricConfig } from './ingest-source-files.mjs';
 import { ROOT, sha256, writeJson } from './lib/contracts.mjs';
 import { pdfText } from './lib/parse-culture-tourism.mjs';
 import {
-  parseActiveVolcanoes, parseBuriedCulturalProperty, parseHighestPoints, parseIslandCounts, parseMountainSummits,
+  parseActiveVolcanoes, parseBeaches, parseBuriedCulturalProperty, parseGiProducts, parseHighestPoints, parseIslandCounts, parseLiquorLicenses,
+  parseMeisui, parseMountainSummits, parseRiverLengths, parseTanada, parseWineryCounts,
 } from './lib/parse-prefecture-traits.mjs';
 
 const { buildRecipe } = requireTs('../../../data-configs/src/recipe.ts', import.meta.url);
@@ -69,6 +70,70 @@ export const GROUPS = {
     },
     metrics: ['island-count'],
     build: async ({ file }) => ({ 'island-count': await parseIslandCounts(fs.readFileSync(file('islands.xlsx'))) }),
+  },
+  liquorLicense: {
+    year: '2024',
+    files: {
+      'liquor-licenses.pdf': { url: 'https://www.nta.go.jp/publication/statistics/kokuzeicho/sake2024/pdf/08_menkyojosu.pdf', sha256: 'c24b6263d8e935e034e9b32b9adffe58a328f1fc35991c924fc4b81c289063ca' },
+    },
+    metrics: ['sake-license-count', 'shochu-license-count', 'beer-license-count', 'whisky-license-count'],
+    build: ({ file }) => parseLiquorLicenses(pdfText(file('liquor-licenses.pdf'), 5), {
+      'sake-license-count': 0, 'shochu-license-count': 3, 'beer-license-count': 5, 'whisky-license-count': 8,
+    }),
+  },
+  winery: {
+    year: '2024',
+    files: {
+      'liquor-industry.pdf': { url: 'https://www.nta.go.jp/taxes/sake/shiori-gaikyo/seizo_oroshiuri/r07/pdf/all.pdf', sha256: '74ba7c6cf6e31de420aec25515f8a790491ae357172c8b7e54737e1fc5c85a10' },
+    },
+    metrics: ['winery-count'],
+    build: ({ file }) => ({ 'winery-count': parseWineryCounts(pdfText(file('liquor-industry.pdf'), 42)) }),
+  },
+  giProduct: {
+    year: '2026',
+    files: {
+      'gi-products.html': { url: 'https://www.maff.go.jp/j/shokusan/gi_act/register/index.html', sha256: 'd6fc7b3a6357244e767a837e43e43b7884e7f3ec0623a55b7582c548300fa957' },
+    },
+    metrics: ['gi-product-count'],
+    build: ({ file }) => ({ 'gi-product-count': parseGiProducts(fs.readFileSync(file('gi-products.html'), 'utf8'), 174) }),
+  },
+  meisui: {
+    year: '2008',
+    files: {
+      'meisui-showa.html': { url: 'https://water-pub.env.go.jp/water-pub/mizu-site/meisui/list/index.html', sha256: '042e584f9223bbc49f6c5d57cccb2a8351124b914f73fc9d302ec8fe222def36' },
+      'meisui-heisei.pdf': { url: 'https://www.env.go.jp/press/files/jp/11537.pdf', sha256: 'e6127f38f247c68bdad4bd255989703fef12d01b0ed7a24e65ad9ff6a1c7d915' },
+    },
+    metrics: ['famous-water-count'],
+    build: ({ file }) => ({
+      'famous-water-count': parseMeisui(
+        new TextDecoder('shift_jis').decode(fs.readFileSync(file('meisui-showa.html'))),
+        [1, 2, 3].map((page) => pdfText(file('meisui-heisei.pdf'), page)).join('\n'),
+      ),
+    }),
+  },
+  tanada: {
+    year: '2022',
+    files: {
+      'tanada.pdf': { url: 'https://www.maff.go.jp/j/nousin/tanada/attach/pdf/nintei-1.pdf', sha256: '6a782219c503326a0c9dcc9a86e4a7e503b2b4dfaed6526d15b7abfadbc0df48' },
+    },
+    metrics: ['certified-rice-terrace-count'],
+    build: ({ file }) => ({ 'certified-rice-terrace-count': parseTanada([1, 2, 3, 4].map((page) => pdfText(file('tanada.pdf'), page)).join('\n'), 271) }),
+  },
+  beach: {
+    year: '2026',
+    files: {
+      'beaches.pdf': { url: 'https://www.env.go.jp/content/000409601.pdf', sha256: 'f857aa19611c066921fd9cc579df7d3f5447b1589758a9ea0d5d9987ac6818ca' },
+    },
+    metrics: ['bathing-beach-count'],
+    build: ({ file }) => ({ 'bathing-beach-count': parseBeaches(Array.from({ length: 50 }, (_, i) => pdfText(file('beaches.pdf'), i + 4)), 731) }),
+  },
+  riverLength: {
+    year: '2025',
+    files: {
+      'river-length.pdf': { url: 'https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/4-1-3.pdf', sha256: '0c2b509cbd896814180dc42c1c532574b9f351aeed376ac4480c4cfd2284aae2' },
+    },
+    metrics: ['river-length'],
+    build: ({ file }) => ({ 'river-length': parseRiverLengths(pdfText(file('river-length.pdf'), 1)) }),
   },
 };
 export const METRIC_KEYS = Object.values(GROUPS).flatMap((g) => g.metrics);

@@ -9253,6 +9253,32 @@
       "themes": []
     },
     {
+      "metricKey": "winery-count",
+      "pageId": null,
+      "title": "ワイナリーの数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.nta.go.jp/taxes/sake/shiori-gaikyo/seizo_oroshiuri/r07/pdf/all.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "20aac890b7ebb4eb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:winery-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "yakitori-consumption-expenditure",
       "pageId": "ranking:yakitori-consumption-expenditure",
       "title": "やきとり消費支出額",
