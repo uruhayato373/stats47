@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "land-house-debt-repayment-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "土地家屋借金返済",
+  "source": "r2:app/ranking/land-house-debt-repayment-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap --keys land-house-debt-repayment-worker-households --year 2024"
+}

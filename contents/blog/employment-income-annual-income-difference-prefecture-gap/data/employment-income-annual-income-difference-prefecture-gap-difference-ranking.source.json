@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "employment-income-annual-income",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "household-head-income-annual-income",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "勤め先収入から世帯主収入を引いた差",
+  "unit": "千円",
+  "year": "2019"
+}

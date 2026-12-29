@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "home-visit-bathing-office-count",
+  "yKey": "day-service-office-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "所 × 所",
+  "source": "r2:app/ranking/home-visit-bathing-office-count/values.json × r2:app/ranking/day-service-office-count/values.json",
+  "label": "訪問入浴介護事業所数と通所介護事業所数",
+  "pearsonR": 0.8434267475591619,
+  "axes": {
+    "x": {
+      "metricKey": "home-visit-bathing-office-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "day-service-office-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

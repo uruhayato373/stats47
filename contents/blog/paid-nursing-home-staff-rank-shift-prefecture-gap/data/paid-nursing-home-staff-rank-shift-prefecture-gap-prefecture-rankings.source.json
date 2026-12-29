@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "paid-nursing-home-staff",
+  "year": "2023",
+  "unit": "人",
+  "label": "有料老人ホーム従事者数",
+  "source": "r2:app/ranking/paid-nursing-home-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug paid-nursing-home-staff-rank-shift-prefecture-gap --keys paid-nursing-home-staff --year 2023"
+}

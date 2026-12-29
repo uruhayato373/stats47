@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "household-head-income-annual-income",
+  "yKey": "spouse-income-annual-income",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/household-head-income-annual-income/values.json × r2:app/ranking/spouse-income-annual-income/values.json",
+  "label": "世帯主収入と世帯主の配偶者の収入",
+  "pearsonR": 0.0751571511041047,
+  "axes": {
+    "x": {
+      "metricKey": "household-head-income-annual-income",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "spouse-income-annual-income",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

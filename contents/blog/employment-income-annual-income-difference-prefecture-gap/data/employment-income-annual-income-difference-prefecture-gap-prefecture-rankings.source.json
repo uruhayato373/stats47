@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employment-income-annual-income",
+  "year": "2019",
+  "unit": "千円",
+  "label": "勤め先収入",
+  "source": "r2:app/ranking/employment-income-annual-income/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employment-income-annual-income-difference-prefecture-gap --keys employment-income-annual-income --year 2019"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "museum-facility-count",
+  "year": "2021",
+  "unit": "館",
+  "label": "博物館数（総数）",
+  "source": "r2:app/ranking/museum-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug museum-facility-count-rank-shift-prefecture-gap --keys museum-facility-count --year 2021"
+}
