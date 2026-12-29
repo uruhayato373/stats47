@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "day-service-capacity",
+  "year": "2021",
+  "unit": "人",
+  "label": "通所介護定員数",
+  "source": "r2:app/ranking/day-service-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug day-service-capacity-difference-prefecture-gap --keys day-service-capacity --year 2021"
+}

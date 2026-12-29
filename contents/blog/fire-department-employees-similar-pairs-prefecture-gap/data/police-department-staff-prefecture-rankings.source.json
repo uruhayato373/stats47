@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "police-department-staff",
+  "year": "2024",
+  "unit": "人",
+  "label": "警察部門職員数",
+  "source": "r2:app/ranking/police-department-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-department-employees-similar-pairs-prefecture-gap --keys police-department-staff --year 2024"
+}

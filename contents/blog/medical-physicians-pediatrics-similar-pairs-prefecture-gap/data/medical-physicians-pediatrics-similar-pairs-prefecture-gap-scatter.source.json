@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "medical-physicians-pediatrics",
+  "yKey": "medical-physicians-emergency-medicine",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/medical-physicians-pediatrics/values.json × r2:app/ranking/medical-physicians-emergency-medicine/values.json",
+  "label": "小児科の医師数と救急科の医師数",
+  "pearsonR": 0.9786222304431493,
+  "axes": {
+    "x": {
+      "metricKey": "medical-physicians-pediatrics",
+      "year": "2024年12月31日現在",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "medical-physicians-emergency-medicine",
+      "year": "2024年12月31日現在",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dried-foods-seaweed-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "乾物・海藻消費支出額",
+  "source": "r2:app/ranking/dried-foods-seaweed-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dried-foods-seaweed-group-consumption-rank-shift-prefecture-gap --keys dried-foods-seaweed-group-consumption-expenditure --year 2025"
+}
