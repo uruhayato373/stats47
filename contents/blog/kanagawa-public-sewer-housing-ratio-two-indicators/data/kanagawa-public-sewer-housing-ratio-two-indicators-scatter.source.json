@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "public-sewer-housing-ratio",
+  "yKey": "real-public-debt-service-ratio-city",
+  "xYear": "2023年",
+  "yYear": "2024年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/public-sewer-housing-ratio/values.json × r2:app/municipalities/ranking/real-public-debt-service-ratio-city/values.json",
+  "displaySources": [
+    {
+      "label": "住宅・土地統計調査"
+    },
+    {
+      "label": "社会・人口統計体系（市区町村データ・廃置分合処理済）"
+    }
+  ],
+  "label": "公共下水道のある住宅の割合と実質公債費比率（市町村財政）",
+  "pearsonR": -0.23802300329579337,
+  "expectedPointCount": 27,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}

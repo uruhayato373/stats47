@@ -1,0 +1,69 @@
+{
+  "title": "長崎県のごみ最終処分量",
+  "label": "長崎県のごみ最終処分量",
+  "subtitle": "2023年度・人口1,000人当たり・上位5と下位5",
+  "unit": "t",
+  "source": "社会・人口統計体系・住民基本台帳",
+  "data": [
+    {
+      "areaCode": "42411",
+      "areaName": "新上五島町",
+      "value": 123.82,
+      "rank": 1
+    },
+    {
+      "areaCode": "42201",
+      "areaName": "長崎市",
+      "value": 49.49,
+      "rank": 2
+    },
+    {
+      "areaCode": "42211",
+      "areaName": "五島市",
+      "value": 42.16,
+      "rank": 3
+    },
+    {
+      "areaCode": "42209",
+      "areaName": "対馬市",
+      "value": 40.58,
+      "rank": 4
+    },
+    {
+      "areaCode": "42205",
+      "areaName": "大村市",
+      "value": 15.46,
+      "rank": 5
+    },
+    {
+      "areaCode": "42210",
+      "areaName": "壱岐市",
+      "value": 3.98,
+      "rank": 15
+    },
+    {
+      "areaCode": "42307",
+      "areaName": "長与町",
+      "value": 2.48,
+      "rank": 16
+    },
+    {
+      "areaCode": "42323",
+      "areaName": "波佐見町",
+      "value": 0.85,
+      "rank": 17
+    },
+    {
+      "areaCode": "42322",
+      "areaName": "川棚町",
+      "value": 0,
+      "rank": 18
+    },
+    {
+      "areaCode": "42391",
+      "areaName": "佐々町",
+      "value": 0,
+      "rank": 18
+    }
+  ]
+}

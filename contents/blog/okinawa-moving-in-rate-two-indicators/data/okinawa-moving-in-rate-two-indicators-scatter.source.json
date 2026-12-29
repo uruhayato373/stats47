@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "moving-in-rate",
+  "yKey": "vacant-housing-ratio",
+  "xYear": "2020年",
+  "yYear": "2023年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/moving-in-rate/values.json × r2:app/municipalities/ranking/vacant-housing-ratio/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "沖縄県 転入率と空き家比率",
+  "pearsonR": 0.4147507606068418,
+  "expectedPointCount": 19,
+  "axes": {
+    "x": {
+      "year": "2020年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2020年",
+      "proof": "manifest"
+    }
+  }
+}
