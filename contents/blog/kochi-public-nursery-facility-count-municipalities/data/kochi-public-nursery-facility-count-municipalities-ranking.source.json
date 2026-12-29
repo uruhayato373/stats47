@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "public-nursery-facility-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2023",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "高知県の公営保育所等数",
+  "unit": "所",
+  "year": "2023"
+}

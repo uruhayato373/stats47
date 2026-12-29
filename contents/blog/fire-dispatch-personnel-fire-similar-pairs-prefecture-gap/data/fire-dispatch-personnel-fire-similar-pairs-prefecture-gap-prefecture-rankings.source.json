@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-dispatch-personnel-fire",
+  "year": "2021",
+  "unit": "人",
+  "label": "消防機関出動延人員",
+  "source": "r2:app/ranking/fire-dispatch-personnel-fire/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-dispatch-personnel-fire-similar-pairs-prefecture-gap --keys fire-dispatch-personnel-fire --year 2021"
+}

@@ -44,6 +44,7 @@ updated: 2026-12-15
 - **完了条件** 期限切れの記録が 0 件で、日付を 2027-01-01 にして 3 つの検査が通る。
 - **起票元** content-week の検査 (2026-12-25)
 - **観測 (2026-12-26)** 2026-12-26 の調査結果 (書き換えは未着手。3 つの検査は今日の日付では全て合格)。**もう該当が無い (消す)**: backlog-loop-daily.yml の continue-on-error、product-factory の note-channel.test.ts の除外。**件数を下げる**: deploy-workers.yml 3→1、render-test-contract.mts 9→7、no-unit-on-pinned-axes 10→8。**設定の除外行ごと消せる**: category の integration の 2 行 (該当テスト 0 件)、gis の `**/integration.test.ts` (該当 0 件)、web の `**/tests/visual/**` (ディレクトリが無い)。**直せば消せる候補**: middleware-routing.spec.ts の飛ばし (廃止した D1 が前提。200 を必ず求める形に直す)、security-scan.yml の CodeQL (週次と手動だけになり、直近 4 回は成功)。**理由を確かめて期限を延ばす候補**: 残りの continue-on-error、admin の media.spec、responsive-layout、geoshape の実通信テスト、gis の `*.integration.test.ts` (手元の生成物が要る low-elevation も対象)、estat-api の manual-download、Playwright と描画テストの分担、meta-missing 7 件。**未確認**: 警告 9 件のうち no-adoption-criteria・polarity-unassigned・unit-vocab の今の実数 (検査は増加なしで合格)。検査は合計 3 分ほどかかるので背景で回す
+- **観測 (2026-12-29)** ブランチ content/blog1000-next で是正した。例外は26→19件 (該当の無い7件を消し、deploy-workers 3→1・描画テスト 9→7)、no-unit-on-pinned-axes 10→8、残りは理由を確かめて 2027-03-31 まで延長。日付を 2027-01-01 に見せて3つの検査が全て合格。develop へ送るまでこのカードは閉じない。middleware-routing の E2E (健康寿命のページは必ず 200) は CI で初めて走る
 
 ### [CONTENT-WEEK-RELEASE-01] コンテンツ拡充の成果 (指標100件・県内ランキング6,420ページ) を R2 と本番へ反映する
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-24] [期日:2027-01-21] [領域:データ]
@@ -136,6 +137,9 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 公開中の long-commute-telework-potential が単位「普通世帯千世帯対」を%と取り違え、10 倍の値 (埼玉 38%。正しくは 3.8%) を載せている。差し替え稿を作成中。同じ取り違えを公開記事 1,070 本で調べ、ほかに見つからなかった (20 本は取得できず未確認)
 - **観測 (2026-12-23)** 教育×GISは既存の距離・浸水2稿の版を先に確認。群馬・栃木の比較と記事冒頭案は data/reviews/analyses/2026-12-23-adsense-tenfold.md §7。重複公開を避け、年度末 A41 に審査・公開先を残す。
 - **観測 (2026-12-23)** A32・A41の配信照合。geo-school-distance-children と geo-flood-zone-hospitals-schools は現稿で機械検査通過、審査記録はPASSだが articleSha256 と現稿の shasum -a 256 が不一致。現稿を再確認し必要な再審査を行う。12/23の本番GETは共に410、公開一覧991本に未掲載。一括公開時に200・正規URLを確認するまで教育表からつながない。詳細は12/23の収益分析§7。
+- **観測 (2026-12-29)** 下書き25本の回収 (ブランチ content/outbox-recovery の 50d2368313、未公開): 13本が検査合格・審査 PASS (改稿6・新規7)、kiwi は既存へ統合、11本は取り下げの候補。公開中の誤り: retail-establishments-by-prefecture は人口10万人当たりの値が10分の1 (98.3店。正しくは1,005.7)、future-population-tokyo-paradox に ‰ 表記の転入超過率が残る (2本とも改稿に修正を含む)、prefecture-salary-gap-career に広告の印か TODO の注記が2行残る。births-decline-women-or-rate は1語の修正で審査が PASS と REVISE の間を往復し7回目で PASS なので、公開前に人の目で読む
+- **観測 (2026-12-29)** ブランチ content/blog1000-next (手元だけ・未 push) に未公開の記事をまとめた: 新しい1,010本と、下書きから回収した13本 (新規7・改稿6)。全件で審査 PASS・品質検査合格・写真の割り当て済み・リンク先200。テーマ解説 470 ページ分も取り込み済みで、公開は効果測定の判定日 (2027-01-07、漁業は 02-11) の後にする。公開時にやること: 待ち行列 topic-queue の finance-cards 15件を done へ、公開した記事を articles 台帳へ。送り箱に残る下書き12本 (REVISE か審査なし) は取り下げを推奨し、消していない
+- **観測 (2026-12-29)** content/blog1000-next に develop (d12f817fc4) を取り込んだ (c6562a5894)。develop に足された県別の記事16本 (城館跡・古墳・酒蔵など) と新しい1,010本に題材の重なりは無い。16本は審査 PASS・published: false で、写真も割り当て済み (background-reuse.json)
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -1826,6 +1830,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 2026-12-26: data/metrics/suicides-per-100k.ts の題が「自殺者数」のため、率の図が件数の題で作られる。population-migration の未使用 social-vs-natural-scatter.json は縦軸が人口増減率なのに自然増減率と表示。overnight-guests-inbound-recovery に本文で使わない accommodation-type-trend.svg が残る
 - **観測 (2026-12-27)** 未公開2,800本の一括検査: 本文の金額が「1,091,434,717千円」のように統計の単位のまま残り、億円で描いた図と食い違う原稿が176本あった (機械で換算して修正済み)。執筆プロンプトにも quality-gate にも、桁の大きい千円・百万円表記を止める決まりが無いので、同じ書き方が再発しうる
 - **観測 (2026-12-29)** 12/26 の note の表紙計測が記事 0 件で終わっていた (cover-metrics-latest.json は status incomplete・metrics_invalid)。元の data/note/dashboard/latest.json は、台帳にある記事 8 件が一覧に無い (catalog_article_missing) のと、件数が null (invalid_count: null) の 2 種類の指摘を持つ。前回 12/19 の表紙の値は 1200270355 の版に残る。次の土曜の計測で再発するかを見て、読み取り側の null の扱いを直す
+- **観測 (2026-12-29)** 県×テーマの解説 2,379 件のうち 799 件 (少子高齢化・医療・地方財政・人口動態など 16 テーマの全県、県のトップ 38 件、建設業の全国版 1 件) が、配信値の年か指標の変更で監査に落ち、次のデプロイで更新されない。落ちた解説の古い本文は R2 に残り 200 を返す。確認: packages/ranking/src/scripts/generate-area-theme-commentary.ts を公開 R2 で実行。10 テーマの章ごとの解説 (2,187 章) は content/theme-chapter-commentary の 625d2c4891 にあり未公開。残る 14 テーマは 2027-01-07 (漁業は 02-11) の判定後に --chapters で広げる
 - **観測 (2026-12-29)** quality-gate.mjs の CORRELATION_MISMATCH は、散布図に無い指標との相関 (例: 面積との相関 -0.13) も記事中の唯一の散布図の係数と比べて警告する。再現: contents/blog/kofun-count-prefecture-gap に quality-gate を当てる。警告だけで止まらない
 - **観測 (2026-12-29)** fetch-ranking-data-r2.mjs が書く *-map.source.json / *-prefecture-rankings.source.json の upstream は、e-Stat 由来でない外部指標でも「metric config → e-Stat → R2」になる。再現: contents/blog/island-count-prefecture-gap/data/*-map.source.json
 - **観測 (2026-12-29)** 順位カードの生成器は、道・都・府を含んでも「上位5県」「21県が同点」と書く。再現: contents/blog/active-volcano-count-prefecture-gap/data の順位の図
@@ -1887,6 +1892,7 @@ updated: 2026-12-15
 - **観測 (2026-12-28)** 公開一覧を作る generate-known-ranking-keys.ts は app/stats の値だけを確かめ、ページが読む app/ranking/<key>/values.json を確かめない。値が無いまま一覧に載るとページは例外で500になる (population-weighted-density を手元で開いて確認)。配信用の値の有無も条件に足す。あわせて ranking-ogp-new-keys.yml が 2026-12-26 11:39 に定期実行6本とまとめて手動停止されていて、公開一覧を develop に入れても画像が自動で作られない。停止の理由の記録は見つからず、19指標の画像は generate-ogp-images.yml で作った
 - **観測 (2026-12-28)** 公開一覧の検査漏れは直した。generate-known-ranking-keys.ts は、ページが読む配信用の値 (app/ranking/<key>/values.json) も無ければ載せない (判定は r2-presence.ts の checkRankingPublishable、テスト5件)。公開中の5,294件で作り直して増減0件。残りは ranking-ogp-new-keys.yml の手動停止の扱い
 - **観測 (2026-12-29)** 2026-12-29: 管理画面 /site/rankings の HTML が 14.7MB あり (開発サーバーを curl で実測)、admin の e2e を並列で流すと 90 秒の時間切れで落ちた。単独なら 2〜7 秒で通る。一覧の渡し方を軽くする
+- **観測 (2026-12-29)** core.hooksPath が空で、Mac の本体と worktree のコミットで .husky/pre-commit が動いていない (git config core.hooksPath の出力が空、.git/hooks も空)。local-environment.md の記述と合わない。npm の prepare で設定するか、設定し忘れを検査で知らせる
 - **観測 (2026-12-29)** develop の 0fa53920c2 から Catalog Gates の area-year-entrypoint が落ちている (run 52413038410)。apps/remotion/scripts/pipeline/finance-explainer.ts の padStart(2) 2 か所と県コード '12' の直書きが原因。再現: node packages/area/scripts/check-area-year-entrypoint.mjs。このファイルは feat/sns-formats-0118 で編集中なので、その枝で packages/area の関数へ置き換える
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている

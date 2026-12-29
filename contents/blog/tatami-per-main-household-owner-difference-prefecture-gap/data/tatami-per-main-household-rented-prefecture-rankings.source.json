@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tatami-per-main-household-rented",
+  "year": "2023",
+  "unit": "畳",
+  "label": "1世帯当たり畳数（借家・主世帯）",
+  "source": "r2:app/ranking/tatami-per-main-household-rented/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tatami-per-main-household-owner-difference-prefecture-gap --keys tatami-per-main-household-rented --year 2023"
+}

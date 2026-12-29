@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "滋賀県の素材生産量は2024年（確報）で46千m³、47都道府県中42位で、少ない側にあります。製材品出荷量も14千m³で42位です。すぎの素材生産量は28千m³で41位、ひのきは14千m³で31位でした。森林面積は2019年に203,570haで38位、1980年の206,689haから2019年の203,570haへと推移しています。製材工場数は2024年（確報）に60工場で30位です。",
+  "summary": "滋賀県の森林・林業・木材産業は、全国の中では規模が小さい側に位置します。素材生産量（2024年確報）は46千m³で47都道府県中42位、製材品出荷量は14千m³で同じく42位です。林業経営体の雇用者数（2025年2月1日調査）は211人で42位でした。森林面積は2019年に203,570haで38位、林道延長は2022年度に1,279kmで38位です。林道延長は1980年度の759kmから伸びています。一方、製材工場数（7.5kW以上）は60工場で30位でした。",
   "faq": [
     {
       "question": "滋賀県の素材生産量は全国で何位？",
-      "answer": "滋賀県の素材生産量は2024年（確報）で46千m³で、47都道府県中42位です。全国では少ない側に位置しています。すぎは28千m³で41位、ひのきは14千m³で31位です。"
+      "answer": "滋賀県の素材生産量（2024年確報）は46千m³で、47都道府県中42位です。全国の中では少ない側に位置します。"
     },
     {
       "question": "滋賀県の森林面積は全国で何位？",
-      "answer": "滋賀県の森林面積は2019年で203,570haで、47都道府県中38位です。1980年は206,689haでした。林野面積割合は2019年に50.7%で、36位です。"
-    },
-    {
-      "question": "滋賀県の製材工場数と製材品出荷量は全国で何位？",
-      "answer": "滋賀県の製材工場数（7.5kW以上）は2024年（確報）で60工場、47都道府県中30位です。製材品出荷量は14千m³で、47都道府県中42位となっています。"
+      "answer": "滋賀県の森林面積は2019年に203,570haで、47都道府県中38位でした。1980年は206,689haでした。林野面積割合は2019年に50.7%で36位です。"
     },
     {
       "question": "滋賀県の林道延長はどのくらい？",
-      "answer": "滋賀県の林道延長は2022年度で1,279kmで、47都道府県中38位です。1980年度は759kmで、2022年度の1,279kmと並べると、長くなっています。"
+      "answer": "滋賀県の林道延長は2022年度に1,279kmで、47都道府県中38位です。1980年度は759kmでしたので、最初の年と比べて長くなっています。"
+    },
+    {
+      "question": "滋賀県の製材工場数や林業経営体数は全国で何位？",
+      "answer": "滋賀県の製材工場数（7.5kW以上）は2024年（確報）に60工場で30位です。林業経営体数は2025年2月1日調査で183経営体、37位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額も素材生産量も、全国の中では小さい方にそろっています。林業産出額は9.4億円で、そのうち木材生産産出額は4.5億円、栽培きのこ類産出額は4.8億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積と林野面積割合、林道延長はいずれも全国では小さい方で、森林面積と林野面積割合は1980年より減り、林道延長は増えました。林道延長は2008年度の1,284kmが最も大きく、2022年度は1,279kmです。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数は全国の中ほどですが、製材品出荷量は小さい方で、2つの指標の位置にずれがあります。工場数は60工場、出荷量は14千m³で、ここからは工場1つあたりの規模までは分かりません。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も全国では小さい方ですが、位置は経営体数の方がやや上です。経営体数は37位、雇用者数は42位で、経営体は183、雇用者は211人です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

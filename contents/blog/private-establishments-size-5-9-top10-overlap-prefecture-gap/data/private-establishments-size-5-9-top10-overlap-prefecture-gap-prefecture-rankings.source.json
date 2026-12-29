@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-establishments-size-5-9",
+  "year": "2021",
+  "unit": "事業所",
+  "label": "事業所数（民営・従業者5～9人）",
+  "source": "r2:app/ranking/private-establishments-size-5-9/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-establishments-size-5-9-top10-overlap-prefecture-gap --keys private-establishments-size-5-9 --year 2021"
+}

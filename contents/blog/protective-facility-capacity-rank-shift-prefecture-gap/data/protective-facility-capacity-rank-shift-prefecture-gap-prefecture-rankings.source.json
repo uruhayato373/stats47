@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "protective-facility-capacity",
+  "year": "2023",
+  "unit": "人",
+  "label": "保護施設定員数",
+  "source": "r2:app/ranking/protective-facility-capacity/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug protective-facility-capacity-rank-shift-prefecture-gap --keys protective-facility-capacity --year 2023"
+}

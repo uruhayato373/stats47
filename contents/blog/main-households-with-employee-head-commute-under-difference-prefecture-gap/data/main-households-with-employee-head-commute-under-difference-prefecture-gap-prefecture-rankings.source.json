@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "main-households-with-employee-head-commute-under-30min",
+  "year": "2023",
+  "unit": "世帯",
+  "label": "家計を主に支える者が雇用者である主世帯数（通勤時間30分未満）",
+  "source": "r2:app/ranking/main-households-with-employee-head-commute-under-30min/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug main-households-with-employee-head-commute-under-difference-prefecture-gap --keys main-households-with-employee-head-commute-under-30min --year 2023"
+}

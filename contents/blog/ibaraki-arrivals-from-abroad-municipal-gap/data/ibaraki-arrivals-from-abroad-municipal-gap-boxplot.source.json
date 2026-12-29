@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "arrivals-from-abroad",
+      "year": "2025",
+      "sourceName": "住民基本台帳人口移動報告",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2024",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "国外からの転入者数の県内の分布",
+  "unit": "人",
+  "year": "2025"
+}

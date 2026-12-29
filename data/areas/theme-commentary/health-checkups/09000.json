@@ -54,5 +54,71 @@
       "question": "栃木県の野菜摂取量は全国で何位？",
       "answer": "2024年10〜11月の年齢調整済みの野菜摂取量は、男性が1日277gで47都道府県中18位、女性が1日272gで12位です。いずれも多い方から数えた順位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診の受診、メタボ該当、保健指導の実施のいずれも、全国の中では中ほどに収まっています。受診率は62.59%、保健指導実施率は31.21%で、メタボ該当割合は健診を受けた人のうちの割合です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "人口千人当たりの歯科健診受診延人員は全国の中ほどで、2021年度の27.9人が最も大きく、2023年度の24.4人が最も小さい値でした。延べ人数なので、同じ人が複数回受けた分も含まれます。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食も朝食抜きも、全国の中では同じ中ほどの位置にあり、どちらかだけが目立つ形ではありません。割合は26.99%と18.55%で、いずれも40〜74歳の健診受診者への質問票の回答です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜は男女とも中ほどですが、食塩は女性だけ値が大きい方に入っています。女性の食塩摂取量は9.4g/日、男性の野菜摂取量は277g/日で、どちらも年齢調整値です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

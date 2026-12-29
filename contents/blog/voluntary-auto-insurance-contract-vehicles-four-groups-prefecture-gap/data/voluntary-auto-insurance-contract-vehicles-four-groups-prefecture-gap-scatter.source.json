@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "voluntary-auto-insurance-contract-vehicles",
+  "yKey": "voluntary-car-insurance-rate-property",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "台 × ％",
+  "source": "r2:app/ranking/voluntary-auto-insurance-contract-vehicles/values.json × r2:app/ranking/voluntary-car-insurance-rate-property/values.json",
+  "label": "任意自動車保険契約台数と任意自動車保険普及率",
+  "pearsonR": 0.6304228831244182,
+  "axes": {
+    "x": {
+      "metricKey": "voluntary-auto-insurance-contract-vehicles",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "voluntary-car-insurance-rate-property",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

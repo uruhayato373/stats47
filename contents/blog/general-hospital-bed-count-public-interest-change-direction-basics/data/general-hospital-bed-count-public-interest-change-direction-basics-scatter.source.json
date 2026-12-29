@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "general-hospital-bed-count-public-interest-medical-institutions",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-public-interest-medical-institutions",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-public-medical-institutions",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    },
+    {
+      "rankingKey": "general-hospital-bed-count-public-medical-institutions",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "床"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "一般病院病床数（公的医療機関）の増減と一般病院病床数（公立医療機関）の増減",
+  "pearsonR": 0.9567760396849115,
+  "axes": {
+    "x": {
+      "year": "2023年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2023年",
+      "proof": "manifest"
+    }
+  }
+}

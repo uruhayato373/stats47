@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "childrens-underwear-consumption-expenditure",
+  "yKey": "childrens-clothing-consumption-expenditure",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/childrens-underwear-consumption-expenditure/values.json × r2:app/ranking/childrens-clothing-consumption-expenditure/values.json",
+  "label": "子供用下着への支出と子供用洋服への支出",
+  "pearsonR": 0.7365337644304447,
+  "axes": {
+    "x": {
+      "metricKey": "childrens-underwear-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "childrens-clothing-consumption-expenditure",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "total-guest-nights-out-of-prefecture",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人泊"
+    },
+    {
+      "rankingKey": "total-guest-nights-in-prefecture",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人泊"
+    }
+  ],
+  "formula": "A − B",
+  "label": "延べ宿泊者数（県外）から延べ宿泊者数（県内）を引いた差",
+  "unit": "人泊",
+  "year": "2024"
+}

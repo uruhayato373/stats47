@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dentists-medical-facilities",
+  "yKey": "obstetrician-count-medical-facilities",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dentists-medical-facilities/values.json × r2:app/ranking/obstetrician-count-medical-facilities/values.json",
+  "label": "医療施設歯科医師数と医療施設産科医師数",
+  "pearsonR": 0.905375690345086,
+  "axes": {
+    "x": {
+      "metricKey": "dentists-medical-facilities",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "obstetrician-count-medical-facilities",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

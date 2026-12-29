@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "education-learning-support-private-establishments",
+  "yKey": "education-learning-support-private-employees",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/education-learning-support-private-establishments/values.json × r2:app/ranking/education-learning-support-private-employees/values.json",
+  "label": "事業所数と従業者数",
+  "pearsonR": 0.9627696387165443,
+  "axes": {
+    "x": {
+      "metricKey": "education-learning-support-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-learning-support-private-employees",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

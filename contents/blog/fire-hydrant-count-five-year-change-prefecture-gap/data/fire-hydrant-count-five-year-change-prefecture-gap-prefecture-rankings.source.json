@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "fire-hydrant-count",
+  "year": "2022",
+  "unit": "所",
+  "label": "消火栓数",
+  "source": "r2:app/ranking/fire-hydrant-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug fire-hydrant-count-five-year-change-prefecture-gap --keys fire-hydrant-count --year 2022"
+}

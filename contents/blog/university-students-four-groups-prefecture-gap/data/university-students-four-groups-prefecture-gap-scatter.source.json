@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "university-students",
+  "yKey": "university-students-public",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/university-students/values.json × r2:app/ranking/university-students-public/values.json",
+  "label": "大学学生数（総数）と大学学生数（公立）",
+  "pearsonR": 0.5047722019690064,
+  "axes": {
+    "x": {
+      "metricKey": "university-students",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "university-students-public",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

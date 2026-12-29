@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "university-entrants",
+  "year": "2024",
+  "unit": "人",
+  "label": "大学入学者数",
+  "source": "r2:app/ranking/university-entrants/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-entrants-size-comparison-prefecture-gap --keys university-entrants --year 2024"
+}

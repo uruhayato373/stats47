@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "main-household-members-housing-survey",
+  "year": "2023",
+  "unit": "人",
+  "label": "主世帯人員",
+  "source": "r2:app/ranking/main-household-members-housing-survey/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug main-household-members-housing-survey-rank-shift-prefecture-gap --keys main-household-members-housing-survey --year 2023"
+}

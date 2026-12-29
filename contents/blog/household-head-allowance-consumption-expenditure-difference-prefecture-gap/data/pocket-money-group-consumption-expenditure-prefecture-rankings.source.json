@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "pocket-money-group-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "こづかい(使途不明)消費支出額",
+  "source": "r2:app/ranking/pocket-money-group-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug household-head-allowance-consumption-expenditure-difference-prefecture-gap --keys pocket-money-group-consumption-expenditure --year 2025"
+}

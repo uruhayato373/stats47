@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "natural-disaster-injured-persons",
+  "yKey": "ambulance-transported-persons",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/natural-disaster-injured-persons/values.json × r2:app/ranking/ambulance-transported-persons/values.json",
+  "label": "自然災害による負傷者数と救急自動車による搬送人員",
+  "pearsonR": -0.08722823996351296,
+  "axes": {
+    "x": {
+      "metricKey": "natural-disaster-injured-persons",
+      "year": "2024年（2025年4月1日現在）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ambulance-transported-persons",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

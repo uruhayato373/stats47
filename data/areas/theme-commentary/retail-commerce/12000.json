@@ -54,5 +54,57 @@
       "question": "千葉県の百貨店・総合スーパーは人口あたりで何店？",
       "answer": "千葉県の百貨店・総合スーパー数は2021年に人口10万人あたり1.1店で、47都道府県中11位です。2009年は2.15店でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "店の数は全国の中で大きい方に並び、人口あたりの百貨店・総合スーパーも大きい方です。ただし百貨店・総合スーパーは2009年の2.15店から、2021年は1.1店に減っています。コンビニは2024年度に2,619店で、2023年度の2,636店より少ない値です。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "売り上げも売場も全国の中で大きい方にあり、商業の1事業所あたりの販売額も大きい方です。1事業所あたりは1975年の7,270万円から、2022年の4.1億円まで増え、この年が最も大きな値です。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業で働く人の数は全国で大きい方ですが、商業の従業者1人あたりの販売額は中ほどです。1人あたりは1975年の1,737万円から2022年の3,848万円へ増え、この年が最も大きな値です。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

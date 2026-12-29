@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "juvenile-serious-crime-arrestees",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "serious-crime-arrestees",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "少年凶悪犯検挙人員から凶悪犯検挙人員を引いた差",
+  "unit": "人",
+  "year": "2023"
+}

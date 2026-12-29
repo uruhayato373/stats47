@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "housing-land-liabilities-worker-households-national-household-survey",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "deposits-worker-households-national-household-survey",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "住宅・土地のための負債から預貯金を引いた差",
+  "unit": "千円",
+  "year": "2019"
+}

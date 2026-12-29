@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "large-display-classroom-rate-elementary",
+  "yKey": "digital-textbook-deployment-rate-elementary",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/large-display-classroom-rate-elementary/values.json × r2:app/ranking/digital-textbook-deployment-rate-elementary/values.json",
+  "label": "普通教室の大型提示装置整備率とデジタル教科書の整備率",
+  "pearsonR": 0.4202386360945568,
+  "axes": {
+    "x": {
+      "metricKey": "large-display-classroom-rate-elementary",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "digital-textbook-deployment-rate-elementary",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "adult-general-class-lecture-count",
+  "yKey": "adult-class-lecture-count-per-million",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "学級・講座 × 学級･講座",
+  "source": "r2:app/ranking/adult-general-class-lecture-count/values.json × r2:app/ranking/adult-class-lecture-count-per-million/values.json",
+  "label": "成人一般学級・講座数（総数）と成人一般学級・講座数（人口100万人当たり）",
+  "pearsonR": 0.504899606396111,
+  "axes": {
+    "x": {
+      "metricKey": "adult-general-class-lecture-count",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "adult-class-lecture-count-per-million",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

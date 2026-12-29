@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sole-proprietor-aged-70-plus-rate",
+  "year": "2025",
+  "unit": "％",
+  "label": "70歳以上の事業主の割合",
+  "source": "r2:app/ranking/sole-proprietor-aged-70-plus-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sole-proprietor-aged-70-plus-rate-five-year-change-prefecture-gap --keys sole-proprietor-aged-70-plus-rate --year 2025"
+}

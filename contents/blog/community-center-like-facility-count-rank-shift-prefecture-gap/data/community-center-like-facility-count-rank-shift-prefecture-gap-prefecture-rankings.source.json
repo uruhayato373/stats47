@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "community-center-like-facility-count",
+  "year": "2021",
+  "unit": "館",
+  "label": "公民館類似施設数",
+  "source": "r2:app/ranking/community-center-like-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug community-center-like-facility-count-rank-shift-prefecture-gap --keys community-center-like-facility-count --year 2021"
+}

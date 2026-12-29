@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-graduates-advancing",
+  "year": "2023",
+  "unit": "人",
+  "label": "中学校卒業者のうち進学者数",
+  "source": "r2:app/ranking/junior-high-school-graduates-advancing/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-graduates-entering-vocational-four-groups-prefecture-gap --keys junior-high-school-graduates-advancing --year 2023"
+}

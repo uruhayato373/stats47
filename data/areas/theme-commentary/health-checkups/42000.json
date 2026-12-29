@@ -54,5 +54,71 @@
       "question": "長崎県の歯科健診受診延人員は増えている？",
       "answer": "人口千人あたりの歯科健診受診延人員は、2021年度の17.6人から2023年度は17.3人となりました。2023年度の順位は多い方から数えて47都道府県中41位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診を受ける人の割合は全国の小さい方ですが、受けた人のメタボ該当割合は大きい方に入ります。保健指導の実施率は中ほどで、受診率は44位、メタボ該当割合は11位です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "長崎県の歯科健診受診延人員は人口千人当たりで全国の中では小さい方で、2022年度の19.2人を最大に、2023年度は17.3人まで下がりました。2023年度の17.3人は、2021年度の17.6人よりも小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食は全国の中で少ない側ですが、朝食を抜く人の割合は中ほどで、食生活の乱れは項目によって位置が異なります。夕食の割合は22.87%、朝食欠食の割合は18.51%です。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜の摂取量は男性が全国の小さい方、女性は中ほどで、男女で位置が異なります。食塩の摂取量は男女とも中ほどです。男性の野菜は223g/日で45位です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

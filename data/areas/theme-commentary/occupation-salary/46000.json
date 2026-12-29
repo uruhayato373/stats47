@@ -54,5 +54,101 @@
       "question": "鹿児島県の大学教授の年収は全国で何位？",
       "answer": "鹿児島県の大学教授の年収は、2023年で814万円、47都道府県中46位です。2020年は845万円でした。大学准教授は764万円で40位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "歯科医師は全国で大きい方なのに対し、医師は小さい方、看護師も小さい方で、同じ医療の職種でも位置が分かれます。介護職員は中ほどで、2020年の331万円から増えています。医師は2020年の1,275万円から減り、2023年が最も小さい年です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "小中学校教員は全国で中ほどですが、大学教授と准教授、保育士は小さい方に入ります。大学准教授は2020年の716万円から増えた一方、大学教授は2020年の845万円から減り、2023年は814万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "タクシー運転手と大工は全国で中ほどですが、営業用大型貨物自動車運転者は小さい方です。タクシー運転手は2020年の285万円から増え、大工は2020年の464万円から減って、2023年は416万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルは全国で大きい方、ソフトウェア作成者は中ほどで、2つの位置に差があります。どちらも2020年から増えており、2023年が最も大きい年です。ソフトウェア作成者は2020年の378万円から496万円になっています。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "3つの職種はいずれも2020年から増えていますが、全国での位置は調理従事者と警備員が小さい方、理容・美容師が中ほどです。調理従事者と警備員は2021年が最も大きく、調理従事者は2021年の308万円から2023年は286万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

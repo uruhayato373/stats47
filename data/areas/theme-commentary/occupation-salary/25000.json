@@ -54,5 +54,101 @@
       "question": "滋賀県の看護師や介護職員の年収は全国で何位?",
       "answer": "2023年の滋賀県の看護師の年収は476万円で32位、介護職員は373万円で16位です。介護職員は2020年の355万円から2023年は373万円になりました。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師・歯科医師・看護師・介護職員はいずれも全国の中ほどに位置しています。2020年からは医師と看護師が減り、介護職員だけが増えました。看護師の476万円は、2023年が最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "教育の職種では、大学教授と小中学校教員が全国の中で大きい方なのに対し、大学准教授は小さい方で、同じ大学の職でも位置が分かれます。大学准教授は2020年の915万円から733万円へ減り、小中学校教員は618万円から707万円へ増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "運転手と大工では、全国の中での位置が大きい方から小さい方まで分かれます。営業用大型貨物自動車運転者は2023年が最も大きく、タクシー運転手は2020年の218万円から345万円へ増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルとソフトウェア作成者は、どちらも全国の中ほどの位置で、2020年から減りました。SIer/コンサルは738万円から552万円に、ソフトウェア作成者は593万円から492万円になっています。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者と理容・美容師は全国の中で大きい方ですが、警備員は中ほどにとどまり、サービス系の中でも位置が分かれます。調理従事者は355万円から400万円へ、理容・美容師は316万円から406万円へ増え、警備員は435万円から358万円へ減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

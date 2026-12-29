@@ -16,10 +16,6 @@
       "yearCode": "2021"
     },
     {
-      "rankingKey": "construction-employed-residents",
-      "yearCode": "2020"
-    },
-    {
       "rankingKey": "construction-employed-under30",
       "yearCode": "2020"
     },
@@ -34,25 +30,103 @@
     {
       "rankingKey": "architect-annual-income",
       "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-construction-contract-count",
+      "yearCode": "2024"
     }
   ],
-  "summary": "奈良県の建設業で最も目立つのは、建築技術者の推計年収です。2023年は630万円で、47都道府県中5位と上位に入ります。2020年は546万円でした。一方、元請完成工事高は2023年度に3,793億円で42位、従業者数は2021年に2.1万人で45位と下位です。従業者数は2011年の2.3万人から2.1万人になりました。許可業者数は2023年度に4,067業者で35位で、2000年度の3,217業者より多くなっています。",
+  "summary": "奈良県の建設業で最も目立つのは、公共工事の請負契約件数（施工地別）です。2024年度は1,641件で、47都道府県中47位と最も少なくなっています。2014年度は1,325件でした。一方、建築技術者の推計年収（2022年）は2023年に630万円で、47都道府県中5位と上位です。2020年は546万円でした。2023年度の元請完成工事高は3,793億円で42位、従業者数は2021年に2.1万人で45位です。許可業者数は2023年度に4,067業者で35位でした。",
   "faq": [
     {
+      "question": "奈良県の公共工事の請負契約件数（施工地別）は全国で何位？",
+      "answer": "奈良県の2024年度の公共工事の請負契約件数（施工地別）は1,641件で、47都道府県中47位です。全国で最も少ない順位にあたります。2014年度は1,325件でした。"
+    },
+    {
       "question": "奈良県の建築技術者の推計年収は全国で何位？",
-      "answer": "奈良県の建築技術者の推計年収は2023年に630万円で、47都道府県中5位です。大きい順で上位に入ります。2020年は546万円でした。"
+      "answer": "奈良県の建築技術者の推計年収（2022年）は、2023年に630万円で、47都道府県中5位です。2020年は546万円でした。"
     },
     {
-      "question": "奈良県の元請完成工事高は全国で何位？",
-      "answer": "奈良県の元請完成工事高は2023年度に3,793億円で、47都道府県中42位です。最初の年の1975年度は1,486億円でした。"
+      "question": "奈良県の建設業の許可業者数は全国で何位？",
+      "answer": "奈良県の建設業の許可業者数は、2023年度に4,067業者で、47都道府県中35位です。2000年度は3,217業者でした。"
     },
     {
-      "question": "奈良県の建設業の許可業者数は何業者？",
-      "answer": "奈良県の建設業の許可業者数は2023年度に4,067業者で、47都道府県中35位です。2000年度は3,217業者でした。"
+      "question": "奈良県の建設業の従業者数は全国で何位？",
+      "answer": "奈良県の建設業の従業者数は、2021年に2.1万人で、47都道府県中45位です。2011年は2.3万人でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "architect-wages",
+      "body": "3つの職種とも全国の中では大きい方で、電気工事従事者は646万円と、大工の497万円より高い位置にあります。電気工事従事者は2020年の545万円から増え、2021年の680万円が最も大きい年でした。",
+      "basedOn": [
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electrician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "architect-annual-income",
+          "yearCode": "2023"
+        }
+      ]
     },
     {
-      "question": "奈良県の建設業の就業者数は全国で何位？",
-      "answer": "奈良県の建設業就業者総数（常住地別）は2020年に3.3万人で、47都道府県中40位です。女性は5,899人で40位、30歳未満は3,233人で41位、55歳以上は1.3万人で41位です。"
+      "key": "construction-demand",
+      "body": "住宅の着工戸数は全国の中ほどですが、公共工事は件数も契約額も小さい方で、位置に開きがあります。着工戸数は1978年度の17,581戸が最も大きく、2024年度は5,747戸です。",
+      "basedOn": [
+        {
+          "rankingKey": "new-housing-starts",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-amount",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "construction-output",
+      "body": "許可業者数は全国の中ほどですが、元請完成工事高は小さい方で、2つの指標の位置は少しずれています。元請完成工事高は1985年度の5,909億円が最も大きく、2023年度は3,793億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "prime-contractor-completed-construction",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "construction-industry-count",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "workforce-demographics",
+      "body": "30歳未満、55歳以上、女性の就業者数も、従業者数も、全国の中では小さい方にそろっています。従業者数は2011年の2.3万人から減り、2021年は2.1万人で最も小さい年でした。",
+      "basedOn": [
+        {
+          "rankingKey": "construction-employed-under30",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-age55plus",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-female",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-private-employees",
+          "yearCode": "2021"
+        }
+      ]
     }
   ]
 }

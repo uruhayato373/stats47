@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "households-with-65plus-relatives-only",
+  "yKey": "elderly-couple-households",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/households-with-65plus-relatives-only/values.json × r2:app/ranking/elderly-couple-households/values.json",
+  "label": "65歳以上の世帯員のいる親族のみの世帯数と高齢夫婦のみの世帯数",
+  "pearsonR": 0.9919276947332517,
+  "axes": {
+    "x": {
+      "metricKey": "households-with-65plus-relatives-only",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-couple-households",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

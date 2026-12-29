@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-tuition-aid-recipients",
+  "yKey": "child-rearing-allowance-recipients",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/high-school-tuition-aid-recipients/values.json × r2:app/ranking/child-rearing-allowance-recipients/values.json",
+  "label": "高等学校等就学費受給人員と児童扶養手当受給者数",
+  "pearsonR": 0.9499321022824349,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-tuition-aid-recipients",
+      "year": "2022年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "child-rearing-allowance-recipients",
+      "year": "2022年度",
+      "proof": "values"
+    }
+  }
+}

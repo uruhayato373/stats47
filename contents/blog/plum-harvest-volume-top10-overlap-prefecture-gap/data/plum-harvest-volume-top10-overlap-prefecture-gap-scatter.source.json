@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "plum-harvest-volume",
+  "yKey": "ume-harvest-volume",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "t × t",
+  "source": "r2:app/ranking/plum-harvest-volume/values.json × r2:app/ranking/ume-harvest-volume/values.json",
+  "label": "すもも（プラム）の収穫量と梅の収穫量",
+  "pearsonR": 0.2374837114370621,
+  "axes": {
+    "x": {
+      "metricKey": "plum-harvest-volume",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "ume-harvest-volume",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

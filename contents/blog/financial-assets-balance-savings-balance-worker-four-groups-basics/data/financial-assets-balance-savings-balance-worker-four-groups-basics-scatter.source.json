@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "financial-assets-balance-savings-balance-worker-households",
+  "yKey": "financial-liabilities-balance-worker-households-two-or-more-person",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/financial-assets-balance-savings-balance-worker-households/values.json × r2:app/ranking/financial-liabilities-balance-worker-households-two-or-more-person/values.json",
+  "label": "金融資産残高と金融負債残高",
+  "pearsonR": 0.6137076401704109,
+  "axes": {
+    "x": {
+      "metricKey": "financial-assets-balance-savings-balance-worker-households",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "financial-liabilities-balance-worker-households-two-or-more-person",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

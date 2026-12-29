@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "京都府の業務他部門の最終エネルギー消費量は2023年度（暫定値）で41,065.94TJ、家庭部門は34,615.65TJで、どちらも47都道府県中12位と上位です。電力需要量も2023年度は15,390,118MWhで15位でした。一方、2022年度の1人当たり最終エネルギー消費量は79.46GJで42位と下位です。太陽光発電機のある住宅率は2023年に3.7%で38位でした。最終エネルギー消費量は2007年度の229,484TJから2022年度は198,752TJになっています。",
+  "summary": "京都府の家庭部門の最終エネルギー消費量は2023年度（暫定値）で34,615.65TJあり、47都道府県中12位と上位です。電力需要量も2023年度は15,390,118MWhで15位です。一方、1人当たり最終エネルギー消費量は2022年度に79.46GJで42位と低い側にあります。太陽光発電機のある住宅率は2023年に3.7%で38位、FIT・FIP導入設備容量の合計は2026年3月31日時点で737,912.16kWの41位でした。",
   "faq": [
     {
-      "question": "京都府の最終エネルギー消費量は全国で何位？",
-      "answer": "京都府の2022年度の最終エネルギー消費量は198,752TJで、47都道府県中22位です。2007年度は229,484TJでした。"
+      "question": "京都府の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "京都府の家庭部門の最終エネルギー消費量は2023年度（暫定値）で34,615.65TJで、47都道府県中12位です。大きい方から数えて上位に入っています。"
     },
     {
-      "question": "京都府の1人当たり最終エネルギー消費量は多い？少ない？",
-      "answer": "京都府の2022年度の1人当たり最終エネルギー消費量は79.46GJで、47都道府県中42位です。全国の中では少ないほうです。2007年度は86.83GJでした。"
-    },
-    {
-      "question": "京都府の家庭部門や業務他部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の京都府は、家庭部門が34,615.65TJ、業務他部門が41,065.94TJで、どちらも47都道府県中12位です。産業部門は33,303.67TJで33位です。"
+      "question": "京都府の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の京都府の1人当たり最終エネルギー消費量は79.46GJで、47都道府県中42位です。2007年度は86.83GJでした。"
     },
     {
       "question": "京都府の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "京都府の2023年の太陽光発電機のある住宅率は3.7%で、47都道府県中38位です。全国の中では低いほうです。"
+      "answer": "2023年の京都府の太陽光発電機のある住宅率は3.7%で、47都道府県中38位です。高い方から数えると下位にあたります。"
+    },
+    {
+      "question": "京都府の電力需要量は全国で何位？",
+      "answer": "2023年度の京都府の電力需要量は15,390,118MWhで、47都道府県中15位です。2016年度は15,762,848MWhでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "最終エネルギー消費量の総量は全国の中ほどですが、1人当たりでは小さい方に寄っています。最終エネルギー消費量は2010年度の232,789TJが最も大きく、2022年度は198,752TJです。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "県全体の部門別では、家庭部門が12位、産業部門が33位で、どちらも全国の中ほどですが、家庭の方が上位です。県庁所在市の世帯あたりでは、電気は中ほどで、ガソリンは小さい方にあり、2025年は249.81lです。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "京都府のCO₂排出量推計は、合計も産業・家庭・運輸の各部門も、全国の中ほどに収まっています。部門別では運輸が2,840.46千t-CO2で最も大きく、運輸は航空を含みません。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIPの導入容量と太陽光発電機のある住宅率は、どちらも全国で小さい方です。風力は2017年度の値で、2010年度の4,500kWから2,250kWへ減っています。年が異なるため、風力の位置は別に読む必要があります。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

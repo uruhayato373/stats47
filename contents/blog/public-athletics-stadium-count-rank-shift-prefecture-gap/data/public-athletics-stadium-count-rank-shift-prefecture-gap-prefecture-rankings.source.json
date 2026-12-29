@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "public-athletics-stadium-count",
+  "year": "2021",
+  "unit": "施設",
+  "label": "陸上競技場数",
+  "source": "r2:app/ranking/public-athletics-stadium-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-athletics-stadium-count-rank-shift-prefecture-gap --keys public-athletics-stadium-count --year 2021"
+}

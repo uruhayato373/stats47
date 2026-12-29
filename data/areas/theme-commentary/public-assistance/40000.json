@@ -42,5 +42,41 @@
       "question": "福岡県の保護施設の定員は全国で何位？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり4人で、47都道府県中42位と少ない側です。1975年度は2.5人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では大きい方に位置しています。ただ、人口千人当たりの被保護実人員は1979年度の39.68人が最も大きく、2023年度は23.28人まで下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1985年度の610億円を最も大きい年として、2022年度の342億円まで下がってきましたが、最初の1975年度の288億円よりは多い水準です。2022年度の額は全国で1位で、これは総額の順位です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員数は、最も大きかった2006年度の4.7人から見ると、2023年度の4人はやや下がった位置にあります。一方で最初の1975年度の2.5人よりは増えていますが、全国の中では小さい方です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

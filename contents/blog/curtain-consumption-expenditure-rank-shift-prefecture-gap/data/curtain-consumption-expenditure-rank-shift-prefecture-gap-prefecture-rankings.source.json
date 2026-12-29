@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "curtain-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "カーテン消費支出額",
+  "source": "r2:app/ranking/curtain-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug curtain-consumption-expenditure-rank-shift-prefecture-gap --keys curtain-consumption-expenditure --year 2025"
+}

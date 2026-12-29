@@ -37,6 +37,21 @@
           "answer": { "type": "string", "minLength": 30, "maxLength": 200 }
         }
       }
+    },
+    "chapters": {
+      "description": "章ごとの解説 (任意)。章の見出しの下に出す。章の key の実在・数の裏付け・重複は auditAreaThemeChapters が章ごとに確かめ、落ちた章だけを公開しない",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["key", "body", "basedOn"],
+        "properties": {
+          "key": { "description": "テーマのカタログ (data/themes/catalogs/<テーマ>.json) の sections[].key", "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "body": { "type": "string", "minLength": 60, "maxLength": 200 },
+          "basedOn": { "$ref": "#/properties/basedOn" }
+        }
+      }
     }
   }
 }

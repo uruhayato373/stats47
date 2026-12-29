@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "栃木県で全国順位が最も高いのは、太陽光発電機のある住宅率で、2023年は9%と47都道府県中8位です。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）で18,993.69TJと15位、電力需要量は2023年度に15,354,766MWhで16位でした。最終エネルギー消費量は2022年度に204,226TJで21位、1人当たりでは105.85GJで22位と、中位に位置します。最終エネルギー消費量は2007年度の244,047TJから2022年度の204,226TJへ、電力需要量は2016年度の16,388,786MWhから2023年度の15,354,766MWhへと推移しています。",
+  "summary": "栃木県の太陽光発電機のある住宅率は2023年で9%、47都道府県中8位で、最も目立つ指標です。FIT・FIP導入設備容量の合計は2026年3月31日時点で3,466,078.56kWと、同じく8位です。電力需要量は2023年度に15,354,766MWhで16位でした。最終エネルギー消費量は2022年度に204,226TJで21位、1人当たりでは105.85GJで22位です。最終エネルギー消費量は2007年度の244,047TJから、2022年度は204,226TJになっています。",
   "faq": [
     {
       "question": "栃木県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "栃木県の太陽光発電機のある住宅率は2023年で9%で、47都道府県中8位です。このページで取り上げた指標の中では、最も順位が高い項目です。"
+      "answer": "栃木県の太陽光発電機のある住宅率は2023年で9%で、47都道府県中8位です。大きい順に並べると上位に入っています。"
     },
     {
-      "question": "栃木県の電力需要量は全国で何位？",
-      "answer": "栃木県の電力需要量は2023年度で15,354,766MWhで、47都道府県中16位です。2016年度は16,388,786MWhでした。"
+      "question": "栃木県のFIT・FIP導入設備容量は全国で何位？",
+      "answer": "栃木県のFIT・FIP導入設備容量の合計は、2026年3月31日時点で3,466,078.56kWで、47都道府県中8位です。制度開始後の新規認定分の導入容量は3,310,938.16kWで、こちらも8位です。"
     },
     {
       "question": "栃木県の最終エネルギー消費量は全国で何位？",
-      "answer": "栃木県の最終エネルギー消費量は2022年度で204,226TJ、47都道府県中21位です。2007年度は244,047TJでした。1人当たりでは105.85GJで22位です。"
+      "answer": "栃木県の最終エネルギー消費量は2022年度に204,226TJで、47都道府県中21位です。2007年度は244,047TJでした。1人当たりでは105.85GJで22位です。"
     },
     {
-      "question": "栃木県の部門別のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の最終エネルギー消費量は、産業部門が58,196TJで22位、業務他部門が25,274.94TJで19位、家庭部門が23,349.4TJで21位です。家庭乗用車は18,993.69TJで15位です。"
+      "question": "栃木県の産業部門と家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の産業部門の最終エネルギー消費量は58,196TJで22位、家庭部門は23,349.4TJで21位です。順位はいずれも47都道府県中で、大きい順です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "エネルギー消費は総量も1人あたりも全国の中ほどで、どちらも2007年度から減っています。電力需要量も中ほどの16位で、2017年度の16,830,333MWhが最も大きく、2023年度の15,354,766MWhが最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "産業部門と家庭部門のエネルギー消費量は、どちらも全国の中ほどです。県庁所在市の世帯あたりでは、ガソリン消費量が5位と大きい方で、電気使用量は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "合計も産業・家庭・運輸の各部門も、全国の中では中ほどの位置にそろっています。排出量が特定の部門だけ突出して大きい、あるいは小さいという形ではありません。値では、産業部門が4,900.99千t-CO2と、この中で最も大きい部門です。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIPの導入容量と太陽光発電機のある住宅率は、ともに全国で大きい方の8位です。風力発電の設備容量は840kWで38位と小さい方ですが、2010年度から変わらず、値は2017年度のものです。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

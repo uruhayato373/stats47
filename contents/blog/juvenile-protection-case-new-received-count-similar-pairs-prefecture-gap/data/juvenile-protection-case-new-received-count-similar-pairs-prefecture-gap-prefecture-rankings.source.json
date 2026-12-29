@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "juvenile-protection-case-new-received-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "少年保護事件新受入人員",
+  "source": "r2:app/ranking/juvenile-protection-case-new-received-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap --keys juvenile-protection-case-new-received-count --year 2023"
+}

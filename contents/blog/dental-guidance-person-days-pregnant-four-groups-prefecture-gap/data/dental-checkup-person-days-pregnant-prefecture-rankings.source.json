@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-checkup-person-days-pregnant",
+  "year": "2023",
+  "unit": "人",
+  "label": "歯科健診受診延人員",
+  "source": "r2:app/ranking/dental-checkup-person-days-pregnant/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-guidance-person-days-pregnant-four-groups-prefecture-gap --keys dental-checkup-person-days-pregnant --year 2023"
+}

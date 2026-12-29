@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "population-migration-inter-prefecture",
+      "year": "2025",
+      "sourceName": "住民基本台帳人口移動報告",
+      "unit": "人"
+    }
+  ],
+  "formula": "相手県への転出者数",
+  "label": "青森県からの転出先",
+  "unit": "人",
+  "year": "2025"
+}

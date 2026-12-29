@@ -909,6 +909,7 @@ export const DATASETS = [
     ],
   }),
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
+  d("blog.headless-runs", "data/blog/headless-runs/{name}", "state", "site", "data", "ブログの自動執筆の実行記録 (日付ごとの CSV。記事ごとの呼び出し数・トークン・費用・検査と審査の結果)"),
   d("blog.non-template-charts", "data/blog/ledger/non-template-chart-allowlist.json", "ledger", "site", "data", "型から作られていない旧形式の図のうち、公開前の検査が止めない図の一覧 (縮小専用)", { schema: "data/blog/ledger/non-template-chart-allowlist.schema.json" }),
   d("blog.non-template-charts-schema", "data/blog/ledger/non-template-chart-allowlist.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.background-reuse", "data/blog/ledger/background-reuse.json", "ledger", "site", "data", "専用の写真が無い記事が、どの記事の全面構図の写真を借りるか (サムネイル生成が読む)", { schema: "data/blog/ledger/background-reuse.schema.json" }),

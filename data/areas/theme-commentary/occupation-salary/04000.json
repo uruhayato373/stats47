@@ -54,5 +54,101 @@
       "question": "宮城県の医師の年収は全国で何位？",
       "answer": "宮城県の医師の年収は2023年で1,470万円となり、47都道府県中22位です。2020年は1,489万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医療・介護の職種では、歯科医師と看護師が全国の中で大きい方に入る一方、医師と介護職員は中ほどです。医師は2020年の1,489万円から減っていますが、看護師と介護職員は2020年から増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "教育の職種では、小中学校教員だけが全国の中で小さい方にあり、保育士や大学教授、大学准教授は中ほどです。大学教授は2022年の1,091万円が最も大きく、2023年は1,005万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "運転手と大工は、3つとも全国の中で中ほどにあり、2020年から増えています。とくに大工は2020年の306万円から449万円へ、タクシー運転手は215万円から343万円へと伸びています。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "IT職種では、SIer/コンサルが全国の中で大きい方、ソフトウェア作成者は中ほどで、位置に差があります。SIer/コンサルは2021年の839万円が最も大きく、2023年は716万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "サービス系の職種では、調理従事者は中ほどですが、理容・美容師と警備員は全国の中で小さい方です。警備員は2020年の332万円から減り、2023年は264万円と最も小さくなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

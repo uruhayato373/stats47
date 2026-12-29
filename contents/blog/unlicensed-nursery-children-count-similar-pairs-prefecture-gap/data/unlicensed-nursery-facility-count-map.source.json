@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "unlicensed-nursery-facility-count",
+  "year": "2021",
+  "unit": "施設",
+  "label": "認可外保育施設数",
+  "source": "r2:app/ranking/unlicensed-nursery-facility-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug unlicensed-nursery-children-count-similar-pairs-prefecture-gap --keys unlicensed-nursery-facility-count --year 2021"
+}

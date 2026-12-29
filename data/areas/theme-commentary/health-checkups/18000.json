@@ -54,5 +54,57 @@
       "question": "福井県の歯科健診受診延人員はどのくらい？",
       "answer": "2023年度の歯科健診受診延人員は人口千人あたり18.5人で、47都道府県中33位です。2021年度は人口千人あたり18.4人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "福井県では、健診の受診率とメタボ該当割合はどちらも全国の中ほどで、受診から保健指導へ進む段階も同じく中ほどです。ただし保健指導実施率は26.91%で、34位と3つの指標の中では位置が低めです。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診の受診延人員は人口千人当たりで全国の中ほどです。2021年度の18.4人から増え、2023年度の18.5人が最も大きく、最も小さかったのは2022年度の18人です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜は女性が全国の小さい方で、男性は中ほどと、男女で位置に差があります。食塩は男女とも中ほどです。女性の野菜摂取量は232g/日で40位、男性は259g/日です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

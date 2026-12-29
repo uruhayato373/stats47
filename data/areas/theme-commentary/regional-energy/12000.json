@@ -24,35 +24,103 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "千葉県の産業部門の最終エネルギー消費量は2023年度（暫定値）で907,379.01TJあり、47都道府県中で最も多い1位です。2022年度の最終エネルギー消費量は898,607TJで2位でした。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）に35,998.21TJで3位、業務他部門は84,025.35TJで5位です。一方、太陽光発電機のある住宅率は2023年に4.6%で、34位にとどまっています。",
+  "summary": "千葉県の産業部門の最終エネルギー消費量は2023年度（暫定値）で907,379.01TJで、47都道府県中最も多い1位です。最終エネルギー消費量全体も2022年度に898,607TJで2位でした。電力需要量は2023年度に34,532,289MWhで7位、家庭部門の最終エネルギー消費量は77,388.53TJで7位です。一方、太陽光発電機のある住宅率は2023年に4.6%で、34位にとどまります。",
   "faq": [
     {
       "question": "千葉県の最終エネルギー消費量は全国で何位？",
-      "answer": "千葉県の最終エネルギー消費量は2022年度で898,607TJあり、47都道府県中2位です。2007年度は1,142,261TJでした。"
-    },
-    {
-      "question": "千葉県の1人当たり最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の1人当たり最終エネルギー消費量は142.41GJで、47都道府県中9位です。2007年度は186.68GJでした。"
+      "answer": "千葉県の最終エネルギー消費量は2022年度に898,607TJで、47都道府県中2位です。2007年度は1,142,261TJでした。"
     },
     {
       "question": "千葉県の産業部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の産業部門の最終エネルギー消費量は907,379.01TJで、47都道府県中1位、つまり最も多い値です。"
+      "answer": "千葉県の産業部門の最終エネルギー消費量は2023年度（暫定値）に907,379.01TJで、47都道府県中最も多い1位です。"
     },
     {
       "question": "千葉県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "2023年の太陽光発電機のある住宅率は4.6%で、47都道府県中34位です。"
+      "answer": "千葉県の太陽光発電機のある住宅率は2023年に4.6%で、47都道府県中34位です。全国では下位寄りの位置にあります。"
+    },
+    {
+      "question": "千葉県の1人当たり最終エネルギー消費量はどのくらい？",
+      "answer": "千葉県の1人当たり最終エネルギー消費量は2022年度に142.41GJで、47都道府県中9位です。2007年度は186.68GJでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "sector-energy-breakdown",
+      "body": "産業部門の最終エネルギー消費量は全国で最も大きく、家庭部門は大きい方ですが、県庁所在市の世帯あたり電気使用量は全国で最も小さい位置です。世帯あたりの電気使用量は2010年の4,778.43kWhから、2025年は3,970.78kWhに下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "CO₂排出量の合計は全国で大きい方で、その中でも産業部門が36,587.84千t-CO2と全国で最も大きくなっています。家庭部門と運輸部門は、どちらも全国で大きい方に入ります。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "FIT・FIPの導入設備容量は全国で大きい方ですが、太陽光発電機のある住宅率は中ほどにとどまり、設備の規模と住宅での普及は位置が異なります。なお風力発電は2010年度の68,150kWから2017年度は69,950kWへ増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

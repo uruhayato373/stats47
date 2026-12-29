@@ -42,5 +42,41 @@
       "question": "福井県の保護施設の定員は全国で何位？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり30.4人で、47都道府県中9位です。1975年度は38.7人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人と世帯のどちらの割合も、全国の中では小さい方で、どちらも45位です。ただ推移は異なり、人口千人当たりの人数は1975年度の6.01人が最も大きく今は5.74人、世帯は1980年度の10.92人から増えて2023年度の12.35世帯が最大です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "都道府県財政の生活保護費は、最も大きかった1978年度の14.6億円から下がり、2022年度は6.6億円で全国の中では小さい方です。最も小さかったのは2020年度の6.3億円で、今はそれに近い位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員は、全国の中では大きい方の9位ですが、福井県の中での推移では最も小さい水準にあります。1997年度の108人をピークに下がり、2023年度の30.4人は集計の中で最小です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

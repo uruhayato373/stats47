@@ -16,10 +16,6 @@
       "yearCode": "2021"
     },
     {
-      "rankingKey": "construction-employed-residents",
-      "yearCode": "2020"
-    },
-    {
       "rankingKey": "construction-employed-under30",
       "yearCode": "2020"
     },
@@ -34,25 +30,103 @@
     {
       "rankingKey": "architect-annual-income",
       "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-construction-contract-count",
+      "yearCode": "2024"
     }
   ],
-  "summary": "沖縄県の建設業は、30歳未満の建設業就業者が2020年に6,375人で47都道府県中22位、元請完成工事高が2023年度に7,249億円で23位と、中位よりやや上にあります。従業者数は2021年に4.5万人で27位、許可業者数は2023年度に4,212業者で32位です。一方、建築技術者の推計年収は2023年に522万円で36位でした。元請完成工事高は1975年度の1,805億円から2023年度の7,249億円になっています。",
+  "summary": "沖縄県の建設業で順位が最も低いのは、2024年度の公共工事の請負契約件数（施工地別）で2,585件、47都道府県中43位です。2014年度は2,693件でした。建築技術者の推計年収は2023年に522万円で36位、2020年は465万円でした。2020年の女性の建設業就業者は7,459人で33位です。一方、2023年度の元請完成工事高は7,249億円で23位、1975年度は1,805億円でした。2020年の30歳未満の建設業就業者は6,375人で22位です。",
   "faq": [
     {
+      "question": "沖縄県の公共工事の請負契約件数は全国で何位？",
+      "answer": "2024年度の沖縄県の公共工事の請負契約件数（施工地別）は2,585件で、47都道府県中43位です。2014年度は2,693件でした。"
+    },
+    {
       "question": "沖縄県の建設業の元請完成工事高は全国で何位？",
-      "answer": "沖縄県の元請完成工事高は2023年度に7,249億円で、47都道府県中23位です。最初の年である1975年度は1,805億円でした。"
-    },
-    {
-      "question": "沖縄県の建設業の許可業者数は全国で何位？",
-      "answer": "沖縄県の建設業の許可業者数は2023年度に4,212業者で、47都道府県中32位です。2000年度は2,769業者でした。"
-    },
-    {
-      "question": "沖縄県の建設業で働く若い人は全国で何位？",
-      "answer": "沖縄県の30歳未満の建設業就業者は2020年に6,375人で、47都道府県中22位です。55歳以上は1.9万人で31位、女性は7,459人で33位でした。"
+      "answer": "2023年度の沖縄県の元請完成工事高は7,249億円で、47都道府県中23位です。最初の年の1975年度は1,805億円でした。"
     },
     {
       "question": "沖縄県の建築技術者の推計年収は全国で何位？",
-      "answer": "沖縄県の建築技術者の推計年収は2023年に522万円で、47都道府県中36位です。2020年は465万円でした。"
+      "answer": "2023年の沖縄県の建築技術者の推計年収は522万円で、47都道府県中36位です。2020年は465万円でした。"
+    },
+    {
+      "question": "沖縄県の30歳未満の建設業就業者は全国で何位？",
+      "answer": "2020年の沖縄県の30歳未満の建設業就業者は6,375人で、47都道府県中22位です。同じ年の55歳以上の建設業就業者は1.9万人で31位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "architect-wages",
+      "body": "職種によって全国での位置が分かれ、電気工事従事者は最下位の47位で、大工も小さい方です。建築技術者だけは2020年の465万円から増え、2023年の522万円が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electrician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "architect-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "construction-demand",
+      "body": "公共工事は、契約件数が小さい方なのに契約額は大きい方という逆の位置です。契約額は2024年度の5,564億円が最も大きく、2014年度から増えました。件数は2014年度の2,693件から減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "new-housing-starts",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-amount",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "construction-output",
+      "body": "元請完成工事高と許可業者数は、どちらも全国の中ほどです。元請完成工事高は最も大きかった2020年度の7,422億円に近い水準で、許可業者数は2023年度が最も多くなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "prime-contractor-completed-construction",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "construction-industry-count",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "workforce-demographics",
+      "body": "年齢別でも女性でも、就業者数は全国の中ほどにあり、従業者数も同じ位置です。従業者数は2011年の4万人から増え、2021年の4.5万人が最も大きい値です。就業者の指標は2020年だけで、推移は分かりません。",
+      "basedOn": [
+        {
+          "rankingKey": "construction-employed-under30",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-age55plus",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-female",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-private-employees",
+          "yearCode": "2021"
+        }
+      ]
     }
   ]
 }

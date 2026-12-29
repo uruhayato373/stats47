@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "rooms-per-main-household-rented",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "室"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "福井県の1世帯当たり居住室数",
+  "unit": "室",
+  "year": "2023"
+}

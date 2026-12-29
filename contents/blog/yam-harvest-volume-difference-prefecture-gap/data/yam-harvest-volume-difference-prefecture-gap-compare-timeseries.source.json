@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "yam-harvest-volume",
+      "year": "2022",
+      "sourceName": "作物統計調査",
+      "unit": "t"
+    },
+    {
+      "rankingKey": "potato-harvest-volume",
+      "year": "2022",
+      "sourceName": "作物統計調査",
+      "unit": "t"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "やまのいも（長いも・自然薯など）の収穫量とじゃがいもの収穫量",
+  "unit": "t",
+  "year": "2022"
+}

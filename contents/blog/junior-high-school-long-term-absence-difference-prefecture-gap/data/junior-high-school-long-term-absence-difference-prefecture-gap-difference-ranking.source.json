@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "junior-high-school-long-term-absence",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "junior-high-school-long-term-absent-students-illness-30-days-plus",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "中学校長期欠席生徒数から中学校長期欠席生徒数（病気）を引いた差",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "divorced-ratio-male-age-40-49",
+  "yKey": "widowed-ratio-female-60plus",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/divorced-ratio-male-age-40-49/values.json × r2:app/ranking/widowed-ratio-female-60plus/values.json",
+  "label": "離別者割合と死別者割合",
+  "pearsonR": 0.6552625718790333,
+  "axes": {
+    "x": {
+      "metricKey": "divorced-ratio-male-age-40-49",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "widowed-ratio-female-60plus",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

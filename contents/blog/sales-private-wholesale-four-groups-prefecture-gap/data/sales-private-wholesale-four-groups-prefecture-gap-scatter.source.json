@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sales-private-wholesale",
+  "yKey": "mining-private-sales",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/sales-private-wholesale/values.json × r2:app/ranking/mining-private-sales/values.json",
+  "label": "売上金額（民営・卸売業）と売上金額（民営・鉱業、採石業、砂利採取業）",
+  "pearsonR": -0.002185055944438521,
+  "axes": {
+    "x": {
+      "metricKey": "sales-private-wholesale",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "mining-private-sales",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

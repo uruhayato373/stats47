@@ -1,0 +1,27 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "average-temperature",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "℃"
+    },
+    {
+      "rankingKey": "forest-area-ratio",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "agricultural-output",
+      "year": "2024",
+      "sourceName": "生産農業所得統計",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "指標ごとの2県の値 (単位の換算だけ)",
+  "label": "愛知と静岡の気候と産業",
+  "unit": "指標ごと",
+  "year": "2024"
+}

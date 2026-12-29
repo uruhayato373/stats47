@@ -54,5 +54,93 @@
       "question": "愛媛県の医師の年収は何万円で、全国で何位？",
       "answer": "愛媛県の医師の年収は2023年で1,479万円で、47都道府県中21位です。2020年は1,801万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師は全国の中ほどで、看護師と介護職員は小さい方にあり、医療・介護の職種で位置に差があります。医師は2020年の1,801万円が最も大きく、2023年は1,479万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "大学准教授は全国で大きい方ですが、小中学校教員は小さい方で、教育の職種のあいだで全国での位置が分かれています。小中学校教員は44都道府県中44位で、推移は1年分だけです。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "営業用大型貨物自動車運転者とタクシー運転手は、どちらも全国の中ほどです。タクシー運転手は2020年の212万円から2023年は289万円に増え、2023年が最も大きい年です。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "ソフトウェア作成者はSIer/コンサルより全国での位置が高く、大きい方に入っています。SIer/コンサルは中ほどですが、2020年の435万円から2023年は589万円に増え、2023年が最も大きい年です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者と警備員はどちらも全国の中ほどですが、警備員の方が順位は上です。警備員は14位で、2020年の304万円から2023年は389万円に増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prenatal-postnatal-health-guidance-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "妊産婦保健指導数（総数）",
+  "source": "r2:app/ranking/prenatal-postnatal-health-guidance-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap --keys prenatal-postnatal-health-guidance-count --year 2023"
+}

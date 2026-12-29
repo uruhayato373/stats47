@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "vocational-school-students-specialized-course",
+  "year": "2024",
+  "unit": "人",
+  "label": "専修学校生徒数（専門課程）",
+  "source": "r2:app/ranking/vocational-school-students-specialized-course/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug vocational-school-students-specialized-course-four-groups-prefecture-gap --keys vocational-school-students-specialized-course --year 2024"
+}

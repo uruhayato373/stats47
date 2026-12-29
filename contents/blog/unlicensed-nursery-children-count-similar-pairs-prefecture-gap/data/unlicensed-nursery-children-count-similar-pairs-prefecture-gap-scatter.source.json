@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "unlicensed-nursery-children-count",
+  "yKey": "unlicensed-nursery-facility-count",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 施設",
+  "source": "r2:app/ranking/unlicensed-nursery-children-count/values.json × r2:app/ranking/unlicensed-nursery-facility-count/values.json",
+  "label": "認可外保育施設利用児童数と認可外保育施設数",
+  "pearsonR": 0.9491655016556894,
+  "axes": {
+    "x": {
+      "metricKey": "unlicensed-nursery-children-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "unlicensed-nursery-facility-count",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

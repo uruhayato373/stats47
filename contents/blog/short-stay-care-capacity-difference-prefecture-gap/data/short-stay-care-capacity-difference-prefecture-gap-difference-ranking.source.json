@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "short-stay-care-capacity",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "short-stay-care-staff-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "短期入所生活介護定員数から短期入所生活介護従事者数を引いた差",
+  "unit": "人",
+  "year": "2021"
+}

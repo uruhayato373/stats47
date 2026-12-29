@@ -54,5 +54,601 @@
       "question": "東京都の米の支出額は全国で何位？",
       "answer": "東京都の米の支出額は2025年に3.8万円で、47都道府県中33位です。2000年は4.1万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "household-food-spending-totals",
+      "body": "食料費も消費支出総額も全国で上位にあり、エンゲル係数も大きい方です。食料費が増えただけでなく、消費支出に占める割合も2007年の25.8%から2025年は31.5%になっています。県庁所在市の二人以上世帯の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "food-expenditure-total",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "consumption-expenditure-total",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "engel-coefficient",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-budget-shares",
+      "body": "保健医療費と教養娯楽費の割合は全国で2位と大きい一方、光熱・水道費は47位で最も小さい方です。県庁所在市の二人以上世帯について、割合の大小であり、金額の多さそのものではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "housing-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "utilities-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "transport-communication-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "healthcare-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "furniture-household-goods-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "clothing-footwear-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "education-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "culture-recreation-budget-share-kakei",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "other-consumption-budget-share-kakei",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-grains",
+      "body": "主食では、米の購入量が全国46位と小さい方なのに対し、パンの購入量は中ほどで、支出額も食パン・他のパンとも中ほどです。米の購入量は2007年の72.48kgから2025年は47.87kgへ減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "rice-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "rice-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "bread-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "white-bread-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "white-bread-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "other-bread-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "other-bread-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "instant-noodles-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-seafood",
+      "body": "魚介類の支出額は全国2位と大きい方ですが、生鮮魚介の購入量は14位で中ほどです。購入量は2007年の31,240gから2025年は18,470gに減っています。支出額は魚介類全体の値で、購入量とは単位が異なります。",
+      "basedOn": [
+        {
+          "rankingKey": "fresh-seafood-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "seafood-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "shellfish-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "salmon-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "salmon-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "mackerel-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "flounder-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "clam-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "oyster-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "octopus-consumption-expenditure",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-vegetables-fruit",
+      "body": "生鮮野菜は購入量も支出額も全国の大きい方ですが、果物ではりんごとバナナの購入量が小さい方にあり、品目で差があります。生鮮野菜の購入量は2009年の210,944gから2025年は156,648gまで下がりました。",
+      "basedOn": [
+        {
+          "rankingKey": "fresh-vegetables-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "fresh-vegetables-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "lettuce-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "spinach-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "green-beans-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "green-beans-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "apple-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "strawberry-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "banana-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "other-citrus-consumption-expenditure",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-pantry",
+      "body": "調味料の購入量は中ほどか小さい方で、菓子類とジャムの支出額は大きい方にあります。砂糖は2007年の5,150gから2025年は2,353gへ減り、全国でも小さい方です。みそ・しょう油・食塩は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "miso-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "soy-sauce-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "sugar-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "table-salt-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "margarine-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "confectionery-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "jam-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "natto-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gyoza-frozen-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "frozen-food-consumption-expenditure",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-dining-out",
+      "body": "外食は全体も喫茶も飲酒も全国の上位で、種類別でも洋食や中華食が大きい方にあります。一方、すしは2000年の2.1万円から2万円へ減り、全国では中ほどです。外食の支出額は30.7万円で1位です。",
+      "basedOn": [
+        {
+          "rankingKey": "dining-out-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "coffee-shop-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "drinking-out-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "japanese-food-dining-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "western-food-dining-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "chinese-food-dining-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "ramen-dining-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "soba-udon-dining-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "sushi-dining-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "hamburger-consumption-expenditure",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-drinks",
+      "body": "紅茶とワインは全国で上位ですが、発泡酒・ビール風アルコール飲料は支出額も購入量も小さい方にあります。ワインは7,660円で1位、発泡酒類の購入量は2014年の31.11lから2025年は11.91lになりました。",
+      "basedOn": [
+        {
+          "rankingKey": "coffee-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "black-tea-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "black-tea-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "mineral-water-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "beer-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "happoshu-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "sake-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "wine-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "whisky-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "happoshu-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-beyond-food",
+      "body": "宿泊料や映画・演劇等入場料、国内パック旅行費は全国の上位ですが、通信料や灯油は小さい方にあります。出かけて楽しむ支出が大きく、携帯電話通信料は46位です。宿泊料は7.6万円で1位です。",
+      "basedOn": [
+        {
+          "rankingKey": "internet-fee-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "mobile-phone-bill-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "movie-theater-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "cultural-facility-admission-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "domestic-package-tour-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "accommodation-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "tuition-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "domestic-student-remittance-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "kerosene-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "hat-consumption-expenditure",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-appliances",
+      "body": "電子レンジの支出額は2025年が最も大きく全国でも大きい方ですが、エアコンや洗濯機、冷蔵庫は中ほど、ストーブ・温風ヒーターは小さい方です。ストーブ・温風ヒーターは2025年の341円が最も小さい値で、2000年の2,331円から減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "air-conditioner-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "heater-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "cooking-appliance-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "washing-machine-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "vacuum-cleaner-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "refrigerator-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "microwave-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "air-conditioner-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "refrigerator-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-clothing",
+      "body": "衣服の支出額は、男子用・婦人用ともコートや洋服が全国の大きい方にある一方、子供用洋服は中ほどです。婦人用洋服は2000年の5.6万円から2025年は3.4万円に減りましたが、全国では3位です。",
+      "basedOn": [
+        {
+          "rankingKey": "mens-coat-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "mens-sweater-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "mens-clothing-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "childrens-clothing-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "other-womens-underwear-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "womens-coat-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "womens-sweater-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "womens-clothing-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "womens-coat-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "womens-sweater-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-health-spending",
+      "body": "医科診療代とマッサージ料金等(診療外)はどちらも全国1位ですが、感冒薬は小さい方、栄養剤や歯科診療代は中ほどです。医科診療代は2000年の3万円から2025年の6.3万円へ増え、2025年が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "contact-lens-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "massage-fee-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "medical-fee-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "supplement-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "cold-medicine-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "eyeglasses-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "dental-fee-consumption-expenditure",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-transport-spending",
+      "body": "ガソリンの支出額と消費量はどちらも全国47位で、自動車購入も支出額・台数とも小さい方です。一方、レンタカー・カーシェアリング料金は6位と大きい方です。県庁所在市の値で、ガソリンの消費量は2007年の169.31lから128.47lに減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "gasoline-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "rental-car-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "car-purchase-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "car-purchase-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-education-leisure",
+      "body": "パソコンは全国2位、私立大学は5位で、大きい方に入ります。一方、テレビやカメラ・ビデオカメラは中ほどで、2000年より減りました。パソコンの支出額は2.8万円で、2025年が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "camera-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "television-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "personal-computer-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "recorded-media-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "language-lesson-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "high-school-tutoring-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "public-university-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "private-university-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "television-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "household-food-spending-other-purchases",
+      "body": "県庁所在市では、傘の支出額が全国で1位、腕時計も4位と大きい方にある一方、たばことハンドバッグは中ほどです。傘は2000年から増えましたが、腕時計は2015年の1万円から2025年は2,733円へ下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "tobacco-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "handbag-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "umbrella-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "wristwatch-consumption-expenditure",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "handbag-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "umbrella-consumption-quantity",
+          "yearCode": "2025"
+        }
+      ]
+    }
   ]
 }

@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
+    },
+    {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
     }
   ],
-  "summary": "熊本県の太陽光発電機のある住宅率は2023年に9.3%で、47都道府県中5位と、最も高い側に入っています。一方、1人当たり最終エネルギー消費量は2022年度に84.02GJで38位と低めです。2007年度の94.5GJから、2022年度は84.02GJになりました。最終エネルギー消費量は2022年度に146,015TJで28位、2007年度は173,081TJでした。電力需要量は2023年度に11,301,902MWhで24位です。2016年度は10,947,950MWhでした。",
+  "summary": "熊本県は、太陽光発電機のある住宅率が2023年に9.3%で、47都道府県中5位と上位にあります。FIT・FIP導入設備容量の合計は2026年3月31日時点で2,457,261.89kWで15位です。一方、1人当たり最終エネルギー消費量は2022年度に84.02GJで38位でした。最終エネルギー消費量は2022年度に146,015TJで28位で、2007年度の173,081TJから減っています。電力需要量は2023年度に11,301,902MWhで24位です。",
   "faq": [
     {
       "question": "熊本県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "熊本県の太陽光発電機のある住宅率は2023年に9.3%で、47都道府県中5位です。順位は高い方から数えたもので、全国の中でも上位に入っています。"
-    },
-    {
-      "question": "熊本県の1人当たり最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の熊本県の1人当たり最終エネルギー消費量は84.02GJで、47都道府県中38位です。2007年度は94.5GJでした。"
+      "answer": "熊本県の太陽光発電機のある住宅率は2023年で9.3%です。47都道府県中5位で、大きい順に並べると上位に入っています。"
     },
     {
       "question": "熊本県の最終エネルギー消費量は全国で何位？",
-      "answer": "熊本県の最終エネルギー消費量は2022年度に146,015TJで、47都道府県中28位です。2007年度は173,081TJでした。"
+      "answer": "熊本県の最終エネルギー消費量は2022年度で146,015TJ、47都道府県中28位です。2007年度は173,081TJでした。"
     },
     {
-      "question": "熊本県の電力需要量は全国で何位？",
-      "answer": "熊本県の電力需要量は2023年度に11,301,902MWhで、47都道府県中24位です。最初に値がある2016年度は10,947,950MWhでした。"
+      "question": "熊本県の1人当たり最終エネルギー消費量は多いの？",
+      "answer": "熊本県の1人当たり最終エネルギー消費量は2022年度で84.02GJ、47都道府県中38位です。2007年度は94.5GJでした。"
+    },
+    {
+      "question": "熊本県の再生可能エネルギーの導入設備容量は全国で何位？",
+      "answer": "FIT・FIP導入設備容量の合計は2026年3月31日時点で2,457,261.89kWで、47都道府県中15位です。制度開始後の新規認定分の導入容量は2,268,806.42kWで、こちらも15位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "最終エネルギー消費量は全国の中ほどですが、1人当たりでは小さい方で、総量と1人あたりで位置が異なります。最終エネルギー消費量は2010年度の175,607TJを最大に、2022年度は146,015TJと最も小さくなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "産業部門と家庭部門の最終エネルギー消費量、世帯あたりの電気とガソリンの使用量は、いずれも全国の中ほどです。世帯あたりの値は県庁所在市のもので、電気使用量は2016年の5,598.01kWhから2025年は4,877.15kWhです。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "CO₂排出量の推計は、合計も産業・家庭・運輸の各部門も全国の中ほどです。部門別では、運輸部門が3,228.03千t-CO2で最も大きく、家庭部門は1,203.91千t-CO2でした。運輸には航空を含みません。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "太陽光発電機のある住宅率は5位と全国の中で大きい方にある一方、FIT・FIP導入設備容量の合計は中ほどで、全国での位置に違いがあります。風力発電の設備容量は、2010年度の30,760kWから2017年度の28,950kWへ減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

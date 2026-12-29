@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "pachinko-shop-density-per-10k",
+  "yKey": "production-age-population-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "軒 × ％",
+  "source": "r2:app/ranking/pachinko-shop-density-per-10k/values.json × r2:app/ranking/production-age-population-ratio/values.json",
+  "label": "パチンコ店舗数と15～64歳人口割合",
+  "pearsonR": -0.7263814570439479,
+  "axes": {
+    "x": {
+      "metricKey": "pachinko-shop-density-per-10k",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "production-age-population-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "swimming-pool-count-private",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    },
+    {
+      "rankingKey": "swimming-pool-public",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "施設"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "水泳プール数（屋内、屋外）と水泳プール数（公共）",
+  "unit": "施設",
+  "year": "2021"
+}

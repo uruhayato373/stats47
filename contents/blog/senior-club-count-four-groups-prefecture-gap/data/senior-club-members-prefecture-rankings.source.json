@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "senior-club-members",
+  "year": "2023",
+  "unit": "人",
+  "label": "老人クラブ会員数",
+  "source": "r2:app/ranking/senior-club-members/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug senior-club-count-four-groups-prefecture-gap --keys senior-club-members --year 2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "housing-land-liabilities-worker-households-national-household-survey",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "deposits-worker-households-national-household-survey",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "住宅・土地のための負債と預貯金",
+  "unit": "千円",
+  "year": "2019"
+}

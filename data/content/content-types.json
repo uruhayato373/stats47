@@ -56,7 +56,15 @@
       "-migration-flow": "type:reference",
       "-municipal-finance": "type:reference",
       "-basics": "type:textbook",
-      "-how-to": "type:howto"
+      "-how-to": "type:howto",
+      "-municipal-gap": "type:reference",
+      "-municipalities": "type:reference",
+      "-two-indicators": "type:reference",
+      "-municipal-concentration": "type:reference",
+      "-municipal-per-capita": "type:reference",
+      "-municipal-range": "type:reference",
+      "-prefecture-history": "type:reference",
+      "-year-prefectures": "type:reference"
     },
     "noteVerticals": {
       "koumuin-claude-code": "type:howto",
@@ -2686,6 +2694,256 @@
       "id": "blog:geo-national-forest-cedar-or-cypress",
       "type": "type:reference",
       "reason": "国有林のスギとヒノキの面積を県で並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:bank-personal-deposit-long-term-growth-by-prefecture",
+      "type": "type:reference",
+      "reason": "長期の増減の速さを県ごとに並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:flounder-consumption-quantity-long-term-growth-by-prefecture",
+      "type": "type:reference",
+      "reason": "長期の増減の速さを県ごとに並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:root-vegetables-group-consumption-quantity-long-term-growth-by-prefecture",
+      "type": "type:reference",
+      "reason": "長期の増減の速さを県ごとに並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:spinach-consumption-quantity-long-term-growth-by-prefecture",
+      "type": "type:reference",
+      "reason": "長期の増減の速さを県ごとに並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:squid-consumption-expenditure-long-term-growth-by-prefecture",
+      "type": "type:reference",
+      "reason": "長期の増減の速さを県ごとに並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:western-clothing-group-consumption-expenditure-long-term-growth-by-prefecture",
+      "type": "type:reference",
+      "reason": "長期の増減の速さを県ごとに並べ、値と順位を引く記事"
+    },
+    {
+      "id": "blog:arrivals-from-abroad-foreign-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:commute-by-train-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:dispatched-workers-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:medical-welfare-private-employees-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:occupation-engineer-workers-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:occupation-security-workers-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:private-establishments-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:retail-private-establishments-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:transport-postal-private-employees-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:wholesale-retail-private-employees-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:wholesale-retail-private-establishments-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:wholesale-retail-private-sales-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:accommodation-food-services-private-establishments-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:agriculture-forestry-fisheries-private-sales-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:agriculture-forestry-private-employees-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:commute-by-bus-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:commute-by-car-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:commute-by-car-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:commute-on-foot-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:construction-private-establishments-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:employee-head-households-commute-90min-plus-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:manufacturing-private-employees-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:manufacturing-private-establishments-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-employees-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-establishments-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:occupation-engineer-workers-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:occupation-personal-service-workers-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:occupation-shop-owner-workers-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:occupation-teacher-clergy-workers-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:occupation-writer-artist-entertainer-workers-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:personal-services-entertainment-private-establishments-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:private-employees-individual-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:private-employees-individual-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:private-establishments-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:private-establishments-individual-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:private-establishments-individual-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:professional-services-private-employees-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:professional-services-private-employees-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:public-health-expense-municipal-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:public-ur-corporation-rented-dwellings-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:real-estate-leasing-private-establishments-municipalities-per-capita",
+      "type": "type:reference",
+      "reason": "市区町村の1人当たりの値と順位を引く記事"
+    },
+    {
+      "id": "blog:residence-20-years-plus-ratio-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:retail-private-establishments-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
+    },
+    {
+      "id": "blog:workers-agriculture-forestry-fishery-similar-size-cities",
+      "type": "type:reference",
+      "reason": "人口規模の近い市区町村どうしで値と順位を比べる記事"
     }
   ]
 }

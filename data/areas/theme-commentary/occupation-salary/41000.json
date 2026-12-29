@@ -54,5 +54,97 @@
       "question": "佐賀県の介護職員や看護師の年収は全国で何位？",
       "answer": "2023年の佐賀県の介護職員の年収は324万円で47都道府県中42位、看護師は474万円で34位です。2020年は介護職員が319万円、看護師が451万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師と看護師は全国の中では中ほど、介護職員は小さい方で、職種によって位置が分かれます。医師は2020年の1,761万円から2023年は1,450万円に減った一方、看護師と介護職員は2020年より増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "保育士と小中学校教員は全国の中では中ほどですが、大学教授と大学准教授は小さい方にあります。大学准教授は2020年の739万円から2023年は679万円に減り、最も大きかった2021年の821万円からも下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "大工は全国の中で大きい方なのに対し、営業用大型貨物自動車運転者は小さい方、タクシー運転手は中ほどです。大工は2020年の195万円から2023年は549万円に増え、2023年が最も大きい年です。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "同じIT分野でも、ソフトウェア作成者は全国の中ほどで、SIer/コンサルは小さい方にあります。SIer/コンサルは2021年の610万円が最も大きく、2023年は434万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "警備員は全国の中ほどですが、調理従事者と理容・美容師は小さい方で、動きも分かれます。調理従事者は2020年の257万円から2023年は303万円に増え、理容・美容師は291万円から258万円に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

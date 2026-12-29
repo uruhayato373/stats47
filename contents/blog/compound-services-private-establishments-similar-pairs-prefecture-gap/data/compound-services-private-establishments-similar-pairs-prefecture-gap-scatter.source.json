@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "compound-services-private-establishments",
+  "yKey": "accommodation-food-services-private-establishments",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 事業所",
+  "source": "r2:app/ranking/compound-services-private-establishments/values.json × r2:app/ranking/accommodation-food-services-private-establishments/values.json",
+  "label": "事業所数（民営・複合サービス事業）と事業所数（民営・宿泊業、飲食サービス業）",
+  "pearsonR": 0.8484561896461427,
+  "axes": {
+    "x": {
+      "metricKey": "compound-services-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "accommodation-food-services-private-establishments",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

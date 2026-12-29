@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "infant-health-guidance-count",
+  "year": "2023",
+  "unit": "人",
+  "label": "乳幼児保健指導数",
+  "source": "r2:app/ranking/infant-health-guidance-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-guidance-person-days-infants-rank-shift-prefecture-gap --keys infant-health-guidance-count --year 2023"
+}

@@ -54,5 +54,101 @@
       "question": "三重県の大学教授の年収は全国で何位？",
       "answer": "三重県の大学教授の年収は2023年で894万円、47都道府県中37位です。2020年は997万円でした。大学准教授は756万円で41位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師・看護師・介護職員はいずれも全国の中では中ほどで、最初の年の2020年から増えています。ただし介護職員は2022年の373万円が最も大きく、2023年は370万円とそこから下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "保育士と大学の教授・准教授は、いずれも全国の中では小さい方で、2020年から減っています。大学准教授は2021年の834万円から2023年の756万円まで下がり、2023年が最も小さい年です。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "大型貨物の運転者は全国で大きい方なのに対し、タクシー運転手と大工は中ほどです。大型貨物の運転者は2020年から増えて2023年が最も大きく、タクシー運転手は2020年から減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "システムコンサルタントとソフトウェア作成者は、どちらも全国の中では中ほどです。ソフトウェア作成者は2020年の530万円から500万円に減っており、最も大きかった2022年の553万円からも下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "警備員は全国で1位と大きい方にあり、2020年の305万円から530万円へ増えています。調理従事者と理容・美容師は中ほどで、理容・美容師は2020年の421万円から333万円に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

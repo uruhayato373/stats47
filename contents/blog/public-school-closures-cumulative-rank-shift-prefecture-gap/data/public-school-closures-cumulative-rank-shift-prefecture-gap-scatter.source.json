@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-school-closures-cumulative",
+  "yKey": "elementary-school-count",
+  "xYear": "2024年",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "校 × 校",
+  "source": "r2:app/ranking/public-school-closures-cumulative/values.json × r2:app/ranking/elementary-school-count/values.json",
+  "label": "公立学校の廃校発生延べ数と小学校数",
+  "pearsonR": 0.4218520120758744,
+  "axes": {
+    "x": {
+      "metricKey": "public-school-closures-cumulative",
+      "year": "2004〜2023年度累計（2024年5月1日把握）",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-school-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

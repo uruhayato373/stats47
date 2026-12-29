@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "education-aid-recipients-elementary-junior-high",
+  "year": "2022",
+  "unit": "人",
+  "label": "教育扶助受給人員、小－中学校",
+  "source": "r2:app/ranking/education-aid-recipients-elementary-junior-high/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug education-aid-recipients-elementary-junior-high-change-direction-prefecture-gap --keys education-aid-recipients-elementary-junior-high --year 2022"
+}

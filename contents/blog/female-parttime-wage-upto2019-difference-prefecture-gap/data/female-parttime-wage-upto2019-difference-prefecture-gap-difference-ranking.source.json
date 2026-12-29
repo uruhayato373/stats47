@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "female-parttime-wage-upto2019",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "male-parttime-wage-upto2019",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "円"
+    }
+  ],
+  "formula": "A − B",
+  "label": "女性パートタイムの給与から男性パートタイムの給与を引いた差",
+  "unit": "円",
+  "year": "2019"
+}

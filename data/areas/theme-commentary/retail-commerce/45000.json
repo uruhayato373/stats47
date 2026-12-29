@@ -54,5 +54,57 @@
       "question": "宮崎県のコンビニ店舗数は何店で何位？",
       "answer": "宮崎県のコンビニ店舗数は2024年度に447店で、47都道府県中35位です。2022年度は439店でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "店の数は事業所数もコンビニも全国の中ほどで、百貨店・総合スーパーも人口あたりでは中ほどです。ただし百貨店・総合スーパーは2009年の2.28店から、2021年は1.04店に減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "売り上げも売場面積も全国では小さい方で、1事業所あたりの販売額も同じく小さい方に位置します。ただ1事業所あたりは1975年の5,610万円から、2022年は2.4億円に増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "働く人の総数は全国で小さい方ですが、従業者1人あたりの販売額は中ほどに位置します。1人あたりは1975年の1,397万円から増え、2020年の3,396万円が最も大きく、2022年は3,327万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "community-center-cultural-event-participants",
+  "year": "2020",
+  "unit": "人",
+  "label": "公民館文化事業実施参加者数",
+  "source": "r2:app/ranking/community-center-cultural-event-participants/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug community-center-cultural-events-held-rank-shift-prefecture-gap --keys community-center-cultural-event-participants --year 2020"
+}

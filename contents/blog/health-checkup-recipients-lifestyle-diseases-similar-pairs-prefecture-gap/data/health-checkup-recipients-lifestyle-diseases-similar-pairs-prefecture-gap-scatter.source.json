@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-recipients-lifestyle-diseases",
+  "yKey": "health-checkup-recipients-municipality",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/health-checkup-recipients-lifestyle-diseases/values.json × r2:app/ranking/health-checkup-recipients-municipality/values.json",
+  "label": "健康診断受診者数（保健所及び市区町村実施分）と健康診断受診者数",
+  "pearsonR": 0.7742667309597246,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-recipients-lifestyle-diseases",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "health-checkup-recipients-municipality",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

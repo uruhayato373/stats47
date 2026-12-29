@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commuters-by-company-school-bus",
+  "yKey": "commuters-to-other-municipality-same-prefecture",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/commuters-by-company-school-bus/values.json × r2:app/ranking/commuters-to-other-municipality-same-prefecture/values.json",
+  "label": "自宅外通勤・通学者数と県内他市区町村への通勤・通学者数",
+  "pearsonR": 0.581087083001668,
+  "axes": {
+    "x": {
+      "metricKey": "commuters-by-company-school-bus",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commuters-to-other-municipality-same-prefecture",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

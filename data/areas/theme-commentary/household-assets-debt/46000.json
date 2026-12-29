@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "鹿児島県の貯蓄と負債は、貯蓄の水準が全国で低い側にあります。県庁所在市の貯蓄現在高は2025年に1,275万円で、47都道府県中45位です。2002年は1,199万円でした。勤労者世帯の平均貯蓄率は2024年に28.1%で43位、有価証券の現在高（県庁所在市）は2025年に170万円で42位です。一方、負債現在高（県庁所在市）は569万円で30位と中位にあります。",
+  "summary": "鹿児島県の勤労者世帯の平均貯蓄率は2025年に23.7%で、47都道府県中46位と、全国で最も低い水準に近い位置にあります。1975年は18.7%でした。県庁所在市の貯蓄現在高は2025年に1,275万円で45位、2002年の1,199万円からは増えています。有価証券の現在高は2025年に170万円で42位です。負債現在高は569万円で30位、2002年は579万円でした。",
   "faq": [
     {
+      "question": "鹿児島県の平均貯蓄率は全国で何位？",
+      "answer": "鹿児島県の勤労者世帯の平均貯蓄率は2025年に23.7%で、47都道府県中46位です。低い方から数えて最も低い水準に近い順位です。1975年は18.7%でした。"
+    },
+    {
       "question": "鹿児島県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に1,275万円で、47都道府県中45位です。2002年は1,199万円でした。全国では少ない側に位置しています。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,275万円で、47都道府県中45位です。2002年は1,199万円でした。"
     },
     {
       "question": "鹿児島県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に569万円で、47都道府県中30位です。2002年は579万円でした。住宅・土地のための負債は541万円で28位です。"
+      "answer": "県庁所在市の負債現在高は2025年に569万円で、47都道府県中30位です。2002年は579万円でした。住宅・土地のための負債は2025年に541万円で28位です。"
     },
     {
-      "question": "鹿児島県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2024年に28.1%で、47都道府県中43位です。1975年は18.7%でした。全国では低い側に位置しています。"
+      "question": "鹿児島県の金融資産に占める預貯金の割合は？",
+      "answer": "預貯金が金融資産に占める割合は2019年に62.8%で、47都道府県中39位です。二人以上世帯1世帯当たりの金融資産残高は870万円で、45位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "1世帯当たりの金融資産残高は全国の中で小さい方ですが、中身では生命保険などの割合だけが1位で、預貯金と有価証券の割合はともに小さい方です。生命保険などは29.9%、有価証券は6.2%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     },
     {
-      "question": "鹿児島県の預貯金は金融資産の何割を占める？",
-      "answer": "預貯金が金融資産に占める割合は2019年に62.8%で、47都道府県中39位です。同じ年の金融資産残高は二人以上世帯1世帯当たり870万円で、45位でした。"
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄現在高と有価証券は全国の中で小さい方ですが、負債現在高と住宅・土地のための負債は中ほどに位置しています。貯蓄現在高は2017年の1,583万円が最も大きく、2025年は1,275万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "貯蓄率は1975年より高い水準にありますが、全国の中では小さい方にとどまっています。1990年の30.4%が最も大きく、1997年には-2.1%まで下がり、2025年は23.7%です。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額も、負債に占める住宅・土地のための負債の割合も、全国の中では中ほどです。負債の大半は住宅・土地のための負債で、その割合は83.4%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

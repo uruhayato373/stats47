@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tropical-night-days-normal",
+  "yKey": "extremely-hot-days-normal",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "日 × 日",
+  "source": "r2:app/ranking/tropical-night-days-normal/values.json × r2:app/ranking/extremely-hot-days-normal/values.json",
+  "label": "日最低気温25℃以上の日数（平年値）と猛暑日の日数（平年値）",
+  "pearsonR": 0.0017196864101287912,
+  "axes": {
+    "x": {
+      "metricKey": "tropical-night-days-normal",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "extremely-hot-days-normal",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

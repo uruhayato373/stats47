@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tertiary-activity-avg-time-male",
+  "yKey": "tertiary-activity-avg-time-employed-male",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/tertiary-activity-avg-time-male/values.json × r2:app/ranking/tertiary-activity-avg-time-employed-male/values.json",
+  "label": "3次活動の平均時間（男性・10歳以上）と3次活動の平均時間（男性・有業者）",
+  "pearsonR": 0.7607850682739503,
+  "axes": {
+    "x": {
+      "metricKey": "tertiary-activity-avg-time-male",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tertiary-activity-avg-time-employed-male",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

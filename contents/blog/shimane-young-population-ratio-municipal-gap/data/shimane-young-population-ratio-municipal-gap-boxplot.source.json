@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "young-population-ratio",
+      "year": "2025",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "15歳未満人口割合の県内の分布",
+  "unit": "％",
+  "year": "2025"
+}

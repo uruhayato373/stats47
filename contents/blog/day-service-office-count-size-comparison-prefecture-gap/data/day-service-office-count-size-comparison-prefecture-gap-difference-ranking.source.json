@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "day-service-office-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    },
+    {
+      "rankingKey": "home-visit-care-office-count",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "所"
+    }
+  ],
+  "formula": "A − B",
+  "label": "通所介護事業所数から訪問介護事業所数を引いた差",
+  "unit": "所",
+  "year": "2023"
+}

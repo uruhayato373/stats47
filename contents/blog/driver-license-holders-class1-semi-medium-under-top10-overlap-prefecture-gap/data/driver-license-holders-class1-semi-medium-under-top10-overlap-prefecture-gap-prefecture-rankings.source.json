@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "driver-license-holders-class1-semi-medium-under-7-5t",
+  "year": "2024",
+  "unit": "人",
+  "label": "運転免許保有者数",
+  "source": "r2:app/ranking/driver-license-holders-class1-semi-medium-under-7-5t/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug driver-license-holders-class1-semi-medium-under-top10-overlap-prefecture-gap --keys driver-license-holders-class1-semi-medium-under-7-5t --year 2024"
+}

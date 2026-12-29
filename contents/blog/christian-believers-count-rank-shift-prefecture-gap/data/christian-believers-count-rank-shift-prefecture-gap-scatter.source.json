@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "christian-believers-count",
+  "yKey": "buddhist-believers-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/christian-believers-count/values.json × r2:app/ranking/buddhist-believers-count/values.json",
+  "label": "キリスト教系信者数と仏教系信者数",
+  "pearsonR": 0.6047268600271208,
+  "axes": {
+    "x": {
+      "metricKey": "christian-believers-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "buddhist-believers-count",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

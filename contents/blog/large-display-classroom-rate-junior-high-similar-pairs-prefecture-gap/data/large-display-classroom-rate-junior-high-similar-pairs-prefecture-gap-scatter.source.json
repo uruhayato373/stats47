@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "large-display-classroom-rate-junior-high",
+  "yKey": "large-display-classroom-rate-elementary",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/large-display-classroom-rate-junior-high/values.json × r2:app/ranking/large-display-classroom-rate-elementary/values.json",
+  "label": "普通教室の大型提示装置整備率（中学校）と普通教室の大型提示装置整備率（小学校）",
+  "pearsonR": 0.8798195896701685,
+  "axes": {
+    "x": {
+      "metricKey": "large-display-classroom-rate-junior-high",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "large-display-classroom-rate-elementary",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

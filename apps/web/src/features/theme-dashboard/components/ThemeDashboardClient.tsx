@@ -29,6 +29,7 @@ export function ThemeDashboardClient({
   pageCharts,
   chartSourceLinks,
   chapterAdRows,
+  chapterCommentary,
   initialThemeData,
 }: ThemeDashboardClientProps) {
   const { selectedPrefectureCode } = useThemePrefecture();
@@ -47,6 +48,7 @@ export function ThemeDashboardClient({
         chartSourceLinks={chartSourceLinks}
         selectedPrefectureCode={selectedPrefectureCode}
         chapterAdRows={chapterAdRows}
+        chapterCommentary={chapterCommentary}
       />
       </InitialThemeDataProvider>
     </div>

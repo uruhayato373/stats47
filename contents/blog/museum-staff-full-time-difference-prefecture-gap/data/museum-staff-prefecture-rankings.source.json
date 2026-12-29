@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "museum-staff",
+  "year": "2021",
+  "unit": "人",
+  "label": "博物館職員数（総数）",
+  "source": "r2:app/ranking/museum-staff/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug museum-staff-full-time-difference-prefecture-gap --keys museum-staff --year 2021"
+}

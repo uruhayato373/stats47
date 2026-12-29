@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "department-supermarket-apparel-sales",
+      "year": "2024",
+      "sourceName": "商業動態統計調査",
+      "unit": "百万円"
+    },
+    {
+      "rankingKey": "department-supermarket-food-sales",
+      "year": "2024",
+      "sourceName": "商業動態統計調査",
+      "unit": "百万円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "百貨店・スーパーの衣料品の販売額と百貨店・スーパーの飲食料品の販売額",
+  "unit": "百万円",
+  "year": "2024"
+}

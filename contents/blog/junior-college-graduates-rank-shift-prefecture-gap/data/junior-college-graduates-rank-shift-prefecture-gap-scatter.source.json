@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-college-graduates",
+  "yKey": "university-graduate-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-college-graduates/values.json × r2:app/ranking/university-graduate-count/values.json",
+  "label": "短期大学卒業者数と大学卒業者数",
+  "pearsonR": 0.8228161921468876,
+  "axes": {
+    "x": {
+      "metricKey": "junior-college-graduates",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "university-graduate-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

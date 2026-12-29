@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sleep-under-6hours-rate-12plus",
+  "year": "2022",
+  "unit": "％",
+  "label": "睡眠が6時間未満の人の割合",
+  "source": "r2:app/ranking/sleep-under-6hours-rate-12plus/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sleep-under-6hours-rate-12plus-four-groups-basics --keys sleep-under-6hours-rate-12plus --year 2022"
+}

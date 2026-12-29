@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "voter-list-registrants",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "voter-list-registrants",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "選挙人名簿登録者数の増減",
+  "unit": "人",
+  "year": "2024"
+}

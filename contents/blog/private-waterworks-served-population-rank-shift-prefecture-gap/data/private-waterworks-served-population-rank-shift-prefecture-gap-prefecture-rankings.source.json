@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-waterworks-served-population",
+  "year": "2023",
+  "unit": "人",
+  "label": "専用水道給水人口",
+  "source": "r2:app/ranking/private-waterworks-served-population/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-waterworks-served-population-rank-shift-prefecture-gap --keys private-waterworks-served-population --year 2023"
+}

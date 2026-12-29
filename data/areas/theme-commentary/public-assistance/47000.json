@@ -42,5 +42,31 @@
       "question": "沖縄県の生活困窮者支援の相談件数は全国で何位？",
       "answer": "2024年度の沖縄県の生活困窮者支援の新規相談受付件数は5,489件です。47都道府県中14位でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中で大きい方に位置しています。人員の割合は1979年度の29.36人が最も大きく、1996年度の12.79人まで下がった後、2023年度は27.07人です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1975年度の23.9億円から増え、全国の中でも大きい方に入っています。最も大きかったのは2021年度の103億円で、2022年度は98.8億円です。これは県財政の総額で、人口あたりの額ではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    }
   ]
 }

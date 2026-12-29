@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "神奈川県の森林・林業・木材産業は、全国の中で規模が小さい側に位置します。2024年（確報）の素材生産量は7千m³で、47都道府県中46位です。すぎの素材生産量は4千m³で45位、製材工場数（7.5kW以上）は16工場で45位となっています。2019年の森林面積は93,442haで44位です。一方、林道延長は1980年度の510kmから2022年度の683kmになっています。",
+  "summary": "神奈川県の森林・林業・木材産業は、全国の中で規模が小さい分野に位置します。2024年（確報）の素材生産量は7千m³で、47都道府県中46位です。製材工場数（7.5kW以上）は16工場で45位、製材品出荷量は5千m³で44位でした。森林面積は2019年に93,442haで44位で、1980年の94,088haから2019年は93,442haとなっています。林業経営体数は2025年2月1日調査で101経営体、42位です。",
   "faq": [
     {
       "question": "神奈川県の素材生産量は全国で何位？",
-      "answer": "2024年（確報）の神奈川県の素材生産量は7千m³で、47都道府県中46位です。内訳ではすぎが4千m³で45位、ひのきが3千m³で39位となっています。"
+      "answer": "神奈川県の2024年（確報）の素材生産量は7千m³で、47都道府県中46位です。全国の中で最も少ない側にあたります。"
     },
     {
       "question": "神奈川県の森林面積は全国で何位？",
-      "answer": "2019年の神奈川県の森林面積は93,442haで、47都道府県中44位です。1980年は94,088haでした。林野面積割合は2019年に38.7%で、42位となっています。"
+      "answer": "神奈川県の2019年の森林面積は93,442haで、47都道府県中44位です。1980年は94,088haでした。林野面積割合は2019年に38.7%で42位です。"
     },
     {
-      "question": "神奈川県の製材工場は何工場ある？",
-      "answer": "2024年（確報）の神奈川県の製材工場数（7.5kW以上）は16工場で、47都道府県中45位です。同じ年の製材品出荷量は5千m³で、44位となっています。"
+      "question": "神奈川県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "神奈川県の2024年（確報）の製材工場数（7.5kW以上）は16工場で45位です。製材品出荷量は5千m³で44位です。"
     },
     {
-      "question": "神奈川県の林道延長はどのくらい？",
-      "answer": "2022年度の神奈川県の林道延長は683kmで、47都道府県中42位です。1980年度は510kmでしたので、最初の年の値より長くなっています。"
+      "question": "神奈川県の林業経営体数や雇用者数は全国で何位？",
+      "answer": "2025年2月1日調査で、神奈川県の林業経営体数は101経営体で42位です。林業経営体の雇用者数は233人で41位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "林業産出額、木材生産産出額、栽培きのこ類産出額、素材生産量のどれも、全国の中では小さい方に並んでいます。木材の生産だけでなく、きのこ類を含めた産出額でも同じ位置です。木材生産産出額は1億円、素材生産量は7千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積、林野面積割合、林道延長はいずれも全国の中では小さい方です。森林面積は1984年の97,399haが最も大きく、2019年の93,442haは最も小さい値でした。一方、林道延長は1980年度の510kmから増え、2003年度の697kmが最大です。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数も製材品出荷量も、全国の中では小さい方で、加工の規模は小さい位置にあります。製材工場数は16工場、製材品出荷量は5千m³で、どちらも2024年（確報）の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も、全国の中では小さい方に位置しています。経営体が101経営体、雇用者が233人で、順位は経営体数が42位、雇用者数が41位とほぼ同じ位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

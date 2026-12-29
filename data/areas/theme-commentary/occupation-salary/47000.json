@@ -54,5 +54,97 @@
       "question": "沖縄県の看護師や保育士の年収は全国で何位?",
       "answer": "2023年の沖縄県の看護師の年収は471万円で37位、保育士は340万円で40位です。2020年は看護師が454万円、保育士が337万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医療・介護の職種の間で、全国での位置が大きく分かれています。医師は全国で最も大きい1位ですが、看護師は小さい方、介護職員は47都道府県中46位です。歯科医師は中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "教育の職種は、保育士が小さい方で、小中学校教員と大学の教授・准教授は中ほどです。小中学校教員、大学教授、大学准教授は2020年より減った一方、保育士は増えています。大学教授の2023年の958万円は、調査期間で最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "運転手と大工は、いずれも全国では値が小さい方に並んでいます。営業用大型貨物自動車運転者と大工は2020年より減り、タクシー運転手は増えました。大工の2023年の307万円は、2022年の430万円から下がり、調査期間で最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルとソフトウェア作成者は、全国ではどちらも値が小さい方の47位ですが、推移は逆向きです。SIer/コンサルは2021年の617万円から2023年は359万円まで下がって最も小さくなり、ソフトウェア作成者は2020年より増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者は全国で小さい方ですが、警備員は中ほどにあります。どちらも2020年より増え、2023年の値は調査期間で最も大きくなっています。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

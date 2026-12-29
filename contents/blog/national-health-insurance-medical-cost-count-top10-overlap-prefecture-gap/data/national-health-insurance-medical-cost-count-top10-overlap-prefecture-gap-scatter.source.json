@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-health-insurance-medical-cost-count-treatment",
+  "yKey": "national-health-insurance-consultation-rate",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件 × 件/千人",
+  "source": "r2:app/ranking/national-health-insurance-medical-cost-count-treatment/values.json × r2:app/ranking/national-health-insurance-consultation-rate/values.json",
+  "label": "国民健康保険医療費件数と国民健康保険被保険者受診率",
+  "pearsonR": -0.23136015643426527,
+  "axes": {
+    "x": {
+      "metricKey": "national-health-insurance-medical-cost-count-treatment",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-consultation-rate",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

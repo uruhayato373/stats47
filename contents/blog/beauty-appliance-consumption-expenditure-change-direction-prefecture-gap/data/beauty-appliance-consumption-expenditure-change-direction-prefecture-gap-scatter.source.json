@@ -1,0 +1,50 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "beauty-appliance-consumption-expenditure",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "beauty-appliance-consumption-expenditure",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "円"
+    },
+    {
+      "rankingKey": "cooking-appliance-consumption-quantity",
+      "year": "2020",
+      "sourceName": "家計調査",
+      "unit": "台"
+    },
+    {
+      "rankingKey": "cooking-appliance-consumption-quantity",
+      "year": "2025",
+      "sourceName": "家計調査",
+      "unit": "台"
+    }
+  ],
+  "formula": "2025 − 2020",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "displaySources": [
+    {
+      "label": "家計調査"
+    }
+  ],
+  "label": "理美容用電気器具への支出の増減と炊事用電気器具購入数量の増減",
+  "pearsonR": 0.025683887843716658,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "voluntary-auto-insurance-claims-paid-amount",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    },
+    {
+      "rankingKey": "voluntary-auto-insurance-premiums",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "千円"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "任意自動車保険保険金支払金額と任意自動車保険契約保険料",
+  "unit": "千円",
+  "year": "2023"
+}

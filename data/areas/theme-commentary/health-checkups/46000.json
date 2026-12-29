@@ -54,5 +54,71 @@
       "question": "鹿児島県の野菜摂取量は全国で何位？",
       "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日260gで33位、女性が1日268gで14位です。いずれも47都道府県中の順位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "health-checkup-and-metabolic",
+      "body": "健診を受ける人の割合は全国の中で小さい方ですが、受けた人のメタボ該当割合は大きい方で、2つの位置が逆になっています。特定保健指導実施率は中ほどの31位です。",
+      "basedOn": [
+        {
+          "rankingKey": "specific-health-checkup-participation-rate",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "specific-health-guidance-completion-rate",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "dental-health-checkup",
+      "body": "歯科健診は人口千人あたりでみて全国1位ですが、2021年度の41.3人から2023年度の39.3人へ減っています。2023年度は、この期間で最も小さい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "dental-checkup-persons-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "eating-lifestyle-habits",
+      "body": "遅い夕食も朝食抜きも、全国の中ではどちらも中ほどに収まっています。ただし夕食は14位で、朝食抜きの24位よりやや上位、つまり割合が高い側に寄っています。",
+      "basedOn": [
+        {
+          "rankingKey": "health-checkup-late-dinner-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "health-checkup-breakfast-skipping-rate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "vegetable-and-salt-intake",
+      "body": "野菜は男女とも全国の中ほどですが、食塩は男性が小さい方、女性は中ほどと、男女で位置が分かれます。男性の食塩摂取量は10g/日、女性は9.1g/日です。",
+      "basedOn": [
+        {
+          "rankingKey": "vegetable-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "vegetable-intake-female-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-male-age-adjusted",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "salt-intake-female-age-adjusted",
+          "yearCode": "2024"
+        }
+      ]
+    }
   ]
 }

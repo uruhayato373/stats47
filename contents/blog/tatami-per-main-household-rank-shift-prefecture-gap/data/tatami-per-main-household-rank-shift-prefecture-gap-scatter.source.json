@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tatami-per-main-household",
+  "yKey": "tatami-per-main-household-rented",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "畳 × 畳",
+  "source": "r2:app/ranking/tatami-per-main-household/values.json × r2:app/ranking/tatami-per-main-household-rented/values.json",
+  "label": "1世帯当たり畳数（主世帯）と1世帯当たり畳数（借家・主世帯）",
+  "pearsonR": 0.4187031845544137,
+  "axes": {
+    "x": {
+      "metricKey": "tatami-per-main-household",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "tatami-per-main-household-rented",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

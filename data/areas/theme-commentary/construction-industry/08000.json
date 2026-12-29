@@ -16,10 +16,6 @@
       "yearCode": "2021"
     },
     {
-      "rankingKey": "construction-employed-residents",
-      "yearCode": "2020"
-    },
-    {
       "rankingKey": "construction-employed-under30",
       "yearCode": "2020"
     },
@@ -34,25 +30,103 @@
     {
       "rankingKey": "architect-annual-income",
       "yearCode": "2023"
+    },
+    {
+      "rankingKey": "public-construction-contract-count",
+      "yearCode": "2024"
     }
   ],
-  "summary": "茨城県の建設業は、女性の建設業就業者が2020年に1.8万人で47都道府県中11位と、比較的上位にあります。55歳以上の建設業就業者は4万人で12位、建設業就業者総数（常住地別）は10.3万人で13位です。許可業者数は2023年度に9,426業者で13位となり、2000年度の5,976業者から増えています。一方、従業者数は2021年に8.4万人で14位ですが、2011年の9.5万人より少なくなっています。",
+  "summary": "茨城県の建設業は、女性の建設業就業者が2020年に1.8万人で47都道府県中11位と、上位に位置します。55歳以上の建設業就業者は4万人で12位、30歳未満の建設業就業者は1.1万人で13位です。許可業者数は2023年度に9,426業者で13位で、2000年度の5,976業者から推移しています。従業者数は2021年に8.4万人で14位となり、2011年の9.5万人と比べると少なくなっています。元請完成工事高は2023年度に1.1兆円で15位です。",
   "faq": [
     {
       "question": "茨城県の建設業の許可業者数は全国で何位？",
-      "answer": "茨城県の建設業の許可業者数は2023年度に9,426業者で、47都道府県中13位です。2000年度は5,976業者でした。"
+      "answer": "茨城県の建設業の許可業者数は、2023年度に9,426業者で、47都道府県中13位です。最初に比較できる2000年度は5,976業者でした。"
     },
     {
-      "question": "茨城県の建設業の従業者数は増えている？減っている？",
-      "answer": "茨城県の建設業の従業者数は2021年に8.4万人で、47都道府県中14位です。2011年は9.5万人でしたので、2011年より少ない人数になっています。"
+      "question": "茨城県の建設業の従業者数は全国で何位？",
+      "answer": "茨城県の建設業の従業者数は、2021年に8.4万人で、47都道府県中14位です。2011年は9.5万人でした。"
     },
     {
-      "question": "茨城県の建設業で働く女性は何人で全国何位？",
-      "answer": "茨城県の女性の建設業就業者は2020年に1.8万人で、47都道府県中11位です。建設業就業者総数（常住地別）は10.3万人で、13位となっています。"
+      "question": "茨城県の女性の建設業就業者は全国で何位？",
+      "answer": "茨城県の女性の建設業就業者は、2020年に1.8万人で、47都道府県中11位です。同じ年の30歳未満は1.1万人で13位、55歳以上は4万人で12位です。"
     },
     {
-      "question": "茨城県の建築技術者の推計年収は全国で何位？",
-      "answer": "茨城県の建築技術者の推計年収は2023年に570万円で、47都道府県中17位です。2020年は572万円でした。"
+      "question": "茨城県の元請完成工事高は全国で何位？",
+      "answer": "茨城県の元請完成工事高は、2023年度に1.1兆円で、47都道府県中15位です。1975年度は2,576億円でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "architect-wages",
+      "body": "電気工事従事者の年収は全国の大きい方で、大工は小さい方の最下位、建築技術者は中ほどと、職種で位置が大きく分かれます。大工は288万円で38都道府県中38位、電気工事従事者は623万円で7位です。",
+      "basedOn": [
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electrician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "architect-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "construction-demand",
+      "body": "住宅の着工戸数は最も大きかった1990年度の42,800戸から15,024戸まで下がった一方、公共工事の件数と契約額は2014年度より増えています。3つの指標の全国での位置はいずれも中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "new-housing-starts",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "public-construction-contract-amount",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "construction-output",
+      "body": "元請完成工事高と許可業者数は、どちらも全国の中ほどで、最も大きかった年が最新の2023年度です。元請完成工事高は1975年度の2,576億円から1.1兆円へ増えました。",
+      "basedOn": [
+        {
+          "rankingKey": "prime-contractor-completed-construction",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "construction-industry-count",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "workforce-demographics",
+      "body": "就業者は30歳未満、55歳以上、女性のいずれも全国の中ほどから大きい方に位置し、従業者数は2011年の9.5万人から減りました。就業者数は国勢調査の常住地別、従業者数は事業所の所在地別なので、同じ基準の数ではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "construction-employed-under30",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-age55plus",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-employed-female",
+          "yearCode": "2020"
+        },
+        {
+          "rankingKey": "construction-private-employees",
+          "yearCode": "2021"
+        }
+      ]
     }
   ]
 }

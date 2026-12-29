@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "main-households-with-employee-head-commute-60-90min",
+  "yKey": "main-households-with-employee-head-commute-under-30min",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/main-households-with-employee-head-commute-60-90min/values.json × r2:app/ranking/main-households-with-employee-head-commute-under-30min/values.json",
+  "label": "家計を主に支える者が雇用者である主世帯数（通勤時間1時間～1時間30分未満）と家計を主に支える者が雇用者である主世帯数（通勤時間30分未満）",
+  "pearsonR": 0.7118035167666903,
+  "axes": {
+    "x": {
+      "metricKey": "main-households-with-employee-head-commute-60-90min",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "main-households-with-employee-head-commute-under-30min",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

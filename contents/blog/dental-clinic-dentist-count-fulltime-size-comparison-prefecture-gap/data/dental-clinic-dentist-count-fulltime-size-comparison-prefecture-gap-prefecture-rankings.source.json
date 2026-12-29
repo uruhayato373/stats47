@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "dental-clinic-dentist-count-fulltime",
+  "year": "2023",
+  "unit": "人",
+  "label": "歯科診療所歯科医師数",
+  "source": "r2:app/ranking/dental-clinic-dentist-count-fulltime/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug dental-clinic-dentist-count-fulltime-size-comparison-prefecture-gap --keys dental-clinic-dentist-count-fulltime --year 2023"
+}

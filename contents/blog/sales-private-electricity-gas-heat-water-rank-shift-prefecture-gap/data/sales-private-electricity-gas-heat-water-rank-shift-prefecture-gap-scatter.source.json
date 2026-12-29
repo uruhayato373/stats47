@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "sales-private-electricity-gas-heat-water",
+  "yKey": "utilities-private-net-value-added",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "百万円 × 百万円",
+  "source": "r2:app/ranking/sales-private-electricity-gas-heat-water/values.json × r2:app/ranking/utilities-private-net-value-added/values.json",
+  "label": "売上金額と業種別の純付加価値額",
+  "pearsonR": 0.8296993852878448,
+  "axes": {
+    "x": {
+      "metricKey": "sales-private-electricity-gas-heat-water",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "utilities-private-net-value-added",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

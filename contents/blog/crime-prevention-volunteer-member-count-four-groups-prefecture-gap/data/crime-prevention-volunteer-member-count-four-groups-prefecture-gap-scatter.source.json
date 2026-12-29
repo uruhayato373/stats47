@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "crime-prevention-volunteer-member-count",
+  "yKey": "police-officer-count",
+  "xYear": "2024年",
+  "yYear": "2024年",
+  "year": "2024",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/crime-prevention-volunteer-member-count/values.json × r2:app/ranking/police-officer-count/values.json",
+  "label": "防犯ボランティア構成員数と警察官数",
+  "pearsonR": 0.6024605517614243,
+  "axes": {
+    "x": {
+      "metricKey": "crime-prevention-volunteer-member-count",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "police-officer-count",
+      "year": "2024年",
+      "proof": "values"
+    }
+  }
+}

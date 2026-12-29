@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "長野県の負債現在高（県庁所在市）は2025年に430万円で、47都道府県中43位と、少ないほうから数えて上位です。住宅・土地のための負債も394万円で42位でした。一方、預貯金が金融資産に占める割合は2019年に67.5%で9位、貯蓄現在高（県庁所在市）は2025年に2,232万円で10位と高い水準です。貯蓄現在高は2002年の1,886万円から増え、負債現在高は2002年の532万円から減りました。",
+  "summary": "長野県の県庁所在市では、負債現在高が2025年に430万円で、47都道府県中43位と、最も少ない側に近い水準です。住宅・土地のための負債も394万円で42位です。一方、預貯金が金融資産に占める割合は2019年に67.5%で9位、貯蓄現在高は2025年に2,232万円で10位と上位です。貯蓄現在高は2002年の1,886万円から増えています。",
   "faq": [
     {
       "question": "長野県の貯蓄現在高は全国で何位？",
-      "answer": "長野県の貯蓄現在高（県庁所在市）は2025年に2,232万円で、47都道府県中10位です。2002年は1,886万円でした。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,232万円で、47都道府県中10位です。2002年は1,886万円でした。"
     },
     {
       "question": "長野県の負債現在高は全国で何位？",
-      "answer": "長野県の負債現在高（県庁所在市）は2025年に430万円で、47都道府県中43位と、全国でも少ないほうです。2002年は532万円でした。"
+      "answer": "県庁所在市の負債現在高は2025年に430万円で、47都道府県中43位です。2002年は532万円でした。住宅・土地のための負債は394万円で42位です。"
     },
     {
-      "question": "長野県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "長野県の預貯金が金融資産に占める割合は2019年に67.5%で、47都道府県中9位です。預貯金の比重が高い県の一つです。"
+      "question": "長野県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に36.4%で、47都道府県中25位です。1975年は18.4%でした。"
     },
     {
-      "question": "長野県の平均貯蓄率（勤労者世帯）は全国で何位？",
-      "answer": "長野県の勤労者世帯の平均貯蓄率は2024年に37.5%で、47都道府県中18位です。1975年は18.4%でした。"
+      "question": "長野県は預貯金が金融資産に占める割合が高い？",
+      "answer": "預貯金が金融資産に占める割合は2019年に67.5%で、47都道府県中9位です。大きい順で上位に入っています。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "貯蓄の平均額は全国の中ほどですが、預貯金が占める割合は大きい方です。生命保険などと有価証券の割合はどちらも中ほどで、預貯金の割合は67.5%です。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄現在高は全国で大きい方、負債現在高は小さい方にあります。負債現在高は最初の2002年の532万円から減り、2025年は430万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "貯蓄率は最初の1975年の18.4%から増え、2025年は36.4%で全国の中ほどです。最も大きかったのは2020年の39.7%で、最も小さかったのは2009年の6%です。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "負債の平均額も、住宅・土地のための負債が占める割合も、全国では中ほどです。住宅・土地の割合は85.7%ですが、全国の中で目立って高い水準ではありません。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

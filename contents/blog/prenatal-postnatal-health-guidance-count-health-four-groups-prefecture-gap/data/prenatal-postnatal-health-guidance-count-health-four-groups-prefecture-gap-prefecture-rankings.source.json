@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "prenatal-postnatal-health-guidance-count-health-center",
+  "year": "2019",
+  "unit": "人",
+  "label": "妊産婦保健指導数",
+  "source": "r2:app/ranking/prenatal-postnatal-health-guidance-count-health-center/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap --keys prenatal-postnatal-health-guidance-count-health-center --year 2019"
+}

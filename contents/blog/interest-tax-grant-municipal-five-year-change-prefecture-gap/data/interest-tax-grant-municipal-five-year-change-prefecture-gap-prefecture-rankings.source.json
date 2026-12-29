@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "interest-tax-grant-municipal",
+  "year": "2022",
+  "unit": "千円",
+  "label": "利子割交付金",
+  "source": "r2:app/ranking/interest-tax-grant-municipal/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug interest-tax-grant-municipal-five-year-change-prefecture-gap --keys interest-tax-grant-municipal --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "juvenile-protection-case-new-received-count",
+  "yKey": "juvenile-theft-arrestees",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/juvenile-protection-case-new-received-count/values.json × r2:app/ranking/juvenile-theft-arrestees/values.json",
+  "label": "少年保護事件新受入人員と少年窃盗犯検挙人員",
+  "pearsonR": 0.9780879651813745,
+  "axes": {
+    "x": {
+      "metricKey": "juvenile-protection-case-new-received-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "juvenile-theft-arrestees",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "community-center-like-facility-count",
+  "yKey": "public-hall-count-city",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "館 × 館",
+  "source": "r2:app/ranking/community-center-like-facility-count/values.json × r2:app/ranking/public-hall-count-city/values.json",
+  "label": "公民館類似施設数と公民館数",
+  "pearsonR": -0.05150262586560507,
+  "axes": {
+    "x": {
+      "metricKey": "community-center-like-facility-count",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-hall-count-city",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "other-parking-fee-consumption-expenditure",
+  "year": "2000",
+  "unit": "円",
+  "label": "他の駐車場借料消費支出額",
+  "source": "r2:app/ranking/other-parking-fee-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-parking-fee-consumption-expenditure-top-prefecture-history --keys other-parking-fee-consumption-expenditure --year 2000"
+}

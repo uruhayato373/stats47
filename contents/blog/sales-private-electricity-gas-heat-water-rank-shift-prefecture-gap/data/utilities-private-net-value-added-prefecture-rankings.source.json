@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "utilities-private-net-value-added",
+  "year": "2020",
+  "unit": "百万円",
+  "label": "業種別の純付加価値額",
+  "source": "r2:app/ranking/utilities-private-net-value-added/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap --keys utilities-private-net-value-added --year 2020"
+}

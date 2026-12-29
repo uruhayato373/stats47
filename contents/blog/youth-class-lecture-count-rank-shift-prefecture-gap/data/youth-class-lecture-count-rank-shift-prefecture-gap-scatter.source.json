@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "youth-class-lecture-count",
+  "yKey": "elderly-class-lecture-count",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "学級・講座 × 学級・講座",
+  "source": "r2:app/ranking/youth-class-lecture-count/values.json × r2:app/ranking/elderly-class-lecture-count/values.json",
+  "label": "青少年学級・講座数と高齢者学級・講座数",
+  "pearsonR": 0.6798260214179922,
+  "axes": {
+    "x": {
+      "metricKey": "youth-class-lecture-count",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-class-lecture-count",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

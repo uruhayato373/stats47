@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "site-area-per-dwelling-row-house-owner-occupied",
+  "yKey": "floor-area-per-owner-occupied-dwelling",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "ｍ2 × ｍ2",
+  "source": "r2:app/ranking/site-area-per-dwelling-row-house-owner-occupied/values.json × r2:app/ranking/floor-area-per-owner-occupied-dwelling/values.json",
+  "label": "1住宅当たり敷地面積と持ち家の1住宅当たり延べ面積",
+  "pearsonR": 0.41056820171503483,
+  "axes": {
+    "x": {
+      "metricKey": "site-area-per-dwelling-row-house-owner-occupied",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "floor-area-per-owner-occupied-dwelling",
+      "year": "2023年",
+      "proof": "values"
+    }
+  }
+}

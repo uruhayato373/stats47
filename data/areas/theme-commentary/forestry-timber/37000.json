@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    }
-  ],
-  "summary": "香川県の森林・林業・木材産業は、全国の中で規模が小さい指標が目立ちます。すぎの素材生産量は2024年（確報）で2千m³、47都道府県中46位で、最も少ない側です。森林面積は2019年に87,077haで45位、林道延長は2022年度に465kmで45位、素材生産量は2024年（確報）に14千m³で45位でした。一方、ひのきの素材生産量は4千m³で35位です。森林面積は1980年の89,761haから2019年の87,077haになりました。",
-  "faq": [
-    {
-      "question": "香川県の素材生産量は全国で何位？",
-      "answer": "香川県の素材生産量は2024年（確報）で14千m³で、47都道府県中45位です。最も少ない側に位置しています。すぎは2千m³で46位、ひのきは4千m³で35位です。"
     },
     {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
+    }
+  ],
+  "summary": "香川県の林業は、全国の中で規模が小さい分野に位置します。林業経営体数は2025年2月1日調査で74経営体、林業経営体の雇用者数は151人で、どちらも47都道府県中46位です。素材生産量は2024年（確報）で14千m³、47都道府県中45位です。森林面積は2019年で87,077haと45位で、1980年の89,761haから減りました。林野面積割合は2019年で46.4%、38位で、1980年は47.7%でした。",
+  "faq": [
+    {
       "question": "香川県の森林面積は全国で何位？",
-      "answer": "香川県の森林面積は2019年に87,077haで、47都道府県中45位です。1980年は89,761haでした。林野面積割合は2019年に46.4%で38位です。"
+      "answer": "香川県の森林面積は2019年で87,077haで、47都道府県中45位です。1980年は89,761haでした。"
+    },
+    {
+      "question": "香川県の林業経営体数は全国で何位？",
+      "answer": "香川県の林業経営体数は2025年2月1日調査で74経営体で、47都道府県中46位です。林業経営体の雇用者数は151人で、同じく46位です。"
+    },
+    {
+      "question": "香川県の素材生産量は全国で何位？",
+      "answer": "香川県の素材生産量は2024年（確報）で14千m³で、47都道府県中45位です。製材品出荷量は18千m³で39位です。"
     },
     {
       "question": "香川県の林道延長はどのくらい？",
-      "answer": "香川県の林道延長は2022年度に465kmで、47都道府県中45位です。1980年度は383kmでした。"
+      "answer": "香川県の林道延長は2022年度で465kmで、47都道府県中45位です。1980年度は383kmでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "栽培きのこ類の産出額は全国で中ほどですが、木材生産産出額と素材生産量はどちらも小さい方で、林業の産出額はきのこ類が大きな部分を占める形です。木材生産産出額は1.1億円、栽培きのこ類産出額は44.7億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
     },
     {
-      "question": "香川県の製材工場数と製材品出荷量は全国で何位？",
-      "answer": "香川県の製材工場数（7.5kW以上）は2024年（確報）で24工場、47都道府県中43位です。製材品出荷量は18千m³で39位です。"
+      "key": "forest-resources-and-roads",
+      "body": "森林面積も林道延長も全国で小さい方にあり、林野面積割合は1980年の47.7%から2019年の46.4%へ下がってきました。森林面積は1980年の89,761haが最も大きく、2019年は87,077haです。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材の体制は、工場数も製材品出荷量も全国で小さい方に位置しています。工場数は47都道府県中43位で、7.5kW以上の工場を数えた値で24工場、製材品出荷量は18千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業を担う経営体数と、そこで働く雇用者数は、どちらも全国で下から2番目の46位で、担い手の規模は小さい方です。経営体数は74経営体、雇用者数は151人で、2025年2月1日調査の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

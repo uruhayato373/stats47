@@ -1,0 +1,70 @@
+{
+  "title": "埼玉県の転入と転出の差",
+  "label": "埼玉県の転入と転出の差",
+  "subtitle": "2025年",
+  "unit": "人",
+  "year": "2025",
+  "source": "住民基本台帳人口移動報告",
+  "data": [
+    {
+      "areaCode": "13000",
+      "areaName": "東京都",
+      "value": 5010,
+      "rank": 1
+    },
+    {
+      "areaCode": "09000",
+      "areaName": "栃木県",
+      "value": 1369,
+      "rank": 2
+    },
+    {
+      "areaCode": "08000",
+      "areaName": "茨城県",
+      "value": 1265,
+      "rank": 3
+    },
+    {
+      "areaCode": "04000",
+      "areaName": "宮城県",
+      "value": 1258,
+      "rank": 4
+    },
+    {
+      "areaCode": "15000",
+      "areaName": "新潟県",
+      "value": 1239,
+      "rank": 5
+    },
+    {
+      "areaCode": "36000",
+      "areaName": "徳島県",
+      "value": 35,
+      "rank": 42
+    },
+    {
+      "areaCode": "32000",
+      "areaName": "島根県",
+      "value": 4,
+      "rank": 43
+    },
+    {
+      "areaCode": "41000",
+      "areaName": "佐賀県",
+      "value": -1,
+      "rank": 44
+    },
+    {
+      "areaCode": "47000",
+      "areaName": "沖縄県",
+      "value": -91,
+      "rank": 45
+    },
+    {
+      "areaCode": "14000",
+      "areaName": "神奈川県",
+      "value": -1068,
+      "rank": 46
+    }
+  ]
+}

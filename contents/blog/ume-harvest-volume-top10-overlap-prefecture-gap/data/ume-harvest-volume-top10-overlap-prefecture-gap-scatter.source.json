@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ume-harvest-volume",
+  "yKey": "grape-harvest-volume",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "t × t",
+  "source": "r2:app/ranking/ume-harvest-volume/values.json × r2:app/ranking/grape-harvest-volume/values.json",
+  "label": "梅の収穫量とぶどうの収穫量",
+  "pearsonR": -0.027484754657911458,
+  "axes": {
+    "x": {
+      "metricKey": "ume-harvest-volume",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "grape-harvest-volume",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

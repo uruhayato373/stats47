@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "multipurpose-sports-ground-count-public",
+  "year": "2021",
+  "unit": "施設",
+  "label": "多目的運動広場数（公共）",
+  "source": "r2:app/ranking/multipurpose-sports-ground-count-public/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap --keys multipurpose-sports-ground-count-public --year 2021"
+}

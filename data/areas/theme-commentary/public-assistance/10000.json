@@ -42,5 +42,41 @@
       "question": "群馬県の生活困窮者支援の新規相談受付件数は全国で何位？",
       "answer": "2024年度の群馬県の生活困窮者支援の新規相談受付件数は3,080件で、47都道府県中26位です。全国では中位にあたります。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人口あたりでも世帯あたりでも、全国の中では値が小さい方に位置します。ただ、被保護実人員は2023年度の8.04人が最も大きい年で、最も小さかった1994年度の2.57人から上がってきた形です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "2022年度の生活保護費は全国の中では中ほどで、最も大きかった2003年度の37.7億円よりは低い水準にあります。最も小さかったのは2006年度の21.8億円で、1975年度の27.2億円からは増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員数は、1994年度の44.8人を最も大きい年として、2023年度は15.7人まで下がり、全国の中では中ほどです。最も小さかった1975年度の14.9人とは近い水準です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

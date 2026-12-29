@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "junior-college-graduates-homemaker-or-undecided",
+  "yKey": "junior-college-graduates-advancing",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/junior-college-graduates-homemaker-or-undecided/values.json × r2:app/ranking/junior-college-graduates-advancing/values.json",
+  "label": "短期大学卒業者のうち家事手伝い・進路未定者数と短期大学卒業者のうち進学者数",
+  "pearsonR": 0.9318321723286173,
+  "axes": {
+    "x": {
+      "metricKey": "junior-college-graduates-homemaker-or-undecided",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-college-graduates-advancing",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

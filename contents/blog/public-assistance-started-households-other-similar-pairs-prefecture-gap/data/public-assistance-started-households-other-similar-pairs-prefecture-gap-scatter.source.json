@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "public-assistance-started-households-other",
+  "yKey": "public-assistance-started-households-elderly",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/public-assistance-started-households-other/values.json × r2:app/ranking/public-assistance-started-households-elderly/values.json",
+  "label": "保護開始世帯数（その他の世帯）と保護開始世帯数（高齢者世帯）",
+  "pearsonR": 0.984384757449064,
+  "axes": {
+    "x": {
+      "metricKey": "public-assistance-started-households-other",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "public-assistance-started-households-elderly",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

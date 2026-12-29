@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "private-establishments-size-10-29",
+  "yKey": "employees-private-size-100-299",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "事業所 × 人",
+  "source": "r2:app/ranking/private-establishments-size-10-29/values.json × r2:app/ranking/employees-private-size-100-299/values.json",
+  "label": "事業所数と従業者数",
+  "pearsonR": 0.9791951180093343,
+  "axes": {
+    "x": {
+      "metricKey": "private-establishments-size-10-29",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employees-private-size-100-299",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

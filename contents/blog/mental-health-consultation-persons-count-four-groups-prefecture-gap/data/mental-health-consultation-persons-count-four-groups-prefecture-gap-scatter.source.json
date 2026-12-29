@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mental-health-consultation-persons-count",
+  "yKey": "prenatal-postnatal-home-visit-count",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/mental-health-consultation-persons-count/values.json × r2:app/ranking/prenatal-postnatal-home-visit-count/values.json",
+  "label": "精神保健福祉相談、デイ・ケア、訪問指導実人員と妊産婦訪問指導数",
+  "pearsonR": 0.8382747352234867,
+  "axes": {
+    "x": {
+      "metricKey": "mental-health-consultation-persons-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "prenatal-postnatal-home-visit-count",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

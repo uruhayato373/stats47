@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "mammography-hospital-count",
+  "yKey": "delivery-hospital-count",
+  "xYear": "2023年",
+  "yYear": "2023年",
+  "year": "2023",
+  "unit": "施設 × 施設",
+  "source": "r2:app/ranking/mammography-hospital-count/values.json × r2:app/ranking/delivery-hospital-count/values.json",
+  "label": "マンモグラフィーの検査をする病院数と分娩取扱病院数",
+  "pearsonR": 0.9569415974023978,
+  "axes": {
+    "x": {
+      "metricKey": "mammography-hospital-count",
+      "year": "2023年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "delivery-hospital-count",
+      "year": "2023-10-01時点",
+      "proof": "values"
+    }
+  }
+}

@@ -79,7 +79,7 @@ function markdown(componentKey: string): PageComponent {
   };
 }
 
-function renderDashboard() {
+function renderDashboard(chapterCommentary?: Record<string, string>) {
   const themeConfig = {
     themeKey: 'consumer-prices',
     tabIndicators: [{ rankingKey: 'price', tabLabel: 'price' }],
@@ -99,6 +99,7 @@ function renderDashboard() {
         { key: 'reading', title: '読み方', metricGroupKeys: [], chartKeys: ['md-faq'] },
       ]}
       pageCharts={[markdown('md-faq'), markdown('md-unassigned')]}
+      chapterCommentary={chapterCommentary}
     />
   );
 }
@@ -136,5 +137,18 @@ describe('ThemeMetricsDashboard — 考察・FAQ の置き場所', () => {
     expect(
       container.querySelector('[data-block="md:md-unassigned"]')?.getAttribute('data-heading-level')
     ).toBe('2');
+  });
+
+  it('章の解説はその章の見出しの中に出し、解説の無い章と知らない key には何も出さない', () => {
+    const { container } = renderDashboard({ level: '水準の章の解説です。', 'no-such-chapter': '出ない文です。' });
+    const shown = [...container.querySelectorAll('[data-chapter-commentary]')];
+    expect(shown).toHaveLength(1);
+    expect(shown[0].closest('section[id^="theme-section-"]')?.id).toBe('theme-section-level');
+    expect(shown[0].textContent).toContain('水準の章の解説です。');
+    expect(container.textContent).not.toContain('出ない文です。');
+  });
+
+  it('解説を渡さなければ見出しの下に何も足さない', () => {
+    expect(renderDashboard().container.querySelector('[data-chapter-commentary]')).toBeNull();
   });
 });

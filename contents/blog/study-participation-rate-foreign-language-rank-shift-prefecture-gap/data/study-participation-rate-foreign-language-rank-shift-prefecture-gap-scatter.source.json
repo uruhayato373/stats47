@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "study-participation-rate-foreign-language",
+  "yKey": "study-participation-rate-home-economics",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/study-participation-rate-foreign-language/values.json × r2:app/ranking/study-participation-rate-home-economics/values.json",
+  "label": "外国語学習をした人の割合と家政・家事をした人の割合",
+  "pearsonR": 0.714159712067165,
+  "axes": {
+    "x": {
+      "metricKey": "study-participation-rate-foreign-language",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "study-participation-rate-home-economics",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

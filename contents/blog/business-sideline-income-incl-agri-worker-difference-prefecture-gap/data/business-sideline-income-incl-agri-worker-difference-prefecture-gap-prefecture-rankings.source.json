@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "business-sideline-income-incl-agri-worker-households",
+  "year": "2024",
+  "unit": "円",
+  "label": "事業・内職収入（農林漁業収入を含む・二人以上の世帯のうち勤労者世帯）",
+  "source": "r2:app/ranking/business-sideline-income-incl-agri-worker-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug business-sideline-income-incl-agri-worker-difference-prefecture-gap --keys business-sideline-income-incl-agri-worker-households --year 2024"
+}

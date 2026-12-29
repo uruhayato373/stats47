@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "sheets-consumption-expenditure",
+  "year": "2025",
+  "unit": "円",
+  "label": "敷布消費支出額",
+  "source": "r2:app/ranking/sheets-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sheets-consumption-quantity-rank-shift-prefecture-gap --keys sheets-consumption-expenditure --year 2025"
+}

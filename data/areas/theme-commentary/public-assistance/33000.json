@@ -42,5 +42,41 @@
       "question": "岡山県の生活保護費は全国で何位？",
       "answer": "都道府県財政の生活保護費は2022年度に10.8億円で、47都道府県中40位です。1975年度は41.2億円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "人数も世帯も全国の中では中ほどで、受けている人の割合は岡山県で突出していません。人口千人当たりの人数は1975年度の12.25人から増え、2023年度は12.75人です。世帯は2014年度の25.16世帯が最も大きい値でした。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "都道府県財政の生活保護費は、最も大きかった1985年度の62.2億円から下がり、2022年度は10.8億円で全国の中では小さい方です。最も小さかったのは2021年度の10.2億円で、今はその水準に近い位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人当たりの保護施設定員数は、1996年度の40.2人を頂点に下がり、2023年度は19.1人で全国の中ほどです。最も小さかった2014年度の17.1人からは、少し戻した位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

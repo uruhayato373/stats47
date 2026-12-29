@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "secondary-activity-avg-time-male",
+  "yKey": "work-avg-time-male",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/secondary-activity-avg-time-male/values.json × r2:app/ranking/work-avg-time-male/values.json",
+  "label": "2次活動の平均時間と仕事の平均時間",
+  "pearsonR": 0.7350306448082282,
+  "axes": {
+    "x": {
+      "metricKey": "secondary-activity-avg-time-male",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "work-avg-time-male",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

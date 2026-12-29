@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-high-school-long-term-absence",
+  "year": "2023",
+  "unit": "人",
+  "label": "中学校長期欠席生徒数",
+  "source": "r2:app/ranking/junior-high-school-long-term-absence/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-high-school-long-term-absence-difference-prefecture-gap --keys junior-high-school-long-term-absence --year 2023"
+}

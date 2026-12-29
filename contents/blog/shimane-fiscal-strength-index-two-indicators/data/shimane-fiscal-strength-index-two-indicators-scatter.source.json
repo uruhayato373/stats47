@@ -1,0 +1,28 @@
+{
+  "kind": "scatter",
+  "xKey": "fiscal-strength-index",
+  "yKey": "moving-in-rate",
+  "xYear": "2024年度",
+  "yYear": "2020年",
+  "year": "2024",
+  "unit": "指数 × ％",
+  "source": "r2:app/municipalities/ranking/fiscal-strength-index/values.json × r2:app/municipalities/ranking/moving-in-rate/values.json",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    }
+  ],
+  "label": "島根県 財政力指数と転入率",
+  "pearsonR": -0.4738501262113368,
+  "expectedPointCount": 19,
+  "axes": {
+    "x": {
+      "year": "2024年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2024年",
+      "proof": "manifest"
+    }
+  }
+}

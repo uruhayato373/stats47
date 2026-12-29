@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "park-within-500m-household-ratio",
+      "year": "2023",
+      "sourceName": "住宅・土地統計調査",
+      "unit": "％"
+    }
+  ],
+  "formula": "市区町村の値",
+  "label": "福岡県の公園まで500m未満の世帯の割合",
+  "unit": "％",
+  "year": "2023"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "female-parttime-workers-count-upto2019",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "10人"
+    },
+    {
+      "rankingKey": "workers-general-upto2019",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "10人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "女性パートタイム労働者数から労働者数（一般）を引いた差",
+  "unit": "10人",
+  "year": "2019"
+}

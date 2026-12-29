@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "job-change-seekers",
+  "yKey": "job-leavers",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/job-change-seekers/values.json × r2:app/ranking/job-leavers/values.json",
+  "label": "転職希望者数と離職者数",
+  "pearsonR": 0.9894686693511825,
+  "axes": {
+    "x": {
+      "metricKey": "job-change-seekers",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "job-leavers",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

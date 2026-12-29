@@ -54,5 +54,101 @@
       "question": "埼玉県の介護職員や保育士の年収は全国で何位？",
       "answer": "2023年の埼玉県の介護職員の年収は382万円で47都道府県中12位、保育士は378万円で21位です。2020年は介護職員が374万円、保育士が364万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "医師は全国の中で値が大きい方にあり、歯科医師と看護師、介護職員は中ほどです。医師は最も大きかった2020年の1,602万円から、2023年は1,595万円に下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "大学教授と准教授は全国の中で値が大きい方にあり、小中学校教員と保育士は中ほどです。大学の教員は2020年から2023年にかけて増えており、教授は2020年の1,056万円から2023年は1,175万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "大型貨物の運転者、タクシー運転手、大工はいずれも2020年から増えています。タクシー運転手は最も小さかった2021年の303万円から、2023年は最も大きい389万円になりました。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "IT職種では、ソフトウェア作成者が全国の中で大きい方、SIer/コンサルは中ほどと位置が分かれ、2020年からの変化も逆です。ソフトウェア作成者は増え、SIer/コンサルは667万円から643万円へ減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者、理容・美容師、警備員は、全国の中ではいずれも中ほどです。ただ2020年からの変化は分かれ、調理従事者は増え、理容・美容師と警備員は減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

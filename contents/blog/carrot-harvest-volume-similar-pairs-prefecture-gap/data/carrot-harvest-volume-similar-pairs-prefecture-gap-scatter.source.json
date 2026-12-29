@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "carrot-harvest-volume",
+  "yKey": "daikon-harvest-volume",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "t × t",
+  "source": "r2:app/ranking/carrot-harvest-volume/values.json × r2:app/ranking/daikon-harvest-volume/values.json",
+  "label": "にんじんの収穫量とだいこんの収穫量",
+  "pearsonR": 0.7939232293379419,
+  "axes": {
+    "x": {
+      "metricKey": "carrot-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "daikon-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

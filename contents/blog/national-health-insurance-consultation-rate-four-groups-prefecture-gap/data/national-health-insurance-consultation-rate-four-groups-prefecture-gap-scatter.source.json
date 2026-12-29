@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "national-health-insurance-consultation-rate",
+  "yKey": "national-health-insurance-enrollees-per-1000",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "件/千人 × 人",
+  "source": "r2:app/ranking/national-health-insurance-consultation-rate/values.json × r2:app/ranking/national-health-insurance-enrollees-per-1000/values.json",
+  "label": "国民健康保険被保険者受診率と国民健康保険被保険者数",
+  "pearsonR": -0.31429092258887475,
+  "axes": {
+    "x": {
+      "metricKey": "national-health-insurance-consultation-rate",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "national-health-insurance-enrollees-per-1000",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "securities-multi-person-households",
+  "year": "2019",
+  "unit": "千円",
+  "label": "有価証券",
+  "source": "r2:app/ranking/securities-multi-person-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug deposits-multi-person-households-four-groups-prefecture-gap --keys securities-multi-person-households --year 2019"
+}

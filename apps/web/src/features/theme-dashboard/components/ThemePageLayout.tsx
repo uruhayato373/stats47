@@ -164,6 +164,10 @@ export async function ThemePageLayout({
   // 解説 (県のページ = その県、全国のページ = 公式の全国の値) の Q&A は、順位の Q&A と同じ 1 つの FAQPage にまとめる
   // (同じページに FAQPage を 2 つ置かない)。画面と同じ文にするため、表示と同じく単位の表記をそろえる
   const pageCommentary = commentary ?? null;
+  // 章の解説は、その章の見出しの下で常に見せる (折りたたまない)。summary と FAQ はページの後ろに残す
+  const chapterCommentary = Object.fromEntries(
+    (pageCommentary?.chapters ?? []).map(({ key, body }) => [key, normalizeUnitsInText(body)])
+  );
   const pageFaq = [
     ...(pageCommentary?.faq ?? []).map((entry) => ({
       q: normalizeUnitsInText(entry.question),
@@ -323,6 +327,7 @@ export async function ThemePageLayout({
             pageCharts={pageCharts}
             chartSourceLinks={chartSourceLinks}
             chapterAdRows={[chapterRow1, chapterRow2]}
+            chapterCommentary={chapterCommentary}
             initialThemeData={initialThemeData}
           />
 

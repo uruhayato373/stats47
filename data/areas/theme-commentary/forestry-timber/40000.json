@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "福岡県の製材品出荷量は2024年（確報）で129千m³、47都道府県中16位で、この分野では上位です。製材工場数（7.5kW以上）は81工場で20位です。素材生産量は168千m³で28位、うちすぎは118千m³で27位、ひのきは45千m³で24位です。一方、林野面積割合は2019年に44.5%で40位と下位に入ります。森林面積は221,842haで36位です。",
+  "summary": "福岡県の製材品出荷量は2024年（確報）で129千m³、47都道府県中16位で、製材工場数も81工場で20位です。林業経営体数は2025年2月1日調査で430経営体、17位でした。一方、林野面積割合は2019年に44.5%で40位、森林面積は221,842haで36位です。森林面積は1980年の222,184haから2019年の221,842haへ、林野面積割合は1980年の44.8%から44.5%へと推移しました。素材生産量は168千m³で28位です。",
   "faq": [
     {
       "question": "福岡県の製材品出荷量は全国で何位？",
-      "answer": "福岡県の製材品出荷量は2024年（確報）で129千m³で、47都道府県中16位です。森林・林業・木材産業の指標の中では最も順位が高い項目です。"
-    },
-    {
-      "question": "福岡県の素材生産量は全国で何位？",
-      "answer": "福岡県の素材生産量は2024年（確報）で168千m³、47都道府県中28位です。すぎは118千m³で27位、ひのきは45千m³で24位です。"
+      "answer": "福岡県の製材品出荷量は2024年（確報）で129千m³で、47都道府県中16位です。製材工場数（7.5kW以上）は81工場で20位でした。"
     },
     {
       "question": "福岡県の森林面積は全国で何位？",
-      "answer": "福岡県の森林面積は2019年で221,842haで、47都道府県中36位です。1980年は222,184haでした。"
+      "answer": "福岡県の森林面積は2019年に221,842haで、47都道府県中36位です。1980年は222,184haでした。林野面積割合は44.5%で40位です。"
     },
     {
-      "question": "福岡県の林野面積割合は何％で何位？",
-      "answer": "福岡県の林野面積割合は2019年で44.5%、47都道府県中40位です。1980年は44.8%でした。"
+      "question": "福岡県の林業経営体数は全国で何位？",
+      "answer": "福岡県の林業経営体数は2025年2月1日調査で430経営体で、47都道府県中17位です。林業経営体の雇用者数は535人で27位でした。"
+    },
+    {
+      "question": "福岡県の林道延長はどれくらい？",
+      "answer": "福岡県の林道延長は2022年度に1,949kmで、47都道府県中30位です。1980年度は1,377kmでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "栽培きのこ類の産出額は全国で大きい方、林業産出額全体も大きい方ですが、木材生産産出額と素材生産量はどちらも中ほどです。指標によって全国での位置が分かれています。栽培きのこ類の産出額は138億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積も林野面積割合も全国では小さい方で、林道延長は中ほどです。森林面積は1980年の222,184haから2019年は221,842haへわずかに減り、最大は1984年の226,364haでした。林道延長は1980年度の1,377kmから2022年度の1,949kmへ増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数も製材品出荷量も全国では中ほどで、2つの位置に大きな開きはありません。ただし出荷量は16位、工場数は20位で、出荷量の方がやや上の位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も全国では中ほどですが、経営体数が17位、雇用者数が27位で、経営体の数に比べて雇用者数の位置は低めです。いずれも2025年2月1日調査の1時点の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

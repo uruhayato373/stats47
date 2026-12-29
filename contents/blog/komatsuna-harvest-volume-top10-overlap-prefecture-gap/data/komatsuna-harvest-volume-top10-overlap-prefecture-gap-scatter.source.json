@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "komatsuna-harvest-volume",
+  "yKey": "green-onion-harvest-volume",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "t × t",
+  "source": "r2:app/ranking/komatsuna-harvest-volume/values.json × r2:app/ranking/green-onion-harvest-volume/values.json",
+  "label": "こまつなの収穫量とねぎの収穫量",
+  "pearsonR": 0.6974825636366079,
+  "axes": {
+    "x": {
+      "metricKey": "komatsuna-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "green-onion-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "dental-clinic-dentist-count-fulltime",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "hospital-dentist-count-fulltime",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    }
+  ],
+  "formula": "A − B",
+  "label": "歯科診療所歯科医師数から病院歯科医師数を引いた差",
+  "unit": "人",
+  "year": "2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elementary-school-classes-single-grade-public",
+  "yKey": "elementary-school-classes-multi-grade-public",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "学級 × 学級",
+  "source": "r2:app/ranking/elementary-school-classes-single-grade-public/values.json × r2:app/ranking/elementary-school-classes-multi-grade-public/values.json",
+  "label": "小学校学級数（単式学級）と小学校学級数（複式学級）",
+  "pearsonR": -0.1374590743433382,
+  "axes": {
+    "x": {
+      "metricKey": "elementary-school-classes-single-grade-public",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elementary-school-classes-multi-grade-public",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

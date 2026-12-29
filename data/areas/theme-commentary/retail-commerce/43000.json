@@ -54,5 +54,43 @@
       "question": "熊本県の商業の従業者1人あたり年間商品販売額は？",
       "answer": "2022年の熊本県の商業の従業者1人あたり年間商品販売額は3,748万円で、47都道府県中25位です。1975年は1,506万円でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "店の数そのものは全国の中ほどですが、人口10万人あたりの百貨店・総合スーパーは小さい方で、大型の店は身近さの面で差が出ています。2009年は2.03店で、2021年の0.52店まで減りました。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "販売額も売場面積も全国の中ほどで、1事業所あたりの販売額も中ほどです。この値は1975年の6,060万円から2022年の2.8億円へ増えていますが、比べているのは最初の年と2022年の2点だけです。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    }
   ]
 }

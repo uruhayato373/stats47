@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "large-display-classroom-rate-high-school",
+  "year": "2023",
+  "unit": "％",
+  "label": "普通教室の大型提示装置整備率（高等学校）",
+  "source": "r2:app/ranking/large-display-classroom-rate-high-school/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug large-display-classroom-rate-high-school-difference-prefecture-gap --keys large-display-classroom-rate-high-school --year 2023"
+}

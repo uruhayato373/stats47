@@ -24,35 +24,125 @@
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-business-final-energy-consumption",
-      "yearCode": "2023"
-    },
-    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "regional-household-car-final-energy-consumption",
-      "yearCode": "2023"
-    }
-  ],
-  "summary": "岐阜県で順位が最も高いのは、太陽光発電機のある住宅率で、2023年は8.9%と47都道府県中9位です。業務他部門の最終エネルギー消費量は2023年度（暫定値）で26,917.13TJ、17位でした。2022年度の最終エネルギー消費量は212,554TJで20位、1人当たりでは107.23GJで同じく20位です。最終エネルギー消費量は2007年度の238,776TJから、2022年度は212,554TJになっています。",
-  "faq": [
-    {
-      "question": "岐阜県の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の岐阜県の最終エネルギー消費量は212,554TJで、47都道府県中20位です。2007年度は238,776TJでした。"
+      "rankingKey": "fit-fip-installed-capacity",
+      "yearCode": "2026"
     },
     {
+      "rankingKey": "fit-fip-new-approved-installed-capacity",
+      "yearCode": "2026"
+    }
+  ],
+  "summary": "岐阜県の太陽光発電機のある住宅率は2023年に8.9%で、47都道府県中9位と上位にあります。最終エネルギー消費量は2022年度に212,554TJで20位で、2007年度は238,776TJでした。1人当たり最終エネルギー消費量は2022年度に107.23GJで20位、2007年度は113.5GJでした。電力需要量は2023年度に14,557,539MWhで20位で、2016年度は15,207,154MWhでした。FIT・FIP導入設備容量の合計は2026年3月31日時点で2,008,690.41kWで22位です。",
+  "faq": [
+    {
       "question": "岐阜県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "2023年の岐阜県の太陽光発電機のある住宅率は8.9%で、47都道府県中9位です。上位に入る指標です。"
+      "answer": "岐阜県の太陽光発電機のある住宅率は2023年に8.9%で、47都道府県中9位です。大きい順で上位に入っています。"
+    },
+    {
+      "question": "岐阜県の最終エネルギー消費量は全国で何位？",
+      "answer": "岐阜県の最終エネルギー消費量は2022年度に212,554TJで、47都道府県中20位です。2007年度は238,776TJでした。"
     },
     {
       "question": "岐阜県の電力需要量は全国で何位？",
-      "answer": "2023年度の岐阜県の電力需要量は14,557,539MWhで、47都道府県中20位です。2016年度は15,207,154MWhでした。"
+      "answer": "岐阜県の電力需要量は2023年度に14,557,539MWhで、47都道府県中20位です。2016年度は15,207,154MWhでした。"
     },
     {
-      "question": "岐阜県の家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の岐阜県の家庭部門の最終エネルギー消費量は24,697.12TJで、47都道府県中20位です。"
+      "question": "岐阜県のFIT・FIP導入設備容量は全国で何位？",
+      "answer": "岐阜県のFIT・FIP導入設備容量の合計は2026年3月31日時点で2,008,690.41kWで、47都道府県中22位です。制度開始後の新規認定分は1,858,176kWで21位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "energy-consumption-scale",
+      "body": "消費の規模は、総量でも1人あたりでも全国の中ほどで、どちらも最初の年より減っています。一方、発電電力量は最初の年より増え、2022年度の9,086,440MWhが最も大きい値でした。",
+      "basedOn": [
+        {
+          "rankingKey": "final-energy-consumption",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "final-energy-consumption-per-capita",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "electricity-demand",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "electricity-generation-capacity",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "sector-energy-breakdown",
+      "body": "家庭の電気使用量とガソリン消費量、産業部門と家庭部門のエネルギー消費量は、いずれも全国の中ほどに並びます。世帯あたりの電気使用量は2007年の5,728.12kWhから減り、ガソリン消費量は492.16lから増えました。どちらも県庁所在市の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "electricity-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "gasoline-consumption-quantity",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "regional-industry-final-energy-consumption",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-final-energy-consumption",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "co2-emissions",
+      "body": "合計も産業・家庭・運輸の各部門も、全国の中ほどに並んでいて、特定の部門だけが突出してはいません。部門別では産業部門が4,579.47千t-CO2で最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "regional-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-industry-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-household-co2-emissions-estimate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "regional-transport-co2-emissions-estimate",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "renewable-energy-adoption",
+      "body": "太陽光発電機のある住宅率は全国で大きい方ですが、FIT・FIPの導入容量や風力発電の導入量は中ほどです。住宅率は2023年の8.9%で、導入容量は2026年3月31日時点と年が異なります。風力は2010年度から9,200kWのままです。",
+      "basedOn": [
+        {
+          "rankingKey": "fit-fip-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "fit-fip-new-approved-installed-capacity",
+          "yearCode": "2026"
+        },
+        {
+          "rankingKey": "solar-panel-housing-rate",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "wind-power-capacity",
+          "yearCode": "2017"
+        }
+      ]
     }
   ]
 }

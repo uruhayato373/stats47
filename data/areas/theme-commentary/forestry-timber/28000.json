@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "兵庫県の森林面積は2019年に562,314haで、47都道府県中14位です。1980年は575,714haでした。ひのきの素材生産量は2024年（確報）で92千m³、14位と上位です。すぎの素材生産量は189千m³で18位、素材生産量全体は291千m³で22位です。一方、製材品出荷量は61千m³で30位、林道延長は2022年度に1,884kmで31位と、中位より下の指標もあります。",
+  "summary": "兵庫県の森林面積は2019年で562,314haで、47都道府県中14位と比較的上位です。1980年は575,714haでした。林野面積割合は2019年に66.9%で23位、1980年は68.8%でした。素材生産量は2024年（確報）で291千m³、22位です。林業経営体数は2025年2月1日調査で392経営体、22位でした。一方、製材品出荷量は2024年（確報）で61千m³、30位です。",
   "faq": [
     {
       "question": "兵庫県の森林面積は全国で何位？",
-      "answer": "兵庫県の森林面積は2019年で562,314haです。47都道府県中14位で、最も多い県から数えて上位に入ります。1980年は575,714haでした。"
-    },
-    {
-      "question": "兵庫県のひのきの素材生産量は全国で何位？",
-      "answer": "兵庫県のひのきの素材生産量は2024年（確報）で92千m³です。47都道府県中14位でした。すぎの素材生産量は189千m³で18位です。"
+      "answer": "兵庫県の森林面積は2019年で562,314haで、47都道府県中14位です。1980年は575,714haでした。"
     },
     {
       "question": "兵庫県の素材生産量は全国で何位？",
-      "answer": "兵庫県の素材生産量は2024年（確報）で291千m³です。47都道府県中22位でした。"
+      "answer": "兵庫県の素材生産量は2024年（確報）で291千m³で、47都道府県中22位です。"
     },
     {
-      "question": "兵庫県の製材工場数や製材品出荷量は全国で何位？",
-      "answer": "兵庫県の製材工場数（7.5kW以上）は2024年（確報）で69工場、47都道府県中28位です。製材品出荷量は61千m³で30位でした。"
+      "question": "兵庫県の林業経営体数は全国で何位？",
+      "answer": "兵庫県の林業経営体数は2025年2月1日調査で392経営体で、47都道府県中22位です。林業経営体の雇用者数は680人で、こちらも22位です。"
+    },
+    {
+      "question": "兵庫県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "兵庫県の製材工場数（7.5kW以上）は2024年（確報）で69工場で28位です。製材品出荷量は61千m³で、30位です。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額も素材生産量も全国の中ほどで、きのこ類だけが小さい方に位置します。林業の産出額のうち木材生産は30.3億円、栽培きのこ類は6.2億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積・林野面積割合・林道延長はいずれも全国の中ほどですが、動きは分かれ、森林面積と割合は1980年より減り、林道延長は増えました。林道延長は2015年度の1,986kmが最も大きく、2022年度は1,884kmです。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数も製材品出荷量も全国の中ほどで、加工の体制は規模の面で目立って大きくも小さくもありません。工場数は69工場、出荷量は61千m³です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数と雇用者数は、どちらも全国で22位と同じ位置にあります。経営体は392経営体、雇用者は680人で、担い手の規模は全国の中ほどです。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "high-school-tuition-aid-recipients",
+  "year": "2022",
+  "unit": "人",
+  "label": "高等学校等就学費受給人員",
+  "source": "r2:app/ranking/high-school-tuition-aid-recipients/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug high-school-tuition-aid-recipients-similar-pairs-prefecture-gap --keys high-school-tuition-aid-recipients --year 2022"
+}

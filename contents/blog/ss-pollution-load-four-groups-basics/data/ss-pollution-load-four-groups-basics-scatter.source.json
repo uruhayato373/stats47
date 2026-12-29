@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "ss-pollution-load",
+  "yKey": "cod-pollution-load",
+  "xYear": "2019年度",
+  "yYear": "2019年度",
+  "year": "2019",
+  "unit": "kg/日 × kg/日",
+  "source": "r2:app/ranking/ss-pollution-load/values.json × r2:app/ranking/cod-pollution-load/values.json",
+  "label": "SS汚濁負荷量とCOD汚濁負荷量",
+  "pearsonR": 0.47898799188186086,
+  "axes": {
+    "x": {
+      "metricKey": "ss-pollution-load",
+      "year": "2019年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "cod-pollution-load",
+      "year": "2019年度",
+      "proof": "values"
+    }
+  }
+}

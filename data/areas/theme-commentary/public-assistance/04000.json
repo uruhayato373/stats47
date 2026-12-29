@@ -42,5 +42,41 @@
       "question": "宮城県の保護施設定員数は全国で何位？",
       "answer": "2023年度の保護施設定員数は、被保護実人員千人あたり8.2人で、47都道府県中32位です。1975年度は15.2人でした。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "public-assistance-recipient-trend",
+      "body": "宮城県では、人口あたりの被保護者も一般世帯あたりの被保護世帯も、全国では中ほどに位置し、どちらも最も大きい年が2023年度です。人員は1995年度の4.14人が最も小さく、2023年度は13.51人です。",
+      "basedOn": [
+        {
+          "rankingKey": "persons-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "households-on-public-assistance-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-households-and-budget",
+      "body": "生活保護費は1982年度の73.6億円を最も大きい年として、2006年度の34.7億円まで下がり、2022年度の53億円は1975年度の47.6億円より増えています。全国では中ほどの13位です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-expenses-prefecture",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "public-assistance-facility-capacity",
+      "body": "被保護実人員千人あたりの保護施設定員数は、1995年度の25.9人を最も大きい年として下がり、2015年度の7.1人が最も小さい年でした。2023年度は8.2人で、全国では中ほどの32位です。",
+      "basedOn": [
+        {
+          "rankingKey": "public-assistance-facility-capacity-per-1000",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

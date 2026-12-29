@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "voluntary-auto-insurance-contract-vehicles",
+  "year": "2023",
+  "unit": "台",
+  "label": "任意自動車保険契約台数",
+  "source": "r2:app/ranking/voluntary-auto-insurance-contract-vehicles/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voluntary-auto-insurance-contract-vehicles-four-groups-prefecture-gap --keys voluntary-auto-insurance-contract-vehicles --year 2023"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "high-school-graduates-wishing-to-advance-new-graduates",
+  "yKey": "junior-high-school-graduates-employed",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/high-school-graduates-wishing-to-advance-new-graduates/values.json × r2:app/ranking/junior-high-school-graduates-employed/values.json",
+  "label": "高等学校卒業者の進学希望者数と中学校卒業者のうち就職者数",
+  "pearsonR": 0.7417353788525982,
+  "axes": {
+    "x": {
+      "metricKey": "high-school-graduates-wishing-to-advance-new-graduates",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "junior-high-school-graduates-employed",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

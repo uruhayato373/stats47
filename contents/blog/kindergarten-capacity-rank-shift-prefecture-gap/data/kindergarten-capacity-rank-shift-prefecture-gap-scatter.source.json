@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "kindergarten-capacity",
+  "yKey": "kindergarten-count-city",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "人 × 園",
+  "source": "r2:app/ranking/kindergarten-capacity/values.json × r2:app/ranking/kindergarten-count-city/values.json",
+  "label": "幼稚園定員数と幼稚園数",
+  "pearsonR": 0.9823419082933675,
+  "axes": {
+    "x": {
+      "metricKey": "kindergarten-capacity",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "kindergarten-count-city",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "department-supermarket-count-per-100k",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "店"
+    }
+  ],
+  "formula": "四分位点は QUARTILE.INC",
+  "label": "百貨店、総合スーパー数の県内の分布",
+  "unit": "店",
+  "year": "2021"
+}

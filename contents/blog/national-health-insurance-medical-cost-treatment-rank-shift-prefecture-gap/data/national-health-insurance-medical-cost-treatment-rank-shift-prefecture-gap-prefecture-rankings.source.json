@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "national-health-insurance-medical-cost-treatment",
+  "year": "2023",
+  "unit": "千円",
+  "label": "国民健康保険医療費金額",
+  "source": "r2:app/ranking/national-health-insurance-medical-cost-treatment/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug national-health-insurance-medical-cost-treatment-rank-shift-prefecture-gap --keys national-health-insurance-medical-cost-treatment --year 2023"
+}

@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "愛知県のひのきの素材生産量は2024年（確報）で62千m³、47都道府県中17位と、この分野では上位に入ります。製材工場数（7.5kW以上）は83工場で19位です。一方、林野面積割合は2019年で42.1%、41位と低い側にあります。森林面積は217,531haで37位です。森林面積は1980年の226,844haから2019年の217,531haになりました。林道延長は2022年度で1,711kmあり、1980年度の939kmと並べると長くなっています。",
+  "summary": "愛知県の林野面積割合は2019年に42.1%で、47都道府県中41位と、最も低い側に近い位置です。森林面積は217,531haで37位でした。一方、製材工場数（7.5kW以上）は2024年（確報）に83工場で19位、林業経営体数は2025年2月1日調査で376経営体の23位と、中位に入ります。森林面積は1980年の226,844haから2019年に217,531haとなり、林野面積割合も1980年の44.2%から42.1%となりました。",
   "faq": [
     {
-      "question": "愛知県のひのきの素材生産量は全国で何位？",
-      "answer": "愛知県のひのきの素材生産量は2024年（確報）で62千m³で、47都道府県中17位です。すぎの素材生産量は84千m³で31位です。"
+      "question": "愛知県の森林面積は全国で何位？",
+      "answer": "愛知県の森林面積は2019年に217,531haで、47都道府県中37位です。1980年は226,844haで、2019年はそれより小さい値でした。"
     },
     {
       "question": "愛知県の製材工場数は全国で何位？",
-      "answer": "愛知県の製材工場数（7.5kW以上）は2024年（確報）で83工場あり、47都道府県中19位です。製材品出荷量は63千m³で28位です。"
+      "answer": "愛知県の製材工場数（7.5kW以上）は2024年（確報）に83工場で、47都道府県中19位です。製材品出荷量は63千m³で28位でした。"
     },
     {
-      "question": "愛知県の林野面積割合は全国で何位？",
-      "answer": "愛知県の林野面積割合は2019年で42.1%で、47都道府県中41位です。1980年は44.2%でした。"
+      "question": "愛知県の林業経営体数は全国で何位？",
+      "answer": "2025年2月1日調査で、愛知県の林業経営体数は376経営体で、47都道府県中23位です。雇用者数は432人で32位でした。"
     },
     {
-      "question": "愛知県の森林面積はどのくらい？",
-      "answer": "愛知県の森林面積は2019年で217,531haで、47都道府県中37位です。1980年は226,844haでした。"
+      "question": "愛知県の林道延長はどのくらい？",
+      "answer": "愛知県の林道延長は2022年度に1,711kmで、47都道府県中33位です。1980年度は939kmでした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "産出額と素材生産量はいずれも全国の中ほどで、どの指標も大きい方にも小さい方にも偏っていません。産出額の内訳では、木材生産が20.4億円、栽培きのこ類が7.5億円です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積も林野面積割合も全国では小さい方で、1980年から2019年にかけてどちらも減りました。一方、林道延長は1980年度の939kmから増え、2022年度は1,711kmで中ほどの位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材の体制は、工場数も出荷量も全国の中ほどに収まっています。ただ、工場数は19位、製材品出荷量は28位で、工場数のほうがやや上の位置です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数も雇用者数も全国の中ほどですが、位置は経営体数の23位に対し、雇用者数は32位とやや下がります。経営体数は376経営体、雇用者数は432人です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

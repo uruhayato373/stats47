@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "insurance-premiums-worker-households",
+  "yKey": "insurance-proceeds-worker-households",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/insurance-premiums-worker-households/values.json × r2:app/ranking/insurance-proceeds-worker-households/values.json",
+  "label": "保険料と保険金",
+  "pearsonR": -0.027764073510191677,
+  "axes": {
+    "x": {
+      "metricKey": "insurance-premiums-worker-households",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "insurance-proceeds-worker-households",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

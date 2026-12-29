@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "avg-general-household-size",
+  "year": "2020",
+  "unit": "人",
+  "label": "一般世帯平均人員数",
+  "source": "r2:app/ranking/avg-general-household-size/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug avg-general-household-size-four-groups-prefecture-gap --keys avg-general-household-size --year 2020"
+}

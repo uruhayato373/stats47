@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "dental-preventive-treatment-person-days-infants",
+  "yKey": "dental-guidance-person-days-infants",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/dental-preventive-treatment-person-days-infants/values.json × r2:app/ranking/dental-guidance-person-days-infants/values.json",
+  "label": "歯科予防処置延人員と歯科保健指導延人員",
+  "pearsonR": 0.4508681138711739,
+  "axes": {
+    "x": {
+      "metricKey": "dental-preventive-treatment-person-days-infants",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "dental-guidance-person-days-infants",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

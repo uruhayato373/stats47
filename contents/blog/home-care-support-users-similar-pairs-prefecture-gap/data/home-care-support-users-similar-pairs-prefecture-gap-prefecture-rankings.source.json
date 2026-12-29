@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "home-care-support-users",
+  "year": "2023",
+  "unit": "人",
+  "label": "居宅介護支援事業利用者数",
+  "source": "r2:app/ranking/home-care-support-users/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug home-care-support-users-similar-pairs-prefecture-gap --keys home-care-support-users --year 2023"
+}

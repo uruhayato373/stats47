@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "professional-technical-worker-rate",
+  "year": "2020",
+  "unit": "％",
+  "label": "専門的・技術的職業に就く人の割合",
+  "source": "r2:app/ranking/professional-technical-worker-rate/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug production-process-worker-rate-four-groups-prefecture-gap --keys professional-technical-worker-rate --year 2020"
+}

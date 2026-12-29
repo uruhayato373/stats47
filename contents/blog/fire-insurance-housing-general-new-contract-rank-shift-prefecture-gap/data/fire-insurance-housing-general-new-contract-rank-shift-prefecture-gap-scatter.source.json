@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-insurance-housing-general-new-contract-insured-amount",
+  "yKey": "fire-insurance-housing-general-claims-paid-amount",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "百万円 × 千円",
+  "source": "r2:app/ranking/fire-insurance-housing-general-new-contract-insured-amount/values.json × r2:app/ranking/fire-insurance-housing-general-claims-paid-amount/values.json",
+  "label": "火災保険住宅物件・一般物件新契約保険金額と火災保険住宅物件・一般物件保険金支払金額",
+  "pearsonR": 0.7262842206923287,
+  "axes": {
+    "x": {
+      "metricKey": "fire-insurance-housing-general-new-contract-insured-amount",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "fire-insurance-housing-general-claims-paid-amount",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "napa-cabbage-harvest-volume",
+  "yKey": "lettuce-harvest-volume",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "t × t",
+  "source": "r2:app/ranking/napa-cabbage-harvest-volume/values.json × r2:app/ranking/lettuce-harvest-volume/values.json",
+  "label": "はくさいの収穫量とレタスの収穫量",
+  "pearsonR": 0.8820996877180951,
+  "axes": {
+    "x": {
+      "metricKey": "napa-cabbage-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "lettuce-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

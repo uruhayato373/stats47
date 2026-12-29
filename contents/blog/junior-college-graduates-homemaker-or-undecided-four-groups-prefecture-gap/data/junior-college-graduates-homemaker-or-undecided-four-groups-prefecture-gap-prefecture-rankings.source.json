@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "junior-college-graduates-homemaker-or-undecided",
+  "year": "2023",
+  "unit": "人",
+  "label": "短期大学卒業者のうち家事手伝い・進路未定者数",
+  "source": "r2:app/ranking/junior-college-graduates-homemaker-or-undecided/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug junior-college-graduates-homemaker-or-undecided-four-groups-prefecture-gap --keys junior-college-graduates-homemaker-or-undecided --year 2023"
+}

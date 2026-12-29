@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "job-leavers",
+  "yKey": "job-changers-employment-structure-survey",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "千人 × 千人",
+  "source": "r2:app/ranking/job-leavers/values.json × r2:app/ranking/job-changers-employment-structure-survey/values.json",
+  "label": "離職者数と転職者数",
+  "pearsonR": 0.9845927443690958,
+  "axes": {
+    "x": {
+      "metricKey": "job-leavers",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "job-changers-employment-structure-survey",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}

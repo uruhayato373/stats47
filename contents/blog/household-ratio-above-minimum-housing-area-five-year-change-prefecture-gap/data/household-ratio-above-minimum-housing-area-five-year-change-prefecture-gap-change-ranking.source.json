@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "household-ratio-above-minimum-housing-area",
+      "year": "2018",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    },
+    {
+      "rankingKey": "household-ratio-above-minimum-housing-area",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "％"
+    }
+  ],
+  "formula": "2023 − 2018",
+  "label": "最低居住面積水準以上世帯割合の増減",
+  "unit": "ポイント",
+  "year": "2023"
+}

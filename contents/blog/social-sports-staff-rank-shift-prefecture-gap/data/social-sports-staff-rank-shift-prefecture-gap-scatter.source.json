@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "social-sports-staff",
+  "yKey": "library-staff",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/social-sports-staff/values.json × r2:app/ranking/library-staff/values.json",
+  "label": "社会体育担当職員数と図書館職員数",
+  "pearsonR": 0.5243947199271699,
+  "axes": {
+    "x": {
+      "metricKey": "social-sports-staff",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-staff",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

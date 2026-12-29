@@ -20,39 +20,109 @@
       "yearCode": "2024"
     },
     {
-      "rankingKey": "roundwood-sugi-production-volume",
-      "yearCode": "2024"
-    },
-    {
-      "rankingKey": "roundwood-hinoki-production-volume",
-      "yearCode": "2024"
-    },
-    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
+    },
+    {
+      "rankingKey": "forestry-management-entities",
+      "yearCode": "2025"
+    },
+    {
+      "rankingKey": "forestry-hired-workers",
+      "yearCode": "2025"
     }
   ],
-  "summary": "京都府は林野面積割合が2019年に74.2%で、47都道府県中11位（大きい順）と上位に入ります。森林面積は342,114haで27位です。素材生産量は2024年（確報）に164千m³で29位、そのうちすぎは126千m³で25位、ひのきは32千m³で26位でした。一方、製材工場数（7.5kW以上）は46工場で37位、林道延長は2022年度に1,566kmで34位と、下位に位置します。林道延長は1980年度の869kmから1,566kmになりました。",
+  "summary": "京都府の林野面積割合は2019年に74.2%で、47都道府県中11位と上位です。林業経営体数は2025年2月1日調査で408経営体、林業経営体の雇用者数は768人で、いずれも18位でした。一方、製材工場数（7.5kW以上）は2024年（確報）で46工場、37位と下位です。林道延長は2022年度に1,566kmで34位、1980年度は869kmでした。森林面積は2019年に342,114haで27位で、1980年の345,778haと並べると、わずかに小さくなっています。",
   "faq": [
     {
       "question": "京都府の林野面積割合は全国で何位？",
-      "answer": "京都府の林野面積割合は2019年に74.2%で、47都道府県中11位です。大きい順の上位にあたります。1980年は75%でした。"
-    },
-    {
-      "question": "京都府の素材生産量は全国で何位？",
-      "answer": "京都府の素材生産量は2024年（確報）で164千m³、47都道府県中29位です。内訳ではすぎが126千m³で25位、ひのきが32千m³で26位です。"
+      "answer": "京都府の林野面積割合は2019年に74.2%で、47都道府県中11位です。1980年は75%でした。県土に占める森林などの割合が高い県の一つです。"
     },
     {
       "question": "京都府の製材工場数は全国で何位？",
-      "answer": "京都府の製材工場数（7.5kW以上）は2024年（確報）で46工場、47都道府県中37位です。製材品出荷量は58千m³で32位となっています。"
+      "answer": "京都府の製材工場数（7.5kW以上）は2024年（確報）で46工場で、47都道府県中37位です。製材品出荷量は58千m³で32位でした。"
     },
     {
-      "question": "京都府の林道延長はどのくらい？",
-      "answer": "京都府の林道延長は2022年度に1,566kmで、47都道府県中34位です。1980年度は869kmで、最新の値はそれより長くなっています。"
+      "question": "京都府の林業経営体数は全国で何位？",
+      "answer": "京都府の林業経営体数は2025年2月1日調査で408経営体、47都道府県中18位です。林業経営体の雇用者数は768人で、こちらも18位でした。"
+    },
+    {
+      "question": "京都府の素材生産量は全国で何位？",
+      "answer": "京都府の素材生産量は2024年（確報）で164千m³で、47都道府県中29位です。森林面積は2019年に342,114haで27位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "timber-production-and-output",
+      "body": "林業産出額は全国の中では小さい方ですが、木材生産産出額、栽培きのこ類産出額、素材生産量はいずれも中ほどにあります。京都府の素材生産量は164千m³で、産出額の合計より内訳の位置の方が高めです。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-timber-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "forestry-mushroom-output-value",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "roundwood-production-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forest-resources-and-roads",
+      "body": "森林面積は全国の中ほどですが、林野面積割合は大きい方で、面積そのものより県土に占める森林の比重が高いことが分かります。林道延長は1980年度の869kmから増え、2022年度は1,566kmです。",
+      "basedOn": [
+        {
+          "rankingKey": "woodland-area",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-area-ratio",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "forest-road-length",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "lumber-processing-industry",
+      "body": "製材工場数は全国の中では小さい方ですが、製材品出荷量は中ほどで、工場数の位置より出荷量の位置の方が高めです。工場数は7.5kW以上の工場が対象で、2024年（確報）は46工場です。",
+      "basedOn": [
+        {
+          "rankingKey": "sawmill-count",
+          "yearCode": "2024"
+        },
+        {
+          "rankingKey": "sawnwood-shipment-volume",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "forestry-workforce-and-entities",
+      "body": "林業経営体数と林業経営体の雇用者数は、どちらも全国の中ほどで同じ順位です。経営体数は408経営体、雇用者数は768人で、2025年2月1日調査の値です。",
+      "basedOn": [
+        {
+          "rankingKey": "forestry-management-entities",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "forestry-hired-workers",
+          "yearCode": "2025"
+        }
+      ]
     }
   ]
 }

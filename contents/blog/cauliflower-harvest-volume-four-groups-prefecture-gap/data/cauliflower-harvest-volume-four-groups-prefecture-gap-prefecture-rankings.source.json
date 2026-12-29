@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "cauliflower-harvest-volume",
+  "year": "2022",
+  "unit": "t",
+  "label": "カリフラワーの収穫量",
+  "source": "r2:app/ranking/cauliflower-harvest-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug cauliflower-harvest-volume-four-groups-prefecture-gap --keys cauliflower-harvest-volume --year 2022"
+}

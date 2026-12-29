@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "media-avg-time-male",
+  "yKey": "work-avg-time-male",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/media-avg-time-male/values.json × r2:app/ranking/work-avg-time-male/values.json",
+  "label": "テレビ・ラジオ・新聞・雑誌の平均時間と仕事の平均時間",
+  "pearsonR": -0.4441824628699142,
+  "axes": {
+    "x": {
+      "metricKey": "media-avg-time-male",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "work-avg-time-male",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

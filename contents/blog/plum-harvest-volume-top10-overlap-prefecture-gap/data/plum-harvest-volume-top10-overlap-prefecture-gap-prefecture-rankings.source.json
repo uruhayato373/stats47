@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "plum-harvest-volume",
+  "year": "2020",
+  "unit": "t",
+  "label": "すもも（プラム）の収穫量",
+  "source": "r2:app/ranking/plum-harvest-volume/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug plum-harvest-volume-top10-overlap-prefecture-gap --keys plum-harvest-volume --year 2020"
+}

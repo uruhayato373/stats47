@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "community-center-sports-event-participants",
+  "yKey": "library-registered-users",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/community-center-sports-event-participants/values.json × r2:app/ranking/library-registered-users/values.json",
+  "label": "公民館体育事業実施参加者数と図書館登録者数",
+  "pearsonR": -0.11894982468392547,
+  "axes": {
+    "x": {
+      "metricKey": "community-center-sports-event-participants",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "library-registered-users",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

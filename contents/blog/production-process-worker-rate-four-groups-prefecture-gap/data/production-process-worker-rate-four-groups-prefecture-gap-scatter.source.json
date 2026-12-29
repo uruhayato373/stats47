@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "production-process-worker-rate",
+  "yKey": "professional-technical-worker-rate",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/production-process-worker-rate/values.json × r2:app/ranking/professional-technical-worker-rate/values.json",
+  "label": "生産工程の仕事に就く人の割合と専門的・技術的職業に就く人の割合",
+  "pearsonR": -0.5879014112753702,
+  "axes": {
+    "x": {
+      "metricKey": "production-process-worker-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "professional-technical-worker-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

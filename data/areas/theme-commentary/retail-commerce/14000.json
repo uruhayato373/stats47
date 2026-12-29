@@ -54,5 +54,57 @@
       "question": "神奈川県の商業の1事業所あたり年間商品販売額は？",
       "answer": "2022年の商業の1事業所あたり年間商品販売額は5.2億円で、47都道府県中6位です。1975年は9,360万円でした。従業者1人あたりは4,568万円で10位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "retail-store-convenience",
+      "body": "事業所数とコンビニ店舗数は全国で大きい方ですが、どちらも総量で、人口あたりではありません。人口10万人あたりの百貨店・総合スーパーは0.75店で中ほどにあり、2009年の1.93店から減っています。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-establishments-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "department-supermarket-count-per-100k",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "convenience-store-count-commercial",
+          "yearCode": "2024"
+        }
+      ]
+    },
+    {
+      "key": "retail-market-scale",
+      "body": "売り上げも売場面積も全国で大きい方で、商業の1事業所あたりでも6位と上位です。1事業所あたりの年間商品販売額は1975年の9,360万円から2022年には5.2億円へ増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "retail-sales-amount-by-prefecture",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "retail-sales-area-by-class",
+          "yearCode": "2021"
+        },
+        {
+          "rankingKey": "annual-sales-amount-per-establishment",
+          "yearCode": "2022"
+        }
+      ]
+    },
+    {
+      "key": "retail-employment-opportunities",
+      "body": "小売業の従業者数は41.5万人で3位と多く、商業の従業者1人あたりの販売額も10位で大きい方です。ただ、この1人あたり額は1990年の4,653万円が最大で、2022年は4,568万円とそれを下回っています。",
+      "basedOn": [
+        {
+          "rankingKey": "annual-sales-amount-per-employee",
+          "yearCode": "2022"
+        },
+        {
+          "rankingKey": "retail-employees",
+          "yearCode": "2021"
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "elderly-couple-only-households-in-dwellings",
+  "yKey": "elderly-single-households-in-dwellings-age-65plus",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "世帯 × 世帯",
+  "source": "r2:app/ranking/elderly-couple-only-households-in-dwellings/values.json × r2:app/ranking/elderly-single-households-in-dwellings-age-65plus/values.json",
+  "label": "住宅に住む高齢夫婦世帯数と住宅に住む高齢単身世帯数",
+  "pearsonR": 0.971830677577792,
+  "axes": {
+    "x": {
+      "metricKey": "elderly-couple-only-households-in-dwellings",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "elderly-single-households-in-dwellings-age-65plus",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

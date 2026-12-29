@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "tertiary-activity-avg-time-unemployed-female",
+  "yKey": "secondary-activity-avg-time-unemployed-female",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/tertiary-activity-avg-time-unemployed-female/values.json × r2:app/ranking/secondary-activity-avg-time-unemployed-female/values.json",
+  "label": "3次活動の平均時間と2次活動の平均時間",
+  "pearsonR": -0.7144915831075997,
+  "axes": {
+    "x": {
+      "metricKey": "tertiary-activity-avg-time-unemployed-female",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "secondary-activity-avg-time-unemployed-female",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

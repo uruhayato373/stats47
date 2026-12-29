@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "retail-store-count",
+      "year": "2021",
+      "sourceName": "社会・人口統計体系",
+      "unit": "店"
+    },
+    {
+      "rankingKey": "resident-registry-population-total",
+      "year": "2021",
+      "sourceName": "住民基本台帳",
+      "unit": "人"
+    }
+  ],
+  "formula": "値 ÷ 人口",
+  "label": "和歌山県の小売店数",
+  "unit": "店",
+  "year": "2021"
+}

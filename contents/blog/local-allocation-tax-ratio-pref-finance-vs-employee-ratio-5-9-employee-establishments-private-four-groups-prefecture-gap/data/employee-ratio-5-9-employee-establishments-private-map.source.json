@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employee-ratio-5-9-employee-establishments-private",
+  "year": "2021",
+  "unit": "％",
+  "label": "5〜9人事業所の従業者割合",
+  "source": "r2:app/ranking/employee-ratio-5-9-employee-establishments-private/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap --keys employee-ratio-5-9-employee-establishments-private --year 2021"
+}

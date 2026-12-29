@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "disaster-relief-expenses-prefecture",
+  "year": "2022",
+  "unit": "千円",
+  "label": "災害救助費",
+  "source": "r2:app/ranking/disaster-relief-expenses-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-safety-special-grant-prefecture-four-groups-prefecture-gap --keys disaster-relief-expenses-prefecture --year 2022"
+}

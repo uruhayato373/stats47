@@ -54,5 +54,101 @@
       "question": "兵庫県の大学教授の年収は全国で何位？",
       "answer": "2023年の兵庫県の大学教授の年収は1,078万円で、47都道府県中7位です。2020年は1,215万円でした。大学准教授は845万円で11位です。"
     }
+  ],
+  "chapters": [
+    {
+      "key": "medical-care",
+      "body": "金額は医師、看護師、介護職員の順に小さくなりますが、全国での位置は介護職員が大きい方、医師と看護師は中ほどです。介護職員の386万円は2020年の391万円から減った一方、医師と看護師は2020年から増えています。",
+      "basedOn": [
+        {
+          "rankingKey": "doctor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "dentist-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nurse-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "care-worker-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "education",
+      "body": "小中学校教員と大学教授・准教授は2020年より減りましたが、全国では大きい方にとどまります。保育士だけが増え、2023年の411万円は2020年以降で最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "school-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "nursery-teacher-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "university-professor-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "associate-professor-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "transport-construction",
+      "body": "同じ運転の仕事でも、営業用大型貨物自動車運転者は増えて全国で4位、タクシー運転手は減って中ほどです。タクシー運転手は2020年の428万円から2023年は298万円でした。",
+      "basedOn": [
+        {
+          "rankingKey": "truck-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "taxi-driver-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "carpenter-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "it-professional",
+      "body": "SIer/コンサルとソフトウェア作成者は、2020年から増えていて、全国ではどちらも10位です。ただ両方とも最も大きかったのは2022年で、2023年はそこから下がっています。",
+      "basedOn": [
+        {
+          "rankingKey": "system-consultant-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "software-engineer-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    },
+    {
+      "key": "service",
+      "body": "調理従事者と警備員は2023年が最も大きい値で、全国でも大きい方です。理容・美容師は中ほどで、最も大きかった2022年の330万円とほぼ並ぶ328万円です。",
+      "basedOn": [
+        {
+          "rankingKey": "cook-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "barber-beautician-annual-income",
+          "yearCode": "2023"
+        },
+        {
+          "rankingKey": "security-guard-annual-income",
+          "yearCode": "2023"
+        }
+      ]
+    }
   ]
 }

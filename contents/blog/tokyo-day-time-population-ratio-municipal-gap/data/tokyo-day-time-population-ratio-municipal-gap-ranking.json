@@ -1,0 +1,69 @@
+{
+  "title": "東京都の昼夜間人口比率",
+  "label": "東京都の昼夜間人口比率",
+  "subtitle": "2020年・上位5と下位5",
+  "unit": "％",
+  "source": "社会・人口統計体系",
+  "data": [
+    {
+      "areaCode": "13101",
+      "areaName": "千代田区",
+      "value": 1355.4,
+      "rank": 1
+    },
+    {
+      "areaCode": "13102",
+      "areaName": "中央区",
+      "value": 374.4,
+      "rank": 2
+    },
+    {
+      "areaCode": "13103",
+      "areaName": "港区",
+      "value": 373.4,
+      "rank": 3
+    },
+    {
+      "areaCode": "13104",
+      "areaName": "新宿区",
+      "value": 227.1,
+      "rank": 4
+    },
+    {
+      "areaCode": "13113",
+      "areaName": "渋谷区",
+      "value": 226.1,
+      "rank": 5
+    },
+    {
+      "areaCode": "13229",
+      "areaName": "西東京市",
+      "value": 80.9,
+      "rank": 58
+    },
+    {
+      "areaCode": "13225",
+      "areaName": "稲城市",
+      "value": 80.5,
+      "rank": 59
+    },
+    {
+      "areaCode": "13220",
+      "areaName": "東大和市",
+      "value": 80.3,
+      "rank": 60
+    },
+    {
+      "areaCode": "13120",
+      "areaName": "練馬区",
+      "value": 79.9,
+      "rank": 61
+    },
+    {
+      "areaCode": "13219",
+      "areaName": "狛江市",
+      "value": 74.3,
+      "rank": 62
+    }
+  ]
+}

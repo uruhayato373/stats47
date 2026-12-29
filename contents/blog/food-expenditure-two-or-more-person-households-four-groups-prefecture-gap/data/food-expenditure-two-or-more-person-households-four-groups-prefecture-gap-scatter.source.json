@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "food-expenditure-two-or-more-person-households-kakei-survey",
+  "yKey": "education-expenditure-multi-person-households-kakei",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/food-expenditure-two-or-more-person-households-kakei-survey/values.json × r2:app/ranking/education-expenditure-multi-person-households-kakei/values.json",
+  "label": "食料費（二人以上の世帯）と教育費",
+  "pearsonR": 0.6488722747877931,
+  "axes": {
+    "x": {
+      "metricKey": "food-expenditure-two-or-more-person-households-kakei-survey",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "education-expenditure-multi-person-households-kakei",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

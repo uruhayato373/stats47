@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "tatami-per-household-sharing-households",
+  "year": "2023",
+  "unit": "畳",
+  "label": "1世帯当たり畳数",
+  "source": "r2:app/ranking/tatami-per-household-sharing-households/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug tatami-per-household-sharing-households-top10-overlap-prefecture-gap --keys tatami-per-household-sharing-households --year 2023"
+}

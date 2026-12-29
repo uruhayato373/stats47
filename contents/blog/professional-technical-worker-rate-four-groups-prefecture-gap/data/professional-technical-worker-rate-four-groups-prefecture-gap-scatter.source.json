@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "professional-technical-worker-rate",
+  "yKey": "clerical-worker-rate",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/professional-technical-worker-rate/values.json × r2:app/ranking/clerical-worker-rate/values.json",
+  "label": "専門的・技術的職業に就く人の割合と事務の仕事に就く人の割合",
+  "pearsonR": 0.7540681482813234,
+  "axes": {
+    "x": {
+      "metricKey": "professional-technical-worker-rate",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "clerical-worker-rate",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

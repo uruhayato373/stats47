@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "census-population-change-rate-5y",
+  "yKey": "net-migration-aged-30s",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × 人",
+  "source": "r2:app/municipalities/ranking/census-population-change-rate-5y/values.json × r2:app/municipalities/ranking/net-migration-aged-30s/values.json",
+  "displaySources": [
+    {
+      "label": "国勢調査"
+    },
+    {
+      "label": "住民基本台帳人口移動報告"
+    }
+  ],
+  "label": "山口県 5年間の人口増減率と転入超過数",
+  "pearsonR": -0.3623773462470783,
+  "expectedPointCount": 19,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}

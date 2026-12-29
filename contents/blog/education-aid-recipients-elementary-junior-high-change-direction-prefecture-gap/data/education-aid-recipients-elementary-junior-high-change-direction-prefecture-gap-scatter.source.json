@@ -1,0 +1,53 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "education-aid-recipients-elementary-junior-high",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "education-aid-recipients-elementary-junior-high",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "year": "2017",
+      "sourceName": "社会・人口統計体系（原典：福祉行政報告例）",
+      "unit": "人"
+    },
+    {
+      "rankingKey": "child-rearing-allowance-recipients",
+      "year": "2022",
+      "sourceName": "社会・人口統計体系（原典：福祉行政報告例）",
+      "unit": "人"
+    }
+  ],
+  "formula": "2022 − 2017",
+  "xYear": "2022年度",
+  "yYear": "2022年度",
+  "year": "2022",
+  "displaySources": [
+    {
+      "label": "社会・人口統計体系"
+    },
+    {
+      "label": "社会・人口統計体系（原典：福祉行政報告例）"
+    }
+  ],
+  "label": "教育扶助受給人員、小－中学校の増減と児童扶養手当受給者数の増減",
+  "pearsonR": 0.9442303776279414,
+  "axes": {
+    "x": {
+      "year": "2022年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2022年",
+      "proof": "manifest"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "population-aged-3-5-male",
+  "yKey": "population-aged-65-plus-male",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/population-aged-3-5-male/values.json × r2:app/ranking/population-aged-65-plus-male/values.json",
+  "label": "3～5歳人口と65歳以上人口",
+  "pearsonR": 0.9850465062905869,
+  "axes": {
+    "x": {
+      "metricKey": "population-aged-3-5-male",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "population-aged-65-plus-male",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}

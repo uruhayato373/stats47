@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "medical-physicians-emergency-medicine",
+  "year": "2024",
+  "unit": "人",
+  "label": "救急科の医師数",
+  "source": "r2:app/ranking/medical-physicians-emergency-medicine/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug medical-physicians-emergency-medicine-four-groups-prefecture-gap --keys medical-physicians-emergency-medicine --year 2024"
+}

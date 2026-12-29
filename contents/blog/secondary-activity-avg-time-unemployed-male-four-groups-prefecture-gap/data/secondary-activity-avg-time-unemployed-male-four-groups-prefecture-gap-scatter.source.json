@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "secondary-activity-avg-time-unemployed-male",
+  "yKey": "secondary-activity-avg-time-employed-male",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "分 × 分",
+  "source": "r2:app/ranking/secondary-activity-avg-time-unemployed-male/values.json × r2:app/ranking/secondary-activity-avg-time-employed-male/values.json",
+  "label": "2次活動の平均時間（男性・非有業者）と2次活動の平均時間（男性・有業者）",
+  "pearsonR": 0.10105144883858713,
+  "axes": {
+    "x": {
+      "metricKey": "secondary-activity-avg-time-unemployed-male",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "secondary-activity-avg-time-employed-male",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

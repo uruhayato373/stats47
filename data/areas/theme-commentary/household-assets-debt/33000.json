@@ -29,30 +29,100 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2024"
+      "yearCode": "2025"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "岡山県の県庁所在市の負債現在高は2025年に900万円で、47都道府県中3位と上位にあります。2002年は685万円でした。住宅・土地のための負債も743万円で10位です。有価証券の現在高は461万円で9位、貯蓄現在高は2,169万円で12位です。一方、2019年の預貯金が金融資産に占める割合は63.3%で、36位でした。",
+  "summary": "岡山県（県庁所在市）の負債現在高は2025年に900万円で、47都道府県中3位と最も高い水準の一つです。2002年は685万円でした。住宅・土地のための負債は743万円で10位、有価証券の現在高は461万円で9位です。貯蓄現在高は2,169万円で12位となっています。一方、2019年の預貯金が金融資産に占める割合は63.3%で、36位でした。",
   "faq": [
     {
       "question": "岡山県の負債現在高は全国で何位？",
-      "answer": "岡山県の県庁所在市の負債現在高は2025年に900万円で、47都道府県中3位です。大きい順で上位にあたります。2002年は685万円でした。"
+      "answer": "県庁所在市の負債現在高は2025年に900万円で、47都道府県中3位です。2002年は685万円でした。住宅・土地のための負債は743万円で10位です。"
     },
     {
       "question": "岡山県の貯蓄現在高は全国で何位？",
-      "answer": "岡山県の県庁所在市の貯蓄現在高は2025年に2,169万円で、47都道府県中12位です。2002年の1,802万円から、最新の値は2,169万円になっています。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,169万円で、47都道府県中12位です。2002年は1,802万円でした。有価証券の現在高は461万円で9位です。"
     },
     {
-      "question": "岡山県の有価証券の現在高は全国で何位？",
-      "answer": "岡山県の県庁所在市の有価証券の現在高は2025年に461万円で、47都道府県中9位です。2002年は270万円でした。"
+      "question": "岡山県の平均貯蓄率は全国で何位？",
+      "answer": "勤労者世帯の平均貯蓄率は2025年に36.5%で、47都道府県中23位です。1975年は15.8%でした。"
     },
     {
-      "question": "岡山県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "岡山県の預貯金が金融資産に占める割合は2019年に63.3%で、47都道府県中36位です。割合の大きい順では下位にあたります。"
+      "question": "岡山県の預貯金が金融資産に占める割合は？",
+      "answer": "2019年の預貯金が金融資産に占める割合は63.3%で、47都道府県中36位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,445万円で、20位でした。"
+    }
+  ],
+  "chapters": [
+    {
+      "key": "financial-assets-and-portfolio",
+      "body": "貯蓄の総額は全国の中ほどですが、預貯金の割合は小さい方で、生命保険などと有価証券は中ほどです。預貯金が63.3%、生命保険などが22.9%、有価証券が12.9%と、預貯金以外にも分かれて持たれています。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-assets-balance-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "current-securities-balance-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
+    },
+    {
+      "key": "capital-city-savings-debt",
+      "body": "県庁所在市では、貯蓄は中ほどなのに、負債は大きい方で、住宅・土地のための負債も大きい方です。負債の900万円と住宅・土地のための負債の743万円は、どちらも2025年が最も大きい値です。",
+      "basedOn": [
+        {
+          "rankingKey": "household-savings-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-debt-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-securities-balance",
+          "yearCode": "2025"
+        },
+        {
+          "rankingKey": "household-housing-debt-balance",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "savings-rate-trend",
+      "body": "勤労者世帯の平均貯蓄率は全国の中ほどで、最初の1975年の15.8%から増えています。最も大きかったのは2020年の37.2%で、最も小さかった2014年の7.4%から大きく戻った位置にあります。",
+      "basedOn": [
+        {
+          "rankingKey": "avg-savings-rate-worker-households",
+          "yearCode": "2025"
+        }
+      ]
+    },
+    {
+      "key": "financial-debt-and-housing-loans",
+      "body": "二人以上世帯の負債は全国の中ほどの水準で、その内訳では住宅・土地のための負債の割合も中ほどです。ただ、金融負債のうち86.9%を住宅・土地のための負債が占めています。",
+      "basedOn": [
+        {
+          "rankingKey": "financial-debt-balance",
+          "yearCode": "2019"
+        },
+        {
+          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
+          "yearCode": "2019"
+        }
+      ]
     }
   ]
 }

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "commuters-using-two-modes",
+  "yKey": "commuters-within-own-municipality",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/commuters-using-two-modes/values.json × r2:app/ranking/commuters-within-own-municipality/values.json",
+  "label": "自宅外通勤・通学者数と自市区町村内通勤・通学者数",
+  "pearsonR": 0.833365718435304,
+  "axes": {
+    "x": {
+      "metricKey": "commuters-using-two-modes",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "commuters-within-own-municipality",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

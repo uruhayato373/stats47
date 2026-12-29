@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "potato-harvest-volume",
+  "yKey": "eggplant-harvest-volume",
+  "xYear": "2022年",
+  "yYear": "2022年",
+  "year": "2022",
+  "unit": "t × t",
+  "source": "r2:app/ranking/potato-harvest-volume/values.json × r2:app/ranking/eggplant-harvest-volume/values.json",
+  "label": "じゃがいもの収穫量となすの収穫量",
+  "pearsonR": -0.10338841841982482,
+  "axes": {
+    "x": {
+      "metricKey": "potato-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "eggplant-harvest-volume",
+      "year": "2022年",
+      "proof": "values"
+    }
+  }
+}
