@@ -1,0 +1,31 @@
+{
+  "kind": "scatter",
+  "xKey": "census-population-change-rate-5y",
+  "yKey": "vacant-housing-rate-for-rent",
+  "xYear": "2025年",
+  "yYear": "2023年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/municipalities/ranking/census-population-change-rate-5y/values.json × r2:app/municipalities/ranking/vacant-housing-rate-for-rent/values.json",
+  "displaySources": [
+    {
+      "label": "国勢調査"
+    },
+    {
+      "label": "住宅・土地統計調査"
+    }
+  ],
+  "label": "岐阜県 5年間の人口増減率と賃貸用の空き家率",
+  "pearsonR": 0.726037001861063,
+  "expectedPointCount": 31,
+  "axes": {
+    "x": {
+      "year": "2025年",
+      "proof": "manifest"
+    },
+    "y": {
+      "year": "2025年",
+      "proof": "manifest"
+    }
+  }
+}
