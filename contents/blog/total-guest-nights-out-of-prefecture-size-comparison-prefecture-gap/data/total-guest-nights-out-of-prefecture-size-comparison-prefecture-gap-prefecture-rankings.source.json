@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "total-guest-nights-out-of-prefecture",
+  "year": "2024",
+  "unit": "人泊",
+  "label": "延べ宿泊者数（県外）",
+  "source": "r2:app/ranking/total-guest-nights-out-of-prefecture/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug total-guest-nights-out-of-prefecture-size-comparison-prefecture-gap --keys total-guest-nights-out-of-prefecture --year 2024"
+}

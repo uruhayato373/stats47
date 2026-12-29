@@ -5876,3 +5876,13 @@ b3001-gC03-a1-12291118,2026-12-29,cold-medicine-consumption-expenditure-five-yea
 b3001-gC03-a1-12291118,2026-12-29,interest-tax-grant-municipal-five-year-change-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,35482,13442,0.2763,pass,PASS,98
 b3001-gC03-a1-12291118,2026-12-29,urban-planning-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,low,3,2,51208,12065,0.3255,pass,REVISE,86
 b3001-gC03-a1-12291118,2026-12-29,two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,low,2,2,36598,10770,0.2541,pass,REVISE,78
+b3001-gC03-b1-12291157,2026-12-29,public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42630,24244,0.4129,pass,PASS,176
+b3001-gC03-b1-12291157,2026-12-29,residence-since-birth-ratio-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42282,28507,0.4542,pass,PASS,202
+b3001-gC03-b1-12291157,2026-12-29,public-assistance-started-households-other-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,65829,31066,0.5740,pass,PASS,215
+b3001-gC03-b1-12291157,2026-12-29,started-building-construction-cost-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,80336,33198,0.6533,pass,PASS,225
+b3001-gC03-b1-12291157,2026-12-29,public-museum-count-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42374,30424,0.4737,pass,PASS,225
+b3001-gC03-b1-12291157,2026-12-29,university-students-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,1,1,21197,7784,0.1626,pass,PASS,58
+b3001-gC03-b1-12291157,2026-12-29,total-guest-nights-out-of-prefecture-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42354,15158,0.3210,pass,PASS,107
+b3001-gC03-b1-12291157,2026-12-29,total-guest-nights-business-hotel-four-groups-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,62754,40506,0.6561,pass,PASS,287
+b3001-gC03-b1-12291157,2026-12-29,two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,40340,15714,0.3185,pass,PASS,114
+b3001-gC03-b1-12291157,2026-12-29,urban-planning-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,32639,16956,0.3001,reject,,125

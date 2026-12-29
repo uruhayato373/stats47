@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "residence-since-birth-ratio",
+  "yKey": "residence-under-5-years-ratio",
+  "xYear": "2025年",
+  "yYear": "2025年",
+  "year": "2025",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/residence-since-birth-ratio/values.json × r2:app/ranking/residence-under-5-years-ratio/values.json",
+  "label": "生まれたときから同じ場所に住む人の割合と今の場所に住んで5年未満の人の割合",
+  "pearsonR": -0.8106420469671518,
+  "axes": {
+    "x": {
+      "metricKey": "residence-since-birth-ratio",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "residence-under-5-years-ratio",
+      "year": "2025年",
+      "proof": "values"
+    }
+  }
+}
