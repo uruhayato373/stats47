@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 文化庁の文化財件数 (Excel 5 本)・環境省の温泉利用状況 (PDF)・文化庁の宗教年鑑 (PDF) から、文化・観光の 12 指標の 47 県の値を作る。
+ * 文化庁の文化財件数 (Excel 5 本)・環境省の温泉利用状況 (PDF)・文化庁の宗教年鑑 (PDF) から、文化・観光の 16 指標の 47 県の値を作る。
  *
  * 原本は取得定義 (data/open-data/fetch/recipes.json) で集めて SHA-256 を台帳に記録した写しを復元して読む
  * (手元の写し .local/r2/open-data/raw、または非公開 R2)。表の読み方と検算は lib/parse-culture-tourism.mjs。
@@ -39,6 +39,10 @@ export const METRICS = {
   'registered-tangible-cultural-property-building-count': { datasetId: BUNKA },
   'traditional-building-preservation-district-count': { datasetId: BUNKA },
   'historic-site-scenic-natural-monument-count': { datasetId: BUNKA },
+  'historic-site-count': { datasetId: BUNKA },
+  'place-of-scenic-beauty-count': { datasetId: BUNKA },
+  'natural-monument-count': { datasetId: BUNKA },
+  'important-intangible-folk-cultural-property-count': { datasetId: BUNKA },
   'onsen-spring-area-count': { datasetId: ONSEN, onsenItem: 'springAreas' },
   'onsen-source-count': { datasetId: ONSEN, onsenItem: 'sources' },
   'onsen-flow-rate': { datasetId: ONSEN, onsenItem: 'flow' },
@@ -87,7 +91,7 @@ async function restoreDataset({ root, scratch, datasetId, version, localSource, 
   return Object.fromEntries(entry.files.map((f) => [decodeURIComponent(new URL(f.url).pathname.split('/').pop()), localKey(scratch, f.key)]));
 }
 
-/** 文化庁 Excel → 5 指標。年は表の日付の年 (2026-12-01 現在 → 2026)。 */
+/** 文化庁 Excel → 9 指標。年は表の日付の年 (2026-12-01 現在 → 2026)。 */
 export async function buildBunka({ files, configs }) {
   const get = (n) => fs.readFileSync(files[`94472101_0${n}.xlsx`]);
   const parsed = await parseBunkaCounts({ 1: get(1), 2: get(2), 3: get(3), 4: get(4), 5: get(5) });

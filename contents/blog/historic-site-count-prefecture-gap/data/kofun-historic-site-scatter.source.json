@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "kofun-count",
+  "yKey": "historic-site-count",
+  "year": "x:2021/y:2026",
+  "source": "r2:app/stats/{kofun-count,historic-site-count}/values.json",
+  "pearsonR": 0.43,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 古墳の数・縦軸 史跡の件数) で計算した",
+  "upstream": "文化庁「周知の埋蔵文化財包蔵地数」・文化庁「国宝・重要文化財等都道府県別指定件数一覧」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "kofun-count",
+      "year": "2021年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "historic-site-count",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}
