@@ -1852,6 +1852,7 @@ updated: 2026-12-15
 - **観測 (2026-12-28)** 公開一覧を作る generate-known-ranking-keys.ts は app/stats の値だけを確かめ、ページが読む app/ranking/<key>/values.json を確かめない。値が無いまま一覧に載るとページは例外で500になる (population-weighted-density を手元で開いて確認)。配信用の値の有無も条件に足す。あわせて ranking-ogp-new-keys.yml が 2026-12-26 11:39 に定期実行6本とまとめて手動停止されていて、公開一覧を develop に入れても画像が自動で作られない。停止の理由の記録は見つからず、19指標の画像は generate-ogp-images.yml で作った
 - **観測 (2026-12-28)** 公開一覧の検査漏れは直した。generate-known-ranking-keys.ts は、ページが読む配信用の値 (app/ranking/<key>/values.json) も無ければ載せない (判定は r2-presence.ts の checkRankingPublishable、テスト5件)。公開中の5,294件で作り直して増減0件。残りは ranking-ogp-new-keys.yml の手動停止の扱い
 - **観測 (2026-12-29)** 2026-12-29: 管理画面 /site/rankings の HTML が 14.7MB あり (開発サーバーを curl で実測)、admin の e2e を並列で流すと 90 秒の時間切れで落ちた。単独なら 2〜7 秒で通る。一覧の渡し方を軽くする
+- **観測 (2026-12-29)** develop の 0fa53920c2 から Catalog Gates の area-year-entrypoint が落ちている (run 52413038410)。apps/remotion/scripts/pipeline/finance-explainer.ts の padStart(2) 2 か所と県コード '12' の直書きが原因。再現: node packages/area/scripts/check-area-year-entrypoint.mjs。このファイルは feat/sns-formats-0118 で編集中なので、その枝で packages/area の関数へ置き換える
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
