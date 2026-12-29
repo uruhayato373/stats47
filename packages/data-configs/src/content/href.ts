@@ -17,6 +17,10 @@ const HREF_ROUTE_IDS = {
   ranking: 'route:ranking:rankingKey',
   theme: 'route:theme:themeSlug',
   area: 'route:area:areaCode',
+  // 県のページから分けた子ページ (AREA-PAGE-SPLIT-01)
+  'area-no1': 'route:area-no1:areaCode',
+  'area-food': 'route:area-food:areaCode',
+  'area-databook': 'route:area-databook:areaCode',
   'area-theme': 'route:area-theme:areaCode:themeSlug',
   // 県内の市区町村を比べる (2026-10-31 IA-REGION-THEME-01)
   'area-theme-cities': 'route:area-theme-cities:areaCode:themeSlug',

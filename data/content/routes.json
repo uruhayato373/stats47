@@ -135,6 +135,30 @@
       "scope": "municipalities"
     },
     {
+      "id": "route:area-no1:areaCode",
+      "kind": "area-no1",
+      "pattern": "/areas/[areaCode]/no1",
+      "parameters": [
+        "areaCode"
+      ]
+    },
+    {
+      "id": "route:area-food:areaCode",
+      "kind": "area-food",
+      "pattern": "/areas/[areaCode]/food",
+      "parameters": [
+        "areaCode"
+      ]
+    },
+    {
+      "id": "route:area-databook:areaCode",
+      "kind": "area-databook",
+      "pattern": "/areas/[areaCode]/databook",
+      "parameters": [
+        "areaCode"
+      ]
+    },
+    {
       "id": "route:area-theme:areaCode:themeSlug",
       "kind": "area-theme",
       "pattern": "/areas/[areaCode]/[themeSlug]",

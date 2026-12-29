@@ -47,13 +47,19 @@ const CATEGORY_INDEX_HUB_PAGES = ['src/app/ranking/page.tsx'];
  * 右レールを持たないページ。都道府県ページは目次を h1 下のリンクの並びへ移し、右レールを撤去した
  * (2026-10-28 template-audit 2 巡目)。
  */
-const NO_RIGHT_RAIL_PAGES = ['src/app/areas/[areaCode]/page.tsx'];
+const NO_RIGHT_RAIL_PAGES = [
+  'src/app/areas/[areaCode]/page.tsx',
+  'src/app/areas/[areaCode]/no1/page.tsx',
+  'src/app/areas/[areaCode]/food/page.tsx',
+  'src/app/areas/[areaCode]/databook/page.tsx',
+  'src/features/area-profile/components/AreaSubPage.tsx',
+];
 
 // AREA-TOC-MOBILE-01 (2026-10-26 オーナー決定): 県の目次は節が多いので、1 行の横スクロールにせず折り返して全件を出す
-it('都道府県ページの目次は折り返すリンクの並び (LinkRowNav wrap) で全ての節を出す', () => {
-  const source = read('src/app/areas/[areaCode]/page.tsx');
-  // 昔話と伝説は書いた県にだけ出すので、目次の項目は areaDatabookTocItems が節の一覧から作る (ae1bfbc54)
-  const itemsIndex = source.indexOf('items={areaDatabookTocItems(areaCode)}');
+// 節の一覧は 2026-12-29 に県のトップからデータブックのページへ移した (AREA-PAGE-SPLIT-01)
+it('県のデータブックの目次は折り返すリンクの並び (LinkRowNav wrap) で全ての節を出す', () => {
+  const source = read('src/app/areas/[areaCode]/databook/page.tsx');
+  const itemsIndex = source.indexOf('items={TOC_ITEMS}');
   expect(itemsIndex).toBeGreaterThan(-1);
   const tocTag = source.slice(source.lastIndexOf('<', itemsIndex), source.indexOf('/>', itemsIndex));
   expect(tocTag).toContain('<LinkRowNav');

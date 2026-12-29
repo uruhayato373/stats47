@@ -512,6 +512,8 @@ export type NavSurface =
   | 'ranking_correlation'
   | 'ranking_related'
   | 'area_databook'
+  // 県のページと子ページ (全国1位・特産品と食・データブック) の行き来 (2026-12-29 値追加・AREA-PAGE-SPLIT-01。登録済み dimension の値追加)
+  | 'area_pages'
   | 'category_ranking_list'
   | 'geo_source_list'
   // 市区町村の回遊 (2026-10-21 値追加・MUNI-PAGE-QUALITY-01。登録済み dimension の値追加):

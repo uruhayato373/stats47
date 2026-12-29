@@ -10,6 +10,11 @@ const AREA_PAGE = readFileSync(
   'utf8'
 );
 
+const AREA_DATABOOK_PAGE = readFileSync(
+  resolve(process.cwd(), 'src/app/areas/[areaCode]/databook/page.tsx'),
+  'utf8'
+);
+
 describe('AdSense pause affiliate routing contract', () => {
   it('does not bring back the removed Rakuten furusato card or the older banners', () => {
     expect(AREA_PAGE).not.toContain('FurusatoNozeiCard');
@@ -21,6 +26,9 @@ describe('AdSense pause affiliate routing contract', () => {
   // 2026-11-03: 県の本文の AdSense は広告の段 (AdRow) に入れた。AdSense を止めると composeAdRows が AdSense の枠を落とす
   it('preserves the AdSense branch for a one-switch rollback', () => {
     expect(AREA_PAGE).toContain('composeAdRows(');
-    expect(AREA_PAGE).toContain('[AREA_DATABOOK_ROW_1, AREA_DATABOOK_ROW_2, AREA_DATABOOK_ROW_3, AREA_AFTER_DATABOOK, AREA_END]');
+    expect(AREA_PAGE).toContain('[AREA_AFTER_DATABOOK, AREA_END]');
+    // データブックの節の前の 3 段は、節と一緒にデータブックのページへ移した (AREA-PAGE-SPLIT-01)
+    expect(AREA_DATABOOK_PAGE).toContain('composeAdRows(');
+    expect(AREA_DATABOOK_PAGE).toContain('[AREA_DATABOOK_ROW_1, AREA_DATABOOK_ROW_2, AREA_DATABOOK_ROW_3]');
   });
 });
