@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employment-insurance-covered-establishment-count",
+  "yKey": "workers-compensation-insurance-covered-workers",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "所 × 人",
+  "source": "r2:app/ranking/employment-insurance-covered-establishment-count/values.json × r2:app/ranking/workers-compensation-insurance-covered-workers/values.json",
+  "label": "雇用保険適用事業所数と労働者災害補償保険適用労働者数",
+  "pearsonR": 0.9806781939675834,
+  "axes": {
+    "x": {
+      "metricKey": "employment-insurance-covered-establishment-count",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "workers-compensation-insurance-covered-workers",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

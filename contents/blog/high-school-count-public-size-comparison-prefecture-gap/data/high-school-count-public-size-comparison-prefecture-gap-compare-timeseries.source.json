@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "high-school-count-public",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    },
+    {
+      "rankingKey": "high-school-count",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "校"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "高等学校数（公立）と高等学校数（総数）",
+  "unit": "校",
+  "year": "2024"
+}

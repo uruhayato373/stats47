@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "foreign-suspect-cases-disposed-count",
+  "year": "2024",
+  "unit": "人",
+  "label": "外国人被疑事件既済人員",
+  "source": "r2:app/ranking/foreign-suspect-cases-disposed-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug foreign-suspect-cases-disposed-count-difference-basics --keys foreign-suspect-cases-disposed-count --year 2024"
+}

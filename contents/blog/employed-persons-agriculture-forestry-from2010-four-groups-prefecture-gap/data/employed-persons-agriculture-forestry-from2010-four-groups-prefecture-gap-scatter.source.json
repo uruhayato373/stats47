@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "employed-persons-agriculture-forestry-from2010",
+  "yKey": "employed-persons-fishery-from2010",
+  "xYear": "2020年",
+  "yYear": "2020年",
+  "year": "2020",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/employed-persons-agriculture-forestry-from2010/values.json × r2:app/ranking/employed-persons-fishery-from2010/values.json",
+  "label": "就業者数（農業、林業）と就業者数（漁業）",
+  "pearsonR": 0.6004683369543607,
+  "axes": {
+    "x": {
+      "metricKey": "employed-persons-agriculture-forestry-from2010",
+      "year": "2020年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "employed-persons-fishery-from2010",
+      "year": "2020年",
+      "proof": "values"
+    }
+  }
+}

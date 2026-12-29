@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "employees-pension-covered-establishment-count",
+  "year": "2022",
+  "unit": "所",
+  "label": "厚生年金保険適用事業所数",
+  "source": "r2:app/ranking/employees-pension-covered-establishment-count/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug employees-pension-covered-establishment-count-similar-pairs-prefecture-gap --keys employees-pension-covered-establishment-count --year 2022"
+}

@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "fire-station-count",
+  "yKey": "volunteer-fire-corps-branch-count",
+  "xYear": "2024年度",
+  "yYear": "2024年度",
+  "year": "2024",
+  "unit": "署 × 団",
+  "source": "r2:app/ranking/fire-station-count/values.json × r2:app/ranking/volunteer-fire-corps-branch-count/values.json",
+  "label": "消防本部・署数と消防分団数",
+  "pearsonR": 0.6893673676821304,
+  "axes": {
+    "x": {
+      "metricKey": "fire-station-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "volunteer-fire-corps-branch-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

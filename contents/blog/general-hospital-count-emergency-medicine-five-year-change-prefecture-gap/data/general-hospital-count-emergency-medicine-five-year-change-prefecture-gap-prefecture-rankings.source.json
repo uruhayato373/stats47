@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "general-hospital-count-emergency-medicine",
+  "year": "2023",
+  "unit": "施設",
+  "label": "診療科目別一般病院数",
+  "source": "r2:app/ranking/general-hospital-count-emergency-medicine/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug general-hospital-count-emergency-medicine-five-year-change-prefecture-gap --keys general-hospital-count-emergency-medicine --year 2023"
+}

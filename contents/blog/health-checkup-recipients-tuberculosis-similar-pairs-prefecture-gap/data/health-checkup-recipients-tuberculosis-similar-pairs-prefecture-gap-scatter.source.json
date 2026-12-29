@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "health-checkup-recipients-tuberculosis",
+  "yKey": "infant-health-guidance-count-health-center",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/health-checkup-recipients-tuberculosis/values.json × r2:app/ranking/infant-health-guidance-count-health-center/values.json",
+  "label": "健康診断受診者数（保健所及び市区町村実施分）と乳幼児保健指導数",
+  "pearsonR": 0.8596359732726919,
+  "axes": {
+    "x": {
+      "metricKey": "health-checkup-recipients-tuberculosis",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "infant-health-guidance-count-health-center",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
