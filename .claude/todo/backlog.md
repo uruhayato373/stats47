@@ -126,6 +126,7 @@ updated: 2026-12-15
 - **観測 (2026-12-25)** 2026-12-25 公開中の long-commute-telework-potential が単位「普通世帯千世帯対」を%と取り違え、10 倍の値 (埼玉 38%。正しくは 3.8%) を載せている。差し替え稿を作成中。同じ取り違えを公開記事 1,070 本で調べ、ほかに見つからなかった (20 本は取得できず未確認)
 - **観測 (2026-12-29)** 下書き25本の回収 (ブランチ content/outbox-recovery の 50d2368313、未公開): 13本が検査合格・審査 PASS (改稿6・新規7)、kiwi は既存へ統合、11本は取り下げの候補。公開中の誤り: retail-establishments-by-prefecture は人口10万人当たりの値が10分の1 (98.3店。正しくは1,005.7)、future-population-tokyo-paradox に ‰ 表記の転入超過率が残る (2本とも改稿に修正を含む)、prefecture-salary-gap-career に広告の印か TODO の注記が2行残る。births-decline-women-or-rate は1語の修正で審査が PASS と REVISE の間を往復し7回目で PASS なので、公開前に人の目で読む
 - **観測 (2026-12-29)** ブランチ content/blog1000-next (手元だけ・未 push) に未公開の記事をまとめた: 新しい1,010本と、下書きから回収した13本 (新規7・改稿6)。全件で審査 PASS・品質検査合格・写真の割り当て済み・リンク先200。テーマ解説 470 ページ分も取り込み済みで、公開は効果測定の判定日 (2027-01-07、漁業は 02-11) の後にする。公開時にやること: 待ち行列 topic-queue の finance-cards 15件を done へ、公開した記事を articles 台帳へ。送り箱に残る下書き12本 (REVISE か審査なし) は取り下げを推奨し、消していない
+- **観測 (2026-12-29)** content/blog1000-next に develop (d12f817fc4) を取り込んだ (c6562a5894)。develop に足された県別の記事16本 (城館跡・古墳・酒蔵など) と新しい1,010本に題材の重なりは無い。16本は審査 PASS・published: false だが、写真の割り当て (background-reuse.json) がまだ無い
 
 ### [DATA-SALES-YEAREND-2026-01] データ販売の年内の残り 11 件を 12/31 までに終える
 タグ: [収益化] [種類:改善] [実行:対話] [起票:2026-12-22] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -1877,6 +1878,7 @@ updated: 2026-12-15
 - **観測 (2026-12-29)** 2026-12-29: 管理画面 /site/rankings の HTML が 14.7MB あり (開発サーバーを curl で実測)、admin の e2e を並列で流すと 90 秒の時間切れで落ちた。単独なら 2〜7 秒で通る。一覧の渡し方を軽くする
 - **観測 (2026-12-29)** core.hooksPath が空で、Mac の本体と worktree のコミットで .husky/pre-commit が動いていない (git config core.hooksPath の出力が空、.git/hooks も空)。local-environment.md の記述と合わない。npm の prepare で設定するか、設定し忘れを検査で知らせる
 - **観測 (2026-12-29)** develop の 0fa53920c2 から Catalog Gates の area-year-entrypoint が落ちている (run 52413038410)。apps/remotion/scripts/pipeline/finance-explainer.ts の padStart(2) 2 か所と県コード '12' の直書きが原因。再現: node packages/area/scripts/check-area-year-entrypoint.mjs。このファイルは feat/sns-formats-0118 で編集中なので、その枝で packages/area の関数へ置き換える
+- **観測 (2026-12-29)** develop の Develop Quality Gate で Unit Tests が落ちている (run 52492167186、packages は 52421838262 から)。(1) 合成の調査 id が 44 種の上限に対し 55 種。12/29 に足した県の特徴の指標 (城館跡・火山・酒蔵など) の出典が未登録で、調査マスタか対応表の administrativeSources への登録が要る。再現: cd packages/data-configs && npx vitest run src/provenance/survey-master-consistency.test.ts。(2) 県ページの広告枠 area-row-1 と記事内広告の順が台帳と逆で、隣り合わせの理由も無い (ad6fd9951d で画面を分けた後)。再現: cd apps/web && npx vitest run src/lib/__tests__/ad-placements.test.ts
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
