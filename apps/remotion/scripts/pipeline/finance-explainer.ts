@@ -20,6 +20,7 @@ const cache = path.join(os.tmpdir(), 'stats47-finance-explainer');
 const VOICE = 'http://127.0.0.1:50021';
 const SPEAKER = 13;
 const SPEED = 1.04;
+const UPLOAD_LIMIT = 9_900_000;
 const CREDIT = 'VOICEVOX:青山龍星';
 const YEARS = ['2020', '2021', '2022', '2023', '2024'];
 const LAST = '2024';
@@ -263,8 +264,12 @@ async function main() {
     }
     const file = path.join(out, 'finance-black-but-tight.mp4');
     const silent = path.join(cache, 'silent.mp4');
-    await renderMedia({ ...options, composition, codec: 'h264', crf: 20, outputLocation: silent, muted: true, concurrency: 6 });
+    await renderMedia({ ...options, composition, codec: 'h264', crf: 18, imageFormat: 'png', x264Preset: 'slow', outputLocation: silent, muted: true, concurrency: 6 });
     execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', silent, '-i', track(wavs, seconds), '-map', '0:v', '-map', '1:a', '-c', 'copy', '-movflags', '+faststart', file]);
+    // ブラウザの道具が渡せるのは 10MB まで。エージェントが YouTube Studio へ上げられるよう、AV1 の軽い版も作る。
+    const upload = file.replace('.mp4', '-upload.mp4');
+    execFileSync('ffmpeg', ['-y', '-v', 'error', '-i', file, '-c:v', 'libsvtav1', '-preset', '5', '-crf', '47', '-g', '300', '-svtav1-params', 'scm=1:tune=0', '-af', 'volume=-2dB', '-c:a', 'aac', '-b:a', '56k', '-movflags', '+faststart', upload], { stdio: ['ignore', 'ignore', 'inherit'] });
+    need(fs.statSync(upload).size < UPLOAD_LIMIT, 'アップロード用が大きすぎます ' + fs.statSync(upload).size);
     const inputs = ['apps/web/src/features/local-finance-dashboard/data/finance-cards.json', ...Array.from({ length: PREFECTURE_COUNT }, (_, i) => `apps/web/public/finance-cards/cities/${String(i + 1).padStart(2, '0')}.json`)];
     fs.writeFileSync(path.join(out, 'evidence/finance-black-but-tight.json'), JSON.stringify({ generatedAt: new Date().toISOString(), sha256: sha(file), seconds, credit: CREDIT, facts: data, scenes, inputs: Object.fromEntries(inputs.map((f) => [f, sha(path.join(root, f))])) }, null, 2) + '\n');
     console.log('OK', file);
