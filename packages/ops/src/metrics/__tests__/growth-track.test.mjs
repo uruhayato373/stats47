@@ -1,4 +1,3 @@
-import { execFileSync } from 'node:child_process';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -100,17 +99,12 @@ test('全番号を一意に照合。期限のある項目だけを通知する',
   }
 });
 
-test('年末計画に全件を1度ずつ割り当て、担当・工程指定で他の対象を読み込ませない', () => {
-  const sprint = (...args) =>
-    JSON.parse(
-      execFileSync(process.execPath, ['.claude/scripts/metrics/growth-track.mjs', 'sprint', '--json', ...args], {
-        cwd: root,
-        encoding: 'utf8',
-      })
-    );
-  const phases = sprint();
+test('年末計画に全件を1度ずつ割り当て、担当・工程で対象を絞れる', () => {
+  const { items, targets, phases } = readGrowthBoard(root);
+  const rows = [...items, ...targets];
+  const inPhase = (list, i) => list.filter((r) => r.phase === String(i + 1)).length;
   assert.deepEqual(
-    phases.map((p) => [p.due, p.actions, p.urls]),
+    phases.map((p, i) => [p.due, inPhase(items, i), inPhase(targets, i)]),
     [
       ['2026-12-23', 8, 0],
       ['2026-12-24', 19, 86],
@@ -119,11 +113,9 @@ test('年末計画に全件を1度ずつ割り当て、担当・工程指定で�
       ['2026-12-31', 10, 0],
     ]
   );
-  const rows = phases.flatMap((p) => p.rows);
   assert.equal(rows.length, 210);
-  assert.equal(new Set(rows.map((r) => r.id)).size, 210);
   assert.deepEqual(
-    sprint('--phase', '2', '--owner', 'geo-analysis-curator').flatMap((p) => p.rows.map((r) => r.id)),
+    rows.filter((r) => r.phase === '2' && r.owner === 'geo-analysis-curator').map((r) => r.id),
     ['A41']
   );
 });

@@ -2,6 +2,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { datasetDir, datasetPath } from '../../../../config/datasets.mjs';
 import { adYield28d } from './adsense-revenue.mjs';
+import { readCsvParts } from './lib/csv-parts.cjs';
 import { parseCsv } from './lib/measurement-cycle.mjs';
 import { addDays, isoWeekOf, isoWeekRange, jstDateOf, EFFECT_WINDOW_DAYS } from './periods.mjs';
 
@@ -173,7 +174,7 @@ export function readGrowthBoard(root, today = jstDateOf()) {
           a.plan &&
           /^P[012]$/.test(a.priority) &&
           /^[a-z0-9-]+$/.test(a.owner) &&
-          existsSync(join(root, '.claude/agents', a.owner + '.md'))
+          existsSync(join(root, datasetDir('agent.definitions'), a.owner + '.md'))
       ),
     '74 施策の欠落・担当不明'
   );
@@ -214,7 +215,7 @@ export function readGrowthBoard(root, today = jstDateOf()) {
   const path = gsc + '/' + week + '/pages.csv';
   const pages = new Map();
   if (metrics.clicks !== null && existsSync(join(root, path))) {
-    for (const row of parseCsv(read(path))) if (numeric(row.clicks)) pages.set(row.page, Number(row.clicks));
+    for (const row of parseCsv(readCsvParts(join(root, path)))) if (numeric(row.clicks)) pages.set(row.page, Number(row.clicks));
   } else metrics.warnings.push('URL 別計測なし');
   function project(row, phase) {
     const entries = events.filter((e) => e.id === row.id);

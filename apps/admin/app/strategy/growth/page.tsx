@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Button, Collapsible, CollapsibleContent, CollapsibleTrigger, Input, NativeSelect } from '@stats47/components';
+import { SITE } from '@stats47/types';
 import { labels, readGrowthBoard, TARGET, type Entry } from '@stats47/ops/metrics/growth-track.mjs';
 import { Cell, DataTable, Row, StatCard, StatusBadge } from '@/components/admin-ui';
 import { Grid, Section } from '@/components/layout-primitives';
@@ -31,7 +32,7 @@ function Detail({ row, original }: { row: Entry; original?: string }) {
         </StatusBadge>
         <span>{row.id}</span>
         <span className="min-w-0 flex-1 break-all font-medium">
-          {'title' in row ? row.title : row.url.replace('https://stats47.jp', '')}
+          {'title' in row ? row.title : row.url.replace(SITE.origin, '')}
         </span>
         <span className="text-muted-foreground">
           {row.overdue && '期限超過 '}
