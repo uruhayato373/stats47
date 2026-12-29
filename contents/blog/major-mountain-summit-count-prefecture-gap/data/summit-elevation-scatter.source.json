@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "highest-point-elevation",
+  "yKey": "major-mountain-summit-count",
+  "year": "x:2025/y:2026",
+  "source": "r2:app/stats/{highest-point-elevation,major-mountain-summit-count}/values.json",
+  "pearsonR": 0.63,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 最高地点の標高・縦軸 主な山の山頂の数) で計算した",
+  "upstream": "国土地理院「都道府県の最高地点」「日本の主な山岳標高」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "highest-point-elevation",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "major-mountain-summit-count",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}
