@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "started-building-construction-cost",
+  "year": "2024",
+  "unit": "万円",
+  "label": "着工建築物工事費予定額",
+  "source": "r2:app/ranking/started-building-construction-cost/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug started-building-construction-cost-peak-year-prefectures --keys started-building-construction-cost --year 2024"
+}
