@@ -11,6 +11,7 @@
     "review-sns": "tsx scripts/pipeline/review-sns.tsx",
     "review-map-motion": "tsx scripts/pipeline/map-motion.ts",
     "review-formats": "tsx scripts/pipeline/formats.ts",
+    "review-finance": "tsx scripts/pipeline/finance-explainer.ts",
     "review-videos": "tsx scripts/pipeline/render-review-videos.ts",
     "test": "vitest run --config vitest.config.mts",
     "test:geo-x-layout": "vitest run --config vitest.config.mts",

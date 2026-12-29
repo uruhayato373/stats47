@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "island-count",
+  "year": "2022",
+  "unit": "島",
+  "label": "島の数",
+  "readerLabel": "島の数",
+  "transform": "all47 (svg-builder が上位5+下位5を抽出)",
+  "source": "r2:app/ranking/island-count/values.json",
+  "upstream": "metric config (packages/data-configs) → e-Stat → R2 app/ranking",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug island-count-prefecture-gap --keys island-count --data-name island-count-prefecture-gap-prefecture-rankings",
+  "fetchedAt": "2026-12-29T00:15:15.110Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

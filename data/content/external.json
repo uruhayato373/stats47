@@ -5541,6 +5541,94 @@
       ]
     },
     {
+      "id": "sns:1205",
+      "kind": "sns",
+      "key": "1205",
+      "title": "古い町並みを歩くなら、どの県へ？",
+      "href": "https://x.com/stats47jp373/status/2135574870327173601",
+      "published": true,
+      "rankingKeys": [
+        "traditional-building-preservation-district-count"
+      ]
+    },
+    {
+      "id": "sns:1206",
+      "kind": "sns",
+      "key": "1206",
+      "title": "国宝の指定件数、東京293件、京都242件、奈良208件。",
+      "href": "https://x.com/stats47jp373/status/2135691919921418364",
+      "published": true,
+      "rankingKeys": [
+        "national-treasure-count"
+      ]
+    },
+    {
+      "id": "sns:1207",
+      "kind": "sns",
+      "key": "1207",
+      "title": "北海道の生乳生産量は約432万t。ほかの46都府県を合わせた約310万tを上回ります。",
+      "href": "https://x.com/stats47jp373/status/2135937255856390641",
+      "published": true,
+      "rankingKeys": [
+        "raw-milk-production"
+      ]
+    },
+    {
+      "id": "sns:1208",
+      "kind": "sns",
+      "key": "1208",
+      "title": "大阪と北海道、旅館・ホテルの客室が多いのは？",
+      "href": "https://x.com/stats47jp373/status/2136054300631798194",
+      "published": true,
+      "rankingKeys": [
+        "inn-hotel-rooms"
+      ]
+    },
+    {
+      "id": "sns:1209",
+      "kind": "sns",
+      "key": "1209",
+      "title": "県の面積の8割以上が森林だったのは、高知県だけ。",
+      "href": "https://x.com/stats47jp373/status/2136299645232136660",
+      "published": true,
+      "rankingKeys": [
+        "forest-area-ratio"
+      ]
+    },
+    {
+      "id": "sns:1210",
+      "kind": "sns",
+      "key": "1210",
+      "title": "スキーやスノーボードをした人の割合は、北海道8.3%、長野7.8%。",
+      "href": "https://x.com/stats47jp373/status/2136416674366787776",
+      "published": true,
+      "rankingKeys": [
+        "sports-participation-rate-skiing"
+      ]
+    },
+    {
+      "id": "sns:1211",
+      "kind": "sns",
+      "key": "1211",
+      "title": "お寺の数が最も多いのは愛知県の4,480か所。",
+      "href": "https://x.com/stats47jp373/status/2136662033248436441",
+      "published": true,
+      "rankingKeys": [
+        "temple-count"
+      ]
+    },
+    {
+      "id": "sns:1212",
+      "kind": "sns",
+      "key": "1212",
+      "title": "初詣を前に、神社の数を地図にしました。",
+      "href": "https://x.com/stats47jp373/status/2136779054665572661",
+      "published": true,
+      "rankingKeys": [
+        "shrine-count"
+      ]
+    },
+    {
       "id": "sns:1215",
       "kind": "sns",
       "key": "1215",
@@ -5572,6 +5660,15 @@
       "rankingKeys": [
         "fiscal-strength-index-prefecture"
       ]
+    },
+    {
+      "id": "sns:1246",
+      "kind": "sns",
+      "key": "1246",
+      "title": "広島県の人口を山の高さにしました。",
+      "href": "https://www.instagram.com/reel/DhghwFyuEsK/",
+      "published": true,
+      "rankingKeys": []
     },
     {
       "id": "sns:126",
@@ -15000,6 +15097,46 @@
     {
       "from": "sns:1204",
       "to": "ranking:onsen-source-count",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1205",
+      "to": "ranking:traditional-building-preservation-district-count",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1206",
+      "to": "ranking:national-treasure-count",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1207",
+      "to": "ranking:raw-milk-production",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1208",
+      "to": "ranking:inn-hotel-rooms",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1209",
+      "to": "ranking:forest-area-ratio",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1210",
+      "to": "ranking:sports-participation-rate-skiing",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1211",
+      "to": "ranking:temple-count",
+      "relation": "uses"
+    },
+    {
+      "from": "sns:1212",
+      "to": "ranking:shrine-count",
       "relation": "uses"
     },
     {

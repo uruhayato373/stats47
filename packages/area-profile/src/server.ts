@@ -34,6 +34,8 @@ export type {
   DatabookMetricValue,
   DatabookAgriItem,
 } from "./types/databook-snapshot";
+export { readAreaTopRanksFromR2 } from "./repositories/read-area-top-ranks-snapshot";
+export type { AreaTopRankItem, AreaTopRanksSnapshot } from "./types/top-ranks-snapshot";
 export { AREA_DATABOOK_SCHEMA_VERSION } from "./types/databook-snapshot";
 export {
   assertAreaHighlightsHealthy,

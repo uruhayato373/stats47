@@ -383,6 +383,32 @@
       "themes": []
     },
     {
+      "metricKey": "beer-license-count",
+      "pageId": null,
+      "title": "ビールの製造免許場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.nta.go.jp/publication/statistics/kokuzeicho/sake2024/pdf/08_menkyojosu.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "026d0c62bf8d4bad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:beer-license-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "book-magazine-retail-establishments",
       "pageId": "ranking:book-magazine-retail-establishments",
       "title": "書籍・雑誌小売業事業所数",

@@ -1,0 +1,14 @@
+{
+  "kind": "ranking",
+  "rankingKey": "winery-count",
+  "year": "2024",
+  "unit": "か所",
+  "label": "ワイナリーの数",
+  "readerLabel": "ワイナリーの数",
+  "transform": "all47 (choropleth・値は ranking と同一)",
+  "source": "r2:app/ranking/winery-count/values.json",
+  "upstream": "国税庁「酒類製造業及び酒類卸売業の概況」",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug winery-count-prefecture-gap --keys winery-count --with-map",
+  "fetchedAt": "2026-12-29T00:37:03.904Z",
+  "generatedBy": "fetch-ranking-data-r2.mjs"
+}

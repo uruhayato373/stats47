@@ -8076,6 +8076,32 @@
       "themes": []
     },
     {
+      "metricKey": "shochu-license-count",
+      "pageId": null,
+      "title": "単式蒸留焼酎の製造免許場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.nta.go.jp/publication/statistics/kokuzeicho/sake2024/pdf/08_menkyojosu.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "026d0c62bf8d4bad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:shochu-license-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-mother-households-2-children",
       "pageId": "ranking:single-mother-households-2-children",
       "title": "子供が2人の母子世帯数",

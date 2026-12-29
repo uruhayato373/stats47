@@ -64,7 +64,7 @@ function findRow(ws, nameCol, label, from = 1) {
 const sum = (xs) => xs.reduce((a, b) => a + b, 0);
 
 /**
- * @param {{ 1: Buffer, 2: Buffer, 3?: Buffer, 4: Buffer, 5: Buffer }} files 94472101_01.xlsx …_05.xlsx のバイト列
+ * @param {{ 1: Buffer, 2: Buffer, 3: Buffer, 4: Buffer, 5: Buffer }} files 94472101_01.xlsx …_05.xlsx のバイト列
  * @returns {{ metrics: Record<string, Record<string, number>>, checks: Record<string, object>, date: string }}
  *   metrics[指標][5桁地域コード] = 件数
  */
@@ -125,6 +125,20 @@ export async function parseBunkaCounts(files) {
     checks['traditional-building-preservation-district-count'] = { prefectureSum: pub, nationalTotal: pub };
   }
 
+  // 3. 民俗文化財 (B 県名 S 重要有形民俗文化財 U 重要無形民俗文化財)。2 府県にまたがる物件は別の行で、県の行には入っていない
+  {
+    const ws = await sheetOf(files[3]);
+    assert.equal(compact(ws.getCell(6, colIndex('U')).value), '重要無形民俗文化財');
+    const out = {};
+    for (const [r, code] of prefectureRows(ws, 'B')) out[code] = cellNumber(ws.getCell(r, colIndex('U')), `3:U${r}`);
+    const multi = cellNumber(ws.getCell(findRow(ws, 'B', '2府県'), colIndex('U')), '3:2府県');
+    const pub = cellNumber(ws.getCell(findRow(ws, 'B', '合計'), colIndex('U')), '3:合計');
+    const sumPref = sum(Object.values(out));
+    assert.equal(sumPref + multi, pub, '3: 重要無形民俗文化財の県計の和 + 2府県 が合計と違う');
+    metrics['important-intangible-folk-cultural-property-count'] = out;
+    checks['important-intangible-folk-cultural-property-count'] = { prefectureSum: sumPref, multiPrefecture: multi, nationalTotal: pub };
+  }
+
   // 4. 史跡名勝天然記念物 (B 県名。右の表の計 U = 史跡 L-N + 名勝 O-Q + 天然記念物 R-T の 9 列の和。特別を含む)
   {
     const ws = await sheetOf(files[4]);
@@ -149,6 +163,21 @@ export async function parseBunkaCounts(files) {
       prefectureSum: sumPref, multiPrefecture: num(multi, 'U'), noPrefecture: num(undefinedRow, 'U'), nationalSubtotal: pub,
       grossCount: num(findRow(ws, 'B', '延べ件数'), 'U'),
     };
+
+    // 種別ごとの延べ件数。史跡かつ名勝の物件は史跡にも名勝にも数え、表の「延べ件数」の行と照らす
+    const gross = findRow(ws, 'B', '延べ件数');
+    for (const [key, cols, totalCol] of [
+      ['historic-site-count', 'LMNPS', 'L'],
+      ['place-of-scenic-beauty-count', 'OMPQT', 'O'],
+      ['natural-monument-count', 'RNQST', 'R'],
+    ]) {
+      const kind = (r) => sum(cols.split('').map((c) => num(r, c)));
+      const byCode = Object.fromEntries(rows.map(([r, code]) => [code, kind(r)]));
+      const prefectureSum = sum(Object.values(byCode));
+      assert.equal(prefectureSum + kind(multi) + kind(undefinedRow), num(gross, totalCol), `4: ${key} の県計の和が延べ件数と違う`);
+      metrics[key] = byCode;
+      checks[key] = { prefectureSum, multiPrefecture: kind(multi), noPrefecture: kind(undefinedRow), grossCount: num(gross, totalCol) };
+    }
   }
 
   // 5. 登録文化財 (A 県名 B 登録有形文化財 建造物)

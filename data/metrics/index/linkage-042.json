@@ -8385,6 +8385,32 @@
       "themes": []
     },
     {
+      "metricKey": "river-length",
+      "pageId": null,
+      "title": "川の長さの合計",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.mlit.go.jp/river/toukei_chousa/kasen_db/pdf/2026/4-1-3.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "e554968fed032f66"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:river-length",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sardine-consumption-expenditure",
       "pageId": "ranking:sardine-consumption-expenditure",
       "title": "いわし消費支出額",

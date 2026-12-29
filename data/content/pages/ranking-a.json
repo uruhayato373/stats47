@@ -114,6 +114,14 @@
       "published": true
     },
     {
+      "id": "ranking:active-volcano-count",
+      "kind": "ranking",
+      "key": "active-volcano-count",
+      "title": "活火山の数",
+      "href": "/ranking/active-volcano-count",
+      "published": false
+    },
+    {
       "id": "ranking:actual-expenditure-worker-households",
       "kind": "ranking",
       "key": "actual-expenditure-worker-households",
@@ -1258,6 +1266,14 @@
       "published": true
     },
     {
+      "id": "ranking:archaeological-site-count",
+      "kind": "ranking",
+      "key": "archaeological-site-count",
+      "title": "遺跡の数",
+      "href": "/ranking/archaeological-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:architect-annual-income",
       "kind": "ranking",
       "key": "architect-annual-income",
@@ -2058,6 +2074,14 @@
       "published": true
     },
     {
+      "id": "ranking:bathing-beach-count",
+      "kind": "ranking",
+      "key": "bathing-beach-count",
+      "title": "水浴場の数",
+      "href": "/ranking/bathing-beach-count",
+      "published": false
+    },
+    {
       "id": "ranking:bathroom-housing-ratio",
       "kind": "ranking",
       "key": "bathroom-housing-ratio",
@@ -2200,6 +2224,14 @@
       "title": "ビール消費量",
       "href": "/ranking/beer-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:beer-license-count",
+      "kind": "ranking",
+      "key": "beer-license-count",
+      "title": "ビールの製造免許場の数",
+      "href": "/ranking/beer-license-count",
+      "published": false
     },
     {
       "id": "ranking:bell-pepper-harvest-volume",
@@ -3266,6 +3298,14 @@
       "published": true
     },
     {
+      "id": "ranking:castle-ruin-count",
+      "kind": "ranking",
+      "key": "castle-ruin-count",
+      "title": "城館跡の数",
+      "href": "/ranking/castle-ruin-count",
+      "published": false
+    },
+    {
       "id": "ranking:cauliflower-harvest-volume",
       "kind": "ranking",
       "key": "cauliflower-harvest-volume",
@@ -3368,6 +3408,14 @@
       "title": "幼保連携型認定こども園教育費",
       "href": "/ranking/certified-childcare-center-education-cost-per-student",
       "published": true
+    },
+    {
+      "id": "ranking:certified-rice-terrace-count",
+      "kind": "ranking",
+      "key": "certified-rice-terrace-count",
+      "title": "認定棚田の数",
+      "href": "/ranking/certified-rice-terrace-count",
+      "published": false
     },
     {
       "id": "ranking:cervical-cancer-screening-rate-20plus-female",

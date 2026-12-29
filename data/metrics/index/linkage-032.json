@@ -6953,6 +6953,32 @@
       ]
     },
     {
+      "metricKey": "sake-license-count",
+      "pageId": null,
+      "title": "清酒の製造免許場の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.nta.go.jp/publication/statistics/kokuzeicho/sake2024/pdf/08_menkyojosu.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "026d0c62bf8d4bad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:sake-license-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "scheduled-salary-male-female",
       "pageId": null,
       "title": "所定内給与額",

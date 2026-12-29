@@ -284,6 +284,12 @@ describe('/japan の未登録スラッグは 410 (GEO-SCOPE-SEPARATION-01 WP5)',
     expect(response.status).not.toBe(410);
   });
 
+  test.each(['no1', 'food', 'databook'])('県の子ページ /areas/28000/%s は通し、実在しない県・市区町村コードは 410 にする', (slug) => {
+    expect(middleware(request(`/areas/28000/${slug}`)).status).toBe(200);
+    expect(middleware(request(`/areas/99000/${slug}`)).status).toBe(410);
+    expect(middleware(request(`/areas/28100/${slug}`)).status).toBe(410);
+  });
+
   test.each([...KNOWN_THEME_SLUGS].filter((key) => !['ports', 'railway', 'roads'].includes(key)))('新規テーマの県別導線 /areas/28000/%s を受理する', (theme) => {
     expect(middleware(request(`/areas/28000/${theme}`)).status).toBe(200);
   });

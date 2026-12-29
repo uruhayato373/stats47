@@ -4458,6 +4458,32 @@
       "themes": []
     },
     {
+      "metricKey": "island-count",
+      "pageId": null,
+      "title": "島の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.stat.go.jp/data/nenkan/75nenkan/zuhyou/y750102000.xlsx"
+        },
+        "fetcherKey": "manual",
+        "configHash": "86ddbbcdd266388c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:island-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "loan-funds-prefecture",
       "pageId": "ranking:loan-funds-prefecture",
       "title": "貸付金",

@@ -130,6 +130,14 @@
       "published": true
     },
     {
+      "id": "ranking:famous-water-count",
+      "kind": "ranking",
+      "key": "famous-water-count",
+      "title": "名水百選の数",
+      "href": "/ranking/famous-water-count",
+      "published": false
+    },
+    {
       "id": "ranking:farm-expenditure-avg-propensity-to-consume",
       "kind": "ranking",
       "key": "farm-expenditure-avg-propensity-to-consume",
@@ -4122,6 +4130,14 @@
       "published": true
     },
     {
+      "id": "ranking:gi-product-count",
+      "kind": "ranking",
+      "key": "gi-product-count",
+      "title": "GI登録産品の数",
+      "href": "/ranking/gi-product-count",
+      "published": false
+    },
+    {
       "id": "ranking:gift-money-group-consumption-expenditure",
       "kind": "ranking",
       "key": "gift-money-group-consumption-expenditure",
@@ -6450,6 +6466,14 @@
       "published": true
     },
     {
+      "id": "ranking:highest-point-elevation",
+      "kind": "ranking",
+      "key": "highest-point-elevation",
+      "title": "最高地点の標高",
+      "href": "/ranking/highest-point-elevation",
+      "published": false
+    },
+    {
       "id": "ranking:hilly-area-direct-payment-area",
       "kind": "ranking",
       "key": "hilly-area-direct-payment-area",
@@ -6464,6 +6488,14 @@
       "title": "ハイヤー・タクシー事業者",
       "href": "/ranking/hire-taxi-operators",
       "published": true
+    },
+    {
+      "id": "ranking:historic-site-count",
+      "kind": "ranking",
+      "key": "historic-site-count",
+      "title": "史跡の件数",
+      "href": "/ranking/historic-site-count",
+      "published": false
     },
     {
       "id": "ranking:historic-site-scenic-natural-monument-count",
@@ -7922,6 +7954,14 @@
       "published": true
     },
     {
+      "id": "ranking:important-intangible-folk-cultural-property-count",
+      "kind": "ranking",
+      "key": "important-intangible-folk-cultural-property-count",
+      "title": "重要無形民俗文化財の件数",
+      "href": "/ranking/important-intangible-folk-cultural-property-count",
+      "published": false
+    },
+    {
       "id": "ranking:in-pref-university-entrance-ratio-by-highschool-origin",
       "kind": "ranking",
       "key": "in-pref-university-entrance-ratio-by-highschool-origin",
@@ -8896,6 +8936,14 @@
       "title": "投資及び出資金",
       "href": "/ranking/investments-and-capital-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:island-count",
+      "kind": "ranking",
+      "key": "island-count",
+      "title": "島の数",
+      "href": "/ranking/island-count",
+      "published": false
     },
     {
       "id": "ranking:jam-consumption-expenditure",
@@ -10456,6 +10504,14 @@
       "title": "キウイフルーツの収穫量",
       "href": "/ranking/kiwifruit-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:kofun-count",
+      "kind": "ranking",
+      "key": "kofun-count",
+      "title": "古墳の数",
+      "href": "/ranking/kofun-count",
+      "published": false
     },
     {
       "id": "ranking:komatsuna-harvest-volume",
@@ -12040,6 +12096,14 @@
       "title": "主要湖沼面積",
       "href": "/ranking/major-lake-area",
       "published": true
+    },
+    {
+      "id": "ranking:major-mountain-summit-count",
+      "kind": "ranking",
+      "key": "major-mountain-summit-count",
+      "title": "主な山の山頂の数",
+      "href": "/ranking/major-mountain-summit-count",
+      "published": false
     },
     {
       "id": "ranking:male-part-time-hourly-wage",
@@ -14808,6 +14872,14 @@
       "title": "自然増減率",
       "href": "/ranking/natural-increase-rate",
       "published": true
+    },
+    {
+      "id": "ranking:natural-monument-count",
+      "kind": "ranking",
+      "key": "natural-monument-count",
+      "title": "天然記念物の件数",
+      "href": "/ranking/natural-monument-count",
+      "published": false
     },
     {
       "id": "ranking:natural-stillbirths",

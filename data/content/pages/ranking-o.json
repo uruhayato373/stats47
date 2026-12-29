@@ -3690,6 +3690,14 @@
       "published": true
     },
     {
+      "id": "ranking:place-of-scenic-beauty-count",
+      "kind": "ranking",
+      "key": "place-of-scenic-beauty-count",
+      "title": "名勝の件数",
+      "href": "/ranking/place-of-scenic-beauty-count",
+      "published": false
+    },
+    {
       "id": "ranking:planned-construction-cost-per-m2",
       "kind": "ranking",
       "key": "planned-construction-cost-per-m2",
@@ -9650,6 +9658,14 @@
       "published": true
     },
     {
+      "id": "ranking:river-length",
+      "kind": "ranking",
+      "key": "river-length",
+      "title": "川の長さの合計",
+      "href": "/ranking/river-length",
+      "published": false
+    },
+    {
       "id": "ranking:road-bridge-condition-iii-count",
       "kind": "ranking",
       "key": "road-bridge-condition-iii-count",
@@ -10040,6 +10056,14 @@
       "title": "清酒消費量",
       "href": "/ranking/sake-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:sake-license-count",
+      "kind": "ranking",
+      "key": "sake-license-count",
+      "title": "清酒の製造免許場の数",
+      "href": "/ranking/sake-license-count",
+      "published": false
     },
     {
       "id": "ranking:salad-consumption-expenditure",
@@ -11642,6 +11666,14 @@
       "published": true
     },
     {
+      "id": "ranking:shell-mound-count",
+      "kind": "ranking",
+      "key": "shell-mound-count",
+      "title": "貝塚の数",
+      "href": "/ranking/shell-mound-count",
+      "published": false
+    },
+    {
       "id": "ranking:shellfish-consumption-quantity",
       "kind": "ranking",
       "key": "shellfish-consumption-quantity",
@@ -11720,6 +11752,14 @@
       "title": "焼酎消費量",
       "href": "/ranking/shochu-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:shochu-license-count",
+      "kind": "ranking",
+      "key": "shochu-license-count",
+      "title": "単式蒸留焼酎の製造免許場の数",
+      "href": "/ranking/shochu-license-count",
+      "published": false
     },
     {
       "id": "ranking:shop-combined-dwellings",
@@ -18554,6 +18594,14 @@
       "published": true
     },
     {
+      "id": "ranking:whisky-license-count",
+      "kind": "ranking",
+      "key": "whisky-license-count",
+      "title": "ウイスキーの製造免許場の数",
+      "href": "/ranking/whisky-license-count",
+      "published": false
+    },
+    {
       "id": "ranking:white-bread-consumption-expenditure",
       "kind": "ranking",
       "key": "white-bread-consumption-expenditure",
@@ -18960,6 +19008,14 @@
       "title": "ワイン消費量",
       "href": "/ranking/wine-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:winery-count",
+      "kind": "ranking",
+      "key": "winery-count",
+      "title": "ワイナリーの数",
+      "href": "/ranking/winery-count",
+      "published": false
     },
     {
       "id": "ranking:within-prefecture-job-placements-general-annual-total",
