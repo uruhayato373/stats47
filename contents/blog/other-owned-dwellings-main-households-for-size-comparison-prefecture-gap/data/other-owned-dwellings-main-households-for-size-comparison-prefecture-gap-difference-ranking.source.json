@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "other-owned-dwellings-main-households-for-relatives",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    },
+    {
+      "rankingKey": "other-owned-dwellings-main-households-for-rent",
+      "year": "2023",
+      "sourceName": "社会・人口統計体系",
+      "unit": "戸"
+    }
+  ],
+  "formula": "A − B",
+  "label": "現住居以外の所有住宅数（主世帯）（親族居住用）から現住居以外の所有住宅数（主世帯）（貸家用）を引いた差",
+  "unit": "戸",
+  "year": "2023"
+}

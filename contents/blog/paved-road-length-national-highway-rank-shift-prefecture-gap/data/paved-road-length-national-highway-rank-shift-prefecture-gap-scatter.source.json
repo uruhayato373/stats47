@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "paved-road-length-national-highway",
+  "yKey": "paved-road-length-general-prefectural-road",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "ｋｍ × ｋｍ",
+  "source": "r2:app/ranking/paved-road-length-national-highway/values.json × r2:app/ranking/paved-road-length-general-prefectural-road/values.json",
+  "label": "舗装道路実延長（一般国道）と舗装道路実延長（一般都道府県道）",
+  "pearsonR": 0.9200919514366225,
+  "axes": {
+    "x": {
+      "metricKey": "paved-road-length-national-highway",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "paved-road-length-general-prefectural-road",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}
