@@ -6450,6 +6450,14 @@
       "published": true
     },
     {
+      "id": "ranking:highest-point-elevation",
+      "kind": "ranking",
+      "key": "highest-point-elevation",
+      "title": "最高地点の標高",
+      "href": "/ranking/highest-point-elevation",
+      "published": false
+    },
+    {
       "id": "ranking:hilly-area-direct-payment-area",
       "kind": "ranking",
       "key": "hilly-area-direct-payment-area",
@@ -8896,6 +8904,14 @@
       "title": "投資及び出資金",
       "href": "/ranking/investments-and-capital-municipal",
       "published": true
+    },
+    {
+      "id": "ranking:island-count",
+      "kind": "ranking",
+      "key": "island-count",
+      "title": "島の数",
+      "href": "/ranking/island-count",
+      "published": false
     },
     {
       "id": "ranking:jam-consumption-expenditure",
@@ -12048,6 +12064,14 @@
       "title": "主要湖沼面積",
       "href": "/ranking/major-lake-area",
       "published": true
+    },
+    {
+      "id": "ranking:major-mountain-summit-count",
+      "kind": "ranking",
+      "key": "major-mountain-summit-count",
+      "title": "主な山の山頂の数",
+      "href": "/ranking/major-mountain-summit-count",
+      "published": false
     },
     {
       "id": "ranking:male-part-time-hourly-wage",

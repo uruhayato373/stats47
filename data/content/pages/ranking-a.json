@@ -114,6 +114,14 @@
       "published": true
     },
     {
+      "id": "ranking:active-volcano-count",
+      "kind": "ranking",
+      "key": "active-volcano-count",
+      "title": "活火山の数",
+      "href": "/ranking/active-volcano-count",
+      "published": false
+    },
+    {
       "id": "ranking:actual-expenditure-worker-households",
       "kind": "ranking",
       "key": "actual-expenditure-worker-households",

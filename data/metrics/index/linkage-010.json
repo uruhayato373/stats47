@@ -2,6 +2,30 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "active-volcano-count",
+      "pageId": null,
+      "title": "活火山の数",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.data.jma.go.jp/vois/data/filing/souran/main/kakkazanrisut_b.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "42f444aa53c2fadd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:active-volcano-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "apparel-store-count",
       "pageId": "ranking:apparel-store-count",
       "title": "織物・衣服・身の回り品小売店数",

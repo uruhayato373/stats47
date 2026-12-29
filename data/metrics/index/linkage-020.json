@@ -3619,6 +3619,30 @@
       "themes": []
     },
     {
+      "metricKey": "highest-point-elevation",
+      "pageId": null,
+      "title": "最高地点の標高",
+      "sources": [],
+      "recipe": {
+        "kind": "external",
+        "derived": false,
+        "refetch": {
+          "sourceUrl": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/todofuken.pdf"
+        },
+        "fetcherKey": "manual",
+        "configHash": "6c731d0ca4614677"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:highest-point-elevation",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hire-taxi-operators",
       "pageId": "ranking:hire-taxi-operators",
       "title": "ハイヤー・タクシー事業者",
