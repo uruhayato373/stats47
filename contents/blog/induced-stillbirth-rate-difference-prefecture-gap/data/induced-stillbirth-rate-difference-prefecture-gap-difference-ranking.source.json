@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "induced-stillbirth-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "出産千対"
+    },
+    {
+      "rankingKey": "stillbirth-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "出産千対"
+    }
+  ],
+  "formula": "A − B",
+  "label": "人工死産率から死産率を引いた差",
+  "unit": "出産千対",
+  "year": "2023"
+}

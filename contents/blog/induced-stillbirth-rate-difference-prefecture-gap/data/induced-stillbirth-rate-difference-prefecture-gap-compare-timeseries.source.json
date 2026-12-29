@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "induced-stillbirth-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "出産千対"
+    },
+    {
+      "rankingKey": "stillbirth-rate",
+      "year": "2023",
+      "sourceName": "人口動態統計",
+      "unit": "出産千対"
+    }
+  ],
+  "formula": "差の絶対値が最大・中央・最小の地域を抜粋",
+  "label": "人工死産率と死産率",
+  "unit": "出産千対",
+  "year": "2023"
+}
