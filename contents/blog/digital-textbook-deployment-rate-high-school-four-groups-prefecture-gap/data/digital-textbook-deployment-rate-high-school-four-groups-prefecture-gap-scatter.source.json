@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "digital-textbook-deployment-rate-high-school",
+  "yKey": "large-display-classroom-rate-high-school",
+  "xYear": "2023年度",
+  "yYear": "2023年度",
+  "year": "2023",
+  "unit": "％ × ％",
+  "source": "r2:app/ranking/digital-textbook-deployment-rate-high-school/values.json × r2:app/ranking/large-display-classroom-rate-high-school/values.json",
+  "label": "デジタル教科書の整備率と普通教室の大型提示装置整備率",
+  "pearsonR": 0.4642686816139636,
+  "axes": {
+    "x": {
+      "metricKey": "digital-textbook-deployment-rate-high-school",
+      "year": "2023年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "large-display-classroom-rate-high-school",
+      "year": "2023年度",
+      "proof": "values"
+    }
+  }
+}

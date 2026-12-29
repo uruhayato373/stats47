@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "breast-cancer-asr75-mortality-female",
+      "year": "2019",
+      "sourceName": "国立がん研究センター がん情報サービス",
+      "unit": "人/10万人"
+    },
+    {
+      "rankingKey": "breast-cancer-asr75-mortality-female",
+      "year": "2024",
+      "sourceName": "国立がん研究センター がん情報サービス",
+      "unit": "人/10万人"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "乳がん 75歳未満年齢調整死亡率の増減",
+  "unit": "人/10万人",
+  "year": "2024"
+}

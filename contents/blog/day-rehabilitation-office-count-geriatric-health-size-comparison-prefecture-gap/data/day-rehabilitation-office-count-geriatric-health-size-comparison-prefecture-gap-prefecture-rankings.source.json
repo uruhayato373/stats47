@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "day-rehabilitation-office-count-geriatric-health-facility",
+  "year": "2023",
+  "unit": "所",
+  "label": "通所リハビリテーション事業所数（介護老人保健施設）",
+  "source": "r2:app/ranking/day-rehabilitation-office-count-geriatric-health-facility/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug day-rehabilitation-office-count-geriatric-health-size-comparison-prefecture-gap --keys day-rehabilitation-office-count-geriatric-health-facility --year 2023"
+}

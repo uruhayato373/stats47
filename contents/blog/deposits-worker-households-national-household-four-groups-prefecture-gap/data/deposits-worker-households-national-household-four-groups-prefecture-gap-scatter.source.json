@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "deposits-worker-households-national-household-survey",
+  "yKey": "disposable-income-worker-households-national-household-survey",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 円",
+  "source": "r2:app/ranking/deposits-worker-households-national-household-survey/values.json × r2:app/ranking/disposable-income-worker-households-national-household-survey/values.json",
+  "label": "預貯金と可処分所得",
+  "pearsonR": 0.7432837394019383,
+  "axes": {
+    "x": {
+      "metricKey": "deposits-worker-households-national-household-survey",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "disposable-income-worker-households-national-household-survey",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}

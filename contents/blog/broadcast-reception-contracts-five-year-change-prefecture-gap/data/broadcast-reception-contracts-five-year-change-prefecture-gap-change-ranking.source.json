@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "inputs": [
+    {
+      "rankingKey": "broadcast-reception-contracts",
+      "year": "2019",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    },
+    {
+      "rankingKey": "broadcast-reception-contracts",
+      "year": "2024",
+      "sourceName": "社会・人口統計体系",
+      "unit": "件"
+    }
+  ],
+  "formula": "2024 − 2019",
+  "label": "テレビ放送受信契約数の増減",
+  "unit": "件",
+  "year": "2024"
+}

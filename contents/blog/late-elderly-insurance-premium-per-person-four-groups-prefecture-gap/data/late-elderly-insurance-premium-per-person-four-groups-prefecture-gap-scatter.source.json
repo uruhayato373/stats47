@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "late-elderly-insurance-premium-per-person",
+  "yKey": "late-stage-elderly-medical-expenses-per-person",
+  "xYear": "2020年度",
+  "yYear": "2020年度",
+  "year": "2020",
+  "unit": "円 × 円",
+  "source": "r2:app/ranking/late-elderly-insurance-premium-per-person/values.json × r2:app/ranking/late-stage-elderly-medical-expenses-per-person/values.json",
+  "label": "後期高齢者医療の1人当たり保険料と1人当たり後期高齢者医療費",
+  "pearsonR": 0.26968533745562595,
+  "axes": {
+    "x": {
+      "metricKey": "late-elderly-insurance-premium-per-person",
+      "year": "2020年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "late-stage-elderly-medical-expenses-per-person",
+      "year": "2020年度",
+      "proof": "values"
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "financial-liabilities-balance-worker-households-two-or-more-person",
+  "year": "2019",
+  "unit": "千円",
+  "label": "金融負債残高",
+  "source": "r2:app/ranking/financial-liabilities-balance-worker-households-two-or-more-person/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug financial-assets-balance-savings-balance-worker-four-groups-basics --keys financial-liabilities-balance-worker-households-two-or-more-person --year 2019"
+}

@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "natural-disaster-injured-persons",
+  "year": "2024",
+  "unit": "人",
+  "label": "自然災害による負傷者数",
+  "source": "r2:app/ranking/natural-disaster-injured-persons/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug natural-disaster-injured-persons-four-groups-prefecture-gap --keys natural-disaster-injured-persons --year 2024"
+}

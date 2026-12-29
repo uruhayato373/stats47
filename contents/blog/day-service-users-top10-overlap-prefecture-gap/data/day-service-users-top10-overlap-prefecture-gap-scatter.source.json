@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "day-service-users",
+  "yKey": "home-visit-care-users",
+  "xYear": "2021年",
+  "yYear": "2021年",
+  "year": "2021",
+  "unit": "人 × 人",
+  "source": "r2:app/ranking/day-service-users/values.json × r2:app/ranking/home-visit-care-users/values.json",
+  "label": "通所介護利用者数と訪問介護利用者数",
+  "pearsonR": 0.9295094069987713,
+  "axes": {
+    "x": {
+      "metricKey": "day-service-users",
+      "year": "2021年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "home-visit-care-users",
+      "year": "2021年",
+      "proof": "values"
+    }
+  }
+}

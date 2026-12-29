@@ -1,0 +1,24 @@
+{
+  "kind": "scatter",
+  "xKey": "deposits-multi-person-households",
+  "yKey": "securities-multi-person-households",
+  "xYear": "2019年",
+  "yYear": "2019年",
+  "year": "2019",
+  "unit": "千円 × 千円",
+  "source": "r2:app/ranking/deposits-multi-person-households/values.json × r2:app/ranking/securities-multi-person-households/values.json",
+  "label": "預貯金と有価証券",
+  "pearsonR": 0.7746248678756906,
+  "axes": {
+    "x": {
+      "metricKey": "deposits-multi-person-households",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "securities-multi-person-households",
+      "year": "2019年",
+      "proof": "values"
+    }
+  }
+}
