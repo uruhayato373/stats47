@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "powdered-milk-consumption-expenditure",
+  "year": "2023",
+  "unit": "円",
+  "label": "粉ミルク消費支出額",
+  "source": "r2:app/ranking/powdered-milk-consumption-expenditure/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug powdered-milk-consumption-expenditure-rank-shift-prefecture-gap --keys powdered-milk-consumption-expenditure --year 2023"
+}
