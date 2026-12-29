@@ -1,0 +1,9 @@
+{
+  "kind": "ranking",
+  "rankingKey": "private-employees-size-5-9",
+  "year": "2021",
+  "unit": "人",
+  "label": "従業者数（民営・従業者5～9人）",
+  "source": "r2:app/ranking/private-employees-size-5-9/values.json",
+  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-employees-size-5-9-similar-pairs-basics --keys private-employees-size-5-9 --year 2021"
+}

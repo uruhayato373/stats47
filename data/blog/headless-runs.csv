@@ -6281,3 +6281,10 @@ b3006-gC08-b1-12291258,2026-12-29,private-waterworks-served-population-rank-shif
 b3006-gC08-b1-12291258,2026-12-29,other-owned-dwellings-main-households-for-size-comparison-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,2,60925,25157,0.4952,pass,PASS,176
 b3006-gC08-b1-12291258,2026-12-29,patient-survey-inpatients-lifestyle-disease-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,42878,23776,0.4093,pass,PASS,181
 b3006-gC08-b1-12291258,2026-12-29,public-assistance-aided-persons-living-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,2,41719,27036,0.4372,pass,PASS,196
+b3006-gC08-c1-12291302,2026-12-29,population-aged-65-plus-male-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,22497,9251,0.0977,reject,,67
+b3006-gC08-c1-12291302,2026-12-29,population-aged-3-5-female-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,22541,11387,0.1190,reject,,87
+b3006-gC08-c1-12291302,2026-12-29,population-aged-3-5-male-similar-pairs-prefecture-gap,claude-sonnet,claude-sonnet,medium,2,0,22407,12950,0.1346,reject,,96
+b3006-gC08-c1-12291302,2026-12-29,private-employees-size-5-9-similar-pairs-basics,claude-sonnet,claude-sonnet,medium,2,2,38287,17594,0.2855,pass,PASS,130
+b3006-gC08-c1-12291302,2026-12-29,private-establishments-size-5-9-top10-overlap-prefecture-gap,claude-sonnet,claude-sonnet,medium,3,3,57963,34237,0.5315,pass,PASS,249
+b3006-gC08-c1-12291302,2026-12-29,other-publications-consumption-expenditure-difference-prefecture-gap,claude-sonnet,claude-sonnet,medium,6,3,107649,47354,0.8128,pass,PASS,335
+b3006-gC08-c1-12291302,2026-12-29,natural-environment-conservation-area-rank-shift-prefecture-gap,claude-sonnet,claude-sonnet,medium,4,3,75966,52954,0.7898,pass,PASS,382
