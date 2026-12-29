@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "women-class-lecture-count",
-  "year": "2020",
-  "unit": "学級・講座",
-  "label": "女性学級・講座数",
-  "source": "r2:app/ranking/women-class-lecture-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug women-class-lecture-count-peak-year-prefectures --keys women-class-lecture-count --year 2020"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "university-graduates-employed",
-  "year": "2023",
-  "unit": "人",
-  "label": "大学卒業者のうち就職者数",
-  "source": "r2:app/ranking/university-graduates-employed/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug university-graduates-employed-size-comparison-prefecture-gap --keys university-graduates-employed --year 2023"
-}

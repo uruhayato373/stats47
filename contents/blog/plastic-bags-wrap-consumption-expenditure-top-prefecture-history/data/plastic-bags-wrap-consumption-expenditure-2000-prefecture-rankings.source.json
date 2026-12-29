@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "plastic-bags-wrap-consumption-expenditure",
-  "year": "2000",
-  "unit": "円",
-  "label": "ポリ袋・ラップ消費支出額",
-  "source": "r2:app/ranking/plastic-bags-wrap-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug plastic-bags-wrap-consumption-expenditure-top-prefecture-history --keys plastic-bags-wrap-consumption-expenditure --year 2000"
-}

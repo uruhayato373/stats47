@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "infant-health-guidance-count-health-center",
-  "year": "2019",
-  "unit": "人",
-  "label": "乳幼児保健指導数",
-  "source": "r2:app/ranking/infant-health-guidance-count-health-center/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap --keys infant-health-guidance-count-health-center --year 2019"
-}

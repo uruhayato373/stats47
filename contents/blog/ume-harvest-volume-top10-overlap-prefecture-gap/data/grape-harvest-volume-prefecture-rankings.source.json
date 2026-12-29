@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "grape-harvest-volume",
-  "year": "2020",
-  "unit": "t",
-  "label": "ぶどうの収穫量",
-  "source": "r2:app/ranking/grape-harvest-volume/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ume-harvest-volume-top10-overlap-prefecture-gap --keys grape-harvest-volume --year 2020"
-}

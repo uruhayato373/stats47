@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "yam-harvest-volume",
-  "year": "2022",
-  "unit": "t",
-  "label": "やまのいも（長いも・自然薯など）の収穫量",
-  "source": "r2:app/ranking/yam-harvest-volume/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug yam-harvest-volume-difference-prefecture-gap --keys yam-harvest-volume --year 2022"
-}

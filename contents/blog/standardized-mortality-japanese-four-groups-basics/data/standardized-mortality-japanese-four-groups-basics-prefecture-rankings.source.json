@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "standardized-mortality-japanese",
-  "year": "2020",
-  "unit": "‰",
-  "label": "標準化死亡率〔日本人〕",
-  "source": "r2:app/ranking/standardized-mortality-japanese/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug standardized-mortality-japanese-four-groups-basics --keys standardized-mortality-japanese --year 2020"
-}

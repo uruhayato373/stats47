@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "ordinary-tax-municipal-tax",
-  "year": "2022",
-  "unit": "千円",
-  "label": "普通税",
-  "source": "r2:app/ranking/ordinary-tax-municipal-tax/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug ordinary-tax-municipal-tax-difference-basics --keys ordinary-tax-municipal-tax --year 2022"
-}

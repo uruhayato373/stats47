@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "use-district-area",
-  "year": "2023",
-  "unit": "ｈａ",
-  "label": "用途地域面積",
-  "source": "r2:app/ranking/use-district-area/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug use-district-area-similar-pairs-prefecture-gap --keys use-district-area --year 2023"
-}

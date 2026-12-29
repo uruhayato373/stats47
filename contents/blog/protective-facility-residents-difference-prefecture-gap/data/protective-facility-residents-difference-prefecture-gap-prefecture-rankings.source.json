@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "protective-facility-residents",
-  "year": "2023",
-  "unit": "人",
-  "label": "保護施設在所者数",
-  "source": "r2:app/ranking/protective-facility-residents/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug protective-facility-residents-difference-prefecture-gap --keys protective-facility-residents --year 2023"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "child-rearing-allowance-recipients",
-  "year": "2023",
-  "unit": "人",
-  "label": "児童扶養手当受給者数",
-  "source": "r2:app/ranking/child-rearing-allowance-recipients/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug welfare-commissioner-count-similar-pairs-prefecture-gap --keys child-rearing-allowance-recipients --year 2023"
-}

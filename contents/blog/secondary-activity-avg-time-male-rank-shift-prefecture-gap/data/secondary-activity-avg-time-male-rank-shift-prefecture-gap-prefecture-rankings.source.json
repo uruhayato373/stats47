@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "secondary-activity-avg-time-male",
-  "year": "2021",
-  "unit": "分",
-  "label": "2次活動の平均時間",
-  "source": "r2:app/ranking/secondary-activity-avg-time-male/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug secondary-activity-avg-time-male-rank-shift-prefecture-gap --keys secondary-activity-avg-time-male --year 2021"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "stillbirths-after-22-weeks",
-  "year": "2023",
-  "unit": "胎",
-  "label": "死産数（妊娠22週以後）",
-  "source": "r2:app/ranking/stillbirths-after-22-weeks/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug stillbirths-after-22-weeks-difference-basics --keys stillbirths-after-22-weeks --year 2023"
-}

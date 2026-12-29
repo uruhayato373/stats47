@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "public-school-closures-cumulative",
-  "year": "2024",
-  "unit": "校",
-  "label": "公立学校の廃校発生延べ数",
-  "source": "r2:app/ranking/public-school-closures-cumulative/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug public-school-closures-cumulative-rank-shift-prefecture-gap --keys public-school-closures-cumulative --year 2024"
-}

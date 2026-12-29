@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "youth-class-lecture-count",
-  "year": "2020",
-  "unit": "学級・講座",
-  "label": "青少年学級・講座数",
-  "source": "r2:app/ranking/youth-class-lecture-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug youth-class-lecture-count-rank-shift-prefecture-gap --keys youth-class-lecture-count --year 2020"
-}

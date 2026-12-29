@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "special-needs-school-education-cost-per-student",
-  "year": "2022",
-  "unit": "円",
-  "label": "在学者1人当たり学校教育費（特別支援学校）",
-  "source": "r2:app/ranking/special-needs-school-education-cost-per-student/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug special-needs-school-education-cost-per-student-middle-half-basics --keys special-needs-school-education-cost-per-student --year 2022"
-}

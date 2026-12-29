@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "patient-survey-outpatients-total-facility-location",
-  "year": "2023",
-  "unit": "千人",
-  "label": "医療施設推計外来患者数",
-  "source": "r2:app/ranking/patient-survey-outpatients-total-facility-location/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patient-survey-inpatients-lifestyle-disease-difference-prefecture-gap --keys patient-survey-outpatients-total-facility-location --year 2023"
-}

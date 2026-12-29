@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "sales-private-electricity-gas-heat-water",
-  "year": "2020",
-  "unit": "百万円",
-  "label": "売上金額",
-  "source": "r2:app/ranking/sales-private-electricity-gas-heat-water/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap --keys sales-private-electricity-gas-heat-water --year 2020"
-}

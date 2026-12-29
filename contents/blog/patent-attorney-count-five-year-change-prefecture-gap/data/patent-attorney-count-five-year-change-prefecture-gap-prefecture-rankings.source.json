@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "patent-attorney-count",
-  "year": "2025",
-  "unit": "人",
-  "label": "弁理士の人数",
-  "source": "r2:app/ranking/patent-attorney-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patent-attorney-count-five-year-change-prefecture-gap --keys patent-attorney-count --year 2025"
-}

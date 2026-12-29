@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "female-parttime-wage-upto2019",
-  "year": "2019",
-  "unit": "円",
-  "label": "女性パートタイムの給与",
-  "source": "r2:app/ranking/female-parttime-wage-upto2019/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug workers-general-upto2019-four-groups-prefecture-gap --keys female-parttime-wage-upto2019 --year 2019"
-}

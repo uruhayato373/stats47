@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "social-sports-staff",
-  "year": "2021",
-  "unit": "人",
-  "label": "社会体育担当職員数",
-  "source": "r2:app/ranking/social-sports-staff/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug social-sports-staff-rank-shift-prefecture-gap --keys social-sports-staff --year 2021"
-}

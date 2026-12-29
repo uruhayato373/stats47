@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "traffic-accident-casualties-elementary-pupils-7-12",
-  "year": "2024",
-  "unit": "人",
-  "label": "交通事故死傷者数（小学生：7～12歳）",
-  "source": "r2:app/ranking/traffic-accident-casualties-elementary-pupils-7-12/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-accident-casualties-elementary-pupils-7-rank-shift-prefecture-gap --keys traffic-accident-casualties-elementary-pupils-7-12 --year 2024"
-}

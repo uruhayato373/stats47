@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "urban-planning-area",
-  "year": "2023",
-  "unit": "ha",
-  "label": "都市計画区域指定面積",
-  "source": "r2:app/ranking/urban-planning-area/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug urban-planning-area-rank-shift-prefecture-gap --keys urban-planning-area --year 2023"
-}

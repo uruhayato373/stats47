@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "physical-disability-teachers-public",
-  "year": "2024",
-  "unit": "人",
-  "label": "肢体不自由担当教員数",
-  "source": "r2:app/ranking/physical-disability-teachers-public/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug physical-disability-teachers-public-rank-shift-prefecture-gap --keys physical-disability-teachers-public --year 2024"
-}

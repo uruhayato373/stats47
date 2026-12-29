@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "work-avg-time-male",
-  "year": "2021",
-  "unit": "分",
-  "label": "仕事の平均時間",
-  "source": "r2:app/ranking/work-avg-time-male/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug secondary-activity-avg-time-male-rank-shift-prefecture-gap --keys work-avg-time-male --year 2021"
-}

@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "other-owned-dwellings-main-households-for-rent",
-  "year": "2023",
-  "unit": "戸",
-  "label": "現住居以外の所有住宅数（主世帯）（貸家用）",
-  "source": "r2:app/ranking/other-owned-dwellings-main-households-for-rent/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-owned-dwellings-main-households-for-size-comparison-prefecture-gap --keys other-owned-dwellings-main-households-for-rent --year 2023"
-}

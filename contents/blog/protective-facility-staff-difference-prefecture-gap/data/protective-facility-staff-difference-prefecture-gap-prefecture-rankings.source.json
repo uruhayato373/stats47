@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "protective-facility-staff",
-  "year": "2023",
-  "unit": "人",
-  "label": "保護施設従事者数",
-  "source": "r2:app/ranking/protective-facility-staff/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug protective-facility-staff-difference-prefecture-gap --keys protective-facility-staff --year 2023"
-}

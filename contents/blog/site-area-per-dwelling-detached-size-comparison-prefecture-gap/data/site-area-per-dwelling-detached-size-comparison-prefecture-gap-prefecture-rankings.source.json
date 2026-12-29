@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "site-area-per-dwelling-detached",
-  "year": "2023",
-  "unit": "ｍ2",
-  "label": "1住宅当たり敷地面積",
-  "source": "r2:app/ranking/site-area-per-dwelling-detached/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug site-area-per-dwelling-detached-size-comparison-prefecture-gap --keys site-area-per-dwelling-detached --year 2023"
-}

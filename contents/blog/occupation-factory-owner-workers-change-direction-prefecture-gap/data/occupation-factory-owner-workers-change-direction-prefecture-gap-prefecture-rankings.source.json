@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "occupation-factory-owner-workers",
-  "year": "2020",
-  "unit": "人",
-  "label": "職業別就業者数（工場主）",
-  "source": "r2:app/ranking/occupation-factory-owner-workers/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug occupation-factory-owner-workers-change-direction-prefecture-gap --keys occupation-factory-owner-workers --year 2020"
-}

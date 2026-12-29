@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "other-consumption-budget-share-kakei",
-  "year": "2025",
-  "unit": "％",
-  "label": "消費支出に占めるその他の消費支出の割合",
-  "source": "r2:app/ranking/other-consumption-budget-share-kakei/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-living-expenditure-total-rank-shift-prefecture-gap --keys other-consumption-budget-share-kakei --year 2025"
-}

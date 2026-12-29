@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "worry-consult-family-rate-12plus",
-  "year": "2022",
-  "unit": "％",
-  "label": "悩みやストレスを家族に相談している人の割合",
-  "source": "r2:app/ranking/worry-consult-family-rate-12plus/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug worry-consult-family-rate-12plus-four-groups-prefecture-gap --keys worry-consult-family-rate-12plus --year 2022"
-}

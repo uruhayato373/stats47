@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "youth-education-facility-count",
-  "year": "2021",
-  "unit": "施設",
-  "label": "青少年教育施設数（総数）",
-  "source": "r2:app/ranking/youth-education-facility-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug youth-education-facility-count-top10-overlap-basics --keys youth-education-facility-count --year 2021"
-}

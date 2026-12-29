@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "agriculture-forestry-fishery-workers-from2010",
-  "year": "2020",
-  "unit": "人",
-  "label": "農林漁業従事者数",
-  "source": "r2:app/ranking/agriculture-forestry-fishery-workers-from2010/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug professional-technical-workers-from2010-top10-overlap-prefecture-gap --keys agriculture-forestry-fishery-workers-from2010 --year 2020"
-}

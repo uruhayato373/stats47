@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "maternal-health-guidance-per-100-births",
-  "year": "2023",
-  "unit": "人",
-  "label": "妊産婦保健指導数（出産数100当たり）",
-  "source": "r2:app/ranking/maternal-health-guidance-per-100-births/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap --keys maternal-health-guidance-per-100-births --year 2023"
-}

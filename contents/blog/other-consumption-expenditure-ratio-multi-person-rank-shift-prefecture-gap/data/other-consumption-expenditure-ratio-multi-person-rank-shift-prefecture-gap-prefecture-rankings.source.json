@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "other-consumption-expenditure-ratio-multi-person-households",
-  "year": "2024",
-  "unit": "％",
-  "label": "その他の消費支出割合",
-  "source": "r2:app/ranking/other-consumption-expenditure-ratio-multi-person-households/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-consumption-expenditure-ratio-multi-person-rank-shift-prefecture-gap --keys other-consumption-expenditure-ratio-multi-person-households --year 2024"
-}

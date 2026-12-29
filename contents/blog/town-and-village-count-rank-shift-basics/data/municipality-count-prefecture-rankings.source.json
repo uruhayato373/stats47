@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "municipality-count",
-  "year": "2024",
-  "unit": "市町村",
-  "label": "市町村数",
-  "source": "r2:app/ranking/municipality-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug town-and-village-count-rank-shift-basics --keys municipality-count --year 2024"
-}

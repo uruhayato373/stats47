@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "psychiatric-hospital-nurse-count",
-  "year": "2023",
-  "unit": "人",
-  "label": "精神科病院看護師数",
-  "source": "r2:app/ranking/psychiatric-hospital-nurse-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-physician-count-fulltime-similar-pairs-prefecture-gap --keys psychiatric-hospital-nurse-count --year 2023"
-}

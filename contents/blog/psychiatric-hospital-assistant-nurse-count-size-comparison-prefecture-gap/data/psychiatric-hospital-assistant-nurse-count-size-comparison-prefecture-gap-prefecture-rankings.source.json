@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "psychiatric-hospital-assistant-nurse-count",
-  "year": "2023",
-  "unit": "人",
-  "label": "精神科病院准看護師数",
-  "source": "r2:app/ranking/psychiatric-hospital-assistant-nurse-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug psychiatric-hospital-assistant-nurse-count-size-comparison-prefecture-gap --keys psychiatric-hospital-assistant-nurse-count --year 2023"
-}

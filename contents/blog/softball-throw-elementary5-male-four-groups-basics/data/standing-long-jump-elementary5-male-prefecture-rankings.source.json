@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "standing-long-jump-elementary5-male",
-  "year": "2024",
-  "unit": "cm",
-  "label": "立ち幅跳びの平均記録",
-  "source": "r2:app/ranking/standing-long-jump-elementary5-male/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug softball-throw-elementary5-male-four-groups-basics --keys standing-long-jump-elementary5-male --year 2024"
-}

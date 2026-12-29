@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "patient-survey-outpatients-hypertensive-disease-patient-residence",
-  "year": "2023",
-  "unit": "千人",
-  "label": "医療施設推計外来患者数（高血圧性疾患・患者住所地）",
-  "source": "r2:app/ranking/patient-survey-outpatients-hypertensive-disease-patient-residence/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug patient-survey-outpatients-hypertensive-disease-similar-pairs-prefecture-gap --keys patient-survey-outpatients-hypertensive-disease-patient-residence --year 2023"
-}

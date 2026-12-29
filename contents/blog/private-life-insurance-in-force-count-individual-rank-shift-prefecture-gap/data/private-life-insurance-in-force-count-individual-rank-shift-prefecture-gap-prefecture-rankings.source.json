@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "private-life-insurance-in-force-count-individual",
-  "year": "2024",
-  "unit": "件",
-  "label": "民間生命保険保有契約件数",
-  "source": "r2:app/ranking/private-life-insurance-in-force-count-individual/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap --keys private-life-insurance-in-force-count-individual --year 2024"
-}

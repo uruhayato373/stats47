@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "softball-throw-elementary5-male",
-  "year": "2024",
-  "unit": "m",
-  "label": "ソフトボール投げの平均記録",
-  "source": "r2:app/ranking/softball-throw-elementary5-male/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug softball-throw-elementary5-male-four-groups-basics --keys softball-throw-elementary5-male --year 2024"
-}

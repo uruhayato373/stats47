@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "workers-general-upto2019",
-  "year": "2019",
-  "unit": "10人",
-  "label": "労働者数（一般）",
-  "source": "r2:app/ranking/workers-general-upto2019/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug workers-general-upto2019-four-groups-prefecture-gap --keys workers-general-upto2019 --year 2019"
-}

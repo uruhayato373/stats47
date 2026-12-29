@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "other-residential-land-holdings-main-households",
-  "year": "2023",
-  "unit": "件",
-  "label": "現住居敷地以外の宅地など所有件数",
-  "source": "r2:app/ranking/other-residential-land-holdings-main-households/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug other-residential-land-holdings-main-households-similar-pairs-prefecture-gap --keys other-residential-land-holdings-main-households --year 2023"
-}

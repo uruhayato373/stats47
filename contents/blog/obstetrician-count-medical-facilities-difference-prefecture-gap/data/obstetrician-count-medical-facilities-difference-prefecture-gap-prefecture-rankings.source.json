@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "obstetrician-count-medical-facilities",
-  "year": "2022",
-  "unit": "人",
-  "label": "医療施設産科医師数",
-  "source": "r2:app/ranking/obstetrician-count-medical-facilities/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug obstetrician-count-medical-facilities-difference-prefecture-gap --keys obstetrician-count-medical-facilities --year 2022"
-}

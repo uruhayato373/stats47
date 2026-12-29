@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "short-stay-recuperation-users-geriatric-health-facility",
-  "year": "2021",
-  "unit": "人",
-  "label": "短期入所療養介護利用者数",
-  "source": "r2:app/ranking/short-stay-recuperation-users-geriatric-health-facility/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug short-stay-recuperation-users-geriatric-health-similar-pairs-prefecture-gap --keys short-stay-recuperation-users-geriatric-health-facility --year 2021"
-}

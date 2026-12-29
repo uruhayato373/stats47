@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "theft-clearance-count",
-  "year": "2023",
-  "unit": "件",
-  "label": "窃盗犯検挙件数",
-  "source": "r2:app/ranking/theft-clearance-count/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug theft-arrestees-similar-pairs-prefecture-gap --keys theft-clearance-count --year 2023"
-}

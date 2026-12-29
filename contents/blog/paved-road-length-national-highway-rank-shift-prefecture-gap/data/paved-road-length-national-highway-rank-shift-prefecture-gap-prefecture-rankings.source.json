@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "paved-road-length-national-highway",
-  "year": "2023",
-  "unit": "ｋｍ",
-  "label": "舗装道路実延長（一般国道）",
-  "source": "r2:app/ranking/paved-road-length-national-highway/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug paved-road-length-national-highway-rank-shift-prefecture-gap --keys paved-road-length-national-highway --year 2023"
-}

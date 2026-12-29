@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "voluntary-auto-insurance-claims-paid-amount",
-  "year": "2023",
-  "unit": "千円",
-  "label": "任意自動車保険保険金支払金額",
-  "source": "r2:app/ranking/voluntary-auto-insurance-claims-paid-amount/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug voluntary-auto-insurance-claims-paid-amount-difference-prefecture-gap --keys voluntary-auto-insurance-claims-paid-amount --year 2023"
-}

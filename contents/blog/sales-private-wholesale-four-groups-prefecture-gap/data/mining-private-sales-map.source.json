@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "mining-private-sales",
-  "year": "2020",
-  "unit": "百万円",
-  "label": "売上金額（民営・鉱業、採石業、砂利採取業）",
-  "source": "r2:app/ranking/mining-private-sales/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sales-private-wholesale-four-groups-prefecture-gap --keys mining-private-sales --year 2020"
-}

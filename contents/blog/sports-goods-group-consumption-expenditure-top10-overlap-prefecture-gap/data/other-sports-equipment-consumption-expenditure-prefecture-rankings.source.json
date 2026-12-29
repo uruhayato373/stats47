@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "other-sports-equipment-consumption-expenditure",
-  "year": "2025",
-  "unit": "円",
-  "label": "他の運動用具消費支出額",
-  "source": "r2:app/ranking/other-sports-equipment-consumption-expenditure/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug sports-goods-group-consumption-expenditure-top10-overlap-prefecture-gap --keys other-sports-equipment-consumption-expenditure --year 2025"
-}

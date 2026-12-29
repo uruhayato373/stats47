@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "population-aged-10-13",
-  "year": "2025",
-  "unit": "人",
-  "label": "10～13歳人口",
-  "source": "r2:app/ranking/population-aged-10-13/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug population-aged-10-13-five-year-change-prefecture-gap --keys population-aged-10-13 --year 2025"
-}

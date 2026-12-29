@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "nursery-type-ece-center-enrolled-children",
-  "year": "2023",
-  "unit": "人",
-  "label": "認定こども園在所児数",
-  "source": "r2:app/ranking/nursery-type-ece-center-enrolled-children/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug small-scale-nursery-enrolled-children-four-groups-prefecture-gap --keys nursery-type-ece-center-enrolled-children --year 2023"
-}

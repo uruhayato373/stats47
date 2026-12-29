@@ -1,9 +1,0 @@
-{
-  "kind": "ranking",
-  "rankingKey": "traffic-accident-deaths",
-  "year": "2023",
-  "unit": "人",
-  "label": "交通事故死者数",
-  "source": "r2:app/ranking/traffic-accident-deaths/values.json",
-  "restore": "node .claude/scripts/blog/fetch-ranking-data-r2.mjs --slug traffic-accident-case-persons-four-groups-prefecture-gap --keys traffic-accident-deaths --year 2023"
-}
