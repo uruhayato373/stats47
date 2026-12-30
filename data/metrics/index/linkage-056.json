@@ -8298,7 +8298,7 @@
     },
     {
       "metricKey": "wheat-flour-price",
-      "pageId": null,
+      "pageId": "ranking:wheat-flour-price",
       "title": "小麦粉の価格",
       "sources": [
         {
@@ -8382,7 +8382,7 @@
     },
     {
       "metricKey": "worker-average-age-finance-insurance",
-      "pageId": null,
+      "pageId": "ranking:worker-average-age-finance-insurance",
       "title": "金融業・保険業で働く人の平均年齢",
       "sources": [
         {
