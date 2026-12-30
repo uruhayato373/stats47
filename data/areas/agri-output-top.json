@@ -1,0 +1,2175 @@
+{
+  "source": {
+    "name": "農林水産省「生産農業所得統計」",
+    "url": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040426679&fileKind=0",
+    "table": "(3) 分析指標 イ 農産物産出額の順位と構成比 (ｳ) 都道府県別",
+    "year": "2024",
+    "accessedAt": "2026-12-30",
+    "sha256": "d1890a718247592fc95daccc771975ff06988bdd92a9c08ffc42949d4eb2c89f"
+  },
+  "unit": "億円",
+  "prefectures": [
+    {
+      "areaCode": "01000",
+      "total": 14817,
+      "items": [
+        {
+          "name": "生乳",
+          "value": 4790
+        },
+        {
+          "name": "米",
+          "value": 1841
+        },
+        {
+          "name": "肉用牛",
+          "value": 1247
+        },
+        {
+          "name": "たまねぎ",
+          "value": 798
+        },
+        {
+          "name": "軽種馬",
+          "value": 762
+        },
+        {
+          "name": "豚",
+          "value": 647
+        },
+        {
+          "name": "ばれいしょ",
+          "value": 630
+        },
+        {
+          "name": "乳牛",
+          "value": 524
+        },
+        {
+          "name": "てんさい",
+          "value": 493
+        },
+        {
+          "name": "小麦",
+          "value": 363
+        }
+      ]
+    },
+    {
+      "areaCode": "02000",
+      "total": 4119,
+      "items": [
+        {
+          "name": "りんご",
+          "value": 1171
+        },
+        {
+          "name": "米",
+          "value": 955
+        },
+        {
+          "name": "豚",
+          "value": 313
+        },
+        {
+          "name": "鶏卵",
+          "value": 251
+        },
+        {
+          "name": "ブロイラー",
+          "value": 223
+        },
+        {
+          "name": "肉用牛",
+          "value": 171
+        },
+        {
+          "name": "にんにく",
+          "value": 146
+        },
+        {
+          "name": "やまのいも",
+          "value": 130
+        },
+        {
+          "name": "ごぼう",
+          "value": 119
+        },
+        {
+          "name": "生乳",
+          "value": 90
+        }
+      ]
+    },
+    {
+      "areaCode": "03000",
+      "total": 3269,
+      "items": [
+        {
+          "name": "米",
+          "value": 873
+        },
+        {
+          "name": "ブロイラー",
+          "value": 691
+        },
+        {
+          "name": "豚",
+          "value": 415
+        },
+        {
+          "name": "生乳",
+          "value": 257
+        },
+        {
+          "name": "肉用牛",
+          "value": 253
+        },
+        {
+          "name": "鶏卵",
+          "value": 187
+        },
+        {
+          "name": "りんご",
+          "value": 118
+        },
+        {
+          "name": "きゅうり",
+          "value": 36
+        },
+        {
+          "name": "ピーマン",
+          "value": 34
+        },
+        {
+          "name": "トマト",
+          "value": 33
+        }
+      ]
+    },
+    {
+      "areaCode": "04000",
+      "total": 2494,
+      "items": [
+        {
+          "name": "米",
+          "value": 1309
+        },
+        {
+          "name": "肉用牛",
+          "value": 241
+        },
+        {
+          "name": "鶏卵",
+          "value": 180
+        },
+        {
+          "name": "豚",
+          "value": 151
+        },
+        {
+          "name": "生乳",
+          "value": 122
+        },
+        {
+          "name": "いちご",
+          "value": 77
+        },
+        {
+          "name": "ブロイラー",
+          "value": 62
+        },
+        {
+          "name": "きゅうり",
+          "value": 40
+        },
+        {
+          "name": "ねぎ",
+          "value": 37
+        },
+        {
+          "name": "トマト",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "areaCode": "05000",
+      "total": 2572,
+      "items": [
+        {
+          "name": "米",
+          "value": 1652
+        },
+        {
+          "name": "豚",
+          "value": 245
+        },
+        {
+          "name": "鶏卵",
+          "value": 90
+        },
+        {
+          "name": "りんご",
+          "value": 64
+        },
+        {
+          "name": "肉用牛",
+          "value": 57
+        },
+        {
+          "name": "ねぎ",
+          "value": 47
+        },
+        {
+          "name": "トマト",
+          "value": 27
+        },
+        {
+          "name": "生乳",
+          "value": 26
+        },
+        {
+          "name": "きゅうり",
+          "value": 26
+        },
+        {
+          "name": "えだまめ（未成熟）",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "areaCode": "06000",
+      "total": 3025,
+      "items": [
+        {
+          "name": "米",
+          "value": 1311
+        },
+        {
+          "name": "おうとう",
+          "value": 320
+        },
+        {
+          "name": "豚",
+          "value": 159
+        },
+        {
+          "name": "肉用牛",
+          "value": 156
+        },
+        {
+          "name": "ぶどう",
+          "value": 150
+        },
+        {
+          "name": "りんご",
+          "value": 106
+        },
+        {
+          "name": "生乳",
+          "value": 80
+        },
+        {
+          "name": "すいか",
+          "value": 74
+        },
+        {
+          "name": "西洋なし",
+          "value": 68
+        },
+        {
+          "name": "もも",
+          "value": 54
+        }
+      ]
+    },
+    {
+      "areaCode": "07000",
+      "total": 2874,
+      "items": [
+        {
+          "name": "米",
+          "value": 1324
+        },
+        {
+          "name": "鶏卵",
+          "value": 170
+        },
+        {
+          "name": "もも",
+          "value": 168
+        },
+        {
+          "name": "肉用牛",
+          "value": 137
+        },
+        {
+          "name": "きゅうり",
+          "value": 131
+        },
+        {
+          "name": "トマト",
+          "value": 100
+        },
+        {
+          "name": "豚",
+          "value": 85
+        },
+        {
+          "name": "生乳",
+          "value": 78
+        },
+        {
+          "name": "りんご",
+          "value": 62
+        },
+        {
+          "name": "日本なし",
+          "value": 52
+        }
+      ]
+    },
+    {
+      "areaCode": "08000",
+      "total": 5494,
+      "items": [
+        {
+          "name": "米",
+          "value": 1399
+        },
+        {
+          "name": "豚",
+          "value": 415
+        },
+        {
+          "name": "鶏卵",
+          "value": 366
+        },
+        {
+          "name": "かんしょ",
+          "value": 337
+        },
+        {
+          "name": "生乳",
+          "value": 240
+        },
+        {
+          "name": "肉用牛",
+          "value": 206
+        },
+        {
+          "name": "はくさい",
+          "value": 204
+        },
+        {
+          "name": "レタス",
+          "value": 159
+        },
+        {
+          "name": "ピーマン",
+          "value": 159
+        },
+        {
+          "name": "メロン",
+          "value": 152
+        }
+      ]
+    },
+    {
+      "areaCode": "09000",
+      "total": 3448,
+      "items": [
+        {
+          "name": "米",
+          "value": 998
+        },
+        {
+          "name": "生乳",
+          "value": 471
+        },
+        {
+          "name": "豚",
+          "value": 334
+        },
+        {
+          "name": "いちご",
+          "value": 303
+        },
+        {
+          "name": "鶏卵",
+          "value": 271
+        },
+        {
+          "name": "肉用牛",
+          "value": 268
+        },
+        {
+          "name": "もやし",
+          "value": 105
+        },
+        {
+          "name": "トマト",
+          "value": 77
+        },
+        {
+          "name": "日本なし",
+          "value": 53
+        },
+        {
+          "name": "にら",
+          "value": 48
+        }
+      ]
+    },
+    {
+      "areaCode": "10000",
+      "total": 2868,
+      "items": [
+        {
+          "name": "豚",
+          "value": 515
+        },
+        {
+          "name": "米",
+          "value": 273
+        },
+        {
+          "name": "鶏卵",
+          "value": 268
+        },
+        {
+          "name": "生乳",
+          "value": 253
+        },
+        {
+          "name": "キャベツ",
+          "value": 197
+        },
+        {
+          "name": "肉用牛",
+          "value": 189
+        },
+        {
+          "name": "きゅうり",
+          "value": 155
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 92
+        },
+        {
+          "name": "なす",
+          "value": 84
+        },
+        {
+          "name": "トマト",
+          "value": 68
+        }
+      ]
+    },
+    {
+      "areaCode": "11000",
+      "total": 1929,
+      "items": [
+        {
+          "name": "米",
+          "value": 528
+        },
+        {
+          "name": "ねぎ",
+          "value": 180
+        },
+        {
+          "name": "きゅうり",
+          "value": 116
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 75
+        },
+        {
+          "name": "鶏卵",
+          "value": 72
+        },
+        {
+          "name": "豚",
+          "value": 65
+        },
+        {
+          "name": "ブロッコリー",
+          "value": 53
+        },
+        {
+          "name": "肉用牛",
+          "value": 53
+        },
+        {
+          "name": "いちご",
+          "value": 52
+        },
+        {
+          "name": "生乳",
+          "value": 52
+        }
+      ]
+    },
+    {
+      "areaCode": "12000",
+      "total": 4533,
+      "items": [
+        {
+          "name": "米",
+          "value": 1005
+        },
+        {
+          "name": "豚",
+          "value": 568
+        },
+        {
+          "name": "鶏卵",
+          "value": 397
+        },
+        {
+          "name": "生乳",
+          "value": 251
+        },
+        {
+          "name": "かんしょ",
+          "value": 167
+        },
+        {
+          "name": "ねぎ",
+          "value": 140
+        },
+        {
+          "name": "肉用牛",
+          "value": 134
+        },
+        {
+          "name": "だいこん",
+          "value": 125
+        },
+        {
+          "name": "キャベツ",
+          "value": 123
+        },
+        {
+          "name": "にんじん",
+          "value": 116
+        }
+      ]
+    },
+    {
+      "areaCode": "13000",
+      "total": 226,
+      "items": [
+        {
+          "name": "こまつな",
+          "value": 17
+        },
+        {
+          "name": "トマト",
+          "value": 16
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 14
+        },
+        {
+          "name": "生乳",
+          "value": 10
+        },
+        {
+          "name": "ブルーベリー",
+          "value": 10
+        },
+        {
+          "name": "日本なし",
+          "value": 9
+        },
+        {
+          "name": "ねぎ",
+          "value": 9
+        },
+        {
+          "name": "えだまめ（未成熟）",
+          "value": 9
+        },
+        {
+          "name": "切り葉",
+          "value": 7
+        },
+        {
+          "name": "だいこん",
+          "value": 7
+        }
+      ]
+    },
+    {
+      "areaCode": "14000",
+      "total": 744,
+      "items": [
+        {
+          "name": "キャベツ",
+          "value": 70
+        },
+        {
+          "name": "豚",
+          "value": 61
+        },
+        {
+          "name": "だいこん",
+          "value": 57
+        },
+        {
+          "name": "鶏卵",
+          "value": 47
+        },
+        {
+          "name": "米",
+          "value": 46
+        },
+        {
+          "name": "みかん",
+          "value": 36
+        },
+        {
+          "name": "生乳",
+          "value": 31
+        },
+        {
+          "name": "きゅうり",
+          "value": 29
+        },
+        {
+          "name": "トマト",
+          "value": 27
+        },
+        {
+          "name": "えだまめ（未成熟）",
+          "value": 26
+        }
+      ]
+    },
+    {
+      "areaCode": "15000",
+      "total": 3103,
+      "items": [
+        {
+          "name": "米",
+          "value": 2069
+        },
+        {
+          "name": "鶏卵",
+          "value": 170
+        },
+        {
+          "name": "豚",
+          "value": 115
+        },
+        {
+          "name": "生乳",
+          "value": 49
+        },
+        {
+          "name": "ひな（他都道府県販売）",
+          "value": 47
+        },
+        {
+          "name": "肉用牛",
+          "value": 45
+        },
+        {
+          "name": "ブロイラー",
+          "value": 40
+        },
+        {
+          "name": "だいこん",
+          "value": 34
+        },
+        {
+          "name": "トマト",
+          "value": 31
+        },
+        {
+          "name": "すいか",
+          "value": 28
+        }
+      ]
+    },
+    {
+      "areaCode": "16000",
+      "total": 832,
+      "items": [
+        {
+          "name": "米",
+          "value": 647
+        },
+        {
+          "name": "鶏卵",
+          "value": 27
+        },
+        {
+          "name": "豚",
+          "value": 20
+        },
+        {
+          "name": "生乳",
+          "value": 17
+        },
+        {
+          "name": "肉用牛",
+          "value": 13
+        },
+        {
+          "name": "日本なし",
+          "value": 11
+        },
+        {
+          "name": "たまねぎ",
+          "value": 9
+        },
+        {
+          "name": "トマト",
+          "value": 8
+        },
+        {
+          "name": "ねぎ",
+          "value": 7
+        },
+        {
+          "name": "大豆",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "areaCode": "17000",
+      "total": 617,
+      "items": [
+        {
+          "name": "米",
+          "value": 390
+        },
+        {
+          "name": "鶏卵",
+          "value": 25
+        },
+        {
+          "name": "すいか",
+          "value": 23
+        },
+        {
+          "name": "生乳",
+          "value": 20
+        },
+        {
+          "name": "肉用牛",
+          "value": 18
+        },
+        {
+          "name": "ぶどう",
+          "value": 15
+        },
+        {
+          "name": "豚",
+          "value": 14
+        },
+        {
+          "name": "トマト",
+          "value": 10
+        },
+        {
+          "name": "かんしょ",
+          "value": 9
+        },
+        {
+          "name": "日本なし",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "areaCode": "18000",
+      "total": 593,
+      "items": [
+        {
+          "name": "米",
+          "value": 408
+        },
+        {
+          "name": "鶏卵",
+          "value": 38
+        },
+        {
+          "name": "トマト",
+          "value": 12
+        },
+        {
+          "name": "レタス",
+          "value": 11
+        },
+        {
+          "name": "肉用牛",
+          "value": 8
+        },
+        {
+          "name": "生乳",
+          "value": 8
+        },
+        {
+          "name": "さといも",
+          "value": 8
+        },
+        {
+          "name": "そば",
+          "value": 6
+        },
+        {
+          "name": "ねぎ",
+          "value": 6
+        },
+        {
+          "name": "ばれいしょ",
+          "value": 5
+        }
+      ]
+    },
+    {
+      "areaCode": "19000",
+      "total": 1298,
+      "items": [
+        {
+          "name": "ぶどう",
+          "value": 608
+        },
+        {
+          "name": "もも",
+          "value": 227
+        },
+        {
+          "name": "米",
+          "value": 82
+        },
+        {
+          "name": "すもも",
+          "value": 36
+        },
+        {
+          "name": "洋ラン類（鉢）",
+          "value": 27
+        },
+        {
+          "name": "生乳",
+          "value": 24
+        },
+        {
+          "name": "鶏卵",
+          "value": 23
+        },
+        {
+          "name": "トマト",
+          "value": 22
+        },
+        {
+          "name": "スイートコーン",
+          "value": 20
+        },
+        {
+          "name": "肉用牛",
+          "value": 17
+        }
+      ]
+    },
+    {
+      "areaCode": "20000",
+      "total": 3206,
+      "items": [
+        {
+          "name": "米",
+          "value": 635
+        },
+        {
+          "name": "ぶどう",
+          "value": 494
+        },
+        {
+          "name": "りんご",
+          "value": 348
+        },
+        {
+          "name": "レタス",
+          "value": 262
+        },
+        {
+          "name": "はくさい",
+          "value": 167
+        },
+        {
+          "name": "生乳",
+          "value": 108
+        },
+        {
+          "name": "肉用牛",
+          "value": 68
+        },
+        {
+          "name": "もも",
+          "value": 65
+        },
+        {
+          "name": "日本なし",
+          "value": 55
+        },
+        {
+          "name": "ブロッコリー",
+          "value": 51
+        }
+      ]
+    },
+    {
+      "areaCode": "21000",
+      "total": 1373,
+      "items": [
+        {
+          "name": "米",
+          "value": 333
+        },
+        {
+          "name": "鶏卵",
+          "value": 143
+        },
+        {
+          "name": "肉用牛",
+          "value": 126
+        },
+        {
+          "name": "トマト",
+          "value": 98
+        },
+        {
+          "name": "豚",
+          "value": 91
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 56
+        },
+        {
+          "name": "生乳",
+          "value": 42
+        },
+        {
+          "name": "いちご",
+          "value": 37
+        },
+        {
+          "name": "かき",
+          "value": 34
+        },
+        {
+          "name": "ブロイラー",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "areaCode": "22000",
+      "total": 2396,
+      "items": [
+        {
+          "name": "みかん",
+          "value": 326
+        },
+        {
+          "name": "米",
+          "value": 269
+        },
+        {
+          "name": "鶏卵",
+          "value": 239
+        },
+        {
+          "name": "いちご",
+          "value": 133
+        },
+        {
+          "name": "生乳",
+          "value": 116
+        },
+        {
+          "name": "茶（生葉）",
+          "value": 115
+        },
+        {
+          "name": "荒茶",
+          "value": 99
+        },
+        {
+          "name": "肉用牛",
+          "value": 91
+        },
+        {
+          "name": "豚",
+          "value": 73
+        },
+        {
+          "name": "メロン",
+          "value": 70
+        }
+      ]
+    },
+    {
+      "areaCode": "23000",
+      "total": 3551,
+      "items": [
+        {
+          "name": "米",
+          "value": 424
+        },
+        {
+          "name": "キャベツ",
+          "value": 360
+        },
+        {
+          "name": "鶏卵",
+          "value": 289
+        },
+        {
+          "name": "豚",
+          "value": 287
+        },
+        {
+          "name": "きく（切り花）",
+          "value": 210
+        },
+        {
+          "name": "生乳",
+          "value": 182
+        },
+        {
+          "name": "しそ",
+          "value": 169
+        },
+        {
+          "name": "トマト",
+          "value": 168
+        },
+        {
+          "name": "肉用牛",
+          "value": 131
+        },
+        {
+          "name": "いちご",
+          "value": 118
+        }
+      ]
+    },
+    {
+      "areaCode": "24000",
+      "total": 1297,
+      "items": [
+        {
+          "name": "米",
+          "value": 377
+        },
+        {
+          "name": "鶏卵",
+          "value": 215
+        },
+        {
+          "name": "肉用牛",
+          "value": 121
+        },
+        {
+          "name": "豚",
+          "value": 101
+        },
+        {
+          "name": "生乳",
+          "value": 80
+        },
+        {
+          "name": "トマト",
+          "value": 34
+        },
+        {
+          "name": "庭園樹苗木",
+          "value": 33
+        },
+        {
+          "name": "茶（生葉）",
+          "value": 33
+        },
+        {
+          "name": "みかん",
+          "value": 28
+        },
+        {
+          "name": "荒茶",
+          "value": 19
+        }
+      ]
+    },
+    {
+      "areaCode": "25000",
+      "total": 840,
+      "items": [
+        {
+          "name": "米",
+          "value": 535
+        },
+        {
+          "name": "肉用牛",
+          "value": 74
+        },
+        {
+          "name": "生乳",
+          "value": 25
+        },
+        {
+          "name": "ねぎ",
+          "value": 12
+        },
+        {
+          "name": "いちご",
+          "value": 11
+        },
+        {
+          "name": "大豆",
+          "value": 10
+        },
+        {
+          "name": "キャベツ",
+          "value": 10
+        },
+        {
+          "name": "トマト",
+          "value": 10
+        },
+        {
+          "name": "きゅうり",
+          "value": 9
+        },
+        {
+          "name": "鶏卵",
+          "value": 8
+        }
+      ]
+    },
+    {
+      "areaCode": "26000",
+      "total": 852,
+      "items": [
+        {
+          "name": "米",
+          "value": 246
+        },
+        {
+          "name": "鶏卵",
+          "value": 66
+        },
+        {
+          "name": "荒茶",
+          "value": 61
+        },
+        {
+          "name": "ねぎ",
+          "value": 58
+        },
+        {
+          "name": "生乳",
+          "value": 38
+        },
+        {
+          "name": "茶（生葉）",
+          "value": 36
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 22
+        },
+        {
+          "name": "なす",
+          "value": 21
+        },
+        {
+          "name": "ピーマン",
+          "value": 17
+        },
+        {
+          "name": "ブロイラー",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "areaCode": "27000",
+      "total": 357,
+      "items": [
+        {
+          "name": "米",
+          "value": 72
+        },
+        {
+          "name": "ぶどう",
+          "value": 37
+        },
+        {
+          "name": "ねぎ",
+          "value": 32
+        },
+        {
+          "name": "みかん",
+          "value": 24
+        },
+        {
+          "name": "しゅんぎく",
+          "value": 18
+        },
+        {
+          "name": "なす",
+          "value": 17
+        },
+        {
+          "name": "キャベツ",
+          "value": 15
+        },
+        {
+          "name": "生乳",
+          "value": 12
+        },
+        {
+          "name": "こまつな",
+          "value": 9
+        },
+        {
+          "name": "トマト",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "areaCode": "28000",
+      "total": 1850,
+      "items": [
+        {
+          "name": "米",
+          "value": 627
+        },
+        {
+          "name": "鶏卵",
+          "value": 232
+        },
+        {
+          "name": "肉用牛",
+          "value": 185
+        },
+        {
+          "name": "たまねぎ",
+          "value": 112
+        },
+        {
+          "name": "生乳",
+          "value": 106
+        },
+        {
+          "name": "ブロイラー",
+          "value": 77
+        },
+        {
+          "name": "レタス",
+          "value": 55
+        },
+        {
+          "name": "キャベツ",
+          "value": 31
+        },
+        {
+          "name": "いちご",
+          "value": 29
+        },
+        {
+          "name": "ひな（他都道府県販売）",
+          "value": 24
+        }
+      ]
+    },
+    {
+      "areaCode": "29000",
+      "total": 475,
+      "items": [
+        {
+          "name": "米",
+          "value": 137
+        },
+        {
+          "name": "かき",
+          "value": 67
+        },
+        {
+          "name": "いちご",
+          "value": 44
+        },
+        {
+          "name": "生乳",
+          "value": 31
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 15
+        },
+        {
+          "name": "鶏卵",
+          "value": 14
+        },
+        {
+          "name": "きく（切り花）",
+          "value": 14
+        },
+        {
+          "name": "ねぎ",
+          "value": 12
+        },
+        {
+          "name": "なす",
+          "value": 10
+        },
+        {
+          "name": "荒茶",
+          "value": 9
+        }
+      ]
+    },
+    {
+      "areaCode": "30000",
+      "total": 1286,
+      "items": [
+        {
+          "name": "みかん",
+          "value": 459
+        },
+        {
+          "name": "うめ",
+          "value": 146
+        },
+        {
+          "name": "かき",
+          "value": 102
+        },
+        {
+          "name": "米",
+          "value": 96
+        },
+        {
+          "name": "もも",
+          "value": 47
+        },
+        {
+          "name": "はっさく",
+          "value": 34
+        },
+        {
+          "name": "スターチス",
+          "value": 24
+        },
+        {
+          "name": "しらぬい（デコポン）",
+          "value": 20
+        },
+        {
+          "name": "さやえんどう（未成熟）",
+          "value": 20
+        },
+        {
+          "name": "キウイフルーツ",
+          "value": 19
+        }
+      ]
+    },
+    {
+      "areaCode": "31000",
+      "total": 865,
+      "items": [
+        {
+          "name": "米",
+          "value": 206
+        },
+        {
+          "name": "ブロイラー",
+          "value": 111
+        },
+        {
+          "name": "生乳",
+          "value": 83
+        },
+        {
+          "name": "肉用牛",
+          "value": 71
+        },
+        {
+          "name": "日本なし",
+          "value": 55
+        },
+        {
+          "name": "豚",
+          "value": 49
+        },
+        {
+          "name": "すいか",
+          "value": 44
+        },
+        {
+          "name": "ねぎ",
+          "value": 35
+        },
+        {
+          "name": "ブロッコリー",
+          "value": 27
+        },
+        {
+          "name": "トマト",
+          "value": 18
+        }
+      ]
+    },
+    {
+      "areaCode": "32000",
+      "total": 770,
+      "items": [
+        {
+          "name": "米",
+          "value": 258
+        },
+        {
+          "name": "生乳",
+          "value": 102
+        },
+        {
+          "name": "肉用牛",
+          "value": 94
+        },
+        {
+          "name": "鶏卵",
+          "value": 37
+        },
+        {
+          "name": "豚",
+          "value": 35
+        },
+        {
+          "name": "ぶどう",
+          "value": 29
+        },
+        {
+          "name": "トマト",
+          "value": 15
+        },
+        {
+          "name": "ブロイラー",
+          "value": 14
+        },
+        {
+          "name": "ほうれんそう",
+          "value": 13
+        },
+        {
+          "name": "きゅうり",
+          "value": 10
+        }
+      ]
+    },
+    {
+      "areaCode": "33000",
+      "total": 1887,
+      "items": [
+        {
+          "name": "米",
+          "value": 481
+        },
+        {
+          "name": "鶏卵",
+          "value": 335
+        },
+        {
+          "name": "ぶどう",
+          "value": 210
+        },
+        {
+          "name": "生乳",
+          "value": 145
+        },
+        {
+          "name": "ブロイラー",
+          "value": 116
+        },
+        {
+          "name": "肉用牛",
+          "value": 113
+        },
+        {
+          "name": "もも",
+          "value": 58
+        },
+        {
+          "name": "豚",
+          "value": 41
+        },
+        {
+          "name": "トマト",
+          "value": 25
+        },
+        {
+          "name": "ひな（他都道府県販売）",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "areaCode": "34000",
+      "total": 1540,
+      "items": [
+        {
+          "name": "米",
+          "value": 377
+        },
+        {
+          "name": "鶏卵",
+          "value": 289
+        },
+        {
+          "name": "豚",
+          "value": 151
+        },
+        {
+          "name": "肉用牛",
+          "value": 82
+        },
+        {
+          "name": "生乳",
+          "value": 69
+        },
+        {
+          "name": "ねぎ",
+          "value": 55
+        },
+        {
+          "name": "トマト",
+          "value": 45
+        },
+        {
+          "name": "ぶどう",
+          "value": 40
+        },
+        {
+          "name": "みかん",
+          "value": 34
+        },
+        {
+          "name": "ブロイラー",
+          "value": 24
+        }
+      ]
+    },
+    {
+      "areaCode": "35000",
+      "total": 797,
+      "items": [
+        {
+          "name": "米",
+          "value": 284
+        },
+        {
+          "name": "鶏卵",
+          "value": 65
+        },
+        {
+          "name": "肉用牛",
+          "value": 47
+        },
+        {
+          "name": "ブロイラー",
+          "value": 45
+        },
+        {
+          "name": "豚",
+          "value": 29
+        },
+        {
+          "name": "ねぎ",
+          "value": 27
+        },
+        {
+          "name": "いちご",
+          "value": 25
+        },
+        {
+          "name": "生乳",
+          "value": 19
+        },
+        {
+          "name": "みかん",
+          "value": 17
+        },
+        {
+          "name": "トマト",
+          "value": 14
+        }
+      ]
+    },
+    {
+      "areaCode": "36000",
+      "total": 1092,
+      "items": [
+        {
+          "name": "米",
+          "value": 162
+        },
+        {
+          "name": "にんじん",
+          "value": 96
+        },
+        {
+          "name": "ブロイラー",
+          "value": 93
+        },
+        {
+          "name": "肉用牛",
+          "value": 76
+        },
+        {
+          "name": "かんしょ",
+          "value": 73
+        },
+        {
+          "name": "ブロッコリー",
+          "value": 48
+        },
+        {
+          "name": "豚",
+          "value": 45
+        },
+        {
+          "name": "いちご",
+          "value": 31
+        },
+        {
+          "name": "生乳",
+          "value": 30
+        },
+        {
+          "name": "鶏卵",
+          "value": 27
+        }
+      ]
+    },
+    {
+      "areaCode": "37000",
+      "total": 994,
+      "items": [
+        {
+          "name": "鶏卵",
+          "value": 179
+        },
+        {
+          "name": "米",
+          "value": 162
+        },
+        {
+          "name": "ブロッコリー",
+          "value": 68
+        },
+        {
+          "name": "肉用牛",
+          "value": 67
+        },
+        {
+          "name": "生乳",
+          "value": 54
+        },
+        {
+          "name": "ブロイラー",
+          "value": 54
+        },
+        {
+          "name": "いちご",
+          "value": 54
+        },
+        {
+          "name": "レタス",
+          "value": 37
+        },
+        {
+          "name": "ひな（他都道府県販売）",
+          "value": 29
+        },
+        {
+          "name": "みかん",
+          "value": 27
+        }
+      ]
+    },
+    {
+      "areaCode": "38000",
+      "total": 1337,
+      "items": [
+        {
+          "name": "みかん",
+          "value": 222
+        },
+        {
+          "name": "米",
+          "value": 215
+        },
+        {
+          "name": "豚",
+          "value": 144
+        },
+        {
+          "name": "鶏卵",
+          "value": 55
+        },
+        {
+          "name": "生乳",
+          "value": 39
+        },
+        {
+          "name": "切り枝",
+          "value": 35
+        },
+        {
+          "name": "さといも",
+          "value": 31
+        },
+        {
+          "name": "いよかん",
+          "value": 29
+        },
+        {
+          "name": "いちご",
+          "value": 26
+        },
+        {
+          "name": "トマト",
+          "value": 25
+        }
+      ]
+    },
+    {
+      "areaCode": "39000",
+      "total": 1226,
+      "items": [
+        {
+          "name": "米",
+          "value": 162
+        },
+        {
+          "name": "なす",
+          "value": 140
+        },
+        {
+          "name": "にら",
+          "value": 110
+        },
+        {
+          "name": "しょうが",
+          "value": 96
+        },
+        {
+          "name": "みょうが",
+          "value": 96
+        },
+        {
+          "name": "きゅうり",
+          "value": 75
+        },
+        {
+          "name": "ピーマン",
+          "value": 59
+        },
+        {
+          "name": "ブンタン",
+          "value": 35
+        },
+        {
+          "name": "ししとう",
+          "value": 32
+        },
+        {
+          "name": "トマト",
+          "value": 28
+        }
+      ]
+    },
+    {
+      "areaCode": "40000",
+      "total": 2301,
+      "items": [
+        {
+          "name": "米",
+          "value": 536
+        },
+        {
+          "name": "いちご",
+          "value": 233
+        },
+        {
+          "name": "ぶどう",
+          "value": 95
+        },
+        {
+          "name": "鶏卵",
+          "value": 88
+        },
+        {
+          "name": "肉用牛",
+          "value": 77
+        },
+        {
+          "name": "生乳",
+          "value": 74
+        },
+        {
+          "name": "ねぎ",
+          "value": 66
+        },
+        {
+          "name": "なす",
+          "value": 62
+        },
+        {
+          "name": "豚",
+          "value": 59
+        },
+        {
+          "name": "みかん",
+          "value": 50
+        }
+      ]
+    },
+    {
+      "areaCode": "41000",
+      "total": 1372,
+      "items": [
+        {
+          "name": "米",
+          "value": 333
+        },
+        {
+          "name": "肉用牛",
+          "value": 188
+        },
+        {
+          "name": "みかん",
+          "value": 127
+        },
+        {
+          "name": "たまねぎ",
+          "value": 94
+        },
+        {
+          "name": "ブロイラー",
+          "value": 94
+        },
+        {
+          "name": "いちご",
+          "value": 84
+        },
+        {
+          "name": "豚",
+          "value": 55
+        },
+        {
+          "name": "きゅうり",
+          "value": 48
+        },
+        {
+          "name": "アスパラガス",
+          "value": 25
+        },
+        {
+          "name": "れんこん",
+          "value": 21
+        }
+      ]
+    },
+    {
+      "areaCode": "42000",
+      "total": 1745,
+      "items": [
+        {
+          "name": "肉用牛",
+          "value": 249
+        },
+        {
+          "name": "米",
+          "value": 163
+        },
+        {
+          "name": "ばれいしょ",
+          "value": 158
+        },
+        {
+          "name": "豚",
+          "value": 147
+        },
+        {
+          "name": "いちご",
+          "value": 132
+        },
+        {
+          "name": "みかん",
+          "value": 95
+        },
+        {
+          "name": "ブロイラー",
+          "value": 85
+        },
+        {
+          "name": "鶏卵",
+          "value": 63
+        },
+        {
+          "name": "生乳",
+          "value": 49
+        },
+        {
+          "name": "レタス",
+          "value": 47
+        }
+      ]
+    },
+    {
+      "areaCode": "43000",
+      "total": 4116,
+      "items": [
+        {
+          "name": "米",
+          "value": 545
+        },
+        {
+          "name": "トマト",
+          "value": 437
+        },
+        {
+          "name": "肉用牛",
+          "value": 420
+        },
+        {
+          "name": "生乳",
+          "value": 332
+        },
+        {
+          "name": "豚",
+          "value": 294
+        },
+        {
+          "name": "みかん",
+          "value": 207
+        },
+        {
+          "name": "いちご",
+          "value": 168
+        },
+        {
+          "name": "すいか",
+          "value": 126
+        },
+        {
+          "name": "メロン",
+          "value": 126
+        },
+        {
+          "name": "なす",
+          "value": 116
+        }
+      ]
+    },
+    {
+      "areaCode": "44000",
+      "total": 1498,
+      "items": [
+        {
+          "name": "米",
+          "value": 316
+        },
+        {
+          "name": "肉用牛",
+          "value": 141
+        },
+        {
+          "name": "豚",
+          "value": 136
+        },
+        {
+          "name": "ねぎ",
+          "value": 110
+        },
+        {
+          "name": "生乳",
+          "value": 87
+        },
+        {
+          "name": "鶏卵",
+          "value": 49
+        },
+        {
+          "name": "ブロイラー",
+          "value": 47
+        },
+        {
+          "name": "トマト",
+          "value": 43
+        },
+        {
+          "name": "いちご",
+          "value": 35
+        },
+        {
+          "name": "みかん",
+          "value": 33
+        }
+      ]
+    },
+    {
+      "areaCode": "45000",
+      "total": 3725,
+      "items": [
+        {
+          "name": "肉用牛",
+          "value": 797
+        },
+        {
+          "name": "ブロイラー",
+          "value": 756
+        },
+        {
+          "name": "豚",
+          "value": 580
+        },
+        {
+          "name": "米",
+          "value": 237
+        },
+        {
+          "name": "きゅうり",
+          "value": 208
+        },
+        {
+          "name": "ピーマン",
+          "value": 119
+        },
+        {
+          "name": "生乳",
+          "value": 88
+        },
+        {
+          "name": "鶏卵",
+          "value": 82
+        },
+        {
+          "name": "かんしょ",
+          "value": 74
+        },
+        {
+          "name": "トマト",
+          "value": 64
+        }
+      ]
+    },
+    {
+      "areaCode": "46000",
+      "total": 5689,
+      "items": [
+        {
+          "name": "肉用牛",
+          "value": 1192
+        },
+        {
+          "name": "ブロイラー",
+          "value": 1054
+        },
+        {
+          "name": "豚",
+          "value": 912
+        },
+        {
+          "name": "米",
+          "value": 336
+        },
+        {
+          "name": "鶏卵",
+          "value": 332
+        },
+        {
+          "name": "かんしょ",
+          "value": 223
+        },
+        {
+          "name": "茶（生葉）",
+          "value": 157
+        },
+        {
+          "name": "さとうきび",
+          "value": 137
+        },
+        {
+          "name": "ばれいしょ",
+          "value": 129
+        },
+        {
+          "name": "キャベツ",
+          "value": 89
+        }
+      ]
+    },
+    {
+      "areaCode": "47000",
+      "total": 909,
+      "items": [
+        {
+          "name": "さとうきび",
+          "value": 203
+        },
+        {
+          "name": "肉用牛",
+          "value": 147
+        },
+        {
+          "name": "豚",
+          "value": 126
+        },
+        {
+          "name": "きく（切り花）",
+          "value": 51
+        },
+        {
+          "name": "鶏卵",
+          "value": 42
+        },
+        {
+          "name": "生乳",
+          "value": 30
+        },
+        {
+          "name": "マンゴー",
+          "value": 27
+        },
+        {
+          "name": "パインアップル",
+          "value": 26
+        },
+        {
+          "name": "葉たばこ",
+          "value": 23
+        },
+        {
+          "name": "トマト",
+          "value": 21
+        }
+      ]
+    }
+  ]
+}

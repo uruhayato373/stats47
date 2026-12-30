@@ -13,6 +13,7 @@ import { logger } from "@stats47/logger/server";
 import { writeR2Staging } from "@stats47/r2-storage/server";
 import { readJapanSeries } from "@stats47/stats-r2/readers";
 
+import agriOutputTop from "../../../../data/areas/agri-output-top.json";
 import { assertAreaHighlightsHealthy } from "../highlights/check-area-highlights";
 import {
   KAKEI_TOP_RANK_LIMIT,
@@ -39,6 +40,18 @@ import type { RankingItem } from "@stats47/ranking";
 
 const AREA_TYPE = "prefecture";
 
+const AGRI_BY_AREA = new Map(agriOutputTop.prefectures.map((p) => [p.areaCode, p.items]));
+
+export function buildAgriTop10(areaCode: string): Pick<AreaDatabookSnapshot, "agriTop10" | "agriTop10Source"> {
+  const items = AGRI_BY_AREA.get(areaCode);
+  if (!items) throw new Error(`農業産出額の上位品目が台帳に無い: ${areaCode}`);
+  const { year, name, url } = agriOutputTop.source;
+  return {
+    agriTop10: items.map((item) => ({ ...item, unit: agriOutputTop.unit })),
+    agriTop10Source: { year, name, url },
+  };
+}
+
 export interface ExportAreaDatabookSnapshotResult {
   files: number;
   metricsResolved: number;
@@ -56,7 +69,7 @@ export interface BuildAreaDatabookOptions {
  * template が参照する指標の値+全国順位を R2 values.json から計算し、県ごとの snapshot を返す
  * (R2 へは書かない・pure)。exporter と dev の in-memory 補完で共有する。
  *
- * 農業産出額 上位品目 (agriTop10) は Phase 3 で 生産農業所得統計から焼き込む (現状は空配列)。
+ * 農業産出額 上位品目 (agriTop10) は台帳 areas.agri-output-top から焼き込む。
  */
 export async function buildAreaDatabookSnapshots(
   opts: BuildAreaDatabookOptions = {},
@@ -124,7 +137,7 @@ export async function buildAreaDatabookSnapshots(
       areaCode,
       areaName: entry.areaName,
       metrics: entry.metrics,
-      agriTop10: [],
+      ...buildAgriTop10(areaCode),
       kakeiTopItems: pickKakeiTopItems(kakeiCandidates.get(areaCode) ?? []),
       generatedAt: now,
     }),

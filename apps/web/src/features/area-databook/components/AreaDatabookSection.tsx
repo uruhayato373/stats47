@@ -113,6 +113,16 @@ function renderBlock(
         <div key={block.blockKey} className={getSurfaceCardClassName({ className: "overflow-hidden p-0" })}>
           <ValueTable
             ariaLabel="農業産出額の上位品目"
+            caption={
+              data.databook.agriTop10Source && (
+                <>
+                  {data.databook.agriTop10Source.year}年・出典:{" "}
+                  <a href={data.databook.agriTop10Source.url} target="_blank" rel="noopener noreferrer" className="hover:text-primary hover:underline">
+                    {data.databook.agriTop10Source.name}
+                  </a>
+                </>
+              )
+            }
             columns={[
               { key: "rank", header: "順位" },
               { key: "name", header: "品目", rowHeader: true },

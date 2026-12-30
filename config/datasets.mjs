@@ -1209,6 +1209,10 @@ export const DATASETS = [
       { field: "sections[].blocks[].chart.relatedRankingKeys[]", to: "registry:metrics" },
     ],
   }),
+  d("areas.agri-output-top", "data/areas/agri-output-top.json", "master", "data", "data", "県ごとの農産物産出額の上位 10 品目 (農林水産省の Excel を .claude/scripts/data/fetch-agri-output-top-items.mjs で取り込む)。読み込みは packages/area-profile/src/exporters/area-databook-snapshot.ts", {
+    schema: "config/schema/areas.agri-output-top.schema.json",
+    refs: [{ field: "prefectures[].areaCode", to: "areas.prefectures", key: "[].prefCode" }],
+  }),
   d("areas.editorial", "data/areas/editorial/{name}.json", "ledger", "data", "data", "県ごとの本文 (県のシンボルと特産品 5〜9 件。1 県 1 ファイル、ファイル名は areaCode。特産品の slug は R2 のイラストのキー)。読み込みは packages/data-configs/src/area-databook/editorial/index.ts (generate-editorial-index が作る)", {
     schema: "config/schema/areas.editorial.schema.json",
     refs: [

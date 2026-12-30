@@ -88,6 +88,13 @@ export interface DatabookAgriItem {
   unit: string;
 }
 
+export interface DatabookAgriSource {
+  /** 対象の暦年 (4 桁) */
+  year: string;
+  name: string;
+  url: string;
+}
+
 /** 1 県の databook.json。 */
 export interface AreaDatabookSnapshot {
   /** 版 (AREA_DATABOOK_SCHEMA_VERSION)。旧版は未設定 */
@@ -96,8 +103,10 @@ export interface AreaDatabookSnapshot {
   areaName: string;
   /** rankingKey → 値+順位 (template が参照する指標のうち、その県で値がある分のみ) */
   metrics: Record<string, DatabookMetricValue>;
-  /** 農業産出額 上位品目 (未整備の間は空配列) */
+  /** 農業産出額 上位品目 (台帳 areas.agri-output-top) */
   agriTop10: DatabookAgriItem[];
+  /** agriTop10 の年と出典。品目を焼き込む前の版には無い */
+  agriTop10Source?: DatabookAgriSource;
   /** 県庁所在市の家計調査で全国 3 位以内の品目。schemaVersion 3 以降。無い版では欄を出さない */
   kakeiTopItems?: DatabookKakeiTopItem[];
   generatedAt: string;
@@ -172,6 +181,11 @@ export function parseAreaDatabookSnapshot(value: unknown): AreaDatabookSnapshot 
     }
     return item as unknown as DatabookAgriItem;
   });
+  const agriSource = value.agriTop10Source;
+  if (agriSource !== undefined && (!isRecord(agriSource) || typeof agriSource.year !== "string" ||
+    typeof agriSource.name !== "string" || typeof agriSource.url !== "string")) {
+    throw new Error("area databook agriTop10Source is schema-invalid");
+  }
   const kakeiTopItems = value.kakeiTopItems === undefined ? undefined : parseKakeiTopItems(value.kakeiTopItems);
   return {
     ...(typeof value.schemaVersion === "number" ? { schemaVersion: value.schemaVersion } : {}),
@@ -179,6 +193,7 @@ export function parseAreaDatabookSnapshot(value: unknown): AreaDatabookSnapshot 
     areaName: value.areaName,
     metrics,
     agriTop10,
+    ...(agriSource ? { agriTop10Source: agriSource as unknown as DatabookAgriSource } : {}),
     ...(kakeiTopItems ? { kakeiTopItems } : {}),
     generatedAt: value.generatedAt,
   };

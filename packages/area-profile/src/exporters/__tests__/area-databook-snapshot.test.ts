@@ -118,3 +118,14 @@ describe("buildAreaDatabookSnapshots の家計調査の上位品目", () => {
     expect(snapshots[0].kakeiTopItems).toHaveLength(2);
   });
 });
+
+describe("農業産出額の上位品目", () => {
+  it("台帳の 10 品目を年・出典つきで焼き込み、台帳に無い県は止める", async () => {
+    const { buildAgriTop10 } = await import("../area-databook-snapshot");
+    const { agriTop10, agriTop10Source } = buildAgriTop10("02000");
+    expect(agriTop10).toHaveLength(10);
+    expect(agriTop10[0]).toEqual({ name: "りんご", value: 1171, unit: "億円" });
+    expect(agriTop10Source).toMatchObject({ year: "2024", name: expect.stringContaining("生産農業所得統計") });
+    expect(() => buildAgriTop10("00000")).toThrow("台帳に無い");
+  });
+});
