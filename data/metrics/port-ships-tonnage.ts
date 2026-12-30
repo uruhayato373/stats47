@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const portShipsTonnage: MetricConfig = {
   "key": "port-ships-tonnage",
   "title": "入港船舶総トン数（港湾統計）",
+  "note": "栃木・群馬・埼玉・山梨・長野・岐阜・奈良は、出典の表に行が無い。滋賀は琵琶湖の港の値がある。",
   "unit": "総トン",
   "category": "infrastructure",
   "source": {

@@ -5,6 +5,7 @@ export const portCargoExport: MetricConfig = {
   "key": "port-cargo-export",
   "title": "輸出貨物量（港湾統計）",
   "description": "港湾を通じて国外へ輸出された貨物量。都道府県の港湾別データを集計した重量で示す。",
+  "note": "海のない栃木・群馬・埼玉・山梨・長野・岐阜・滋賀・奈良は、出典の表に行が無い。",
   "unit": "トン",
   "category": "infrastructure",
   "source": {

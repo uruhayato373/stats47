@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const aquacultureHarvest: MetricConfig = {
   "key": "aquaculture-harvest",
   "title": "養殖収獲量",
+  "note": "海面と内水面の養殖を合わせた量。2023年は山形・茨城・東京・京都・大阪の値が得られない。",
   "unit": "トン",
   "category": "agriculture",
   "source": {

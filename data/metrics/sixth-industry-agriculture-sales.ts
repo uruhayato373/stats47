@@ -18,6 +18,20 @@ export const sixthIndustryAgricultureSales: MetricConfig = {
     "prefecture",
   ],
   "years": "all",
+  "supplementalSources": [
+    {
+      "years": [2023],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004038814",
+        "cdCat02": "1001",
+        "areaAxis": { "axis": "cat01", "scheme": "name" },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.maff.go.jp/j/tokei/kouhyou/rokujika/",
+      },
+      "reason": "社会・人口統計体系は2022年度で終わるため、元の調査の2023年度の表「農産加工 都道府県別 年間販売金額」から取る",
+    },
+  ],
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

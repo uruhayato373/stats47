@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const maritimeImportExportCargo: MetricConfig = {
   "key": "maritime-import-export-cargo",
   "title": "海上出入貨物",
+  "note": "海のない栃木・群馬・埼玉・山梨・長野・岐阜・滋賀・奈良は値が無い。",
   "unit": "トン",
   "category": "tourism",
   "source": {

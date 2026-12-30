@@ -5,6 +5,7 @@ export const marineFisheryOutputValue: MetricConfig = {
   "key": "marine-fishery-output-value",
   "title": "海面漁業産出額",
   "description": "海面漁業の魚種別生産量に魚種別価格を乗じて推計した、水産物の産出額です。",
+  "note": "2023年は山形・茨城・東京が秘匿で、値を載せていない。",
   "unit": "百万円",
   "category": "agriculture",
   "source": {

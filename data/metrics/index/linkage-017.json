@@ -6895,6 +6895,16 @@
           "filters": {
             "cdCat01": "C312701"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004038814",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            2023
+          ]
         }
       ],
       "recipe": {
@@ -6903,8 +6913,25 @@
           "statsDataId": "0000010103",
           "cdCat01": "C312701"
         },
-        "derived": false,
-        "configHash": "0a381fb19246094a"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0004038814",
+                "cdCat02": "1001"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "497667fbe71f46d0"
       },
       "dependencies": [],
       "normalizationDependencies": [

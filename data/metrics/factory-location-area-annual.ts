@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const factoryLocationAreaAnnual: MetricConfig = {
   "key": "factory-location-area-annual",
   "title": "工場立地敷地面積（都道府県別・年次）",
+  "note": "2020年は東京・鳥取・島根・長崎・大分が秘匿で、値を載せていない。",
   "unit": "千m2",
   "category": "construction",
   "source": {

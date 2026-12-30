@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const inlandFisheryCatch: MetricConfig = {
   "key": "inland-fishery-catch",
   "title": "内水面漁業漁獲量",
+  "note": "2023年は滋賀・兵庫が秘匿で、値を載せていない。",
   "unit": "トン",
   "category": "agriculture",
   "source": {

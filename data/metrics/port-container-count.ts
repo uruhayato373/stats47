@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const portContainerCount: MetricConfig = {
   "key": "port-container-count",
   "title": "コンテナ取扱個数（港湾統計）",
+  "note": "海のない栃木・群馬・埼玉・山梨・長野・岐阜・滋賀・奈良は、出典の表に行が無い。",
   "unit": "TEU",
   "category": "infrastructure",
   "source": {
