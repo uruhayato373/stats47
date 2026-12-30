@@ -172,6 +172,50 @@
         }
       },
       "evidence": "source.json の source が国税庁「発泡性酒類の段階的な税率変更に係る品目及び税率適用区分の表示方法の手引き」(令和5年8月)。統計調査ではないので紐付けの対象外にする (2026-11-14・オーナー承認)"
+    },
+    "engineer-vs-professions-income": {
+      "charts": {
+        "profession-income-ranking": {
+          "add": {
+            "displaySources": [
+              {
+                "label": "賃金構造基本統計調査",
+                "surveyId": "wage-structure-survey"
+              }
+            ]
+          }
+        },
+        "profession-income-middle-ranking": {
+          "add": {
+            "displaySources": [
+              {
+                "label": "賃金構造基本統計調査",
+                "surveyId": "wage-structure-survey"
+              }
+            ]
+          }
+        }
+      },
+      "evidence": "本文に「厚生労働省『賃金構造基本統計調査』の2023年の値」とあり、29職種の指標の定義も同じ調査 (e-Stat 0003445758) を指す (2026-12-30)"
+    },
+    "household-survey-capital-city-vs-prefecture": {
+      "charts": {
+        "rank-gap-items-ranking": {
+          "add": {
+            "displaySources": [
+              {
+                "label": "全国消費実態調査（2014年）",
+                "surveyId": "national-household-survey"
+              },
+              {
+                "label": "家計調査（2014年）",
+                "surveyId": "kakei-chousa"
+              }
+            ]
+          }
+        }
+      },
+      "evidence": "本文に、2014年の全国消費実態調査と家計調査の順位を比べたとある。全国消費実態調査は後継の全国家計構造調査の ID へ結ぶ (2026-12-30)"
     }
   }
 }
