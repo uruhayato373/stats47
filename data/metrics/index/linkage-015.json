@@ -6337,7 +6337,7 @@
     },
     {
       "metricKey": "upland-field-utilization-rate",
-      "pageId": null,
+      "pageId": "ranking:upland-field-utilization-rate",
       "title": "畑の耕地利用率",
       "sources": [
         {
@@ -6410,7 +6410,7 @@
     },
     {
       "metricKey": "weekday-dinner-20-or-later-ratio",
-      "pageId": null,
+      "pageId": "ranking:weekday-dinner-20-or-later-ratio",
       "title": "平日の夜8時以降に夕食を食べ始める人の割合",
       "sources": [
         {

@@ -7880,7 +7880,7 @@
     },
     {
       "metricKey": "training-pants-price",
-      "pageId": null,
+      "pageId": "ranking:training-pants-price",
       "title": "トレーニングパンツの価格",
       "sources": [
         {
@@ -8276,7 +8276,7 @@
     },
     {
       "metricKey": "weekday-bed-before-22-ratio",
-      "pageId": null,
+      "pageId": "ranking:weekday-bed-before-22-ratio",
       "title": "平日の夜10時より前に寝る人の割合",
       "sources": [
         {

@@ -9870,7 +9870,7 @@
     },
     {
       "metricKey": "tourist-farm-sales",
-      "pageId": null,
+      "pageId": "ranking:tourist-farm-sales",
       "title": "観光農園の売上",
       "sources": [
         {
@@ -10035,7 +10035,7 @@
     },
     {
       "metricKey": "ur-rented-home-monthly-rent",
-      "pageId": null,
+      "pageId": "ranking:ur-rented-home-monthly-rent",
       "title": "UR・公社の賃貸住宅の1か月の家賃",
       "sources": [
         {
@@ -10120,7 +10120,7 @@
     },
     {
       "metricKey": "vitamin-health-supplement-medicine-price",
-      "pageId": null,
+      "pageId": "ranking:vitamin-health-supplement-medicine-price",
       "title": "ビタミン含有保健剤の価格",
       "sources": [
         {
@@ -10235,7 +10235,7 @@
     },
     {
       "metricKey": "wasabi-shipment",
-      "pageId": null,
+      "pageId": "ranking:wasabi-shipment",
       "title": "わさびの出荷量",
       "sources": [
         {

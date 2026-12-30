@@ -10865,7 +10865,7 @@
     },
     {
       "metricKey": "towel-price",
-      "pageId": null,
+      "pageId": "ranking:towel-price",
       "title": "タオルの価格",
       "sources": [
         {
@@ -11459,7 +11459,7 @@
     },
     {
       "metricKey": "wagyu-slaughter-count",
-      "pageId": null,
+      "pageId": "ranking:wagyu-slaughter-count",
       "title": "和牛のと畜頭数",
       "sources": [
         {
