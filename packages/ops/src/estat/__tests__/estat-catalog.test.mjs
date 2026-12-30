@@ -216,6 +216,16 @@ test("summarizeMeta: 都道府県が area でなく catNN に入っていても�
   assert.equal(summary.areaKind, "prefecture");
 });
 
+test("summarizeMeta: 独自コードに短い県名が付いた軸は、県の候補として拾う (0004025792 の形)", () => {
+  const short = PREFECTURES.map((p, i) => ({ "@code": String(i + 2), "@name": p.prefName.replace(/[都府県]$/, "") }));
+  const meta = (classes) => ({ GET_META_INFO: { METADATA_INF: { TABLE_INF: { "@id": "0004025792" }, CLASS_INF: { CLASS_OBJ: [{ "@id": "cat02", "@name": "都道府県_003", CLASS: classes }] } } } });
+  const summary = summarizeMeta(meta([{ "@code": "1", "@name": "全国" }, ...short]));
+  assert.equal(summary.regionStatus, "candidate");
+  assert.equal(summary.has47Pref, false);
+  assert.ok(summary.regionReasons.some((r) => r.includes("candidate:short-prefecture-names")));
+  assert.equal(summarizeMeta(meta(short.slice(0, 5))).regionStatus, "none");
+});
+
 test("summarizeMeta: 都道府県が全く無い area (全国のみ) は national と判定する", () => {
   const response = metaResponse({
     classObjs: [

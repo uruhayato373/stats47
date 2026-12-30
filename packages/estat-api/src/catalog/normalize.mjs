@@ -14,6 +14,8 @@ const REGION_EVIDENCE_MIN = 10;
 
 const PREF_NAME_BY_CODE = new Map(PREFECTURES.map((p) => [p.prefCode, p.prefName]));
 const PREF_NAME_LIST = PREFECTURES.map((p) => p.prefName);
+/** 「青森」のように都府県を省いた名前 (北海道はそのまま) */
+const PREF_SHORT_NAMES = new Set(PREF_NAME_LIST.map((n) => n.replace(/[都府県]$/, "")));
 
 /** 地域を表す軸名 (地域・都道府県・市区町村・居住地・移動前後など)。産業・品目などは含まない */
 const REGION_AXIS_NAME = /地域|都道府県|県|市区町村|市町村|地方|居住|常住|現住|住所|所在|従業|通学|勤務|移動前|移動後|area/i;
@@ -120,6 +122,7 @@ function measureAxis(co) {
   const pairedCodes = new Set();
   const embeddedCodes = new Set();
   const embeddedNames = new Set();
+  const shortNames = new Set();
   const seen = new Set();
   const duplicated = new Set();
   let hasNational = false;
@@ -136,6 +139,7 @@ function measureAxis(co) {
       // 複合軸 (県コード・県名が分類のコードや名称の一部に入る) の疑い。完全一致の行は数えない
       if (code) for (const pc of PREF_AREA_CODES) if (code.includes(pc)) embeddedCodes.add(pc);
       if (name) for (const pn of PREF_NAME_LIST) if (name.includes(pn)) embeddedNames.add(pn);
+      if (PREF_SHORT_NAMES.has(name)) shortNames.add(name);
     }
   }
   const id = co["@id"];
@@ -149,6 +153,7 @@ function measureAxis(co) {
     pairMatch: pairedCodes.size,
     duplicateCodes: duplicated.size,
     embeddedMatch: Math.max(embeddedCodes.size, embeddedNames.size),
+    shortNameMatch: shortNames.size,
     hasNational,
   };
 }
@@ -159,6 +164,10 @@ function measureAxis(co) {
  */
 function judgeAxis(m) {
   const reasons = [];
+  // 独自のコードに「青森」のような短い県名を付けた軸。県コードへの読み替えが要るので候補に留める (例: 0004025792)
+  if (m.shortNameMatch >= PREF_MATCH_THRESHOLD) {
+    return { status: "candidate", reasons: ["candidate:short-prefecture-names"] };
+  }
   const codeStrong = m.codeMatch >= PREF_MATCH_THRESHOLD;
   const pairStrong = m.pairMatch >= PREF_MATCH_THRESHOLD;
   const composite = !codeStrong && !pairStrong && m.embeddedMatch >= REGION_EVIDENCE_MIN;
