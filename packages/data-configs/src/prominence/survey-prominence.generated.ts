@@ -1462,14 +1462,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "年額"
       },
       {
-        "rankingKey": "late-elderly-no-income-rate",
-        "title": "所得がない後期高齢者の割合",
-        "readerLabel": "所得がない後期高齢者の割合"
-      },
-      {
         "rankingKey": "late-elderly-income-per-insured",
         "title": "後期高齢者医療の加入者1人当たりの所得",
         "readerLabel": "後期高齢者医療の加入者1人当たりの所得"
+      },
+      {
+        "rankingKey": "late-elderly-no-income-rate",
+        "title": "所得がない後期高齢者の割合",
+        "readerLabel": "所得がない後期高齢者の割合"
       }
     ]
   },
@@ -1535,9 +1535,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "年計"
       },
       {
-        "rankingKey": "calf-slaughter-count",
-        "title": "子牛のと畜頭数",
-        "readerLabel": "子牛のと畜頭数"
+        "rankingKey": "cattle-slaughter-count",
+        "title": "牛のと畜頭数",
+        "readerLabel": "牛のと畜頭数"
       }
     ]
   },

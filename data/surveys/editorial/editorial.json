@@ -41,7 +41,7 @@
     },
     {
       "surveyId": "late-elderly-medical-insured-survey",
-      "summary": "後期高齢者医療制度被保険者実態調査は、厚生労働省が制度に加入する人の所得と保険料をまとめたものです。1人当たりの保険料を都道府県別に比較できます。",
+      "summary": "後期高齢者医療制度被保険者実態調査は、厚生労働省が制度に加入する人の所得と保険料をまとめたものです。1人当たりの保険料と所得を都道府県別に比較できます。",
       "whatYouCanLearn": [
         "後期高齢者医療制度の1人当たり保険料の地域差",
         "保険料が高い都道府県と低い都道府県",
@@ -51,6 +51,14 @@
         {
           "question": "75歳以上の人の医療保険料が高い都道府県は？",
           "rankingKey": "late-elderly-insurance-premium-per-person"
+        },
+        {
+          "question": "後期高齢者医療の加入者の所得が高い都道府県は？",
+          "rankingKey": "late-elderly-income-per-insured"
+        },
+        {
+          "question": "所得がない後期高齢者の割合が高いのはどこ？",
+          "rankingKey": "late-elderly-no-income-rate"
         }
       ],
       "caveats": [
@@ -4309,7 +4317,7 @@
     },
     {
       "surveyId": "hilly-area-direct-payment-report",
-      "summary": "中山間地域等直接支払制度の実施状況は、農林水産省が傾斜地などの農業を支える交付金の実績をまとめたものです。交付面積を都道府県別に比較できます。",
+      "summary": "中山間地域等直接支払制度の実施状況は、農林水産省が傾斜地などの農業を支える交付金の実績をまとめたものです。交付面積と交付金額を都道府県別に比較できます。",
       "whatYouCanLearn": [
         "交付の対象になった農用地の面積の地域差",
         "交付面積が広い都道府県と狭い都道府県",
@@ -4319,6 +4327,10 @@
         {
           "question": "中山間地域の直接支払の交付面積が広い都道府県は？",
           "rankingKey": "hilly-area-direct-payment-area"
+        },
+        {
+          "question": "中山間地域の直接支払の交付金額が多い都道府県は？",
+          "rankingKey": "hilly-area-direct-payment-amount"
         }
       ],
       "caveats": [
@@ -4479,7 +4491,7 @@
     },
     {
       "surveyId": "livestock-distribution-survey",
-      "summary": "畜産物流通調査は、農林水産省が畜産物の生産と流通を調べる統計です。鶏卵の生産量と豚のと畜頭数を県別に比較できます。",
+      "summary": "畜産物流通調査は、農林水産省が畜産物の生産と流通を調べる統計です。鶏卵の生産量と、豚や牛のと畜頭数を県別に比較できます。",
       "whatYouCanLearn": [
         "鶏卵の生産量の地域差",
         "と畜場で処理された豚の頭数",
@@ -4493,11 +4505,19 @@
         {
           "question": "豚のと畜頭数が多いのはどこ？",
           "rankingKey": "pig-slaughter-count"
+        },
+        {
+          "question": "牛のと畜頭数が多いのはどこ？",
+          "rankingKey": "cattle-slaughter-count"
+        },
+        {
+          "question": "和牛のと畜頭数が多い都道府県は？",
+          "rankingKey": "wagyu-slaughter-count"
         }
       ],
       "caveats": [
-        "豚のと畜頭数はと畜場のある県で数えます。飼っている頭数ではありません。",
-        "福井・滋賀・和歌山・山口の各県は、と畜の実績がないため値を載せていません。"
+        "豚や牛のと畜頭数はと畜場のある県で数えます。飼っている頭数ではありません。",
+        "と畜の実績がない県は値を載せていません。豚は福井・滋賀・和歌山・山口、牛は福井です。"
       ]
     },
     {
