@@ -3081,7 +3081,7 @@
     },
     {
       "metricKey": "furniture-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:furniture-manufacturing-employee-count",
       "title": "家具・装備品製造業の従業者数",
       "sources": [
         {
@@ -3132,7 +3132,7 @@
     },
     {
       "metricKey": "furniture-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:furniture-manufacturing-value-added",
       "title": "家具・装備品製造業の付加価値額",
       "sources": [
         {

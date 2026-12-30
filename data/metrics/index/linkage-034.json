@@ -3235,7 +3235,7 @@
     },
     {
       "metricKey": "fruit-jelly-price",
-      "pageId": null,
+      "pageId": "ranking:fruit-jelly-price",
       "title": "フルーツゼリーの価格",
       "sources": [
         {
@@ -3274,7 +3274,7 @@
     },
     {
       "metricKey": "fusuma-repapering-fee",
-      "pageId": null,
+      "pageId": "ranking:fusuma-repapering-fee",
       "title": "ふすま張替費",
       "sources": [
         {

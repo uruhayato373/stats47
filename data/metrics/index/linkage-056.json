@@ -1751,7 +1751,7 @@
     },
     {
       "metricKey": "fisher-guesthouse-count",
-      "pageId": null,
+      "pageId": "ranking:fisher-guesthouse-count",
       "title": "漁家民宿を営む漁業経営体の数",
       "sources": [
         {
@@ -1851,7 +1851,7 @@
     },
     {
       "metricKey": "food-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:food-manufacturing-value-added",
       "title": "食料品製造業の付加価値額",
       "sources": [
         {

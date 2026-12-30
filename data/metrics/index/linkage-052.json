@@ -1040,7 +1040,7 @@
     },
     {
       "metricKey": "fisher-guesthouse-guests",
-      "pageId": null,
+      "pageId": "ranking:fisher-guesthouse-guests",
       "title": "漁家民宿の宿泊者数",
       "sources": [
         {
@@ -1721,7 +1721,7 @@
     },
     {
       "metricKey": "fukinoto-production",
-      "pageId": null,
+      "pageId": "ranking:fukinoto-production",
       "title": "ふきのとうの生産量",
       "sources": [
         {

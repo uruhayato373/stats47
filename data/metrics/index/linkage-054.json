@@ -2055,7 +2055,7 @@
     },
     {
       "metricKey": "fitness-club-membership-fee",
-      "pageId": null,
+      "pageId": "ranking:fitness-club-membership-fee",
       "title": "フィットネスクラブの使用料",
       "sources": [
         {
@@ -2134,7 +2134,7 @@
     },
     {
       "metricKey": "food-manufacturing-worker-annual-income",
-      "pageId": null,
+      "pageId": "ranking:food-manufacturing-worker-annual-income",
       "title": "食料品・飲料の製造作業者の平均年収",
       "sources": [
         {
