@@ -83,17 +83,18 @@ describe('git に置いた章の解説', () => {
   it('章の key はテーマのカタログの章にあり、カタログと同じ順に 1 つずつ並ぶ', () => {
     const root = fileURLToPath(new URL('../../../../../data/areas/theme-commentary', import.meta.url));
     const problems: string[] = [];
-    let count = 0;
+    // 章の解説は判定待ちで 0 件のことがある。読み取りの空振りはファイル数で見る
+    let files = 0;
     for (const themeKey of readdirSync(root)) {
       const sections = (THEME_CATALOGS[themeKey]?.sections ?? []).map((section) => section.key);
       for (const name of readdirSync(path.join(root, themeKey))) {
         const { chapters = [] } = JSON.parse(readFileSync(path.join(root, themeKey, name), 'utf8')) as { chapters?: Array<{ key: string }> };
         const keys = chapters.map((chapter) => chapter.key);
-        count += keys.length;
+        files++;
         if (keys.join() !== sections.filter((key) => keys.includes(key)).join()) problems.push(`${themeKey}/${name}: ${keys.join(',')}`);
       }
     }
-    expect(count).toBeGreaterThan(0);
+    expect(files).toBeGreaterThan(0);
     expect(problems).toEqual([]);
   });
 });
