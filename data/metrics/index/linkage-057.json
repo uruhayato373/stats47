@@ -4940,7 +4940,7 @@
     },
     {
       "metricKey": "move-reason-job-transfer-rate",
-      "pageId": null,
+      "pageId": "ranking:move-reason-job-transfer-rate",
       "title": "転勤で引っ越した人の割合",
       "sources": [
         {
@@ -4995,7 +4995,7 @@
     },
     {
       "metricKey": "musculoskeletal-disease-death-count",
-      "pageId": null,
+      "pageId": "ranking:musculoskeletal-disease-death-count",
       "title": "骨・関節・筋肉の病気による死亡者数",
       "sources": [
         {

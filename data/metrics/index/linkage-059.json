@@ -4736,7 +4736,7 @@
     },
     {
       "metricKey": "move-reason-family-job-rate",
-      "pageId": null,
+      "pageId": "ranking:move-reason-family-job-rate",
       "title": "家族の仕事の都合で引っ越した人の割合",
       "sources": [
         {
@@ -5009,7 +5009,7 @@
     },
     {
       "metricKey": "nervous-system-disease-death-count",
-      "pageId": null,
+      "pageId": "ranking:nervous-system-disease-death-count",
       "title": "神経の病気による死亡者数",
       "sources": [
         {

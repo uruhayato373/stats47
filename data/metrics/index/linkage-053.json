@@ -4378,7 +4378,7 @@
     },
     {
       "metricKey": "mochi-price",
-      "pageId": null,
+      "pageId": "ranking:mochi-price",
       "title": "もちの価格",
       "sources": [
         {
@@ -4464,7 +4464,7 @@
     },
     {
       "metricKey": "mood-disorder-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:mood-disorder-average-length-of-stay",
       "title": "うつ病など気分障害の平均在院日数",
       "sources": [
         {

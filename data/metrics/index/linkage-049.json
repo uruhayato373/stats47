@@ -5803,7 +5803,7 @@
     },
     {
       "metricKey": "mikan-price",
-      "pageId": null,
+      "pageId": "ranking:mikan-price",
       "title": "みかんの価格",
       "sources": [
         {
@@ -6268,7 +6268,7 @@
     },
     {
       "metricKey": "necktie-price",
-      "pageId": null,
+      "pageId": "ranking:necktie-price",
       "title": "ネクタイの価格",
       "sources": [
         {

@@ -2000,6 +2000,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "national-forest-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "national-forest-land-area",
+        "title": "国有林野の面積",
+        "readerLabel": "国有林野の面積"
+      },
+      {
+        "rankingKey": "national-forest-protection-forest-area",
+        "title": "国有林にある保安林の面積",
+        "readerLabel": "国有林にある保安林の面積"
+      }
+    ]
+  },
   "national-health-insurance-annual-report": {
     "categoryKey": "socialsecurity",
     "representatives": [

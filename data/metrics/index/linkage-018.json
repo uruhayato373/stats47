@@ -5794,7 +5794,7 @@
     },
     {
       "metricKey": "mixed-sandwich-eating-out-price",
-      "pageId": null,
+      "pageId": "ranking:mixed-sandwich-eating-out-price",
       "title": "外食のサンドイッチの価格",
       "sources": [
         {
@@ -5833,7 +5833,7 @@
     },
     {
       "metricKey": "move-reason-new-job-rate",
-      "pageId": null,
+      "pageId": "ranking:move-reason-new-job-rate",
       "title": "仕事に就くために引っ越した人の割合",
       "sources": [
         {
@@ -5888,7 +5888,7 @@
     },
     {
       "metricKey": "move-reason-school-rate",
-      "pageId": null,
+      "pageId": "ranking:move-reason-school-rate",
       "title": "通学のために引っ越した人の割合",
       "sources": [
         {

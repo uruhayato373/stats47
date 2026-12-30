@@ -5866,7 +5866,7 @@
     },
     {
       "metricKey": "mizuna-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:mizuna-harvest-volume",
       "title": "みずなの収穫量",
       "sources": [
         {
@@ -5959,7 +5959,7 @@
     },
     {
       "metricKey": "national-forest-protection-forest-area",
-      "pageId": null,
+      "pageId": "ranking:national-forest-protection-forest-area",
       "title": "国有林にある保安林の面積",
       "sources": [
         {
