@@ -424,6 +424,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:cabbage-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:cabbage-harvest-volume",
           "kind": "ranking"
         }
@@ -1296,6 +1300,10 @@
         },
         {
           "pageId": "blog:elderly-welfare-expense-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-elderly-welfare-expense-municipal-municipal-gap",
           "kind": "blog"
         },
         {
@@ -2229,6 +2237,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-hospital-assistant-nurse-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-hospital-nurse-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-hospital-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -2705,6 +2721,10 @@
       "consumers": [
         {
           "pageId": "blog:high-school-graduates-advancing-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:university-graduates-advancing-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -3193,6 +3213,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:junior-high-school-long-term-absence-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:junior-high-school-long-term-absence-school-rank-shift-prefecture-gap",
           "kind": "blog"
         },
@@ -3516,6 +3540,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:kindergarten-completers-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:kindergarten-completers",
           "kind": "ranking"
@@ -4047,6 +4075,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:tokyo-manufacturing-establishments-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:manufacturing-establishments",
           "kind": "municipality-ranking"
         },
@@ -4399,6 +4431,10 @@
         },
         {
           "pageId": "blog:median-age-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-median-age-municipal-gap",
           "kind": "blog"
         },
         {
@@ -5680,6 +5716,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:potato-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yam-harvest-volume-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:potato-harvest-volume",
           "kind": "ranking"
         }
@@ -6683,6 +6727,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:regional-industry-final-energy-consumption-size-comparison-basics",
           "kind": "blog"
         },
@@ -6804,6 +6852,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:rent-per-tatami-company-housing-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:rent-per-tatami-private-rented-four-groups-prefecture-gap",
           "kind": "blog"
@@ -8097,6 +8149,18 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:akita-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ambulance-calls-increase-aging",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:cc-estat-02-search-skill",
           "kind": "blog"
         },
@@ -8114,6 +8178,10 @@
         },
         {
           "pageId": "blog:cc-estat-20-publish",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chiba-migration-flow",
           "kind": "blog"
         },
         {
@@ -8173,6 +8241,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fukui-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:furusato-donation-deduction-balance-municipalities",
           "kind": "blog"
         },
@@ -8185,11 +8265,23 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:gifu-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:household-structure-daytime-population-gap",
           "kind": "blog"
         },
         {
           "pageId": "blog:household-survey-capital-city-vs-prefecture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-migration-flow",
           "kind": "blog"
         },
         {
@@ -8202,6 +8294,26 @@
         },
         {
           "pageId": "blog:it-industry-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kumamoto-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kyoto-migration-flow",
           "kind": "blog"
         },
         {
@@ -8233,11 +8345,39 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:mie-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:physicians-per-capita-life-expectancy-municipalities",
           "kind": "blog"
         },
         {
           "pageId": "blog:population-decline-food-store-closures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:population-decline-natural-or-migration",
           "kind": "blog"
         },
         {
@@ -8269,7 +8409,23 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:saga-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:same-size-cities-expenditure-mix",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-migration-flow",
           "kind": "blog"
         },
         {
@@ -8278,6 +8434,14 @@
         },
         {
           "pageId": "blog:thirties-children-migration-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-migration-flow",
           "kind": "blog"
         },
         {
@@ -8305,7 +8469,15 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:tottori-migration-flow",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:towns-villages-larger-than-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-migration-flow",
           "kind": "blog"
         },
         {
@@ -8314,6 +8486,18 @@
         },
         {
           "pageId": "blog:welfare-expenses-squeeze",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-migration-flow",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-migration-flow",
           "kind": "blog"
         },
         {

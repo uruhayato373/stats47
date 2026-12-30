@@ -2,6 +2,32 @@
   "version": 1,
   "pages": [
     {
+      "id": "blog:labor-administration-expenses-prefecture-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "labor-administration-expenses-prefecture-rank-shift-prefecture-gap",
+      "title": "労政費5位の滋賀県、職業訓練費は47位で最下位",
+      "href": "/blog/labor-administration-expenses-prefecture-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "labor-administration-expenses-prefecture",
+        "vocational-training-expenses-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:labor-expense-municipal-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "labor-expense-municipal-four-groups-prefecture-gap",
+      "title": "労働費1位は東京都、商工費は福岡県？京都府の食い違い",
+      "href": "/blog/labor-expense-municipal-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "commerce-industry-expense-municipal",
+        "labor-expense-municipal"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:labor-force-population-city-top10-overlap-prefecture-gap",
       "kind": "blog",
       "key": "labor-force-population-city-top10-overlap-prefecture-gap",
@@ -114,6 +140,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap",
+      "title": "ローン返済9位の石川県、住居は47位？",
+      "href": "/blog/land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "housing-worker-households",
+        "land-house-debt-repayment-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:landfill-disposal-site-capacity-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "landfill-disposal-site-capacity-five-year-change-prefecture-gap",
+      "title": "最終処分場の埋立容量、福島県は5年で8割減？",
+      "href": "/blog/landfill-disposal-site-capacity-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "landfill-disposal-site-capacity"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:landline-bill-consumption-expenditure-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "landline-bill-consumption-expenditure-number-one-history-prefecture-gap",
@@ -198,6 +249,58 @@
       "rankingKeys": [
         "landslide-special-warning-zone-count",
         "landslip-warning-zone-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:language-lesson-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "language-lesson-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "語学月謝の支出は松山市が45位、月謝類全体では6位？",
+      "href": "/blog/language-lesson-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "language-lesson-consumption-expenditure",
+        "lesson-fees-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:large-display-classroom-rate-elementary-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "large-display-classroom-rate-elementary-four-groups-prefecture-gap",
+      "title": "大型提示装置は高いのに教科書が低い県は？",
+      "href": "/blog/large-display-classroom-rate-elementary-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "digital-textbook-deployment-rate-elementary",
+        "large-display-classroom-rate-elementary"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:large-display-classroom-rate-high-school-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "large-display-classroom-rate-high-school-difference-prefecture-gap",
+      "title": "高校の大型提示装置、北海道は中学より52ポイント低い",
+      "href": "/blog/large-display-classroom-rate-high-school-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "large-display-classroom-rate-high-school",
+        "large-display-classroom-rate-junior-high"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:large-display-classroom-rate-junior-high-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "large-display-classroom-rate-junior-high-similar-pairs-prefecture-gap",
+      "title": "中学校が近い県でも小学校は14.4ポイント違う？",
+      "href": "/blog/large-display-classroom-rate-junior-high-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "large-display-classroom-rate-elementary",
+        "large-display-classroom-rate-junior-high"
       ],
       "tagIds": []
     },
@@ -299,6 +402,19 @@
       "rankingKeys": [
         "laspeyres-index-prefecture",
         "male-scheduled-earnings"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:late-elderly-insurance-premium-per-person-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "late-elderly-insurance-premium-per-person-four-groups-prefecture-gap",
+      "title": "後期高齢者の保険料が高い県は医療費も高い？",
+      "href": "/blog/late-elderly-insurance-premium-per-person-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "late-elderly-insurance-premium-per-person",
+        "late-stage-elderly-medical-expenses-per-person"
       ],
       "tagIds": []
     },
@@ -405,6 +521,30 @@
       "rankingKeys": [
         "laundry-beauty-bath-industry-net-value-added",
         "laundry-beauty-bath-industry-revenue"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:laundry-business-count-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "laundry-business-count-five-year-change-prefecture-gap",
+      "title": "東京都は鳥取県の27.38倍、クリーニング業は全県で減少",
+      "href": "/blog/laundry-business-count-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "laundry-business-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:laundry-business-count-peak-year-prefectures",
+      "kind": "blog",
+      "key": "laundry-business-count-peak-year-prefectures",
+      "title": "クリーニング業数が減り始めたのは1998年度か？",
+      "href": "/blog/laundry-business-count-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "laundry-business-count"
       ],
       "tagIds": []
     },
@@ -569,6 +709,19 @@
       "rankingKeys": [
         "lettuce-consumption-expenditure",
         "lettuce-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:lettuce-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "lettuce-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "レタスとねぎの上位10県は4県しか重ならない？",
+      "href": "/blog/lettuce-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "green-onion-harvest-volume",
+        "lettuce-harvest-volume"
       ],
       "tagIds": []
     },
@@ -882,6 +1035,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:life-insurance-two-or-more-person-households-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "life-insurance-two-or-more-person-households-similar-pairs-prefecture-gap",
+      "title": "二人以上世帯の保険額が近い県でも勤労者は最大71.2万円差",
+      "href": "/blog/life-insurance-two-or-more-person-households-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "life-insurance-two-or-more-person-households-national-household-survey",
+        "life-insurance-worker-households-national-household-survey"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:life-insurance-worker-households-national-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "life-insurance-worker-households-national-four-groups-prefecture-gap",
+      "title": "生命保険が多い長崎県、預貯金は43位？",
+      "href": "/blog/life-insurance-worker-households-national-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "deposits-worker-households-national-household-survey",
+        "life-insurance-worker-households-national-household-survey"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:light-and-small-special-vehicle-count-change-direction-prefecture-gap",
       "kind": "blog",
       "key": "light-and-small-special-vehicle-count-change-direction-prefecture-gap",
@@ -1058,6 +1237,19 @@
       "href": "/blog/local-allocation-tax-ratio-pref-finance-long-term-rank-shift-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "local-allocation-tax-ratio-pref-finance"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap",
+      "title": "交付税に頼る県ほど小さな事業所で働く人が多い？",
+      "href": "/blog/local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employee-ratio-5-9-employee-establishments-private",
         "local-allocation-tax-ratio-pref-finance"
       ],
       "tagIds": []
@@ -1553,6 +1745,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:long-term-care-medical-facility-staff-fulltime-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "long-term-care-medical-facility-staff-fulltime-difference-prefecture-gap",
+      "title": "介護療養型の従事者が在院者を最も上回る県は？",
+      "href": "/blog/long-term-care-medical-facility-staff-fulltime-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "long-term-care-medical-facility-inpatients",
+        "long-term-care-medical-facility-staff-fulltime"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:lotus-root-consumption-expenditure-peak-year-prefectures",
+      "kind": "blog",
+      "key": "lotus-root-consumption-expenditure-peak-year-prefectures",
+      "title": "れんこんへの支出は2016年に頂点、25年で何が変わった？",
+      "href": "/blog/lotus-root-consumption-expenditure-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "lotus-root-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:lotus-root-consumption-quantity-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "lotus-root-consumption-quantity-rank-shift-prefecture-gap",
@@ -1633,6 +1850,18 @@
       ]
     },
     {
+      "id": "blog:low-cost-care-home-capacity-municipal-concentration",
+      "kind": "blog",
+      "key": "low-cost-care-home-capacity-municipal-concentration",
+      "title": "軽費老人ホームの定員、県内最大の市に半分が集まるのは3県だけ",
+      "href": "/blog/low-cost-care-home-capacity-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "low-cost-care-home-capacity"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:low-cost-care-home-capacity-municipal-per-capita-prefecture-gap",
       "kind": "blog",
       "key": "low-cost-care-home-capacity-municipal-per-capita-prefecture-gap",
@@ -1685,6 +1914,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:low-cost-care-home-staff-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "low-cost-care-home-staff-difference-prefecture-gap",
+      "title": "軽費老人ホームの従事者は在所者の何分の1？",
+      "href": "/blog/low-cost-care-home-staff-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "low-cost-care-home-residents",
+        "low-cost-care-home-staff"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:low-cost-low-income-prefectures",
       "kind": "blog",
       "key": "low-cost-low-income-prefectures",
@@ -1724,6 +1966,19 @@
       "rankingKeys": [
         "breast-cancer-screening-rate-40plus-female",
         "lung-cancer-screening-rate-40plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:lung-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "lung-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+      "title": "肺がん検診40位の山梨県が、健康診断では6位に？",
+      "href": "/blog/lung-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "health-checkup-recipients-municipality",
+        "lung-cancer-screening-recipients-workplace"
       ],
       "tagIds": []
     }

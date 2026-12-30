@@ -30,6 +30,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:ambulance-calls-increase-aging",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:ambulance-dispatch-count-long-term-growth-prefecture-gap",
           "kind": "blog"
         },
@@ -976,6 +980,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:driving-school-consumption-expenditure-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:gasoline-expenditure-ranking",
           "kind": "blog"
         },
@@ -1845,6 +1853,26 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:aichi-vs-hyogo-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-vs-shizuoka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:akita-day-time-population-ratio-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:akita-vs-yamagata-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-vs-iwate-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:day-time-population-ratio-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -1861,11 +1889,31 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:day-time-population-ratio-vs-elderly-general-worker-old-population-ratio-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:day-time-population-ratio-vs-penal-code-offenses-recognized",
           "kind": "blog"
         },
         {
+          "pageId": "blog:fukuoka-vs-kumamoto-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-vs-mie-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:household-structure-daytime-population-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-vs-tochigi-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-commuter-ratio-from-other-municipalities-two-indicators",
           "kind": "blog"
         },
         {
@@ -1877,11 +1925,75 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nara-day-time-population-ratio-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-day-time-population-ratio-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-vs-nagano-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-vs-hiroshima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-day-time-population-ratio-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-vs-hyogo-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:population-density-urbanization",
           "kind": "blog"
         },
         {
           "pageId": "blog:population-migration-tokyo-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-vs-nagasaki-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-vs-kyoto-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-vs-gunma-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-vs-kochi-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-day-time-population-ratio-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-vs-kanagawa-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-vs-shimane-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-vs-ishikawa-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-day-time-population-ratio-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-vs-nagano-comparison",
           "kind": "blog"
         },
         {
@@ -2685,6 +2797,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:general-clinic-count-respiratory-medicine-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-clinic-count-respiratory-medicine",
           "kind": "ranking"
@@ -3710,6 +3826,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:home-visit-care-office-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:home-care-support-office-count",
           "kind": "ranking"
         }
@@ -4155,6 +4275,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:hiroshima-local-allocation-tax-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:local-allocation-tax-municipal-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -4176,6 +4300,10 @@
         },
         {
           "pageId": "blog:municipal-resident-tax-four-groups-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-local-allocation-tax-municipal-municipal-gap",
           "kind": "blog"
         },
         {
@@ -5600,6 +5728,14 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:fukuoka-vs-kumamoto-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-vs-okinawa-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:minimum-wage-1000yen-breakthrough",
           "kind": "blog"
         },
@@ -5624,7 +5760,23 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:okayama-vs-hiroshima-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:parttime-new-job-applications-regular-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-vs-nara-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-vs-gunma-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-vs-kochi-comparison",
           "kind": "blog"
         },
         {
@@ -5925,6 +6077,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:ishikawa-municipal-general-administration-staff-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:municipal-general-administration-staff-long-term-growth-prefecture-gap",
           "kind": "blog"
         },
@@ -5946,6 +6102,10 @@
         },
         {
           "pageId": "blog:municipal-general-administration-staff-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-municipal-general-administration-staff-municipal-gap",
           "kind": "blog"
         },
         {
@@ -6396,6 +6556,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:occupation-factory-owner-workers-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:occupation-factory-owner-workers",
           "kind": "municipality-ranking"
         },
@@ -6810,6 +6974,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:paid-nursing-home-staff-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:paid-nursing-home-staff",
           "kind": "ranking"
         },
@@ -7045,6 +7213,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:population-aged-40-plus-female-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:population-aged-40-plus-female",
           "kind": "municipality-ranking"
@@ -7393,6 +7565,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:public-assistance-aided-persons-housing-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:public-assistance-aided-persons-housing",
           "kind": "ranking"
@@ -7751,6 +7927,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:miyazaki-self-employed-and-family-workers-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:self-employed-and-family-workers-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -7992,6 +8172,10 @@
         {
           "pageId": "area-theme:47000:long-term-care",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:short-stay-care-capacity-difference-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:short-stay-care-capacity",
@@ -9461,6 +9645,10 @@
         {
           "pageId": "area-theme:47000:retail-commerce",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:aichi-wholesale-annual-sales-amount-municipal-gap",
+          "kind": "blog"
         },
         {
           "pageId": "blog:wholesale-annual-sales-amount-peak-year-prefecture-gap",

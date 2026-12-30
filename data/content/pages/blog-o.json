@@ -20,6 +20,19 @@
       ]
     },
     {
+      "id": "blog:obstetrician-count-medical-facilities-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "obstetrician-count-medical-facilities-difference-prefecture-gap",
+      "title": "産科医師数は東京都が1位、産婦人科医師数との差は？",
+      "href": "/blog/obstetrician-count-medical-facilities-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "obstetrician-count-medical-facilities",
+        "obstetrician-gynecologist-count-medical-facilities"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:occupation-agriculture-forestry-fishery-workers-difference-prefecture-gap",
       "kind": "blog",
       "key": "occupation-agriculture-forestry-fishery-workers-difference-prefecture-gap",
@@ -46,6 +59,70 @@
       "tagIds": []
     },
     {
+      "id": "blog:occupation-clerical-workers-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "occupation-clerical-workers-five-year-change-prefecture-gap",
+      "title": "事務職の就業者、東京都は15.1%増でも23地域は減った",
+      "href": "/blog/occupation-clerical-workers-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "occupation-clerical-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-engineer-workers-municipal-range",
+      "kind": "blog",
+      "key": "occupation-engineer-workers-municipal-range",
+      "title": "技術者の多さは同じ県内でどこまで開くのか",
+      "href": "/blog/occupation-engineer-workers-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "occupation-engineer-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-engineer-workers-municipalities-per-capita",
+      "kind": "blog",
+      "key": "occupation-engineer-workers-municipalities-per-capita",
+      "title": "技術者の割合が高い町は総数の上位と何が違うのか",
+      "href": "/blog/occupation-engineer-workers-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "occupation-engineer-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-engineer-workers-similar-size-cities",
+      "kind": "blog",
+      "key": "occupation-engineer-workers-similar-size-cities",
+      "title": "技術者の人口比、同じ20万都市で1.8倍の差",
+      "href": "/blog/occupation-engineer-workers-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "occupation-engineer-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-factory-owner-workers-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "occupation-factory-owner-workers-change-direction-prefecture-gap",
+      "title": "工場主が増えても事務職が減る県が20地域ある",
+      "href": "/blog/occupation-factory-owner-workers-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "occupation-clerical-workers",
+        "occupation-factory-owner-workers"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:occupation-income-gap-pilot-vs-careworker",
       "kind": "blog",
       "key": "occupation-income-gap-pilot-vs-careworker",
@@ -65,6 +142,120 @@
         "tag:t-c298da13d5ef",
         "tag:t-01515fa89e96"
       ]
+    },
+    {
+      "id": "blog:occupation-personal-service-workers-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "occupation-personal-service-workers-five-year-change-prefecture-gap",
+      "title": "個人サービス職は36都道府県で減少、東京都の増加幅は？",
+      "href": "/blog/occupation-personal-service-workers-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "occupation-personal-service-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-personal-service-workers-municipal-concentration",
+      "kind": "blog",
+      "key": "occupation-personal-service-workers-municipal-concentration",
+      "title": "個人サービス職の就業者、京都市は府内の約6割?",
+      "href": "/blog/occupation-personal-service-workers-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "occupation-personal-service-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-personal-service-workers-municipalities-per-capita",
+      "kind": "blog",
+      "key": "occupation-personal-service-workers-municipalities-per-capita",
+      "title": "個人サービス職が多い町は？箱根町が人口当たり1位",
+      "href": "/blog/occupation-personal-service-workers-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "occupation-personal-service-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-professional-workers-top100-municipalities",
+      "kind": "blog",
+      "key": "occupation-professional-workers-top100-municipalities",
+      "title": "専門職業者が多い街は東京都の区だけなのか",
+      "href": "/blog/occupation-professional-workers-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "occupation-professional-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-security-workers-municipal-range",
+      "kind": "blog",
+      "key": "occupation-security-workers-municipal-range",
+      "title": "保安職の就業者は県内でどれだけ違うのか",
+      "href": "/blog/occupation-security-workers-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "occupation-security-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-security-workers-municipalities-per-capita",
+      "kind": "blog",
+      "key": "occupation-security-workers-municipalities-per-capita",
+      "title": "保安職は総数と人口当たりで上位が入れ替わる？",
+      "href": "/blog/occupation-security-workers-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "occupation-security-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-shop-owner-workers-municipal-concentration",
+      "kind": "blog",
+      "key": "occupation-shop-owner-workers-municipal-concentration",
+      "title": "商店主が1市に集中する都道府県は京都府だけか",
+      "href": "/blog/occupation-shop-owner-workers-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "occupation-shop-owner-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-shop-owner-workers-municipal-range",
+      "kind": "blog",
+      "key": "occupation-shop-owner-workers-municipal-range",
+      "title": "商店主の割合、県内で15.5人もの差がつく県は?",
+      "href": "/blog/occupation-shop-owner-workers-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "occupation-shop-owner-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-shop-owner-workers-municipalities-per-capita",
+      "kind": "blog",
+      "key": "occupation-shop-owner-workers-municipalities-per-capita",
+      "title": "商店主が多い市と人口当たりで多い町は重なる？",
+      "href": "/blog/occupation-shop-owner-workers-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "occupation-shop-owner-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:occupation-skilled-workers-municipal-range-prefecture-gap",
@@ -93,6 +284,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:occupation-skilled-workers-top100-municipalities",
+      "kind": "blog",
+      "key": "occupation-skilled-workers-top100-municipalities",
+      "title": "技能者が多い市区町村は静岡県に多い？",
+      "href": "/blog/occupation-skilled-workers-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "occupation-skilled-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:occupation-teacher-clergy-workers-municipal-concentration-prefecture-gap",
       "kind": "blog",
       "key": "occupation-teacher-clergy-workers-municipal-concentration-prefecture-gap",
@@ -101,6 +305,44 @@
       "published": true,
       "rankingKeys": [
         "occupation-teacher-clergy-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-teacher-clergy-workers-municipalities-per-capita",
+      "kind": "blog",
+      "key": "occupation-teacher-clergy-workers-municipalities-per-capita",
+      "title": "教員・宗教家は総数と人口当たりで何が違う？",
+      "href": "/blog/occupation-teacher-clergy-workers-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "occupation-teacher-clergy-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-writer-artist-entertainer-workers-municipal-concentration",
+      "kind": "blog",
+      "key": "occupation-writer-artist-entertainer-workers-municipal-concentration",
+      "title": "文筆家・芸術家・芸能家は県内1市にどこまで集まる?",
+      "href": "/blog/occupation-writer-artist-entertainer-workers-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "occupation-writer-artist-entertainer-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:occupation-writer-artist-entertainer-workers-similar-size-cities",
+      "kind": "blog",
+      "key": "occupation-writer-artist-entertainer-workers-similar-size-cities",
+      "title": "同じ人口規模でも最大11.9倍、文筆家・芸術家・芸能家",
+      "href": "/blog/occupation-writer-artist-entertainer-workers-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "occupation-writer-artist-entertainer-workers",
+        "resident-registry-population-total"
       ],
       "tagIds": []
     },
@@ -231,6 +473,56 @@
       "tagIds": []
     },
     {
+      "id": "blog:oita-clinics-with-beds-municipalities",
+      "kind": "blog",
+      "key": "oita-clinics-with-beds-municipalities",
+      "title": "大分県の有床診療所、豊後高田市のゼロは何を意味する？",
+      "href": "/blog/oita-clinics-with-beds-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "clinics-with-beds",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:oita-commuter-ratio-from-other-municipalities-municipal-gap",
+      "kind": "blog",
+      "key": "oita-commuter-ratio-from-other-municipalities-municipal-gap",
+      "title": "大分県の他市町村からの通勤者比率、由布市はどこまで高いか",
+      "href": "/blog/oita-commuter-ratio-from-other-municipalities-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-from-other-municipalities"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:oita-dwellings-built-2021-2023-sep-municipal-gap",
+      "kind": "blog",
+      "key": "oita-dwellings-built-2021-2023-sep-municipal-gap",
+      "title": "大分県で最近建った住宅が多いのは別府市か",
+      "href": "/blog/oita-dwellings-built-2021-2023-sep-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "dwellings-built-2021-2023-sep",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:oita-floor-area-per-dwelling-owner-municipal-gap",
+      "kind": "blog",
+      "key": "oita-floor-area-per-dwelling-owner-municipal-gap",
+      "title": "大分県の持ち家は日田市が最大でも県内の差は小さい？",
+      "href": "/blog/oita-floor-area-per-dwelling-owner-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-dwelling-owner"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:oita-food-culture",
       "kind": "blog",
       "key": "oita-food-culture",
@@ -269,6 +561,32 @@
       ]
     },
     {
+      "id": "blog:oita-integrated-kindergarten-enrollment-municipalities",
+      "kind": "blog",
+      "key": "oita-integrated-kindergarten-enrollment-municipalities",
+      "title": "大分県の認定こども園、津久見市の0人は全国で珍しいか",
+      "href": "/blog/oita-integrated-kindergarten-enrollment-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "integrated-kindergarten-enrollment",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:oita-local-tax-revenue-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "oita-local-tax-revenue-municipal-municipal-gap",
+      "title": "大分県の地方税収、全国中央値を超える市町村は？",
+      "href": "/blog/oita-local-tax-revenue-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "local-tax-revenue-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:oita-migration-flow",
       "kind": "blog",
       "key": "oita-migration-flow",
@@ -277,6 +595,65 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:oita-public-assistance-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "oita-public-assistance-expense-municipal-municipal-gap",
+      "title": "大分県の扶助費は別府市が最高、差は県内でどこまで?",
+      "href": "/blog/oita-public-assistance-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:oita-vs-miyazaki-comparison",
+      "kind": "blog",
+      "key": "oita-vs-miyazaki-comparison",
+      "title": "大分県と宮崎県は住居の物価と産業でどう違う?",
+      "href": "/blog/oita-vs-miyazaki-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "agricultural-output",
+        "commute-avg-time-male",
+        "consumer-price-difference-index-housing",
+        "manufacturing-shipment-amount",
+        "owner-occupied-housing-ratio",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-civil-engineering-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "okayama-civil-engineering-expense-municipal-municipal-gap",
+      "title": "岡山県の土木費は市町村でどれだけ違うのか",
+      "href": "/blog/okayama-civil-engineering-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "civil-engineering-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-elementary-school-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "okayama-elementary-school-expense-municipal-municipal-gap",
+      "title": "小学校費は美咲町が岡山県で最も高い？市町村差を読む",
+      "href": "/blog/okayama-elementary-school-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-expense-municipal",
+        "resident-registry-population-total"
       ],
       "tagIds": []
     },
@@ -323,6 +700,116 @@
       ]
     },
     {
+      "id": "blog:okayama-general-clinic-count-per-100k-two-indicators",
+      "kind": "blog",
+      "key": "okayama-general-clinic-count-per-100k-two-indicators",
+      "title": "岡山県の診療所が多い町は子どもの割合が低いのか",
+      "href": "/blog/okayama-general-clinic-count-per-100k-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-per-100k",
+        "young-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-kindergarten-expense-municipal-municipalities",
+      "kind": "blog",
+      "key": "okayama-kindergarten-expense-municipal-municipalities",
+      "title": "岡山県の幼稚園費、ゼロの町はどう読む？",
+      "href": "/blog/okayama-kindergarten-expense-municipal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "kindergarten-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-migration-flow",
+      "kind": "blog",
+      "key": "okayama-migration-flow",
+      "title": "岡山県は東京都へ1,403人の流出超過、広島県からは増加",
+      "href": "/blog/okayama-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-municipal-bonds-outstanding-municipal-gap",
+      "kind": "blog",
+      "key": "okayama-municipal-bonds-outstanding-municipal-gap",
+      "title": "岡山県の人口当たり地方債、美咲町は最小の町の7.5倍",
+      "href": "/blog/okayama-municipal-bonds-outstanding-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "municipal-bonds-outstanding",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-special-nursing-home-count-municipalities",
+      "kind": "blog",
+      "key": "okayama-special-nursing-home-count-municipalities",
+      "title": "岡山県の特養は町で差が大きい？吉備中央町が県内で最多",
+      "href": "/blog/okayama-special-nursing-home-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "special-nursing-home-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-subsistence-farm-households-municipal-gap",
+      "kind": "blog",
+      "key": "okayama-subsistence-farm-households-municipal-gap",
+      "title": "岡山県の自給的農家は新見市が最多？",
+      "href": "/blog/okayama-subsistence-farm-households-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "subsistence-farm-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okayama-vs-hiroshima-comparison",
+      "kind": "blog",
+      "key": "okayama-vs-hiroshima-comparison",
+      "title": "岡山県と広島県の違いは、賃金と住居の物価に出る",
+      "href": "/blog/okayama-vs-hiroshima-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "average-temperature",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "minimum-wage-by-region",
+        "owner-occupied-housing-ratio",
+        "ratio-65-plus",
+        "total-overnight-guests-foreign"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-commuter-ratio-from-other-municipalities-municipal-gap",
+      "kind": "blog",
+      "key": "okinawa-commuter-ratio-from-other-municipalities-municipal-gap",
+      "title": "沖縄県の通勤者比率、全国並みの中央値でも差は最大",
+      "href": "/blog/okinawa-commuter-ratio-from-other-municipalities-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-from-other-municipalities"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:okinawa-food-culture",
       "kind": "blog",
       "key": "okinawa-food-culture",
@@ -362,6 +849,45 @@
       ]
     },
     {
+      "id": "blog:okinawa-high-school-students-municipalities",
+      "kind": "blog",
+      "key": "okinawa-high-school-students-municipalities",
+      "title": "沖縄県で高校の所在が多い町とゼロの4町村の差は？",
+      "href": "/blog/okinawa-high-school-students-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "high-school-students",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-migration-flow",
+      "kind": "blog",
+      "key": "okinawa-migration-flow",
+      "title": "沖縄県は増える相手が26なのに全体は減る",
+      "href": "/blog/okinawa-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-moving-in-rate-two-indicators",
+      "kind": "blog",
+      "key": "okinawa-moving-in-rate-two-indicators",
+      "title": "沖縄県は転入が多い町ほど空き家も多いのか",
+      "href": "/blog/okinawa-moving-in-rate-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "moving-in-rate",
+        "vacant-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:okinawa-municipal-finance",
       "kind": "blog",
       "key": "okinawa-municipal-finance",
@@ -370,6 +896,58 @@
       "published": true,
       "rankingKeys": [
         "fiscal-strength-index-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-property-income-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "okinawa-property-income-municipal-municipal-gap",
+      "title": "沖縄県の財産収入、金武町は18.83万円で最大",
+      "href": "/blog/okinawa-property-income-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "property-income-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-public-assistance-purpose-expense-municipal-municipalities",
+      "kind": "blog",
+      "key": "okinawa-public-assistance-purpose-expense-municipal-municipalities",
+      "title": "沖縄県の生活保護費、那覇市7.7万円で町村は0万円か",
+      "href": "/blog/okinawa-public-assistance-purpose-expense-municipal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-purpose-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-restaurant-count-municipal-gap",
+      "kind": "blog",
+      "key": "okinawa-restaurant-count-municipal-gap",
+      "title": "本部町は沖縄県で飲食店が最多、観光地ほど多いのか",
+      "href": "/blog/okinawa-restaurant-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "restaurant-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:okinawa-single-mother-households-municipal-gap",
+      "kind": "blog",
+      "key": "okinawa-single-mother-households-municipal-gap",
+      "title": "最少の読谷村でも全国中央値超えの沖縄県の母子世帯",
+      "href": "/blog/okinawa-single-mother-households-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "single-mother-households"
       ],
       "tagIds": []
     },
@@ -395,6 +973,18 @@
       "rankingKeys": [
         "onion-consumption-expenditure",
         "onion-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:onion-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "onion-consumption-expenditure-turnaround-year-prefectures",
+      "title": "たまねぎへの支出は2002年の底から何円増えたのか",
+      "href": "/blog/onion-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "onion-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -452,6 +1042,18 @@
       "published": true,
       "rankingKeys": [
         "microwave-consumption-quantity",
+        "orange-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:orange-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "orange-consumption-expenditure-turnaround-year-prefectures",
+      "title": "オレンジへの支出は2023年に底、戻ったか？",
+      "href": "/blog/orange-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
         "orange-consumption-expenditure"
       ],
       "tagIds": []
@@ -596,6 +1198,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:ordinary-tax-municipal-tax-difference-basics",
+      "kind": "blog",
+      "key": "ordinary-tax-municipal-tax-difference-basics",
+      "title": "東京都の普通税は固定資産税の6.28倍にのぼる",
+      "href": "/blog/ordinary-tax-municipal-tax-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "fixed-asset-tax-municipal",
+        "ordinary-tax-municipal-tax"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ordinary-tax-prefectural-tax-long-term-prefecture-gap",
       "kind": "blog",
       "key": "ordinary-tax-prefectural-tax-long-term-prefecture-gap",
@@ -604,6 +1219,82 @@
       "published": true,
       "rankingKeys": [
         "ordinary-tax-prefectural-tax"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-census-population-change-5y-municipalities",
+      "kind": "blog",
+      "key": "osaka-census-population-change-5y-municipalities",
+      "title": "大阪府で人口が増えた市区町村は7つだけ？",
+      "href": "/blog/osaka-census-population-change-5y-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-5y"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-commute-60min-plus-main-household-ratio-two-indicators",
+      "kind": "blog",
+      "key": "osaka-commute-60min-plus-main-household-ratio-two-indicators",
+      "title": "大阪府は長時間通勤が多い市町村ほど未婚者が少ないのか",
+      "href": "/blog/osaka-commute-60min-plus-main-household-ratio-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commute-60min-plus-main-household-ratio",
+        "ratio-never-married-15-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-commute-by-bicycle-municipal-gap",
+      "kind": "blog",
+      "key": "osaka-commute-by-bicycle-municipal-gap",
+      "title": "大阪府の自転車通勤・通学は門真市が最多で最大24倍の差",
+      "href": "/blog/osaka-commute-by-bicycle-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "commute-by-bicycle",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-commuter-ratio-from-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "osaka-commuter-ratio-from-other-municipalities-two-indicators",
+      "title": "大阪府は通勤者の多い市ほど子どもの転入が少ない？",
+      "href": "/blog/osaka-commuter-ratio-from-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-from-other-municipalities",
+        "net-migration-aged-0-14"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-day-time-population-ratio-two-indicators",
+      "kind": "blog",
+      "key": "osaka-day-time-population-ratio-two-indicators",
+      "title": "大阪府で昼に人が集まる市ほど高齢夫婦は少ない？",
+      "href": "/blog/osaka-day-time-population-ratio-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio",
+        "elderly-couple-only-household-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "osaka-fiscal-strength-index-municipal-gap",
+      "title": "大阪府は田尻町が最高、府内の差は全国より狭いのか",
+      "href": "/blog/osaka-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
       ],
       "tagIds": []
     },
@@ -650,6 +1341,31 @@
       ]
     },
     {
+      "id": "blog:osaka-foreign-population-per-100k-two-indicators",
+      "kind": "blog",
+      "key": "osaka-foreign-population-per-100k-two-indicators",
+      "title": "大阪府は外国人が多い市ほど賃貸空き家も多い？",
+      "href": "/blog/osaka-foreign-population-per-100k-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "foreign-population-per-100k",
+        "vacant-housing-rate-for-rent"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-hospital-bed-count-municipalities",
+      "kind": "blog",
+      "key": "osaka-hospital-bed-count-municipalities",
+      "title": "大阪府の病院病床、中央値は高いのに0床の町村も6つ",
+      "href": "/blog/osaka-hospital-bed-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "hospital-bed-count-city"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:osaka-migration-flow",
       "kind": "blog",
       "key": "osaka-migration-flow",
@@ -658,6 +1374,38 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-population-density-per-km2-inhabitable-area-municipal-gap",
+      "kind": "blog",
+      "key": "osaka-population-density-per-km2-inhabitable-area-municipal-gap",
+      "title": "大阪府で全国中央値を下回る市町村は能勢町だけ？",
+      "href": "/blog/osaka-population-density-per-km2-inhabitable-area-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-density-per-km2-inhabitable-area"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:osaka-vs-hyogo-comparison",
+      "kind": "blog",
+      "key": "osaka-vs-hyogo-comparison",
+      "title": "大阪府と兵庫県は、人の動きと自然のどこが違うのか",
+      "href": "/blog/osaka-vs-hyogo-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "agricultural-output",
+        "annual-income-per-household",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "owner-occupied-housing-ratio",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign"
       ],
       "tagIds": []
     },
@@ -696,6 +1444,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:other-cereals-group-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "other-cereals-group-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "購入量1位の長野市、他の穀類の支出は24位？",
+      "href": "/blog/other-cereals-group-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "other-cereals-group-consumption-expenditure",
+        "other-cereals-group-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:other-clothing-group-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "other-clothing-group-consumption-expenditure-prefecture-gap",
@@ -704,6 +1465,32 @@
       "published": true,
       "rankingKeys": [
         "other-clothing-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:other-consumption-expenditure-ratio-multi-person-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "other-consumption-expenditure-ratio-multi-person-rank-shift-prefecture-gap",
+      "title": "長崎県は雑費が1位で教養娯楽費は47位？",
+      "href": "/blog/other-consumption-expenditure-ratio-multi-person-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "culture-recreation-expenditure-ratio-multi-person-households",
+        "other-consumption-expenditure-ratio-multi-person-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:other-consumption-expenditure-worker-households-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "other-consumption-expenditure-worker-households-difference-prefecture-gap",
+      "title": "勤労者世帯のその他の消費支出、東京都はなぜ割合が最小？",
+      "href": "/blog/other-consumption-expenditure-worker-households-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "consumption-expenditure-worker-households",
+        "other-consumption-expenditure-worker-households"
       ],
       "tagIds": []
     },
@@ -820,6 +1607,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:other-living-expenditure-total-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "other-living-expenditure-total-rank-shift-prefecture-gap",
+      "title": "その他の消費支出、金額3位でも割合は17位の市はどこ？",
+      "href": "/blog/other-living-expenditure-total-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "other-consumption-budget-share-kakei",
+        "other-living-expenditure-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:other-meat-consumption-expenditure-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "other-meat-consumption-expenditure-rank-shift-prefecture-gap",
@@ -919,6 +1719,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:other-owned-dwellings-main-households-for-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "other-owned-dwellings-main-households-for-size-comparison-prefecture-gap",
+      "title": "親族居住用の所有住宅が貸家用を上回る県はある？",
+      "href": "/blog/other-owned-dwellings-main-households-for-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "other-owned-dwellings-main-households-for-relatives",
+        "other-owned-dwellings-main-households-for-rent"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:other-parking-fee-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "other-parking-fee-consumption-expenditure-top-prefecture-history",
+      "title": "他の駐車場借料の1位は25年で何回入れ替わった？",
+      "href": "/blog/other-parking-fee-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "other-parking-fee-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:other-processed-meat-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "other-processed-meat-consumption-expenditure-prefecture-gap",
@@ -931,6 +1756,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:other-publications-consumption-expenditure-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "other-publications-consumption-expenditure-difference-prefecture-gap",
+      "title": "他の印刷物への支出6位の大阪市、書籍込みでは34位？",
+      "href": "/blog/other-publications-consumption-expenditure-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "books-printed-matter-group-consumption-expenditure",
+        "other-publications-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:other-religion-believers-count-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "other-religion-believers-count-long-term-growth-prefecture-gap",
@@ -939,6 +1777,19 @@
       "published": true,
       "rankingKeys": [
         "other-religion-believers-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:other-residential-land-holdings-main-households-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "other-residential-land-holdings-main-households-similar-pairs-prefecture-gap",
+      "title": "宅地の所有件数が近い県でも貸家の戸数は違う？",
+      "href": "/blog/other-residential-land-holdings-main-households-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "other-owned-dwellings-main-households-for-rent",
+        "other-residential-land-holdings-main-households"
       ],
       "tagIds": []
     },
@@ -1094,6 +1945,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:other-womens-shirt-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "other-womens-shirt-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "婦人用シャツの支出は7位、購入数量は34位の高知市",
+      "href": "/blog/other-womens-shirt-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "other-womens-shirt-consumption-expenditure",
+        "other-womens-shirt-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:other-womens-underwear-consumption-expenditure-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "other-womens-underwear-consumption-expenditure-similar-pairs-prefecture-gap",
@@ -1216,6 +2080,19 @@
       "published": true,
       "rankingKeys": [
         "outpatient-patient-days-general-hospital"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:outpatient-patient-days-psychiatric-hospital-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "outpatient-patient-days-psychiatric-hospital-size-comparison-prefecture-gap",
+      "title": "精神科病院の外来患者延数は一般病院の0.01〜0.11倍",
+      "href": "/blog/outpatient-patient-days-psychiatric-hospital-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "outpatient-patient-days-general-hospital",
+        "outpatient-patient-days-psychiatric-hospital"
       ],
       "tagIds": []
     },

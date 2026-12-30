@@ -171,6 +171,69 @@
       "tagIds": []
     },
     {
+      "id": "blog:accommodation-food-services-private-establishments-municipal-concentration",
+      "kind": "blog",
+      "key": "accommodation-food-services-private-establishments-municipal-concentration",
+      "title": "宿泊・飲食業は県庁所在地に集まる？京都府は71%",
+      "href": "/blog/accommodation-food-services-private-establishments-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "accommodation-food-services-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:accommodation-food-services-private-establishments-similar-size-cities",
+      "kind": "blog",
+      "key": "accommodation-food-services-private-establishments-similar-size-cities",
+      "title": "人口20万人台の市区で事業所数は最大8.8倍の差",
+      "href": "/blog/accommodation-food-services-private-establishments-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "accommodation-food-services-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:accommodation-food-services-private-establishments-top100-municipalities",
+      "kind": "blog",
+      "key": "accommodation-food-services-private-establishments-top100-municipalities",
+      "title": "宿泊・飲食業が多い100市区町村はどの県に集まる？",
+      "href": "/blog/accommodation-food-services-private-establishments-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "accommodation-food-services-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:accommodation-food-services-private-net-value-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "accommodation-food-services-private-net-value-top10-overlap-prefecture-gap",
+      "title": "宿泊・飲食業で稼ぐ県は情報通信業でも上位か？",
+      "href": "/blog/accommodation-food-services-private-net-value-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "accommodation-food-services-private-net-value-added",
+        "information-communication-private-net-value-added"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:accommodation-food-services-private-sales-municipal-concentration",
+      "kind": "blog",
+      "key": "accommodation-food-services-private-sales-municipal-concentration",
+      "title": "県内最大の市の売上は県の何割か、京都府は72.8%",
+      "href": "/blog/accommodation-food-services-private-sales-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "accommodation-food-services-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:accommodation-food-services-private-sales-municipal-per-capita-prefecture-gap",
       "kind": "blog",
       "key": "accommodation-food-services-private-sales-municipal-per-capita-prefecture-gap",
@@ -278,6 +341,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:actual-income-worker-households-difference-basics",
+      "kind": "blog",
+      "key": "actual-income-worker-households-difference-basics",
+      "title": "実収入と勤め先収入の差は、最大の富山県で最小の沖縄県の約2倍？",
+      "href": "/blog/actual-income-worker-households-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "actual-income-worker-households",
+        "employment-income-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:actual-income-worker-households-per-month-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "actual-income-worker-households-per-month-number-one-history-prefecture-gap",
@@ -341,6 +417,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:additional-work-seekers-job-hunting-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "additional-work-seekers-job-hunting-similar-pairs-prefecture-gap",
+      "title": "追加就業希望が同じ県で転職希望が54千人違う？",
+      "href": "/blog/additional-work-seekers-job-hunting-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "additional-work-seekers-job-hunting",
+        "job-change-seekers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:administrative-case-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "administrative-case-count-rank-shift-prefecture-gap",
+      "title": "行政事件件数40位の宮崎県、交通事故は18位？",
+      "href": "/blog/administrative-case-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "administrative-case-count",
+        "traffic-accident-case-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:admission-game-fees-group-consumption-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "admission-game-fees-group-consumption-rank-shift-prefecture-gap",
@@ -363,6 +465,19 @@
       "rankingKeys": [
         "adult-class-lecture-count-per-million",
         "youth-class-lecture-count-per-million"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:adult-general-class-lecture-count-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "adult-general-class-lecture-count-top10-overlap-prefecture-gap",
+      "title": "成人向け講座、総数1位の兵庫県は人口当たりで3位？",
+      "href": "/blog/adult-general-class-lecture-count-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "adult-class-lecture-count-per-million",
+        "adult-general-class-lecture-count"
       ],
       "tagIds": []
     },
@@ -459,6 +574,19 @@
       "rankingKeys": [
         "after-school-club-waiting-children",
         "after-school-club-waiting-children-per-100-registered"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap",
+      "title": "0〜4歳の死亡率と出生率は結びつく？順位差の中央値は15",
+      "href": "/blog/age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "age-specific-death-rate-0-4-per-1000",
+        "crude-birth-rate"
       ],
       "tagIds": []
     },
@@ -681,6 +809,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:agriculture-forestry-fisheries-private-employees-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "agriculture-forestry-fisheries-private-employees-similar-pairs-prefecture-gap",
+      "title": "農林漁業の従業者数が近い県で事業所数は何件違う？",
+      "href": "/blog/agriculture-forestry-fisheries-private-employees-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fisheries-private-employees",
+        "agriculture-forestry-fisheries-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:agriculture-forestry-fisheries-private-sales-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "agriculture-forestry-fisheries-private-sales-four-groups-prefecture-gap",
@@ -690,6 +831,44 @@
       "rankingKeys": [
         "agriculture-forestry-fisheries-private-sales",
         "wholesale-retail-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:agriculture-forestry-fisheries-private-sales-municipal-concentration",
+      "kind": "blog",
+      "key": "agriculture-forestry-fisheries-private-sales-municipal-concentration",
+      "title": "農林漁業の売上、県内最大の市区町村でも半分に届かない",
+      "href": "/blog/agriculture-forestry-fisheries-private-sales-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fisheries-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:agriculture-forestry-fisheries-private-sales-similar-size-cities",
+      "kind": "blog",
+      "key": "agriculture-forestry-fisheries-private-sales-similar-size-cities",
+      "title": "人口10万人台の市で農林漁業の売上は1106.7倍の差",
+      "href": "/blog/agriculture-forestry-fisheries-private-sales-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fisheries-private-sales",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:agriculture-forestry-fisheries-private-sales-top100-municipalities",
+      "kind": "blog",
+      "key": "agriculture-forestry-fisheries-private-sales-top100-municipalities",
+      "title": "農林漁業の売上、上位100市区町村はどの県に多い？",
+      "href": "/blog/agriculture-forestry-fisheries-private-sales-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fisheries-private-sales",
+        "resident-registry-population-total"
       ],
       "tagIds": []
     },
@@ -707,6 +886,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:agriculture-forestry-fishery-workers-from2010-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "agriculture-forestry-fishery-workers-from2010-five-year-change-prefecture-gap",
+      "title": "農林漁業従事者数は5年で全47都道府県が減ったのか？",
+      "href": "/blog/agriculture-forestry-fishery-workers-from2010-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fishery-workers-from2010"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:agriculture-forestry-private-employees-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "agriculture-forestry-private-employees-similar-pairs-prefecture-gap",
@@ -716,6 +907,19 @@
       "rankingKeys": [
         "agriculture-forestry-private-employees",
         "agriculture-forestry-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:agriculture-forestry-private-employees-similar-size-cities",
+      "kind": "blog",
+      "key": "agriculture-forestry-private-employees-similar-size-cities",
+      "title": "農業・林業の働き手、同規模の市で750倍の差",
+      "href": "/blog/agriculture-forestry-private-employees-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-private-employees",
+        "resident-registry-population-total"
       ],
       "tagIds": []
     },
@@ -779,6 +983,18 @@
       ]
     },
     {
+      "id": "blog:aichi-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "aichi-fiscal-strength-index-municipal-gap",
+      "title": "全国最高の飛島村を持つ愛知県、財政力の県内差は?",
+      "href": "/blog/aichi-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:aichi-food-culture",
       "kind": "blog",
       "key": "aichi-food-culture",
@@ -819,6 +1035,45 @@
       ]
     },
     {
+      "id": "blog:aichi-kindergarten-enrollment-municipalities",
+      "kind": "blog",
+      "key": "aichi-kindergarten-enrollment-municipalities",
+      "title": "愛知県の幼稚園在園者数、ゼロの市町村は7つ？",
+      "href": "/blog/aichi-kindergarten-enrollment-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "kindergarten-enrollment-city",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-local-tax-revenue-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "aichi-local-tax-revenue-municipal-municipal-gap",
+      "title": "愛知県の住民1人当たり地方税、豊田市は最少の何倍？",
+      "href": "/blog/aichi-local-tax-revenue-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "local-tax-revenue-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-manufacturing-shipment-amount-municipal-gap",
+      "kind": "blog",
+      "key": "aichi-manufacturing-shipment-amount-municipal-gap",
+      "title": "愛知県の製造品出荷額、豊田市が人口1人当たりで最大?",
+      "href": "/blog/aichi-manufacturing-shipment-amount-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "manufacturing-shipment-amount",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:aichi-migration-flow",
       "kind": "blog",
       "key": "aichi-migration-flow",
@@ -827,6 +1082,85 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-nhi-insured-persons-municipalities",
+      "kind": "blog",
+      "key": "aichi-nhi-insured-persons-municipalities",
+      "title": "国保加入の割合が県内最高なのは大都市でなく南知多町",
+      "href": "/blog/aichi-nhi-insured-persons-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "nhi-insured-persons",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-primary-industry-workers-municipalities",
+      "kind": "blog",
+      "key": "aichi-primary-industry-workers-municipalities",
+      "title": "愛知県で第1次産業就業者が多い市町村はどこ？",
+      "href": "/blog/aichi-primary-industry-workers-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "primary-industry-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-vs-hyogo-comparison",
+      "kind": "blog",
+      "key": "aichi-vs-hyogo-comparison",
+      "title": "愛知県と兵庫県は昼の人の流れと求人でどう違うか",
+      "href": "/blog/aichi-vs-hyogo-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "agricultural-output",
+        "annual-income-per-household",
+        "average-temperature",
+        "consumer-price-difference-index-food",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "owner-occupied-housing-ratio",
+        "ratio-65-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-vs-shizuoka-comparison",
+      "kind": "blog",
+      "key": "aichi-vs-shizuoka-comparison",
+      "title": "愛知県と静岡県はどこが違い、どこが似ている？",
+      "href": "/blog/aichi-vs-shizuoka-comparison",
+      "published": true,
+      "rankingKeys": [
+        "agricultural-output",
+        "annual-income-per-household",
+        "average-temperature",
+        "commute-avg-time-male",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "ratio-65-plus",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aichi-wholesale-annual-sales-amount-municipal-gap",
+      "kind": "blog",
+      "key": "aichi-wholesale-annual-sales-amount-municipal-gap",
+      "title": "愛知県の卸売業は人口比で豊山町が県内最高?",
+      "href": "/blog/aichi-wholesale-annual-sales-amount-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "wholesale-annual-sales-amount"
       ],
       "tagIds": []
     },
@@ -881,6 +1215,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:air-fare-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "air-fare-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "航空運賃への支出、1年の値で松山市は79倍に？",
+      "href": "/blog/air-fare-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "air-fare-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:airport-count-prefecture-gap",
       "kind": "blog",
       "key": "airport-count-prefecture-gap",
@@ -915,6 +1261,57 @@
       "rankingKeys": [
         "airport-count",
         "physical-disability-rehabilitation-facility-residents"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-births-municipal-gap",
+      "kind": "blog",
+      "key": "akita-births-municipal-gap",
+      "title": "秋田県で出生数が全国の中央値を超えるのは潟上市だけ？",
+      "href": "/blog/akita-births-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-census-population-change-rate-5y-two-indicators",
+      "kind": "blog",
+      "key": "akita-census-population-change-rate-5y-two-indicators",
+      "title": "秋田県で通勤で他市へ出る人が多い町は人口が減る？",
+      "href": "/blog/akita-census-population-change-rate-5y-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-rate-5y",
+        "commuter-ratio-to-other-municipalities"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-day-time-population-ratio-two-indicators",
+      "kind": "blog",
+      "key": "akita-day-time-population-ratio-two-indicators",
+      "title": "秋田県は昼間に人が集まる市町村ほど財政力も高いのか",
+      "href": "/blog/akita-day-time-population-ratio-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio",
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-floor-area-per-dwelling-rented-municipal-gap",
+      "kind": "blog",
+      "key": "akita-floor-area-per-dwelling-rented-municipal-gap",
+      "title": "秋田県の借家、三種町は最小の約2倍の広さ？",
+      "href": "/blog/akita-floor-area-per-dwelling-rented-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-dwelling-rented"
       ],
       "tagIds": []
     },
@@ -956,6 +1353,89 @@
         "tag:t-6821e49baeda",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:akita-japanese-movers-out-municipal-gap",
+      "kind": "blog",
+      "key": "akita-japanese-movers-out-municipal-gap",
+      "title": "秋田県の転出者数は最多の秋田市でも全国の中央値未満",
+      "href": "/blog/akita-japanese-movers-out-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "japanese-movers-out",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-migration-flow",
+      "kind": "blog",
+      "key": "akita-migration-flow",
+      "title": "秋田県の転入・転出、差し引きで減る相手は40都道府県",
+      "href": "/blog/akita-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-per-taxpayer-taxable-income-municipal-gap",
+      "kind": "blog",
+      "key": "akita-per-taxpayer-taxable-income-municipal-gap",
+      "title": "秋田県で最も高い大潟村と最も低い藤里町は約1.5倍の差？",
+      "href": "/blog/akita-per-taxpayer-taxable-income-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "per-taxpayer-taxable-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-public-sewer-housing-ratio-municipalities",
+      "kind": "blog",
+      "key": "akita-public-sewer-housing-ratio-municipalities",
+      "title": "秋田県で公共下水道が届く住宅は市町村でどれだけ違う？",
+      "href": "/blog/akita-public-sewer-housing-ratio-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-sewer-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-restaurant-count-municipal-gap",
+      "kind": "blog",
+      "key": "akita-restaurant-count-municipal-gap",
+      "title": "秋田県で人口当たりの飲食店が多いのは仙北市だけか？",
+      "href": "/blog/akita-restaurant-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "restaurant-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:akita-vs-yamagata-comparison",
+      "kind": "blog",
+      "key": "akita-vs-yamagata-comparison",
+      "title": "秋田県と山形県、収入と住居の物価はどこが違う？",
+      "href": "/blog/akita-vs-yamagata-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "manufacturing-shipment-amount",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:alcohol-prefecture-map",
@@ -1031,6 +1511,26 @@
         "tag:public-finance",
         "tag:t-adc457857c99",
         "tag:local-government-finance"
+      ]
+    },
+    {
+      "id": "blog:ambulance-calls-increase-aging",
+      "kind": "blog",
+      "key": "ambulance-calls-increase-aging",
+      "title": "救急出動が増えた県は、高齢化が進んだ県なのか",
+      "href": "/blog/ambulance-calls-increase-aging",
+      "published": true,
+      "rankingKeys": [
+        "ambulance-dispatch-count",
+        "ratio-65-plus",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:medical-care",
+        "tag:aging-population",
+        "tag:t-1278c351fdd5",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
       ]
     },
     {
@@ -1123,6 +1623,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:ambulance-transported-persons-difference-basics",
+      "kind": "blog",
+      "key": "ambulance-transported-persons-difference-basics",
+      "title": "救急搬送人員は重症の5.03〜51.26倍、県で開く",
+      "href": "/blog/ambulance-transported-persons-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "ambulance-transported-persons",
+        "ambulance-transported-severe"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ambulance-transported-severe-top10-overlap-prefecture-gap",
       "kind": "blog",
       "key": "ambulance-transported-severe-top10-overlap-prefecture-gap",
@@ -1208,6 +1721,19 @@
       "rankingKeys": [
         "actual-income-worker-households-per-month",
         "annual-income-per-household"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:annual-income-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "annual-income-rank-shift-prefecture-gap",
+      "title": "年間収入3位の富山県、世帯主収入は22位に落ちるのか",
+      "href": "/blog/annual-income-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "annual-income",
+        "household-head-income-annual-income"
       ],
       "tagIds": []
     },
@@ -1368,6 +1894,58 @@
       "tagIds": []
     },
     {
+      "id": "blog:aomori-cleaning-expense-municipal-municipalities",
+      "kind": "blog",
+      "key": "aomori-cleaning-expense-municipal-municipalities",
+      "title": "青森県の清掃費、三沢市は全国で2番目に高い？",
+      "href": "/blog/aomori-cleaning-expense-municipal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "cleaning-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-commuter-ratio-to-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "aomori-commuter-ratio-to-other-municipalities-two-indicators",
+      "title": "青森県は通勤が多い町ほど所得が低い？",
+      "href": "/blog/aomori-commuter-ratio-to-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-to-other-municipalities",
+        "per-taxpayer-taxable-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-commuters-total-municipalities",
+      "kind": "blog",
+      "key": "aomori-commuters-total-municipalities",
+      "title": "青森県の自宅外通勤・通学、六ヶ所村は別格といえるか?",
+      "href": "/blog/aomori-commuters-total-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "commuters-total",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-double-glazed-dwellings-municipal-gap",
+      "kind": "blog",
+      "key": "aomori-double-glazed-dwellings-municipal-gap",
+      "title": "青森県の二重サッシ・複層ガラス住宅、三沢市と南部町は1.4倍の差？",
+      "href": "/blog/aomori-double-glazed-dwellings-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "double-glazed-dwellings",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:aomori-food-culture",
       "kind": "blog",
       "key": "aomori-food-culture",
@@ -1405,6 +1983,78 @@
         "tag:t-f9caedfec9e6",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:aomori-integrated-kindergarten-enrollment-municipalities",
+      "kind": "blog",
+      "key": "aomori-integrated-kindergarten-enrollment-municipalities",
+      "title": "青森県の認定こども園、野辺地町はゼロでも乏しいのか",
+      "href": "/blog/aomori-integrated-kindergarten-enrollment-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "integrated-kindergarten-enrollment",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-migration-flow",
+      "kind": "blog",
+      "key": "aomori-migration-flow",
+      "title": "青森県の転入・転出、差し引きで減る相手と増える相手は？",
+      "href": "/blog/aomori-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-municipal-tax-assessed-municipalities",
+      "kind": "blog",
+      "key": "aomori-municipal-tax-assessed-municipalities",
+      "title": "青森県の1人当たり市町村税、六ヶ所村はどれだけ高い?",
+      "href": "/blog/aomori-municipal-tax-assessed-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "municipal-tax-assessed",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-primary-industry-workers-municipal-gap",
+      "kind": "blog",
+      "key": "aomori-primary-industry-workers-municipal-gap",
+      "title": "青森県の第1次産業就業者、板柳町の厚みはどれほど？",
+      "href": "/blog/aomori-primary-industry-workers-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "primary-industry-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:aomori-vs-iwate-comparison",
+      "kind": "blog",
+      "key": "aomori-vs-iwate-comparison",
+      "title": "青森県と岩手県は気温が近いのに産業の規模は違う",
+      "href": "/blog/aomori-vs-iwate-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "manufacturing-shipment-amount",
+        "owner-occupied-housing-ratio",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:apartment-dwellings-non-wooden-size-comparison-prefecture-gap",
@@ -1480,6 +2130,32 @@
       "rankingKeys": [
         "apartment-ratio",
         "owner-occupied-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:apartment-with-elevator-non-wooden-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "apartment-with-elevator-non-wooden-four-groups-prefecture-gap",
+      "title": "エレベーター付き共同住宅が多い県は浴室暖房乾燥機も多い？",
+      "href": "/blog/apartment-with-elevator-non-wooden-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "apartment-with-elevator-non-wooden",
+        "dwellings-with-elderly-equipment-bathroom-heater-dryer"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:apparel-retail-floor-area-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "apparel-retail-floor-area-size-comparison-prefecture-gap",
+      "title": "衣料品の売場面積は全県で飲食料品より小さい？",
+      "href": "/blog/apparel-retail-floor-area-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "apparel-retail-floor-area",
+        "food-retail-floor-area"
       ],
       "tagIds": []
     },
@@ -1594,6 +2270,19 @@
         "tag:national-territory",
         "tag:t-b9b861e211f0"
       ]
+    },
+    {
+      "id": "blog:arrivals-from-abroad-foreign-municipalities-per-capita",
+      "kind": "blog",
+      "key": "arrivals-from-abroad-foreign-municipalities-per-capita",
+      "title": "総数1位の名古屋市は、人口当たりだと131位？",
+      "href": "/blog/arrivals-from-abroad-foreign-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "arrivals-from-abroad-foreign",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:arrivals-from-abroad-municipal-concentration-prefecture-gap",
@@ -1843,6 +2532,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:automobile-maintenance-group-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "automobile-maintenance-group-consumption-expenditure-top-prefecture-history",
+      "title": "車の維持費は25年で1位が21回交代、長野市が初の首位？",
+      "href": "/blog/automobile-maintenance-group-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "automobile-maintenance-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:automobile-maintenance-group-consumption-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "automobile-maintenance-group-consumption-four-groups-prefecture-gap",
@@ -1991,6 +2692,56 @@
       "published": true,
       "rankingKeys": [
         "average-length-of-stay"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:average-life-expectancy-female-20-difference-basics",
+      "kind": "blog",
+      "key": "average-life-expectancy-female-20-difference-basics",
+      "title": "20歳時点の平均余命、男女差が最大なのは沖縄県？",
+      "href": "/blog/average-life-expectancy-female-20-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "average-life-expectancy-female-20",
+        "average-life-expectancy-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:average-life-expectancy-female-20-top-prefecture-history",
+      "kind": "blog",
+      "key": "average-life-expectancy-female-20-top-prefecture-history",
+      "title": "平均余命の1位は沖縄から岡山へ、45年で何が変わった？",
+      "href": "/blog/average-life-expectancy-female-20-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "average-life-expectancy-female-20"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:average-life-expectancy-male-top-prefecture-history",
+      "kind": "blog",
+      "key": "average-life-expectancy-male-top-prefecture-history",
+      "title": "平均余命の1位は東京都から沖縄県、長野県へ移った？",
+      "href": "/blog/average-life-expectancy-male-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "average-life-expectancy-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:average-life-expectancy-male-top10-overlap-basics",
+      "kind": "blog",
+      "key": "average-life-expectancy-male-top10-overlap-basics",
+      "title": "男性20歳の平均余命が長い県は女性65歳でも長い？沖縄県の食い違い",
+      "href": "/blog/average-life-expectancy-male-top10-overlap-basics",
+      "published": true,
+      "rankingKeys": [
+        "average-life-expectancy-female-65",
+        "average-life-expectancy-male"
       ],
       "tagIds": []
     },
@@ -2154,6 +2905,19 @@
       "rankingKeys": [
         "avg-daily-outpatients-psychiatric-hospital-per-100k",
         "psychiatric-outpatients-per-fulltime-physician-per-day"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:avg-general-household-size-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "avg-general-household-size-four-groups-prefecture-gap",
+      "title": "一般世帯の人数が多い福井県は施設等の人員が少ないのか",
+      "href": "/blog/avg-general-household-size-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "avg-general-household-size",
+        "institutional-household-members"
       ],
       "tagIds": []
     },

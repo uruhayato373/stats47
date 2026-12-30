@@ -882,6 +882,10 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:akita-vs-yamagata-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:annual-sunshine-duration-prefecture-gap",
           "kind": "blog"
         },
@@ -890,11 +894,43 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:aomori-vs-iwate-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-vs-tochigi-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kyoto-vs-osaka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-vs-fukushima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-vs-kagoshima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-vs-nagano-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:precipitation-days-annual-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
         {
           "pageId": "blog:renewable-energy-regional-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-vs-nagasaki-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-vs-chiba-comparison",
           "kind": "blog"
         },
         {
@@ -907,6 +943,34 @@
         },
         {
           "pageId": "blog:sunshine-solar-housing-correlation",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-vs-gunma-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-vs-kochi-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-vs-kanagawa-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-vs-osaka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-vs-shimane-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-vs-ishikawa-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-vs-nagano-comparison",
           "kind": "blog"
         },
         {
@@ -1192,6 +1256,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:compulsory-auto-insurance-private-car-claims-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:compulsory-auto-insurance-private-car-new-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:compulsory-auto-insurance-private-car-claims-paid-amount",
           "kind": "ranking"
         }
@@ -1259,6 +1331,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:criminal-recognition-count-of-prostitution-crime-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:criminal-recognition-count-of-prostitution-crime-rate",
           "kind": "ranking"
@@ -1706,6 +1782,10 @@
         },
         {
           "pageId": "blog:dried-shiitake-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dried-shiitake-consumption-expenditure-top-prefecture-history",
           "kind": "blog"
         },
         {
@@ -2444,6 +2524,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-count-cosmetic-surgery-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-clinic-count-cosmetic-surgery",
           "kind": "ranking"
         }
@@ -2696,6 +2780,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:high-school-graduates-wishing-to-advance-new-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:high-school-graduates-wishing-to-advance-new-graduates",
           "kind": "ranking"
@@ -3157,6 +3245,10 @@
         {
           "pageId": "area-theme:47000:aging-society",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:household-members-with-65plus-rank-shift-basics",
+          "kind": "blog"
         },
         {
           "pageId": "blog:household-ratio-with-65plus-long-term-prefecture-gap",
@@ -4381,6 +4473,18 @@
         },
         {
           "pageId": "blog:large-retail-store-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-large-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-large-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-large-retail-store-count-municipalities",
           "kind": "blog"
         },
         {
@@ -5746,6 +5850,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:general-furniture-group-consumption-expenditure-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-furniture-consumption-expenditure",
           "kind": "ranking"
         }
@@ -6672,6 +6780,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:prenatal-postnatal-health-guidance-count",
           "kind": "ranking"
         }
@@ -6736,6 +6852,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:population-aged-15-64-female-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
@@ -6757,6 +6877,10 @@
         },
         {
           "pageId": "blog:production-age-population-ratio-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-production-age-population-ratio-municipal-gap",
           "kind": "blog"
         },
         {
@@ -6989,6 +7113,14 @@
         {
           "pageId": "area-theme:47000:public-assistance",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:protective-facility-residents-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:protective-facility-staff-difference-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:protective-facility-residents",
@@ -8757,6 +8889,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:transport-communication-expenditure-multi-person-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:transport-communication-expenditure-multi-person-households-kakei",
           "kind": "municipality-ranking"
         },
@@ -8784,6 +8920,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:tropical-night-days-normal-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:tropical-night-days-normal",
           "kind": "ranking"
@@ -8866,6 +9006,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:bullying-resolved-cases-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:violence-incidents",
           "kind": "ranking"

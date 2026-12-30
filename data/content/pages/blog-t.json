@@ -153,6 +153,58 @@
       "tagIds": []
     },
     {
+      "id": "blog:tatami-per-household-member-households-in-non-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "tatami-per-household-member-households-in-non-difference-prefecture-gap",
+      "title": "住宅以外に住む世帯の畳数、借家との差は何畳？",
+      "href": "/blog/tatami-per-household-member-households-in-non-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "tatami-per-household-member-households-in-non-dwelling-building",
+        "tatami-per-rented-dwelling"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tatami-per-household-sharing-households-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "tatami-per-household-sharing-households-top10-overlap-prefecture-gap",
+      "title": "畳数は世帯と1人で、岩手県が36位から9位へ？",
+      "href": "/blog/tatami-per-household-sharing-households-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "tatami-per-household-sharing-households",
+        "tatami-per-person-main-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tatami-per-main-household-owner-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "tatami-per-main-household-owner-difference-prefecture-gap",
+      "title": "持ち家の畳数、富山県は借家より34.64畳広い",
+      "href": "/blog/tatami-per-main-household-owner-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "tatami-per-main-household-owner",
+        "tatami-per-main-household-rented"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tatami-per-main-household-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "tatami-per-main-household-rank-shift-prefecture-gap",
+      "title": "畳数1位の富山県、借家では30位に下がる？",
+      "href": "/blog/tatami-per-main-household-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "tatami-per-main-household",
+        "tatami-per-main-household-rented"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tatami-per-person-main-households-long-term-prefecture-gap",
       "kind": "blog",
       "key": "tatami-per-person-main-households-long-term-prefecture-gap",
@@ -161,6 +213,19 @@
       "published": true,
       "rankingKeys": [
         "tatami-per-person-main-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tatami-per-person-owner-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "tatami-per-person-owner-difference-prefecture-gap",
+      "title": "持ち家と借家の畳数差が最大の秋田県は何畳？",
+      "href": "/blog/tatami-per-person-owner-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "tatami-per-person-owner",
+        "tatami-per-person-rented"
       ],
       "tagIds": []
     },
@@ -615,6 +680,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:tertiary-activity-avg-time-male-similar-pairs-basics",
+      "kind": "blog",
+      "key": "tertiary-activity-avg-time-male-similar-pairs-basics",
+      "title": "自由時間が同じ男性でも有業者は20分違う？",
+      "href": "/blog/tertiary-activity-avg-time-male-similar-pairs-basics",
+      "published": true,
+      "rankingKeys": [
+        "tertiary-activity-avg-time-employed-male",
+        "tertiary-activity-avg-time-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tertiary-activity-avg-time-unemployed-female-rank-shift-basics",
+      "kind": "blog",
+      "key": "tertiary-activity-avg-time-unemployed-female-rank-shift-basics",
+      "title": "自由時間が長い県は家事時間が短い傾向？",
+      "href": "/blog/tertiary-activity-avg-time-unemployed-female-rank-shift-basics",
+      "published": true,
+      "rankingKeys": [
+        "secondary-activity-avg-time-unemployed-female",
+        "tertiary-activity-avg-time-unemployed-female"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tertiary-industry-establishment-ratio-census-prefecture-gap",
       "kind": "blog",
       "key": "tertiary-industry-establishment-ratio-census-prefecture-gap",
@@ -708,6 +799,19 @@
       "rankingKeys": [
         "textbook-consumption-expenditure",
         "textbooks-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:theft-arrestees-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "theft-arrestees-similar-pairs-prefecture-gap",
+      "title": "窃盗の検挙人員が近い県でも、検挙件数は最大何件違う？",
+      "href": "/blog/theft-arrestees-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "theft-arrestees",
+        "theft-clearance-count"
       ],
       "tagIds": []
     },
@@ -896,6 +1000,44 @@
       ]
     },
     {
+      "id": "blog:tochigi-civil-engineering-expense-municipal-municipalities",
+      "kind": "blog",
+      "key": "tochigi-civil-engineering-expense-municipal-municipalities",
+      "title": "栃木県の住民1人当たり土木費、芳賀町は全国最高？",
+      "href": "/blog/tochigi-civil-engineering-expense-municipal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "civil-engineering-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-commuter-ratio-to-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "tochigi-commuter-ratio-to-other-municipalities-two-indicators",
+      "title": "栃木県で通勤流出が多い町は大型スーパーが少ないのか？",
+      "href": "/blog/tochigi-commuter-ratio-to-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-to-other-municipalities",
+        "department-supermarket-count-per-100k"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "tochigi-fiscal-strength-index-municipal-gap",
+      "title": "栃木県の市町村の財政力、県内の差は小さいのか?",
+      "href": "/blog/tochigi-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tochigi-food-culture",
       "kind": "blog",
       "key": "tochigi-food-culture",
@@ -933,6 +1075,90 @@
         "tag:t-a5a79a17f934",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:tochigi-medical-facility-within-500m-household-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "tochigi-medical-facility-within-500m-household-ratio-municipal-gap",
+      "title": "栃木県は医療機関が近い世帯の市町差が最大？",
+      "href": "/blog/tochigi-medical-facility-within-500m-household-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "medical-facility-within-500m-household-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-migration-flow",
+      "kind": "blog",
+      "key": "tochigi-migration-flow",
+      "title": "栃木県は東京都との転入・転出で1,655人減った",
+      "href": "/blog/tochigi-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-municipal-bonds-outstanding-municipalities",
+      "kind": "blog",
+      "key": "tochigi-municipal-bonds-outstanding-municipalities",
+      "title": "栃木県の1人当たり地方債、全国5番目は芳賀町？",
+      "href": "/blog/tochigi-municipal-bonds-outstanding-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "municipal-bonds-outstanding",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-physicians-in-medical-facilities-municipalities",
+      "kind": "blog",
+      "key": "tochigi-physicians-in-medical-facilities-municipalities",
+      "title": "壬生町は医師が多い？栃木県の市町で見る数字の読み方",
+      "href": "/blog/tochigi-physicians-in-medical-facilities-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "physicians-in-medical-facilities",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-retail-annual-sales-municipal-gap",
+      "kind": "blog",
+      "key": "tochigi-retail-annual-sales-municipal-gap",
+      "title": "栃木県の小売販売額、中央は全国並みでも差は大きい",
+      "href": "/blog/tochigi-retail-annual-sales-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "retail-annual-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tochigi-vs-gunma-comparison",
+      "kind": "blog",
+      "key": "tochigi-vs-gunma-comparison",
+      "title": "栃木県と群馬県で順番が大きく分かれるのは日照時間？",
+      "href": "/blog/tochigi-vs-gunma-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-sunshine-duration",
+        "average-temperature",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "minimum-wage-by-region",
+        "owner-occupied-housing-ratio",
+        "ratio-65-plus"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:tofu-consumption-expenditure-number-one-history-prefecture-gap",
@@ -1003,6 +1229,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:tokushima-births-municipal-gap",
+      "kind": "blog",
+      "key": "tokushima-births-municipal-gap",
+      "title": "徳島県で人口当たりの出生数が高い北島町、低い市は?",
+      "href": "/blog/tokushima-births-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokushima-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "tokushima-fiscal-strength-index-municipal-gap",
+      "title": "徳島県の市町村、財政力の開きは全国で大きいのか",
+      "href": "/blog/tokushima-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tokushima-food-culture",
       "kind": "blog",
       "key": "tokushima-food-culture",
@@ -1042,6 +1293,109 @@
       ]
     },
     {
+      "id": "blog:tokushima-hospital-count-municipal-gap",
+      "kind": "blog",
+      "key": "tokushima-hospital-count-municipal-gap",
+      "title": "徳島県で人口当たりの病院が多いのは美馬市、少ない町は?",
+      "href": "/blog/tokushima-hospital-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "hospital-count-city",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokushima-kindergarten-enrollment-municipal-gap",
+      "kind": "blog",
+      "key": "tokushima-kindergarten-enrollment-municipal-gap",
+      "title": "徳島県の幼稚園児、藍住町は多く阿波市はゼロの差",
+      "href": "/blog/tokushima-kindergarten-enrollment-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "kindergarten-enrollment-city",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokushima-migration-flow",
+      "kind": "blog",
+      "key": "tokushima-migration-flow",
+      "title": "徳島県は大阪府に725人減るが増える相手はどこか",
+      "href": "/blog/tokushima-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokushima-pharmacist-count-municipal-gap",
+      "kind": "blog",
+      "key": "tokushima-pharmacist-count-municipal-gap",
+      "title": "徳島県で人口当たりの薬剤師が多いのはどの市か？",
+      "href": "/blog/tokushima-pharmacist-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "pharmacist-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokushima-production-age-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "tokushima-production-age-population-ratio-municipal-gap",
+      "title": "徳島県で15～64歳が多い松茂町、少ない町はどこか",
+      "href": "/blog/tokushima-production-age-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "production-age-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokushima-vs-kochi-comparison",
+      "kind": "blog",
+      "key": "tokushima-vs-kochi-comparison",
+      "title": "徳島県と高知県、収入と最低賃金はどう違う?",
+      "href": "/blog/tokushima-vs-kochi-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "average-temperature",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "manufacturing-shipment-amount",
+        "minimum-wage-by-region",
+        "owner-occupied-housing-ratio",
+        "total-fertility-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokyo-area-net-inflow-by-age",
+      "kind": "blog",
+      "key": "tokyo-area-net-inflow-by-age",
+      "title": "東京圏で差し引き増える人は、何歳が中心なのか",
+      "href": "/blog/tokyo-area-net-inflow-by-age",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-20s",
+        "net-migration-aged-30s"
+      ],
+      "tagIds": [
+        "tag:tokyo-concentration",
+        "tag:population-migration",
+        "tag:net-migration",
+        "tag:youth-outmigration",
+        "tag:regional-revitalization"
+      ]
+    },
+    {
       "id": "blog:tokyo-commuter-share-vs-long-commute-cities",
       "kind": "blog",
       "key": "tokyo-commuter-share-vs-long-commute-cities",
@@ -1055,6 +1409,30 @@
         "tag:t-c43b306ae4fe",
         "tag:housing"
       ]
+    },
+    {
+      "id": "blog:tokyo-day-time-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "tokyo-day-time-population-ratio-municipal-gap",
+      "title": "東京都の昼夜間人口比率、千代田区は都内でも別格か？",
+      "href": "/blog/tokyo-day-time-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokyo-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "tokyo-fiscal-strength-index-municipal-gap",
+      "title": "東京都の財政力、武蔵野市の次に強いのはどこか?",
+      "href": "/blog/tokyo-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:tokyo-food-culture",
@@ -1107,6 +1485,19 @@
       ]
     },
     {
+      "id": "blog:tokyo-manufacturing-establishments-municipalities",
+      "kind": "blog",
+      "key": "tokyo-manufacturing-establishments-municipalities",
+      "title": "東京都で製造業事業所が多い町は?瑞穂町が8.5事業所",
+      "href": "/blog/tokyo-manufacturing-establishments-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "manufacturing-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tokyo-migration-flow",
       "kind": "blog",
       "key": "tokyo-migration-flow",
@@ -1129,6 +1520,30 @@
       "tagIds": []
     },
     {
+      "id": "blog:tokyo-per-taxpayer-taxable-income-municipal-gap",
+      "kind": "blog",
+      "key": "tokyo-per-taxpayer-taxable-income-municipal-gap",
+      "title": "東京都の課税対象所得は、市区町村でどれだけ違う?",
+      "href": "/blog/tokyo-per-taxpayer-taxable-income-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "per-taxpayer-taxable-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokyo-population-density-per-km2-inhabitable-area-municipal-gap",
+      "kind": "blog",
+      "key": "tokyo-population-density-per-km2-inhabitable-area-municipal-gap",
+      "title": "東京都の可住地人口密度、豊島区と小笠原村の差は何倍か",
+      "href": "/blog/tokyo-population-density-per-km2-inhabitable-area-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-density-per-km2-inhabitable-area"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tokyo-real-income-after-rent",
       "kind": "blog",
       "key": "tokyo-real-income-after-rent",
@@ -1145,6 +1560,46 @@
         "tag:cost-of-living",
         "tag:t-3dfcbdc38d3e"
       ]
+    },
+    {
+      "id": "blog:tokyo-vs-kanagawa-comparison",
+      "kind": "blog",
+      "key": "tokyo-vs-kanagawa-comparison",
+      "title": "東京都と神奈川県は、どこが違いどこが似ている?",
+      "href": "/blog/tokyo-vs-kanagawa-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "annual-sunshine-duration",
+        "average-temperature",
+        "commute-avg-time-male",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "manufacturing-shipment-amount",
+        "owner-occupied-housing-ratio",
+        "total-fertility-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tokyo-vs-osaka-comparison",
+      "kind": "blog",
+      "key": "tokyo-vs-osaka-comparison",
+      "title": "東京都と大阪府、収入と物価はどこまで違うのか",
+      "href": "/blog/tokyo-vs-osaka-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "average-temperature",
+        "consumer-price-difference-index-food",
+        "manufacturing-shipment-amount",
+        "ratio-65-plus",
+        "total-fertility-rate",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:tomato-consumption-expenditure-number-one-history-prefecture-gap",
@@ -1231,6 +1686,19 @@
       "published": true,
       "rankingKeys": [
         "total-area-excluding-northern-territories-and-takeshima"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:total-assessed-land-area-ratio-field-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "total-assessed-land-area-ratio-field-rank-shift-prefecture-gap",
+      "title": "畑の割合1位の沖縄県、田では46位に沈むのか？",
+      "href": "/blog/total-assessed-land-area-ratio-field-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "total-assessed-land-area-ratio-field",
+        "total-assessed-land-area-ratio-paddy"
       ],
       "tagIds": []
     },
@@ -1338,6 +1806,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:total-guest-nights-business-hotel-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "total-guest-nights-business-hotel-four-groups-prefecture-gap",
+      "title": "ビジネスホテル1位の東京都、リゾートホテルでは何番目？",
+      "href": "/blog/total-guest-nights-business-hotel-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "total-guest-nights-business-hotel",
+        "total-guest-nights-resort-hotel"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:total-guest-nights-city-hotel-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "total-guest-nights-city-hotel-similar-pairs-prefecture-gap",
+      "title": "シティーホテルが近い県でも、リゾートホテルの差は開く？",
+      "href": "/blog/total-guest-nights-city-hotel-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "total-guest-nights-city-hotel",
+        "total-guest-nights-resort-hotel"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:total-guest-nights-in-prefecture-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "total-guest-nights-in-prefecture-number-one-history-prefecture-gap",
@@ -1346,6 +1840,32 @@
       "published": true,
       "rankingKeys": [
         "total-guest-nights-in-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:total-guest-nights-out-of-prefecture-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "total-guest-nights-out-of-prefecture-size-comparison-prefecture-gap",
+      "title": "京都府は県外客が県内客の15.30倍の宿泊者数",
+      "href": "/blog/total-guest-nights-out-of-prefecture-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "total-guest-nights-in-prefecture",
+        "total-guest-nights-out-of-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:total-guest-nights-resort-hotel-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "total-guest-nights-resort-hotel-top10-overlap-prefecture-gap",
+      "title": "台湾客の宿泊は東京都1位でも、リゾートホテルの延べ宿泊者数は28位？",
+      "href": "/blog/total-guest-nights-resort-hotel-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "foreign-guest-nights-taiwan",
+        "total-guest-nights-resort-hotel"
       ],
       "tagIds": []
     },
@@ -1553,6 +2073,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:tottori-agriculture-forestry-fisheries-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "tottori-agriculture-forestry-fisheries-expense-municipal-municipal-gap",
+      "title": "鳥取県の農林水産業費、大山町が高いのはどれほど？",
+      "href": "/blog/tottori-agriculture-forestry-fisheries-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fisheries-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-employed-people-ratio-two-indicators",
+      "kind": "blog",
+      "key": "tottori-employed-people-ratio-two-indicators",
+      "title": "鳥取県の就業者比率と20代男性の転入超過に関係はあるか",
+      "href": "/blog/tottori-employed-people-ratio-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio",
+        "net-migration-aged-20s-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-employed-persons-65plus-municipal-gap",
+      "kind": "blog",
+      "key": "tottori-employed-persons-65plus-municipal-gap",
+      "title": "鳥取県で65歳以上の就業者が多い町はどこか",
+      "href": "/blog/tottori-employed-persons-65plus-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-65plus",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:tottori-food-culture",
       "kind": "blog",
       "key": "tottori-food-culture",
@@ -1588,6 +2147,130 @@
       ]
     },
     {
+      "id": "blog:tottori-general-hospital-count-municipal-gap",
+      "kind": "blog",
+      "key": "tottori-general-hospital-count-municipal-gap",
+      "title": "鳥取県の病院、伯耆町19.42施設に対し5町が0施設",
+      "href": "/blog/tottori-general-hospital-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-high-school-count-municipalities",
+      "kind": "blog",
+      "key": "tottori-high-school-count-municipalities",
+      "title": "高校のない町が4つある鳥取県、なぜ中央値は高いのか",
+      "href": "/blog/tottori-high-school-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "high-school-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-information-private-establishments-municipalities",
+      "kind": "blog",
+      "key": "tottori-information-private-establishments-municipalities",
+      "title": "鳥取県で情報通信業が0の岩美町、移住の目安になる？",
+      "href": "/blog/tottori-information-private-establishments-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "information-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-large-retail-store-count-municipal-gap",
+      "kind": "blog",
+      "key": "tottori-large-retail-store-count-municipal-gap",
+      "title": "大型店が0の町が5つ、鳥取県内の差",
+      "href": "/blog/tottori-large-retail-store-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "large-retail-store-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-migration-flow",
+      "kind": "blog",
+      "key": "tottori-migration-flow",
+      "title": "鳥取県は大阪府と東京都に人を失っているのか",
+      "href": "/blog/tottori-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-net-migration-aged-20s-female-two-indicators",
+      "kind": "blog",
+      "key": "tottori-net-migration-aged-20s-female-two-indicators",
+      "title": "鳥取県は20代女性の転出が少ない町ほど未婚者割合が低い？",
+      "href": "/blog/tottori-net-migration-aged-20s-female-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-20s-female",
+        "ratio-never-married-15-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-public-nursery-facility-count-municipalities",
+      "kind": "blog",
+      "key": "tottori-public-nursery-facility-count-municipalities",
+      "title": "鳥取県は公営保育所が多いのに、0所の町がある",
+      "href": "/blog/tottori-public-nursery-facility-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-nursery-facility-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tottori-vs-shimane-comparison",
+      "kind": "blog",
+      "key": "tottori-vs-shimane-comparison",
+      "title": "鳥取県と島根県、昼夜間人口と通勤時間はどう違うのか",
+      "href": "/blog/tottori-vs-shimane-comparison",
+      "published": true,
+      "rankingKeys": [
+        "agricultural-output",
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "commute-avg-time-male",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "ratio-65-plus",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:town-and-village-count-rank-shift-basics",
+      "kind": "blog",
+      "key": "town-and-village-count-rank-shift-basics",
+      "title": "町村数が最多の北海道144町村、大阪府は市町村数で11位？",
+      "href": "/blog/town-and-village-count-rank-shift-basics",
+      "published": true,
+      "rankingKeys": [
+        "municipality-count",
+        "town-and-village-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:towns-villages-larger-than-cities",
       "kind": "blog",
       "key": "towns-villages-larger-than-cities",
@@ -1602,6 +2285,19 @@
         "tag:t-0f04bb93e80e",
         "tag:t-e07409150129"
       ]
+    },
+    {
+      "id": "blog:toyama-education-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "toyama-education-expense-municipal-municipal-gap",
+      "title": "富山県の住民1人当たり教育費、黒部市はどこまで高い？",
+      "href": "/blog/toyama-education-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "education-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:toyama-food-culture",
@@ -1645,6 +2341,45 @@
       ]
     },
     {
+      "id": "blog:toyama-information-private-establishments-municipalities",
+      "kind": "blog",
+      "key": "toyama-information-private-establishments-municipalities",
+      "title": "富山県の情報通信業、入善町は事業所ゼロなのか？",
+      "href": "/blog/toyama-information-private-establishments-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "information-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-low-cost-care-home-capacity-municipalities",
+      "kind": "blog",
+      "key": "toyama-low-cost-care-home-capacity-municipalities",
+      "title": "富山県の軽費老人ホーム、朝日町は全国で11番目に高い？",
+      "href": "/blog/toyama-low-cost-care-home-capacity-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "low-cost-care-home-capacity",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-migration-flow",
+      "kind": "blog",
+      "key": "toyama-migration-flow",
+      "title": "富山県は転入と転出でどの県に人を取られたか",
+      "href": "/blog/toyama-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:toyama-municipal-finance",
       "kind": "blog",
       "key": "toyama-municipal-finance",
@@ -1653,6 +2388,76 @@
       "published": true,
       "rankingKeys": [
         "fiscal-strength-index-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-public-hall-count-municipalities",
+      "kind": "blog",
+      "key": "toyama-public-hall-count-municipalities",
+      "title": "富山県で公民館が0館の市は？人口当たりの差",
+      "href": "/blog/toyama-public-hall-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-hall-count-city",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-single-mother-households-1-child-municipal-gap",
+      "kind": "blog",
+      "key": "toyama-single-mother-households-1-child-municipal-gap",
+      "title": "富山県の子供1人の母子世帯は市町村でどれだけ違う?",
+      "href": "/blog/toyama-single-mother-households-1-child-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "single-mother-households-1-child"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-tatami-per-dwelling-owner-municipal-gap",
+      "kind": "blog",
+      "key": "toyama-tatami-per-dwelling-owner-municipal-gap",
+      "title": "富山県の持ち家は何畳？南砺市が全国4番目の広さ",
+      "href": "/blog/toyama-tatami-per-dwelling-owner-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "tatami-per-dwelling-owner"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-unemployment-rate-municipal-gap",
+      "kind": "blog",
+      "key": "toyama-unemployment-rate-municipal-gap",
+      "title": "富山県の失業率は市町村でどこまで違う?",
+      "href": "/blog/toyama-unemployment-rate-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:toyama-vs-ishikawa-comparison",
+      "kind": "blog",
+      "key": "toyama-vs-ishikawa-comparison",
+      "title": "富山県と石川県は何が違う？住居の物価に開き",
+      "href": "/blog/toyama-vs-ishikawa-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "owner-occupied-housing-ratio",
+        "ratio-65-plus",
+        "total-overnight-guests-foreign"
       ],
       "tagIds": []
     },
@@ -1694,6 +2499,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:traffic-accident-case-persons-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "traffic-accident-case-persons-four-groups-prefecture-gap",
+      "title": "交通事故の検挙が中位で死者数最少の県は？",
+      "href": "/blog/traffic-accident-case-persons-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "traffic-accident-case-persons",
+        "traffic-accident-deaths"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:traffic-accident-casualties-elderly-65plus-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "traffic-accident-casualties-elderly-65plus-rank-shift-prefecture-gap",
@@ -1703,6 +2521,32 @@
       "rankingKeys": [
         "elderly-driver-training-75plus",
         "traffic-accident-casualties-elderly-65plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:traffic-accident-casualties-elementary-pupils-7-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "traffic-accident-casualties-elementary-pupils-7-rank-shift-prefecture-gap",
+      "title": "小学生の事故死傷者、東京都1位でも100件当たりは最下位？",
+      "href": "/blog/traffic-accident-casualties-elementary-pupils-7-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "traffic-accident-casualties-elementary-pupils-7-12",
+        "traffic-accident-casualties-per-100-accidents"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:traffic-accident-casualties-infants-0-6-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "traffic-accident-casualties-infants-0-6-size-comparison-prefecture-gap",
+      "title": "乳幼児の交通事故死傷者数は高齢者の何倍少ない？",
+      "href": "/blog/traffic-accident-casualties-infants-0-6-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "traffic-accident-casualties-elderly-65plus",
+        "traffic-accident-casualties-infants-0-6"
       ],
       "tagIds": []
     },
@@ -1803,6 +2647,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:traffic-safety-special-grant-prefecture-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "traffic-safety-special-grant-prefecture-four-groups-prefecture-gap",
+      "title": "交通安全の交付金が多い愛知県、災害救助費は39位？",
+      "href": "/blog/traffic-safety-special-grant-prefecture-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "disaster-relief-expenses-prefecture",
+        "traffic-safety-special-grant-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:train-commuter-pass-consumption-expenditure-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "train-commuter-pass-consumption-expenditure-peak-year-prefecture-gap",
@@ -1884,6 +2741,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:train-student-pass-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "train-student-pass-consumption-expenditure-turnaround-year-prefectures",
+      "title": "鉄道通学定期代の支出は2003年の水準に戻った？",
+      "href": "/blog/train-student-pass-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "train-student-pass-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:training-gym-public-difference-prefecture-gap",
       "kind": "blog",
       "key": "training-gym-public-difference-prefecture-gap",
@@ -1918,6 +2787,19 @@
       "published": true,
       "rankingKeys": [
         "transfers-in-municipal"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:transport-communication-expenditure-multi-person-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "transport-communication-expenditure-multi-person-rank-shift-prefecture-gap",
+      "title": "交通・通信費が高い県は住居費が低いのか？",
+      "href": "/blog/transport-communication-expenditure-multi-person-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "housing-expenditure-multi-person-households-kakei",
+        "transport-communication-expenditure-multi-person-households-kakei"
       ],
       "tagIds": []
     },
@@ -1971,6 +2853,44 @@
       "tagIds": []
     },
     {
+      "id": "blog:transport-communication-worker-households-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "transport-communication-worker-households-four-groups-prefecture-gap",
+      "title": "交通・通信費の1位は山梨県、収入は高いのか？",
+      "href": "/blog/transport-communication-worker-households-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "actual-income-worker-households",
+        "transport-communication-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:transport-postal-private-employees-municipal-concentration",
+      "kind": "blog",
+      "key": "transport-postal-private-employees-municipal-concentration",
+      "title": "運輸業の従業者、県内1位の市はどれほど集中?",
+      "href": "/blog/transport-postal-private-employees-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "transport-postal-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:transport-postal-private-employees-municipalities-per-capita",
+      "kind": "blog",
+      "key": "transport-postal-private-employees-municipalities-per-capita",
+      "title": "運輸・郵便業の従業者は人口当たりでどこに多い？",
+      "href": "/blog/transport-postal-private-employees-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "transport-postal-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:transport-postal-private-employees-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "transport-postal-private-employees-similar-pairs-prefecture-gap",
@@ -1992,6 +2912,19 @@
       "published": true,
       "rankingKeys": [
         "transport-postal-private-net-value-added",
+        "transport-postal-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:transport-postal-private-sales-top100-municipalities",
+      "kind": "blog",
+      "key": "transport-postal-private-sales-top100-municipalities",
+      "title": "運輸業・郵便業の売上が高い市区町村は偏るのか？",
+      "href": "/blog/transport-postal-private-sales-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
         "transport-postal-private-sales"
       ],
       "tagIds": []
@@ -2500,6 +3433,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:tropical-night-days-normal-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "tropical-night-days-normal-top10-overlap-prefecture-gap",
+      "title": "熱帯夜が最多の沖縄県は猛暑日で46位？",
+      "href": "/blog/tropical-night-days-normal-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "extremely-hot-days-normal",
+        "tropical-night-days-normal"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:truck-driver-2024-crisis",
       "kind": "blog",
       "key": "truck-driver-2024-crisis",
@@ -2584,6 +3530,30 @@
       "published": true,
       "rankingKeys": [
         "tsunami-evacuation-tower-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tsuyu-tare-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "tsuyu-tare-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "つゆ・たれ支出は秋田市が1位、最下位の1.56倍",
+      "href": "/blog/tsuyu-tare-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "tsuyu-tare-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:tsuyu-tare-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "tsuyu-tare-consumption-expenditure-top-prefecture-history",
+      "title": "つゆ・たれの支出1位は25年で12回入れ替わった？",
+      "href": "/blog/tsuyu-tare-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "tsuyu-tare-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -2790,6 +3760,19 @@
         "tag:t-3dfcbdc38d3e",
         "tag:t-c66f8ee1a95e"
       ]
+    },
+    {
+      "id": "blog:two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap",
+      "title": "軽自動車台数が近い県でも原付は何万台違う？",
+      "href": "/blog/two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "moped-count-over-90cc",
+        "two-wheeled-light-vehicle-count"
+      ],
+      "tagIds": []
     }
   ]
 }

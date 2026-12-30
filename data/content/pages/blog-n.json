@@ -2,6 +2,19 @@
   "version": 1,
   "pages": [
     {
+      "id": "blog:nagano-census-population-change-rate-5y-two-indicators",
+      "kind": "blog",
+      "key": "nagano-census-population-change-rate-5y-two-indicators",
+      "title": "長野県の人口増減は小学校の近さと逆向きなのか",
+      "href": "/blog/nagano-census-population-change-rate-5y-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-rate-5y",
+        "elementary-school-within-1km-household-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:nagano-food-culture",
       "kind": "blog",
       "key": "nagano-food-culture",
@@ -45,6 +58,45 @@
       ]
     },
     {
+      "id": "blog:nagano-garbage-total-output-municipalities",
+      "kind": "blog",
+      "key": "nagano-garbage-total-output-municipalities",
+      "title": "長野県でごみ排出量が人口当たり最も高いのは軽井沢町か",
+      "href": "/blog/nagano-garbage-total-output-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "garbage-total-output",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagano-local-bond-balance-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "nagano-local-bond-balance-municipal-municipal-gap",
+      "title": "長野県の借金、木曽町は2位の倍超になるのか？",
+      "href": "/blog/nagano-local-bond-balance-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "local-bond-balance-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagano-medical-welfare-private-employees-municipal-gap",
+      "kind": "blog",
+      "key": "nagano-medical-welfare-private-employees-municipal-gap",
+      "title": "長野県で医療・福祉の働き手が多い市町村はどこか",
+      "href": "/blog/nagano-medical-welfare-private-employees-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "medical-welfare-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:nagano-migration-flow",
       "kind": "blog",
       "key": "nagano-migration-flow",
@@ -64,6 +116,71 @@
       "href": "/blog/nagano-municipal-finance",
       "published": true,
       "rankingKeys": [],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagano-public-hall-count-municipal-gap",
+      "kind": "blog",
+      "key": "nagano-public-hall-count-municipal-gap",
+      "title": "長野県の公民館数は市町村でどれだけ違うのか？",
+      "href": "/blog/nagano-public-hall-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-hall-count-city",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagano-public-nursery-facility-count-municipalities",
+      "kind": "blog",
+      "key": "nagano-public-nursery-facility-count-municipalities",
+      "title": "長野県の公営保育所、山ノ内町は県内で最多なのか？",
+      "href": "/blog/nagano-public-nursery-facility-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-nursery-facility-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagano-solar-power-housing-municipal-gap",
+      "kind": "blog",
+      "key": "nagano-solar-power-housing-municipal-gap",
+      "title": "長野県の太陽光発電住宅、東御市と飯山市は何倍違う？",
+      "href": "/blog/nagano-solar-power-housing-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "solar-power-housing"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagasaki-clinics-with-beds-municipalities",
+      "kind": "blog",
+      "key": "nagasaki-clinics-with-beds-municipalities",
+      "title": "長崎県壱岐市の有床診療所0施設は医療の空白か",
+      "href": "/blog/nagasaki-clinics-with-beds-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "clinics-with-beds",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagasaki-elementary-school-teachers-municipal-gap",
+      "kind": "blog",
+      "key": "nagasaki-elementary-school-teachers-municipal-gap",
+      "title": "長崎県の小学校教員数、壱岐市はどれだけ多い？",
+      "href": "/blog/nagasaki-elementary-school-teachers-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-teachers",
+        "resident-registry-population-total"
+      ],
       "tagIds": []
     },
     {
@@ -88,6 +205,107 @@
         "tag:t-fc878b5f3ad1",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:nagasaki-garbage-final-disposal-municipalities",
+      "kind": "blog",
+      "key": "nagasaki-garbage-final-disposal-municipalities",
+      "title": "長崎県のごみ最終処分、新上五島町は離島だから高いのか",
+      "href": "/blog/nagasaki-garbage-final-disposal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "garbage-final-disposal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagasaki-local-allocation-tax-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "nagasaki-local-allocation-tax-municipal-municipal-gap",
+      "title": "長崎県の地方交付税、対馬市が県内で最も高い背景は?",
+      "href": "/blog/nagasaki-local-allocation-tax-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "local-allocation-tax-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagasaki-migration-flow",
+      "kind": "blog",
+      "key": "nagasaki-migration-flow",
+      "title": "長崎県で人が増える相手は46都道府県のうち10か",
+      "href": "/blog/nagasaki-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagasaki-nhi-insured-persons-municipal-gap",
+      "kind": "blog",
+      "key": "nagasaki-nhi-insured-persons-municipal-gap",
+      "title": "長崎県の国保加入者、南島原市と大村市で1.9倍の差",
+      "href": "/blog/nagasaki-nhi-insured-persons-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "nhi-insured-persons",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nagasaki-public-sewer-housing-ratio-municipalities",
+      "kind": "blog",
+      "key": "nagasaki-public-sewer-housing-ratio-municipalities",
+      "title": "長崎県で下水道が100％の町はどこか？",
+      "href": "/blog/nagasaki-public-sewer-housing-ratio-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-sewer-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:napa-cabbage-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "napa-cabbage-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "はくさいとレタス、上位3県は同じ顔ぶれ？",
+      "href": "/blog/napa-cabbage-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "lettuce-harvest-volume",
+        "napa-cabbage-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-day-time-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "nara-day-time-population-ratio-municipal-gap",
+      "title": "奈良県の昼夜間人口比率、町の差は全国で2番目に大きい?",
+      "href": "/blog/nara-day-time-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "nara-fiscal-strength-index-municipal-gap",
+      "title": "奈良県の財政力指数は生駒市が最高、差はどこまで?",
+      "href": "/blog/nara-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:nara-food-culture",
@@ -133,6 +351,82 @@
         "tag:t-d15463e1b3c2",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:nara-median-age-municipal-gap",
+      "kind": "blog",
+      "key": "nara-median-age-municipal-gap",
+      "title": "奈良県の年齢中位数、東吉野村は県内で最も高い？",
+      "href": "/blog/nara-median-age-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "median-age"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-medical-welfare-private-employees-municipal-gap",
+      "kind": "blog",
+      "key": "nara-medical-welfare-private-employees-municipal-gap",
+      "title": "奈良県の医療・福祉の働き手、三郷町が県内で最も多い？",
+      "href": "/blog/nara-medical-welfare-private-employees-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "medical-welfare-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-migration-flow",
+      "kind": "blog",
+      "key": "nara-migration-flow",
+      "title": "奈良県は東京都に846人の転出超過、三重県は増える",
+      "href": "/blog/nara-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-public-health-expense-municipal-municipalities",
+      "kind": "blog",
+      "key": "nara-public-health-expense-municipal-municipalities",
+      "title": "奈良県の保健衛生費、御所市は県内で最も高いのか",
+      "href": "/blog/nara-public-health-expense-municipal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-health-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-retail-annual-sales-municipal-gap",
+      "kind": "blog",
+      "key": "nara-retail-annual-sales-municipal-gap",
+      "title": "奈良県の小売販売額、橿原市は三郷町の約7.8倍？",
+      "href": "/blog/nara-retail-annual-sales-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "retail-annual-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nara-single-person-household-old-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "nara-single-person-household-old-population-ratio-municipal-gap",
+      "title": "奈良県の高齢者の一人暮らし、市町村で3.4倍の差",
+      "href": "/blog/nara-single-person-household-old-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "single-person-household-old-population-ratio"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:national-assessment-elementary-breakfast-rate-four-groups-prefecture-gap",
@@ -329,6 +623,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:national-health-insurance-consultation-rate-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "national-health-insurance-consultation-rate-four-groups-prefecture-gap",
+      "title": "国保加入者が最多の沖縄県は受診率47位、関係は弱い負でした",
+      "href": "/blog/national-health-insurance-consultation-rate-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "national-health-insurance-consultation-rate",
+        "national-health-insurance-enrollees-per-1000"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:national-health-insurance-enrollees-per-1000-rank-shift-basics",
       "kind": "blog",
       "key": "national-health-insurance-enrollees-per-1000-rank-shift-basics",
@@ -338,6 +645,32 @@
       "rankingKeys": [
         "national-health-insurance-enrollees-per-1000",
         "national-health-insurance-medical-expense-per-person"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:national-health-insurance-medical-cost-count-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "national-health-insurance-medical-cost-count-top10-overlap-prefecture-gap",
+      "title": "国保の医療費件数1位の東京都、受診率は43位？",
+      "href": "/blog/national-health-insurance-medical-cost-count-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "national-health-insurance-consultation-rate",
+        "national-health-insurance-medical-cost-count-treatment"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:national-health-insurance-medical-cost-treatment-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "national-health-insurance-medical-cost-treatment-rank-shift-prefecture-gap",
+      "title": "国保の医療費総額1位の東京都は受診率だと何位？",
+      "href": "/blog/national-health-insurance-medical-cost-treatment-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "national-health-insurance-consultation-rate",
+        "national-health-insurance-medical-cost-treatment"
       ],
       "tagIds": []
     },
@@ -477,6 +810,32 @@
       "rankingKeys": [
         "domestic-travel-consumption-by-destination",
         "national-park-area"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:national-pension-beneficiary-count-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "national-pension-beneficiary-count-difference-prefecture-gap",
+      "title": "国民年金の受給権者数は被保険者数の何倍？秋田県は3.27倍",
+      "href": "/blog/national-pension-beneficiary-count-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "national-pension-beneficiary-count",
+        "national-pension-insured-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:national-pension-benefit-total-amount-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "national-pension-benefit-total-amount-similar-pairs-prefecture-gap",
+      "title": "年金総額が近い千葉県と北海道、被保険者数は何人違う？",
+      "href": "/blog/national-pension-benefit-total-amount-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "national-pension-benefit-total-amount",
+        "national-pension-insured-count"
       ],
       "tagIds": []
     },
@@ -740,6 +1099,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:natto-consumption-expenditure-vs-health-checkup-fast-eating-rate-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "natto-consumption-expenditure-vs-health-checkup-fast-eating-rate-four-groups-prefecture-gap",
+      "title": "納豆への支出が多い市ほど食べるのが速い人は少ない？",
+      "href": "/blog/natto-consumption-expenditure-vs-health-checkup-fast-eating-rate-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "health-checkup-fast-eating-rate",
+        "natto-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:natto-production-vs-consumption",
       "kind": "blog",
       "key": "natto-production-vs-consumption",
@@ -757,6 +1129,32 @@
         "tag:t-a7f72dc5ffc7",
         "tag:t-ecd987dfa446"
       ]
+    },
+    {
+      "id": "blog:natural-disaster-injured-persons-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "natural-disaster-injured-persons-four-groups-prefecture-gap",
+      "title": "負傷者1位の石川県、救急搬送が35位の理由は？",
+      "href": "/blog/natural-disaster-injured-persons-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "ambulance-transported-persons",
+        "natural-disaster-injured-persons"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:natural-environment-conservation-area-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "natural-environment-conservation-area-rank-shift-prefecture-gap",
+      "title": "自然環境保全地域が1位の神奈川県、自然公園は35位？",
+      "href": "/blog/natural-environment-conservation-area-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "natural-environment-conservation-area",
+        "nature-park-area"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:natural-increase-rate-prefecture-gap",
@@ -818,6 +1216,19 @@
         "tag:t-b212ee75f385",
         "tag:consumption"
       ]
+    },
+    {
+      "id": "blog:neighborhood-park-area-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "neighborhood-park-area-similar-pairs-prefecture-gap",
+      "title": "近隣公園の面積が同じ兵庫県と東京都、街区公園は何ha違う?",
+      "href": "/blog/neighborhood-park-area-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "block-park-area",
+        "neighborhood-park-area"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:net-assets-per-household-four-groups-basics",
@@ -908,6 +1319,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:net-migration-aged-65-plus-municipal-range",
+      "kind": "blog",
+      "key": "net-migration-aged-65-plus-municipal-range",
+      "title": "高齢者の転入超過、県内の差が最大の県はどこか",
+      "href": "/blog/net-migration-aged-65-plus-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "net-migration-aged-65-plus"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:net-migration-aged-65-plus-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "net-migration-aged-65-plus-rank-shift-prefecture-gap",
@@ -917,6 +1340,19 @@
       "rankingKeys": [
         "net-migration-aged-20s",
         "net-migration-aged-65-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:net-value-added-private-retail-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "net-value-added-private-retail-size-comparison-prefecture-gap",
+      "title": "小売業の付加価値が卸売業を上回る県は39県？",
+      "href": "/blog/net-value-added-private-retail-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "net-value-added-private-retail",
+        "net-value-added-private-wholesale"
       ],
       "tagIds": []
     },
@@ -1072,6 +1508,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:new-graduate-starting-salary-highschool-female-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "new-graduate-starting-salary-highschool-female-difference-prefecture-gap",
+      "title": "高卒女性の初任給が男性を上回る県はどこ？",
+      "href": "/blog/new-graduate-starting-salary-highschool-female-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "new-graduate-starting-salary-highschool-female",
+        "new-graduate-starting-salary-highschool-male"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:new-graduate-starting-salary-highschool-male-long-term-prefecture-gap",
       "kind": "blog",
       "key": "new-graduate-starting-salary-highschool-male-long-term-prefecture-gap",
@@ -1194,6 +1643,19 @@
       "rankingKeys": [
         "annual-new-inpatients-general-hospital-per-100k",
         "new-inpatients-general-hospital"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:new-inpatients-psychiatric-hospital-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "new-inpatients-psychiatric-hospital-rank-shift-prefecture-gap",
+      "title": "精神科病院の新入院、京都府は18位なのに延べ日数は28位？",
+      "href": "/blog/new-inpatients-psychiatric-hospital-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "inpatient-days-psychiatric-hospital",
+        "new-inpatients-psychiatric-hospital"
       ],
       "tagIds": []
     },
@@ -1462,6 +1924,58 @@
       "tagIds": []
     },
     {
+      "id": "blog:niigata-commute-by-car-municipal-gap",
+      "kind": "blog",
+      "key": "niigata-commute-by-car-municipal-gap",
+      "title": "新潟県の車通勤、最多の聖籠町でも県内の差は小さい？",
+      "href": "/blog/niigata-commute-by-car-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "commute-by-car",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:niigata-construction-private-employees-municipal-gap",
+      "kind": "blog",
+      "key": "niigata-construction-private-employees-municipal-gap",
+      "title": "新潟県で建設業の従業者が多い町は聖籠町だけか？",
+      "href": "/blog/niigata-construction-private-employees-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "construction-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:niigata-day-time-population-ratio-two-indicators",
+      "kind": "blog",
+      "key": "niigata-day-time-population-ratio-two-indicators",
+      "title": "新潟県で昼間に人が集まる町は、長く住む人が少ないのか",
+      "href": "/blog/niigata-day-time-population-ratio-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio",
+        "residence-20-years-plus-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:niigata-death-count-municipal-gap",
+      "kind": "blog",
+      "key": "niigata-death-count-municipal-gap",
+      "title": "新潟県の死亡数、最多の佐渡市は最少の2.34倍",
+      "href": "/blog/niigata-death-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "death-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:niigata-food-culture",
       "kind": "blog",
       "key": "niigata-food-culture",
@@ -1502,6 +2016,19 @@
       ]
     },
     {
+      "id": "blog:niigata-general-clinic-count-municipal-gap",
+      "kind": "blog",
+      "key": "niigata-general-clinic-count-municipal-gap",
+      "title": "新潟県の診療所数、県内で少ない5市町はどこか？",
+      "href": "/blog/niigata-general-clinic-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:niigata-migration-flow",
       "kind": "blog",
       "key": "niigata-migration-flow",
@@ -1524,6 +2051,129 @@
       "tagIds": []
     },
     {
+      "id": "blog:niigata-public-assistance-purpose-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "niigata-public-assistance-purpose-expense-municipal-municipal-gap",
+      "title": "新潟県の生活保護費、聖籠町の0万円は何を意味するか",
+      "href": "/blog/niigata-public-assistance-purpose-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-purpose-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:niigata-public-nursery-facility-count-municipalities",
+      "kind": "blog",
+      "key": "niigata-public-nursery-facility-count-municipalities",
+      "title": "阿賀野市の公営保育所は0所。新潟県の市町村で比べると",
+      "href": "/blog/niigata-public-nursery-facility-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-nursery-facility-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:niigata-vs-nagano-comparison",
+      "kind": "blog",
+      "key": "niigata-vs-nagano-comparison",
+      "title": "新潟県と長野県は空き家率と出生率でどう違う?",
+      "href": "/blog/niigata-vs-nagano-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-sunshine-duration",
+        "commute-avg-time-male",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-employees-municipal-concentration",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-employees-municipal-concentration",
+      "title": "従業者の半分超が1市に集まる府県はどこか",
+      "href": "/blog/non-agriculture-excl-public-private-employees-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-employees-municipal-range",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-employees-municipal-range",
+      "title": "県内差が最大の東京都、ただし分布の型は県ごとに違う",
+      "href": "/blog/non-agriculture-excl-public-private-employees-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-employees-municipalities-per-capita",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-employees-municipalities-per-capita",
+      "title": "従業者数は総数と人口当たりで何が違う？",
+      "href": "/blog/non-agriculture-excl-public-private-employees-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-establishments-municipal-range",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-establishments-municipal-range",
+      "title": "事業所数の県内差、大きいのはどの県？",
+      "href": "/blog/non-agriculture-excl-public-private-establishments-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-establishments-similar-size-cities",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-establishments-similar-size-cities",
+      "title": "人口10万市の事業所数、最大は最小の2.4倍",
+      "href": "/blog/non-agriculture-excl-public-private-establishments-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-establishments-top100-municipalities",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-establishments-top100-municipalities",
+      "title": "住民当たりの事業所数が多い100市区町村はどの県に？",
+      "href": "/blog/non-agriculture-excl-public-private-establishments-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:non-agriculture-excl-public-private-sales-five-year-change-prefecture-gap",
       "kind": "blog",
       "key": "non-agriculture-excl-public-private-sales-five-year-change-prefecture-gap",
@@ -1532,6 +2182,70 @@
       "published": true,
       "rankingKeys": [
         "non-agriculture-excl-public-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-sales-municipal-concentration",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-sales-municipal-concentration",
+      "title": "県内最大の市は売上の何割を占めるのか",
+      "href": "/blog/non-agriculture-excl-public-private-sales-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-agriculture-excl-public-private-sales-top100-municipalities",
+      "kind": "blog",
+      "key": "non-agriculture-excl-public-private-sales-top100-municipalities",
+      "title": "人口1人当たり売上、上位100市区町村はどこに偏る？",
+      "href": "/blog/non-agriculture-excl-public-private-sales-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "non-agriculture-excl-public-private-sales",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-car-vehicle-insurance-consumption-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "non-car-vehicle-insurance-consumption-rank-shift-prefecture-gap",
+      "title": "輸送機器保険料が多い市は、任意の自動車保険が少ない？",
+      "href": "/blog/non-car-vehicle-insurance-consumption-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "car-insurance-voluntary-consumption-expenditure",
+        "non-car-vehicle-insurance-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-car-vehicle-maintenance-consumption-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "non-car-vehicle-maintenance-consumption-top10-overlap-prefecture-gap",
+      "title": "輸送機器の整備費1位は秋田市、自動車は25位？",
+      "href": "/blog/non-car-vehicle-maintenance-consumption-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "car-maintenance-consumption-expenditure",
+        "non-car-vehicle-maintenance-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-consumption-expenditure-worker-households-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "non-consumption-expenditure-worker-households-four-groups-prefecture-gap",
+      "title": "非消費支出が重いのに消費が少ない県は？",
+      "href": "/blog/non-consumption-expenditure-worker-households-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "consumption-expenditure-worker-households",
+        "non-consumption-expenditure-worker-households"
       ],
       "tagIds": []
     },
@@ -1557,6 +2271,19 @@
       "published": true,
       "rankingKeys": [
         "non-flush-toilet-population-city"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:non-labor-force-housework-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "non-labor-force-housework-similar-pairs-prefecture-gap",
+      "title": "非労働力人口が近い県で、女性の労働力人口は最大何人違う？",
+      "href": "/blog/non-labor-force-housework-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "labor-force-population-female",
+        "non-labor-force-housework"
       ],
       "tagIds": []
     },
@@ -1913,6 +2640,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:number-of-establishments-construction-top100-municipalities",
+      "kind": "blog",
+      "key": "number-of-establishments-construction-top100-municipalities",
+      "title": "建設業の事業所が多い上位100市区町村は新潟県が最多か",
+      "href": "/blog/number-of-establishments-construction-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "number-of-establishments-construction",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:number-of-establishments-finance-insurance-municipal-concentration-prefecture-gap",
       "kind": "blog",
       "key": "number-of-establishments-finance-insurance-municipal-concentration-prefecture-gap",
@@ -1956,6 +2696,19 @@
       "key": "number-of-establishments-medical-welfare-similar-size-cities-basics",
       "title": "医療・福祉の事業所数、同規模の市区で4.4倍の差",
       "href": "/blog/number-of-establishments-medical-welfare-similar-size-cities-basics",
+      "published": true,
+      "rankingKeys": [
+        "number-of-establishments-medical-welfare",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:number-of-establishments-medical-welfare-top100-municipalities",
+      "kind": "blog",
+      "key": "number-of-establishments-medical-welfare-top100-municipalities",
+      "title": "医療・福祉の事業所が多い市区町村は、どの県に集まる?",
+      "href": "/blog/number-of-establishments-medical-welfare-top100-municipalities",
       "published": true,
       "rankingKeys": [
         "number-of-establishments-medical-welfare",
@@ -2047,6 +2800,19 @@
         "tag:wages",
         "tag:t-3dfcbdc38d3e"
       ]
+    },
+    {
+      "id": "blog:nursery-capacity-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "nursery-capacity-difference-prefecture-gap",
+      "title": "保育所の定員は保育士数の9.03倍に及ぶ県がある",
+      "href": "/blog/nursery-capacity-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "nursery-capacity",
+        "nursery-teacher-count"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:nursery-children-per-nursery-teacher-four-groups-prefecture-gap",
@@ -2303,6 +3069,19 @@
       "rankingKeys": [
         "kindergarten-teacher-annual-income",
         "nursing-assistant-annual-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:nursing-care-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "nursing-care-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "介護サービス支出3位の静岡市、家事サービスは42位？",
+      "href": "/blog/nursing-care-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "domestic-services-group-consumption-expenditure",
+        "nursing-care-consumption-expenditure"
       ],
       "tagIds": []
     },

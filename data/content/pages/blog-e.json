@@ -58,6 +58,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:education-aid-recipients-elementary-junior-high-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "education-aid-recipients-elementary-junior-high-change-direction-prefecture-gap",
+      "title": "教育扶助の小中学生、増えたのは富山県だけ",
+      "href": "/blog/education-aid-recipients-elementary-junior-high-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "child-rearing-allowance-recipients",
+        "education-aid-recipients-elementary-junior-high"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:education-attainment-high-school-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "education-attainment-high-school-rank-shift-prefecture-gap",
@@ -289,6 +302,44 @@
       "tagIds": []
     },
     {
+      "id": "blog:education-learning-support-private-employees-municipal-concentration",
+      "kind": "blog",
+      "key": "education-learning-support-private-employees-municipal-concentration",
+      "title": "教育・学習支援業の従業者は京都市に集中しているのか",
+      "href": "/blog/education-learning-support-private-employees-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "education-learning-support-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:education-learning-support-private-net-value-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "education-learning-support-private-net-value-similar-pairs-prefecture-gap",
+      "title": "教育・学習支援業が近いのに医療・福祉が開く千葉県と京都府",
+      "href": "/blog/education-learning-support-private-net-value-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "education-learning-support-private-net-value-added",
+        "medical-welfare-private-net-value-added"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:education-learning-support-private-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "education-learning-support-private-rank-shift-prefecture-gap",
+      "title": "教育・学習支援業、長野県は事業所17位で従業者25位？",
+      "href": "/blog/education-learning-support-private-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "education-learning-support-private-employees",
+        "education-learning-support-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:education-spending-income-quintile-decade",
       "kind": "blog",
       "key": "education-spending-income-quintile-decade",
@@ -406,6 +457,57 @@
       "tagIds": []
     },
     {
+      "id": "blog:ehime-clinic-bed-count-municipalities",
+      "kind": "blog",
+      "key": "ehime-clinic-bed-count-municipalities",
+      "title": "愛媛県で0床の上島町、全国では珍しくない?",
+      "href": "/blog/ehime-clinic-bed-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "clinic-bed-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ehime-commuter-ratio-from-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "ehime-commuter-ratio-from-other-municipalities-two-indicators",
+      "title": "愛媛県の通勤者が多い東温市、転出も多い？",
+      "href": "/blog/ehime-commuter-ratio-from-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-from-other-municipalities",
+        "moving-out-rate-japanese"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ehime-employed-people-ratio-primary-two-indicators",
+      "kind": "blog",
+      "key": "ehime-employed-people-ratio-primary-two-indicators",
+      "title": "愛媛県は農林漁業が多い町ほど診療所も多いのか",
+      "href": "/blog/ehime-employed-people-ratio-primary-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-primary",
+        "general-clinic-count-per-100k"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ehime-employed-people-ratio-secondary-two-indicators",
+      "kind": "blog",
+      "key": "ehime-employed-people-ratio-secondary-two-indicators",
+      "title": "愛媛県の松山市は第2次産業が低めでも新住民が県内最多？",
+      "href": "/blog/ehime-employed-people-ratio-secondary-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-secondary",
+        "residence-under-5-years-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ehime-food-culture",
       "kind": "blog",
       "key": "ehime-food-culture",
@@ -444,6 +546,19 @@
       ]
     },
     {
+      "id": "blog:ehime-kei-car-count-municipal-gap",
+      "kind": "blog",
+      "key": "ehime-kei-car-count-municipal-gap",
+      "title": "愛媛県は15市町中14市町が全国中央値超え?",
+      "href": "/blog/ehime-kei-car-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "kei-car-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ehime-migration-flow",
       "kind": "blog",
       "key": "ehime-migration-flow",
@@ -452,6 +567,19 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ehime-public-nursery-facility-count-municipalities",
+      "kind": "blog",
+      "key": "ehime-public-nursery-facility-count-municipalities",
+      "title": "愛媛県内子町の公営保育所0所、預け先はどう探す？",
+      "href": "/blog/ehime-public-nursery-facility-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-nursery-facility-count",
+        "resident-registry-population-total"
       ],
       "tagIds": []
     },
@@ -551,6 +679,19 @@
       "published": true,
       "rankingKeys": [
         "elderly-couple-only-household-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:elderly-couple-only-households-in-dwellings-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "elderly-couple-only-households-in-dwellings-similar-pairs-prefecture-gap",
+      "title": "高齢夫婦世帯が近い神奈川県と大阪府、単身世帯は何世帯違う？",
+      "href": "/blog/elderly-couple-only-households-in-dwellings-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elderly-couple-only-households-in-dwellings",
+        "elderly-single-households-in-dwellings-age-65plus"
       ],
       "tagIds": []
     },
@@ -990,6 +1131,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:elderly-workers-ratio-top100-municipalities",
+      "kind": "blog",
+      "key": "elderly-workers-ratio-top100-municipalities",
+      "title": "高齢就業者が多い上位100市区町村、長野県は何か所？",
+      "href": "/blog/elderly-workers-ratio-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "elderly-workers-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:elderly-workers-ratio-turnaround-year-prefecture-gap",
       "kind": "blog",
       "key": "elderly-workers-ratio-turnaround-year-prefecture-gap",
@@ -1264,6 +1417,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:elementary-school-classes-single-grade-public-four-groups-basics",
+      "kind": "blog",
+      "key": "elementary-school-classes-single-grade-public-four-groups-basics",
+      "title": "単式学級が多い県と複式学級が多い県は違う？",
+      "href": "/blog/elementary-school-classes-single-grade-public-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-classes-multi-grade-public",
+        "elementary-school-classes-single-grade-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:elementary-school-classes-special-needs-public-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "elementary-school-classes-special-needs-public-similar-pairs-prefecture-gap",
+      "title": "特別支援学級数が近い県で、単式学級は最大16,836学級違う？",
+      "href": "/blog/elementary-school-classes-special-needs-public-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-classes-single-grade-public",
+        "elementary-school-classes-special-needs-public"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:elementary-school-count-municipal-range-prefecture-gap",
       "kind": "blog",
       "key": "elementary-school-count-municipal-range-prefecture-gap",
@@ -1285,6 +1464,31 @@
       "published": true,
       "rankingKeys": [
         "elementary-school-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:elementary-school-count-per-100km2-habitable-top100-municipalities",
+      "kind": "blog",
+      "key": "elementary-school-count-per-100km2-habitable-top100-municipalities",
+      "title": "小学校が密集する上位100市区町村はどの県に集まるのか",
+      "href": "/blog/elementary-school-count-per-100km2-habitable-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-count-per-100km2-habitable"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:elementary-school-count-public-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "elementary-school-count-public-top10-overlap-prefecture-gap",
+      "title": "小学校数と児童数、順位が食い違う県はどこ？",
+      "href": "/blog/elementary-school-count-public-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-count-public",
+        "elementary-school-pupils-public"
       ],
       "tagIds": []
     },
@@ -1380,6 +1584,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:elementary-school-expenses-prefecture-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "elementary-school-expenses-prefecture-rank-shift-prefecture-gap",
+      "title": "小学校費、京都府は学級数より18位低い？",
+      "href": "/blog/elementary-school-expenses-prefecture-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-classes",
+        "elementary-school-expenses-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:elementary-school-long-absence-ratio-middle-half-basics",
       "kind": "blog",
       "key": "elementary-school-long-absence-ratio-middle-half-basics",
@@ -1440,6 +1657,31 @@
       "rankingKeys": [
         "elementary-school-pupils-consult-adults-rate",
         "junior-high-school-students-consult-adults-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:elementary-school-pupils-public-peak-year-prefectures",
+      "kind": "blog",
+      "key": "elementary-school-pupils-public-peak-year-prefectures",
+      "title": "小学校児童数は1983年度ごろから減少、秋田県は68%減？",
+      "href": "/blog/elementary-school-pupils-public-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-pupils-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:elementary-school-pupils-public-similar-pairs-basics",
+      "kind": "blog",
+      "key": "elementary-school-pupils-public-similar-pairs-basics",
+      "title": "児童数が近い県でも学級数は最大1,727学級違う？",
+      "href": "/blog/elementary-school-pupils-public-similar-pairs-basics",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-classes-public",
+        "elementary-school-pupils-public"
       ],
       "tagIds": []
     },
@@ -1619,6 +1861,19 @@
       "rankingKeys": [
         "designated-emergency-hospital-count",
         "emergency-medical-system-hospital-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:emigrants-japanese-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "emigrants-japanese-change-direction-prefecture-gap",
+      "title": "出国者数は増えたのに転出者数が減った都道府県は？",
+      "href": "/blog/emigrants-japanese-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "emigrants-japanese",
+        "japanese-movers-out"
       ],
       "tagIds": []
     },
@@ -1873,6 +2128,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:employed-persons-accommodation-food-services-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-accommodation-food-services-four-groups-prefecture-gap",
+      "title": "宿泊・飲食業の就業者が多い県は複合サービスも多い？",
+      "href": "/blog/employed-persons-accommodation-food-services-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-accommodation-food-services-from2010",
+        "employed-persons-compound-services-from2010"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employed-persons-agriculture-forestry-from2010-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-agriculture-forestry-from2010-four-groups-prefecture-gap",
+      "title": "農林業の就業者が多い県で漁業も多いのはどこ？",
+      "href": "/blog/employed-persons-agriculture-forestry-from2010-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-agriculture-forestry-from2010",
+        "employed-persons-fishery-from2010"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employed-persons-construction-from2010-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-construction-from2010-similar-pairs-prefecture-gap",
+      "title": "建設業が近い県でも運輸業の就業者は最大8.4万人違う？",
+      "href": "/blog/employed-persons-construction-from2010-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-construction-from2010",
+        "employed-persons-transport-postal-from2010"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:employed-persons-female-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "employed-persons-female-four-groups-prefecture-gap",
@@ -1912,6 +2206,57 @@
       "tagIds": []
     },
     {
+      "id": "blog:employed-persons-manufacturing-from2010-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-manufacturing-from2010-four-groups-prefecture-gap",
+      "title": "製造業の就業者が多い県は運輸業も多い？",
+      "href": "/blog/employed-persons-manufacturing-from2010-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-manufacturing-from2010",
+        "employed-persons-transport-postal-from2010"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employed-persons-transport-postal-from2010-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-transport-postal-from2010-similar-pairs-prefecture-gap",
+      "title": "運輸業が近い千葉県と愛知県、商業の就業者数は大差？",
+      "href": "/blog/employed-persons-transport-postal-from2010-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-transport-postal-from2010",
+        "employed-persons-wholesale-retail-from2010"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employed-persons-utilities-from2010-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-utilities-from2010-five-year-change-prefecture-gap",
+      "title": "電気・ガス・水道業の就業者、減ったのは何地域？",
+      "href": "/blog/employed-persons-utilities-from2010-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-utilities-from2010"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employed-persons-wholesale-retail-from2010-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "employed-persons-wholesale-retail-from2010-rank-shift-prefecture-gap",
+      "title": "小売・卸売の就業者1位は東京都、農林業では36位？",
+      "href": "/blog/employed-persons-wholesale-retail-from2010-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-persons-agriculture-forestry-from2010",
+        "employed-persons-wholesale-retail-from2010"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:employed-persons-within-prefecture-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "employed-persons-within-prefecture-peak-year-prefecture-gap",
@@ -1932,6 +2277,19 @@
       "published": true,
       "rankingKeys": [
         "employee-head-households-commute-30-60min",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employee-head-households-commute-90min-plus-municipalities-per-capita",
+      "kind": "blog",
+      "key": "employee-head-households-commute-90min-plus-municipalities-per-capita",
+      "title": "通勤90分以上の世帯、総数1位と人口比1位は同じ？",
+      "href": "/blog/employee-head-households-commute-90min-plus-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "employee-head-households-commute-90min-plus",
         "resident-registry-population-total"
       ],
       "tagIds": []
@@ -1963,6 +2321,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:employee-ratio-5-9-employee-establishments-four-groups-basics",
+      "kind": "blog",
+      "key": "employee-ratio-5-9-employee-establishments-four-groups-basics",
+      "title": "5〜9人の職場で働く人の割合、東京都は高知県の何分の1？",
+      "href": "/blog/employee-ratio-5-9-employee-establishments-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "employee-ratio-5-9-employee-establishments-private",
+        "establishment-ratio-5-9-employees-private"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:employee-ratio-long-term-prefecture-gap",
       "kind": "blog",
       "key": "employee-ratio-long-term-prefecture-gap",
@@ -1984,6 +2355,19 @@
       "rankingKeys": [
         "employees-census",
         "occupation-agriculture-forestry-fishery-employee-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employees-employment-structure-survey-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "employees-employment-structure-survey-top10-overlap-prefecture-gap",
+      "title": "沖縄県は雇用者数26位なのに追加就業希望者数は16位",
+      "href": "/blog/employees-employment-structure-survey-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "additional-work-seekers",
+        "employees-employment-structure-survey"
       ],
       "tagIds": []
     },
@@ -2014,6 +2398,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:employees-pension-covered-establishment-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "employees-pension-covered-establishment-count-similar-pairs-prefecture-gap",
+      "title": "事業所数が近い県でも訪問介護は376所違う？",
+      "href": "/blog/employees-pension-covered-establishment-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employees-pension-covered-establishment-count",
+        "home-visit-care-office-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:employees-pension-insured-count-turnaround-year-prefecture-gap",
       "kind": "blog",
       "key": "employees-pension-insured-count-turnaround-year-prefecture-gap",
@@ -2022,6 +2419,19 @@
       "published": true,
       "rankingKeys": [
         "employees-pension-insured-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employees-private-size-300plus-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "employees-private-size-300plus-four-groups-prefecture-gap",
+      "title": "300人以上の事業所の従業者は東京都が204.26倍",
+      "href": "/blog/employees-private-size-300plus-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employees-private-size-300plus",
+        "fisheries-private-employees"
       ],
       "tagIds": []
     },
@@ -2102,6 +2512,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:employment-income-annual-income-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "employment-income-annual-income-difference-prefecture-gap",
+      "title": "山形市は勤め先収入が世帯主収入の1.72倍に達する",
+      "href": "/blog/employment-income-annual-income-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employment-income-annual-income",
+        "household-head-income-annual-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employment-income-worker-households-difference-basics",
+      "kind": "blog",
+      "key": "employment-income-worker-households-difference-basics",
+      "title": "勤め先収入が食料の4.95倍にとどまる沖縄県",
+      "href": "/blog/employment-income-worker-households-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "employment-income-worker-households",
+        "food-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:employment-income-worker-households-kakei-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "employment-income-worker-households-kakei-number-one-history-prefecture-gap",
@@ -2159,6 +2595,32 @@
       "published": true,
       "rankingKeys": [
         "employment-insurance-basic-benefit-average"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employment-insurance-covered-establishment-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "employment-insurance-covered-establishment-count-rank-shift-prefecture-gap",
+      "title": "事業所数と労災適用労働者数、滋賀県の順位差は8",
+      "href": "/blog/employment-insurance-covered-establishment-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employment-insurance-covered-establishment-count",
+        "workers-compensation-insurance-covered-workers"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap",
+      "title": "失業給付は労災給付の1.77〜5.02倍、全県で上回る",
+      "href": "/blog/employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employment-insurance-job-seeker-benefit-amount",
+        "workers-compensation-insurance-benefit-amount"
       ],
       "tagIds": []
     },

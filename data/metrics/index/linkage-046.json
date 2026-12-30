@@ -469,6 +469,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:ambulance-transported-persons-difference-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:natural-disaster-injured-persons-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:ambulance-transported-persons",
           "kind": "ranking"
         },
@@ -1329,6 +1337,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:clerical-worker-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:professional-technical-worker-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:clerical-worker-rate",
           "kind": "ranking"
         },
@@ -1629,6 +1645,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:deposits-multi-person-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:deposits-multi-person-households",
           "kind": "municipality-ranking"
         },
@@ -1858,6 +1878,10 @@
       "consumers": [
         {
           "pageId": "blog:education-expenditure-multi-person-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-expenditure-two-or-more-person-households-four-groups-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2347,6 +2371,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:elementary-school-expenses-prefecture-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:special-support-school-expenses-prefecture-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:elementary-school-expenses-prefecture",
           "kind": "ranking"
@@ -2844,6 +2876,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-count-ophthalmology-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:general-clinic-count-radiology-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-clinic-count-radiology",
           "kind": "ranking"
         }
@@ -2878,6 +2918,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:general-clinic-count-rheumatology-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-clinic-count-rheumatology",
           "kind": "ranking"
@@ -3918,6 +3962,18 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:annual-income-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employment-income-annual-income-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:household-head-income-annual-income-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:household-head-income-annual-income",
           "kind": "municipality-ranking"
         },
@@ -3990,6 +4046,22 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:akita-japanese-movers-out-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:emigrants-japanese-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-japanese-movers-out-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-japanese-movers-out-municipal-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:japanese-movers-out-municipal-range-prefecture-gap",
           "kind": "blog"
@@ -4092,6 +4164,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:junior-college-graduates-advancing-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-college-graduates-homemaker-or-undecided-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:junior-college-graduates-advancing",
           "kind": "ranking"
@@ -5185,6 +5265,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:population-aged-3-5-female-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:population-aged-85-plus-female",
           "kind": "municipality-ranking"
         },
@@ -5814,6 +5898,10 @@
         "standing-long-jump-junior-high2-male"
       ],
       "consumers": [
+        {
+          "pageId": "blog:softball-throw-elementary5-male-four-groups-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:standing-long-jump-elementary5-male",
           "kind": "ranking"
@@ -6643,6 +6731,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:vet-fee-consumption-expenditure-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:vet-fee-consumption-expenditure",
           "kind": "ranking"
         }
@@ -6903,6 +6995,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:fire-station-count-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:volunteer-fire-corps-branch-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:volunteer-fire-corps-branch-count",
           "kind": "ranking"
         },
@@ -7130,6 +7230,14 @@
         {
           "pageId": "area-theme:47000:safety",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:volunteer-fire-corps-branch-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:volunteer-fire-corps-count-four-groups-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:volunteer-fire-corps-count",

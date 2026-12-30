@@ -107,6 +107,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:biscuit-consumption-expenditure-top-prefecture-history",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:candy-expenditure-ranking",
           "kind": "blog"
         },
@@ -147,6 +151,14 @@
       "consumers": [
         {
           "pageId": "blog:block-park-area-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:greenway-area-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:neighborhood-park-area-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -1038,6 +1050,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:community-center-cultural-events-held-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:community-center-cultural-event-participants",
           "kind": "ranking"
         }
@@ -1373,6 +1389,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:day-service-capacity-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:day-service-users-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:day-service-users",
           "kind": "ranking"
         }
@@ -1549,6 +1573,10 @@
       "consumers": [
         {
           "pageId": "blog:chiba-food-culture",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dried-mackerel-consumption-expenditure-long-term-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2497,6 +2525,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:health-impairment-teachers-public-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:health-impairment-teachers-public",
           "kind": "ranking"
@@ -5507,6 +5539,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:population-decline-natural-or-migration",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:population-growth-rate-difference-prefecture-gap",
           "kind": "blog"
         },
@@ -6008,6 +6044,10 @@
         {
           "pageId": "area-theme:47000:household-food-spending",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:other-living-expenditure-total-rank-shift-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:other-consumption-budget-share-kakei",
@@ -6785,6 +6825,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:gunma-retail-annual-sales-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-retail-annual-sales-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:retail-annual-sales-difference-prefecture-gap",
           "kind": "blog"
         },
@@ -6798,6 +6846,10 @@
         },
         {
           "pageId": "blog:retail-annual-sales-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-retail-annual-sales-municipal-gap",
           "kind": "blog"
         },
         {
@@ -6892,6 +6944,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:school-education-cost-per-pupil-kindergarten-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:school-education-cost-per-pupil-kindergarten",
           "kind": "ranking"
@@ -7436,6 +7492,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sole-proprietor-aged-70-plus-rate-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sole-proprietor-aged-70-plus-rate",
           "kind": "ranking"
         }
@@ -7735,6 +7795,14 @@
         {
           "pageId": "area-theme:47000:construction-industry",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:started-building-construction-cost-peak-year-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:started-building-construction-cost-similar-pairs-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:started-building-construction-cost",
@@ -8077,6 +8145,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:tatami-per-main-household-owner-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:tatami-per-main-household-owner",
           "kind": "municipality-ranking"

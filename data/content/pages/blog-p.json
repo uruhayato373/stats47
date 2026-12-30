@@ -77,6 +77,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap",
+      "title": "パチンコ店が多い県ほど働く世代の割合は低いのか？",
+      "href": "/blog/pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "pachinko-shop-density-per-10k",
+        "production-age-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:package-tours-group-consumption-expenditure-difference-prefecture-gap",
       "kind": "blog",
       "key": "package-tours-group-consumption-expenditure-difference-prefecture-gap",
@@ -189,6 +202,19 @@
       "rankingKeys": [
         "paid-nursing-home-capacity-per-1000-65plus",
         "paid-nursing-home-residents-per-1000-65plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:paid-nursing-home-staff-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "paid-nursing-home-staff-rank-shift-prefecture-gap",
+      "title": "有料老人ホーム従事者数、沖縄県は介護施設と25位ずれる？",
+      "href": "/blog/paid-nursing-home-staff-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "paid-nursing-home-staff",
+        "special-nursing-home-staff"
       ],
       "tagIds": []
     },
@@ -427,6 +453,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:patent-attorney-count-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "patent-attorney-count-five-year-change-prefecture-gap",
+      "title": "弁理士の人数は5年で東京都が133人増えた？",
+      "href": "/blog/patent-attorney-count-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patent-attorney-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:patent-inventor-count-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "patent-inventor-count-rank-shift-prefecture-gap",
@@ -465,6 +503,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:patient-survey-inpatients-lifestyle-disease-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "patient-survey-inpatients-lifestyle-disease-difference-prefecture-gap",
+      "title": "生活習慣病の入院患者数は東京都が1位、外来との差は県でどう違う？",
+      "href": "/blog/patient-survey-inpatients-lifestyle-disease-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patient-survey-inpatients-lifestyle-disease-facility-location",
+        "patient-survey-outpatients-total-facility-location"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:patient-survey-inpatients-lifestyle-disease-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "patient-survey-inpatients-lifestyle-disease-similar-pairs-prefecture-gap",
+      "title": "入院患者数が近い県は外来の差も小さい？",
+      "href": "/blog/patient-survey-inpatients-lifestyle-disease-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patient-survey-inpatients-lifestyle-disease-patient-residence",
+        "patient-survey-outpatients-lifestyle-disease-patient-residence"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:patient-survey-inpatients-total-facility-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "patient-survey-inpatients-total-facility-difference-prefecture-gap",
+      "title": "入院患者数1位の東京都、外来との差は何千人？",
+      "href": "/blog/patient-survey-inpatients-total-facility-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patient-survey-inpatients-total-facility-location",
+        "patient-survey-outpatients-total-facility-location"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:patient-survey-inpatients-total-patient-difference-prefecture-gap",
       "kind": "blog",
       "key": "patient-survey-inpatients-total-patient-difference-prefecture-gap",
@@ -487,6 +564,71 @@
       "rankingKeys": [
         "patient-survey-outpatients-diabetes-facility-location",
         "patient-survey-outpatients-total-patient-residence"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:patient-survey-outpatients-hypertensive-disease-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "patient-survey-outpatients-hypertensive-disease-similar-pairs-prefecture-gap",
+      "title": "高血圧の外来患者数が同水準でも、全体は169.6千人差？",
+      "href": "/blog/patient-survey-outpatients-hypertensive-disease-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patient-survey-outpatients-hypertensive-disease-patient-residence",
+        "patient-survey-outpatients-total-patient-residence"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:patient-survey-outpatients-lifestyle-disease-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "patient-survey-outpatients-lifestyle-disease-top10-overlap-prefecture-gap",
+      "title": "生活習慣病の外来と入院、順位が大きく違う県は？",
+      "href": "/blog/patient-survey-outpatients-lifestyle-disease-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patient-survey-inpatients-lifestyle-disease-facility-location",
+        "patient-survey-outpatients-lifestyle-disease-facility-location"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap",
+      "title": "がん外来23位の和歌山県は、入院だと何位になる？",
+      "href": "/blog/patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "patient-survey-inpatients-malignant-neoplasm-facility-location",
+        "patient-survey-outpatients-malignant-neoplasm-facility-location"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:paved-road-length-general-prefectural-road-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "paved-road-length-general-prefectural-road-size-comparison-prefecture-gap",
+      "title": "一般都道府県道が主要地方道より短い県はどこ？",
+      "href": "/blog/paved-road-length-general-prefectural-road-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "paved-road-length-general-prefectural-road",
+        "paved-road-length-main-prefectural-road"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:paved-road-length-national-highway-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "paved-road-length-national-highway-rank-shift-prefecture-gap",
+      "title": "国道は最下位でも県道は20位、東京都の舗装延長",
+      "href": "/blog/paved-road-length-national-highway-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "paved-road-length-general-prefectural-road",
+        "paved-road-length-national-highway"
       ],
       "tagIds": []
     },
@@ -811,6 +953,18 @@
       ]
     },
     {
+      "id": "blog:per-capita-inhabitant-tax-pref-municipal-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "per-capita-inhabitant-tax-pref-municipal-long-term-prefecture-gap",
+      "title": "住民税の県差、47年で4.59倍から2.92倍に縮小",
+      "href": "/blog/per-capita-inhabitant-tax-pref-municipal-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "per-capita-inhabitant-tax-pref-municipal"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:per-capita-national-tax-collected-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "per-capita-national-tax-collected-rank-shift-prefecture-gap",
@@ -1128,6 +1282,44 @@
       "rankingKeys": [
         "personal-effects-group-consumption-expenditure",
         "personal-items-service-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:personal-services-entertainment-private-establishments-municipal-concentration",
+      "kind": "blog",
+      "key": "personal-services-entertainment-private-establishments-municipal-concentration",
+      "title": "京都市に県内の事業所の58.2%が集まる?",
+      "href": "/blog/personal-services-entertainment-private-establishments-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "personal-services-entertainment-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:personal-services-entertainment-private-establishments-similar-size-cities",
+      "kind": "blog",
+      "key": "personal-services-entertainment-private-establishments-similar-size-cities",
+      "title": "生活関連サービス業の事業所数、同規模の市で2.9倍の差",
+      "href": "/blog/personal-services-entertainment-private-establishments-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "personal-services-entertainment-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:personal-services-entertainment-private-establishments-top100-municipalities",
+      "kind": "blog",
+      "key": "personal-services-entertainment-private-establishments-top100-municipalities",
+      "title": "生活関連サービス・娯楽業の事業所、上位100は秋田と山形に各9",
+      "href": "/blog/personal-services-entertainment-private-establishments-top100-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "personal-services-entertainment-private-establishments",
+        "resident-registry-population-total"
       ],
       "tagIds": []
     },
@@ -1511,6 +1703,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:physical-disability-teachers-public-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "physical-disability-teachers-public-rank-shift-prefecture-gap",
+      "title": "肢体不自由の教員数、長野県は36位でも全体は13位？",
+      "href": "/blog/physical-disability-teachers-public-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "physical-disability-teachers-public",
+        "special-needs-school-teachers-public"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:physical-therapist-annual-income-difference-prefecture-gap",
       "kind": "blog",
       "key": "physical-therapist-annual-income-difference-prefecture-gap",
@@ -1822,6 +2027,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:plastic-bags-wrap-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "plastic-bags-wrap-consumption-expenditure-top-prefecture-history",
+      "title": "ポリ袋・ラップ支出の1位は25年で11回交代？",
+      "href": "/blog/plastic-bags-wrap-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "plastic-bags-wrap-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:plum-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "plum-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "すももは山梨県、梅は和歌山県？産地の重なりは5県",
+      "href": "/blog/plum-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "plum-harvest-volume",
+        "ume-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:pm25-compliant-general-station-count-prefecture-gap",
       "kind": "blog",
       "key": "pm25-compliant-general-station-count-prefecture-gap",
@@ -2000,6 +2230,19 @@
       ]
     },
     {
+      "id": "blog:population-15plus-employment-structure-survey-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "population-15plus-employment-structure-survey-four-groups-prefecture-gap",
+      "title": "追加就業希望者が多いのは人口の多い都道府県？",
+      "href": "/blog/population-15plus-employment-structure-survey-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "additional-work-seekers",
+        "population-15plus-employment-structure-survey"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:population-age-0-4-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "population-age-0-4-long-term-growth-prefecture-gap",
@@ -2060,6 +2303,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:population-age-6-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-age-6-five-year-change-prefecture-gap",
+      "title": "6歳人口が増えたのは東京都だけ？5年間の変化",
+      "href": "/blog/population-age-6-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-age-6"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:population-age-60-64-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "population-age-60-64-peak-year-prefecture-gap",
@@ -2068,6 +2323,18 @@
       "published": true,
       "rankingKeys": [
         "population-age-60-64"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-age-7-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-age-7-five-year-change-prefecture-gap",
+      "title": "7歳人口が増えたのは東京都と沖縄県だけ？",
+      "href": "/blog/population-age-7-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-age-7"
       ],
       "tagIds": []
     },
@@ -2106,6 +2373,30 @@
       "rankingKeys": [
         "population-age-5-9",
         "population-age-75-79"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-age-8-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-age-8-five-year-change-prefecture-gap",
+      "title": "8歳人口が増えたのは東京都と沖縄県だけ？",
+      "href": "/blog/population-age-8-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-age-8"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-0-15-female-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-0-15-female-five-year-change-prefecture-gap",
+      "title": "女子の0～15歳人口、5年で増えた県はあるか？",
+      "href": "/blog/population-aged-0-15-female-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-0-15-female"
       ],
       "tagIds": []
     },
@@ -2182,6 +2473,30 @@
       "tagIds": []
     },
     {
+      "id": "blog:population-aged-0-5-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-0-5-five-year-change-prefecture-gap",
+      "title": "0～5歳人口は全県で減少、率で最も減ったのはどこ？",
+      "href": "/blog/population-aged-0-5-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-0-5"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-10-13-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-10-13-five-year-change-prefecture-gap",
+      "title": "10～13歳人口、増えた県は東京都だけ？",
+      "href": "/blog/population-aged-10-13-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-10-13"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:population-aged-10-13-male-five-year-change-prefecture-gap",
       "kind": "blog",
       "key": "population-aged-10-13-male-five-year-change-prefecture-gap",
@@ -2190,6 +2505,18 @@
       "published": true,
       "rankingKeys": [
         "population-aged-10-13-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-12-14-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-12-14-five-year-change-prefecture-gap",
+      "title": "12～14歳人口が5年で増えたのは3都県だけ？",
+      "href": "/blog/population-aged-12-14-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-12-14"
       ],
       "tagIds": []
     },
@@ -2214,6 +2541,18 @@
       "published": true,
       "rankingKeys": [
         "population-aged-14-19"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-14-19-male-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-14-19-male-five-year-change-prefecture-gap",
+      "title": "14～19歳男子人口、増えたのは4地域だけ？",
+      "href": "/blog/population-aged-14-19-male-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-14-19-male"
       ],
       "tagIds": []
     },
@@ -2304,6 +2643,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:population-aged-3-5-female-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-3-5-female-rank-shift-prefecture-gap",
+      "title": "3～5歳の女児人口14位の沖縄県、85歳以上は何位？",
+      "href": "/blog/population-aged-3-5-female-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-3-5-female",
+        "population-aged-85-plus-female"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:population-aged-3-5-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "population-aged-3-5-long-term-growth-prefecture-gap",
@@ -2312,6 +2664,19 @@
       "published": true,
       "rankingKeys": [
         "population-aged-3-5"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-3-5-male-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-3-5-male-similar-pairs-prefecture-gap",
+      "title": "3～5歳人口が近い沖縄県と宮城県、高齢男性の数は？",
+      "href": "/blog/population-aged-3-5-male-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-3-5-male",
+        "population-aged-65-plus-male"
       ],
       "tagIds": []
     },
@@ -2348,6 +2713,18 @@
       "published": true,
       "rankingKeys": [
         "population-aged-4"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-40-plus-female-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-40-plus-female-five-year-change-prefecture-gap",
+      "title": "40歳以上の女性人口が増えた地域は47中10？",
+      "href": "/blog/population-aged-40-plus-female-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-40-plus-female"
       ],
       "tagIds": []
     },
@@ -2456,6 +2833,19 @@
       "published": true,
       "rankingKeys": [
         "population-aged-65-plus-female"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:population-aged-65-plus-male-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "population-aged-65-plus-male-rank-shift-prefecture-gap",
+      "title": "65歳以上人口と5歳人口で沖縄県の順位が18違う？",
+      "href": "/blog/population-aged-65-plus-male-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "population-aged-5-male",
+        "population-aged-65-plus-male"
       ],
       "tagIds": []
     },
@@ -2627,6 +3017,27 @@
         "tag:t-3fea8411089c",
         "tag:t-aeb3fd4f1716",
         "tag:t-bb576c9f58be"
+      ]
+    },
+    {
+      "id": "blog:population-decline-natural-or-migration",
+      "kind": "blog",
+      "key": "population-decline-natural-or-migration",
+      "title": "人口が減った県では、自然減と転出のどちらが大きいのか",
+      "href": "/blog/population-decline-natural-or-migration",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "death-count",
+        "natural-increase-rate",
+        "total-population"
+      ],
+      "tagIds": [
+        "tag:population-decline",
+        "tag:population-migration",
+        "tag:t-82d3130fa582",
+        "tag:t-7e3781ea90e9",
+        "tag:t-0a0d805c8717"
       ]
     },
     {
@@ -3054,6 +3465,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:potato-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "potato-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "じゃがいも1位の北海道は、なすで47位？",
+      "href": "/blog/potato-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "eggplant-harvest-volume",
+        "potato-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:pots-kettles-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "pots-kettles-consumption-expenditure-prefecture-gap",
@@ -3075,6 +3499,19 @@
       "rankingKeys": [
         "pots-kettles-consumption-expenditure",
         "pots-kettles-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:powdered-milk-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "powdered-milk-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "粉ミルクの支出が2位の高知市、県の出生数は46位？",
+      "href": "/blog/powdered-milk-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "powdered-milk-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -3436,7 +3873,7 @@
       "id": "blog:prefecture-salary-remote-gap",
       "kind": "blog",
       "key": "prefecture-salary-remote-gap",
-      "title": "平均給与は東京1強でも県の差はわずか1.2倍｜なぜ「地方在住×都市部給与」が効くのか (2024)",
+      "title": "平均給与の県の差は1.2倍、家賃は2.8倍",
       "href": "/blog/prefecture-salary-remote-gap",
       "published": true,
       "rankingKeys": [
@@ -3453,6 +3890,29 @@
       ]
     },
     {
+      "id": "blog:prefecture-welfare-expense-growth-by-field",
+      "kind": "blog",
+      "key": "prefecture-welfare-expense-growth-by-field",
+      "title": "都道府県の民生費は、何の分野で増えたのか",
+      "href": "/blog/prefecture-welfare-expense-growth-by-field",
+      "published": true,
+      "rankingKeys": [
+        "child-welfare-expenses-prefecture",
+        "disaster-relief-expenses-prefecture",
+        "elderly-welfare-expenses-prefecture",
+        "public-assistance-expenses-prefecture",
+        "social-welfare-expenses-prefecture",
+        "welfare-expenses-prefecture"
+      ],
+      "tagIds": [
+        "tag:local-government-finance",
+        "tag:government-expenditure",
+        "tag:welfare",
+        "tag:social-security",
+        "tag:aging-population"
+      ]
+    },
+    {
       "id": "blog:pregnancy-notification-count-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "pregnancy-notification-count-long-term-growth-prefecture-gap",
@@ -3461,6 +3921,45 @@
       "published": true,
       "rankingKeys": [
         "pregnancy-notification-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap",
+      "title": "妊産婦の保健指導が少なく乳幼児が多い県は？",
+      "href": "/blog/prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "infant-health-guidance-count-health-center",
+        "prenatal-postnatal-health-guidance-count-health-center"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap",
+      "title": "妊産婦保健指導は東京都が最多でも、厚さは広島県が1位？",
+      "href": "/blog/prenatal-postnatal-health-guidance-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "maternal-health-guidance-per-100-births",
+        "prenatal-postnatal-health-guidance-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:prenatal-postnatal-home-visit-count-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "prenatal-postnatal-home-visit-count-four-groups-prefecture-gap",
+      "title": "妊産婦訪問指導と歯科健診、順位が食い違う県は？",
+      "href": "/blog/prenatal-postnatal-home-visit-count-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-checkup-person-days-pregnant",
+        "prenatal-postnatal-home-visit-count"
       ],
       "tagIds": []
     },
@@ -3662,6 +4161,44 @@
       "tagIds": []
     },
     {
+      "id": "blog:private-employees-individual-municipalities-per-capita",
+      "kind": "blog",
+      "key": "private-employees-individual-municipalities-per-capita",
+      "title": "総数1位の大阪市が、人口当たりでは168位になる？",
+      "href": "/blog/private-employees-individual-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "private-employees-individual",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-employees-individual-similar-size-cities",
+      "kind": "blog",
+      "key": "private-employees-individual-similar-size-cities",
+      "title": "同じ規模の市でも個人事業所の従業者は3.8倍違う",
+      "href": "/blog/private-employees-individual-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "private-employees-individual",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-employees-municipal-concentration",
+      "kind": "blog",
+      "key": "private-employees-municipal-concentration",
+      "title": "民営従業者は県内最大の市にどれだけ集まるか",
+      "href": "/blog/private-employees-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "private-employees"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:private-employees-non-company-corporation-difference-prefecture-gap",
       "kind": "blog",
       "key": "private-employees-non-company-corporation-difference-prefecture-gap",
@@ -3697,6 +4234,19 @@
       "rankingKeys": [
         "agriculture-forestry-private-employees",
         "private-employees-size-30-49"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-employees-size-5-9-similar-pairs-basics",
+      "kind": "blog",
+      "key": "private-employees-size-5-9-similar-pairs-basics",
+      "title": "5～9人の従業者が近くても会社は最大439,122人差",
+      "href": "/blog/private-employees-size-5-9-similar-pairs-basics",
+      "published": true,
+      "rankingKeys": [
+        "private-employees-company",
+        "private-employees-size-5-9"
       ],
       "tagIds": []
     },
@@ -3753,6 +4303,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:private-establishments-individual-municipalities-per-capita",
+      "kind": "blog",
+      "key": "private-establishments-individual-municipalities-per-capita",
+      "title": "個人事業所は大都市に多いのに人口当たりでは入らない?",
+      "href": "/blog/private-establishments-individual-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "private-establishments-individual",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-individual-similar-size-cities",
+      "kind": "blog",
+      "key": "private-establishments-individual-similar-size-cities",
+      "title": "人口10万〜15万人の市で個人事業所は5.1倍違う",
+      "href": "/blog/private-establishments-individual-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "private-establishments-individual",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:private-establishments-middle-half-prefecture-gap",
       "kind": "blog",
       "key": "private-establishments-middle-half-prefecture-gap",
@@ -3766,6 +4342,70 @@
       "tagIds": []
     },
     {
+      "id": "blog:private-establishments-municipal-concentration",
+      "kind": "blog",
+      "key": "private-establishments-municipal-concentration",
+      "title": "県内最大の市に事業所の63%が集まる府はどこか",
+      "href": "/blog/private-establishments-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-municipalities-per-capita",
+      "kind": "blog",
+      "key": "private-establishments-municipalities-per-capita",
+      "title": "事業所が多い市は人口当たりでも多いのか",
+      "href": "/blog/private-establishments-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-similar-size-cities",
+      "kind": "blog",
+      "key": "private-establishments-similar-size-cities",
+      "title": "同じ人口規模の市で事業所数は7.7倍も違う?",
+      "href": "/blog/private-establishments-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-size-1-4-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "private-establishments-size-1-4-four-groups-prefecture-gap",
+      "title": "零細事業所が多い県は医療・福祉も多い？",
+      "href": "/blog/private-establishments-size-1-4-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "medical-welfare-private-establishments",
+        "private-establishments-size-1-4"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-size-10-29-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "private-establishments-size-10-29-similar-pairs-prefecture-gap",
+      "title": "事業所数が近い県でも従業者数の差は組で違う？",
+      "href": "/blog/private-establishments-size-10-29-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employees-private-size-100-299",
+        "private-establishments-size-10-29"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:private-establishments-size-30-49-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "private-establishments-size-30-49-similar-pairs-prefecture-gap",
@@ -3775,6 +4415,32 @@
       "rankingKeys": [
         "private-establishments-individual",
         "private-establishments-size-30-49"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-size-5-9-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "private-establishments-size-5-9-top10-overlap-prefecture-gap",
+      "title": "従業者5～9人の事業所数、医療・福祉と上位は重なる？",
+      "href": "/blog/private-establishments-size-5-9-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "medical-welfare-private-establishments",
+        "private-establishments-size-5-9"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-establishments-size-50-99-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "private-establishments-size-50-99-similar-pairs-prefecture-gap",
+      "title": "中規模事業所数が近い県、小売業の差は小さい？",
+      "href": "/blog/private-establishments-size-50-99-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "private-establishments-size-50-99",
+        "retail-private-establishments"
       ],
       "tagIds": []
     },
@@ -3813,6 +4479,45 @@
       "rankingKeys": [
         "private-life-insurance-amount-per-contract",
         "private-life-insurance-contracts"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-life-insurance-in-force-amount-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "private-life-insurance-in-force-amount-difference-prefecture-gap",
+      "title": "生命保険の総数が個人契約の3.64倍になる東京都",
+      "href": "/blog/private-life-insurance-in-force-amount-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "private-life-insurance-in-force-amount",
+        "private-life-insurance-in-force-amount-individual"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-life-insurance-in-force-amount-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "private-life-insurance-in-force-amount-four-groups-prefecture-gap",
+      "title": "生命保険の保有額が多い県は自動車保険の支払いも多い？",
+      "href": "/blog/private-life-insurance-in-force-amount-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "private-life-insurance-in-force-amount-individual",
+        "voluntary-auto-insurance-claims-paid-amount"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap",
+      "title": "生命保険の契約件数と金額、富山県は順位が10上がる？",
+      "href": "/blog/private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "private-life-insurance-in-force-amount",
+        "private-life-insurance-in-force-count-individual"
       ],
       "tagIds": []
     },
@@ -3970,6 +4675,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:private-waterworks-served-population-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "private-waterworks-served-population-rank-shift-prefecture-gap",
+      "title": "専用水道給水人口1位の福岡県、上水道では何位？",
+      "href": "/blog/private-waterworks-served-population-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "private-waterworks-served-population",
+        "water-supply-population"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:probiotic-drink-consumption-expenditure-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "probiotic-drink-consumption-expenditure-similar-pairs-prefecture-gap",
@@ -4083,6 +4801,44 @@
       "tagIds": []
     },
     {
+      "id": "blog:production-process-worker-rate-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "production-process-worker-rate-four-groups-prefecture-gap",
+      "title": "生産工程の仕事が多い県は専門職の割合が低い？",
+      "href": "/blog/production-process-worker-rate-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "production-process-worker-rate",
+        "professional-technical-worker-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:professional-services-private-employees-municipal-concentration",
+      "kind": "blog",
+      "key": "professional-services-private-employees-municipal-concentration",
+      "title": "専門サービス業の働き手は県内1市に集まる？",
+      "href": "/blog/professional-services-private-employees-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "professional-services-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:professional-services-private-employees-municipalities-per-capita",
+      "kind": "blog",
+      "key": "professional-services-private-employees-municipalities-per-capita",
+      "title": "専門サービス業の職場は総数と人口当たりでどう違う？",
+      "href": "/blog/professional-services-private-employees-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "professional-services-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:professional-services-private-employees-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "professional-services-private-employees-similar-pairs-prefecture-gap",
@@ -4096,6 +4852,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:professional-services-private-employees-similar-size-cities",
+      "kind": "blog",
+      "key": "professional-services-private-employees-similar-size-cities",
+      "title": "人口当たりの専門サービス業従業者、最大96.1倍",
+      "href": "/blog/professional-services-private-employees-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "professional-services-private-employees",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:professional-services-private-establishments-five-year-change-prefecture-gap",
       "kind": "blog",
       "key": "professional-services-private-establishments-five-year-change-prefecture-gap",
@@ -4104,6 +4873,18 @@
       "published": true,
       "rankingKeys": [
         "professional-services-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:professional-services-private-sales-municipal-concentration",
+      "kind": "blog",
+      "key": "professional-services-private-sales-municipal-concentration",
+      "title": "専門サービス売上、県内最大の市に何割が集まる？",
+      "href": "/blog/professional-services-private-sales-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "professional-services-private-sales"
       ],
       "tagIds": []
     },
@@ -4134,6 +4915,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:professional-technical-worker-rate-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "professional-technical-worker-rate-four-groups-prefecture-gap",
+      "title": "専門職の多い県は事務職も多い？東京都が両方1位",
+      "href": "/blog/professional-technical-worker-rate-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "clerical-worker-rate",
+        "professional-technical-worker-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:professional-technical-workers-from2010-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "professional-technical-workers-from2010-top10-overlap-prefecture-gap",
+      "title": "専門的・技術的職業が最多の東京都は、農林漁業で37位？",
+      "href": "/blog/professional-technical-workers-from2010-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "agriculture-forestry-fishery-workers-from2010",
+        "professional-technical-workers-from2010"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:professor-income-prefecture-gap",
       "kind": "blog",
       "key": "professor-income-prefecture-gap",
@@ -4150,6 +4957,30 @@
         "tag:t-89a80a8abda1",
         "tag:regional-disparity"
       ]
+    },
+    {
+      "id": "blog:propane-gas-consumption-expenditure-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "propane-gas-consumption-expenditure-long-term-prefecture-gap",
+      "title": "プロパンガス代の地域差は25年で広がったのか？",
+      "href": "/blog/propane-gas-consumption-expenditure-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "propane-gas-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:propane-gas-consumption-quantity-peak-year-prefectures",
+      "kind": "blog",
+      "key": "propane-gas-consumption-quantity-peak-year-prefectures",
+      "title": "家庭のプロパンガス消費量は2011年を境にどう減った？",
+      "href": "/blog/propane-gas-consumption-quantity-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "propane-gas-consumption-quantity"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:propane-gas-consumption-quantity-rank-shift-basics",
@@ -4217,6 +5048,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:protective-facility-capacity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "protective-facility-capacity-rank-shift-prefecture-gap",
+      "title": "保護施設定員数が多い県は保育所定員も多い？",
+      "href": "/blog/protective-facility-capacity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "nursery-capacity",
+        "protective-facility-capacity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:protective-facility-residents-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "protective-facility-residents-difference-prefecture-gap",
+      "title": "保護施設の在所者は定員を下回る県が多いのか？",
+      "href": "/blog/protective-facility-residents-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "protective-facility-capacity",
+        "protective-facility-residents"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:protective-facility-staff-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "protective-facility-staff-difference-prefecture-gap",
+      "title": "保護施設の従事者、在所者比で手厚い県は？",
+      "href": "/blog/protective-facility-staff-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "protective-facility-residents",
+        "protective-facility-staff"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:psychiatric-bed-count-size-comparison-prefecture-gap",
       "kind": "blog",
       "key": "psychiatric-bed-count-size-comparison-prefecture-gap",
@@ -4270,6 +5140,19 @@
       "rankingKeys": [
         "psychiatric-bed-count",
         "standard-fiscal-demand-municipality"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:psychiatric-hospital-assistant-nurse-count-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "psychiatric-hospital-assistant-nurse-count-size-comparison-prefecture-gap",
+      "title": "精神科病院の准看護師は全県で看護師より少ない？",
+      "href": "/blog/psychiatric-hospital-assistant-nurse-count-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "psychiatric-hospital-assistant-nurse-count",
+        "psychiatric-hospital-nurse-count"
       ],
       "tagIds": []
     },
@@ -4398,6 +5281,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:psychiatric-hospital-nurse-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "psychiatric-hospital-nurse-count-rank-shift-prefecture-gap",
+      "title": "精神科病院の看護師が多い県は退院患者も多い？",
+      "href": "/blog/psychiatric-hospital-nurse-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "discharged-patients-psychiatric-hospital",
+        "psychiatric-hospital-nurse-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:psychiatric-hospital-physician-count-fulltime-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "psychiatric-hospital-physician-count-fulltime-similar-pairs-prefecture-gap",
+      "title": "精神科病院の医師数が近い県でも看護師数は1,019人違う？",
+      "href": "/blog/psychiatric-hospital-physician-count-fulltime-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "psychiatric-hospital-nurse-count",
+        "psychiatric-hospital-physician-count-fulltime"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:psychiatric-inpatients-per-fulltime-physician-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "psychiatric-inpatients-per-fulltime-physician-four-groups-prefecture-gap",
@@ -4436,6 +5345,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:public-assistance-actual-households-sick-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-actual-households-sick-four-groups-prefecture-gap",
+      "title": "傷病・障害者世帯が多い県は医療扶助だけの世帯も多い？",
+      "href": "/blog/public-assistance-actual-households-sick-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-actual-households-sick-disabled",
+        "public-assistance-medical-aid-only-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:public-assistance-aided-households-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "public-assistance-aided-households-number-one-history-prefecture-gap",
@@ -4457,6 +5379,45 @@
       "rankingKeys": [
         "households-on-public-assistance",
         "public-assistance-aided-households-nursing-care"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-assistance-aided-persons-housing-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-aided-persons-housing-difference-prefecture-gap",
+      "title": "生活保護の住宅扶助人員は教育扶助の何倍？",
+      "href": "/blog/public-assistance-aided-persons-housing-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-aided-persons-education",
+        "public-assistance-aided-persons-housing"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-assistance-aided-persons-living-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-aided-persons-living-top10-overlap-prefecture-gap",
+      "title": "生活扶助が多い県で介護扶助の順位が低いのはどこ？",
+      "href": "/blog/public-assistance-aided-persons-living-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-aided-persons-living",
+        "public-assistance-nursing-beneficiaries-per-1000"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-assistance-aided-persons-medical-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-aided-persons-medical-difference-prefecture-gap",
+      "title": "医療扶助は介護扶助の何倍？滋賀県は4.80倍",
+      "href": "/blog/public-assistance-aided-persons-medical-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-aided-persons-medical",
+        "public-assistance-aided-persons-nursing-care"
       ],
       "tagIds": []
     },
@@ -4720,6 +5681,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:public-assistance-started-households-other-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-started-households-other-similar-pairs-prefecture-gap",
+      "title": "保護開始が近い県、高齢者世帯の差は中央値16世帯？",
+      "href": "/blog/public-assistance-started-households-other-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-started-households-elderly",
+        "public-assistance-started-households-other"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-assistance-started-households-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "public-assistance-started-households-size-comparison-prefecture-gap",
+      "title": "保護開始世帯数は富山県で扶助世帯数の2.13倍",
+      "href": "/blog/public-assistance-started-households-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-aided-households-livelihood-support",
+        "public-assistance-started-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-athletics-stadium-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "public-athletics-stadium-count-rank-shift-prefecture-gap",
+      "title": "陸上競技場は沖縄4位、野球場は40位？",
+      "href": "/blog/public-athletics-stadium-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "baseball-field-public",
+        "public-athletics-stadium-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:public-bath-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "public-bath-consumption-expenditure-prefecture-gap",
@@ -4974,6 +5974,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:public-health-expense-municipal-similar-size-cities",
+      "kind": "blog",
+      "key": "public-health-expense-municipal-similar-size-cities",
+      "title": "人口20万人台の市区で保健衛生費は3.0倍違う",
+      "href": "/blog/public-health-expense-municipal-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "public-health-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:public-health-expenses-prefecture-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "public-health-expenses-prefecture-similar-pairs-prefecture-gap",
@@ -5121,6 +6134,32 @@
       "rankingKeys": [
         "kindergarten-count-per-100k-3-5",
         "public-kindergarten-student-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap",
+      "title": "多目的運動広場、人口当たり1位の鳥取県は総数33位？",
+      "href": "/blog/public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "multipurpose-sports-ground-count-public",
+        "public-multipurpose-sports-ground-count-per-million"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-museum-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "public-museum-count-rank-shift-prefecture-gap",
+      "title": "公立博物館数5位の愛知県、人口当たりは43位？",
+      "href": "/blog/public-museum-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "museum-count-per-million",
+        "public-museum-count"
       ],
       "tagIds": []
     },
@@ -5331,6 +6370,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:public-school-closures-cumulative-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "public-school-closures-cumulative-rank-shift-prefecture-gap",
+      "title": "廃校が多い県は小学校数も多い？東北と大都市圏の逆転",
+      "href": "/blog/public-school-closures-cumulative-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-count",
+        "public-school-closures-cumulative"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:public-swimming-pool-count-per-million-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "public-swimming-pool-count-per-million-peak-year-prefecture-gap",
@@ -5387,6 +6439,19 @@
       "key": "public-ur-corporation-rented-dwellings-municipal-range-prefecture-gap",
       "title": "福岡県の公的借家は町ごとに132.1戸も違うのか",
       "href": "/blog/public-ur-corporation-rented-dwellings-municipal-range-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-ur-corporation-rented-dwellings",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:public-ur-corporation-rented-dwellings-similar-size-cities",
+      "kind": "blog",
+      "key": "public-ur-corporation-rented-dwellings-similar-size-cities",
+      "title": "同じ人口規模の市で公的借家は74.1倍違います",
+      "href": "/blog/public-ur-corporation-rented-dwellings-similar-size-cities",
       "published": true,
       "rankingKeys": [
         "public-ur-corporation-rented-dwellings",

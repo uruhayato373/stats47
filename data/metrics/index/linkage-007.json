@@ -1467,6 +1467,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:ss-pollution-load-four-groups-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:cod-pollution-load",
           "kind": "ranking"
         },
@@ -1574,6 +1578,18 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:day-rehabilitation-office-count-geriatric-health-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:day-rehabilitation-office-count-medical-facility-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:day-rehabilitation-users-medical-facility-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:day-rehabilitation-office-count-medical-facility",
           "kind": "ranking"
@@ -3707,6 +3723,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:foreign-suspect-cases-disposed-count-difference-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:foreign-suspect-cases-disposed-count",
           "kind": "ranking"
         }
@@ -4947,11 +4967,31 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:hokkaido-hospital-bed-count-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:hospital-bed-count-city-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
           "pageId": "blog:hospital-bed-count-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-hospital-bed-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-hospital-bed-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-hospital-bed-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-hospital-bed-count-municipalities",
           "kind": "blog"
         },
         {
@@ -6131,6 +6171,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:additional-work-seekers-job-hunting-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:job-change-seekers-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:job-change-seekers",
           "kind": "ranking"
         },
@@ -6524,6 +6572,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:juvenile-theft-arrestees-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:juvenile-theft-arrestees",
           "kind": "ranking"
         }
@@ -6833,6 +6889,10 @@
         },
         {
           "pageId": "blog:local-allocation-tax-ratio-pref-finance-long-term-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:local-allocation-tax-ratio-pref-finance-vs-employee-ratio-5-9-employee-establishments-private-four-groups-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -7892,6 +7952,18 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:occupation-shop-owner-workers-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-shop-owner-workers-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-shop-owner-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:occupation-shop-owner-workers",
           "kind": "municipality-ranking"
         },
@@ -8048,6 +8120,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:other-owned-dwellings-main-households-for-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-owned-dwellings-main-households-for-relatives",
           "kind": "ranking"
         }
@@ -8157,6 +8233,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:patient-survey-outpatients-hypertensive-disease-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:patient-survey-outpatients-hypertensive-disease-patient-residence",
           "kind": "ranking"
@@ -8450,6 +8530,10 @@
         {
           "pageId": "area-theme:47000:local-finance",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:fire-department-employees-similar-pairs-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:police-department-staff",
@@ -10103,6 +10187,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:spinach-consumption-expenditure-top-prefecture-history",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:spinach-consumption-ranking",
           "kind": "blog"
         },
@@ -10770,6 +10858,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:two-wheeled-light-vehicle-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:two-wheeled-light-vehicle-count",
           "kind": "municipality-ranking"

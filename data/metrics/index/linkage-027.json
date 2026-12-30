@@ -659,6 +659,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:christian-believers-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:christian-believers-count",
           "kind": "ranking"
         }
@@ -1962,6 +1966,10 @@
       "consumers": [
         {
           "pageId": "blog:daikon-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:daikon-consumption-expenditure-top-prefecture-history",
           "kind": "blog"
         },
         {
@@ -3770,6 +3778,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:japan-health-insurance-society-benefit-amount-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:japan-health-insurance-society-benefit-amount-medical-fee",
           "kind": "ranking"
         }
@@ -4879,6 +4891,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:non-agriculture-excl-public-private-sales-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-sales-top100-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:non-agriculture-excl-public-private-sales",
           "kind": "municipality-ranking"
         },
@@ -4960,6 +4980,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:occupation-security-workers-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-security-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:occupation-security-workers",
           "kind": "municipality-ranking"
@@ -5090,6 +5118,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:other-womens-shirt-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:other-womens-shirt-consumption-quantity",
           "kind": "ranking"
@@ -5561,6 +5593,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:university-students-private-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:private-university-student-ratio",
           "kind": "ranking"
         }
@@ -5884,6 +5920,10 @@
         },
         {
           "pageId": "blog:wholesale-employees-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-retail-employees-municipal-gap",
           "kind": "blog"
         },
         {

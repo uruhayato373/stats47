@@ -1797,6 +1797,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:chiba-commuters-to-other-prefecture-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commuters-by-other-means-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
@@ -2531,6 +2535,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:prefecture-welfare-expense-growth-by-field",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:traffic-safety-special-grant-prefecture-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:disaster-relief-expenses-prefecture",
           "kind": "ranking"
         },
@@ -2595,11 +2607,23 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:kumamoto-education-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-education-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:social-education-expense-municipal-difference-prefecture-gap",
           "kind": "blog"
         },
         {
           "pageId": "blog:standard-fiscal-revenue-municipality-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-education-expense-municipal-municipal-gap",
           "kind": "blog"
         },
         {
@@ -2951,6 +2975,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:fire-department-employees-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:fire-department-employees",
           "kind": "ranking"
@@ -3735,6 +3763,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:kagawa-garbage-total-output-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-garbage-total-output-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-garbage-total-output-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:waste-per-capita-per-day-rank-shift-how-to",
           "kind": "blog"
         },
@@ -3895,6 +3935,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:general-clinic-count-rheumatology-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-hospital-count-rheumatology",
           "kind": "ranking"
@@ -4415,6 +4459,10 @@
         },
         {
           "pageId": "blog:health-checkup-fast-eating-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:natto-consumption-expenditure-vs-health-checkup-fast-eating-rate-four-groups-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -5144,6 +5192,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:disaster-housing-loss-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:housing-loss-count",
           "kind": "ranking"
         }
@@ -5849,6 +5901,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:lung-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:lung-cancer-screening-recipients-workplace",
           "kind": "ranking"
         }
@@ -5887,6 +5943,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:main-household-members-housing-survey-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:main-household-members-housing-survey",
           "kind": "municipality-ranking"
@@ -6588,6 +6648,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:aomori-municipal-tax-assessed-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:municipal-tax-assessed",
           "kind": "municipality-ranking"
         },
@@ -6955,6 +7019,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:dentists-medical-facilities-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:obstetrician-count-medical-facilities-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:obstetrician-count-medical-facilities",
           "kind": "ranking"
         }
@@ -7104,6 +7176,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:patient-survey-inpatients-malignant-neoplasm-facility-location",
           "kind": "ranking"
@@ -7854,6 +7930,10 @@
       "consumers": [
         {
           "pageId": "blog:public-assistance-started-households-elderly-turnaround-year-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-assistance-started-households-other-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -9698,6 +9778,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:utilities-expenditure-multi-person-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:utilities-expenditure-multi-person-households-kakei",
           "kind": "municipality-ranking"
         },
@@ -10048,6 +10132,18 @@
         {
           "pageId": "area-theme:47000:waste-recycling",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:kanagawa-population-density-per-km2-inhabitable-area-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-waste-per-capita-per-day-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-waste-per-capita-per-day-municipal-gap",
+          "kind": "blog"
         },
         {
           "pageId": "blog:waste-per-capita-per-day-five-year-change-prefecture-gap",

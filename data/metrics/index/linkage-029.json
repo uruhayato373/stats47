@@ -97,6 +97,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:administrative-case-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:administrative-case-count",
           "kind": "ranking"
         }
@@ -1138,7 +1142,35 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fukuoka-census-population-change-5y-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-census-population-change-5y-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-census-population-change-5y-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-census-population-change-5y-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-census-population-change-5y-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:municipality-population-change-census-2025",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-census-population-change-5y-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-census-population-change-5y-two-indicators",
           "kind": "blog"
         },
         {
@@ -1746,6 +1778,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:compulsory-auto-insurance-new-contract-premiums-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:compulsory-auto-insurance-new-contract-premiums",
           "kind": "ranking"
         }
@@ -1777,6 +1813,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:convenience-store-sales-yoy-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:convenience-store-sales-yoy",
           "kind": "ranking"
@@ -3123,6 +3163,18 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:employed-persons-construction-from2010-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employed-persons-manufacturing-from2010-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employed-persons-transport-postal-from2010-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:employed-persons-transport-postal-from2010",
           "kind": "ranking"
         }
@@ -3426,6 +3478,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:fire-insurance-housing-general-claims-paid-count-difference-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:fire-insurance-housing-general-new-contract-four-groups-prefecture-gap",
           "kind": "blog"
@@ -3888,6 +3944,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:freshwater-clam-consumption-quantity-peak-year-prefectures",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:ibaraki-food-culture",
           "kind": "blog"
         },
@@ -3977,6 +4037,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:general-clinic-count-radiology-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-hospital-count-radiology",
           "kind": "ranking"
@@ -5530,6 +5594,18 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:health-checkup-recipients-health-center-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:health-checkup-recipients-tuberculosis-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:prenatal-postnatal-health-guidance-count-health-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:infant-health-guidance-count-health-center",
           "kind": "ranking"
         }
@@ -5568,6 +5644,10 @@
       "consumers": [
         {
           "pageId": "blog:insecticide-consumption-expenditure-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:insecticide-consumption-expenditure-top-prefecture-history",
           "kind": "blog"
         },
         {
@@ -6207,11 +6287,27 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:medical-welfare-private-employees-municipal-concentration",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:medical-welfare-private-employees-municipal-range-prefecture-gap",
           "kind": "blog"
         },
         {
+          "pageId": "blog:medical-welfare-private-employees-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:medical-welfare-private-employees-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-medical-welfare-private-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-medical-welfare-private-employees-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7204,6 +7300,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:other-cereals-group-consumption-quantity-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-cereals-group-consumption-quantity",
           "kind": "ranking"
         }
@@ -7316,6 +7416,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:fukui-owner-occupied-dwellings-municipal-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:hokkaido-owner-occupancy-sapporo",
           "kind": "blog"
@@ -9040,6 +9144,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:university-graduates-advancing-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:university-graduates-advancing",
           "kind": "ranking"
         }
@@ -9497,7 +9605,15 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:kumamoto-waste-recycling-rate-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:recycling-rate-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-waste-recycling-rate-municipal-gap",
           "kind": "blog"
         },
         {
@@ -9530,6 +9646,10 @@
         },
         {
           "pageId": "blog:waste-recycling-rate-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-waste-recycling-rate-municipal-gap",
           "kind": "blog"
         },
         {
@@ -9581,6 +9701,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:welfare-commissioner-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:welfare-commissioner-count",
           "kind": "ranking"

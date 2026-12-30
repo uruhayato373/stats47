@@ -72,6 +72,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:wakayama-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "wakayama-fiscal-strength-index-municipal-gap",
+      "title": "和歌山県で財政力が全国の中央値を超える市町村はいくつ?",
+      "href": "/blog/wakayama-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:wakayama-food-culture",
       "kind": "blog",
       "key": "wakayama-food-culture",
@@ -114,6 +126,45 @@
       ]
     },
     {
+      "id": "blog:wakayama-garbage-final-disposal-municipalities",
+      "kind": "blog",
+      "key": "wakayama-garbage-final-disposal-municipalities",
+      "title": "和歌山県の最終処分量、田辺市は県内最多の67.72t",
+      "href": "/blog/wakayama-garbage-final-disposal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "garbage-final-disposal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wakayama-general-hospital-count-municipalities",
+      "kind": "blog",
+      "key": "wakayama-general-hospital-count-municipalities",
+      "title": "和歌山県の17市町村で一般病院ゼロはみなべ町だけ？",
+      "href": "/blog/wakayama-general-hospital-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wakayama-junior-high-school-count-municipalities",
+      "kind": "blog",
+      "key": "wakayama-junior-high-school-count-municipalities",
+      "title": "和歌山県の中学校数、岩出市は県内で最も少ない?",
+      "href": "/blog/wakayama-junior-high-school-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:wakayama-migration-flow",
       "kind": "blog",
       "key": "wakayama-migration-flow",
@@ -122,6 +173,58 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wakayama-occupation-personal-service-workers-municipal-gap",
+      "kind": "blog",
+      "key": "wakayama-occupation-personal-service-workers-municipal-gap",
+      "title": "和歌山県、人口1,000人当たり100人の白浜町は最多？",
+      "href": "/blog/wakayama-occupation-personal-service-workers-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "occupation-personal-service-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wakayama-public-nursery-facility-count-municipalities",
+      "kind": "blog",
+      "key": "wakayama-public-nursery-facility-count-municipalities",
+      "title": "和歌山県の公営保育所、ゼロの町と最多の町の差は？",
+      "href": "/blog/wakayama-public-nursery-facility-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-nursery-facility-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wakayama-retail-store-count-municipal-gap",
+      "kind": "blog",
+      "key": "wakayama-retail-store-count-municipal-gap",
+      "title": "和歌山県の小売店数、御坊市は全国で何番目に多い？",
+      "href": "/blog/wakayama-retail-store-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "retail-store-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wakayama-total-dwellings-municipal-gap",
+      "kind": "blog",
+      "key": "wakayama-total-dwellings-municipal-gap",
+      "title": "和歌山県の住宅数、白浜町は県内2番目の新宮市をも上回る",
+      "href": "/blog/wakayama-total-dwellings-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "total-dwellings"
       ],
       "tagIds": []
     },
@@ -575,6 +678,19 @@
       ]
     },
     {
+      "id": "blog:watermelon-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "watermelon-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "すいかの収穫量上位は、レタスと重なる？",
+      "href": "/blog/watermelon-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "lettuce-harvest-volume",
+        "watermelon-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:welfare-commissioner-consultations-per-person-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "welfare-commissioner-consultations-per-person-four-groups-prefecture-gap",
@@ -608,6 +724,19 @@
       "published": true,
       "rankingKeys": [
         "welfare-commissioner-count-per-100k"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:welfare-commissioner-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "welfare-commissioner-count-similar-pairs-prefecture-gap",
+      "title": "民生委員数が近い県で、ひとり親手当の受給者数は違う？",
+      "href": "/blog/welfare-commissioner-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "child-rearing-allowance-recipients",
+        "welfare-commissioner-count"
       ],
       "tagIds": []
     },
@@ -737,6 +866,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:welfare-facility-staff-per-1000-on-assistance-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "welfare-facility-staff-per-1000-on-assistance-four-groups-prefecture-gap",
+      "title": "保護施設の従事者1位の島根県、介護扶助は41位？",
+      "href": "/blog/welfare-facility-staff-per-1000-on-assistance-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-assistance-nursing-beneficiaries-per-1000",
+        "welfare-facility-staff-per-1000-on-assistance"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:welfare-office-public-assistance-application-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "welfare-office-public-assistance-application-rank-shift-prefecture-gap",
+      "title": "生活保護の申請件数、富山県は総数46位なのに世帯当たり2位？",
+      "href": "/blog/welfare-office-public-assistance-application-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "welfare-office-public-assistance-application-count",
+        "welfare-office-public-assistance-applications-per-1000-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:welfare-office-public-assistance-applications-per-1000-households-turnaround-year-prefecture-gap",
       "kind": "blog",
       "key": "welfare-office-public-assistance-applications-per-1000-households-turnaround-year-prefecture-gap",
@@ -745,6 +900,18 @@
       "published": true,
       "rankingKeys": [
         "welfare-office-public-assistance-applications-per-1000-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:western-clothing-group-consumption-expenditure-long-term-growth-by-prefecture",
+      "kind": "blog",
+      "key": "western-clothing-group-consumption-expenditure-long-term-growth-by-prefecture",
+      "title": "洋服への支出は23年で増えた県庁所在市はある？",
+      "href": "/blog/western-clothing-group-consumption-expenditure-long-term-growth-by-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "western-clothing-group-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -1040,6 +1207,69 @@
       "tagIds": []
     },
     {
+      "id": "blog:wholesale-establishments-peak-year-prefectures",
+      "kind": "blog",
+      "key": "wholesale-establishments-peak-year-prefectures",
+      "title": "卸売業の事業所数、調査年では1991年が最大？",
+      "href": "/blog/wholesale-establishments-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "wholesale-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wholesale-private-employees-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "wholesale-private-employees-difference-prefecture-gap",
+      "title": "卸売業の従業者数は小売業の何倍？東京都だけ逆転",
+      "href": "/blog/wholesale-private-employees-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "retail-private-employees",
+        "wholesale-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wholesale-private-establishments-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "wholesale-private-establishments-top10-overlap-prefecture-gap",
+      "title": "卸売業1位の東京都、漁業事業所は45位？",
+      "href": "/blog/wholesale-private-establishments-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "fisheries-private-establishments",
+        "wholesale-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wholesale-retail-private-employees-municipal-concentration",
+      "kind": "blog",
+      "key": "wholesale-retail-private-employees-municipal-concentration",
+      "title": "県内最大の市に働き手は何割集まる?",
+      "href": "/blog/wholesale-retail-private-employees-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "wholesale-retail-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wholesale-retail-private-employees-similar-size-cities",
+      "kind": "blog",
+      "key": "wholesale-retail-private-employees-similar-size-cities",
+      "title": "同規模47市区で最大17.6倍、卸売・小売業の従業者数",
+      "href": "/blog/wholesale-retail-private-employees-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "wholesale-retail-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:wholesale-retail-private-employees-top100-municipalities-prefecture-gap",
       "kind": "blog",
       "key": "wholesale-retail-private-employees-top100-municipalities-prefecture-gap",
@@ -1049,6 +1279,19 @@
       "rankingKeys": [
         "resident-registry-population-total",
         "wholesale-retail-private-employees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wholesale-retail-private-establishments-municipalities-per-capita",
+      "kind": "blog",
+      "key": "wholesale-retail-private-establishments-municipalities-per-capita",
+      "title": "総数と人口当たりで順位が食い違う市区町村はどこか",
+      "href": "/blog/wholesale-retail-private-establishments-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "wholesale-retail-private-establishments"
       ],
       "tagIds": []
     },
@@ -1086,6 +1329,19 @@
       "href": "/blog/wholesale-retail-private-sales-municipal-concentration-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "wholesale-retail-private-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:wholesale-retail-private-sales-municipalities-per-capita",
+      "kind": "blog",
+      "key": "wholesale-retail-private-sales-municipalities-per-capita",
+      "title": "売上の総額と人口当たりで顔ぶれは同じ？",
+      "href": "/blog/wholesale-retail-private-sales-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
         "wholesale-retail-private-sales"
       ],
       "tagIds": []
@@ -1211,6 +1467,31 @@
         "tag:t-61275bbf3bce",
         "tag:consumption"
       ]
+    },
+    {
+      "id": "blog:women-class-lecture-count-peak-year-prefectures",
+      "kind": "blog",
+      "key": "women-class-lecture-count-peak-year-prefectures",
+      "title": "女性学級・講座数の中央値は1986年度に頂点だったのか？",
+      "href": "/blog/women-class-lecture-count-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "women-class-lecture-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:women-class-lecture-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "women-class-lecture-count-rank-shift-prefecture-gap",
+      "title": "女性学級・講座数が多い県は高齢者学級も多い？",
+      "href": "/blog/women-class-lecture-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elderly-class-lecture-count",
+        "women-class-lecture-count"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:womens-clothing-consumption-expenditure-rank-shift-prefecture-gap",
@@ -1527,6 +1808,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:workers-agriculture-forestry-fishery-similar-size-cities",
+      "kind": "blog",
+      "key": "workers-agriculture-forestry-fishery-similar-size-cities",
+      "title": "人口が近い市で農林漁業の働き手はどれだけ違う?",
+      "href": "/blog/workers-agriculture-forestry-fishery-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "workers-agriculture-forestry-fishery"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:workers-by-place-of-work-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "workers-by-place-of-work-peak-year-prefecture-gap",
@@ -1564,6 +1858,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:workers-compensation-insurance-benefit-case-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "workers-compensation-insurance-benefit-case-similar-pairs-prefecture-gap",
+      "title": "労災の給付件数が近い県で、適用労働者数は何人違う？",
+      "href": "/blog/workers-compensation-insurance-benefit-case-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "workers-compensation-insurance-benefit-case-count",
+        "workers-compensation-insurance-covered-workers"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:workers-compensation-insurance-benefits-rate-turnaround-year-prefecture-gap",
       "kind": "blog",
       "key": "workers-compensation-insurance-benefits-rate-turnaround-year-prefecture-gap",
@@ -1572,6 +1879,45 @@
       "published": true,
       "rankingKeys": [
         "workers-compensation-insurance-benefits-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:workers-compensation-insurance-covered-workers-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "workers-compensation-insurance-covered-workers-similar-pairs-prefecture-gap",
+      "title": "労災の適用労働者数が近い県の事業場数は？北海道と兵庫県は例外",
+      "href": "/blog/workers-compensation-insurance-covered-workers-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "workers-compensation-insurance-covered-workers",
+        "workers-compensation-insurance-covered-workplace-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:workers-general-upto2019-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "workers-general-upto2019-four-groups-prefecture-gap",
+      "title": "パート給与が高い県は労働者数も多い？東京都は両方1位",
+      "href": "/blog/workers-general-upto2019-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "female-parttime-wage-upto2019",
+        "workers-general-upto2019"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:workers-in-other-municipality-same-prefecture-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "workers-in-other-municipality-same-prefecture-difference-prefecture-gap",
+      "title": "女性の県内通勤が地元就業を上回る都道府県は東京都のみ？",
+      "href": "/blog/workers-in-other-municipality-same-prefecture-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "workers-in-other-municipality-same-prefecture-female",
+        "workers-in-own-municipality-female"
       ],
       "tagIds": []
     },
@@ -1831,6 +2177,19 @@
         "tag:occupational-safety-health",
         "tag:workers-compensation"
       ]
+    },
+    {
+      "id": "blog:worry-consult-family-rate-12plus-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "worry-consult-family-rate-12plus-four-groups-prefecture-gap",
+      "title": "悩みが多い県ほど家族に相談しない？鹿児島県の逆転",
+      "href": "/blog/worry-consult-family-rate-12plus-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "stress-or-worry-rate-12plus",
+        "worry-consult-family-rate-12plus"
+      ],
+      "tagIds": []
     }
   ]
 }

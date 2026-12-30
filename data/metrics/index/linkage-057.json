@@ -957,6 +957,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:akita-census-population-change-rate-5y-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-commuter-ratio-to-other-municipalities-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commuter-ratio-from-other-municipalities-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
@@ -974,6 +982,18 @@
         },
         {
           "pageId": "blog:in-prefecture-employed-people-ratio-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-commuter-ratio-to-other-municipalities-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-commuter-ratio-to-other-municipalities-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-commuter-ratio-to-other-municipalities-two-indicators",
           "kind": "blog"
         },
         {
@@ -1378,6 +1398,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:day-service-staff-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:special-nursing-home-staff-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:day-service-staff-count",
           "kind": "ranking"
@@ -2050,6 +2078,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:miyagi-dwellings-built-2011-2015-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:dwellings-built-2011-2015",
           "kind": "municipality-ranking"
         },
@@ -2450,6 +2482,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:elderly-workers-ratio-top100-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:elderly-workers-ratio-turnaround-year-prefecture-gap",
           "kind": "blog"
         },
@@ -2773,6 +2809,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:financial-assets-balance-savings-balance-worker-four-groups-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:financial-assets-balance-savings-balance-worker-households",
           "kind": "municipality-ranking"
         },
@@ -2850,6 +2890,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:apparel-retail-floor-area-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-retail-floor-area-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:food-retail-floor-area",
           "kind": "ranking"
@@ -3363,6 +3411,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:general-clinic-count-gastroenterological-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-clinic-count-gastroenterological-medicine",
           "kind": "ranking"
@@ -4903,6 +4955,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:discharged-patients-psychiatric-hospital-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:outpatient-patient-days-psychiatric-hospital-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:outpatient-patient-days-psychiatric-hospital",
           "kind": "ranking"
         }
@@ -5294,6 +5354,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:population-age-6-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:population-age-6",
           "kind": "ranking"
@@ -6195,6 +6259,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:private-life-insurance-in-force-count-individual",
           "kind": "ranking"
         }
@@ -6942,6 +7010,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:school-education-cost-per-pupil-kindergarten-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:school-education-cost-per-pupil-junior-high",
           "kind": "ranking"
         }
@@ -7216,6 +7288,18 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:hiroshima-net-migration-aged-20s-female-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tatami-per-main-household-owner-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tatami-per-main-household-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:tatami-per-main-household-rented",
           "kind": "municipality-ranking"
@@ -7629,6 +7713,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:sports-park-area-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:urban-planning-area-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:urban-green-space-area",
           "kind": "ranking"
         }
@@ -7851,6 +7943,14 @@
         {
           "pageId": "area-theme:47000:daily-time-use",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:media-avg-time-male-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:secondary-activity-avg-time-male-rank-shift-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:work-avg-time-male",

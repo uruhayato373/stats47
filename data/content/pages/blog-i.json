@@ -2,6 +2,69 @@
   "version": 1,
   "pages": [
     {
+      "id": "blog:ibaraki-arrivals-from-abroad-municipal-gap",
+      "kind": "blog",
+      "key": "ibaraki-arrivals-from-abroad-municipal-gap",
+      "title": "茨城県で国外からの転入が多い利根町、県内の差は？",
+      "href": "/blog/ibaraki-arrivals-from-abroad-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "arrivals-from-abroad",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-census-population-change-5y-municipalities",
+      "kind": "blog",
+      "key": "ibaraki-census-population-change-5y-municipalities",
+      "title": "茨城県で人口が増えたのは4市町だけ？つくば市の伸び",
+      "href": "/blog/ibaraki-census-population-change-5y-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-5y"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-commuter-ratio-from-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "ibaraki-commuter-ratio-from-other-municipalities-two-indicators",
+      "title": "茨城県の通勤者比率と転出率、県内と全国で並びが違う?",
+      "href": "/blog/ibaraki-commuter-ratio-from-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-from-other-municipalities",
+        "moving-out-rate-japanese"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-elementary-school-children-count-municipalities",
+      "kind": "blog",
+      "key": "ibaraki-elementary-school-children-count-municipalities",
+      "title": "茨城県の人口比で小学生が最も多いのはつくばみらい市？",
+      "href": "/blog/ibaraki-elementary-school-children-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-children-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "ibaraki-fiscal-strength-index-municipal-gap",
+      "title": "茨城県の市町村、財政力の差は全国より大きいか",
+      "href": "/blog/ibaraki-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ibaraki-food-culture",
       "kind": "blog",
       "key": "ibaraki-food-culture",
@@ -39,6 +102,18 @@
       ]
     },
     {
+      "id": "blog:ibaraki-hospital-bed-count-municipalities",
+      "kind": "blog",
+      "key": "ibaraki-hospital-bed-count-municipalities",
+      "title": "茨城県で病院の病床が0床の市町村はどこ？",
+      "href": "/blog/ibaraki-hospital-bed-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "hospital-bed-count-city"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ibaraki-migration-flow",
       "kind": "blog",
       "key": "ibaraki-migration-flow",
@@ -47,6 +122,52 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-occupation-engineer-workers-municipalities",
+      "kind": "blog",
+      "key": "ibaraki-occupation-engineer-workers-municipalities",
+      "title": "茨城県で技術者が多く住む市町村は？東海村が県内最高",
+      "href": "/blog/ibaraki-occupation-engineer-workers-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "occupation-engineer-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-transport-postal-private-establishments-municipal-gap",
+      "kind": "blog",
+      "key": "ibaraki-transport-postal-private-establishments-municipal-gap",
+      "title": "茨城県の運輸業事業所は神栖市が最多？市町村の差",
+      "href": "/blog/ibaraki-transport-postal-private-establishments-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "transport-postal-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ibaraki-vs-tochigi-comparison",
+      "kind": "blog",
+      "key": "ibaraki-vs-tochigi-comparison",
+      "title": "茨城県と栃木県はどこが違い、どこが似ているか？",
+      "href": "/blog/ibaraki-vs-tochigi-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "annual-sunshine-duration",
+        "commute-avg-time-male",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "manufacturing-shipment-amount",
+        "owner-occupied-housing-ratio",
+        "vacant-housing-rate"
       ],
       "tagIds": []
     },
@@ -106,6 +227,19 @@
         "tag:gender-gap",
         "tag:media-exposure"
       ]
+    },
+    {
+      "id": "blog:icu-bed-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "icu-bed-count-rank-shift-prefecture-gap",
+      "title": "三重県はICUの病床数32位、NICUは16位？",
+      "href": "/blog/icu-bed-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "icu-bed-count",
+        "nicu-bed-count"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:in-pref-university-entrance-ratio-by-highschool-four-groups-prefecture-gap",
@@ -596,6 +730,24 @@
       ]
     },
     {
+      "id": "blog:income-quintile-savings-and-debt",
+      "kind": "blog",
+      "key": "income-quintile-savings-and-debt",
+      "title": "年収が高い世帯ほど、貯金も借金も多いのか",
+      "href": "/blog/income-quintile-savings-and-debt",
+      "published": true,
+      "rankingKeys": [
+        "liabilities-balance-multi-person-households"
+      ],
+      "tagIds": [
+        "tag:household-finance",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-9503fba9c3be",
+        "tag:t-4af22cb33c93",
+        "tag:savings"
+      ]
+    },
+    {
       "id": "blog:income-quintile-share-shift",
       "kind": "blog",
       "key": "income-quintile-share-shift",
@@ -689,6 +841,19 @@
       "rankingKeys": [
         "induced-housing-standard-households",
         "rooms-per-main-household"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:induced-stillbirth-rate-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "induced-stillbirth-rate-difference-prefecture-gap",
+      "title": "人工死産率は死産全体の何割を占める？",
+      "href": "/blog/induced-stillbirth-rate-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "induced-stillbirth-rate",
+        "stillbirth-rate"
       ],
       "tagIds": []
     },
@@ -961,6 +1126,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:information-communication-private-net-value-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "information-communication-private-net-value-four-groups-prefecture-gap",
+      "title": "情報通信業は東京都が奈良県の1413.70倍、複合サービスは？",
+      "href": "/blog/information-communication-private-net-value-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "compound-services-private-net-value-added",
+        "information-communication-private-net-value-added"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:information-communication-private-sales-top10-overlap-prefecture-gap",
       "kind": "blog",
       "key": "information-communication-private-sales-top10-overlap-prefecture-gap",
@@ -1121,6 +1299,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:insecticide-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "insecticide-consumption-expenditure-top-prefecture-history",
+      "title": "殺虫・防虫剤支出の1位は25年で22回交代したのか？",
+      "href": "/blog/insecticide-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "insecticide-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:instant-noodles-consumption-prefecture-gap",
       "kind": "blog",
       "key": "instant-noodles-consumption-prefecture-gap",
@@ -1160,6 +1350,32 @@
       "rankingKeys": [
         "instant-noodles-consumption-expenditure",
         "instant-noodles-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:institutional-households-similar-pairs-basics",
+      "kind": "blog",
+      "key": "institutional-households-similar-pairs-basics",
+      "title": "施設等の世帯数が近い県、核家族以外の世帯数も近い？",
+      "href": "/blog/institutional-households-similar-pairs-basics",
+      "published": true,
+      "rankingKeys": [
+        "institutional-households",
+        "non-nuclear-family-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:insurance-premiums-worker-households-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "insurance-premiums-worker-households-top10-overlap-prefecture-gap",
+      "title": "保険料が高い広島市の世帯は、保険金では17位？",
+      "href": "/blog/insurance-premiums-worker-households-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "insurance-premiums-worker-households",
+        "insurance-proceeds-worker-households"
       ],
       "tagIds": []
     },
@@ -1267,6 +1483,18 @@
       "rankingKeys": [
         "intellectual-disability-certificates-issued",
         "intellectual-disability-rehabilitation-center-cases"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:interest-tax-grant-municipal-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "interest-tax-grant-municipal-five-year-change-prefecture-gap",
+      "title": "利子割交付金は5年で全県が減少、東京都だけ3.7%減",
+      "href": "/blog/interest-tax-grant-municipal-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "interest-tax-grant-municipal"
       ],
       "tagIds": []
     },
@@ -1390,6 +1618,44 @@
       "tagIds": []
     },
     {
+      "id": "blog:ishikawa-census-population-change-rate-5y-municipal-gap",
+      "kind": "blog",
+      "key": "ishikawa-census-population-change-rate-5y-municipal-gap",
+      "title": "石川県で5年に人口が最も減った珠洲市は何％減？",
+      "href": "/blog/ishikawa-census-population-change-rate-5y-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-rate-5y"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ishikawa-commuter-ratio-from-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "ishikawa-commuter-ratio-from-other-municipalities-two-indicators",
+      "title": "石川県の通勤者比率と30代転入超過は並ぶのか",
+      "href": "/blog/ishikawa-commuter-ratio-from-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-from-other-municipalities",
+        "net-migration-aged-30s"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ishikawa-employed-people-ratio-secondary-two-indicators",
+      "kind": "blog",
+      "key": "ishikawa-employed-people-ratio-secondary-two-indicators",
+      "title": "石川県の製造業の町、子どもの転入は増えるのか？",
+      "href": "/blog/ishikawa-employed-people-ratio-secondary-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-secondary",
+        "net-migration-aged-0-14"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ishikawa-food-culture",
       "kind": "blog",
       "key": "ishikawa-food-culture",
@@ -1431,6 +1697,19 @@
       ]
     },
     {
+      "id": "blog:ishikawa-integrated-kindergarten-enrollment-municipalities",
+      "kind": "blog",
+      "key": "ishikawa-integrated-kindergarten-enrollment-municipalities",
+      "title": "石川県のこども園在園者、野々市市が県内最多？",
+      "href": "/blog/ishikawa-integrated-kindergarten-enrollment-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "integrated-kindergarten-enrollment",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ishikawa-migration-flow",
       "kind": "blog",
       "key": "ishikawa-migration-flow",
@@ -1450,6 +1729,63 @@
       "href": "/blog/ishikawa-municipal-finance",
       "published": true,
       "rankingKeys": [],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ishikawa-municipal-general-administration-staff-municipal-gap",
+      "kind": "blog",
+      "key": "ishikawa-municipal-general-administration-staff-municipal-gap",
+      "title": "石川県の職員数、能登町は県内最少の約3.9倍？",
+      "href": "/blog/ishikawa-municipal-general-administration-staff-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "municipal-general-administration-staff",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ishikawa-vacant-housing-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "ishikawa-vacant-housing-ratio-municipal-gap",
+      "title": "石川県で空き家比率が最も高い志賀町、県内の差は？",
+      "href": "/blog/ishikawa-vacant-housing-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "vacant-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ishikawa-vs-fukui-comparison",
+      "kind": "blog",
+      "key": "ishikawa-vs-fukui-comparison",
+      "title": "石川県と福井県で外国人宿泊者数は約24倍の差",
+      "href": "/blog/ishikawa-vs-fukui-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "annual-income-per-household",
+        "commute-avg-time-male",
+        "forest-area-ratio",
+        "manufacturing-shipment-amount",
+        "owner-occupied-housing-ratio",
+        "ratio-65-plus",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ishikawa-young-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "ishikawa-young-population-ratio-municipal-gap",
+      "title": "石川県の子ども割合、川北町から能登へ低くなる？",
+      "href": "/blog/ishikawa-young-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "young-population-ratio"
+      ],
       "tagIds": []
     },
     {
@@ -1494,6 +1830,19 @@
         "tag:industrial-structure",
         "tag:regional-disparity"
       ]
+    },
+    {
+      "id": "blog:iwate-census-population-change-5y-two-indicators",
+      "kind": "blog",
+      "key": "iwate-census-population-change-5y-two-indicators",
+      "title": "岩手県は人口減が小さい町ほど賃貸空き家が少ないか",
+      "href": "/blog/iwate-census-population-change-5y-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-5y",
+        "vacant-housing-rate-for-rent"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:iwate-food-culture",
@@ -1585,6 +1934,84 @@
         "tag:t-c96f4a9334c1",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:iwate-geriatric-health-facility-capacity-municipalities",
+      "kind": "blog",
+      "key": "iwate-geriatric-health-facility-capacity-municipalities",
+      "title": "岩手県の老健の定員、ゼロの町は紫波町だけ？",
+      "href": "/blog/iwate-geriatric-health-facility-capacity-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "geriatric-health-facility-capacity",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:iwate-manufacturing-shipment-amount-municipalities",
+      "kind": "blog",
+      "key": "iwate-manufacturing-shipment-amount-municipalities",
+      "title": "岩手県の人口当たり製造品出荷額、金ケ崎町は突出する？",
+      "href": "/blog/iwate-manufacturing-shipment-amount-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "manufacturing-shipment-amount",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:iwate-migration-flow",
+      "kind": "blog",
+      "key": "iwate-migration-flow",
+      "title": "岩手県は転出超過、増える相手は三重県と秋田県",
+      "href": "/blog/iwate-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:iwate-nursery-facility-count-municipal-gap",
+      "kind": "blog",
+      "key": "iwate-nursery-facility-count-municipal-gap",
+      "title": "岩手県の保育所等数、中央値は全国並みなのに県内の差は最大",
+      "href": "/blog/iwate-nursery-facility-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "nursery-facility-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:iwate-physicians-in-medical-facilities-municipalities",
+      "kind": "blog",
+      "key": "iwate-physicians-in-medical-facilities-municipalities",
+      "title": "矢巾町は全国3番目、岩手県の医師数はどう読むか",
+      "href": "/blog/iwate-physicians-in-medical-facilities-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "physicians-in-medical-facilities",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:iwate-social-welfare-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "iwate-social-welfare-expense-municipal-municipal-gap",
+      "title": "岩手県の社会福祉費、一戸町は最少の2.38倍",
+      "href": "/blog/iwate-social-welfare-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "social-welfare-expense-municipal"
+      ],
+      "tagIds": []
     }
   ]
 }

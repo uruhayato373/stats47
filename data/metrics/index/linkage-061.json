@@ -560,6 +560,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:deep-fried-fish-cake-consumption-expenditure-turnaround-year-prefectures",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:ehime-food-culture",
           "kind": "blog"
         },
@@ -962,6 +966,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:employment-insurance-job-seeker-benefit-amount",
           "kind": "ranking"
         }
@@ -996,6 +1004,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:female-parttime-workers-count-upto2019-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:female-parttime-workers-count-upto2019",
           "kind": "ranking"
@@ -2043,6 +2055,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:golf-course-count-private-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:golf-driving-range-count-private",
           "kind": "ranking"
         }
@@ -2187,6 +2203,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:health-consumables-consumption-expenditure-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:health-consumables-consumption-expenditure",
           "kind": "ranking"
@@ -3476,6 +3496,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:housing-land-liabilities-two-or-more-person-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:life-insurance-two-or-more-person-households-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:life-insurance-two-or-more-person-households-national-household-survey",
           "kind": "ranking"
         }
@@ -3644,7 +3672,15 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:fukushima-census-population-change-5y-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:medical-facility-within-500m-household-ratio-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-medical-facility-within-500m-household-ratio-municipal-gap",
           "kind": "blog"
         },
         {
@@ -4369,6 +4405,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:museum-staff-full-time-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:museum-staff-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:museum-staff",
           "kind": "ranking"
@@ -5433,6 +5477,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:public-assistance-actual-households-sick-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:public-assistance-actual-households-sick-disabled",
           "kind": "ranking"
         },
@@ -5505,6 +5553,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:public-multipurpose-sports-ground-count-per-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:public-multipurpose-sports-ground-count-per-million",
           "kind": "ranking"
@@ -6956,6 +7008,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:tatami-per-household-member-households-in-non-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:tatami-per-rented-dwelling-long-term-rank-shift-prefecture-gap",
           "kind": "blog"
         },
@@ -7329,6 +7385,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:university-students-national-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:university-students-national",
           "kind": "ranking"
         }
@@ -7367,6 +7427,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:use-district-area-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:use-district-area",
           "kind": "municipality-ranking"

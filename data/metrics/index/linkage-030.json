@@ -813,6 +813,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:average-life-expectancy-male-top10-overlap-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:life-expectancy-65-male-difference-basics",
           "kind": "blog"
         },
@@ -1204,6 +1208,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:carrot-harvest-volume-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:daikon-harvest-volume",
           "kind": "ranking"
@@ -3098,6 +3106,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:elementary-school-classes-single-grade-public-four-groups-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-classes-special-needs-public-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:elementary-school-classes-single-grade-public",
           "kind": "ranking"
         }
@@ -3331,6 +3347,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:fire-dispatch-count-fire-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:fire-dispatch-for-building-fire-count-per-100k-number-one-history-prefecture-gap",
           "kind": "blog"
@@ -4856,6 +4876,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:community-center-staff-full-time-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:library-books-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
@@ -5153,6 +5177,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:media-avg-time-male-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:media-avg-time-male",
           "kind": "ranking"
         },
@@ -5193,6 +5221,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:museum-staff-full-time-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:museum-staff-full-time",
           "kind": "ranking"
@@ -5794,6 +5826,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:number-of-establishments-medical-welfare-top100-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:number-of-establishments-medical-welfare",
           "kind": "municipality-ranking"
         },
@@ -5844,6 +5880,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:occupation-writer-artist-entertainer-workers-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-writer-artist-entertainer-workers-similar-size-cities",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:occupation-writer-artist-entertainer-workers-top100-municipalities-prefecture-gap",
           "kind": "blog"
@@ -6291,6 +6335,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:patient-survey-outpatients-malignant-neoplasm-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:patient-survey-outpatients-malignant-neoplasm-facility-location",
           "kind": "ranking"
@@ -7578,6 +7626,10 @@
       "consumers": [
         {
           "pageId": "blog:child-welfare-expense-municipal-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-social-welfare-expense-municipal-municipal-gap",
           "kind": "blog"
         },
         {

@@ -582,6 +582,110 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-clinic-bed-count-public-interest-medical-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-bed-count-public-interest-medical-similar-pairs-prefecture-gap",
+      "title": "診療所病床が近い県で、病院病床は何床違う？",
+      "href": "/blog/general-clinic-bed-count-public-interest-medical-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-bed-count-public-interest-medical-institutions",
+        "general-hospital-bed-count-public-medical-institutions"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-anal-surgery-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-anal-surgery-size-comparison-prefecture-gap",
+      "title": "肛門外科の診療所と病院、高知県だけ病院が14施設多い",
+      "href": "/blog/general-clinic-count-anal-surgery-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-anal-surgery",
+        "general-hospital-count-anal-surgery"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-anesthesiology-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-anesthesiology-size-comparison-prefecture-gap",
+      "title": "麻酔科の診療所と病院、最も病院寄りは新潟県の0.24倍",
+      "href": "/blog/general-clinic-count-anesthesiology-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-anesthesiology",
+        "general-hospital-count-anesthesiology"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-breast-surgery-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-breast-surgery-size-comparison-prefecture-gap",
+      "title": "乳腺外科の診療所数、病院を上回る県は何地域？",
+      "href": "/blog/general-clinic-count-breast-surgery-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-breast-surgery",
+        "general-hospital-count-breast-surgery"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-cardiovascular-medicine-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-cardiovascular-medicine-size-comparison-prefecture-gap",
+      "title": "循環器内科の診療所と病院、数が逆転する県はどこ？",
+      "href": "/blog/general-clinic-count-cardiovascular-medicine-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-cardiovascular-medicine",
+        "general-hospital-count-cardiovascular-medicine"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-cosmetic-surgery-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-cosmetic-surgery-similar-pairs-prefecture-gap",
+      "title": "美容外科が同数でも、肛門外科は36施設違う？",
+      "href": "/blog/general-clinic-count-cosmetic-surgery-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-anal-surgery",
+        "general-clinic-count-cosmetic-surgery"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-dermatology-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-dermatology-size-comparison-prefecture-gap",
+      "title": "皮膚科の診療所は病院の何倍あるのか？",
+      "href": "/blog/general-clinic-count-dermatology-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-dermatology",
+        "general-hospital-count-dermatology"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-diabetes-metabolic-medicine-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-diabetes-metabolic-medicine-size-comparison-prefecture-gap",
+      "title": "糖尿病内科は病院より診療所が多い？高知県だけ逆",
+      "href": "/blog/general-clinic-count-diabetes-metabolic-medicine-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-diabetes-metabolic-medicine",
+        "general-hospital-count-diabetes-metabolic-medicine"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-clinic-count-five-year-change-prefecture-gap",
       "kind": "blog",
       "key": "general-clinic-count-five-year-change-prefecture-gap",
@@ -590,6 +694,45 @@
       "published": true,
       "rankingKeys": [
         "general-clinic-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-gastroenterological-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-gastroenterological-size-comparison-prefecture-gap",
+      "title": "消化器内科の診療所数は病院の最大7.45倍",
+      "href": "/blog/general-clinic-count-gastroenterological-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-gastroenterological-medicine",
+        "general-hospital-count-gastroenterological-medicine"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-gastroenterological-surgery-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-gastroenterological-surgery-size-comparison-prefecture-gap",
+      "title": "消化器外科の診療所は病院より少ない？静岡県など4県は逆",
+      "href": "/blog/general-clinic-count-gastroenterological-surgery-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-gastroenterological-surgery",
+        "general-hospital-count-gastroenterological-surgery"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-gynecology-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-gynecology-similar-pairs-prefecture-gap",
+      "title": "婦人科の診療所数が近い県でも産婦人科は41施設違う？",
+      "href": "/blog/general-clinic-count-gynecology-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-gynecology",
+        "general-clinic-count-obstetrics-gynecology"
       ],
       "tagIds": []
     },
@@ -672,6 +815,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-clinic-count-ophthalmology-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-ophthalmology-four-groups-prefecture-gap",
+      "title": "眼科診療所は多いのに放射線科が少ない県はどこ？",
+      "href": "/blog/general-clinic-count-ophthalmology-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-ophthalmology",
+        "general-clinic-count-radiology"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-clinic-count-orthopedics-size-comparison-prefecture-gap",
       "kind": "blog",
       "key": "general-clinic-count-orthopedics-size-comparison-prefecture-gap",
@@ -698,6 +854,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-clinic-count-plastic-surgery-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-plastic-surgery-difference-prefecture-gap",
+      "title": "形成外科の標榜は診療所と病院のどちらが多い？",
+      "href": "/blog/general-clinic-count-plastic-surgery-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-plastic-surgery",
+        "general-hospital-count-plastic-surgery"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-clinic-count-psychiatry-size-comparison-prefecture-gap",
       "kind": "blog",
       "key": "general-clinic-count-psychiatry-size-comparison-prefecture-gap",
@@ -711,6 +880,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-clinic-count-radiology-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-radiology-size-comparison-prefecture-gap",
+      "title": "放射線科は診療所が病院を上回る県、和歌山県は2.76倍？",
+      "href": "/blog/general-clinic-count-radiology-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-radiology",
+        "general-hospital-count-radiology"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-clinic-count-rehabilitation-size-comparison-prefecture-gap",
       "kind": "blog",
       "key": "general-clinic-count-rehabilitation-size-comparison-prefecture-gap",
@@ -720,6 +902,32 @@
       "rankingKeys": [
         "general-clinic-count-rehabilitation",
         "general-hospital-count-rehabilitation"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-respiratory-medicine-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-respiratory-medicine-rank-shift-prefecture-gap",
+      "title": "呼吸器内科の診療所と病院、高知県は順位が27も違う?",
+      "href": "/blog/general-clinic-count-respiratory-medicine-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-respiratory-medicine",
+        "general-hospital-count-respiratory-medicine"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-clinic-count-rheumatology-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "general-clinic-count-rheumatology-rank-shift-prefecture-gap",
+      "title": "リウマチ科の診療所は三重県が14位、病院は34位？",
+      "href": "/blog/general-clinic-count-rheumatology-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-rheumatology",
+        "general-hospital-count-rheumatology"
       ],
       "tagIds": []
     },
@@ -814,6 +1022,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-furniture-group-consumption-expenditure-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "general-furniture-group-consumption-expenditure-four-groups-prefecture-gap",
+      "title": "一般家具の支出2位の高知市、他の家具は41位？",
+      "href": "/blog/general-furniture-group-consumption-expenditure-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-furniture-group-consumption-expenditure",
+        "other-furniture-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-hospital-assistant-nurse-count-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "general-hospital-assistant-nurse-count-difference-prefecture-gap",
+      "title": "准看護師は診療所が多い？45地域で病院を上回る",
+      "href": "/blog/general-hospital-assistant-nurse-count-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-assistant-nurse-count",
+        "general-hospital-assistant-nurse-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-hospital-avg-length-of-stay-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "general-hospital-avg-length-of-stay-peak-year-prefecture-gap",
@@ -866,6 +1100,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-hospital-bed-count-public-interest-change-direction-basics",
+      "kind": "blog",
+      "key": "general-hospital-bed-count-public-interest-change-direction-basics",
+      "title": "公的病床は公立と同じ向きに動く？茨城県は逆行",
+      "href": "/blog/general-hospital-bed-count-public-interest-change-direction-basics",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-bed-count-public-interest-medical-institutions",
+        "general-hospital-bed-count-public-medical-institutions"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-hospital-bed-count-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "general-hospital-bed-count-similar-pairs-prefecture-gap",
@@ -887,6 +1134,18 @@
       "published": true,
       "rankingKeys": [
         "general-hospital-bed-occupancy-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-hospital-count-emergency-medicine-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "general-hospital-count-emergency-medicine-five-year-change-prefecture-gap",
+      "title": "救急科を掲げる病院は5年で増えた？東京都は103施設",
+      "href": "/blog/general-hospital-count-emergency-medicine-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-count-emergency-medicine"
       ],
       "tagIds": []
     },
@@ -1004,6 +1263,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:general-hospital-dentist-count-fulltime-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "general-hospital-dentist-count-fulltime-four-groups-prefecture-gap",
+      "title": "歯科医師は病院と診療所で多い県が違う？",
+      "href": "/blog/general-hospital-dentist-count-fulltime-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-clinic-dentist-count-fulltime",
+        "general-hospital-dentist-count-fulltime"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-hospital-nurse-count-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "general-hospital-nurse-count-difference-prefecture-gap",
+      "title": "病院の看護師数は准看護師の何倍？最大は滋賀県",
+      "href": "/blog/general-hospital-nurse-count-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-hospital-assistant-nurse-count",
+        "general-hospital-nurse-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:general-household-members-outside-dwellings-top100-municipalities-prefecture-gap",
       "kind": "blog",
       "key": "general-household-members-outside-dwellings-top100-municipalities-prefecture-gap",
@@ -1054,6 +1339,18 @@
       "rankingKeys": [
         "general-households",
         "households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:general-passport-issuance-count-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "general-passport-issuance-count-five-year-change-prefecture-gap",
+      "title": "パスポート発行件数、東京都の減り方は小さいのか？",
+      "href": "/blog/general-passport-issuance-count-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "general-passport-issuance-count"
       ],
       "tagIds": []
     },
@@ -1686,6 +1983,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:geriatric-health-facility-staff-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "geriatric-health-facility-staff-top10-overlap-prefecture-gap",
+      "title": "老健の従事者数、香川県は40位なのに療養型では3位？",
+      "href": "/blog/geriatric-health-facility-staff-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "geriatric-health-facility-staff",
+        "long-term-care-medical-facility-staff-fulltime"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-census-population-change-rate-5y-two-indicators",
+      "kind": "blog",
+      "key": "gifu-census-population-change-rate-5y-two-indicators",
+      "title": "岐阜県の人口減と賃貸空き家率は逆の並び？",
+      "href": "/blog/gifu-census-population-change-rate-5y-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-rate-5y",
+        "vacant-housing-rate-for-rent"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-elderly-single-households-male-municipal-gap",
+      "kind": "blog",
+      "key": "gifu-elderly-single-households-male-municipal-gap",
+      "title": "岐阜県の高齢男性の一人暮らしは郡上市が最多",
+      "href": "/blog/gifu-elderly-single-households-male-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "elderly-single-households-male",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:gifu-food-culture",
       "kind": "blog",
       "key": "gifu-food-culture",
@@ -1720,6 +2056,90 @@
         "tag:food-culture",
         "tag:t-722cf2d6c6ae"
       ]
+    },
+    {
+      "id": "blog:gifu-habitable-area-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "gifu-habitable-area-ratio-municipal-gap",
+      "title": "岐阜県の可住地割合、羽島市の100％から下はどこまで？",
+      "href": "/blog/gifu-habitable-area-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "habitable-area-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-japanese-movers-out-municipal-gap",
+      "kind": "blog",
+      "key": "gifu-japanese-movers-out-municipal-gap",
+      "title": "岐阜県の転出は岐南町が最多で最小の2.1倍",
+      "href": "/blog/gifu-japanese-movers-out-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "japanese-movers-out",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-migration-flow",
+      "kind": "blog",
+      "key": "gifu-migration-flow",
+      "title": "岐阜県の転出超過は愛知県と東京都が中心なのか",
+      "href": "/blog/gifu-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-public-nursery-facility-count-municipalities",
+      "kind": "blog",
+      "key": "gifu-public-nursery-facility-count-municipalities",
+      "title": "岐阜県の公営保育所、揖斐川町は31.48所でゼロの町も",
+      "href": "/blog/gifu-public-nursery-facility-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-nursery-facility-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-vs-mie-comparison",
+      "kind": "blog",
+      "key": "gifu-vs-mie-comparison",
+      "title": "岐阜県と三重県は森林と外国人宿泊で何が違う?",
+      "href": "/blog/gifu-vs-mie-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "manufacturing-shipment-amount",
+        "ratio-65-plus",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gifu-workers-in-own-municipality-municipalities",
+      "kind": "blog",
+      "key": "gifu-workers-in-own-municipality-municipalities",
+      "title": "岐阜県で地元で働く人が最も多い市は高山市か？",
+      "href": "/blog/gifu-workers-in-own-municipality-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "workers-in-own-municipality"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:gini-coefficient-disposable-income-difference-prefecture-gap",
@@ -1807,6 +2227,19 @@
       "rankingKeys": [
         "gloves-consumption-expenditure",
         "gloves-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:golf-course-count-private-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "golf-course-count-private-size-comparison-prefecture-gap",
+      "title": "東京都のゴルフ場数は練習場の0.43倍にとどまる",
+      "href": "/blog/golf-course-count-private-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "golf-course-count-private",
+        "golf-driving-range-count-private"
       ],
       "tagIds": []
     },
@@ -1924,6 +2357,19 @@
       "rankingKeys": [
         "good-self-rated-health-rate-6plus",
         "stress-or-worry-rate-12plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:goods-services-expense-municipal-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "goods-services-expense-municipal-difference-prefecture-gap",
+      "title": "市町村の物件費は土木費より多い？差は東京都が最大",
+      "href": "/blog/goods-services-expense-municipal-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "civil-engineering-expense-municipal",
+        "goods-services-expense-municipal"
       ],
       "tagIds": []
     },
@@ -2064,6 +2510,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap",
+      "title": "温室効果ガス排出量が増えた県は？5年で45県は減少",
+      "href": "/blog/greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "greenhouse-gas-calculated-emissions"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:greenway-area-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "greenway-area-similar-pairs-prefecture-gap",
+      "title": "緑道面積が近い県で街区公園は最大327.4ha違う？",
+      "href": "/blog/greenway-area-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "block-park-area",
+        "greenway-area"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:grilled-eel-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "grilled-eel-consumption-expenditure-prefecture-gap",
@@ -2101,6 +2572,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:ground-meat-consumption-expenditure-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "ground-meat-consumption-expenditure-long-term-prefecture-gap",
+      "title": "合いびき肉の支出、25年で市どうしの差は広がった？",
+      "href": "/blog/ground-meat-consumption-expenditure-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "ground-meat-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:ground-meat-consumption-expenditure-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "ground-meat-consumption-expenditure-similar-pairs-prefecture-gap",
@@ -2127,6 +2610,56 @@
       "tagIds": []
     },
     {
+      "id": "blog:gunma-census-population-change-5y-two-indicators",
+      "kind": "blog",
+      "key": "gunma-census-population-change-5y-two-indicators",
+      "title": "群馬県は通勤が長い市ほど人口が減るのか?",
+      "href": "/blog/gunma-census-population-change-5y-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-5y",
+        "commute-60min-plus-main-household-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-damaged-vacant-housing-ratio-two-indicators",
+      "kind": "blog",
+      "key": "gunma-damaged-vacant-housing-ratio-two-indicators",
+      "title": "群馬県で傷んだ空き家が多い地域は転出も多いのか",
+      "href": "/blog/gunma-damaged-vacant-housing-ratio-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "damaged-vacant-housing-ratio",
+        "moving-out-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-employed-people-ratio-secondary-municipal-gap",
+      "kind": "blog",
+      "key": "gunma-employed-people-ratio-secondary-municipal-gap",
+      "title": "群馬県の第2次産業比率、大泉町は全国で2番目に高い？",
+      "href": "/blog/gunma-employed-people-ratio-secondary-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-secondary"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "gunma-fiscal-strength-index-municipal-gap",
+      "title": "群馬県の市町村で財政力が最も高いのは太田市か",
+      "href": "/blog/gunma-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:gunma-food-culture",
       "kind": "blog",
       "key": "gunma-food-culture",
@@ -2149,6 +2682,44 @@
       ]
     },
     {
+      "id": "blog:gunma-general-clinic-count-per-100km2-two-indicators",
+      "kind": "blog",
+      "key": "gunma-general-clinic-count-per-100km2-two-indicators",
+      "title": "群馬県は診療所が多い所ほど高齢転入が多い?",
+      "href": "/blog/gunma-general-clinic-count-per-100km2-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "general-clinic-count-per-100km2",
+        "net-migration-aged-65-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-golf-course-tax-grant-municipal-municipalities",
+      "kind": "blog",
+      "key": "gunma-golf-course-tax-grant-municipal-municipalities",
+      "title": "群馬県のゴルフ場交付金、甘楽町と0万円の町の差は?",
+      "href": "/blog/gunma-golf-course-tax-grant-municipal-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "golf-course-tax-grant-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-habitable-area-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "gunma-habitable-area-ratio-municipal-gap",
+      "title": "群馬県の可住地面積割合は、市町村でどれだけ違うのか",
+      "href": "/blog/gunma-habitable-area-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "habitable-area-ratio"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:gunma-migration-flow",
       "kind": "blog",
       "key": "gunma-migration-flow",
@@ -2157,6 +2728,44 @@
       "published": true,
       "rankingKeys": [
         "population-migration-inter-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-public-sewer-housing-ratio-municipalities",
+      "kind": "blog",
+      "key": "gunma-public-sewer-housing-ratio-municipalities",
+      "title": "群馬県の下水道接続、中之条町と玉村町は100％と出た",
+      "href": "/blog/gunma-public-sewer-housing-ratio-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "public-sewer-housing-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gunma-retail-annual-sales-municipalities",
+      "kind": "blog",
+      "key": "gunma-retail-annual-sales-municipalities",
+      "title": "群馬県の小売販売額、明和町の低さは町外購買の証拠か",
+      "href": "/blog/gunma-retail-annual-sales-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "retail-annual-sales"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:gymnasium-count-private-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "gymnasium-count-private-size-comparison-prefecture-gap",
+      "title": "体育館の民間が最多の東京都、公共は何位？",
+      "href": "/blog/gymnasium-count-private-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "gymnasium-count-private",
+        "gymnasium-count-public"
       ],
       "tagIds": []
     },

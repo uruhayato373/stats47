@@ -15,6 +15,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:daikon-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "daikon-consumption-expenditure-top-prefecture-history",
+      "title": "だいこんへの支出の1位は25年で22回交代？",
+      "href": "/blog/daikon-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "daikon-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:daikon-consumption-quantity-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "daikon-consumption-quantity-long-term-growth-prefecture-gap",
@@ -173,6 +185,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:dairy-eggs-group-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "dairy-eggs-group-consumption-expenditure-turnaround-year-prefectures",
+      "title": "乳卵類への支出は2007年の底からどう動いた？",
+      "href": "/blog/dairy-eggs-group-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "dairy-eggs-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dairy-products-group-consumption-expenditure-long-term-prefecture-gap",
       "kind": "blog",
       "key": "dairy-products-group-consumption-expenditure-long-term-prefecture-gap",
@@ -197,6 +221,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:day-rehabilitation-office-count-geriatric-health-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "day-rehabilitation-office-count-geriatric-health-size-comparison-prefecture-gap",
+      "title": "通所リハビリは大阪府と福岡県で医療施設が突出？",
+      "href": "/blog/day-rehabilitation-office-count-geriatric-health-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-rehabilitation-office-count-geriatric-health-facility",
+        "day-rehabilitation-office-count-medical-facility"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-rehabilitation-office-count-medical-facility-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "day-rehabilitation-office-count-medical-facility-size-comparison-prefecture-gap",
+      "title": "通所リハと訪問看護、多い県が入れ替わるのは鹿児島県だけ？",
+      "href": "/blog/day-rehabilitation-office-count-medical-facility-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-rehabilitation-office-count-medical-facility",
+        "home-visit-nursing-station-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:day-rehabilitation-users-geriatric-health-facility-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "day-rehabilitation-users-geriatric-health-facility-peak-year-prefecture-gap",
@@ -205,6 +255,71 @@
       "published": true,
       "rankingKeys": [
         "day-rehabilitation-users-geriatric-health-facility"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-rehabilitation-users-medical-facility-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "day-rehabilitation-users-medical-facility-rank-shift-prefecture-gap",
+      "title": "通所リハは事業所が多い県ほど利用者も多い？",
+      "href": "/blog/day-rehabilitation-users-medical-facility-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-rehabilitation-office-count-medical-facility",
+        "day-rehabilitation-users-medical-facility"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-service-capacity-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "day-service-capacity-difference-prefecture-gap",
+      "title": "通所介護の定員と利用者数の差は県でどう違う？",
+      "href": "/blog/day-service-capacity-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-service-capacity",
+        "day-service-users"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-service-office-count-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "day-service-office-count-size-comparison-prefecture-gap",
+      "title": "デイサービスが訪問介護より多い県は13地域だけ？",
+      "href": "/blog/day-service-office-count-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-service-office-count",
+        "home-visit-care-office-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-service-staff-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "day-service-staff-count-similar-pairs-prefecture-gap",
+      "title": "デイサービスの従事者数が近い県でも事業所数は305所違う？",
+      "href": "/blog/day-service-staff-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-service-office-count",
+        "day-service-staff-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-service-users-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "day-service-users-top10-overlap-prefecture-gap",
+      "title": "通所介護の利用者数、京都府と静岡県で順位が逆転？",
+      "href": "/blog/day-service-users-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-service-users",
+        "home-visit-care-users"
       ],
       "tagIds": []
     },
@@ -296,6 +411,19 @@
       "published": true,
       "rankingKeys": [
         "day-time-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:day-time-population-ratio-vs-elderly-general-worker-old-population-ratio-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "day-time-population-ratio-vs-elderly-general-worker-old-population-ratio-four-groups-prefecture-gap",
+      "title": "昼間人口が多い県ほど高齢労働者も多い？",
+      "href": "/blog/day-time-population-ratio-vs-elderly-general-worker-old-population-ratio-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-time-population-ratio",
+        "elderly-general-worker-old-population-ratio"
       ],
       "tagIds": []
     },
@@ -617,6 +745,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:deep-fried-fish-cake-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "deep-fried-fish-cake-consumption-expenditure-turnaround-year-prefectures",
+      "title": "揚げかまぼこの支出、中央値の底は2021年？25年の推移",
+      "href": "/blog/deep-fried-fish-cake-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "deep-fried-fish-cake-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:delivery-clinic-count-size-comparison-prefecture-gap",
       "kind": "blog",
       "key": "delivery-clinic-count-size-comparison-prefecture-gap",
@@ -805,6 +945,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap",
+      "title": "妊産婦の歯科健診は保健指導の何分の一か？",
+      "href": "/blog/dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-checkup-guidance-person-days-pregnant",
+        "prenatal-postnatal-health-guidance-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dental-checkup-person-days-infants-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-checkup-person-days-infants-rank-shift-prefecture-gap",
+      "title": "乳幼児の歯科健診が多い県は予防処置も多い？",
+      "href": "/blog/dental-checkup-person-days-infants-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-checkup-person-days-infants",
+        "dental-preventive-treatment-person-days-infants"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dental-checkup-person-days-pregnant-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-checkup-person-days-pregnant-top10-overlap-prefecture-gap",
+      "title": "妊産婦の歯科健診1位は東京都、乳幼児の予防処置では？",
+      "href": "/blog/dental-checkup-person-days-pregnant-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-checkup-person-days-pregnant",
+        "dental-preventive-treatment-person-days-infants"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dental-checkup-persons-per-1000-prefecture-gap",
       "kind": "blog",
       "key": "dental-checkup-persons-per-1000-prefecture-gap",
@@ -881,6 +1060,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:dental-clinic-dentist-count-fulltime-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-clinic-dentist-count-fulltime-size-comparison-prefecture-gap",
+      "title": "歯科診療所の歯科医師は全県で病院より多いのか？",
+      "href": "/blog/dental-clinic-dentist-count-fulltime-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-clinic-dentist-count-fulltime",
+        "hospital-dentist-count-fulltime"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dental-clinic-sunday-hours-registered-per-100k-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "dental-clinic-sunday-hours-registered-per-100k-rank-shift-prefecture-gap",
@@ -916,6 +1108,32 @@
       "rankingKeys": [
         "dental-fee-consumption-expenditure",
         "medical-fee-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dental-guidance-person-days-infants-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-guidance-person-days-infants-rank-shift-prefecture-gap",
+      "title": "乳幼児の歯科保健指導、順位が20ずれる3県は？",
+      "href": "/blog/dental-guidance-person-days-infants-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-guidance-person-days-infants",
+        "infant-health-guidance-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dental-guidance-person-days-pregnant-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-guidance-person-days-pregnant-four-groups-prefecture-gap",
+      "title": "妊産婦の歯科健診は多いのに保健指導が少ない香川県",
+      "href": "/blog/dental-guidance-person-days-pregnant-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-checkup-person-days-pregnant",
+        "dental-guidance-person-days-pregnant"
       ],
       "tagIds": []
     },
@@ -991,6 +1209,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:dental-preventive-treatment-person-days-infants-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "dental-preventive-treatment-person-days-infants-rank-shift-prefecture-gap",
+      "title": "乳幼児の歯科予防処置32位、神奈川県の保健指導は3位？",
+      "href": "/blog/dental-preventive-treatment-person-days-infants-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dental-guidance-person-days-infants",
+        "dental-preventive-treatment-person-days-infants"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dental-technician-rate-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "dental-technician-rate-four-groups-prefecture-gap",
@@ -1043,6 +1274,32 @@
       "rankingKeys": [
         "dentists-in-medical-facilities",
         "nurse-count-medical-facilities"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dentists-medical-facilities-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "dentists-medical-facilities-similar-pairs-prefecture-gap",
+      "title": "歯科医師数が近い茨城県と宮城県、産科医師数は19人差？",
+      "href": "/blog/dentists-medical-facilities-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dentists-medical-facilities",
+        "obstetrician-count-medical-facilities"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:department-supermarket-apparel-sales-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "department-supermarket-apparel-sales-difference-prefecture-gap",
+      "title": "衣料品と飲食料品の販売額、47県すべて飲食料品が上回る？",
+      "href": "/blog/department-supermarket-apparel-sales-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "department-supermarket-apparel-sales",
+        "department-supermarket-food-sales"
       ],
       "tagIds": []
     },
@@ -1160,6 +1417,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:deposits-multi-person-households-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "deposits-multi-person-households-four-groups-prefecture-gap",
+      "title": "預貯金が多い県は有価証券も多い？新潟県は例外",
+      "href": "/blog/deposits-multi-person-households-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "deposits-multi-person-households",
+        "securities-multi-person-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:deposits-worker-households-household-survey-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "deposits-worker-households-household-survey-number-one-history-prefecture-gap",
@@ -1181,6 +1451,19 @@
       "rankingKeys": [
         "deposits-worker-households-household-survey",
         "regular-income-worker-households-kakei"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:deposits-worker-households-national-household-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "deposits-worker-households-national-household-four-groups-prefecture-gap",
+      "title": "預貯金は所得が高い県ほど多い？岩手県と長崎県の逆転",
+      "href": "/blog/deposits-worker-households-national-household-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "deposits-worker-households-national-household-survey",
+        "disposable-income-worker-households-national-household-survey"
       ],
       "tagIds": []
     },
@@ -1365,6 +1648,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap",
+      "title": "小学校43位でも中学校は100％、新潟県のデジタル教科書",
+      "href": "/blog/digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "digital-textbook-deployment-rate-elementary",
+        "digital-textbook-deployment-rate-junior-high"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:digital-textbook-deployment-rate-high-school-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "digital-textbook-deployment-rate-high-school-four-groups-prefecture-gap",
+      "title": "高校のデジタル教科書、装置100％の栃木県は39位？",
+      "href": "/blog/digital-textbook-deployment-rate-high-school-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "digital-textbook-deployment-rate-high-school",
+        "large-display-classroom-rate-high-school"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:digital-textbook-deployment-rate-junior-high-middle-half-prefecture-gap",
+      "kind": "blog",
+      "key": "digital-textbook-deployment-rate-junior-high-middle-half-prefecture-gap",
+      "title": "デジタル教科書の整備率、高校の県間差は中学校の何倍？",
+      "href": "/blog/digital-textbook-deployment-rate-junior-high-middle-half-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "digital-textbook-deployment-rate-high-school",
+        "digital-textbook-deployment-rate-junior-high"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dining-out-expenditure-ranking",
       "kind": "blog",
       "key": "dining-out-expenditure-ranking",
@@ -1464,6 +1786,19 @@
         "tag:t-1278c351fdd5",
         "tag:t-3a424303c0c8"
       ]
+    },
+    {
+      "id": "blog:disaster-housing-loss-count-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "disaster-housing-loss-count-difference-prefecture-gap",
+      "title": "災害住宅戸数は全県で滅失住宅戸数より少ないのか",
+      "href": "/blog/disaster-housing-loss-count-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "disaster-housing-loss-count",
+        "housing-loss-count"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:disaster-recovery-cost-outmigration",
@@ -1575,6 +1910,45 @@
       "tagIds": []
     },
     {
+      "id": "blog:discharged-patients-psychiatric-hospital-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "discharged-patients-psychiatric-hospital-change-direction-prefecture-gap",
+      "title": "精神科病院の退院患者数、減った県で外来は増えたか？",
+      "href": "/blog/discharged-patients-psychiatric-hospital-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "discharged-patients-psychiatric-hospital",
+        "outpatient-patient-days-psychiatric-hospital"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dispatched-workers-municipal-range",
+      "kind": "blog",
+      "key": "dispatched-workers-municipal-range",
+      "title": "派遣社員の多さ、同じ県でどこまで違う？",
+      "href": "/blog/dispatched-workers-municipal-range",
+      "published": true,
+      "rankingKeys": [
+        "dispatched-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dispatched-workers-municipalities-per-capita",
+      "kind": "blog",
+      "key": "dispatched-workers-municipalities-per-capita",
+      "title": "派遣社員が人口比で多い町は、総数の上位と違うのか？",
+      "href": "/blog/dispatched-workers-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "dispatched-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dispatched-workers-similar-size-cities-basics",
       "kind": "blog",
       "key": "dispatched-workers-similar-size-cities-basics",
@@ -1627,6 +2001,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:disposable-income-worker-households-national-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "disposable-income-worker-households-national-rank-shift-prefecture-gap",
+      "title": "可処分所得が高くても食料支出は少ない県はどこ？",
+      "href": "/blog/disposable-income-worker-households-national-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "disposable-income-worker-households-national-household-survey",
+        "food-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:disposable-income-worker-households-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "disposable-income-worker-households-number-one-history-prefecture-gap",
@@ -1651,6 +2038,32 @@
         "tag:t-51695ad45a11",
         "tag:t-c6d297713595"
       ]
+    },
+    {
+      "id": "blog:divorce-rate-per-1000-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "divorce-rate-per-1000-four-groups-prefecture-gap",
+      "title": "離婚率1位の沖縄県は婚姻率も上位なのか？",
+      "href": "/blog/divorce-rate-per-1000-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "divorce-rate-per-1000",
+        "marriages-per-total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:divorced-ratio-male-age-40-49-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "divorced-ratio-male-age-40-49-rank-shift-prefecture-gap",
+      "title": "離別者割合が高い沖縄で、高齢女性の死別は最下位？",
+      "href": "/blog/divorced-ratio-male-age-40-49-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "divorced-ratio-male-age-40-49",
+        "widowed-ratio-female-60plus"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:divorces-municipal-per-capita-prefecture-gap",
@@ -2036,6 +2449,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:dried-foods-seaweed-group-consumption-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "dried-foods-seaweed-group-consumption-rank-shift-prefecture-gap",
+      "title": "乾物・海藻の支出1位の佐賀市は、野菜では26位？",
+      "href": "/blog/dried-foods-seaweed-group-consumption-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dried-foods-seaweed-group-consumption-expenditure",
+        "vegetables-seaweed-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dried-mackerel-consumption-expenditure-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "dried-mackerel-consumption-expenditure-long-term-prefecture-gap",
+      "title": "干しあじへの支出は25年で全地域が減少、差は広がった？",
+      "href": "/blog/dried-mackerel-consumption-expenditure-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "dried-mackerel-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:dried-mackerel-consumption-expenditure-prefecture-gap",
       "kind": "blog",
       "key": "dried-mackerel-consumption-expenditure-prefecture-gap",
@@ -2083,6 +2521,18 @@
       "rankingKeys": [
         "dried-shiitake-consumption-expenditure",
         "dried-shiitake-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:dried-shiitake-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "dried-shiitake-consumption-expenditure-top-prefecture-history",
+      "title": "干ししいたけ購入額の1位は25年で13回交代したのか",
+      "href": "/blog/dried-shiitake-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "dried-shiitake-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -2138,6 +2588,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:drinking-3plus-days-rate-20plus-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "drinking-3plus-days-rate-20plus-four-groups-prefecture-gap",
+      "title": "週3日以上飲む県は喫煙も多い？東京都は逆の例",
+      "href": "/blog/drinking-3plus-days-rate-20plus-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "drinking-3plus-days-rate-20plus",
+        "smoking-rate-20plus"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:drinking-out-consumption-expenditure-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "drinking-out-consumption-expenditure-four-groups-prefecture-gap",
@@ -2172,6 +2635,32 @@
       "rankingKeys": [
         "driver-license-holders-class1-ordinary-under-3-5t",
         "driver-license-holders-class1-ordinary-under-3-5t-75plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:driver-license-holders-class1-semi-medium-under-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "driver-license-holders-class1-semi-medium-under-top10-overlap-prefecture-gap",
+      "title": "準中型免許の保有者と高齢者の事故死傷者数、ずれる県は？",
+      "href": "/blog/driver-license-holders-class1-semi-medium-under-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "driver-license-holders-class1-semi-medium-under-7-5t",
+        "traffic-accident-casualties-elderly-65plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:driving-school-consumption-expenditure-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "driving-school-consumption-expenditure-change-direction-prefecture-gap",
+      "title": "自動車教習料と購入費、5年で逆向きに動いた市は？",
+      "href": "/blog/driving-school-consumption-expenditure-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "car-purchase-consumption-expenditure",
+        "driving-school-consumption-expenditure"
       ],
       "tagIds": []
     },

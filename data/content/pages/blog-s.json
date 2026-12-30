@@ -27,6 +27,44 @@
       ]
     },
     {
+      "id": "blog:saga-clinics-with-beds-municipalities",
+      "kind": "blog",
+      "key": "saga-clinics-with-beds-municipalities",
+      "title": "佐賀県で入院できる診療所がない多久市と基山町",
+      "href": "/blog/saga-clinics-with-beds-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "clinics-with-beds",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-commuter-ratio-to-other-municipalities-two-indicators",
+      "kind": "blog",
+      "key": "saga-commuter-ratio-to-other-municipalities-two-indicators",
+      "title": "佐賀県の上峰町は通勤者も若い女性の転入も多い？",
+      "href": "/blog/saga-commuter-ratio-to-other-municipalities-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "commuter-ratio-to-other-municipalities",
+        "net-migration-aged-20s-female"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-employed-people-ratio-secondary-municipal-gap",
+      "kind": "blog",
+      "key": "saga-employed-people-ratio-secondary-municipal-gap",
+      "title": "佐賀県の第2次産業の割合、有田町は全国でも高い？",
+      "href": "/blog/saga-employed-people-ratio-secondary-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-secondary"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:saga-food-culture",
       "kind": "blog",
       "key": "saga-food-culture",
@@ -69,6 +107,142 @@
       ]
     },
     {
+      "id": "blog:saga-migration-flow",
+      "kind": "blog",
+      "key": "saga-migration-flow",
+      "title": "佐賀県は福岡県へ出る人が転入を上回る?",
+      "href": "/blog/saga-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-moving-out-rate-japanese-two-indicators",
+      "kind": "blog",
+      "key": "saga-moving-out-rate-japanese-two-indicators",
+      "title": "佐賀県は転出が多い町ほど高齢単身世帯が少ない？",
+      "href": "/blog/saga-moving-out-rate-japanese-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "moving-out-rate-japanese",
+        "single-person-household-old-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-municipal-general-administration-staff-municipal-gap",
+      "kind": "blog",
+      "key": "saga-municipal-general-administration-staff-municipal-gap",
+      "title": "佐賀県の市町職員数、多久市が高くても県内の差は小さい？",
+      "href": "/blog/saga-municipal-general-administration-staff-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "municipal-general-administration-staff",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-paid-nursing-home-capacity-municipalities",
+      "kind": "blog",
+      "key": "saga-paid-nursing-home-capacity-municipalities",
+      "title": "佐賀県の有料老人ホーム定員は、吉野ヶ里町だけ0人？",
+      "href": "/blog/saga-paid-nursing-home-capacity-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "paid-nursing-home-capacity",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-single-mother-households-municipal-gap",
+      "kind": "blog",
+      "key": "saga-single-mother-households-municipal-gap",
+      "title": "佐賀県の母子世帯は唐津市で多い?市町の差を読む",
+      "href": "/blog/saga-single-mother-households-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "single-mother-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-unoccupied-dwellings-municipal-gap",
+      "kind": "blog",
+      "key": "saga-unoccupied-dwellings-municipal-gap",
+      "title": "佐賀県は吉野ヶ里町が最多、県内の差は小さいのか？",
+      "href": "/blog/saga-unoccupied-dwellings-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "unoccupied-dwellings"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saga-vs-nagasaki-comparison",
+      "kind": "blog",
+      "key": "saga-vs-nagasaki-comparison",
+      "title": "佐賀県と長崎県は収入と空き家でどう違うのか",
+      "href": "/blog/saga-vs-nagasaki-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "ratio-65-plus",
+        "total-overnight-guests-foreign",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saitama-commute-by-car-municipal-gap",
+      "kind": "blog",
+      "key": "saitama-commute-by-car-municipal-gap",
+      "title": "埼玉県の自家用車通勤、秩父と県南でどれだけ違う？",
+      "href": "/blog/saitama-commute-by-car-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "commute-by-car",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saitama-education-expense-municipal-municipal-gap",
+      "kind": "blog",
+      "key": "saitama-education-expense-municipal-municipal-gap",
+      "title": "埼玉県の教育費、さいたま市が最多でも中央部の差は狭い？",
+      "href": "/blog/saitama-education-expense-municipal-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "education-expense-municipal",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saitama-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "saitama-fiscal-strength-index-municipal-gap",
+      "title": "埼玉県の財政力は戸田市が最高、市町村差は大きいか",
+      "href": "/blog/saitama-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:saitama-food-culture",
       "kind": "blog",
       "key": "saitama-food-culture",
@@ -87,6 +261,63 @@
         "tag:t-0498163399fe",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:saitama-hospital-bed-count-municipalities",
+      "kind": "blog",
+      "key": "saitama-hospital-bed-count-municipalities",
+      "title": "埼玉県の病院病床、0床の町村は10もある？",
+      "href": "/blog/saitama-hospital-bed-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "hospital-bed-count-city"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saitama-migration-flow",
+      "kind": "blog",
+      "key": "saitama-migration-flow",
+      "title": "埼玉県は43の相手で増え、神奈川県には減る",
+      "href": "/blog/saitama-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saitama-single-person-household-old-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "saitama-single-person-household-old-population-ratio-municipal-gap",
+      "title": "埼玉県の高齢単独世帯、東秩父村はどこまで高いのか",
+      "href": "/blog/saitama-single-person-household-old-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "single-person-household-old-population-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:saitama-vs-chiba-comparison",
+      "kind": "blog",
+      "key": "saitama-vs-chiba-comparison",
+      "title": "埼玉県と千葉県、開くのは宿泊と農業?",
+      "href": "/blog/saitama-vs-chiba-comparison",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "agricultural-output",
+        "annual-income-per-household",
+        "annual-sunshine-duration",
+        "consumer-price-difference-index-food",
+        "owner-occupied-housing-ratio",
+        "ratio-65-plus",
+        "total-overnight-guests-foreign",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:sake-consumption-expenditure-long-term-rank-shift-prefecture-gap",
@@ -166,6 +397,32 @@
       "rankingKeys": [
         "cook-annual-income",
         "sales-clerk-annual-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap",
+      "title": "売上最下位の岩手県、電気・ガス水道業の付加価値は27位？",
+      "href": "/blog/sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "sales-private-electricity-gas-heat-water",
+        "utilities-private-net-value-added"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:sales-private-wholesale-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "sales-private-wholesale-four-groups-prefecture-gap",
+      "title": "卸売業の売上が多い県は鉱業の売上も多い？",
+      "href": "/blog/sales-private-wholesale-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "mining-private-sales",
+        "sales-private-wholesale"
       ],
       "tagIds": []
     },
@@ -268,6 +525,18 @@
       "published": true,
       "rankingKeys": [
         "salmon-consumption-expenditure",
+        "salted-salmon-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:salted-salmon-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "salted-salmon-consumption-expenditure-turnaround-year-prefectures",
+      "title": "塩さけへの支出は2010年が底、1位はどこへ移った？",
+      "href": "/blog/salted-salmon-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
         "salted-salmon-consumption-expenditure"
       ],
       "tagIds": []
@@ -385,6 +654,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:sardine-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "sardine-consumption-expenditure-turnaround-year-prefectures",
+      "title": "いわしへの支出は25年で全47地域が減った？",
+      "href": "/blog/sardine-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "sardine-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:sardine-consumption-quantity-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "sardine-consumption-quantity-rank-shift-prefecture-gap",
@@ -457,6 +738,18 @@
       "rankingKeys": [
         "sauce-consumption-expenditure",
         "sauce-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:sauce-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "sauce-consumption-expenditure-top-prefecture-history",
+      "title": "ソース支出の1位は25年で11回入れ替わった？",
+      "href": "/blog/sauce-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "sauce-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -746,6 +1039,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:school-education-cost-per-pupil-kindergarten-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "school-education-cost-per-pupil-kindergarten-top10-overlap-prefecture-gap",
+      "title": "幼稚園の教育費1位の石川県、中学校では24位？",
+      "href": "/blog/school-education-cost-per-pupil-kindergarten-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "school-education-cost-per-pupil-junior-high",
+        "school-education-cost-per-pupil-kindergarten"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:school-lunch-expenditure-ranking",
       "kind": "blog",
       "key": "school-lunch-expenditure-ranking",
@@ -815,6 +1121,18 @@
         "tag:regional-disparity",
         "tag:t-dc6e2aafeb9e"
       ]
+    },
+    {
+      "id": "blog:sea-bream-consumption-expenditure-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "sea-bream-consumption-expenditure-long-term-prefecture-gap",
+      "title": "たいへの支出の差は25年で18.5倍から7.39倍へ",
+      "href": "/blog/sea-bream-consumption-expenditure-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "sea-bream-consumption-expenditure"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:sea-bream-consumption-quantity-rank-shift-prefecture-gap",
@@ -897,6 +1215,32 @@
       "rankingKeys": [
         "secondary-activity-avg-time-employed-female",
         "secondary-activity-avg-time-employed-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:secondary-activity-avg-time-male-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "secondary-activity-avg-time-male-rank-shift-prefecture-gap",
+      "title": "家事時間が長い県は仕事も長い？男性の2次活動と仕事",
+      "href": "/blog/secondary-activity-avg-time-male-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "secondary-activity-avg-time-male",
+        "work-avg-time-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:secondary-activity-avg-time-unemployed-male-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "secondary-activity-avg-time-unemployed-male-four-groups-prefecture-gap",
+      "title": "非有業の男性で2次活動が長い県は、有業でも長い？",
+      "href": "/blog/secondary-activity-avg-time-unemployed-male-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "secondary-activity-avg-time-employed-male",
+        "secondary-activity-avg-time-unemployed-male"
       ],
       "tagIds": []
     },
@@ -1028,6 +1372,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:securities-worker-households-national-household-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "securities-worker-households-national-household-four-groups-prefecture-gap",
+      "title": "有価証券が多い県は住宅ローンも多い？徳島県の食い違い",
+      "href": "/blog/securities-worker-households-national-household-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "housing-land-liabilities-worker-households-national-household-survey",
+        "securities-worker-households-national-household-survey"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:security-guard-annual-income-difference-prefecture-gap",
       "kind": "blog",
       "key": "security-guard-annual-income-difference-prefecture-gap",
@@ -1144,6 +1501,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:self-employed-count-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "self-employed-count-five-year-change-prefecture-gap",
+      "title": "自営業主数が増えた県は大阪府だけ？5年間の変化",
+      "href": "/blog/self-employed-count-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "self-employed-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:self-financing-ratio-long-term-prefecture-gap",
       "kind": "blog",
       "key": "self-financing-ratio-long-term-prefecture-gap",
@@ -1215,6 +1584,19 @@
       "rankingKeys": [
         "pneumonia-death-count",
         "senility-death-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:senior-club-count-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "senior-club-count-four-groups-prefecture-gap",
+      "title": "老人クラブ数21位の岩手県、会員数は32位に？",
+      "href": "/blog/senior-club-count-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "senior-club-count",
+        "senior-club-members"
       ],
       "tagIds": []
     },
@@ -1545,6 +1927,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:sharing-household-members-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "sharing-household-members-four-groups-prefecture-gap",
+      "title": "同居世帯人員が多い大阪府と福岡県は畳数が少ない？",
+      "href": "/blog/sharing-household-members-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "sharing-household-members",
+        "tatami-per-household-sharing-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:sheets-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "sheets-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "敷布購入数量1位の大分市が、支出では20位に",
+      "href": "/blog/sheets-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "sheets-consumption-expenditure",
+        "sheets-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:shellfish-consumption-quantity-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "shellfish-consumption-quantity-four-groups-prefecture-gap",
@@ -1579,6 +1987,32 @@
       "rankingKeys": [
         "shellfish-group-consumption-expenditure",
         "shellfish-group-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-census-population-change-5y-two-indicators",
+      "kind": "blog",
+      "key": "shiga-census-population-change-5y-two-indicators",
+      "title": "滋賀県で人口が増えた草津市、土地の広さと関係は？",
+      "href": "/blog/shiga-census-population-change-5y-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "census-population-change-5y",
+        "habitable-area-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-employed-people-ratio-tertiary-two-indicators",
+      "kind": "blog",
+      "key": "shiga-employed-people-ratio-tertiary-two-indicators",
+      "title": "滋賀県は第3次産業が多い市町ほど診療所も多いのか",
+      "href": "/blog/shiga-employed-people-ratio-tertiary-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-tertiary",
+        "general-clinic-count-per-100k"
       ],
       "tagIds": []
     },
@@ -1627,6 +2061,161 @@
       ]
     },
     {
+      "id": "blog:shiga-large-retail-store-count-municipal-gap",
+      "kind": "blog",
+      "key": "shiga-large-retail-store-count-municipal-gap",
+      "title": "滋賀県の大型店、草津市が最多で県内差はどれほどか",
+      "href": "/blog/shiga-large-retail-store-count-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "large-retail-store-count",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-manufacturing-shipment-amount-municipal-gap",
+      "kind": "blog",
+      "key": "shiga-manufacturing-shipment-amount-municipal-gap",
+      "title": "滋賀県の製造品出荷額等は竜王町が県内最高",
+      "href": "/blog/shiga-manufacturing-shipment-amount-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "manufacturing-shipment-amount",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-migration-flow",
+      "kind": "blog",
+      "key": "shiga-migration-flow",
+      "title": "滋賀県に人が増える相手と減る相手はどこ?",
+      "href": "/blog/shiga-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-single-person-households-municipal-gap",
+      "kind": "blog",
+      "key": "shiga-single-person-households-municipal-gap",
+      "title": "滋賀県の単独世帯は草津市が抜けているか",
+      "href": "/blog/shiga-single-person-households-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "single-person-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-taxpayer-count-income-municipal-gap",
+      "kind": "blog",
+      "key": "shiga-taxpayer-count-income-municipal-gap",
+      "title": "滋賀県の納税義務者数、湖南市と高島市の差は？",
+      "href": "/blog/shiga-taxpayer-count-income-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "taxpayer-count-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-vs-kyoto-comparison",
+      "kind": "blog",
+      "key": "shiga-vs-kyoto-comparison",
+      "title": "滋賀県と京都府、住まいのお金はどこが違うのか",
+      "href": "/blog/shiga-vs-kyoto-comparison",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "average-temperature",
+        "consumer-price-difference-index-food",
+        "consumer-price-difference-index-housing",
+        "day-time-population-ratio",
+        "forest-area-ratio",
+        "owner-occupied-housing-ratio",
+        "total-fertility-rate",
+        "total-overnight-guests-foreign"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-vs-nara-comparison",
+      "kind": "blog",
+      "key": "shiga-vs-nara-comparison",
+      "title": "滋賀県と奈良県は森林と工業で大きく分かれる？",
+      "href": "/blog/shiga-vs-nara-comparison",
+      "published": true,
+      "rankingKeys": [
+        "agricultural-output",
+        "annual-income-per-household",
+        "consumer-price-difference-index-housing",
+        "forest-area-ratio",
+        "manufacturing-shipment-amount",
+        "minimum-wage-by-region",
+        "ratio-65-plus",
+        "total-fertility-rate",
+        "vacant-housing-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shiga-waste-per-capita-per-day-municipal-gap",
+      "kind": "blog",
+      "key": "shiga-waste-per-capita-per-day-municipal-gap",
+      "title": "滋賀県のごみ排出量、市町間の差は小さいのか？",
+      "href": "/blog/shiga-waste-per-capita-per-day-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "waste-per-capita-per-day"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shimane-census-household-change-rate-5y-municipalities",
+      "kind": "blog",
+      "key": "shimane-census-household-change-rate-5y-municipalities",
+      "title": "島根県で世帯が増えたのは海士町と出雲市だけ？",
+      "href": "/blog/shimane-census-household-change-rate-5y-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "census-household-change-rate-5y"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shimane-employed-people-ratio-secondary-two-indicators",
+      "kind": "blog",
+      "key": "shimane-employed-people-ratio-secondary-two-indicators",
+      "title": "島根県で第2次産業が多い安来市、若い男性の転入は？",
+      "href": "/blog/shimane-employed-people-ratio-secondary-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-secondary",
+        "net-migration-aged-20s-male"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shimane-fiscal-strength-index-two-indicators",
+      "kind": "blog",
+      "key": "shimane-fiscal-strength-index-two-indicators",
+      "title": "島根県は財政力が低い町村ほど転入率が高いのか",
+      "href": "/blog/shimane-fiscal-strength-index-two-indicators",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index",
+        "moving-in-rate"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:shimane-food-culture",
       "kind": "blog",
       "key": "shimane-food-culture",
@@ -1670,6 +2259,43 @@
         "tag:t-7f12b991b6d0",
         "tag:food-culture"
       ]
+    },
+    {
+      "id": "blog:shimane-migration-flow",
+      "kind": "blog",
+      "key": "shimane-migration-flow",
+      "title": "島根県の転出超過、最大の相手は大阪府か？",
+      "href": "/blog/shimane-migration-flow",
+      "published": true,
+      "rankingKeys": [
+        "population-migration-inter-prefecture",
+        "total-population"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shimane-waste-recycling-rate-municipal-gap",
+      "kind": "blog",
+      "key": "shimane-waste-recycling-rate-municipal-gap",
+      "title": "島根県のごみリサイクル率、市町村の差はどこまで？",
+      "href": "/blog/shimane-waste-recycling-rate-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "waste-recycling-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shimane-young-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "shimane-young-population-ratio-municipal-gap",
+      "title": "島根県で子どもの割合が高い市町村はどこか",
+      "href": "/blog/shimane-young-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "young-population-ratio"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:shimeji-consumption-expenditure-rank-shift-prefecture-gap",
@@ -1722,6 +2348,56 @@
       "tagIds": []
     },
     {
+      "id": "blog:shizuoka-dispatched-workers-municipal-gap",
+      "kind": "blog",
+      "key": "shizuoka-dispatched-workers-municipal-gap",
+      "title": "派遣社員の割合、静岡県内で最大約10.7倍の差",
+      "href": "/blog/shizuoka-dispatched-workers-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "dispatched-workers",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shizuoka-elderly-single-households-municipalities",
+      "kind": "blog",
+      "key": "shizuoka-elderly-single-households-municipalities",
+      "title": "静岡県で高齢の一人暮らしが多いのは熱海市？",
+      "href": "/blog/shizuoka-elderly-single-households-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "elderly-single-households",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shizuoka-employed-people-ratio-tertiary-municipal-gap",
+      "kind": "blog",
+      "key": "shizuoka-employed-people-ratio-tertiary-municipal-gap",
+      "title": "静岡県の第3次産業比率、熱海市は85.53％で最高",
+      "href": "/blog/shizuoka-employed-people-ratio-tertiary-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "employed-people-ratio-tertiary"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shizuoka-fiscal-strength-index-municipal-gap",
+      "kind": "blog",
+      "key": "shizuoka-fiscal-strength-index-municipal-gap",
+      "title": "静岡県で財政力指数が最も高い長泉町は全国でも上位か",
+      "href": "/blog/shizuoka-fiscal-strength-index-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "fiscal-strength-index"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:shizuoka-food-culture",
       "kind": "blog",
       "key": "shizuoka-food-culture",
@@ -1756,6 +2432,32 @@
       ]
     },
     {
+      "id": "blog:shizuoka-garbage-total-output-municipalities",
+      "kind": "blog",
+      "key": "shizuoka-garbage-total-output-municipalities",
+      "title": "静岡県のごみ排出量は全国並みなのに伊豆の市町に偏る",
+      "href": "/blog/shizuoka-garbage-total-output-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "garbage-total-output",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shizuoka-kindergarten-count-municipalities",
+      "kind": "blog",
+      "key": "shizuoka-kindergarten-count-municipalities",
+      "title": "静岡県の幼稚園が0園の市町は4つ、何を意味するか？",
+      "href": "/blog/shizuoka-kindergarten-count-municipalities",
+      "published": true,
+      "rankingKeys": [
+        "kindergarten-count-city",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:shizuoka-migration-flow",
       "kind": "blog",
       "key": "shizuoka-migration-flow",
@@ -1775,6 +2477,18 @@
       "href": "/blog/shizuoka-municipal-finance",
       "published": true,
       "rankingKeys": [],
+      "tagIds": []
+    },
+    {
+      "id": "blog:shizuoka-young-population-ratio-municipal-gap",
+      "kind": "blog",
+      "key": "shizuoka-young-population-ratio-municipal-gap",
+      "title": "静岡県の子ども割合、長泉町は最下位の約3.2倍",
+      "href": "/blog/shizuoka-young-population-ratio-municipal-gap",
+      "published": true,
+      "rankingKeys": [
+        "young-population-ratio"
+      ],
       "tagIds": []
     },
     {
@@ -1873,6 +2587,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:short-stay-care-capacity-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "short-stay-care-capacity-difference-prefecture-gap",
+      "title": "短期入所の定員は秋田県が1位、従事者は東京都が1位？",
+      "href": "/blog/short-stay-care-capacity-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "short-stay-care-capacity",
+        "short-stay-care-staff-count"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:short-stay-care-office-count-long-term-prefecture-gap",
       "kind": "blog",
       "key": "short-stay-care-office-count-long-term-prefecture-gap",
@@ -1893,6 +2620,32 @@
       "published": true,
       "rankingKeys": [
         "short-stay-care-users"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:short-stay-recuperation-office-count-geriatric-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "short-stay-recuperation-office-count-geriatric-four-groups-prefecture-gap",
+      "title": "老健の短期入所は大阪府が最多、県差は7.09倍なのか",
+      "href": "/blog/short-stay-recuperation-office-count-geriatric-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "short-stay-care-office-count",
+        "short-stay-recuperation-office-count-geriatric-health-facility"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:short-stay-recuperation-users-geriatric-health-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "short-stay-recuperation-users-geriatric-health-similar-pairs-prefecture-gap",
+      "title": "短期入所が近い県でも老健の在所者数は違う？",
+      "href": "/blog/short-stay-recuperation-users-geriatric-health-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "geriatric-health-facility-residents",
+        "short-stay-recuperation-users-geriatric-health-facility"
       ],
       "tagIds": []
     },
@@ -2391,6 +3144,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:site-area-per-dwelling-detached-owner-occupied-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "site-area-per-dwelling-detached-owner-occupied-difference-prefecture-gap",
+      "title": "持ち家の敷地と延べ面積の差、茨城県は268.1ｍ2？",
+      "href": "/blog/site-area-per-dwelling-detached-owner-occupied-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-owner-occupied-dwelling",
+        "site-area-per-dwelling-detached-owner-occupied"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:site-area-per-dwelling-detached-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "site-area-per-dwelling-detached-size-comparison-prefecture-gap",
+      "title": "一戸建の敷地は全県で広い？茨城県は3.11倍",
+      "href": "/blog/site-area-per-dwelling-detached-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-owner-occupied-dwelling",
+        "site-area-per-dwelling-detached"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:site-area-per-dwelling-four-groups-basics",
       "kind": "blog",
       "key": "site-area-per-dwelling-four-groups-basics",
@@ -2400,6 +3179,19 @@
       "rankingKeys": [
         "floor-area-per-dwelling-owner",
         "site-area-per-dwelling"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:site-area-per-dwelling-row-house-owner-occupied-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "site-area-per-dwelling-row-house-owner-occupied-four-groups-prefecture-gap",
+      "title": "長屋建の敷地は熊本県2位、延べ面積は27位の食い違い",
+      "href": "/blog/site-area-per-dwelling-row-house-owner-occupied-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "floor-area-per-owner-occupied-dwelling",
+        "site-area-per-dwelling-row-house-owner-occupied"
       ],
       "tagIds": []
     },
@@ -2457,6 +3249,18 @@
       "rankingKeys": [
         "sixth-industry-entities-farm-direct-sales-outlets",
         "sixth-industry-sales-farm-direct-sales-outlets"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:skin-lotion-consumption-expenditure-peak-year-prefectures",
+      "kind": "blog",
+      "key": "skin-lotion-consumption-expenditure-peak-year-prefectures",
+      "title": "化粧水への支出は2007年をピークに減ったのか",
+      "href": "/blog/skin-lotion-consumption-expenditure-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "skin-lotion-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -2524,6 +3328,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:sleep-under-6hours-rate-12plus-four-groups-basics",
+      "kind": "blog",
+      "key": "sleep-under-6hours-rate-12plus-four-groups-basics",
+      "title": "睡眠6時間未満が多い県は悩みも多い？",
+      "href": "/blog/sleep-under-6hours-rate-12plus-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "sleep-under-6hours-rate-12plus",
+        "stress-or-worry-rate-12plus"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:small-business-dominance-map",
       "kind": "blog",
       "key": "small-business-dominance-map",
@@ -2545,6 +3362,31 @@
         "tag:business-establishments",
         "tag:industrial-structure"
       ]
+    },
+    {
+      "id": "blog:small-scale-nursery-count-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "small-scale-nursery-count-five-year-change-prefecture-gap",
+      "title": "小規模保育事業所は千葉県で188所増えたのか？",
+      "href": "/blog/small-scale-nursery-count-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "small-scale-nursery-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:small-scale-nursery-enrolled-children-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "small-scale-nursery-enrolled-children-four-groups-prefecture-gap",
+      "title": "小規模保育が最多の埼玉県は認定こども園で41位？",
+      "href": "/blog/small-scale-nursery-enrolled-children-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "nursery-type-ece-center-enrolled-children",
+        "small-scale-nursery-enrolled-children"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:smartphone-ownership-prefecture-gap",
@@ -2712,6 +3554,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:social-education-supervisors-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "social-education-supervisors-difference-prefecture-gap",
+      "title": "社会教育主事、専任でない人は北海道に73人もいる？",
+      "href": "/blog/social-education-supervisors-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "social-education-supervisors",
+        "social-education-supervisors-full-time"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:social-education-supervisors-full-time-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "social-education-supervisors-full-time-peak-year-prefecture-gap",
@@ -2783,6 +3638,19 @@
       "published": true,
       "rankingKeys": [
         "social-sports-staff-full-time"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:social-sports-staff-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "social-sports-staff-rank-shift-prefecture-gap",
+      "title": "社会体育の職員数は京都府44位、図書館は13位？",
+      "href": "/blog/social-sports-staff-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "library-staff",
+        "social-sports-staff"
       ],
       "tagIds": []
     },
@@ -2873,6 +3741,19 @@
       "rankingKeys": [
         "social-welfare-expenditure-ratio-pref-finance",
         "social-welfare-expenses-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:softball-throw-elementary5-male-four-groups-basics",
+      "kind": "blog",
+      "key": "softball-throw-elementary5-male-four-groups-basics",
+      "title": "投げが強い県は跳びも強い？小5男子の食い違い",
+      "href": "/blog/softball-throw-elementary5-male-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "softball-throw-elementary5-male",
+        "standing-long-jump-elementary5-male"
       ],
       "tagIds": []
     },
@@ -3003,6 +3884,18 @@
       "rankingKeys": [
         "solar-power-housing",
         "solar-water-heater-dwellings"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:sole-proprietor-aged-70-plus-rate-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "sole-proprietor-aged-70-plus-rate-five-year-change-prefecture-gap",
+      "title": "70歳以上の個人事業主、岩手県は5年で何ポイント増えた？",
+      "href": "/blog/sole-proprietor-aged-70-plus-rate-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "sole-proprietor-aged-70-plus-rate"
       ],
       "tagIds": []
     },
@@ -3140,6 +4033,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:special-needs-school-classes-elementary-division-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "special-needs-school-classes-elementary-division-size-comparison-prefecture-gap",
+      "title": "特別支援学校の小学部が支援学級を上回るのは東京都だけ？",
+      "href": "/blog/special-needs-school-classes-elementary-division-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-classes-special-needs-public",
+        "special-needs-school-classes-elementary-division-public"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:special-needs-school-classes-public-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "special-needs-school-classes-public-long-term-growth-prefecture-gap",
@@ -3148,6 +4054,32 @@
       "published": true,
       "rankingKeys": [
         "special-needs-school-classes-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:special-needs-school-education-cost-per-student-middle-half-basics",
+      "kind": "blog",
+      "key": "special-needs-school-education-cost-per-student-middle-half-basics",
+      "title": "特別支援学校の1人当たり教育費、地域差は小学校より広い？",
+      "href": "/blog/special-needs-school-education-cost-per-student-middle-half-basics",
+      "published": true,
+      "rankingKeys": [
+        "school-education-cost-per-pupil-elementary",
+        "special-needs-school-education-cost-per-student"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:special-needs-school-students-elementary-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "special-needs-school-students-elementary-similar-pairs-prefecture-gap",
+      "title": "小学部の生徒数が近い県で教員数は何人違う？",
+      "href": "/blog/special-needs-school-students-elementary-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "special-needs-school-students-elementary-division-public",
+        "special-needs-school-teachers-public"
       ],
       "tagIds": []
     },
@@ -3249,6 +4181,32 @@
       "published": true,
       "rankingKeys": [
         "special-nursing-home-residents"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:special-nursing-home-staff-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "special-nursing-home-staff-top10-overlap-prefecture-gap",
+      "title": "特養と通所介護の従事者数、沖縄県は施設41位で通所12位？",
+      "href": "/blog/special-nursing-home-staff-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "day-service-staff-count",
+        "special-nursing-home-staff"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:special-support-school-expenses-prefecture-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "special-support-school-expenses-prefecture-difference-prefecture-gap",
+      "title": "特別支援学校費は小学校費の約3割？東京都の差が最大",
+      "href": "/blog/special-support-school-expenses-prefecture-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-expenses-prefecture",
+        "special-support-school-expenses-prefecture"
       ],
       "tagIds": []
     },
@@ -3456,6 +4414,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:spinach-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "spinach-consumption-expenditure-top-prefecture-history",
+      "title": "ほうれんそうへの支出1位は25年で7回交代したのか",
+      "href": "/blog/spinach-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "spinach-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:spinach-consumption-quantity-change-direction-prefecture-gap",
       "kind": "blog",
       "key": "spinach-consumption-quantity-change-direction-prefecture-gap",
@@ -3464,6 +4434,18 @@
       "published": true,
       "rankingKeys": [
         "broccoli-consumption-quantity",
+        "spinach-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:spinach-consumption-quantity-long-term-growth-by-prefecture",
+      "kind": "blog",
+      "key": "spinach-consumption-quantity-long-term-growth-by-prefecture",
+      "title": "ほうれんそうの購入量は18年でどれだけ減ったか",
+      "href": "/blog/spinach-consumption-quantity-long-term-growth-by-prefecture",
+      "published": true,
+      "rankingKeys": [
         "spinach-consumption-quantity"
       ],
       "tagIds": []
@@ -3559,6 +4541,19 @@
       ]
     },
     {
+      "id": "blog:sports-goods-group-consumption-expenditure-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "sports-goods-group-consumption-expenditure-top10-overlap-prefecture-gap",
+      "title": "運動用具類の支出1位は千葉市、他の運動用具では11位？",
+      "href": "/blog/sports-goods-group-consumption-expenditure-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "other-sports-equipment-consumption-expenditure",
+        "sports-goods-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:sports-lesson-consumption-expenditure-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "sports-lesson-consumption-expenditure-four-groups-prefecture-gap",
@@ -3568,6 +4563,19 @@
       "rankingKeys": [
         "sports-club-fee-consumption-expenditure",
         "sports-lesson-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:sports-park-area-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "sports-park-area-top10-overlap-prefecture-gap",
+      "title": "運動公園が9位の鹿児島県、都市緑地は45位？",
+      "href": "/blog/sports-park-area-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "sports-park-area",
+        "urban-green-space-area"
       ],
       "tagIds": []
     },
@@ -3964,6 +4972,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:spouse-income-worker-households-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "spouse-income-worker-households-four-groups-prefecture-gap",
+      "title": "配偶者の収入1位の富山県、勤め先収入では12位？",
+      "href": "/blog/spouse-income-worker-households-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "employment-income-worker-households",
+        "spouse-income-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:squid-consumption-expenditure-long-term-growth-by-prefecture",
+      "kind": "blog",
+      "key": "squid-consumption-expenditure-long-term-growth-by-prefecture",
+      "title": "いかへの支出は25年で47地域すべて減った？",
+      "href": "/blog/squid-consumption-expenditure-long-term-growth-by-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "squid-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:squid-consumption-expenditure-rank-shift-prefecture-gap",
       "kind": "blog",
       "key": "squid-consumption-expenditure-rank-shift-prefecture-gap",
@@ -4007,6 +5040,19 @@
       "rankingKeys": [
         "octopus-consumption-quantity",
         "squid-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ss-pollution-load-four-groups-basics",
+      "kind": "blog",
+      "key": "ss-pollution-load-four-groups-basics",
+      "title": "SS汚濁負荷量は多いのにCODが少ない県はどこ？",
+      "href": "/blog/ss-pollution-load-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "cod-pollution-load",
+        "ss-pollution-load"
       ],
       "tagIds": []
     },
@@ -4088,6 +5134,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:standard-price-change-rate-industrial-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "standard-price-change-rate-industrial-five-year-change-prefecture-gap",
+      "title": "工業地の地価変動率、福岡県は5年で9.6ポイント上昇",
+      "href": "/blog/standard-price-change-rate-industrial-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "standard-price-change-rate-industrial"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:standard-price-change-rate-residential-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "standard-price-change-rate-residential-four-groups-prefecture-gap",
@@ -4097,6 +5155,19 @@
       "rankingKeys": [
         "housing-expenditure-ratio-multi-person-households",
         "standard-price-change-rate-residential"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:standardized-mortality-japanese-four-groups-basics",
+      "kind": "blog",
+      "key": "standardized-mortality-japanese-four-groups-basics",
+      "title": "死亡率が高い県は人口が少ない？多い？",
+      "href": "/blog/standardized-mortality-japanese-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-japanese",
+        "standardized-mortality-japanese"
       ],
       "tagIds": []
     },
@@ -4135,6 +5206,31 @@
       "rankingKeys": [
         "prepared-foods-group-consumption-expenditure",
         "staple-prepared-foods-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:started-building-construction-cost-peak-year-prefectures",
+      "kind": "blog",
+      "key": "started-building-construction-cost-peak-year-prefectures",
+      "title": "工事費予定額の中央値は1993年度から減少に転じたのか？",
+      "href": "/blog/started-building-construction-cost-peak-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "started-building-construction-cost"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:started-building-construction-cost-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "started-building-construction-cost-similar-pairs-prefecture-gap",
+      "title": "工事費予定額が近い県で、床面積の差は最大どこまで開く？",
+      "href": "/blog/started-building-construction-cost-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "started-building-construction-cost",
+        "started-building-floor-area"
       ],
       "tagIds": []
     },
@@ -4228,6 +5324,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:stillbirths-after-22-weeks-difference-basics",
+      "kind": "blog",
+      "key": "stillbirths-after-22-weeks-difference-basics",
+      "title": "死産数は妊娠22週以後だと総数の何倍？",
+      "href": "/blog/stillbirths-after-22-weeks-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "stillbirths",
+        "stillbirths-after-22-weeks"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:stillbirths-long-term-growth-prefecture-gap",
       "kind": "blog",
       "key": "stillbirths-long-term-growth-prefecture-gap",
@@ -4274,6 +5383,19 @@
       "rankingKeys": [
         "colorectal-cancer-screening-rate-40plus",
         "stomach-cancer-screening-rate-40plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:stomach-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "stomach-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+      "title": "胃がん検診の受診者数、山梨県は41位なのに健診は6位？",
+      "href": "/blog/stomach-cancer-screening-recipients-workplace-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "health-checkup-recipients-municipality",
+        "stomach-cancer-screening-recipients-workplace"
       ],
       "tagIds": []
     },
@@ -4362,6 +5484,19 @@
       ]
     },
     {
+      "id": "blog:study-materials-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "study-materials-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "学習参考教材の支出、順位が最大29動く市はどこ？",
+      "href": "/blog/study-materials-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "study-materials-consumption-expenditure",
+        "textbook-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:study-participation-rate-arts-culture-prefecture-gap",
       "kind": "blog",
       "key": "study-participation-rate-arts-culture-prefecture-gap",
@@ -4396,6 +5531,19 @@
       "rankingKeys": [
         "sports-participation-rate-swimming",
         "study-participation-rate-english"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:study-participation-rate-foreign-language-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "study-participation-rate-foreign-language-rank-shift-prefecture-gap",
+      "title": "外国語学習7位で家事43位、沖縄県の順位差は？",
+      "href": "/blog/study-participation-rate-foreign-language-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "study-participation-rate-foreign-language",
+        "study-participation-rate-home-economics"
       ],
       "tagIds": []
     },
@@ -4619,6 +5767,18 @@
       ]
     },
     {
+      "id": "blog:supplement-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "supplement-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "栄養剤への支出、富山市は5年で倍増も途中は大きく振れた",
+      "href": "/blog/supplement-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "supplement-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:supplementary-education-group-consumption-expenditure",
       "kind": "blog",
       "key": "supplementary-education-group-consumption-expenditure",
@@ -4756,6 +5916,19 @@
         "tag:t-fba38aab24b2",
         "tag:t-3dfcbdc38d3e"
       ]
+    },
+    {
+      "id": "blog:swimming-pool-count-private-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "swimming-pool-count-private-size-comparison-prefecture-gap",
+      "title": "東京都は民間プールが公共の何施設分多い？",
+      "href": "/blog/swimming-pool-count-private-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "swimming-pool-count-private",
+        "swimming-pool-public"
+      ],
+      "tagIds": []
     },
     {
       "id": "blog:swimming-pool-public-rank-shift-basics",

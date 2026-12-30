@@ -1311,6 +1311,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:yamagata-dentists-in-medical-facilities-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:dentists-in-medical-facilities",
           "kind": "municipality-ranking"
         },
@@ -1639,6 +1643,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:employed-persons-manufacturing-from2010-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:employed-persons-manufacturing-from2010",
           "kind": "ranking"
         }
@@ -1929,6 +1937,22 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:clothing-footwear-worker-households-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:disposable-income-worker-households-national-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:employment-income-worker-households-difference-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-worker-households-difference-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:food-worker-households",
           "kind": "municipality-ranking"
@@ -2892,6 +2916,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:high-school-correspondence-education-cost-per-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:high-school-correspondence-education-cost-per-student",
           "kind": "ranking"
         }
@@ -3075,6 +3103,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:junior-college-graduates-advancing-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-college-graduates-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:junior-college-graduates",
           "kind": "ranking"
         }
@@ -3110,6 +3146,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:junior-college-teachers-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:junior-college-teachers",
           "kind": "ranking"
         }
@@ -3144,6 +3184,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:high-school-graduates-wishing-to-advance-new-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-graduates-employed-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:junior-high-school-graduates-employed",
           "kind": "ranking"
@@ -3618,6 +3666,10 @@
         },
         {
           "pageId": "blog:margarine-consumption-quantity-similar-pairs-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:margarine-consumption-quantity-top-prefecture-history",
           "kind": "blog"
         },
         {
@@ -4397,6 +4449,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:non-car-vehicle-maintenance-consumption-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:non-car-vehicle-maintenance-consumption-expenditure",
           "kind": "ranking"
         }
@@ -5077,6 +5133,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:paved-road-length-national-highway-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:paved-road-length-national-highway",
           "kind": "ranking"
         }
@@ -5420,6 +5480,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:private-establishments-size-5-9-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-establishments-size-5-9",
           "kind": "municipality-ranking"
         },
@@ -5466,6 +5530,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:public-assistance-started-households-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:public-assistance-aided-households-livelihood-support",
           "kind": "ranking"
@@ -5576,6 +5644,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:relatives-only-households-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:relatives-only-households",
           "kind": "municipality-ranking"
@@ -5956,6 +6028,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:short-stay-care-capacity-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:short-stay-care-staff-count",
           "kind": "ranking"
@@ -6601,6 +6677,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nara-single-person-household-old-population-ratio-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-moving-out-rate-japanese-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-single-person-household-old-population-ratio-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:single-person-household-old-population-ratio-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -6721,6 +6809,18 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:health-impairment-teachers-public-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:physical-disability-teachers-public-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:special-needs-school-students-elementary-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:special-needs-school-teachers-public",
           "kind": "ranking"
@@ -6866,6 +6966,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:total-assessed-land-area-ratio-field-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:total-assessed-land-area-ratio-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -6929,6 +7033,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:transport-communication-worker-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:transport-communication-worker-households",
           "kind": "municipality-ranking"
