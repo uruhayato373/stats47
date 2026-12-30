@@ -6710,7 +6710,7 @@
     },
     {
       "metricKey": "notebook-price",
-      "pageId": null,
+      "pageId": "ranking:notebook-price",
       "title": "ノートの価格",
       "sources": [
         {
@@ -7155,7 +7155,7 @@
     },
     {
       "metricKey": "owner-home-inherited-ratio",
-      "pageId": null,
+      "pageId": "ranking:owner-home-inherited-ratio",
       "title": "相続・贈与で得た持ち家の割合",
       "sources": [
         {

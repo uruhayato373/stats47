@@ -6037,7 +6037,7 @@
     },
     {
       "metricKey": "new-fishery-workers-employed-rate",
-      "pageId": null,
+      "pageId": "ranking:new-fishery-workers-employed-rate",
       "title": "新しく漁業に就いた人のうち雇われて就いた人の割合",
       "sources": [
         {
@@ -6324,7 +6324,7 @@
     },
     {
       "metricKey": "niboshi-price",
-      "pageId": null,
+      "pageId": "ranking:niboshi-price",
       "title": "煮干しの価格",
       "sources": [
         {

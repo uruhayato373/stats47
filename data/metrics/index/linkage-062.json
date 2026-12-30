@@ -5259,7 +5259,7 @@
     },
     {
       "metricKey": "onion-price",
-      "pageId": null,
+      "pageId": "ranking:onion-price",
       "title": "たまねぎの価格",
       "sources": [
         {
@@ -5450,7 +5450,7 @@
     },
     {
       "metricKey": "osteoporosis-screening-detailed-exam-rate",
-      "pageId": null,
+      "pageId": "ranking:osteoporosis-screening-detailed-exam-rate",
       "title": "女性の骨粗しょう症検診で要精密検査となった人の割合",
       "sources": [
         {

@@ -8086,7 +8086,7 @@
     },
     {
       "metricKey": "nursing-care-job-leaver-count",
-      "pageId": null,
+      "pageId": "ranking:nursing-care-job-leaver-count",
       "title": "介護・看護を理由に仕事を辞めた人数",
       "sources": [
         {
@@ -8337,7 +8337,7 @@
     },
     {
       "metricKey": "oyster-price",
-      "pageId": null,
+      "pageId": "ranking:oyster-price",
       "title": "かき（貝）の価格",
       "sources": [
         {

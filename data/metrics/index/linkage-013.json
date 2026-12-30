@@ -7045,7 +7045,7 @@
     },
     {
       "metricKey": "office-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:office-floor-area-starts",
       "title": "事務所の着工床面積",
       "sources": [
         {
@@ -7169,7 +7169,7 @@
     },
     {
       "metricKey": "owner-home-bought-used-ratio",
-      "pageId": null,
+      "pageId": "ranking:owner-home-bought-used-ratio",
       "title": "中古住宅を買った持ち家の割合",
       "sources": [
         {

@@ -5194,7 +5194,7 @@
     },
     {
       "metricKey": "osteoporosis-screening-participants-count",
-      "pageId": null,
+      "pageId": "ranking:osteoporosis-screening-participants-count",
       "title": "女性の骨粗しょう症検診の受診者数",
       "sources": [
         {
@@ -5234,7 +5234,7 @@
     },
     {
       "metricKey": "ovarian-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:ovarian-cancer-death-count",
       "title": "卵巣がんによる死亡者数",
       "sources": [
         {
