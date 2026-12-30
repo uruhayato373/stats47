@@ -26,7 +26,7 @@ import { listAllMetrics } from "@stats47/data-configs";
 import { REDIRECTED_RANKING_KEYS } from "@stats47/ranking/config";
 import { SITE } from "@stats47/types";
 
-import { checkRankingPublishable } from "./lib/r2-presence";
+import { checkRankingPublishable, recheckUndetermined } from "./lib/r2-presence";
 
 const R2_PUBLIC = process.env.R2_PUBLIC_FETCH_URL ?? SITE.r2PublicBaseUrl;
 const OUT_PATH = path.resolve(
@@ -57,7 +57,7 @@ const checkExists = (key: string) =>
 
 async function run() {
   const keys: string[] = [];
-  const undetermined: string[] = [];
+  const unanswered: string[] = [];
   const noValues: string[] = [];
   for (let i = 0; i < activeMetrics.length; i += CONCURRENCY) {
     const batch = activeMetrics.slice(i, i + CONCURRENCY);
@@ -66,19 +66,27 @@ async function run() {
     );
     for (const { k, presence } of results) {
       if (presence === "present") keys.push(k);
-      else if (presence === "undetermined") undetermined.push(k);
+      else if (presence === "undetermined") unanswered.push(k);
       else if (presence === "no-values") noValues.push(k);
     }
     process.stdout.write(`\r  ${Math.min(i + CONCURRENCY, activeMetrics.length)}/${activeMetrics.length}`);
   }
   console.log();
 
+  if (unanswered.length > 0) console.log(`[generate-known-ranking-keys] 判定できなかった ${unanswered.length} 件を、間を空けて確かめ直す`);
+  const undetermined: string[] = [];
+  for (const [k, presence] of await recheckUndetermined(unanswered, checkExists)) {
+    if (presence === "present") keys.push(k);
+    else if (presence === "undetermined") undetermined.push(k);
+    else if (presence === "no-values") noValues.push(k);
+  }
+
   // 1 件でも判定不能が残ったら書かない。部分的な結果で上書きすると、
   // 判定できなかったキーが黙って KNOWN から消える (= 本番 404)。
   if (undetermined.length > 0) {
     console.error(
       `[generate-known-ranking-keys] ❌ ${undetermined.length} 件が判定不能のため書き込みを中止する\n` +
-        `  R2 への HEAD が ${HEAD_ATTEMPTS} 回とも失敗した (404 ではない = 一時障害の可能性)。\n` +
+        `  R2 への HEAD が、間を空けて確かめ直しても失敗した (404 ではない = 一時障害の可能性)。\n` +
         `  そのまま書くと生きているページが KNOWN から消えて 404 になる。\n` +
         `  例: ${undetermined.slice(0, 10).join(", ")}`,
     );

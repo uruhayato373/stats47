@@ -96,3 +96,35 @@ export async function checkRankingPublishable(
   if (values.includes("absent")) return "no-values";
   return values.includes("undetermined") ? "undetermined" : "present";
 }
+
+export interface RecheckOptions {
+  /** 確かめ直す回数 */
+  rounds?: number;
+  /** 各回の前に空ける時間 */
+  waitMs?: number;
+  /** 同時に確かめる件数 */
+  concurrency?: number;
+  sleep?: (ms: number) => Promise<void>;
+}
+
+/**
+ * 判定できなかったキーだけを、間を空けて確かめ直す。`checkPresence` の再試行は 1 秒以内に終わるので、
+ * 数十秒続く障害を越えられない (2026-12-30 に 6,416 件中 104 件が残り、一覧の作り直しが止まった)。
+ * 最後まで判定できなかったキーは `undetermined` のまま返すので、呼び出し側はこれまでどおり書き込みを中止する。
+ */
+export async function recheckUndetermined(
+  keys: readonly string[],
+  check: (key: string) => Promise<RankingPublishability>,
+  { rounds = 4, waitMs = 30_000, concurrency = 5, sleep = defaultSleep }: RecheckOptions = {},
+): Promise<Map<string, RankingPublishability>> {
+  const results = new Map<string, RankingPublishability>(keys.map((key) => [key, "undetermined"]));
+  for (let round = 0; round < rounds; round += 1) {
+    const rest = [...results].filter(([, presence]) => presence === "undetermined").map(([key]) => key);
+    if (rest.length === 0) break;
+    await sleep(waitMs);
+    for (let i = 0; i < rest.length; i += concurrency) {
+      await Promise.all(rest.slice(i, i + concurrency).map(async (key) => results.set(key, await check(key))));
+    }
+  }
+  return results;
+}

@@ -2,7 +2,7 @@
 import { rankingR2Key, statsR2Key } from "@stats47/r2-storage/keys";
 import { describe, expect, it, vi } from "vitest";
 
-import { checkPresence, checkRankingPublishable } from "../r2-presence";
+import { checkPresence, checkRankingPublishable, recheckUndetermined } from "../r2-presence";
 
 /**
  * KNOWN / SITEMAP 生成器の存在確認テスト (KNOWN-KEYS-TRANSIENT-DELETE-01)。
@@ -116,5 +116,31 @@ describe("checkRankingPublishable", () => {
     for (const url of [ITEM, SERVED, STATS]) {
       expect(await check({ [url]: 503 })).toBe("undetermined");
     }
+  });
+});
+
+describe("recheckUndetermined", () => {
+  it("障害が続く間は待って確かめ直し、答えが出たキーはもう確かめない", async () => {
+    const answers: Record<string, ("undetermined" | "present" | "absent")[]> = {
+      a: ["undetermined", "present"],
+      b: ["absent"],
+    };
+    const check = vi.fn(async (key: string) => answers[key].shift()!);
+    const sleep = vi.fn(noSleep);
+    expect([...(await recheckUndetermined(["a", "b"], check, { sleep }))]).toEqual([["a", "present"], ["b", "absent"]]);
+    expect(check.mock.calls.map(([key]) => key)).toEqual(["a", "b", "a"]);
+    expect(sleep).toHaveBeenCalledTimes(2);
+  });
+
+  it("★最後まで判定できなければ undetermined のまま返す (無いと読んで公開中のキーを消さない)", async () => {
+    const check = vi.fn(async () => "undetermined" as const);
+    expect((await recheckUndetermined(["a"], check, { rounds: 3, sleep: noSleep })).get("a")).toBe("undetermined");
+    expect(check).toHaveBeenCalledTimes(3);
+  });
+
+  it("対象が無ければ待たない", async () => {
+    const sleep = vi.fn(noSleep);
+    await recheckUndetermined([], async () => "present", { sleep });
+    expect(sleep).not.toHaveBeenCalled();
   });
 });
