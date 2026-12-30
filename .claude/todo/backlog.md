@@ -2312,6 +2312,7 @@ updated: 2026-12-15
 - **観測 (2026-12-26)** 酷暑日 (day-count-max-temperature-40c-plus) の公開手順: main → external-metric-ingest.yml の jma-hot-days (dry run → 値) → isActive:true と派生物 → main → sync-snapshots の ranking-items・ranking-values → 既知キーと sitemap・デプロイ。気象庁の画面は自動化ツールによる過度のアクセスを控えるよう求めており、1回の取得は125要求・1.5秒間隔・約14分。年1回の取得にとどめるかを公開前に決める
 - **観測 (2026-12-23)** 12/23 横断計画は data/reviews/analyses/2026-12-23-content-coverage.md。県有効5,730は掲載5,152＋転送先あり578。SSDS生成454は全て112掲載先に統合。まずMUNI-RANKING-EXPANSION-01の4件、並行して通常表の保留158とSSDS内訳98の原典を確認する。各母集団で未判定0と採用済み未反映0を別々に確認し、保留は解除条件を残す。
 - **観測 (2026-12-23)** 12/23 オーナー指定で全件展開を7日間へ短縮。2026/12/24〜30 JSTの工程は分析2026-12-23-content-coverage §5、実装指示は .claude/prompts/local/stats47-content-week.md。A市町村・B統計・C外部/GISを並行、親が統合。初日に権限・処理速度を確認。全母数の未判定、保留、採用後の本番未検証を残したまま完了にしない。公開の承認は本指示と分ける。
+- **観測 (2026-12-30)** covered で metricKeys の無い42規則を e-Stat の表の軸と値で照合した。24調査に未公開の値があり、18調査には見つからなかった。最大は小売物価統計 0003420453 で、2025年に県庁所在市47市がそろう511銘柄。候補・表番号・県数・着手順は data/reviews/analyses/2026-12-30-estat-covered-rules.md。指標は未作成で、規則の metricKeys と理由の是正も未着手
 
 
 ### [METRIC-SUBTITLE-KAKEI-NOTE-01] 家計調査系 706 metric の subtitle が調査方法の定型文で、一覧・h1 直下に冗長表示される
