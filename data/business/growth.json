@@ -116,6 +116,1896 @@
       "decision": "教育×GISの2記事は公開一覧に未掲載でHTTP 410。原稿の公開設定だけで公開済みに数えない。",
       "next": "一括公開の工程を照合し、公開後に一覧・200・正規URLを再検査",
       "due": "2026-12-31"
+    },
+    {
+      "id": "U002",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/livable-prefecture-composite-ranking が200",
+      "decision": "表示が戻る: W48 表示436・クリック4・6.3位 から W51 表示593・クリック3・8.1位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U003",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/inbound-visitors-by-destination が200",
+      "decision": "表示が減り続ける: W48 表示644・クリック36・6.9位 から W51 表示263・クリック11・10.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U004",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ が200",
+      "decision": "横ばい: W48 表示245・クリック19・7.4位 から W51 表示284・クリック22・6.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U005",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/foreign-residents-diversity-map が200",
+      "decision": "CTRが下がる: W48 表示265・クリック12・4.9位 から W51 表示217・クリック2・6.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "題名と説明文を検索語と突き合わせ、試験中のページでなければ次の週次レビューで改題の候補に入れる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U006",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/avg-height-high-school-2nd-male が200",
+      "decision": "表示が減り続ける: W48 表示2141・クリック55・6.3位 から W51 表示718・クリック5・7.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U007",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/hair-coloring-consumption-expenditure が200",
+      "decision": "標本不足: W48 表示14・クリック5・3.2位 から W51 表示8・クリック0・2.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U008",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/childcare-friendly-prefecture-ranking が200",
+      "decision": "横ばい: W48 表示403・クリック35・4.1位 から W51 表示379・クリック33・4.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U010",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/rice-harvest-volume-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示927・クリック7・6.6位 から W51 表示597・クリック5・8.0位。記事は 2026-12-30 に改稿済み (2918d6e6ca) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U011",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/academic-achievement-test-prefecture-ranking が200",
+      "decision": "表示が減り続ける: W48 表示446・クリック12・7.3位 から W51 表示184・クリック4・10.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U012",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/police-officer-count が200",
+      "decision": "表示が戻る: W48 表示195・クリック8・7.5位 から W51 表示438・クリック6・3.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U013",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/annual-sunshine-duration が200",
+      "decision": "表示が戻る: W48 表示65・クリック4・8.7位 から W51 表示90・クリック0・8.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U014",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/alcohol-prefecture-map が200",
+      "decision": "横ばい: W48 表示263・クリック21・4.1位 から W51 表示207・クリック16・4.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U015",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/chicken-consumption-quantity が200",
+      "decision": "表示が減り続ける: W48 表示344・クリック8・4.8位 から W51 表示205・クリック11・4.6位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U016",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/annual-precipitation-rainy-season-gap が200",
+      "decision": "表示が減り続ける: W48 表示369・クリック12・7.9位 から W51 表示103・クリック0・11.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U017",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/real-disposable-income が200",
+      "decision": "表示が減り続ける: W48 表示131・クリック6・4.7位 から W51 表示86・クリック4・6.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U018",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/physical-disability-certificates-issued が200",
+      "decision": "横ばい: W48 表示77・クリック2・5.1位 から W51 表示91・クリック7・5.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U019",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/specific-health-checkup-participation-rate が200",
+      "decision": "表示が減り続ける: W48 表示200・クリック12・6.3位 から W51 表示96・クリック13・3.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U020",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/household-spending-prefecture-gap が200",
+      "decision": "横ばい: W48 表示140・クリック16・5.2位 から W51 表示127・クリック12・7.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U021",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/professor-income-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示74・クリック0・13.0位 から W51 表示35・クリック2・9.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U022",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/raw-milk-production が200",
+      "decision": "横ばい: W48 表示149・クリック5・5.0位 から W51 表示113・クリック3・7.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U023",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/school-teacher-annual-income が200",
+      "decision": "表示が減り続ける: W48 表示201・クリック3・10.7位 から W51 表示93・クリック5・6.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U024",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/frozen-gyoza-spending-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示476・クリック6・5.0位 から W51 表示23・クリック1・9.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U025",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/suicide-rate-aging-nexus が200",
+      "decision": "表示が減り続ける: W48 表示358・クリック9・9.0位 から W51 表示174・クリック5・9.9位。記事は 2026-12-27 に改稿済み (dbfc8584c7) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U026",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/dining-out-consumption-expenditure が200",
+      "decision": "CTRが下がる: W48 表示100・クリック11・4.5位 から W51 表示113・クリック4・6.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "題名と説明文を検索語と突き合わせ、試験中のページでなければ次の週次レビューで改題の候補に入れる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U027",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/table-salt-consumption-quantity が200",
+      "decision": "表示が減り続ける: W48 表示51・クリック6・4.8位 から W51 表示35・クリック3・4.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U028",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/fishing-port-count-by-type が200",
+      "decision": "標本不足: W48 表示22・クリック0・8.9位 から W51 表示5・クリック0・10.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U029",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/local-bonds-prefecture が200",
+      "decision": "標本不足: W48 表示39・クリック1・6.7位 から W51 表示37・クリック0・7.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U030",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/sleep-avg-time-female が200",
+      "decision": "標本不足: W48 表示36・クリック2・8.1位 から W51 表示1・クリック0・2.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U031",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/sports-urban-paradox が200",
+      "decision": "横ばい: W48 表示130・クリック4・6.1位 から W51 表示91・クリック3・7.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U032",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/manufacturing-aichi-dominance が200",
+      "decision": "横ばい: W48 表示557・クリック3・7.9位 から W51 表示538・クリック1・9.1位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U033",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/high-school-teacher-salary-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示109・クリック0・13.5位 から W51 表示60・クリック2・13.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U034",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/sugar-consumption-quantity が200",
+      "decision": "表示が戻る: W48 表示60・クリック1・3.9位 から W51 表示85・クリック6・6.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U035",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/manufacturing-shipment-amount が200",
+      "decision": "横ばい: W48 表示750・クリック124・5.3位 から W51 表示606・クリック79・6.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U036",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/bonito-catch-prefecture が200",
+      "decision": "表示が減り続ける: W48 表示821・クリック13・5.9位 から W51 表示365・クリック2・6.7位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U037",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/milk-consumption-quantity が200",
+      "decision": "表示が減り続ける: W48 表示68・クリック3・4.8位 から W51 表示45・クリック1・5.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U038",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/pachinko-shop-density-per-10k が200",
+      "decision": "横ばい: W48 表示276・クリック11・7.0位 から W51 表示205・クリック11・8.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U039",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/garbage-total-output が200",
+      "decision": "表示が減り続ける: W48 表示115・クリック1・7.8位 から W51 表示48・クリック3・9.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U040",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/wheat-flour-consumption-prefecture が200",
+      "decision": "横ばい: W48 表示164・クリック7・4.3位 から W51 表示124・クリック6・3.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U041",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/konnyaku-expenditure-ranking が200",
+      "decision": "横ばい: W48 表示111・クリック4・6.1位 から W51 表示91・クリック4・7.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U042",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/health-life-expectancy-structure が200",
+      "decision": "横ばい: W48 表示62・クリック0・9.9位 から W51 表示61・クリック0・18.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U043",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/households-on-public-assistance-per-1000-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示186・クリック3・7.2位 から W51 表示73・クリック0・9.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U044",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/manufacturing-productivity が200",
+      "decision": "表示が戻る: W48 表示86・クリック1・9.7位 から W51 表示179・クリック1・8.4位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U045",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/wine-consumption-quantity が200",
+      "decision": "標本不足: W48 表示23・クリック2・6.2位 から W51 表示43・クリック1・7.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U046",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/white-bread-consumption-quantity-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示51・クリック2・6.9位 から W51 表示30・クリック0・11.0位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U047",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/household-solo-vs-dualincome が200",
+      "decision": "横ばい: W48 表示58・クリック1・8.7位 から W51 表示44・クリック0・7.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U048",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/pm25-general-station-compliance-rate が200",
+      "decision": "CTRが下がる: W48 表示57・クリック5・7.3位 から W51 表示40・クリック1・6.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "題名と説明文を検索語と突き合わせ、試験中のページでなければ次の週次レビューで改題の候補に入れる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U049",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/elementary-school-children-count が200",
+      "decision": "CTRが下がる: W48 表示361・クリック6・8.8位 から W51 表示307・クリック3・7.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "題名と説明文を検索語と突き合わせ、試験中のページでなければ次の週次レビューで改題の候補に入れる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U050",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/noodle-consumption-prefecture-character が200",
+      "decision": "横ばい: W48 表示412・クリック38・4.6位 から W51 表示351・クリック23・4.5位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U051",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/local-tax-revenue-gap が200",
+      "decision": "表示が戻る: W48 表示197・クリック3・7.9位 から W51 表示2536・クリック5・8.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U052",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/energy-infrastructure-gas-electricity が200",
+      "decision": "横ばい: W48 表示152・クリック0・6.9位 から W51 表示145・クリック8・7.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U053",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/rice-consumption-quantity が200",
+      "decision": "横ばい: W48 表示201・クリック16・4.4位 から W51 表示198・クリック22・6.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U054",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/prefecture-population-city-concentration が200",
+      "decision": "横ばい: W48 表示139・クリック3・6.7位 から W51 表示144・クリック5・7.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U055",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/foreign-worker-count が200",
+      "decision": "表示が減り続ける: W48 表示112・クリック1・4.6位 から W51 表示66・クリック3・6.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U056",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/confectionery-consumption-expenditure が200",
+      "decision": "標本不足: W48 表示16・クリック0・5.0位 から W51 表示6・クリック0・4.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U057",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/self-financing-ratio-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示239・クリック4・6.0位 から W51 表示114・クリック0・6.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U058",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/manufacturing-establishments が200",
+      "decision": "表示が戻る: W48 表示141・クリック6・5.7位 から W51 表示298・クリック9・7.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U059",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/future-population が200",
+      "decision": "表示が減り続ける: W48 表示96・クリック3・6.6位 から W51 表示38・クリック0・7.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U060",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/manufacturing-labor-productivity-pref が200",
+      "decision": "横ばい: W48 表示56・クリック2・7.3位 から W51 表示51・クリック2・7.3位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U061",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/meal-avg-time-male が200",
+      "decision": "標本不足: W48 表示3・クリック0・3.0位 から W51 表示8・クリック0・8.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U062",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/precipitation-snow-regional-gap が200",
+      "decision": "横ばい: W48 表示277・クリック6・8.8位 から W51 表示333・クリック6・8.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U063",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/local-government-debt-burden が200",
+      "decision": "横ばい: W48 表示146・クリック5・7.4位 から W51 表示117・クリック3・7.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U064",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/household-structure-transformation が200",
+      "decision": "横ばい: W48 表示185・クリック4・5.9位 から W51 表示140・クリック2・5.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U065",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/kerosene-consumption-quantity が200",
+      "decision": "表示が減り続ける: W48 表示79・クリック6・4.4位 から W51 表示51・クリック4・4.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U066",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/railway-theme-overview が200",
+      "decision": "表示が減り続ける: W48 表示144・クリック4・8.9位 から W51 表示39・クリック1・10.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U067",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/carpenter-income-prefecture-gap が200",
+      "decision": "標本不足: W48 表示14・クリック0・12.1位 から W51 表示18・クリック0・6.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U068",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/food-manufacturing-establishments が200",
+      "decision": "表示が減り続ける: W48 表示129・クリック3・4.9位 から W51 表示71・クリック2・5.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U069",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/unemployment-structure が200",
+      "decision": "表示が減り続ける: W48 表示100・クリック1・11.4位 から W51 表示39・クリック0・8.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U070",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/survey/prefectural-food-self-sufficiency が200",
+      "decision": "表示が減り続ける: W48 表示70・クリック1・8.0位 から W51 表示15・クリック0・7.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U071",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/average-weight-middle-school-second-grade-male が200",
+      "decision": "標本不足: W48 表示38・クリック2・5.5位 から W51 表示31・クリック0・6.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U072",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/single-person-households が200",
+      "decision": "標本不足: W48 表示16・クリック0・4.1位 から W51 表示6・クリック0・8.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U073",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/high-school-count が200",
+      "decision": "表示が減り続ける: W48 表示216・クリック3・6.7位 から W51 表示88・クリック1・11.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U074",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/associate-professor-annual-income が200",
+      "decision": "標本不足: W48 表示25・クリック0・10.4位 から W51 表示26・クリック0・14.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U075",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/pharma-medical-device-production-map が200",
+      "decision": "表示が減り続ける: W48 表示297・クリック6・6.5位 から W51 表示163・クリック1・7.0位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U076",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/soba-udon-dining-consumption-expenditure が200",
+      "decision": "表示が戻る: W48 表示161・クリック8・4.9位 から W51 表示220・クリック7・6.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U077",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/aging-solo-living-crisis が200",
+      "decision": "表示が減り続ける: W48 表示151・クリック6・8.4位 から W51 表示47・クリック0・9.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U078",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/food-self-sufficiency-rate-calorie が200",
+      "decision": "表示が減り続ける: W48 表示159・クリック2・5.4位 から W51 表示46・クリック1・10.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U079",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/farmland-crisis-abandoned-land が200",
+      "decision": "横ばい: W48 表示117・クリック3・8.6位 から W51 表示93・クリック2・8.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U080",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/day-time-population-ratio が200",
+      "decision": "横ばい: W48 表示148・クリック4・7.8位 から W51 表示105・クリック8・10.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U081",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/miso-consumption-quantity が200",
+      "decision": "横ばい: W48 表示117・クリック11・2.9位 から W51 表示82・クリック8・4.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U082",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/mobile-contracts-over-population が200",
+      "decision": "標本不足: W48 表示42・クリック3・8.7位 から W51 表示20・クリック0・8.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U083",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/sauce-consumption-quantity が200",
+      "decision": "表示が減り続ける: W48 表示58・クリック3・3.8位 から W51 表示26・クリック1・6.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U084",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/food-spending-pattern が200",
+      "decision": "横ばい: W48 表示58・クリック3・7.5位 から W51 表示59・クリック6・7.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U085",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/business-opening-rate が200",
+      "decision": "標本不足: W48 表示26・クリック3・3.8位 から W51 表示16・クリック1・6.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U086",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/areas/38000/occupation-salary が200",
+      "decision": "標本不足: W48 表示15・クリック0・9.1位 から W51 表示2・クリック0・12.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U087",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/green-tea-consumption-quantity が200",
+      "decision": "横ばい: W48 表示93・クリック6・3.6位 から W51 表示73・クリック7・4.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U088",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/avg-height-high-school-2nd-male が200",
+      "decision": "表示が減り続ける: W48 表示902・クリック8・7.3位 から W51 表示354・クリック6・7.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U089",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/sewerage-coverage-rate-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示101・クリック0・9.3位 から W51 表示65・クリック1・8.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U090",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/psychiatric-bed-count が200",
+      "decision": "表示が減り続ける: W48 表示396・クリック2・3.9位 から W51 表示93・クリック5・4.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U091",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/municipality-count-prefecture-gap が200",
+      "decision": "表示が戻る: W48 表示265・クリック0・9.1位 から W51 表示363・クリック0・9.2位。記事は 2026-12-30 に改稿済み (2918d6e6ca) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U092",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/manufacturing-establishments-prefecture-gap が200",
+      "decision": "横ばい: W48 表示87・クリック1・8.1位 から W51 表示75・クリック1・7.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U093",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/temperature-extremes-map が200",
+      "decision": "表示が減り続ける: W48 表示283・クリック0・9.4位 から W51 表示107・クリック0・9.5位。記事は 2026-12-27 に改稿済み (dbfc8584c7) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U094",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/development-history-place-name-map が200",
+      "decision": "横ばい: W48 表示139・クリック1・7.1位 から W51 表示133・クリック2・7.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U095",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/public-phone-count が200",
+      "decision": "横ばい: W48 表示156・クリック4・7.8位 から W51 表示125・クリック2・8.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U096",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/fishery-species-catch-mackerel が200",
+      "decision": "表示が減り続ける: W48 表示148・クリック1・5.2位 から W51 表示91・クリック0・7.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U097",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/public-bath-count-per-100k-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示322・クリック0・7.6位 から W51 表示174・クリック0・8.6位。記事は 2026-12-30 に改稿済み (2918d6e6ca) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U098",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/habitable-area-land-use が200",
+      "decision": "表示が減り続ける: W48 表示174・クリック1・8.3位 から W51 表示98・クリック1・9.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U099",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/nuclear-power-plant-count-prefecture-gap が200",
+      "decision": "横ばい: W48 表示108・クリック0・3.8位 から W51 表示104・クリック1・4.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U100",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/total-area-excluding-northern-territories-and-takeshima が200",
+      "decision": "表示が減り続ける: W48 表示392・クリック4・9.9位 から W51 表示149・クリック2・12.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U101",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/natto-consumption-expenditure が200",
+      "decision": "表示が減り続ける: W48 表示460・クリック29・3.8位 から W51 表示314・クリック6・6.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U102",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/welfare-expenses-squeeze が200",
+      "decision": "表示が減り続ける: W48 表示128・クリック2・4.7位 から W51 表示41・クリック0・7.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U103",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/total-population が200",
+      "decision": "表示が減り続ける: W48 表示680・クリック12・8.6位 から W51 表示171・クリック1・11.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U104",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/konbu-consumption-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示318・クリック26・3.9位 から W51 表示194・クリック18・4.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U105",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/roadside-station-count-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示249・クリック5・7.4位 から W51 表示71・クリック1・9.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U106",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/annual-sunshine-duration-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示243・クリック5・7.4位 から W51 表示161・クリック3・7.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U107",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/tuna-consumption-quantity-vs-sex-ratio-total が200",
+      "decision": "表示が減り続ける: W48 表示203・クリック3・7.1位 から W51 表示91・クリック1・7.2位。記事は 2026-12-22 に改稿済み (964c0b7b74) で、効果は未判定。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U108",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/forestry-mushroom-output-value が200",
+      "decision": "表示が減り続ける: W48 表示346・クリック5・6.7位 から W51 表示143・クリック1・7.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U109",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/library-books-prefecture-gap が200",
+      "decision": "表示が減り続ける: W48 表示336・クリック6・7.9位 から W51 表示159・クリック2・9.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U110",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/elementary-school-count が200",
+      "decision": "横ばい: W48 表示156・クリック2・9.1位 から W51 表示133・クリック3・8.1位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U111",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/towns-villages-larger-than-cities が200",
+      "decision": "標本不足: W48 表示43・クリック0・9.7位 から W51 表示34・クリック0・9.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U112",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/treatment-rate-mood-disorder-outpatient が200",
+      "decision": "表示が減り続ける: W48 表示1603・クリック77・4.3位 から W51 表示575・クリック25・4.6位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U113",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/public-bath-count が200",
+      "decision": "表示が戻る: W48 表示69・クリック0・7.5位 から W51 表示339・クリック1・6.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U114",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/bread-consumption-quantity が200",
+      "decision": "表示が減り続ける: W48 表示454・クリック15・3.9位 から W51 表示180・クリック3・7.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U115",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/births-third-child-plus が200",
+      "decision": "表示が減り続ける: W48 表示118・クリック5・3.8位 から W51 表示31・クリック1・7.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U116",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/local-allocation-tax-prefecture が200",
+      "decision": "表示が戻る: W48 表示245・クリック16・4.8位 から W51 表示11141・クリック53・6.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U117",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/sunshine-pacific-vs-nihonkai が200",
+      "decision": "横ばい: W48 表示233・クリック5・6.8位 から W51 表示208・クリック4・6.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U118",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/annual-sales-amount が200",
+      "decision": "横ばい: W48 表示161・クリック10・6.1位 から W51 表示168・クリック32・6.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U119",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/public-assistance-purpose-expense-municipal が200",
+      "decision": "表示が減り続ける: W48 表示194・クリック7・6.1位 から W51 表示126・クリック4・7.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U120",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/treatment-rate-hypertension-outpatient が200",
+      "decision": "CTRが下がる: W48 表示216・クリック13・3.1位 から W51 表示155・クリック3・4.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "題名と説明文を検索語と突き合わせ、試験中のページでなければ次の週次レビューで改題の候補に入れる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U121",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/restaurant-count が200",
+      "decision": "横ばい: W48 表示153・クリック4・6.9位 から W51 表示185・クリック2・9.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U122",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/tuna-consumption-quantity が200",
+      "decision": "横ばい: W48 表示166・クリック12・2.8位 から W51 表示151・クリック8・4.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U123",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/manufacturing-shipment-amount/37000 が200",
+      "decision": "表示が減り続ける: W48 表示600・クリック9・4.5位 から W51 表示16・クリック0・5.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U124",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/kanagawa-food-culture が200",
+      "decision": "表示が減り続ける: W48 表示528・クリック3・4.6位 から W51 表示39・クリック1・6.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U125",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/average-height-high-school-second-grade-female が200",
+      "decision": "横ばい: W48 表示77・クリック0・6.8位 から W51 表示70・クリック2・8.2位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U126",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/blog/child-height-regional-gap が200",
+      "decision": "表示が減り続ける: W48 表示325・クリック4・7.9位 から W51 表示80・クリック0・9.9位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U127",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/junior-high-school-students-count/22000 が200",
+      "decision": "表示が戻る: W48 表示32・クリック4・4.0位 から W51 表示132・クリック4・5.8位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U128",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/inbound-travel-consumption-by-destination が200",
+      "decision": "表示が減り続ける: W48 表示180・クリック27・5.8位 から W51 表示83・クリック3・13.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U129",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/elementary-school-children-count/15000 が200",
+      "decision": "表示が戻る: W48 表示39・クリック2・6.8位 から W51 表示119・クリック8・7.0位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U130",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/junior-high-school-students-count/10000 が200",
+      "decision": "横ばい: W48 表示69・クリック9・4.2位 から W51 表示55・クリック9・5.3位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、W53の確定7日まで同じ範囲にとどまるかを確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U131",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/junior-high-school-students-count/03000 が200",
+      "decision": "標本不足: W48 表示22・クリック4・5.8位 から W51 表示31・クリック1・8.7位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U132",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/municipalities/ranking/finance-insurance-private-sales が200",
+      "decision": "標本不足: W48 表示43・クリック2・4.7位 から W51 表示36・クリック9・7.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U133",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/business-tax が200",
+      "decision": "表示が戻る: W48 表示18・クリック2・7.8位 から W51 表示232・クリック45・4.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "変更せず、クリックも戻るかをW53の確定7日で確かめる",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U134",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking が200",
+      "decision": "表示が減り続ける: W48 表示52・クリック0・12.5位 から W51 表示29・クリック0・3.5位。本番は200・検索除外なし。原因は未確認。",
+      "next": "W52・W53の確定7日で減少が続くかを見て、続くものから検索語ごとの順位と競合ページを照合する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "U135",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/agricultural-output が200",
+      "decision": "標本不足: W50 表示4・クリック0・10.3位 から W51 表示25・クリック1・9.4位。本番は200・検索除外なし。原因は未確認。",
+      "next": "週50表示に届くまで個別の改稿をせず、W53で表示が増えたかだけを見る",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "U136",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages-finalized7d.csv、2026-12-30 の curl で https://stats47.jp/ranking/habitable-area-ratio が200",
+      "decision": "欠測: W48〜W51に記録なし。本番は200・検索除外なし。原因は未確認。",
+      "next": "直近週の検索の記録に無い理由を、URL検査の記録で確かめる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A01",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7; data/reviews/analyses/2026-12-25-search-loss-urls.md; data/reviews/analyses/2026-12-26-growth-search-loss.md (改善2・既対応3・見送り26・要確認1の計32); SEARCH-IMPRESSIONS-STEP-1112-01 (期日2027-01-09)",
+      "decision": "86 URLの4,020件減は表示寄与約3,186件・CTR寄与約834件に分け、268 URLの処置と保留32ページの判定まで実施。需要減・露出先変更・障害・未解明の4区分と説明率は出ておらず、URL別の検索語はW51のみで端末別の記録も無い。",
+      "next": "減少86 URLを4区分に割り当て、クリック減の説明率を算出する",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A02",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md §7; https://stats47.jp/blog/geo-school-distance-children 200; https://stats47.jp/municipalities/ranking/elementary-school-children-count/10000 200・同記事へのリンク0件",
+      "decision": "教育は県内市町村表、製造業は全国表を入口にする案と比較候補県 (静岡・栃木、比較は新潟・長野) まで作成。学校距離の記事は本番200になったが県内の小学校児童数表との相互リンクは無く、クリックと次の閲覧は未計測。",
+      "next": "広告試験の状態を確かめ、干渉しない時期に入口のリンクと公開前28日の基準値を決める",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A03",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/adsense/experiments.json trial.status=planned・plannedStart=2026-12-28; .claude/todo/backlog.md ADSENSE-OVERLAY-AB-01 (待ち:ログイン)",
+      "decision": "全画面広告だけを外す試験は台帳上 planned (開始予定12-28) のままで、開始した記録は見つからない。12-21の予約実行はログイン画面で見送られており、AdSenseの再ログインが要る。",
+      "next": "オーナーの再ログイン後に重複と設定を照合し、開始日と判定日を引き直す",
+      "due": "2027-01-05"
+    },
+    {
+      "id": "A04",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/manufacturing-shipment-prefecture-ranking 200・/municipalities/ranking/manufacturing-shipment-amount へのリンクあり; 同表200; https://stats47.jp/blog/automotive-industry-transformation-map は県ランキングへのリンクのみ; CORE-UPDATE-RECHECK-01",
+      "decision": "製造品出荷額の県記事から全国市区町村表へのリンクと、表から市町村集中度・首位の推移の記事への戻りは本番にある。12-23更新の自動車産業の記事は市区町村表へ直接つながらず、産業構成の読み方への戻りと2ページ合計の流入は未確認。",
+      "next": "コアアップデート後の比較と合わせ、戻り導線の不足と2ページの往復を判定する",
+      "due": "2027-01-23"
+    },
+    {
+      "id": "A05",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/livable-prefecture-composite-ranking 200 (「8つの客観指標を等しく重み付け」); data/reviews/analyses/2026-12-25-search-loss-urls.md (1/24の判定まで本文を変えない)",
+      "decision": "住みやすい県の記事は8指標を等しい重みで採点し、県ごとの強みと弱みも本番に出ている。家賃と交通の重みを変えた場合の順位は本文に見つからず、同じ検索語のクリックと比較利用は未計測。",
+      "next": "1/24の判定後に、家賃と交通の重みを変えた順位の表を足すか決める",
+      "due": "2027-01-31"
+    },
+    {
+      "id": "A06",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/inbound-overnight-guests-prefecture 200・/blog/overnight-guests-inbound-recovery 200・/blog/inbound-travel-consumption-by-destination-prefecture-gap 200",
+      "decision": "訪日客の宿泊記事2本は相互に案内し、延べ人数・対象年・従業者10人以上の範囲を示していて、旅行消費額の記事も別に本番200。宿泊記事から消費額へのリンクは無く、訪問者数との相互案内と3系列の合計クリックは未確認。",
+      "next": "宿泊・消費額・訪問者数の相互リンクを足し、二重計上しない読み方を添える",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A07",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/ranking/dual-income-household-ratio 200 (題【2020年】・分母の説明あり、労働力調査・就業構造の語は無し); data/reviews/analyses/2026-12-26-growth-search-loss.md #1 (順位5.4→7.0→21.1)",
+      "decision": "共働き世帯割合のページは2020年国勢調査で分母が一般世帯全体であることを本番で示し、年は維持している。他調査との差の説明は見つからず、平均順位が7.0から21.1へ落ちた語の競合確認はコアアップデート後の再判定待ち。",
+      "next": "順位の再判定と合わせて競合ページを確認し、他調査との違いを足す",
+      "due": "2027-01-23"
+    },
+    {
+      "id": "A08",
+      "date": "2026-12-26",
+      "state": "released",
+      "evidence": "https://stats47.jp/blog/foreign-residents-diversity-map 200・題「外国人が多い県・少ない県2025」・dateModified 2026-12-26",
+      "decision": "外国人住民の記事は差し替え版が本番200で、2025年国勢調査の人数・割合 (人口比)・1980年からの増加・県別の国籍構成を分けて載せ、訪日客は混ぜていない。前年同時期との表示の照合は、記録が2026年4月以降しか無く未実施。",
+      "next": "差し替えから14日分のクリックと表示を読み、28日比較へつなぐ",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A09",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/public-bath-count-per-100k-prefecture-gap 200; https://stats47.jp/ranking/public-bath-count 200 (総数・人口10万人当たり・定義); backlog の12-28観測 (表示174・クリック0は7日の参考値)",
+      "decision": "銭湯は記事と順位表が本番200で、総数と人口10万人当たりの両方と施設定義を読める。近年の減少幅は本文に数値が無く関連記事へのリンクだけで、題の変更の効果は12-28時点で判定できていない。",
+      "next": "12-31までの確定値で記事と順位表の合計クリックを判定し、減少幅を本文に足すか決める",
+      "due": "2027-01-12"
+    },
+    {
+      "id": "A10",
+      "date": "2026-12-26",
+      "state": "released",
+      "evidence": "https://stats47.jp/ranking/avg-height-high-school-2nd-male 200; https://stats47.jp/blog/avg-height-high-school-2nd-male 200・dateModified 2026-12-26",
+      "decision": "平均身長は順位表の題に高校2年・男子・2023年度が出て、記事にも5年平均・1990年代からの推移・県差3.4cm・抽出校の測定値という注意が本番で載っている。同順位帯CTRと2 URL合計は公開後の値がまだ無い。",
+      "next": "再改題せず、公開14日後に2 URLのクリックとCTRを読む",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A11",
+      "date": "2026-12-29",
+      "state": "released",
+      "evidence": "https://stats47.jp/blog/rice-harvest-volume-prefecture-gap 200・dateModified 2026-12-29; https://stats47.jp/blog/bonito-catch-prefecture 200 (漁獲量2023と気仙沼の水揚げを区別)",
+      "decision": "米の記事は収穫量と作付面積と10a当たりを分けて2019〜2025年産の順位を示し、カツオの記事は2023年の漁獲量と生鮮水揚げ港を分けて本番に出ている。カツオ側の年別順位と速報・確報の表示、季節調整後の表示とクリックは未確認。",
+      "next": "公開14日後のクリックを読み、カツオの年別順位と確報区分を確かめる",
+      "due": "2027-01-12"
+    },
+    {
+      "id": "A12",
+      "date": "2026-12-26",
+      "state": "released",
+      "evidence": "https://stats47.jp/blog/towns-villages-larger-than-cities 200 (更新2026-12-25・題「市・町・村の違いは人口順ではない」); https://stats47.jp/blog/municipality-count-prefecture-gap 200・dateModified 2026-12-26",
+      "decision": "市の数・人口の話は「市より人口が多い町」と「市町村数」の2本に分かれて本番200で、新しい重複URLは作っていない。順位帯別CTRと着地後PVは未計測。",
+      "next": "公開14日後に2本の検索語と順位帯別CTRを読み、問いが重なっていないか確かめる",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A13",
+      "date": "2026-12-26",
+      "state": "released",
+      "evidence": "data/reviews/analyses/2026-12-26-growth-year-refresh.md (更新113・既対応4・見送り64・要確認4); https://storage.stats47.jp/app/blog/all.json の updatedAt 113/113; https://stats47.jp/blog/childcare-friendly-prefecture-ranking 200 (2024年の値)",
+      "decision": "図の年が古い記事は12-23・12-25の差し替えに続き、12-26判定の更新113本が全て公開一覧で12-26以降の更新日になり、除外していた食品消費の記事も12-26更新。185本のうち見送り64・要確認4は残り、28日クリックは未計測。",
+      "next": "古い年の一覧を作り直して残りを確かめ、差し替え分の14日後クリックを読む",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A14",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-26-growth-duplicates.md (削除・転送なし); app/blog/all.json に統合される側の記事が現存; BLOG-GROWTH-2026-01 の停止条件 (転送はコアアップデート後に本文を読んでから)",
+      "decision": "公開記事37組を読み比べて統合案20・差別化4・そのまま13に分けた。統合と転送は実施しておらず、統合される側の記事は公開一覧に残ったまま。",
+      "next": "コアアップデート完了後に統合案の採否と外部リンクを確認し、承認分を転送する",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A15",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "npm run muni:pref-waves (GSC W51: pilot 36,396表示、wave-1 27,104・1/4以降判定、wave-2 1/15以降、wave-3 1/20以降); MUNI-PREF-RANKING-WAVES-01",
+      "decision": "県内市区町村ランキングは全段階を公開済みで、先行10指標は1ページ当たり表示77.4で拡大判定。wave-1・2・3は判定週の前で、公開日集団ごとの登録率と14/28/56日の同一URL追跡は揃っていない。",
+      "next": "1/4以降の週でwave-1、1/15以降でwave-2を登録率と合わせて判定する",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A16",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-23-adsense-tenfold.md (161件・85クリック); GSC-CANONICAL-REDIRECT-01",
+      "decision": "現行サイトマップ外で検索クリックのある161パス (85クリック) を洗い出したところまで。各URLの200・301・404・410と代替ページを照合した結果の記録は見つからなかった。",
+      "next": "クリックのある順に161パスの応答と代替先を照合し、不整合件数を出す",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A17",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-25-traffic-3d-results.md (PR #1502); data/reviews/analyses/2026-12-26-growth-links.md; https://stats47.jp/blog?page=2 200; GSC-CANONICAL-REDIRECT-01 (12-22照合で未達)",
+      "decision": "公開URL 92,945件の監査は要是正0、内部リンクの切れと転送経由は0件で、/blog のページ送りは自己canonicalに直っている。460件の内訳転送の抽出検査とGoogle側の正規URLの確認は記録が見つからない。",
+      "next": "460件の内訳転送を抽出して着地と年を確かめ、ループの有無を記録する",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A18",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/coverage-drilldown/2026-W51/submitted-totals.json; data/gsc/url-inspection/history.csv 2026-12-26; GSC-SOURCE-FRESHNESS-01",
+      "decision": "送信済みビューの理由別件数 (12-14時点 登録8,447・未登録1,105) とURL検査500件 (12-26: 登録234) は取得できている。最後の取得日と公開日を結んだ同一URLの登録転換率はまだ無い。",
+      "next": "未登録URLに公開日と最終取得日を付け、次の検査週との転換率を出す",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A19",
+      "date": "2026-12-25",
+      "state": "released",
+      "evidence": "https://stats47.jp/municipalities/ranking/manufacturing-shipment-amount/23000 200・市ページへのリンク54; data/reviews/analyses/2026-12-26-growth-links.md (市区町村 孤立0); data/reviews/analyses/2026-12-25-traffic-3d-results.md (孤立3,067→0)",
+      "decision": "県内市区町村ランキングは51位以下も本番のHTMLから全自治体へ辿れ (愛知54件・群馬35件を確認)、12-26の監査で市区町村ページ1,741件の孤立は0件。到達クリック数は未計測。",
+      "next": "公開14日後に市区町村ページへの到達クリックを読み、週次監査で孤立0を保つ",
+      "due": "2027-01-08"
+    },
+    {
+      "id": "A20",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/psi/history.csv 2026-12-25 (annual-sunshine-duration mobile 97・1352ms、agricultural-output mobile 90・1351ms); TRAFFIC-WEB-PERF-01 (判定 2027-01-08)",
+      "decision": "日照時間と農業産出額の速度は12-25に検査室で測り (スマホLCP約1.35秒)、描画直後のずれの修正も行った。最大要素・表・広告・チャート別の順の計測、実ユーザーのINP、国内直帰は未確認。",
+      "next": "1/8の週次計測で要素別の順と実ユーザー値を分けて判定する",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A21",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "commit ad6fd9951d; https://stats47.jp/areas/13000 200・1,869,196 bytes (databook/no1 へのリンク0); https://stats47.jp/areas/01000 200・1,984,731 bytes; data/psi/history.csv 2026-12-25 の県ページ mobile LCP 4.0〜4.5秒",
+      "decision": "公開待ち。県ページを概要・全国1位・特産品と食・データブックに分ける変更は12-29にdevelopへ入ったが本番は12-28の版で、東京と北海道の本番HTMLは約1.9MBのまま。画面外のグラフの遅延と端末別表示時間の比較は未確認。",
+      "next": "次の本番反映後に3県の下位ページ200と表示時間・県テーマ遷移を測る",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A22",
+      "date": "2026-12-25",
+      "state": "released",
+      "evidence": "data/reviews/analyses/2026-12-25-traffic-3d-results.md (PR #1502・代表37ページ); https://stats47.jp/ranking/dual-income-household-ratio・/ranking/public-bath-count・/ranking/avg-height-high-school-2nd-male・/municipalities/ranking/manufacturing-shipment-amount の JSON-LD temporalCoverage",
+      "decision": "12-25の公開で代表37ページの構造化データと正規URLに問題なしと確認され、本番で抽出した順位ページでもDatasetの年 (2020・2023) が可視の題と一致した。Google側の検証エラー件数と配布形式の全件照合は未確認。",
+      "next": "GSCの構造化データ報告でエラー件数を読み、Articleとパンくずの抽出照合を足す",
+      "due": "2027-01-08"
+    },
+    {
+      "id": "A23",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "GSC-CRAWL-WASTE-01 (PR #1249・#1250、12-22照合); data/gsc/coverage-drilldown/2026-W51/category-totals.json alt-canonical=4390; https://stats47.jp/robots.txt",
+      "decision": "テーマの不要なPOSTの停止と storage の robots.txt は以前に本番へ入っている。重複URLは残り、W51の代替ページ4,390件の内訳は例URLが無く未分類で、robots.txt は /ranking/*?norm=* を許可したまま。",
+      "next": "代替ページの例URLを型ごとに数え、norm付きURLの扱いを決める",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A24",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": ".claude/todo/backlog.md BLOG-GROWTH-2026-01 の12-30観測 (run 52644594909・52651805850); .github/workflows の audit:public-data-contract; data/reviews/analyses/2026-12-25-traffic-3d-results.md",
+      "decision": "公開後のスモーク検査と公開URL監査、公開データ監査の自動実行はあるが、12-30の改稿公開では監査がGIS19指標の年の欠けで失敗し、本番配備も失敗した。新規公開から初回検出までの日数は測っていない。",
+      "next": "配備の成功後に公開データ監査を再実行し、初回検出日数の記録方法を決める",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A25",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/municipalities/ranking/elementary-school-children-count/10000 200; https://stats47.jp/municipalities/ranking/junior-high-school-students-count/10000 200; data/reviews/analyses/2026-12-25-traffic-growth.md (1校当たりの企画案)",
+      "decision": "群馬で小学校児童数と中学校生徒数の県内表が本番200で、小学校側から中学校側へのリンクはある。中学校側から児童数表への直接リンク、1校当たり・5年前比・統廃合の注記は見つからず、合計クリックは未計測。",
+      "next": "相互リンクと学校数・1校当たり・5年前比の表示を足す範囲を決める",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A26",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/municipalities/ranking/high-school-students =200、https://stats47.jp/municipalities/ranking/elementary-school-students-per-school-city =410、data/metrics/high-school-teachers.ts の entities は prefecture のみ",
+      "decision": "市区町村の高校生徒数の表は本番で開けるが、1校当たり児童数など新しい市区町村指標は410で、学級数・教員数の市区町村版と学校所在地・居住地の違いの表示は確認できていない。",
+      "next": "値の取り込み後に1校当たり指標の200を確かめ、高校の表に所在地基準の注記があるかを点検して学級数・教員数の対象可否を決める",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A27",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/natto-consumption-expenditure-turnaround-year-prefecture-gap と /blog/chinese-noodles-expenditure-ranking が200。本文HTMLに「県庁所在市」あり、「単価」は0件",
+      "decision": "納豆と中華めんの記事は県庁所在市の値であることを書いて公開中だが、パン・米を含めた数量・支出・単価の一続きの比較と市別系列への誘導は揃っていない。",
+      "next": "4品目の記事とランキングで数量・単価・調査都市の表示を一覧にし、欠ける品目から足す",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A28",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/dual-income-childcare-dilemma =200（dateModified 2026-12-25、ランキングへのリンクは就業・夫の育児・出生率）。data/reviews/analyses/2026-12-25-traffic-growth.md §4",
+      "decision": "育児中の就業と待機児童を扱う記事は公開中だが、教育費・保育・通勤・住居費を家族構成別に並べた比較と、総合点から実数へ降りる表は見つからなかった。",
+      "next": "家族構成ごとに使える公開指標を対応表にし、足りる組だけで比較稿の構成を審査に出す",
+      "due": "2027-02-12"
+    },
+    {
+      "id": "A29",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/municipalities/ranking/ の manufacturing-shipment-amount・manufacturing-net-value-added-private・wholesale-establishments・retail-employees がすべて200",
+      "decision": "製造品出荷額・粗付加価値額（民営）・卸売事業所・小売従業者の市区町村表は本番で開ける。総額と規模調整値を並べる比較、業種内訳の分け方、CSV利用の計測は未確認。",
+      "next": "各表の金額の対象年と従業者の基準日を定義と照合し、規模調整値と業種内訳の有無を一覧にする",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A30",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/municipalities/ranking/moving-in-excess-rate と /births =200、/areas/13000/cities/13112 に「人口が近い都内の市区町村」。metric-availability の crude-birth-rate-city は candidate",
+      "decision": "転入超過率（2020年）と出生数（2023年）の市区町村表、市区町村ページの人口が近い自治体の表は本番にある。出生・死亡率の新指標は値が未取り込みで、要因を分解して並べる表示は確認できていない。",
+      "next": "crude-birth-rate-city などの値を取り込んで公開を確かめ、市区町村ページの人口変動の要因と年の並びを点検する",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A31",
+      "date": "2026-12-25",
+      "state": "released",
+      "evidence": "data/reviews/analyses/2026-12-25-traffic-3d-results.md の公開の記録、271e6d098a（原票を閉鎖）、https://stats47.jp/ranking/total-area-including-northern-territories-and-takeshima =200",
+      "decision": "ランキング解説201件と総面積1件を12-25に公開し、公開中5,253件の照合は不合格0件と記録されている。代表の総面積ページは本日200。旧表示が残った12ページの切替後の再確認は未確認。",
+      "next": "公開14日の区切りで12ページの表示と対象群の流入を確かめ、悪化していれば追加生成を止める",
+      "due": "2027-01-08"
+    },
+    {
+      "id": "A32",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "https://stats47.jp/blog/geo-school-distance-children と /geo-flood-zone-hospitals-schools =200、/blog/aichi-fiscal-strength-index-municipal-gap =410、BLOG-GROWTH-2026-01 の12-25観測（33本とD03が本番200、issue-links 追加）",
+      "decision": "審査済み原稿と問いの記事を公開して論点に結び、12-23に410だった教育×GISの2稿も本日200。12-29以降にR2へ送った新稿の一部は配備失敗でまだ410（公開待ち）。",
+      "next": "次の配備後に410の新稿が開くかと論点との紐付けを確かめ、12-25公開分の14日の到達と検索登録を記録する",
+      "due": "2027-01-08"
+    },
+    {
+      "id": "A33",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/disposable-income-after-rent-difference-prefecture-gap =200（2026-12-28公開、本文に「県庁所在市」あり）",
+      "decision": "家賃差引の参考額と可処分所得の記事は公開中だが、給与・手当・家賃・通勤時間・可処分所得を同じ世帯と年で並べる比較表は見つからなかった。",
+      "next": "5項目の世帯区分・調査年・分母を対照表にし、同じ条件で並べられる組を決める",
+      "due": "2027-02-12"
+    },
+    {
+      "id": "A34",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/municipalities/ranking/ の local-allocation-tax-municipal・standard-financial-scale-municipal・fiscal-strength-index・real-public-debt-service-ratio-city がすべて200。local-bond-balance-per-capita-municipal は candidate（成長キュー分析）",
+      "decision": "地方交付税・標準財政規模・財政力指数・実質公債費比率の市区町村表は本番で開ける。住民当たりの新指標は値が未取り込みで、同規模団体との並置と純計・総計の区別の表示は未確認。",
+      "next": "住民当たり指標の取り込みと公開を確かめ、各表に決算の区分（純計・総計）の注記があるかを点検する",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A35",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "https://stats47.jp/ranking/total-overnight-guests =200（題は2024年）、data/reviews/analyses/2026-12-25-article-audit.md の観光の行",
+      "decision": "延べ宿泊者数は年次（2024年）の表だけで、月次・前年同月比の比較は無い。県別の月別推移表は取り込みが先で、2026年1月の層の分け方の変更にも注意が要る。",
+      "next": "観光庁の推移表の取り込み手順と速報・改定の記録方法を決め、取り込めたら月次比較を作る",
+      "due": "2027-02-19"
+    },
+    {
+      "id": "A36",
+      "date": "2026-12-23",
+      "state": "released",
+      "evidence": "aa7b73ae41（#1485）、https://stats47.jp/themes/health-checkups（BMI・HbA1cの表示あり）と /themes/healthcare（薬局指標へのリンクあり）=200、INDICATOR-CANDIDATES-01 の12-23観測",
+      "decision": "健診の指標は生活習慣と健診テーマに、日曜に開店時間を登録した薬局は医療テーマに12-23に公開した。原票には第11回NDBからの再計算で47県が一致したとの記録がある。",
+      "next": "公開14日の区切りで2テーマの表示と出典遷移の計測を確かめる",
+      "due": "2027-01-06"
+    },
+    {
+      "id": "A37",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/ranking/day-count-max-temperature-40c-plus =410、data/metrics の annual-sunshine-duration.ts・annual-snow-days.ts・extremely-hot-days-normal.ts",
+      "decision": "日照時間・降雪・猛暑日の指標や記事は個別にあるが、酷暑日のランキングは410で、光熱支出と並べて地点・期間・平年値を示す比較は見つからなかった。",
+      "next": "酷暑日の取り込みの公開手順を実行できるか確かめ、気候指標と灯油・電気支出を地点の注記つきで並べる案を作る",
+      "due": "2027-02-05"
+    },
+    {
+      "id": "A38",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/reviews/analyses/2026-12-26-growth-municipalities.md「公開するとき」、metric-availability の elementary-school-students-per-school-city が candidate、https://stats47.jp/municipalities/ranking/elementary-school-students-per-school-city =410",
+      "decision": "公開待ち。国勢調査などから市区町村の新指標13件を計算して確かめたが、R2の市区町村値が未取り込みで candidate のままになっている。",
+      "next": "配備の成功後に取り込みと sync-snapshots を行い、13件を published に変えて200を確かめる",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A39",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/reviews/analyses/2026-12-26-growth-new-indicators.md「ファイルの取得が要る指標」「再検討の条件」、OPENDATA-ARCHIVE-01 の残り",
+      "decision": "地域子育て支援拠点や自主防災組織などExcel・PDFだけの系列は、ファイル取得が要るため保留と記録されている。介護・年金・学校図書館・エネルギーの原表と代表県の照合記録は見つからなかった。",
+      "next": "ファイル取得の可否をオーナーに確かめ、認められた系列から再利用条件・翌年更新・代表県の照合を記録する",
+      "due": "2027-02-26"
+    },
+    {
+      "id": "A40",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "INDICATOR-CANDIDATES-01 の12-22〜23観測（採用10件、内訳460）、https://stats47.jp/ranking/high-school-students-daytime-course =200（題に【2008年度】）",
+      "decision": "細分1,367件の採否を分類して一部を内訳として公開し、終了系列の高校生徒数（全日制）は題に2008年度と出る。内訳の絞り込み画面と重複解消の残りは今回確かめていない。",
+      "next": "内訳を持つ代表ページで絞り込みと最終年の表示を確認し、同じ順位表の複製が残っていないかを照合する",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A41",
+      "date": "2026-12-23",
+      "state": "released",
+      "evidence": "343eeb5d88（#1481）、https://stats47.jp/blog/ の geo-car-free-elderly・geo-school-distance-children・geo-flood-zone-hospitals-schools・geo-snow-area-population-2050 がすべて200",
+      "decision": "車なし生活・学校までの距離・浸水区域の病院と学校・豪雪地帯の人口の地図記事が本番で開ける。教育×GISの2稿は12-23の配備（#1481）より前は410だった。原表への遷移の効果は未計測。",
+      "next": "公開14日の区切りで4記事の検索登録と記事から原表への遷移を確かめ、距離の限界の注記を点検する",
+      "due": "2027-01-06"
+    },
+    {
+      "id": "A42",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/blog/geo-land-price-station-distance =200、GEO-UNUSED-DATA-CONTENT-01 の12-27観測（L03-a は121区画のみ）、data/reviews/analyses/2026-12-22-growth-inventory.md の M04",
+      "decision": "地価と駅の距離の記事は12-28に公開した。土地利用と製造業はデータの欠けで見送り記録があり、港と物流の問いは海の無い県の扱いが未決。",
+      "next": "港の値が39県だけの問題の扱いを決め、土地利用の原典を取り直せるかを確かめる",
+      "due": "2027-02-19"
+    },
+    {
+      "id": "A43",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-25-article-audit.md の BLOG-MOBILE-READABILITY-01、https://stats47.jp/blog/chinese-noodles-expenditure-ranking と /blog/dual-income-childcare-dilemma =200（table 0件）",
+      "decision": "麺の記事には要点の図とランキングへのリンクを足して公開したが、最初の数字の直後に根拠の表を置く形は確認できず、本文HTMLに table 要素は無い。",
+      "next": "麺と子育ての各1記事で冒頭の根拠表を足す案を作り、滞在と読了の基準値を先に控える",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A44",
+      "date": "2026-12-27",
+      "state": "released",
+      "evidence": "a3f7ec7433（#1509、lib/municipality-scope-href.ts）、https://stats47.jp/municipalities/ranking/births をブラウザで確認、data/reviews/analyses/2026-12-26-growth-area-navigation.md",
+      "decision": "見ていた県を市区町村の表などへ引き継ぐ改修を12-27に公開し、東京都のページの後に出生数の表で「東京都の県内順位と地図を見る」が出た。年のテーマ・県ページへの引き継ぎは見送りと記録されている。",
+      "next": "公開14日の区切りで2ページ目の到達率と県内ランキングへの遷移を公開前28日と比べる",
+      "due": "2027-01-10"
+    },
+    {
+      "id": "A45",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "improvements.md の RELATED-ARTICLES-EFFECT-01、data/reviews/analyses/2026-12-26-growth-related-articles.md、https://stats47.jp/ranking/total-population で記事題のリンクを確認",
+      "decision": "関連記事の選び方と右レールの配置は公開済みで、並び替えの試験は12-26に判定不能で終了した。同一地域を優先し答えをリンク文にする単独の施策は確認できていない。",
+      "next": "RANKING-FIRST-VIEW-RELEASE-01 の観測と重ならない時期を決め、地域優先とリンク文の案を作る",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A46",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/search?q=熊本%20犯罪（全語一致17件・一部一致9件）、SearchPageClient.tsx:72 の trackSearchNoResults、SITE-SEARCH-PRECISION-01 の12-25観測",
+      "decision": "語を統計・地名・単位・年に分ける検索は本番にあり、「熊本 犯罪」で熊本県と刑法犯認知件数が先に出て0件は別イベントで送る。旧称・漢字かな・児童と生徒の扱い、再検索の別集計は未確認。",
+      "next": "旧称・かな・児童生徒の固定例で本番の上位3件を試し、公開28日後の検索から表への到達率を読む",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A47",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/ranking/total-population で「都道府県を探す」を確認（th の position は static、PC幅で確認）、data/reviews/analyses/2026-12-25-traffic-3d-results.md §4 比較表",
+      "decision": "ランキングに県を探す選択欄があり、横に動く表のキーボード操作も公開した。単位の固定表示と比較対象の保持は確認できず、表の見出しセルは固定されていない。",
+      "next": "幅375pxの本番で県の選択・単位・広告との重なりを確かめ、固定表示の試作の要否を決める",
+      "due": "2027-02-05"
+    },
+    {
+      "id": "A48",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/areas/13000/cities/13112 の「人口が近い都内の市区町村」、features/area-profile/components/CityNeighborsSection.tsx",
+      "decision": "市区町村ページに人口が近い県内の自治体の表があり、並び順の理由も書かれている。近隣や産業構成から相手を選ぶ操作は見つからなかった。",
+      "next": "表の利用（人口が近い表のクリック）を読み、近隣・産業構成の選定軸を足すかを決める",
+      "due": "2027-02-19"
+    },
+    {
+      "id": "A49",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/ranking/total-population のメニュー項目、components/molecules/ShareButtons/utils/format-citation.ts、citation の指定は県・市区町村ランキング系のページ",
+      "decision": "ランキングの共有メニューに「出典つきでコピー」があり、本番で表示を確認した（題・年・単位・出典・URL・閲覧日）。図表ごとのコピーは無く、テーマや地域の図には未対応とみられる（全面は未確認）。",
+      "next": "テーマと県ページの図で出典コピーが必要な範囲を決め、引用操作のイベント件数を読む",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A50",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/ranking/total-population に「最近見たランキング」（本文に「前回」「更新予定」は無い）、features/ranking/components/RecentRankings/",
+      "decision": "端末内に保存する「最近見たランキング」は本番にある。更新予定、前回から順位が変わった県、更新履歴の表示は総人口ランキングで見つからなかった。",
+      "next": "保存の利用件数と28日再訪率の基準値を控え、順位変動を出せる指標の条件を決める",
+      "due": "2027-02-26"
+    },
+    {
+      "id": "A51",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "apps/web/src/features/ranking/components/DataUsageCard/DataUsageCard.tsx (href は CSV と CONTACT_FORM_URL); data/ga4/snapshots/2026-W51/download-purpose.csv (study 回答あり)",
+      "decision": "CSVのダウンロード部品にあるのは用途アンケートと問い合わせ先への導線で、定義・時系列・同じ市の比較表へ進む導線はこの部品では見つからなかった (未実装と判断)。用途の回答は記録されている。",
+      "next": "ダウンロード後の表示に定義・推移・同じ市の比較表への3導線を足し、file-downloads と internal-transitions で別表閲覧を測る",
+      "due": "2027-01-22"
+    },
+    {
+      "id": "A52",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/adsense/snapshots/2026-W51/devices-jp.csv; data/adsense/snapshots/2026-W51/traffic-sources.csv (BING 100円/DIRECT 359円/GOOGLE 613円); data/adsense/experiments.json desktopJapan W50",
+      "decision": "国=日本の端末別と全端末の流入元別 (Bing・Google・直接) はW51まで保存されたが、国×端末×掲載面×流入元を掛けた分解は見つからなかった。国内PCはW50の312円・3,273PV・表示11,298からW51は291円・3,113PV・9,956。",
+      "next": "W52の同じ表で国内PCの表示/PVと千表示収益をW49〜W52の4週で並べ、掛け合わせが取れない軸は未取得と書く",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A53",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": ".claude/todo/backlog.md ADSENSE-OVERLAY-AB-01「停止・完了」; data/reviews/analyses/2026-12-18-ui-ux.md (アンカー・Cookie の語の検索は0件)",
+      "decision": "アンカーとCookie帯・表の操作・戻る導線の重なりを調べた検査結果は見つからなかった。原票は全画面テスト時に実広告で再確認するとしている。",
+      "next": "本番の375px幅で同意帯表示時と同意後のランキング表を開き、アンカーの重なりを広告を押さずに撮って記録する",
+      "due": "2027-01-12"
+    },
+    {
+      "id": "A54",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "apps/web/src/lib/google-adsense/components/AdSenseAd.tsx (rootMargin); .claude/todo/backlog.md L1620「ブログ段落内の広告枠による hydration 警告…確認する」; data/adsense/LATEST.md W51",
+      "decision": "本文広告の遅延読み込みと画面外余白の指定は実装済みだが、段落内広告のhydration警告・空枠・二重挿入の機種別の調査結果は未確認。W51の広告リクエスト充足率は全体80.8%でPC 93.2%。",
+      "next": "本番のブログ記事をPCとスマホで開き、コンソール警告と空枠と遷移後の枠数を記録する (広告は押さない)",
+      "due": "2027-01-15"
+    },
+    {
+      "id": "A55",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/adsense/unit-flag-criteria.json (decidedAt 2026-12-22); packages/ops/src/metrics/lib/adsense-unit-flags.mjs; apps/admin/lib/server/revenue.ts; flaggedUnits(history-units.csv) の実行結果 0件",
+      "decision": "4週連続・表示300以上・視認率50%以下・中央値の0.7倍以下で印を付ける条件と管理画面の表示は実装済み。保存済みのユニット履歴に今回適用すると印の付く枠は0件で、撤去はしていない。",
+      "next": "W55まで4週分が入れ替わった時点で同じ判定を再実行し、0件なら見直し候補なしと台帳に残す",
+      "due": "2027-01-30"
+    },
+    {
+      "id": "A56",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/adsense/experiments.json trial.status=planned (予定 2026-12-28〜); .claude/todo/backlog.md ADSENSE-OVERLAY-AB-01「全画面試験・観測終了まで先読みも固定」",
+      "decision": "全画面広告テストが台帳上 planned のままで開始の記録が無く、本文枠の位置固定と読込距離600px・400pxの比較は始めていない。",
+      "next": "全画面テストの判定後、国内の同一枠が2週そろってから読込距離の案を比べる",
+      "due": "2027-02-01"
+    },
+    {
+      "id": "A57",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/adsense/history-units.csv; data/adsense/history-page-surfaces.csv; .claude/todo/annual.md L277 (2026-12-20「全画面テスト終了まで形式・位置の変更は行わない」)",
+      "decision": "ユニット別と掲載面別の週次記録はあるが、ランキングの右下・末尾・表横を分けた判定と1枠の削減試験は未実施。全画面テストが終わるまで広告の位置は変えない決定がある。",
+      "next": "全画面テストの判定後にランキング3枠の4週分を並べ、弱い1枠と合算の収益・回遊の基準を固定する",
+      "due": "2027-02-05"
+    },
+    {
+      "id": "A58",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/ga4/snapshots/2026-W51/read-progress.csv; apps/web/src/lib/google-adsense/constants.ts (本文はh2の4・6番目の前と末尾); .claude/todo/annual.md L277",
+      "decision": "記事の長さ・読了深度ごとに段落間広告の充足と間隔を比べた集計は見つからなかった。読了の記録はW51にあるが、広告の配置変更は全画面テスト終了まで止めている。",
+      "next": "配置を変えずに記事の見出し数の群ごとの読了率と1,000PV収益を先に集計し、試験後に間隔の案を決める",
+      "due": "2027-02-05"
+    },
+    {
+      "id": "A59",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/adsense/experiments.json (tests 3件・PC左サイドレール4953912918712355 は12-19中止・trial.status=planned); data/improvement/adsense-improvement/improvement-log.md L180 (12-21開始見送り)",
+      "decision": "自動広告の設定・過去の試験ID・端末・間隔は12-19の観測として記録され、PC左レールは中止のまま。12-28開始予定の全画面テストは planned のままで、開始したかの記録が無く配信履歴との一致は未確認。",
+      "next": "オーナーのAdSense再ログイン後に実施中テストの一覧とIDを確認し、開始か延期かを台帳に書く",
+      "due": "2027-01-04"
+    },
+    {
+      "id": "A60",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "curl https://stats47.jp/ads.txt → 200「google.com, pub-9055416085403520, DIRECT」; data/adsense/snapshots/2026-W51/countries.csv (CN 5139, coverage 0.0195); data/ga4/snapshots/2026-W51/traffic-watch.json",
+      "decision": "ads.txtは本番で200と発行者IDを確認した。W51は中国の5,139リクエストの充足が1.95%と偏るが、配信制限・ポリシー通知を確認した保存記録は見つからなかった。",
+      "next": "週次取得の画面でポリシーセンターと配信制限の有無を記録し、中国分は国内の配信障害と分けて追う",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A61",
+      "date": "2026-12-30",
+      "state": "blocked",
+      "evidence": "data/ga4/snapshots/2026-W51/traffic-watch.json bing.reason=missing-key; data/reviews/analyses/2026-12-19-pc-ads-and-traffic.md; .claude/todo/backlog.md BING-WEBMASTER-READ-01",
+      "decision": "Bingの検索表示と順位は APIキー未登録で取得できていない (W51の記録は unavailable/missing-key)。12-19に管理画面でBingのPC減を一度確認し、AdSenseの流入元別ではBingがW51に100円。",
+      "next": "オーナーが BING_WEBMASTER_API_KEY を登録するか手動比較に決め、農業・訪日・家計のページをBingとGoogleで分けて読む",
+      "due": "2027-01-16"
+    },
+    {
+      "id": "A62",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/note/articles.json (publishedAt 2026-12-27 の14本の stats47Targets はすべて /ranking/…); git 4ecc3318af; data/ga4/snapshots/2026-W51/referral-sources.csv note.com 328 sessions",
+      "decision": "12-27に公開した無料note14本は対象のランキング表を行き先に持つ。地図や条件付きURLへの接続と、note経由の着地の取り直し (NOTE-CIRCULATION-RECHECK-01) は未了。",
+      "next": "2027-01-24の14本の送客点検で国内紹介PVと資料利用を読み、地図・表計算の既存記事に条件付きURLを足す対象を選ぶ",
+      "due": "2027-01-24"
+    },
+    {
+      "id": "A63",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": ".claude/todo/backlog.md SURVEY-SPEC-EXPAND-01 (段2は29調査); data/surveys/editorial/editorial.json; curl https://stats47.jp/survey/school-basic-survey → 200",
+      "decision": "調査ページは要約を本番で表示し、方法・頻度・基準日・対象の spec は上位29調査ぶんが台帳にある。web側でspecを読むコードは見つからず、変わった定義と引用例の公開は未実装。",
+      "next": "調査ページに更新時期・対象・基準日を出す部品を足し、定義の変更と引用例を上位の調査から書く",
+      "due": "2027-02-12"
+    },
+    {
+      "id": "A64",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "curl https://stats47.jp/blog/geo-school-distance-children → 200; data/reviews/analyses/2026-12-25-reuse-materials.md に授業の語は見つからない; data/note/articles.json h-practice-p-06 は実務向け",
+      "decision": "授業向けの問い・出典付きグラフ・年次比較をまとめた教材は見つからなかった (未着手)。教育に近い学校距離の記事は本番200だが授業用ではない。",
+      "next": "県内の児童数・人口を使う問い1組を試作し、未成年向けの広告条件を確認してから公開を判断する",
+      "due": "2027-02-19"
+    },
+    {
+      "id": "A65",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/reviews/analyses/2026-12-25-reuse-materials.md L22; data/reviews/analyses/2026-12-23-adsense-tenfold.md L225",
+      "decision": "地域メディア向けは引用文の例と訂正窓口という素材の方針が分析に書かれた段階で、年次発表日ごとの地元の変化・順位逆転をまとめたページや素材は見つからなかった。外部への連絡はオーナー承認後。",
+      "next": "家計調査の次の年次公表 (2027年2月) を対象に、前年差と引用方法を1県ぶん試作する",
+      "due": "2027-02-19"
+    },
+    {
+      "id": "A66",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "curl https://stats47.jp/blog/geo-school-distance-children → alt=\"2050年に公立小学校から4km超に住む5〜9歳の割合の上位と下位\"; /blog/geo-flood-zone-hospitals-schools → alt=\"洪水浸水想定区域にある病院の割合の上位と下位\"",
+      "decision": "本番の学校距離と浸水病院の記事の図には内容を述べる代替文があり、記事公開ページの先頭2画像は alt が空。単位を含む代替文の点検と画像検索クリックの取得は未確認。",
+      "next": "表示の多い記事の図の代替文に単位と年があるかを機械で数え、GSCの画像検索の実績を一度取得して基準にする",
+      "due": "2027-01-29"
+    },
+    {
+      "id": "A67",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/surveys/release-calendar/release-calendar.json (11 entries); packages/ops/src/blog/lib/release-calendar.mjs; data/reviews/analyses/2026-12-26-growth-year-refresh.md",
+      "decision": "公表予定の台帳は11調査 (家計・学校基本など) にあり、古い年の記事の更新も進んだが、住民基本台帳の転入超過・観光・気象は台帳に無く、更新後7日と28日の増分は未測定。",
+      "next": "転入超過・宿泊旅行・気象の公表月を台帳に足し、1月の更新分の7日・28日のクリックを記録する",
+      "due": "2027-02-08"
+    },
+    {
+      "id": "A68",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/ga4/snapshots/2026-W51/sns-inbound.csv (x/social 4行・各1 session); data/sns/ig-posted-log.jsonl (12-29まで); data/improvement/sns-metrics-improvement/improvement-log.md SNS-REFERRAL-MEASURE-01",
+      "decision": "限定配信の投稿と流入の記録は始まったが、W51の参照元別SNS着地はXの4セッションで、投稿別の追加PVと作業時間の突合は未了。",
+      "next": "12-28〜1-03の初週の国内GA4と投稿を突合し、次の題材を続けるかを決める",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A69",
+      "date": "2026-12-30",
+      "state": "verified",
+      "evidence": "data/adsense/LATEST.md (W51 finalized7d); data/adsense/snapshots/2026-W51/daily.csv; data/ga4/history-finalized7d.csv W51 missing_days=0; data/gsc/history-finalized7d.csv W51 (12-11〜17) missing_days=0",
+      "decision": "W51で3系統の期間と欠測がそろった (AdSense 12-13〜19の日次7行、国内GA4とGSC確定7日は missing_days 0)。AdSenseの前週比は重ならない7日で、ページRPM138円・表示/PV 2.428を記録している。",
+      "next": null,
+      "due": null
+    },
+    {
+      "id": "A70",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/adsense/history-page-surfaces.csv; data/adsense/snapshots/2026-W51/page-surfaces.csv; .claude/todo/backlog.md REGIONAL-AD-YIELD-01 観測 (12-20)「次は…28日・56日の比較」",
+      "decision": "19区分の掲載面別の収益・PVは週次で保存されW51まで入った。公開時期の束ごとに配信開始から同じ日数で比べる28日・56日の比較と制作時間は未実装。",
+      "next": "公開の束を1つ選び、公開28日後の掲載面別の増分円を未変更の群と並べる",
+      "due": "2027-01-30"
+    },
+    {
+      "id": "A71",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W51/page-queries.csv (列 page,query,clicks,impressions,ctr,position); git 18b77cd8a3",
+      "decision": "ページ×検索語の交差表は週次に保存されるようになった (W51は5,095行)。端末の軸が無く、匿名化・未収録の割合の記録と、クリック減の原因を判別できる割合は未確認。",
+      "next": "端末を含む取得か端末別の別表かを決め、交差表に含まれないクリックの割合を週次に出す",
+      "due": "2027-01-09"
+    },
+    {
+      "id": "A72",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/ga4/snapshots/2026-W51/nav-click-surfaces.csv; internal-transitions.csv; landing-context.csv; .claude/todo/annual.md NAV-CLICK-COVERAGE-01",
+      "decision": "導線名の計測とW51の回遊記録はあり、名前の無いサイト内クリックは2,256/12,569件 (約18%、W50は2,825/13,544) に減った。遷移先で値を見た訪問と同じ指標の再訪の集計は未確認。",
+      "next": "1-04の週次記録で ranking と areas の unlabeled を読み、記事→表・県→市の遷移を着地別PVと並べる",
+      "due": "2027-01-11"
+    },
+    {
+      "id": "A73",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/ と packages/ops/src で制作時間・原価の項目を検索して見つからず; data/reviews/analyses/2026-12-23-adsense-tenfold.md L116 (56日で制作時間を評価する設計のみ)",
+      "decision": "データ更新・図・原稿・審査・計算・配信の時間と費用を分野別に記録する台帳は見つからなかった (未着手)。56日時点の増分円/作業時間は算出できない。",
+      "next": "次の制作束1つから開始・終了時刻と件数を記録する置き場を決める",
+      "due": "2027-01-30"
+    },
+    {
+      "id": "A74",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": ".claude/todo/improvements.md BLOG-GROWTH-OBS-NEW-01 (確認日 2027-01-24); data/reviews/analyses/2026-12-23-adsense-tenfold.md §7",
+      "decision": "新規記事29本には公開28〜70日の平均クリック1.78を超えなければ増やさないという条件があるが、検出・登録・流入・回遊・収益を集団別に未変更群と比べる判定は未実装。",
+      "next": "1-24の観測で29本を判定し、同じ型で公開日の束と未変更群を並べる表を作る",
+      "due": "2027-01-31"
+    },
+    {
+      "id": "U001",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "data/gsc/snapshots/2026-W48〜W51/pages.csv・W51/pages-finalized7d.csv、2026-12-30 の curl で200・自己canonical",
+      "decision": "表示が減り続ける: W51の確定7日は表示344・クリック9・9.0位。28日ではW48の表示8,359からW51の2,361へ下がった。12-22に2024年の値へ改稿済みで効果は未判定。製造品出荷額の市区町村表への直接の入口は無い (A04)。",
+      "next": "改稿から28日の確定値を読み、続落なら検索語ごとに競合ページを照合する",
+      "due": "2027-01-23"
+    },
+    {
+      "id": "U009",
+      "date": "2026-12-30",
+      "state": "working",
+      "evidence": "https://stats47.jp/ranking/dual-income-household-ratio 200 (2026-12-30)、data/gsc/snapshots/2026-W51/page-queries.csv",
+      "decision": "共働き世帯割合は2020年国勢調査・分母は一般世帯全体と本番に明示されている (A07)。順位が7.0から21.1へ落ちた語の競合ページは未確認。",
+      "next": "コアアップデート後の順位を読み直し、落ちた語の競合ページを照合する",
+      "due": "2027-01-23"
     }
   ]
 }
