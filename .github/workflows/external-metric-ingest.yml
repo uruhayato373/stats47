@@ -6,7 +6,7 @@ name: 📥 External metric ingest → R2
 # - 取り込みスクリプトが原典の SHA・表の形・47 都道府県を検査し、外れたら何も書かない。
 # - verify-external-ingest.mjs が、上げるファイルそのものを読み直して検査する。
 # - 反映は push-exact-r2-assets.ts の明示キーだけ。報告に載ったキー以外は上げず、R2 から何も消さない。
-# - 既定は dry run (R2 の現状との差を出すだけ)。実際に上げるのは dry_run に false を入れたときだけ。
+# - 既定は dry run (R2 の現状との差を出すだけ)。新しい取り込みは、main へ入れる前に develop で dry run を通す。実際に上げるのは dry_run に false を入れたときだけ。
 #
 # 取り込みを足すとき: 下の options と「取り込みスクリプトを決める」の case に 1 行ずつ足す。
 # 公開の順序: 指標定義を isActive: false で main へ入れる → この workflow で値を上げる → isActive: true にする。
@@ -66,10 +66,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: 🧰 Checkout main
+      # R2 へ上げる回は必ず main。試し実行だけは起動したブランチで走り、main へ入れる前に取得の失敗を見つける
+      # (2026-12-30 に国土地理院の TLS の問題が main へ入った後の試し実行で初めて分かった)
+      - name: 🧰 Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: main
+          ref: ${{ inputs.dry_run == 'false' && 'main' || github.ref }}
           fetch-depth: 1
 
       - name: 🟢 Setup Node.js

@@ -12,6 +12,7 @@ MiniSearch + `Intl.Segmenter` によるサーバー側の全文検索。
 
 直接開いたとき・絞り込み・戻る・進むは同じ経路を通る。ブラウザ側では検索しない。
 インデックスはビルド時に `public/search-index.json`、絞り込みの選択肢は `public/search-index-meta.json` に生成し、サーバーが読む。
+インデックスは記事の数だけ大きくなるので Worker に同梱せず、静的アセット (ASSETS binding) から読む。`import`・`require` に戻すと Worker が Cloudflare の上限 64MiB を超えて配備できない (2026-12-30)。
 
 ## 検索対象
 

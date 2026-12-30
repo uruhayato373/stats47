@@ -25,5 +25,5 @@ OpenNext on Cloudflare Workers で、サーバーバンドルに焼き込まれ�
   (self でないので可)。ただし build で R2 へ push する必要があり、R2 write は CI 専用 ([[project_r2_writes_ci_only]])。
 - **検証は型チェックだけでは不十分**。この種の runtime 変更は必ずデプロイ後にスモーク
   (`curl` で実コンテンツを確認) する。日本語クエリは URL エンコードしないと 400 になる点も注意。
-- search-index/provenance(648KB) の Worker 同梱解除 (audit T2-2) は未完。proper には上記
-  ASSETS binding か R2 移行が要る。旧code auditはGit履歴参照。
+- search-index の Worker 同梱は 2026-12-30 に解除した (記事が増えて索引が 9.4MB になり、Worker の上限 64MiB を超えて配備が落ちた)。
+  `search-server.ts` は `env.ASSETS.fetch` で読む。大きさは `.github/scripts/check-worker-size.sh` が PR とデプロイで検査する。

@@ -31,11 +31,11 @@ import { GONE_RANKING_KEYS } from '@/config/gone-ranking-keys';
 import { GONE_TAG_KEYS } from '@/config/gone-tag-keys';
 import { INDEXABLE_RANKING_KEYS } from '@/config/indexable-ranking-keys';
 import { KNOWN_JAPAN_SLUGS } from '@/config/known-japan-slugs';
+import { KNOWN_PUBLISHED_BLOG_SLUGS } from '@/config/known-published-blog-slugs';
 import { KNOWN_RANKING_KEYS } from '@/config/known-ranking-keys';
 import { KNOWN_TAG_KEYS } from '@/config/known-tag-keys';
 import { KNOWN_THEME_SLUGS } from '@/config/known-theme-slugs';
 import { LEGACY_CATEGORY_KEYS_SET } from '@/config/legacy-category-keys';
-import { SITEMAP_BLOG_ENTRIES } from '@/config/sitemap-blog-entries';
 import { SITEMAP_RANKING_KEYS } from '@/config/sitemap-ranking-keys';
 import { UNPUBLISHED_BLOG_SLUGS } from '@/config/unpublished-blog-slugs';
 
@@ -64,10 +64,6 @@ export const INDEXABLE_AREA_CATEGORIES: readonly CategoryKey[] = CATEGORY_KEYS.f
 
 const INDEXABLE_AREA_CATEGORIES_SET = new Set<string>(
   INDEXABLE_AREA_CATEGORIES
-);
-
-const KNOWN_PUBLISHED_BLOG_SLUGS = new Set(
-  SITEMAP_BLOG_ENTRIES.map(({ slug }) => slug)
 );
 
 /**

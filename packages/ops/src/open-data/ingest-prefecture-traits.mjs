@@ -9,7 +9,9 @@
  *   --src-dir を省くと一時フォルダへ取得して最後に消す。
  */
 import assert from 'node:assert/strict';
+import { constants } from 'node:crypto';
 import fs from 'node:fs';
+import https from 'node:https';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -50,7 +52,7 @@ export const GROUPS = {
   mountainSummit: {
     year: '2026',
     files: {
-      'mountains.csv': { url: 'https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv', sha256: '461f7c5fddc3d4a947a6acb3335e5f73e3dfb3e1f0d8a8acb285e1bcac2ca8fc' },
+      'mountains.csv': { legacyTls: true, url: 'https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv', sha256: '461f7c5fddc3d4a947a6acb3335e5f73e3dfb3e1f0d8a8acb285e1bcac2ca8fc' },
     },
     metrics: ['major-mountain-summit-count'],
     build: ({ file }) => ({ 'major-mountain-summit-count': parseMountainSummits(fs.readFileSync(file('mountains.csv')), 1059) }),
@@ -58,7 +60,7 @@ export const GROUPS = {
   highestPoint: {
     year: '2025',
     files: {
-      'highest-points.pdf': { url: 'https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/todofuken.pdf', sha256: 'efadd5c0acc144d83cd2bc1ce81bf8ba3c13d299feacf66cca71c08dc25ed59b' },
+      'highest-points.pdf': { legacyTls: true, url: 'https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/todofuken.pdf', sha256: 'efadd5c0acc144d83cd2bc1ce81bf8ba3c13d299feacf66cca71c08dc25ed59b' },
     },
     metrics: ['highest-point-elevation'],
     build: ({ file }) => ({ 'highest-point-elevation': parseHighestPoints(pdfText(file('highest-points.pdf'), 1)) }),
@@ -138,11 +140,33 @@ export const GROUPS = {
 };
 export const METRIC_KEYS = Object.values(GROUPS).flatMap((g) => g.metrics);
 
-async function ensureFile(destination, { url, sha256: expected }) {
+async function get(url) {
+  const response = await fetch(url, { signal: AbortSignal.timeout(120000) });
+  assert.ok(response.ok, `HTTP ${response.status} ${url}`);
+  return Buffer.from(await response.arrayBuffer());
+}
+
+/**
+ * 国土地理院のサーバーは古い TLS の再交渉しか持たず、fetch は ERR_SSL_UNSAFE_LEGACY_RENEGOTIATION_DISABLED で落ちる
+ * (2026-12-30)。証明書は検証したままで、中身は SHA-256 で照らす。
+ */
+async function getLegacyTls(url) {
+  return new Promise((resolve, reject) => {
+    const request = https.get(url, { secureOptions: constants.SSL_OP_LEGACY_SERVER_CONNECT, signal: AbortSignal.timeout(120000) }, async (response) => {
+      try {
+        assert.equal(response.statusCode, 200, `HTTP ${response.statusCode} ${url}`);
+        resolve(Buffer.concat(await response.toArray()));
+      } catch (error) {
+        reject(error);
+      }
+    });
+    request.on('error', reject);
+  });
+}
+
+async function ensureFile(destination, { url, sha256: expected, legacyTls }) {
   if (!fs.existsSync(destination)) {
-    const response = await fetch(url, { signal: AbortSignal.timeout(120000) });
-    assert.ok(response.ok, `HTTP ${response.status} ${url}`);
-    fs.writeFileSync(destination, Buffer.from(await response.arrayBuffer()));
+    fs.writeFileSync(destination, legacyTls ? await getLegacyTls(url) : await get(url));
   }
   assert.equal(sha256(fs.readFileSync(destination)), expected, `${url}: SHA-256 が違う (公開ファイルが差し替わった)`);
 }

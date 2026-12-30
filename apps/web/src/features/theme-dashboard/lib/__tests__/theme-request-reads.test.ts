@@ -55,6 +55,7 @@ vi.mock('@stats47/data-configs/theme-catalog', () => ({
 }));
 
 import { loadThemeData } from '../load-theme-data';
+import { readThemePrefectureValues } from '../theme-ranking-readers';
 import { readThemeLeadFact } from '../theme-seo';
 
 import type { ThemeConfig } from '../../types';
@@ -135,5 +136,15 @@ describe('同じリクエストの中のテーマの読み込み', () => {
 
     expect(callsFor(readItem, 'aging-rate')).toBe(2);
     expect(callsFor(readAllYears, 'aging-rate')).toBe(2);
+  });
+
+  // 2026-12-30: 202 指標の全年分をリクエストの終わりまで抱え、/themes/household-food-spending が 503 になった
+  it('リクエストの間に覚えておくのは最新年の値と年ごとの平均だけで、過去の年の行を残さない', async () => {
+    const result = await readThemePrefectureValues('aging-rate', '2024100000');
+
+    expect(result).toMatchObject({ success: true });
+    const { values, nationalSeries } = (result as { data: { values: { yearCode: string }[]; nationalSeries: { year: number; value: number }[] } }).data;
+    expect(values.map((v) => v.yearCode)).toEqual(['2024100000', '2024100000']);
+    expect(nationalSeries.map((p) => p.year)).toEqual([2023, 2024]);
   });
 });

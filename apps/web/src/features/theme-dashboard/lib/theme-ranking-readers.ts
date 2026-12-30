@@ -3,7 +3,9 @@ import "server-only";
 import { cache } from "react";
 
 import { readAllYearsRankingValuesFromR2, readRankingItemFromR2 } from "@stats47/ranking/server";
-import { isOk, type AreaType, type Result } from "@stats47/types";
+import { isOk, ok, type AreaType, type Result } from "@stats47/types";
+
+import type { RankingValue } from "@stats47/ranking";
 
 /**
  * 失敗した取得 (失敗の結果、または例外) を 1 回だけ取り直す。
@@ -30,7 +32,42 @@ export const readThemeRankingItem = cache((rankingKey: string, areaType: AreaTyp
   readWithOneRetry(() => readRankingItemFromR2(rankingKey, areaType)),
 );
 
-/** テーマのページが 1 回のリクエストで読む都道府県の全年の値 (app/ranking/<key>/values.json)。まとめ方は上と同じ */
-export const readThemePrefectureValues = cache((rankingKey: string) =>
-  readWithOneRetry(() => readAllYearsRankingValuesFromR2(rankingKey, "prefecture")),
-);
+/**
+ * 各年の都道府県平均。県系列を取得できないときの推移用で、公式の全国値とは区別する。
+ */
+function buildNationalSeries(
+  allYears: RankingValue[],
+): { year: number; value: number }[] {
+  const byYear = new Map<number, number[]>();
+  for (const v of allYears) {
+    if (typeof v.value !== "number" || !Number.isFinite(v.value)) continue;
+    const y = Number(String(v.yearCode).slice(0, 4));
+    if (!Number.isFinite(y)) continue;
+    const arr = byYear.get(y);
+    if (arr) arr.push(v.value);
+    else byYear.set(y, [v.value]);
+  }
+  return [...byYear.entries()]
+    .map(([year, vals]) => ({
+      year,
+      value: vals.reduce((a, b) => a + b, 0) / vals.length,
+    }))
+    .sort((a, b) => a.year - b.year);
+}
+
+/**
+ * テーマのページが 1 回のリクエストで読む都道府県の値 (app/ranking/<key>/values.json)。まとめ方は上と同じ。
+ *
+ * 返すのは最新年の値と年ごとの平均だけで、全年の行は残さない。cache() は結果をリクエストの終わりまで持つので、
+ * 全年の行を返すと全指標の全年分がメモリに積み上がる。家計の食費のテーマは 202 指標・約 43MB あり、
+ * 本番で中身の無い 503 が続いた (2026-12-30。Workers のメモリの上限は 128MB)。
+ */
+export const readThemePrefectureValues = cache(async (rankingKey: string, latestYearCode: string) => {
+  const result = await readWithOneRetry(() => readAllYearsRankingValuesFromR2(rankingKey, "prefecture"));
+  if (!isOk(result)) return result;
+  const year = latestYearCode.slice(0, 4);
+  return ok({
+    values: result.data.filter((v) => String(v.yearCode).slice(0, 4) === year),
+    nationalSeries: buildNationalSeries(result.data),
+  });
+});

@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import {spawnSync} from 'node:child_process';
-import {readFileSync} from 'node:fs';
+import {mkdtempSync, readFileSync, rmSync, writeFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import test from 'node:test';
 
@@ -111,3 +113,47 @@ test('the PR static gates run every check that metrics:check runs', () => {
     assert.equal(/^ {8}continue-on-error:\s*true/m.test(step), false, `${check} の段に continue-on-error: true を付けない`);
   }
 });
+
+// 2026-12-30 (run 52651805850): Worker が上限の 64MiB を超え、main へ入った後のデプロイで初めて落ちた。
+test('the Worker size limit is checked in the PR build and before the deploy', () => {
+  const pr = readFileSync(fileURLToPath(new URL('../../../../.github/workflows/pr-quality-check.yml', import.meta.url)), 'utf8');
+  const prBuild = pr.slice(pr.indexOf('\n  build:\n'), pr.indexOf('\n  remote-asset-audit:\n'));
+  const nextBuild = prBuild.indexOf('run: npm run build -w apps/web');
+  const bundle = prBuild.indexOf('opennextjs-cloudflare build --skipNextBuild');
+  const size = prBuild.indexOf('bash .github/scripts/check-worker-size.sh apps/web');
+  assert.ok(nextBuild > 0 && bundle > nextBuild && size > bundle);
+
+  const steps = deploySteps();
+  const at = (needle) => steps.findIndex((step) => step.body.includes(needle));
+  assert.ok(at('check-worker-size.sh') > at('run: npm run workers:build'));
+  assert.ok(at('command: deploy --env production') > at('check-worker-size.sh'));
+});
+
+test('the size check fails over the limit and when the size cannot be read', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'worker-size-'));
+  const run = (output) => {
+    writeFileSync(join(dir, 'npx'), `#!/bin/bash\necho "${output}"\n`, { mode: 0o755 });
+    return spawnSync('bash', [fileURLToPath(new URL('../../../../.github/scripts/check-worker-size.sh', import.meta.url)), dir], {
+      encoding: 'utf8', env: { ...process.env, PATH: `${dir}:${process.env.PATH}` },
+    });
+  };
+  try {
+    assert.equal(run('Total Upload: 58314.07 KiB / gzip: 8535.01 KiB').status, 0);
+    const near = run('Total Upload: 62995.10 KiB / gzip: 1 KiB');
+    assert.equal(near.status, 0);
+    assert.match(near.stdout, /::warning::/);
+    // 実際にデプロイを落とした大きさ
+    assert.equal(run('Total Upload: 66891.82 KiB / gzip: 1 KiB').status, 1);
+    assert.equal(run('some wrangler error').status, 1);
+  } finally {
+    rmSync(dir, { recursive: true });
+  }
+});
+
+// 国土地理院の取得エラーは、main へ入った後の試し実行で初めて分かった (2026-12-30)
+test('external ingest writes to R2 only from main, and dry runs follow the dispatched branch', () => {
+  const ingest = readFileSync(fileURLToPath(new URL('../../../../.github/workflows/external-metric-ingest.yml', import.meta.url)), 'utf8');
+  assert.ok(ingest.includes("ref: ${{ inputs.dry_run == 'false' && 'main' || github.ref }}"));
+  assert.ok(ingest.includes("if: inputs.dry_run == 'false'"));
+});
+

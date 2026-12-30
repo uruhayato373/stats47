@@ -24,6 +24,7 @@ import { KNOWN_MUNICIPALITY_RANKING_KEYS } from "@stats47/data-configs/geo-scope
 import { fetchFromR2AsJson } from "@stats47/r2-storage/server";
 import type { RankingItem } from "@stats47/ranking/types";
 
+import { KNOWN_PUBLISHED_BLOG_SLUGS } from "../src/config/known-published-blog-slugs";
 import {
   BLOG_SNAPSHOT_KEY,
   type BlogSnapshot,
@@ -154,7 +155,10 @@ async function main() {
   // 2. ブログ記事（R2 app/blog/all.json）
   try {
     const snapshot = await fetchFromR2AsJson<BlogSnapshot>(BLOG_SNAPSHOT_KEY);
-    const articles = selectSearchBlogArticles(snapshot);
+    // この版で開けない記事 (R2 の一覧だけ先に新しくなった記事) は検索に出さない
+    const articles = selectSearchBlogArticles(snapshot).filter((a) =>
+      KNOWN_PUBLISHED_BLOG_SLUGS.has(a.slug)
+    );
 
     for (const a of articles) {
       const tags = a.tags.map((t) => t.tagKey);
