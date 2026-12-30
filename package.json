@@ -363,6 +363,7 @@
     "@types/unzipper": "^0.10.11",
     "cheerio": "^1.2.0",
     "csv-parse": "^7.0.2",
+    "domutils": "file:.claude/scripts/lib/domutils-compat",
     "eslint-plugin-react-hooks": "7.0.1",
     "fast-glob": "file:.claude/scripts/lib/next-eslint-glob",
     "googleapis": "^171.4.0",
@@ -385,6 +386,7 @@
     "@aws-sdk/xml-builder": "3.972.40",
     "@babel/core": "7.29.7",
     "body-parser": "2.4.0",
+    "domutils": "$domutils",
     "@esbuild-kit/core-utils": {
       "esbuild": "0.28.1"
     },
