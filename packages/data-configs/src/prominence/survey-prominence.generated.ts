@@ -1520,9 +1520,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "年計"
       },
       {
-        "rankingKey": "calf-slaughter-count",
-        "title": "子牛のと畜頭数",
-        "readerLabel": "子牛のと畜頭数"
+        "rankingKey": "cattle-slaughter-count",
+        "title": "牛のと畜頭数",
+        "readerLabel": "牛のと畜頭数"
       }
     ]
   },
