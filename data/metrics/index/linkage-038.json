@@ -693,7 +693,7 @@
     },
     {
       "metricKey": "chicken-thigh-price",
-      "pageId": null,
+      "pageId": "ranking:chicken-thigh-price",
       "title": "鶏肉の価格",
       "sources": [
         {
@@ -732,7 +732,7 @@
     },
     {
       "metricKey": "chilled-gyoza-price",
-      "pageId": null,
+      "pageId": "ranking:chilled-gyoza-price",
       "title": "チルドぎょうざの価格",
       "sources": [
         {

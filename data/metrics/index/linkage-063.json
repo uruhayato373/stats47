@@ -414,7 +414,7 @@
     },
     {
       "metricKey": "chewing-gum-price",
-      "pageId": null,
+      "pageId": "ranking:chewing-gum-price",
       "title": "チューインガムの価格",
       "sources": [
         {
@@ -488,7 +488,7 @@
     },
     {
       "metricKey": "child-chronic-digestive-disease-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:child-chronic-digestive-disease-recipient-count",
       "title": "子どもの慢性消化器疾患の受給者数",
       "sources": [
         {

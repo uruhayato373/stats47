@@ -1197,7 +1197,7 @@
     },
     {
       "metricKey": "cherry-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:cherry-harvest-volume",
       "title": "さくらんぼ（おうとう）の収穫量",
       "sources": [
         {
@@ -1235,7 +1235,7 @@
     },
     {
       "metricKey": "child-chronic-blood-disease-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:child-chronic-blood-disease-recipient-count",
       "title": "子どもの血液疾患の受給者数",
       "sources": [
         {

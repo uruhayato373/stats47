@@ -1166,7 +1166,7 @@
     },
     {
       "metricKey": "child-chronic-cancer-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:child-chronic-cancer-recipient-count",
       "title": "小児がんの受給者数",
       "sources": [
         {
@@ -1202,7 +1202,7 @@
     },
     {
       "metricKey": "child-chronic-disease-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:child-chronic-disease-recipient-count",
       "title": "小児慢性特定疾病の受給者数",
       "sources": [
         {
