@@ -8462,7 +8462,7 @@
     },
     {
       "metricKey": "stray-dog-return-count",
-      "pageId": null,
+      "pageId": "ranking:stray-dog-return-count",
       "title": "飼い主に返還された徘徊犬の数",
       "sources": [
         {
@@ -8496,7 +8496,7 @@
     },
     {
       "metricKey": "subarachnoid-hemorrhage-death-count",
-      "pageId": null,
+      "pageId": "ranking:subarachnoid-hemorrhage-death-count",
       "title": "くも膜下出血による死亡者数",
       "sources": [
         {
