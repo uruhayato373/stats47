@@ -2495,6 +2495,7 @@ updated: 2026-12-15
 - **起票元** Dependabot run 51473046771
 - **観測 (2026-12-30)** 2026-12-30 に minimatch の警告 #273 (medium・runtime・修正版 11.0.25) が加わった。ルートの package.json の overrides「minimatch@^10」が 11.0.10 に固定しているので、overrides と lock を同時に上げる
 - **観測 (2026-12-30)** 2026-12-30 実装済み・未デプロイ。cheerio 1.2 は domutils 4 が外した isTag などを使うため版だけ上げると動かず、.claude/scripts/lib/domutils-compat で補って 4.1.2 を渡す。更新前後で cheerio の結果は同じ (4 ページ×16 通り)、npm audit は 0 件。minimatch (11.0.25) も develop で解消。警告は既定ブランチ main で判定されるので、次の本番反映の後に #267・#270・#271・#273 が閉じたかを gh api で見て完了にする
+- **観測 (2026-12-31)** 2026-12-31 develop の Dependency Audit が ws・js-yaml・glob の新しい警告で落ちた (run 52857650717)。ws 8.23.4・js-yaml 4.3.3・glob 15.0.20・rimraf 6.1.7 へ上げ、npm audit は 0 件。OpenNext は glob ^14 を指定しているため固定で 15 にした。.next に対する呼び出しの結果は 14.0.7 と一致。Cloudflare 向けの実ビルドは未確認なので、次の本番反映の PR のビルドで確かめる
 
 ### [BLOG-MUNI-ARTICLE-LINT-01] 市区町村の記事で出る照合の誤検知と、図の条件の行の桁区切りの崩れを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:機械] [起票:2026-12-24] [領域:サイト]
