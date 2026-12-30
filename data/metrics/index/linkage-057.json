@@ -369,7 +369,7 @@
     },
     {
       "metricKey": "caregiver-employee-short-hours-use-rate",
-      "pageId": null,
+      "pageId": "ranking:caregiver-employee-short-hours-use-rate",
       "title": "介護をしながら勤める人の時短勤務の利用率",
       "sources": [
         {
@@ -419,7 +419,7 @@
     },
     {
       "metricKey": "central-nervous-system-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:central-nervous-system-cancer-death-count",
       "title": "脳などの中枢神経のがんによる死亡者数",
       "sources": [
         {

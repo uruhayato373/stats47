@@ -1580,7 +1580,7 @@
     },
     {
       "metricKey": "celery-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:celery-harvest-volume",
       "title": "セロリ（セルリー）の収穫量",
       "sources": [
         {
@@ -1618,7 +1618,7 @@
     },
     {
       "metricKey": "charnel-house-count",
-      "pageId": null,
+      "pageId": "ranking:charnel-house-count",
       "title": "納骨堂の数",
       "sources": [
         {

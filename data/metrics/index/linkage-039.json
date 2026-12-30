@@ -1628,7 +1628,7 @@
     },
     {
       "metricKey": "carpenter-daily-wage-fee",
-      "pageId": null,
+      "pageId": "ranking:carpenter-daily-wage-fee",
       "title": "大工の手間代",
       "sources": [
         {
@@ -1706,7 +1706,7 @@
     },
     {
       "metricKey": "cerebrovascular-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:cerebrovascular-disease-average-length-of-stay",
       "title": "脳卒中など脳血管疾患の平均在院日数",
       "sources": [
         {

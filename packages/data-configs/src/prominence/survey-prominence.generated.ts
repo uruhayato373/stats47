@@ -1518,6 +1518,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "豚のと畜頭数",
         "readerLabel": "豚のと畜頭数",
         "subtitle": "年計"
+      },
+      {
+        "rankingKey": "calf-slaughter-count",
+        "title": "子牛のと畜頭数",
+        "readerLabel": "子牛のと畜頭数"
       }
     ]
   },

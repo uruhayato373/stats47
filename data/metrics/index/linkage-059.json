@@ -1119,7 +1119,7 @@
     },
     {
       "metricKey": "car-wash-fee",
-      "pageId": null,
+      "pageId": "ranking:car-wash-fee",
       "title": "洗車の料金",
       "sources": [
         {
@@ -1158,7 +1158,7 @@
     },
     {
       "metricKey": "cheeseburger-eating-out-price",
-      "pageId": null,
+      "pageId": "ranking:cheeseburger-eating-out-price",
       "title": "外食のチーズバーガーの価格",
       "sources": [
         {
