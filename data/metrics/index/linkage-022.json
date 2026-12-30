@@ -1506,7 +1506,7 @@
     },
     {
       "metricKey": "dementia-ward-bed-count",
-      "pageId": null,
+      "pageId": "ranking:dementia-ward-bed-count",
       "title": "認知症病棟の病床数",
       "sources": [
         {
@@ -1643,7 +1643,7 @@
     },
     {
       "metricKey": "drugstore-sales",
-      "pageId": null,
+      "pageId": "ranking:drugstore-sales",
       "title": "ドラッグストア販売額",
       "sources": [
         {

@@ -1566,7 +1566,7 @@
     },
     {
       "metricKey": "dining-set-price",
-      "pageId": null,
+      "pageId": "ranking:dining-set-price",
       "title": "食堂セットの価格",
       "sources": [
         {
@@ -1605,7 +1605,7 @@
     },
     {
       "metricKey": "dress-fall-winter-price",
-      "pageId": null,
+      "pageId": "ranking:dress-fall-winter-price",
       "title": "ワンピースの価格",
       "sources": [
         {
@@ -1679,7 +1679,7 @@
     },
     {
       "metricKey": "driving-school-fee",
-      "pageId": null,
+      "pageId": "ranking:driving-school-fee",
       "title": "自動車教習所の教習料",
       "sources": [
         {

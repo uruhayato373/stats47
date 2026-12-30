@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 332,
+    "count": 343,
     "representatives": [
       {
         "rankingKey": "births",
@@ -272,7 +272,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 86,
+    "count": 88,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -319,7 +319,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1730,
+    "count": 1755,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -642,7 +642,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 993,
+    "count": 1005,
     "representatives": [
       {
         "rankingKey": "death-count",

@@ -1813,7 +1813,7 @@
     },
     {
       "metricKey": "dog-new-registration-count",
-      "pageId": null,
+      "pageId": "ranking:dog-new-registration-count",
       "title": "犬の新規登録の件数",
       "sources": [
         {

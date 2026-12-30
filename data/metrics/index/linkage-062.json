@@ -1983,7 +1983,7 @@
     },
     {
       "metricKey": "divorce-by-mediation-rate",
-      "pageId": null,
+      "pageId": "ranking:divorce-by-mediation-rate",
       "title": "調停離婚の割合",
       "sources": [
         {
@@ -2303,7 +2303,7 @@
     },
     {
       "metricKey": "elderly-households-child-nearby-ratio",
-      "pageId": null,
+      "pageId": "ranking:elderly-households-child-nearby-ratio",
       "title": "子が近くに住む高齢単身・夫婦世帯の割合",
       "sources": [
         {

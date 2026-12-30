@@ -2283,7 +2283,7 @@
     },
     {
       "metricKey": "delivery-midwifery-home-count",
-      "pageId": null,
+      "pageId": "ranking:delivery-midwifery-home-count",
       "title": "お産ができる助産所の数",
       "sources": [
         {
@@ -2424,7 +2424,7 @@
     },
     {
       "metricKey": "discharged-patient-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:discharged-patient-average-length-of-stay",
       "title": "退院患者の平均在院日数",
       "sources": [
         {
@@ -2572,7 +2572,7 @@
     },
     {
       "metricKey": "duvet-cover-price",
-      "pageId": null,
+      "pageId": "ranking:duvet-cover-price",
       "title": "掛け布団カバーの価格",
       "sources": [
         {

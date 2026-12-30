@@ -2400,7 +2400,7 @@
     },
     {
       "metricKey": "domestic-wine-price",
-      "pageId": null,
+      "pageId": "ranking:domestic-wine-price",
       "title": "国産ワインの価格",
       "sources": [
         {
@@ -2678,7 +2678,7 @@
     },
     {
       "metricKey": "elderly-influenza-vaccination-count",
-      "pageId": null,
+      "pageId": "ranking:elderly-influenza-vaccination-count",
       "title": "65歳以上でインフルエンザの予防接種を受けた人数",
       "sources": [
         {

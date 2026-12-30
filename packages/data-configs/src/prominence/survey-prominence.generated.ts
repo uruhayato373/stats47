@@ -3168,7 +3168,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "vital-statistics": {
-    "categoryKey": "socialsecurity",
+    "categoryKey": "population",
     "representatives": [
       {
         "rankingKey": "total-fertility-rate",
