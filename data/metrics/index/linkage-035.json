@@ -224,7 +224,7 @@
     },
     {
       "metricKey": "camembert-cheese-imported-price",
-      "pageId": null,
+      "pageId": "ranking:camembert-cheese-imported-price",
       "title": "輸入チーズの価格",
       "sources": [
         {
@@ -263,7 +263,7 @@
     },
     {
       "metricKey": "ceramic-stone-product-worker-annual-income",
-      "pageId": null,
+      "pageId": "ranking:ceramic-stone-product-worker-annual-income",
       "title": "窯業・土石製品の製造作業者の平均年収",
       "sources": [
         {

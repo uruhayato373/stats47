@@ -786,7 +786,7 @@
     },
     {
       "metricKey": "canned-sweet-corn-price",
-      "pageId": null,
+      "pageId": "ranking:canned-sweet-corn-price",
       "title": "スイートコーン缶詰の価格",
       "sources": [
         {
@@ -1064,7 +1064,7 @@
     },
     {
       "metricKey": "carbonated-water-price",
-      "pageId": null,
+      "pageId": "ranking:carbonated-water-price",
       "title": "炭酸水の価格",
       "sources": [
         {

@@ -392,7 +392,7 @@
     },
     {
       "metricKey": "cabbage-price",
-      "pageId": null,
+      "pageId": "ranking:cabbage-price",
       "title": "キャベツの価格",
       "sources": [
         {
@@ -431,7 +431,7 @@
     },
     {
       "metricKey": "car-battery-price",
-      "pageId": null,
+      "pageId": "ranking:car-battery-price",
       "title": "自動車バッテリーの価格",
       "sources": [
         {

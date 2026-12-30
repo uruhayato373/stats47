@@ -953,7 +953,7 @@
     },
     {
       "metricKey": "carton-milk-price",
-      "pageId": null,
+      "pageId": "ranking:carton-milk-price",
       "title": "紙パック入り牛乳の価格",
       "sources": [
         {
@@ -992,7 +992,7 @@
     },
     {
       "metricKey": "casting-forging-worker-annual-income",
-      "pageId": null,
+      "pageId": "ranking:casting-forging-worker-annual-income",
       "title": "鋳物・鍛造の作業者の平均年収",
       "sources": [
         {

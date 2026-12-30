@@ -707,7 +707,7 @@
     },
     {
       "metricKey": "business-machinery-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:business-machinery-manufacturing-establishment-count",
       "title": "業務用機械製造業の事業所数",
       "sources": [
         {
@@ -1070,7 +1070,7 @@
     },
     {
       "metricKey": "cancer-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:cancer-average-length-of-stay",
       "title": "がんの平均在院日数",
       "sources": [
         {
@@ -1366,7 +1366,7 @@
     },
     {
       "metricKey": "cemetery-count",
-      "pageId": null,
+      "pageId": "ranking:cemetery-count",
       "title": "墓地の数",
       "sources": [
         {
