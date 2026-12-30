@@ -5845,7 +5845,7 @@
     },
     {
       "metricKey": "registered-drug-seller-count",
-      "pageId": null,
+      "pageId": "ranking:registered-drug-seller-count",
       "title": "登録販売者の数",
       "sources": [
         {
@@ -5879,7 +5879,7 @@
     },
     {
       "metricKey": "rented-home-monthly-rent",
-      "pageId": null,
+      "pageId": "ranking:rented-home-monthly-rent",
       "title": "借家の1か月の家賃",
       "sources": [
         {

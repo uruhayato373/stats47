@@ -6660,7 +6660,7 @@
     },
     {
       "metricKey": "room-air-conditioner-price",
-      "pageId": null,
+      "pageId": "ranking:room-air-conditioner-price",
       "title": "ルームエアコンの価格",
       "sources": [
         {
@@ -6699,7 +6699,7 @@
     },
     {
       "metricKey": "salmon-sashimi-price",
-      "pageId": null,
+      "pageId": "ranking:salmon-sashimi-price",
       "title": "刺身用のさけの価格",
       "sources": [
         {

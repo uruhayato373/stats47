@@ -8074,7 +8074,7 @@
     },
     {
       "metricKey": "regular-gasoline-price",
-      "pageId": null,
+      "pageId": "ranking:regular-gasoline-price",
       "title": "レギュラーガソリンの価格",
       "sources": [
         {
@@ -8113,7 +8113,7 @@
     },
     {
       "metricKey": "rented-home-rent-18-to-24-tatami",
-      "pageId": null,
+      "pageId": "ranking:rented-home-rent-18-to-24-tatami",
       "title": "居室の合計が18畳以上24畳未満の借家の家賃",
       "sources": [
         {

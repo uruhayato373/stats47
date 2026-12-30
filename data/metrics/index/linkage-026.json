@@ -5978,7 +5978,7 @@
     },
     {
       "metricKey": "recovery-rehabilitation-ward-bed-count",
-      "pageId": null,
+      "pageId": "ranking:recovery-rehabilitation-ward-bed-count",
       "title": "回復期リハビリ病棟の病床数",
       "sources": [
         {
@@ -6131,7 +6131,7 @@
     },
     {
       "metricKey": "residential-building-manager-annual-income",
-      "pageId": null,
+      "pageId": "ranking:residential-building-manager-annual-income",
       "title": "マンション・ビルの管理人の平均年収",
       "sources": [
         {

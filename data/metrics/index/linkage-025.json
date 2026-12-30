@@ -6092,7 +6092,7 @@
     },
     {
       "metricKey": "reburial-count",
-      "pageId": null,
+      "pageId": "ranking:reburial-count",
       "title": "お墓の改葬件数",
       "sources": [
         {
@@ -6128,7 +6128,7 @@
     },
     {
       "metricKey": "rice-other-varieties-price",
-      "pageId": null,
+      "pageId": "ranking:rice-other-varieties-price",
       "title": "コシヒカリ以外の米の価格",
       "sources": [
         {
