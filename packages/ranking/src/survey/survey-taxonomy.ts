@@ -72,8 +72,6 @@ export interface BlogChartSurveyTaxonomy {
   kind: string | null;
   status: SurveySurfaceStatus;
   surveys: ProvenanceSurvey[];
-  /** 参照から決まらず、図に表示する出典 (displaySources) から補った */
-  fromDisplaySources?: true;
   references: BlogChartSourceReferences;
   unresolvedMetricKeys: string[];
   unresolvedEstatReferences: SurveyEstatReference[];
@@ -363,17 +361,6 @@ export function extractBlogChartSourceReferences(
         /(?:r2:)?app\/stats\/([^/"\s{}]+)\//g
       ),
     ].map((match) => match[1]),
-    // 複数の指標を 1 つにまとめた書き方 (`{a,b}`) と、市区町村のランキング
-    ...[
-      ...JSON.stringify(sourceData).matchAll(
-        /(?:r2:)?app\/(?:stats|ranking)\/\{([^}"]+)\}/g
-      ),
-    ].flatMap((match) => splitReferenceValues(match[1])),
-    ...[
-      ...JSON.stringify(sourceData).matchAll(
-        /(?:r2:)?app\/municipalities\/ranking\/([^/"\s{}<>]+)\//g
-      ),
-    ].map((match) => match[1]),
   ]).filter((item) => !item.includes('/') && !item.includes(':'));
 
   const estatReferences: SurveyEstatReference[] = [];
@@ -400,25 +387,35 @@ export function extractBlogChartSourceReferences(
   return { rankingKeys, statsDataIds, estatReferences, sourceNames };
 }
 
-/** 図に表示する出典 `[{ label, surveyId? }]` を調査へ解決する。 */
-function displaySourceSurveys(
-  value: unknown,
-  registry: MetricRegistry
-): ProvenanceSurvey[] {
-  if (!Array.isArray(value)) return [];
-  const sources = value.filter(isRecord);
-  const ids = sources.flatMap((item) =>
-    typeof item.surveyId === 'string' ? [item.surveyId] : []
+/**
+ * 図の記録が調査そのものを名指ししている `displaySources` (記事末尾の出典と同じ欄) を master の調査へ解く。
+ * `surveyId` を優先し、無い行は原典名の辞書、その次に master の調査名との完全一致で引く。
+ */
+function displaySourceSurveys(sourceData: Record<string, unknown>): ProvenanceSurvey[] {
+  if (!Array.isArray(sourceData.displaySources)) return [];
+  return sourceData.displaySources.filter(isRecord).flatMap(({ surveyId, label }) => {
+    if (typeof surveyId === 'string') return getSurveyTaxonomyEntries([surveyId]);
+    if (typeof label !== 'string') return [];
+    const id = resolveSurveyIdBySourceName(label) ?? [...MASTER_BY_ID.values()].find((survey) => survey.name === label)?.id;
+    return id ? getSurveyTaxonomyEntries([id]) : [];
+  });
+}
+
+/**
+ * R2 のパスにまとめて書いた指標 (波括弧で並べた `{a,b}` と、市区町村ランキングの `<key>`) を registry の指標キーへ開く。
+ * registry に無いものは返さない。`*-annual-income` のような書き方は別の調査の指標も拾うので開かず、
+ * source.json の `displaySources` に調査を書く (`display-sources-backfill.json`)。
+ */
+function pathMetricKeys(sourceData: Record<string, unknown>, registry: MetricRegistry): string[] {
+  const segments = [
+    ...JSON.stringify(sourceData).matchAll(/app\/(?:municipalities\/ranking|ranking|stats)\/([^/"\s]+)\//g),
+  ].map((match) => match[1]);
+  return unique(
+    segments.flatMap((segment) => {
+      const names = /^\{.*\}$/.test(segment) ? segment.slice(1, -1).split(',') : [segment];
+      return names.filter((name) => registry[name]);
+    })
   );
-  const sourceNames = sources.flatMap((item) =>
-    typeof item.surveyId !== 'string' && typeof item.label === 'string'
-      ? [item.label]
-      : []
-  );
-  return dedupeSurveys([
-    ...getSurveyTaxonomyEntries(ids),
-    ...resolveSurveyTaxonomy({ sourceNames }, registry).surveys,
-  ]);
 }
 
 /** blog chart source.json 1 件を survey taxonomy へ接続する。 */
@@ -493,33 +490,41 @@ export function resolveBlogChartSurveyTaxonomy(
     references.rankingKeys.length > 0 ||
     references.estatReferences.length > 0 ||
     references.sourceNames.length > 0;
-  // 指標に添えた出典名はその指標の説明なので、指標が調査の対象外なら未解決に数えない
-  const standaloneSourceNames = nestedRecords(sourceData)
-    .filter((item) => !item.rankingKey && !item.metricKey)
-    .flatMap((item) => splitReferenceValues(item.sourceName));
+  // 指標が「統計調査ではない」と理由付きで宣言していれば、同じ指標の原典名が辞書に無くても対象外
   const onlyNotApplicable =
     resolution.notApplicableMetricKeys.length > 0 &&
     resolution.notApplicableMetricKeys.length ===
       references.rankingKeys.length &&
-    references.estatReferences.length === 0 &&
-    standaloneSourceNames.length === 0;
-  // 参照から調査が決まらない図は、図に表示する出典 (displaySources) の調査を使う
-  const surveys =
-    resolution.surveys.length > 0
-      ? resolution.surveys
-      : displaySourceSurveys(sourceData.displaySources, registry);
+    references.estatReferences.length === 0;
+  if (resolution.surveys.length === 0 && !onlyNotApplicable) {
+    const named = displaySourceSurveys(sourceData);
+    const surveys =
+      named.length > 0
+        ? dedupeSurveys(named)
+        : resolveSurveyTaxonomy({ metricKeys: pathMetricKeys(sourceData, registry) }, registry).surveys;
+    if (surveys.length > 0) {
+      return {
+        kind,
+        status: 'resolved',
+        surveys,
+        references,
+        unresolvedMetricKeys: [],
+        unresolvedEstatReferences: [],
+        unresolvedSourceNames: [],
+      };
+    }
+  }
   return {
     kind,
     status:
-      surveys.length > 0
+      resolution.surveys.length > 0
         ? 'resolved'
         : onlyNotApplicable
           ? 'not-applicable'
           : hasReferences
             ? 'unresolved'
             : 'missing-lineage',
-    surveys,
-    ...(resolution.surveys.length === 0 && surveys.length > 0 ? { fromDisplaySources: true as const } : {}),
+    surveys: resolution.surveys,
     references,
     unresolvedMetricKeys: resolution.unresolvedMetricKeys,
     unresolvedEstatReferences: resolution.unresolvedEstatReferences,

@@ -196,6 +196,7 @@ updated: 2026-12-15
 - **観測 (2026-12-22)** 2026-12-22 GIS 記事の集計中に見つけた 2 件。(1) バス停留所 P11-22 は喜界町・久米島町など 98 市区町村で域内の停留所が 0 件。バスが無いのか収録漏れかを原典から区別できないので、P11 を使うページに欠けの注記を足す (一覧は contents/blog/geo-car-free-elderly/data/evidence/summary.json)。(2) 公開中の app/geo/data-catalog/items.json は N02・A31b の出典ページが版 25 なのに 2024 年版を指し、mesh500r6 の許諾区分が git の台帳 (cc-by-4.0) と違って commercial-ok になっている
 - **観測 (2026-12-22)** 2026-12-22: GIS の記事5本に、入力から集計までの流れを示す図が無い (文章で補った)。geo-analysis-standards の lineage を図で示すかは、公開後の改稿で決める。
 - **観測 (2026-12-24)** 2026-12-24。国土数値情報の未登録・保留 84 件を採用 7・保留 51・対象外 17・代替済み 9 に分けた。geo:check-data-catalog は A51・A53 を R2 未取得と出す。地区人口変化 49 ファイルの R2 反映は CONTENT-WEEK-RELEASE-01。国勢調査 500m の実績人口の変化は未着手
+- **観測 (2026-12-30)** 12/30 A51・A53 の版24の削除を完了 (オーナーが会話で再開を指示。12/29 の予約実行は最初のコマンドが拒否されて止まり、何も消していなかった)。削除前に版25の本番描画が両方とも合格、区画一覧と pages.json に旧版への参照 0 件。試行 r2-maintenance run 52707970760 と本番 run 52708338617 はどちらも 71 件・61,415,170 bytes で EXACT_KEY_SIZE_ETAG_MATCH、deleted=71・errors=0・残り 0。削除後は 71 件すべての公開 URL が 404、geo:rollout --production --render は A51・A53 とも描画確認・failed 0。data/geo/source-pages.json (9月のローカル表示の監査記録) には版24のキーが 2 件残るが、本番は読まない
 
 ### [MEMBERSHIP-LAUNCH-01] 公務員×AI の note メンバーシップを作り、商品を設計する
 タグ: [収益化] [種類:制作] [実行:対話] [起票:2026-12-21] [期日:2026-12-31] [領域:商品] [待ち:承認] [待ち:ログイン]
@@ -239,9 +240,8 @@ updated: 2026-12-15
 - **④ 注記と値**: manufacturing-industry-added-value の説明「従業者 4 人以上」が対象年 2024 と合わない。anma-massage-count と judo-therapist-count の 2022 年の神奈川が衛生行政報告例と合わない。pneumonia-death-count・-rate、dementia-death-rate、deaths-hypertensive-diseases に 2017 年の死因分類の変更 (https://www.mhlw.go.jp/toukei/list/dl/icd_2013_eikyo.pdf) の注記が無い。buddhist-believers-count は 2022 年の東京都だけ値が無い理由を書いていない。hilly-area-direct-payment-area は年度の値なのに yearFormat が calendar。
 - **⑤ 突出した値の確認**: シェーグレン症候群の北海道の受給者数と、大腸がんの平均在院日数の上位 2 県が突出する。原表の値のまま載せた。理由は未確認。
 - **⑥ 採否の台帳**: `data/estat/table-decisions/decisions.json` の表の件数は、指標を足した後の区分で数え直していない。`npm run estat:tables -- --work <dir> --fetch` で全件を取り直す。
-- **⑦ 記事一覧の調査**: リリースの後に `sync-snapshots.yml` を `only=blog` で流し、R2 の記事一覧に表示用の出典から補った調査 (5 記事) を載せる。載ったら `packages/ranking/src/scripts/audit-survey-taxonomy.ts` の `fromDisplaySources` の除外を消し、`data/surveys/taxonomy.json` を作り直す。
 - **停止条件**: ② の重複の統合は公開中の URL の転送を伴うので、対象の一覧を出してオーナーの承認を取ってから行う。
-- **完了条件**: ①〜⑦ がそれぞれ直ったか、見送りの理由がこのカードに書かれている。
+- **完了条件**: ①〜⑥ がそれぞれ直ったか、見送りの理由がこのカードに書かれている。
 
 ### [SNS-MOTION-47-01] 予約した「高校卒業後」47本に県別ページの数字を合わせ、「年代の流れ」47本を作り直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-29] [期日:2027-02-26] [領域:チャネル]
@@ -2482,6 +2482,7 @@ updated: 2026-12-15
 - **注意**: domutils 4 は大きな版の更新なので、overrides で上げる場合は cheerio・css-select・htmlparser2 が動くことを確かめる。
 - **完了条件**: 3 件の警告が閉じ、cheerio を使うスクリプトのテストが通る。
 - **起票元** Dependabot run 51473046771
+- **観測 (2026-12-30)** 2026-12-30 に minimatch の警告 #273 (medium・runtime・修正版 11.0.25) が加わった。ルートの package.json の overrides「minimatch@^10」が 11.0.10 に固定しているので、overrides と lock を同時に上げる
 
 ### [BLOG-MUNI-ARTICLE-LINT-01] 市区町村の記事で出る照合の誤検知と、図の条件の行の桁区切りの崩れを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:機械] [起票:2026-12-24] [領域:サイト]

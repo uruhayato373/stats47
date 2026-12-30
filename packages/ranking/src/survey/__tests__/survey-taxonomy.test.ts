@@ -402,6 +402,28 @@ describe('blog chart taxonomy', () => {
     expect(missingReason.status).toBe('missing-lineage');
   });
 
+  it('指標が対象外と宣言していれば、辞書に無い原典名が添えてあっても対象外にする', () => {
+    const metricKey = Object.keys(METRICS_REGISTRY).find((key) => METRICS_REGISTRY[key].surveyScope === 'not-applicable')!;
+    const chart = { kind: 'ranking', sourceName: '辞書に無い行政資料' };
+    expect(resolveBlogChartSurveyTaxonomy({ ...chart, metricKey }, METRICS_REGISTRY).status).toBe('not-applicable');
+    expect(resolveBlogChartSurveyTaxonomy({ ...chart, metricKey: [metricKey, 'no-such-metric'] }, METRICS_REGISTRY).status).toBe('unresolved');
+  });
+
+  it('displaySources が名指しした調査へ接続し、master に無い名前は解決にしない', () => {
+    const ids = (displaySources: unknown[]) =>
+      resolveBlogChartSurveyTaxonomy({ kind: 'derived', displaySources }, METRICS_REGISTRY).surveys.map((survey) => survey.id);
+    expect(ids([{ label: '国勢調査（2020年）', surveyId: 'census' }])).toEqual(['census']);
+    expect(ids([{ label: '住民基本台帳人口移動報告' }])).toEqual(['resident-registry-migration-report']);
+    expect(resolveBlogChartSurveyTaxonomy({ kind: 'derived', displaySources: [{ label: '架空の調査' }] }, METRICS_REGISTRY).status).toBe('missing-lineage');
+  });
+
+  it('パスにまとめて書いた指標を registry の指標へ開き、該当が無ければ解決にしない', () => {
+    const resolve = (source: string) => resolveBlogChartSurveyTaxonomy({ kind: 'derived', source }, METRICS_REGISTRY);
+    expect(resolve('r2:app/municipalities/ranking/{total-population,no-such-metric}/values.json').status).toBe('resolved');
+    expect(resolve('r2:app/municipalities/ranking/total-population/values.json').status).toBe('resolved');
+    expect(resolve('r2: app/municipalities/ranking/*-annual-income/values.json').status).toBe('missing-lineage');
+  });
+
   it('authored は survey 対象外、欠落 manifest は missing-lineage', () => {
     expect(
       resolveBlogChartSurveyTaxonomy({ kind: 'authored' }, METRICS_REGISTRY)
@@ -410,39 +432,6 @@ describe('blog chart taxonomy', () => {
     expect(
       resolveBlogChartSurveyTaxonomy(null, {} as MetricRegistry).status
     ).toBe('missing-lineage');
-  });
-
-  it('調査の対象外の指標に添えた出典名は、未解決に数えない', () => {
-    const registry = {
-      hydrants: {
-        key: 'hydrants',
-        surveyScope: 'not-applicable',
-        surveyScopeReason: '行政の施設数で統計調査を原典としない',
-      },
-    } as unknown as MetricRegistry;
-    const input = { rankingKey: 'hydrants', sourceName: '辞書に無い出典名' };
-    expect(
-      resolveBlogChartSurveyTaxonomy({ kind: 'calculated', inputs: [input] }, registry).status
-    ).toBe('not-applicable');
-    // 指標と結び付かない出典名は、これまでどおり未解決として残す
-    expect(
-      resolveBlogChartSurveyTaxonomy(
-        { kind: 'calculated', inputs: [input, { sourceName: '辞書に無い別の資料' }] },
-        registry
-      ).status
-    ).toBe('unresolved');
-  });
-
-  it('参照から調査が決まらない図は、図に表示する出典から調査を決める', () => {
-    const ids = (source: unknown) =>
-      resolveBlogChartSurveyTaxonomy(source, {}).surveys.map((survey) => survey.id);
-    expect(
-      ids({ kind: 'derived', source: 'r2: app/city-flow/12227.json', displaySources: [{ label: '国勢調査（2020年）', surveyId: 'census' }] })
-    ).toEqual(['census']);
-    expect(
-      ids({ kind: 'derived', displaySources: [{ label: '住民基本台帳人口移動報告' }] })
-    ).toEqual(['resident-registry-migration-report']);
-    expect(ids({ kind: 'derived', displaySources: [{ label: '独自の資料' }] })).toEqual([]);
   });
 
   it('図の出典の statsDataIds (複数形) も統計表の参照として読む', () => {
