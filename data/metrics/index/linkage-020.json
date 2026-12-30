@@ -10592,7 +10592,7 @@
     },
     {
       "metricKey": "worker-average-age-public-service",
-      "pageId": null,
+      "pageId": "ranking:worker-average-age-public-service",
       "title": "公務で働く人の平均年齢",
       "sources": [
         {
@@ -10630,7 +10630,7 @@
     },
     {
       "metricKey": "yellowtail-price",
-      "pageId": null,
+      "pageId": "ranking:yellowtail-price",
       "title": "ぶりの価格",
       "sources": [
         {

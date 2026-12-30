@@ -8251,7 +8251,7 @@
     },
     {
       "metricKey": "worker-employer-training-rate",
-      "pageId": null,
+      "pageId": "ranking:worker-employer-training-rate",
       "title": "勤め先の研修や訓練を受けた人の割合",
       "sources": [
         {
@@ -8299,7 +8299,7 @@
     },
     {
       "metricKey": "worker-income-10m-yen-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:worker-income-10m-yen-plus-rate",
       "title": "年収1,000万円以上の人の割合",
       "sources": [
         {
