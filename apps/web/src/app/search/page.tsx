@@ -29,7 +29,7 @@ function buildResultsSummary(
   return `「${query}」の検索結果 ${resultsCount} 件`;
 }
 
-// 検索インデックスはビルド時に static JSON として bundle 済み（D1 read なし）。
+// 検索インデックスはビルド時に作った静的アセットを読む（Worker には同梱しない）。
 // searchParams が異なれば Next.js が per-request render に切替えるので force-dynamic は不要。
 
 const searchTitle = "検索";
@@ -72,7 +72,7 @@ export default async function SearchPage({ searchParams }: PageProps) {
     month: isBlog && year ? month : undefined,
   };
 
-  const response = q ? searchDocumentsServer(q, { ...filters, type: parsedType }) : undefined;
+  const response = q ? await searchDocumentsServer(q, { ...filters, type: parsedType }) : undefined;
   const results = response?.results ?? [];
   const areas = response?.areas ?? [];
 

@@ -257,14 +257,13 @@ jobs:
             echo "Warning: nodejs_compat flag not found in wrangler.toml. Node.js built-in imports will fail at runtime."
           fi
 
-          # ビルドサイズの確認（警告のみ）
-          if [ -f ".open-next/worker.js" ]; then
-            WORKER_SIZE=$(stat -c%s ".open-next/worker.js" 2>/dev/null || stat -f%z ".open-next/worker.js" 2>/dev/null || echo "0")
-            echo "Worker size: $WORKER_SIZE bytes"
-            
-            if [ "$WORKER_SIZE" -gt 10485760 ]; then
-              echo "Warning: Worker bundle is large (>10MB). This may cause deployment issues."
-            fi
+          # Cloudflare の上限は展開後 64MiB (https://developers.cloudflare.com/workers/platform/limits/#worker-size)。
+          # 2026-12-30 に検索の索引の同梱で超え、配備が拒否された。超える前に気づけるよう 60MiB で警告する。
+          # 大きさは配備と同じ束ね方をする dry-run で測る (ファイルの大きさは配備時と数 MiB ずれる)。
+          WORKER_KIB=$(npx wrangler deploy --env production --dry-run | sed -n 's/^Total Upload: \([0-9]*\).*/\1/p')
+          echo "Worker size: ${WORKER_KIB:-不明} KiB / 65536 KiB"
+          if [ "${WORKER_KIB:-0}" -gt 61440 ]; then
+            echo "::warning::Worker が ${WORKER_KIB} KiB です。65536 KiB を超えると配備できません"
           fi
 
           echo "✅ Build verification passed"
