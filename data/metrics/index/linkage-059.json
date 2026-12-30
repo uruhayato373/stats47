@@ -4383,7 +4383,7 @@
     },
     {
       "metricKey": "kerosene-price",
-      "pageId": null,
+      "pageId": "ranking:kerosene-price",
       "title": "灯油の価格",
       "sources": [
         {
@@ -4422,7 +4422,7 @@
     },
     {
       "metricKey": "kogomi-production",
-      "pageId": null,
+      "pageId": "ranking:kogomi-production",
       "title": "こごみの生産量",
       "sources": [
         {

@@ -3451,7 +3451,7 @@
     },
     {
       "metricKey": "izakaya-bottled-beer-price",
-      "pageId": null,
+      "pageId": "ranking:izakaya-bottled-beer-price",
       "title": "居酒屋のビールの価格",
       "sources": [
         {
@@ -3490,7 +3490,7 @@
     },
     {
       "metricKey": "job-leaving-reason-family-transfer-rate",
-      "pageId": null,
+      "pageId": "ranking:job-leaving-reason-family-transfer-rate",
       "title": "家族の転勤や事業所の移転で仕事を辞めた人の割合",
       "sources": [
         {
@@ -3622,7 +3622,7 @@
     },
     {
       "metricKey": "kitsune-udon-eating-out-price",
-      "pageId": null,
+      "pageId": "ranking:kitsune-udon-eating-out-price",
       "title": "外食のきつねうどんの価格",
       "sources": [
         {

@@ -5332,7 +5332,7 @@
     },
     {
       "metricKey": "job-leaving-reason-bankruptcy-layoff-rate",
-      "pageId": null,
+      "pageId": "ranking:job-leaving-reason-bankruptcy-layoff-rate",
       "title": "会社の倒産や人員整理で仕事を辞めた人の割合",
       "sources": [
         {
@@ -5437,7 +5437,7 @@
     },
     {
       "metricKey": "karaage-price",
-      "pageId": null,
+      "pageId": "ranking:karaage-price",
       "title": "鶏のからあげの価格",
       "sources": [
         {

@@ -3102,7 +3102,7 @@
     },
     {
       "metricKey": "karaoke-room-fee",
-      "pageId": null,
+      "pageId": "ranking:karaoke-room-fee",
       "title": "カラオケルームの使用料",
       "sources": [
         {
@@ -3141,7 +3141,7 @@
     },
     {
       "metricKey": "kinpira-price",
-      "pageId": null,
+      "pageId": "ranking:kinpira-price",
       "title": "きんぴらの価格",
       "sources": [
         {

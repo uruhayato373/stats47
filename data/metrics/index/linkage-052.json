@@ -3167,7 +3167,7 @@
     },
     {
       "metricKey": "job-leaving-reason-nursing-care-rate",
-      "pageId": null,
+      "pageId": "ranking:job-leaving-reason-nursing-care-rate",
       "title": "介護・看護を理由に仕事を辞めた人の割合",
       "sources": [
         {
@@ -3511,7 +3511,7 @@
     },
     {
       "metricKey": "kidney-bean-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:kidney-bean-harvest-volume",
       "title": "いんげん豆の収穫量",
       "sources": [
         {
