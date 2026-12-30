@@ -239,8 +239,9 @@ updated: 2026-12-15
 - **④ 注記と値**: manufacturing-industry-added-value の説明「従業者 4 人以上」が対象年 2024 と合わない。anma-massage-count と judo-therapist-count の 2022 年の神奈川が衛生行政報告例と合わない。pneumonia-death-count・-rate、dementia-death-rate、deaths-hypertensive-diseases に 2017 年の死因分類の変更 (https://www.mhlw.go.jp/toukei/list/dl/icd_2013_eikyo.pdf) の注記が無い。buddhist-believers-count は 2022 年の東京都だけ値が無い理由を書いていない。hilly-area-direct-payment-area は年度の値なのに yearFormat が calendar。
 - **⑤ 突出した値の確認**: シェーグレン症候群の北海道の受給者数と、大腸がんの平均在院日数の上位 2 県が突出する。原表の値のまま載せた。理由は未確認。
 - **⑥ 採否の台帳**: `data/estat/table-decisions/decisions.json` の表の件数は、指標を足した後の区分で数え直していない。`npm run estat:tables -- --work <dir> --fetch` で全件を取り直す。
+- **⑦ 記事一覧の調査**: リリースの後に `sync-snapshots.yml` を `only=blog` で流し、R2 の記事一覧に表示用の出典から補った調査 (5 記事) を載せる。載ったら `packages/ranking/src/scripts/audit-survey-taxonomy.ts` の `fromDisplaySources` の除外を消し、`data/surveys/taxonomy.json` を作り直す。
 - **停止条件**: ② の重複の統合は公開中の URL の転送を伴うので、対象の一覧を出してオーナーの承認を取ってから行う。
-- **完了条件**: ①〜⑥ がそれぞれ直ったか、見送りの理由がこのカードに書かれている。
+- **完了条件**: ①〜⑦ がそれぞれ直ったか、見送りの理由がこのカードに書かれている。
 
 ### [SNS-MOTION-47-01] 予約した「高校卒業後」47本に県別ページの数字を合わせ、「年代の流れ」47本を作り直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-29] [期日:2027-02-26] [領域:チャネル]

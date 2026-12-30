@@ -72,6 +72,8 @@ export interface BlogChartSurveyTaxonomy {
   kind: string | null;
   status: SurveySurfaceStatus;
   surveys: ProvenanceSurvey[];
+  /** 参照から決まらず、図に表示する出典 (displaySources) から補った */
+  fromDisplaySources?: true;
   references: BlogChartSourceReferences;
   unresolvedMetricKeys: string[];
   unresolvedEstatReferences: SurveyEstatReference[];
@@ -361,6 +363,17 @@ export function extractBlogChartSourceReferences(
         /(?:r2:)?app\/stats\/([^/"\s{}]+)\//g
       ),
     ].map((match) => match[1]),
+    // 複数の指標を 1 つにまとめた書き方 (`{a,b}`) と、市区町村のランキング
+    ...[
+      ...JSON.stringify(sourceData).matchAll(
+        /(?:r2:)?app\/(?:stats|ranking)\/\{([^}"]+)\}/g
+      ),
+    ].flatMap((match) => splitReferenceValues(match[1])),
+    ...[
+      ...JSON.stringify(sourceData).matchAll(
+        /(?:r2:)?app\/municipalities\/ranking\/([^/"\s{}<>]+)\//g
+      ),
+    ].map((match) => match[1]),
   ]).filter((item) => !item.includes('/') && !item.includes(':'));
 
   const estatReferences: SurveyEstatReference[] = [];
@@ -385,6 +398,27 @@ export function extractBlogChartSourceReferences(
   );
 
   return { rankingKeys, statsDataIds, estatReferences, sourceNames };
+}
+
+/** 図に表示する出典 `[{ label, surveyId? }]` を調査へ解決する。 */
+function displaySourceSurveys(
+  value: unknown,
+  registry: MetricRegistry
+): ProvenanceSurvey[] {
+  if (!Array.isArray(value)) return [];
+  const sources = value.filter(isRecord);
+  const ids = sources.flatMap((item) =>
+    typeof item.surveyId === 'string' ? [item.surveyId] : []
+  );
+  const sourceNames = sources.flatMap((item) =>
+    typeof item.surveyId !== 'string' && typeof item.label === 'string'
+      ? [item.label]
+      : []
+  );
+  return dedupeSurveys([
+    ...getSurveyTaxonomyEntries(ids),
+    ...resolveSurveyTaxonomy({ sourceNames }, registry).surveys,
+  ]);
 }
 
 /** blog chart source.json 1 件を survey taxonomy へ接続する。 */
@@ -459,23 +493,33 @@ export function resolveBlogChartSurveyTaxonomy(
     references.rankingKeys.length > 0 ||
     references.estatReferences.length > 0 ||
     references.sourceNames.length > 0;
+  // 指標に添えた出典名はその指標の説明なので、指標が調査の対象外なら未解決に数えない
+  const standaloneSourceNames = nestedRecords(sourceData)
+    .filter((item) => !item.rankingKey && !item.metricKey)
+    .flatMap((item) => splitReferenceValues(item.sourceName));
   const onlyNotApplicable =
     resolution.notApplicableMetricKeys.length > 0 &&
     resolution.notApplicableMetricKeys.length ===
       references.rankingKeys.length &&
     references.estatReferences.length === 0 &&
-    references.sourceNames.length === 0;
+    standaloneSourceNames.length === 0;
+  // 参照から調査が決まらない図は、図に表示する出典 (displaySources) の調査を使う
+  const surveys =
+    resolution.surveys.length > 0
+      ? resolution.surveys
+      : displaySourceSurveys(sourceData.displaySources, registry);
   return {
     kind,
     status:
-      resolution.surveys.length > 0
+      surveys.length > 0
         ? 'resolved'
         : onlyNotApplicable
           ? 'not-applicable'
           : hasReferences
             ? 'unresolved'
             : 'missing-lineage',
-    surveys: resolution.surveys,
+    surveys,
+    ...(resolution.surveys.length === 0 && surveys.length > 0 ? { fromDisplaySources: true as const } : {}),
     references,
     unresolvedMetricKeys: resolution.unresolvedMetricKeys,
     unresolvedEstatReferences: resolution.unresolvedEstatReferences,

@@ -363,6 +363,7 @@ async function auditBlog() {
             base: '(article)',
             status: 'missing-lineage' as const,
             surveyIds: [] as string[],
+            fromDisplaySources: false,
           },
         ],
       };
@@ -381,6 +382,7 @@ async function auditBlog() {
         base,
         status: result.status,
         surveyIds: result.surveys.map((survey) => survey.id),
+        fromDisplaySources: result.fromDisplaySources === true,
       };
     });
     return {
@@ -416,9 +418,18 @@ async function auditBlog() {
       ]),
     ].sort();
     const snapshotSurveyIdSet = new Set(article.snapshotSurveyIds);
-    // snapshot は同じ調査の別 ID をハブへ寄せて焼くので、比べる前に同じ形へそろえる
+    // snapshot は同じ調査の別 ID をハブへ寄せて焼くので、比べる前に同じ形へそろえる。
+    // snapshot は main のコードでしか作れないので、表示用の出典から補った調査 (2026-12-30 から) は
+    // リリース後の作り直しまで載らない。作り直したらこの除外を消す (METRIC-DATA-FOLLOWUP-01)
     const snapshotExpectedIds = [
-      ...new Set(derivedSurveyIds.map(canonicalSurveyHubKey)),
+      ...new Set(
+        [
+          ...article.rankingSurveyIds,
+          ...article.charts
+            .filter((chart) => !chart.fromDisplaySources)
+            .flatMap((chart) => chart.surveyIds),
+        ].map(canonicalSurveyHubKey)
+      ),
     ];
     const missingSurveyIds = snapshotExpectedIds.filter(
       (id) => !snapshotSurveyIdSet.has(id)

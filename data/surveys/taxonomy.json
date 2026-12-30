@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T07:59:14.958Z",
+  "generatedAt": "2026-12-30T08:26:02.595Z",
   "masterSurveyCount": 183,
   "ranking": {
     "metrics": 7174,
@@ -1050,431 +1050,15 @@
   "blog": {
     "articles": 4942,
     "charts": 13413,
-    "applicableCharts": 12875,
+    "applicableCharts": 12820,
     "byStatus": {
-      "resolved": 12792,
-      "unresolved": 65,
-      "not-applicable": 538,
-      "missing-lineage": 18
+      "resolved": 12820,
+      "unresolved": 0,
+      "not-applicable": 593,
+      "missing-lineage": 0
     },
-    "coveragePct": 99.36,
-    "unresolvedCharts": [
-      {
-        "slug": "accommodation-peak-month-by-prefecture",
-        "base": "monthly-shape-trend",
-        "status": "unresolved"
-      },
-      {
-        "slug": "accommodation-peak-month-by-prefecture",
-        "base": "peak-trough-ratio-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "births-decline-women-or-rate",
-        "base": "births-decline-split-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "business-opening-base-establishments-difference-basics",
-        "base": "business-opening-base-establishments-difference-basics-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "business-opening-base-establishments-difference-basics",
-        "base": "business-opening-base-establishments-difference-basics-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "business-opening-establishments-size-comparison-prefecture-gap",
-        "base": "business-opening-establishments-size-comparison-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "business-opening-establishments-size-comparison-prefecture-gap",
-        "base": "business-opening-establishments-size-comparison-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "civil-case-count-peak-year-prefecture-gap",
-        "base": "civil-case-count-peak-year-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "commute-destination-urayasu-vs-machida",
-        "base": "urayasu-destination-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "commute-destination-urayasu-vs-machida",
-        "base": "machida-destination-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "commute-destination-urayasu-vs-machida",
-        "base": "urayasu-inout-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "commute-destination-urayasu-vs-machida",
-        "base": "machida-inout-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "commute-destination-urayasu-vs-machida",
-        "base": "top-destination-share-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "debris-flow-warning-zone-count-size-comparison-prefecture-gap",
-        "base": "debris-flow-warning-zone-count-size-comparison-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "debris-flow-warning-zone-count-size-comparison-prefecture-gap",
-        "base": "debris-flow-warning-zone-count-size-comparison-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "elderly-driver-accident-rate-and-share",
-        "base": "age-group-accident-rate-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "engineer-vs-professions-income",
-        "base": "profession-income-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "engineer-vs-professions-income",
-        "base": "profession-income-middle-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fire-department-dispatch-count-per-100-thousand-people-peak-year-prefecture-gap",
-        "base": "fire-department-dispatch-count-per-100-thousand-people-peak-year-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fire-department-member-count-per-100-thousand-people-long-term-rank-shift-prefecture-gap",
-        "base": "fire-department-member-count-per-100-thousand-people-long-term-rank-shift-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fire-department-water-count-per-100-thousand-five-year-change-prefecture-gap",
-        "base": "fire-department-water-count-per-100-thousand-five-year-change-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fire-hydrant-count-five-year-change-prefecture-gap",
-        "base": "fire-hydrant-count-five-year-change-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap",
-        "base": "fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap",
-        "base": "fit-fip-new-approved-installed-capacity-size-comparison-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fit-transition-installed-capacity-difference-prefecture-gap",
-        "base": "fit-transition-installed-capacity-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "fit-transition-installed-capacity-difference-prefecture-gap",
-        "base": "fit-transition-installed-capacity-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "foreign-suspect-cases-disposed-count-difference-basics",
-        "base": "foreign-suspect-cases-disposed-count-difference-basics-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "foreign-suspect-cases-disposed-count-difference-basics",
-        "base": "foreign-suspect-cases-disposed-count-difference-basics-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-donation-amount-municipal-range-prefecture-gap",
-        "base": "furusato-donation-amount-municipal-range-prefecture-gap-range-map",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-donation-amount-municipal-range-prefecture-gap",
-        "base": "furusato-donation-amount-municipal-range-prefecture-gap-boxplot",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-donation-amount-top100-municipalities-prefecture-gap",
-        "base": "furusato-donation-amount-top100-municipalities-prefecture-gap-top100-prefectures-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-donation-amount-top100-municipalities-prefecture-gap",
-        "base": "furusato-donation-amount-top100-municipalities-prefecture-gap-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-fundraising-cost-prefecture-difference-prefecture-gap",
-        "base": "furusato-fundraising-cost-prefecture-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-fundraising-cost-prefecture-difference-prefecture-gap",
-        "base": "furusato-fundraising-cost-prefecture-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-tax-deduction-top100-municipalities-prefecture-gap",
-        "base": "furusato-tax-deduction-top100-municipalities-prefecture-gap-top100-prefectures-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "furusato-tax-deduction-top100-municipalities-prefecture-gap",
-        "base": "furusato-tax-deduction-top100-municipalities-prefecture-gap-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "general-passport-issuance-count-five-year-change-prefecture-gap",
-        "base": "general-passport-issuance-count-five-year-change-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap",
-        "base": "greenhouse-gas-calculated-emissions-five-year-change-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "health-insurance-association-medical-cost-gap-five-year-change-prefecture-gap",
-        "base": "health-insurance-association-medical-cost-gap-five-year-change-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "healthy-life-expectancy-female-difference-prefecture-gap",
-        "base": "healthy-life-expectancy-female-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "healthy-life-expectancy-female-difference-prefecture-gap",
-        "base": "healthy-life-expectancy-female-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "heatstroke-emergency-transports-difference-prefecture-gap",
-        "base": "heatstroke-emergency-transports-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "heatstroke-emergency-transports-difference-prefecture-gap",
-        "base": "heatstroke-emergency-transports-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "household-survey-capital-city-vs-prefecture",
-        "base": "rank-gap-items-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "income-quintile-savings-and-debt",
-        "base": "income-quintile-savings-debt-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap",
-        "base": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap-prefecture-rankings",
-        "status": "unresolved"
-      },
-      {
-        "slug": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap",
-        "base": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap",
-        "base": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-1983-prefecture-rankings",
-        "status": "unresolved"
-      },
-      {
-        "slug": "japan-health-insurance-society-dependents-count-peak-year-prefecture-gap",
-        "base": "japan-health-insurance-society-dependents-count-peak-year-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap",
-        "base": "japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap",
-        "base": "japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "japan-health-insurance-society-medical-expense-per-person-total-long-term-prefecture-gap",
-        "base": "japan-health-insurance-society-medical-expense-per-person-total-long-term-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "municipality-industry-concentration",
-        "base": "top-industry-count-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "municipality-industry-concentration",
-        "base": "manufacturing-top-share-map",
-        "status": "unresolved"
-      },
-      {
-        "slug": "municipality-industry-concentration",
-        "base": "concentration-threshold-stacked",
-        "status": "unresolved"
-      },
-      {
-        "slug": "municipality-industry-concentration",
-        "base": "over60-manufacturing-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "municipality-industry-concentration",
-        "base": "facility-town-share-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "npo-certified-corporation-count-long-term-growth-prefecture-gap",
-        "base": "npo-certified-corporation-count-long-term-growth-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "onsen-annual-overnight-guest-count-peak-year-prefecture-gap",
-        "base": "onsen-annual-overnight-guest-count-peak-year-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "pm25-general-station-count-difference-prefecture-gap",
-        "base": "pm25-general-station-count-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "pm25-general-station-count-difference-prefecture-gap",
-        "base": "pm25-general-station-count-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "pollution-complaint-resolved-count-peak-year-prefecture-gap",
-        "base": "pollution-complaint-resolved-count-peak-year-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "pollution-complaints-received-per-100k-turnaround-year-prefecture-gap",
-        "base": "pollution-complaints-received-per-100k-turnaround-year-prefecture-gap-change-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "prefectural-dx-applicable-procedure-count-difference-prefecture-gap",
-        "base": "prefectural-dx-applicable-procedure-count-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "prefectural-dx-applicable-procedure-count-difference-prefecture-gap",
-        "base": "prefectural-dx-applicable-procedure-count-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "public-works-debt-burden-prefecture",
-        "base": "oc90-r-by-year-timeseries",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "regional-business-co2-emissions-estimate-difference-prefecture-gap",
-        "base": "regional-business-co2-emissions-estimate-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "regional-business-co2-emissions-estimate-difference-prefecture-gap",
-        "base": "regional-business-co2-emissions-estimate-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap",
-        "base": "regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap",
-        "base": "regional-industry-co2-emissions-estimate-size-comparison-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "regional-perinatal-center-count-size-comparison-prefecture-gap",
-        "base": "regional-perinatal-center-count-size-comparison-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "regional-perinatal-center-count-size-comparison-prefecture-gap",
-        "base": "regional-perinatal-center-count-size-comparison-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      },
-      {
-        "slug": "three-generation-households-children-municipalities",
-        "base": "three-generation-share-children-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tokyo-area-net-inflow-by-age",
-        "base": "tokyo-inflow-age-group-bars",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tokyo-commuter-share-vs-long-commute-cities",
-        "base": "tokyo-share-quartile-long-commute-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tokyo-commuter-share-vs-long-commute-cities",
-        "base": "share45-long-commute-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tokyo-commuter-share-vs-long-commute-cities",
-        "base": "share20-long-commute-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tokyo-commuter-share-vs-long-commute-cities",
-        "base": "long-commute-top-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tokyo-commuter-share-vs-long-commute-cities",
-        "base": "chiba-long-commute-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "towns-villages-larger-than-cities",
-        "base": "towns-villages-larger-than-cities-ranking",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "towns-villages-larger-than-cities",
-        "base": "towns-villages-larger-than-cities-tile-grid",
-        "status": "missing-lineage"
-      },
-      {
-        "slug": "tsunami-evacuation-tower-count-difference-prefecture-gap",
-        "base": "tsunami-evacuation-tower-count-difference-prefecture-gap-difference-ranking",
-        "status": "unresolved"
-      },
-      {
-        "slug": "tsunami-evacuation-tower-count-difference-prefecture-gap",
-        "base": "tsunami-evacuation-tower-count-difference-prefecture-gap-compare-timeseries",
-        "status": "unresolved"
-      }
-    ],
+    "coveragePct": 100,
+    "unresolvedCharts": [],
     "snapshotSchemaVersion": 2,
     "dataSources": {
       "legacySectionArticles": [
@@ -1787,6 +1371,7 @@
         "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
         "beef-unmarried-ratio",
         "birth-death-gap-decline",
+        "births-decline-women-or-rate",
         "births-mother-age40plus-four-groups-basics",
         "bmi-car-commute-prefectures",
         "bread-consumption-expenditure-vs-final-education-university",
@@ -1830,6 +1415,7 @@
         "commute-by-train-similar-size-cities",
         "commute-by-train-top100-municipalities-prefecture-gap",
         "commute-car-train-share-prefecture-gap",
+        "commute-destination-urayasu-vs-machida",
         "commute-on-foot-rank-shift-prefecture-gap",
         "commute-on-foot-similar-size-cities",
         "commuter-ratio-from-other-municipalities-prefecture-gap",
@@ -2402,12 +1988,14 @@
         "tertiary-industry-workers-top10-overlap-basics",
         "thirties-children-migration-municipalities",
         "three-generation-household-members-difference-prefecture-gap",
+        "three-generation-households-children-municipalities",
         "tochigi-commuter-ratio-to-other-municipalities-two-indicators",
         "tochigi-migration-flow",
         "tochigi-vs-gunma-comparison",
         "tokushima-migration-flow",
         "tokushima-production-age-population-ratio-municipal-gap",
         "tokushima-vs-kochi-comparison",
+        "tokyo-commuter-share-vs-long-commute-cities",
         "tokyo-day-time-population-ratio-municipal-gap",
         "tokyo-food-culture",
         "tokyo-population-density-per-km2-inhabitable-area-municipal-gap",
@@ -3615,6 +3203,7 @@
         "tochigi-medical-facility-within-500m-household-ratio-municipal-gap",
         "tochigi-vs-gunma-comparison",
         "tokushima-vs-kochi-comparison",
+        "tokyo-commuter-share-vs-long-commute-cities",
         "tokyo-vs-kanagawa-comparison",
         "tokyo-vs-osaka-comparison",
         "total-dwellings-municipal-per-capita-prefecture-gap",
@@ -4254,6 +3843,7 @@
         "household-spending-25-years-bought-less-bought-more",
         "household-spending-before-after-inflation",
         "household-spending-seasons-and-tax-hike-swings",
+        "household-survey-capital-city-vs-prefecture",
         "household-utensils-group-consumption-expenditure-prefecture",
         "housing-budget-share-kakei-four-groups-prefecture-gap",
         "housing-budget-share-kakei-prefecture-gap",
@@ -4279,6 +3869,7 @@
         "income-quintile-overview",
         "income-quintile-recreation-services",
         "income-quintile-regressive",
+        "income-quintile-savings-and-debt",
         "income-quintile-share-shift",
         "income-quintile-travel",
         "infant-clothes-consumption-quantity-rank-shift-basics",
@@ -9093,6 +8684,7 @@
         "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
         "beef-unmarried-ratio",
         "birth-death-gap-decline",
+        "births-decline-women-or-rate",
         "births-mother-age40plus-four-groups-basics",
         "bmi-car-commute-prefectures",
         "bread-consumption-expenditure-vs-final-education-university",
@@ -9136,6 +8728,7 @@
         "commute-by-train-similar-size-cities",
         "commute-by-train-top100-municipalities-prefecture-gap",
         "commute-car-train-share-prefecture-gap",
+        "commute-destination-urayasu-vs-machida",
         "commute-on-foot-rank-shift-prefecture-gap",
         "commute-on-foot-similar-size-cities",
         "commuter-ratio-from-other-municipalities-prefecture-gap",
@@ -9708,12 +9301,14 @@
         "tertiary-industry-workers-top10-overlap-basics",
         "thirties-children-migration-municipalities",
         "three-generation-household-members-difference-prefecture-gap",
+        "three-generation-households-children-municipalities",
         "tochigi-commuter-ratio-to-other-municipalities-two-indicators",
         "tochigi-migration-flow",
         "tochigi-vs-gunma-comparison",
         "tokushima-migration-flow",
         "tokushima-production-age-population-ratio-municipal-gap",
         "tokushima-vs-kochi-comparison",
+        "tokyo-commuter-share-vs-long-commute-cities",
         "tokyo-day-time-population-ratio-municipal-gap",
         "tokyo-food-culture",
         "tokyo-population-density-per-km2-inhabitable-area-municipal-gap",
@@ -11259,6 +10854,7 @@
         "tochigi-medical-facility-within-500m-household-ratio-municipal-gap",
         "tochigi-vs-gunma-comparison",
         "tokushima-vs-kochi-comparison",
+        "tokyo-commuter-share-vs-long-commute-cities",
         "tokyo-vs-kanagawa-comparison",
         "tokyo-vs-osaka-comparison",
         "total-dwellings-municipal-per-capita-prefecture-gap",
@@ -11976,6 +11572,7 @@
         "household-spending-25-years-bought-less-bought-more",
         "household-spending-before-after-inflation",
         "household-spending-seasons-and-tax-hike-swings",
+        "household-survey-capital-city-vs-prefecture",
         "household-utensils-group-consumption-expenditure-prefecture",
         "housing-budget-share-kakei-four-groups-prefecture-gap",
         "housing-budget-share-kakei-prefecture-gap",
@@ -12001,6 +11598,7 @@
         "income-quintile-overview",
         "income-quintile-recreation-services",
         "income-quintile-regressive",
+        "income-quintile-savings-and-debt",
         "income-quintile-share-shift",
         "income-quintile-travel",
         "infant-clothes-consumption-quantity-rank-shift-basics",

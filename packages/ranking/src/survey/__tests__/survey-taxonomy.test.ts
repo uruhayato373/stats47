@@ -412,6 +412,39 @@ describe('blog chart taxonomy', () => {
     ).toBe('missing-lineage');
   });
 
+  it('調査の対象外の指標に添えた出典名は、未解決に数えない', () => {
+    const registry = {
+      hydrants: {
+        key: 'hydrants',
+        surveyScope: 'not-applicable',
+        surveyScopeReason: '行政の施設数で統計調査を原典としない',
+      },
+    } as unknown as MetricRegistry;
+    const input = { rankingKey: 'hydrants', sourceName: '辞書に無い出典名' };
+    expect(
+      resolveBlogChartSurveyTaxonomy({ kind: 'calculated', inputs: [input] }, registry).status
+    ).toBe('not-applicable');
+    // 指標と結び付かない出典名は、これまでどおり未解決として残す
+    expect(
+      resolveBlogChartSurveyTaxonomy(
+        { kind: 'calculated', inputs: [input, { sourceName: '辞書に無い別の資料' }] },
+        registry
+      ).status
+    ).toBe('unresolved');
+  });
+
+  it('参照から調査が決まらない図は、図に表示する出典から調査を決める', () => {
+    const ids = (source: unknown) =>
+      resolveBlogChartSurveyTaxonomy(source, {}).surveys.map((survey) => survey.id);
+    expect(
+      ids({ kind: 'derived', source: 'r2: app/city-flow/12227.json', displaySources: [{ label: '国勢調査（2020年）', surveyId: 'census' }] })
+    ).toEqual(['census']);
+    expect(
+      ids({ kind: 'derived', displaySources: [{ label: '住民基本台帳人口移動報告' }] })
+    ).toEqual(['resident-registry-migration-report']);
+    expect(ids({ kind: 'derived', displaySources: [{ label: '独自の資料' }] })).toEqual([]);
+  });
+
   it('図の出典の statsDataIds (複数形) も統計表の参照として読む', () => {
     const references = extractBlogChartSourceReferences({
       kind: 'derived',
