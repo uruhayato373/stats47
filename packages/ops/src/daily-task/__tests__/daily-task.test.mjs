@@ -406,3 +406,13 @@ test('Instagramの限定期間の朝は計測だけを1度起動。Xの計測と
   }
   assert.match(buildSteps(REPO)['ig-pilot'].argv.join(' '),/measure-ig-pilot\.mjs --daily$/);
 });
+
+// 意図: 2026-12-28 のオーナー決定で、反応の確認後に同じ2つの型を量産する段を止めた。計測は続ける。
+test('SNSの次週案を自動で制作する段は、対象だった期間の朝にも起動しない', () => {
+  for (const date of ['2027-01-03', '2027-01-08', '2027-01-13']) {
+    const steps = SLOTS[0].steps(new Date(date + 'T09:00:00+09:00'));
+    assert.ok(!steps.includes('sns-next-week'));
+    assert.ok(steps.includes('x-pilot') && steps.includes('ig-pilot'));
+  }
+  assert.ok(!Object.values(buildSteps(REPO)).some((s) => s.argv.join(' ').includes('prepare-next-week')));
+});

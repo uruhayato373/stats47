@@ -70,7 +70,7 @@ stats47.jp の `/blog/{slug}` 記事を新規作成または brushup する際�
   major / minor が残っても PASS で、`blog-critic` agent と同じ基準である
 - **公開しない**: PASS 分も `published: false` のまま outbox に残す。確定 (`--ingest`) と push は人が行い、本数は週次計画と
   `data/blog/seo-strategy.json` が決める。Claude を CI の cron で無人実行しない
-- **記録**: `data/blog/headless-runs.csv` (slug ごとの呼び出し数・トークン・API 換算費用・ゲート・verdict)。
+- **記録**: `data/blog/headless-runs/<日付>.csv` (slug ごとの呼び出し数・トークン・API 換算費用・ゲート・verdict)。
   実測 (2026-10-28・5 本): 1 本 (書き直し 1 周込み) 1.8〜4.9 万トークン・$0.10〜0.27、基準を揃えた後は 2/4 PASS・PASS 1 本 $0.32
   (Pro/Max の OAuth では実請求ではない)。残る差し戻しは地理の誤り (隣接県・地方区分) と題の約束不足が多い
   (`.claude/todo/backlog.md` の BLOG-HEADLESS-AUTHOR-01)

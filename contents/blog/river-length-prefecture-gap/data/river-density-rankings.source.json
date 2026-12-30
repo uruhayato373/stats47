@@ -1,0 +1,21 @@
+{
+  "kind": "calculated",
+  "year": "2025",
+  "source": "r2:app/stats/{river-length,total-area-including-northern-territories-and-takeshima}/values.json",
+  "formula": "川の長さの合計 (km・2025年) ÷ 総面積 (100km²・2024年)",
+  "unit": "km",
+  "chartType": "ranking",
+  "dataFile": "river-density-rankings.json",
+  "upstream": "国土交通省「河川データブック2026」、総務省「社会・人口統計体系」",
+  "fetchedAt": "2026-12-29",
+  "inputs": [
+    {
+      "rankingKey": "river-length",
+      "role": "numerator"
+    },
+    {
+      "rankingKey": "total-area-including-northern-territories-and-takeshima",
+      "role": "denominator"
+    }
+  ]
+}

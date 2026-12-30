@@ -859,7 +859,7 @@ export const DATASETS = [
   d("sns.image-replacements", "data/sns/image-replacements/{name}.json", "evidence", "channel", "data", "予約済み投稿の画像差し替えの記録 (決定・対象 ID・差し替え前後)"),
   d("sns.material-reconciliation", "data/sns/material-reconciliation-{date}.json", "series", "channel", "data", "素材キーから投稿IDへの照合証跡。候補の正本はposts.json"),
   d("sns.posts-schema", "data/sns/posts.schema.json", "schema", "channel", "data", "SNS 投稿台帳の JSON Schema"),
-  d("sns.scripts", "data/sns/scripts/{name}.json", "ledger", "channel", "data", "長尺投稿 (撤退前の YouTube の履歴行のみ) の台本。台帳の script_path から参照", { planned: true, schema: "data/sns/scripts.schema.json" }),
+  d("sns.scripts", "data/sns/scripts/{name}.json", "ledger", "channel", "data", "長尺投稿の台本 (YouTube。撤退後は例外の1本だけ)。台帳の script_path から参照", { schema: "data/sns/scripts.schema.json" }),
   d("sns.scripts-schema", "data/sns/scripts.schema.json", "schema", "channel", "data", "長尺投稿の台本の JSON Schema"),
   d("sns.buzz-map-attribution", "data/sns/buzz-map-attribution-{name}.json", "series", "channel", "data", "バズマップ投稿の流入の計測"),
   d("sns.buzz-map-curated-ideas", "data/sns/buzz-map-curated-ideas.json", "ledger", "channel", "data", "地図カード (buzz-map) の企画の台帳 (人が選んで足す。1 件 1 企画)。build-buzz-map-catalog.ts が機械の候補と統合して作例カタログを作る。読み込み口は .claude/scripts/sns/data/buzz-map-curated-ideas.ts", { schema: "config/schema/sns.buzz-map-curated-ideas.schema.json", refs: [
@@ -893,6 +893,10 @@ export const DATASETS = [
   d("page-quality.backlog-batches", "data/page-quality/backlog-batches/{**}", "state", "site", "data", "UI 指摘を backlog カードへ束ねた記録"),
   d("business-plan.state", "data/business-plan/kpi-tree.json", "state", "strategy", "data", "KPI ツリー (business-plan.metrics の kpiTier を持つ指標の写し。npm run business-plan:build-state が生成する。施策とレーンが [kpi: id] で指せる id の集合)", { schema: "config/schema/business-plan.state.schema.json" }),
   d("business-plan.metrics", "data/business-plan/plan/metrics.json", "master", "strategy", "data", "事業計画の指標と KPI ツリーの階層 (kpiTier を持つものが data/business-plan/kpi-tree.json に載り、施策とレーンが [kpi: id] で指せる)。読み込みは packages/data-configs/src/business-plan/catalog.ts (BUSINESS_PLAN_METRICS・buildKpiTree)", { schema: "config/schema/business-plan.metrics.schema.json" }),
+  d("business.growth-actions", "data/business/growth-actions.csv", "ledger", "strategy", "data", "年末までに判断する施策と原票・担当の対応"),
+  d("business.growth-opportunities", "data/business/growth-opportunities.csv", "evidence", "strategy", "data", "2026-W50 の比較対象 URL と基準値"),
+  d("business.growth", "data/business/growth.json", "ledger", "strategy", "data", "年末の工程と施策・URL 単位の判断記録", { schema: "config/schema/business.growth.schema.json" }),
+  d("business.growth-weekly", "data/business/growth-weekly.json", "series", "strategy", "data", "年末施策の週次観測と再検証漏れ", { schema: "config/schema/business.growth-weekly.schema.json" }),
   d("business.experiments", "data/business/experiments.json", "ledger", "strategy", "data", "実験の台帳 (PDCA)", { schema: "config/schema/business.experiments.schema.json", refs: [
       { field: "experiments[].pilot_videos[].survey_ids[]", to: "surveys.master", key: "[].id" },
       { field: "experiments[].pilot_videos[].metric_keys[]", to: "registry:metrics" },
@@ -905,6 +909,7 @@ export const DATASETS = [
     ],
   }),
   d("blog.operations", "data/blog/{name}", "state", "site", "data", "ブログの週次指標・是正キュー・トピックキュー・図の系譜と監査・勝ち要因"),
+  d("blog.headless-runs", "data/blog/headless-runs/{name}", "state", "site", "data", "ブログの自動執筆の実行記録 (日付ごとの CSV。記事ごとの呼び出し数・トークン・費用・検査と審査の結果)"),
   d("blog.non-template-charts", "data/blog/ledger/non-template-chart-allowlist.json", "ledger", "site", "data", "型から作られていない旧形式の図のうち、公開前の検査が止めない図の一覧 (縮小専用)", { schema: "data/blog/ledger/non-template-chart-allowlist.schema.json" }),
   d("blog.non-template-charts-schema", "data/blog/ledger/non-template-chart-allowlist.schema.json", "schema", "site", "data", "上の一覧の JSON Schema"),
   d("blog.background-reuse", "data/blog/ledger/background-reuse.json", "ledger", "site", "data", "専用の写真が無い記事が、どの記事の全面構図の写真を借りるか (サムネイル生成が読む)", { schema: "data/blog/ledger/background-reuse.schema.json" }),

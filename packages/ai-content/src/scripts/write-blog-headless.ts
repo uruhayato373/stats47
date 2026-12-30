@@ -13,7 +13,7 @@ import "dotenv/config";
  *   3. critic: 記事本文だけを別プロセスで審査 → review.md (buildBlogCriticPrompt。執筆時の文脈は渡さない)
  *      REVISE なら blocker / major の指摘と原稿を author に返し、--revise-rounds 回まで 1〜3 をやり直す
  *      review.md を書くたびに record-critic-findings.mjs で指摘を台帳へ残す
- *   4. run report (.local/ci/blog-headless-<run>.json) と data/blog/headless-runs.csv に費用・通過を記録
+ *   4. run report (.local/ci/blog-headless-<run>.json) と data/blog/headless-runs/<日付>.csv に費用・通過を記録
  *
  * **公開しない。** published:false のまま残す。公開は人が `generate-blog-article.ts --ingest <slug>` で
  * 仕上げ、develop へ push する (月の上限 data/blog/seo-strategy.json と承認は人が持つ)。
@@ -55,7 +55,9 @@ import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const PROJECT_ROOT = path.resolve(__dirname, "..", "..", "..", "..");
 const OUTBOX = path.join(PROJECT_ROOT, "contents/blog");
-const HISTORY = path.join(PROJECT_ROOT, `${datasetDir("blog.operations")}/headless-runs.csv`);
+/** 1 ファイルの大きさの上限 (1MB) を超えないよう、日付ごとに分ける */
+const HISTORY_DATE = new Date().toISOString().slice(0, 10);
+const HISTORY = path.join(PROJECT_ROOT, `${datasetDir("blog.operations")}/headless-runs/${HISTORY_DATE}.csv`);
 const HISTORY_HEADER =
   "run_id,date,slug,author,critic,effort,author_calls,critic_calls,input_tokens,output_tokens,cost_usd,gate,verdict,seconds\n";
 
@@ -362,12 +364,12 @@ function pickSlugs(): string[] {
 }
 
 function appendHistory(results: SlugResult[]) {
+  fs.mkdirSync(path.dirname(HISTORY), { recursive: true });
   if (!fs.existsSync(HISTORY)) fs.writeFileSync(HISTORY, HISTORY_HEADER);
-  const date = new Date().toISOString().slice(0, 10);
   const rows = results.map((r) =>
     [
       RUN_ID,
-      date,
+      HISTORY_DATE,
       r.slug,
       AUTHOR,
       CRITIC,

@@ -8,8 +8,8 @@ import { classifyPageSurface } from "@stats47/ops/metrics/page-type.mjs";
 import { resolvePeriods } from "@stats47/ops/metrics/periods.mjs";
 import { revenueCatalog } from "@stats47/ops/metrics/revenue-catalog";
 
-import { datasetDir } from "../../../../config/datasets.mjs";
-import { buildDeclineRows, comparableError, findInRecord, relatedCards, type CardLike, type DeclineRow, type LandingRecord, type RecordHit, type SearchRecord } from "../search-decline";
+import { datasetDir, datasetPath } from "../../../../config/datasets.mjs";
+import { buildDeclineRows, comparableError, decisionIndex, findInRecord, relatedCards, settling, statusOf, type CardLike, type DeclineRow, type DeclineStatus, type LandingRecord, type RecordHit, type SearchRecord } from "../search-decline";
 import { sortAnalyses, type AnalysisRecord } from "../analyses";
 import { listAnalyses } from "./analyses";
 import { projectRoot, SITE } from "./project-root";
@@ -135,6 +135,24 @@ export function dueLookup(): (row: DeclineRow) => string | null {
   const { cards: all } = cards();
   const dated = all.filter((c) => c.due);
   return (row) => relatedCards(dated, row.path, row.title)[0]?.card.due ?? null;
+}
+
+/** ページの対応の状況 (分析記録の処置とその期限、記事の公開日・更新日から決める) */
+export function statusLookup(now: Date = new Date()): Wrapped<(path: string) => DeclineStatus> {
+  return wrap(() => {
+    const index = cached("decline-decisions", TTL.daily, () => {
+      const { records, error } = listAnalyses();
+      if (error) throw new Error(error);
+      return decisionIndex(records);
+    });
+    const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Asia/Tokyo" }).format(now);
+    const articles = cached("decline-articles", TTL.daily, () => new Map(readJson<{ articles: Array<{ slug: string; publishedAt?: string; updatedAt?: string }> }>(datasetPath("blog.articles")).articles.map((a) => [`/blog/${a.slug}`, a])));
+    return (target: string) => {
+      const article = articles.get(target);
+      const wait = article ? settling(article, today) : null;
+      return statusOf([...(index.get(target) ?? []), ...(wait ? [wait] : [])], today);
+    };
+  });
 }
 
 type UrlAudit = { generatedAt: string; fixes: Record<string, { label: string; urls: string[]; urlsAreSample: boolean }>; links: { broken: Array<{ target: string; from: string[] }>; redirected: Array<{ target: string; final: string; from: string[] }> } };

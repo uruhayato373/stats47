@@ -4,9 +4,9 @@
   "scoring": "combined = 0.35*queryGap + 0.25*seasonality + 0.20*surprise + 0.20*competitionGap; lane: must-write (imp>=300) > opportunity; source=correlation は must-write にせず最後に並べる",
   "summary": {
     "total": 378,
-    "pending": 139,
+    "pending": 50,
     "inProgress": 1,
-    "done": 238,
+    "done": 327,
     "mustWritePending": 8,
     "byArchetype": {
       "A": 48,
@@ -51,8 +51,10 @@
       "suggestedTitle": "訪日外国人の都道府県別訪問者が多い県はどこ",
       "combinedScore": 0.359,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 1
+      "status": "done",
+      "priority": 1,
+      "done_at": "2026-12-29",
+      "published_slug": "inbound-visit-sample-by-destination-rank-shift-basics"
     },
     {
       "topicKey": "gap-births-third-child-plus",
@@ -78,8 +80,10 @@
       "suggestedTitle": "第3子以降の出生が多い県はどこ",
       "combinedScore": 0.343,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 2
+      "status": "done",
+      "priority": 2,
+      "done_at": "2026-12-29",
+      "published_slug": "births-second-child-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-curtain-consumption-expenditure",
@@ -132,8 +136,10 @@
       "suggestedTitle": "栽培きのこ類産出が多い県はどこ",
       "combinedScore": 0.335,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 4
+      "status": "done",
+      "priority": 4,
+      "done_at": "2026-12-29",
+      "published_slug": "forestry-mushroom-output-value-difference-prefecture-gap"
     },
     {
       "topicKey": "gap-public-assistance-purpose-expense-municipal",
@@ -159,8 +165,10 @@
       "suggestedTitle": "生活保護費が多い県はどこ",
       "combinedScore": 0.332,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 5
+      "status": "done",
+      "priority": 5,
+      "done_at": "2026-12-29",
+      "published_slug": "public-assistance-purpose-expense-municipal-five-year-change-prefecture-gap"
     },
     {
       "topicKey": "gap-population-density-per-km2-inhabitable-area",
@@ -216,8 +224,10 @@
       "suggestedTitle": "生乳が多い県はどこ",
       "combinedScore": 0.318,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 6
+      "status": "done",
+      "priority": 6,
+      "done_at": "2026-12-29",
+      "published_slug": "beef-cattle-count-four-groups-prefecture-gap"
     },
     {
       "topicKey": "gap-fishing-port-count-ksj",
@@ -270,8 +280,10 @@
       "suggestedTitle": "障害者支援施設等が多い県はどこ",
       "combinedScore": 0.301,
       "lane": "must-write",
-      "status": "pending",
-      "priority": 8
+      "status": "done",
+      "priority": 8,
+      "done_at": "2026-12-29",
+      "published_slug": "disability-support-facility-count-rank-shift-prefecture-gap"
     },
     {
       "topicKey": "migration-13000",
@@ -323,8 +335,10 @@
       "suggestedTitle": "愛知県の人はどこへ移住する",
       "combinedScore": 0.609,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 9
+      "status": "done",
+      "priority": 9,
+      "done_at": "2026-12-29",
+      "published_slug": "aichi-migration-flow"
     },
     {
       "topicKey": "migration-27000",
@@ -404,8 +418,10 @@
       "suggestedTitle": "群馬県の人はどこへ移住する",
       "combinedScore": 0.584,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 10
+      "status": "done",
+      "priority": 10,
+      "done_at": "2026-12-29",
+      "published_slug": "gunma-migration-flow"
     },
     {
       "topicKey": "migration-26000",
@@ -429,8 +445,10 @@
       "suggestedTitle": "京都府の人はどこへ移住する",
       "combinedScore": 0.58,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 11
+      "status": "done",
+      "priority": 11,
+      "done_at": "2026-12-29",
+      "published_slug": "kyoto-migration-flow"
     },
     {
       "topicKey": "migration-04000",
@@ -454,8 +472,10 @@
       "suggestedTitle": "宮城県の人はどこへ移住する",
       "combinedScore": 0.573,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 12
+      "status": "done",
+      "priority": 12,
+      "done_at": "2026-12-29",
+      "published_slug": "miyagi-migration-flow"
     },
     {
       "topicKey": "migration-01000",
@@ -479,8 +499,10 @@
       "suggestedTitle": "北海道の人はどこへ移住する",
       "combinedScore": 0.57,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 13
+      "status": "done",
+      "priority": 13,
+      "done_at": "2026-12-29",
+      "published_slug": "hokkaido-migration-flow"
     },
     {
       "topicKey": "migration-22000",
@@ -504,8 +526,10 @@
       "suggestedTitle": "静岡県の人はどこへ移住する",
       "combinedScore": 0.57,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 14
+      "status": "done",
+      "priority": 14,
+      "done_at": "2026-12-29",
+      "published_slug": "shizuoka-migration-flow"
     },
     {
       "topicKey": "migration-08000",
@@ -585,8 +609,10 @@
       "suggestedTitle": "鹿児島県の人はどこへ移住する",
       "combinedScore": 0.561,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 15
+      "status": "done",
+      "priority": 15,
+      "done_at": "2026-12-29",
+      "published_slug": "kagoshima-migration-flow"
     },
     {
       "topicKey": "migration-09000",
@@ -610,8 +636,10 @@
       "suggestedTitle": "栃木県の人はどこへ移住する",
       "combinedScore": 0.557,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 16
+      "status": "done",
+      "priority": 16,
+      "done_at": "2026-12-29",
+      "published_slug": "tochigi-migration-flow"
     },
     {
       "topicKey": "migration-47000",
@@ -635,8 +663,10 @@
       "suggestedTitle": "沖縄県の人はどこへ移住する",
       "combinedScore": 0.557,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 17
+      "status": "done",
+      "priority": 17,
+      "done_at": "2026-12-29",
+      "published_slug": "okinawa-migration-flow"
     },
     {
       "topicKey": "migration-29000",
@@ -660,8 +690,10 @@
       "suggestedTitle": "奈良県の人はどこへ移住する",
       "combinedScore": 0.554,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 18
+      "status": "done",
+      "priority": 18,
+      "done_at": "2026-12-29",
+      "published_slug": "nara-migration-flow"
     },
     {
       "topicKey": "migration-16000",
@@ -685,8 +717,10 @@
       "suggestedTitle": "富山県の人はどこへ移住する",
       "combinedScore": 0.545,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 19
+      "status": "done",
+      "priority": 19,
+      "done_at": "2026-12-29",
+      "published_slug": "toyama-migration-flow"
     },
     {
       "topicKey": "migration-36000",
@@ -710,8 +744,10 @@
       "suggestedTitle": "徳島県の人はどこへ移住する",
       "combinedScore": 0.545,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 20
+      "status": "done",
+      "priority": 20,
+      "done_at": "2026-12-29",
+      "published_slug": "tokushima-migration-flow"
     },
     {
       "topicKey": "migration-11000",
@@ -735,8 +771,10 @@
       "suggestedTitle": "埼玉県の人はどこへ移住する",
       "combinedScore": 0.54,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 21
+      "status": "done",
+      "priority": 21,
+      "done_at": "2026-12-29",
+      "published_slug": "saitama-migration-flow"
     },
     {
       "topicKey": "migration-05000",
@@ -760,8 +798,10 @@
       "suggestedTitle": "秋田県の人はどこへ移住する",
       "combinedScore": 0.534,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 22
+      "status": "done",
+      "priority": 22,
+      "done_at": "2026-12-29",
+      "published_slug": "akita-migration-flow"
     },
     {
       "topicKey": "migration-35000",
@@ -785,8 +825,10 @@
       "suggestedTitle": "山口県の人はどこへ移住する",
       "combinedScore": 0.534,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 23
+      "status": "done",
+      "priority": 23,
+      "done_at": "2026-12-29",
+      "published_slug": "yamaguchi-migration-flow"
     },
     {
       "topicKey": "migration-38000",
@@ -896,8 +938,10 @@
       "suggestedTitle": "学習塾事業所が多い県はどこ",
       "combinedScore": 0.521,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 24
+      "status": "done",
+      "priority": 24,
+      "done_at": "2026-12-29",
+      "published_slug": "cram-school-establishment-count-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-taxi-driver-annual-income",
@@ -923,8 +967,10 @@
       "suggestedTitle": "タクシー運転者の平均年収が多い県はどこ",
       "combinedScore": 0.503,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 25
+      "status": "done",
+      "priority": 25,
+      "done_at": "2026-12-29",
+      "published_slug": "taxi-driver-income-prefecture-gap"
     },
     {
       "topicKey": "gap-apartment-dwellings",
@@ -950,8 +996,10 @@
       "suggestedTitle": "共同住宅が多い県はどこ",
       "combinedScore": 0.501,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 26
+      "status": "done",
+      "priority": 26,
+      "done_at": "2026-12-29",
+      "published_slug": "apartment-dwellings-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-practical-nurse-annual-income",
@@ -977,8 +1025,10 @@
       "suggestedTitle": "准看護師の平均年収が多い県はどこ",
       "combinedScore": 0.5,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 27
+      "status": "done",
+      "priority": 27,
+      "done_at": "2026-12-29",
+      "published_slug": "practical-nurse-annual-income-difference-prefecture-gap"
     },
     {
       "topicKey": "migration-15000",
@@ -1060,8 +1110,10 @@
       "suggestedTitle": "幼稚園教員が多い県はどこ",
       "combinedScore": 0.494,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 28
+      "status": "done",
+      "priority": 28,
+      "done_at": "2026-12-29",
+      "published_slug": "nursing-assistant-annual-income-four-groups-prefecture-gap"
     },
     {
       "topicKey": "gap-dental-hygienist-annual-income",
@@ -1087,8 +1139,10 @@
       "suggestedTitle": "歯科衛生士の平均年収が多い県はどこ",
       "combinedScore": 0.492,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 29
+      "status": "done",
+      "priority": 29,
+      "done_at": "2026-12-29",
+      "published_slug": "dental-hygienist-income-prefecture-gap"
     },
     {
       "topicKey": "gap-total-dwellings",
@@ -1114,8 +1168,10 @@
       "suggestedTitle": "総住宅が多い県はどこ",
       "combinedScore": 0.487,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 30
+      "status": "done",
+      "priority": 30,
+      "done_at": "2026-12-29",
+      "published_slug": "total-dwellings-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-13000",
@@ -1137,8 +1193,10 @@
       "suggestedTitle": "東京都 財政が厳しい市町村",
       "combinedScore": 0.445,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 31
+      "status": "done",
+      "priority": 31,
+      "done_at": "2026-12-29",
+      "published_slug": "tokyo-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-23000",
@@ -1160,8 +1218,10 @@
       "suggestedTitle": "愛知県 財政が厳しい市町村",
       "combinedScore": 0.359,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 32
+      "status": "done",
+      "priority": 32,
+      "done_at": "2026-12-29",
+      "published_slug": "aichi-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-27000",
@@ -1183,8 +1243,10 @@
       "suggestedTitle": "大阪府 財政が厳しい市町村",
       "combinedScore": 0.35,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 33
+      "status": "done",
+      "priority": 33,
+      "done_at": "2026-12-29",
+      "published_slug": "osaka-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-14000",
@@ -1232,8 +1294,10 @@
       "suggestedTitle": "群馬県 財政が厳しい市町村",
       "combinedScore": 0.334,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 34
+      "status": "done",
+      "priority": 34,
+      "done_at": "2026-12-29",
+      "published_slug": "gunma-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-road-peak-travel-speed",
@@ -1259,8 +1323,10 @@
       "suggestedTitle": "一般道路の混雑時旅行速度が多い県はどこ",
       "combinedScore": 0.333,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 35
+      "status": "done",
+      "priority": 35,
+      "done_at": "2026-12-29",
+      "published_slug": "road-traffic-congestion-four-groups-basics"
     },
     {
       "topicKey": "finance-gap-26000",
@@ -1282,8 +1348,10 @@
       "suggestedTitle": "京都府 財政が厳しい市町村",
       "combinedScore": 0.33,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 36
+      "status": "done",
+      "priority": 36,
+      "done_at": "2026-12-29",
+      "published_slug": "kyoto-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-commuters-to-other-prefecture",
@@ -1309,8 +1377,10 @@
       "suggestedTitle": "他県への通勤が多い県はどこ",
       "combinedScore": 0.329,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 37
+      "status": "done",
+      "priority": 37,
+      "done_at": "2026-12-29",
+      "published_slug": "commuters-to-other-prefecture-municipal-range-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-39000",
@@ -1358,8 +1428,10 @@
       "suggestedTitle": "宮城県 財政が厳しい市町村",
       "combinedScore": 0.323,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 38
+      "status": "done",
+      "priority": 38,
+      "done_at": "2026-12-29",
+      "published_slug": "miyagi-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-01000",
@@ -1381,8 +1453,10 @@
       "suggestedTitle": "北海道 財政が厳しい市町村",
       "combinedScore": 0.32,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 39
+      "status": "done",
+      "priority": 39,
+      "done_at": "2026-12-29",
+      "published_slug": "hokkaido-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-22000",
@@ -1404,8 +1478,10 @@
       "suggestedTitle": "静岡県 財政が厳しい市町村",
       "combinedScore": 0.32,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 40
+      "status": "done",
+      "priority": 40,
+      "done_at": "2026-12-29",
+      "published_slug": "shizuoka-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-08000",
@@ -1427,8 +1503,10 @@
       "suggestedTitle": "茨城県 財政が厳しい市町村",
       "combinedScore": 0.317,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 41
+      "status": "done",
+      "priority": 41,
+      "done_at": "2026-12-29",
+      "published_slug": "ibaraki-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-30000",
@@ -1450,8 +1528,10 @@
       "suggestedTitle": "和歌山県 財政が厳しい市町村",
       "combinedScore": 0.317,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 42
+      "status": "done",
+      "priority": 42,
+      "done_at": "2026-12-29",
+      "published_slug": "wakayama-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-natural-disaster-destroyed-houses",
@@ -1500,8 +1580,10 @@
       "suggestedTitle": "鹿児島県 財政が厳しい市町村",
       "combinedScore": 0.311,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 44
+      "status": "done",
+      "priority": 44,
+      "done_at": "2026-12-29",
+      "published_slug": "kagoshima-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-09000",
@@ -1523,8 +1605,10 @@
       "suggestedTitle": "栃木県 財政が厳しい市町村",
       "combinedScore": 0.307,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 45
+      "status": "done",
+      "priority": 45,
+      "done_at": "2026-12-29",
+      "published_slug": "tochigi-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-47000",
@@ -1572,8 +1656,10 @@
       "suggestedTitle": "奈良県 財政が厳しい市町村",
       "combinedScore": 0.304,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 46
+      "status": "done",
+      "priority": 46,
+      "done_at": "2026-12-29",
+      "published_slug": "nara-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "finance-gap-16000",
@@ -1621,8 +1707,10 @@
       "suggestedTitle": "徳島県 財政が厳しい市町村",
       "combinedScore": 0.295,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 47
+      "status": "done",
+      "priority": 47,
+      "done_at": "2026-12-29",
+      "published_slug": "tokushima-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-high-school-students",
@@ -1648,8 +1736,10 @@
       "suggestedTitle": "高等学校生徒が多い県はどこ",
       "combinedScore": 0.291,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 48
+      "status": "done",
+      "priority": 48,
+      "done_at": "2026-12-29",
+      "published_slug": "high-school-students-four-groups-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-11000",
@@ -1671,8 +1761,10 @@
       "suggestedTitle": "埼玉県 財政が厳しい市町村",
       "combinedScore": 0.29,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 49
+      "status": "done",
+      "priority": 49,
+      "done_at": "2026-12-29",
+      "published_slug": "saitama-fiscal-strength-index-municipal-gap"
     },
     {
       "topicKey": "gap-abortion-rate",
@@ -1698,8 +1790,10 @@
       "suggestedTitle": "人工妊娠中絶実施が多い県はどこ",
       "combinedScore": 0.286,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 50
+      "status": "done",
+      "priority": 50,
+      "done_at": "2026-12-29",
+      "published_slug": "abortion-rate-five-year-change-prefecture-gap"
     },
     {
       "topicKey": "gap-eggs-group-consumption-expenditure",
@@ -1725,8 +1819,10 @@
       "suggestedTitle": "卵消費支消費量 日本一はどこ",
       "combinedScore": 0.286,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 51
+      "status": "done",
+      "priority": 51,
+      "done_at": "2026-12-29",
+      "published_slug": "eggs-group-consumption-expenditure-turnaround-year-prefecture-gap"
     },
     {
       "topicKey": "gap-waste-treated-total",
@@ -1752,8 +1848,10 @@
       "suggestedTitle": "ごみ処理量が多い県はどこ",
       "combinedScore": 0.285,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 52
+      "status": "done",
+      "priority": 52,
+      "done_at": "2026-12-29",
+      "published_slug": "garbage-final-disposal-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-health-checkup-fast-walking-rate",
@@ -1779,8 +1877,10 @@
       "suggestedTitle": "同年代の同性より歩く速度が速い人のが多い県はどこ",
       "combinedScore": 0.281,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 53
+      "status": "done",
+      "priority": 53,
+      "done_at": "2026-12-29",
+      "published_slug": "health-checkup-fast-walking-rate-four-groups-prefecture-gap"
     },
     {
       "topicKey": "gap-large-retail-store-count",
@@ -1806,8 +1906,10 @@
       "suggestedTitle": "大型小売店が多い県はどこ",
       "combinedScore": 0.277,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 54
+      "status": "done",
+      "priority": 54,
+      "done_at": "2026-12-29",
+      "published_slug": "large-retail-store-count-municipal-concentration-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-20000",
@@ -1859,8 +1961,10 @@
       "suggestedTitle": "木材生産産出が多い県はどこ",
       "combinedScore": 0.276,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 55
+      "status": "done",
+      "priority": 55,
+      "done_at": "2026-12-29",
+      "published_slug": "agricultural-output-four-groups-prefecture-gap"
     },
     {
       "topicKey": "gap-labor-force-population-city",
@@ -1886,8 +1990,10 @@
       "suggestedTitle": "労働力人口が多い県はどこ",
       "combinedScore": 0.276,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 56
+      "status": "done",
+      "priority": 56,
+      "done_at": "2026-12-29",
+      "published_slug": "labor-force-population-city-top10-overlap-prefecture-gap"
     },
     {
       "topicKey": "gap-powdered-milk-consumption-expenditure",
@@ -1940,8 +2046,10 @@
       "suggestedTitle": "バドミントンの行動者が多い県はどこ",
       "combinedScore": 0.275,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 58
+      "status": "done",
+      "priority": 58,
+      "done_at": "2026-12-29",
+      "published_slug": "sports-participation-rate-badminton-rank-shift-prefecture-gap"
     },
     {
       "topicKey": "gap-general-merchandise-store-count",
@@ -1967,8 +2075,10 @@
       "suggestedTitle": "各種商品小売店が多い県はどこ",
       "combinedScore": 0.275,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 59
+      "status": "done",
+      "priority": 59,
+      "done_at": "2026-12-29",
+      "published_slug": "apparel-store-count-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-public-school-closures-cumulative",
@@ -2021,8 +2131,10 @@
       "suggestedTitle": "こんぶつくだ煮消費量 日本一はどこ",
       "combinedScore": 0.273,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 61
+      "status": "done",
+      "priority": 61,
+      "done_at": "2026-12-29",
+      "published_slug": "konbu-tsukudani-consumption-expenditure-number-one-history-prefecture-gap"
     },
     {
       "topicKey": "gap-workers-by-place-of-work",
@@ -2048,8 +2160,10 @@
       "suggestedTitle": "従業地による就業者が多い県はどこ",
       "combinedScore": 0.273,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 62
+      "status": "done",
+      "priority": 62,
+      "done_at": "2026-12-29",
+      "published_slug": "workers-by-place-of-work-peak-year-prefecture-gap"
     },
     {
       "topicKey": "gap-single-mother-households-1-child",
@@ -2075,8 +2189,10 @@
       "suggestedTitle": "子供が1人の母子世帯が多い県はどこ",
       "combinedScore": 0.272,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 63
+      "status": "done",
+      "priority": 63,
+      "done_at": "2026-12-29",
+      "published_slug": "single-mother-households-1-child-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-high-school-club-per100-rugby-male",
@@ -2132,8 +2248,10 @@
       "suggestedTitle": "合いびき肉消費量 日本一はどこ",
       "combinedScore": 0.271,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 64
+      "status": "done",
+      "priority": 64,
+      "done_at": "2026-12-29",
+      "published_slug": "ground-meat-consumption-expenditure-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-prefectural-manager-female-share",
@@ -2186,8 +2304,10 @@
       "suggestedTitle": "水道管路の経年化が多い県はどこ",
       "combinedScore": 0.268,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 66
+      "status": "done",
+      "priority": 66,
+      "done_at": "2026-12-29",
+      "published_slug": "public-water-pipe-aging-rate-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-per-capita-national-tax-collected",
@@ -2213,8 +2333,10 @@
       "suggestedTitle": "国税徴収決定済が多い県はどこ",
       "combinedScore": 0.268,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 67
+      "status": "done",
+      "priority": 67,
+      "done_at": "2026-12-29",
+      "published_slug": "per-capita-national-tax-collected-rank-shift-prefecture-gap"
     },
     {
       "topicKey": "gap-pickled-daikon-consumption-quantity",
@@ -2240,8 +2362,10 @@
       "suggestedTitle": "だいこん漬消費量 日本一はどこ",
       "combinedScore": 0.268,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 68
+      "status": "done",
+      "priority": 68,
+      "done_at": "2026-12-29",
+      "published_slug": "daikon-consumption-quantity-rank-shift-prefecture-gap"
     },
     {
       "topicKey": "gap-workers-in-own-municipality",
@@ -2267,8 +2391,10 @@
       "suggestedTitle": "自市区町村で従業している就業者が多い県はどこ",
       "combinedScore": 0.267,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 69
+      "status": "done",
+      "priority": 69,
+      "done_at": "2026-12-29",
+      "published_slug": "workers-in-own-municipality-long-term-growth-prefecture-gap"
     },
     {
       "topicKey": "gap-ground-meat-consumption-expenditure",
@@ -2294,8 +2420,10 @@
       "suggestedTitle": "合いびき肉消費量 日本一はどこ",
       "combinedScore": 0.266,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 70
+      "status": "done",
+      "priority": 70,
+      "done_at": "2026-12-29",
+      "published_slug": "ground-meat-consumption-expenditure-similar-pairs-prefecture-gap"
     },
     {
       "topicKey": "gap-voter-turnout-pref-assembly",
@@ -2348,8 +2476,10 @@
       "suggestedTitle": "国民健康保険被保険者が多い県はどこ",
       "combinedScore": 0.265,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 72
+      "status": "done",
+      "priority": 72,
+      "done_at": "2026-12-29",
+      "published_slug": "nhi-insured-persons-municipal-per-capita-prefecture-gap"
     },
     {
       "topicKey": "gap-total-expenditure-municipal",
@@ -2375,8 +2505,10 @@
       "suggestedTitle": "歳出決算総が多い県はどこ",
       "combinedScore": 0.265,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 73
+      "status": "done",
+      "priority": 73,
+      "done_at": "2026-12-29",
+      "published_slug": "public-assistance-share-city-finance"
     },
     {
       "topicKey": "gap-urbanization-area",
@@ -2402,8 +2534,10 @@
       "suggestedTitle": "市街化区域面積が多い県はどこ",
       "combinedScore": 0.265,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 74
+      "status": "done",
+      "priority": 74,
+      "done_at": "2026-12-29",
+      "published_slug": "urbanization-area-change-direction-basics"
     },
     {
       "topicKey": "gap-port-count",
@@ -2456,8 +2590,10 @@
       "suggestedTitle": "ゴルフ場利用税交付金が多い県はどこ",
       "combinedScore": 0.264,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 76
+      "status": "done",
+      "priority": 76,
+      "done_at": "2026-12-29",
+      "published_slug": "golf-course-tax-grant-municipal-four-groups-prefecture-gap"
     },
     {
       "topicKey": "gap-registered-museum-visitors",
@@ -2483,8 +2619,10 @@
       "suggestedTitle": "登録博物館の入館者が多い県はどこ",
       "combinedScore": 0.264,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 77
+      "status": "done",
+      "priority": 77,
+      "done_at": "2026-12-29",
+      "published_slug": "museum-like-facility-visitors-size-comparison-prefecture-gap"
     },
     {
       "topicKey": "gap-processed-fruits-group-consumption-expenditure",
@@ -2510,8 +2648,10 @@
       "suggestedTitle": "果物加工品消費量 日本一はどこ",
       "combinedScore": 0.263,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 78
+      "status": "done",
+      "priority": 78,
+      "done_at": "2026-12-29",
+      "published_slug": "processed-fruits-group-consumption-expenditure-top10-overlap-prefecture-gap"
     },
     {
       "topicKey": "gap-umbrella-consumption-quantity",
@@ -2537,8 +2677,10 @@
       "suggestedTitle": "傘購入数消費量 日本一はどこ",
       "combinedScore": 0.259,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 79
+      "status": "done",
+      "priority": 79,
+      "done_at": "2026-12-29",
+      "published_slug": "umbrella-consumption-quantity-prefecture-gap"
     },
     {
       "topicKey": "gap-pickled-daikon-consumption-expenditure",
@@ -2564,8 +2706,10 @@
       "suggestedTitle": "だいこん漬消費量 日本一はどこ",
       "combinedScore": 0.258,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 80
+      "status": "done",
+      "priority": 80,
+      "done_at": "2026-12-29",
+      "published_slug": "pickled-daikon-consumption-quantity-rank-shift-prefecture-gap"
     },
     {
       "topicKey": "finance-gap-15000",
@@ -3962,8 +4106,10 @@
       "suggestedTitle": "若い女性が出ていく町ほど、出生率は下がるか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 118
+      "status": "done",
+      "priority": 118,
+      "done_at": "2026-12-29",
+      "published_slug": "young-women-outflow-birth-rate-change"
     },
     {
       "topicKey": "issue-a08",
@@ -3986,8 +4132,10 @@
       "suggestedTitle": "三世代同居が多い地域ほど、子どもは多いか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 119
+      "status": "done",
+      "priority": 119,
+      "done_at": "2026-12-29",
+      "published_slug": "three-generation-households-children-municipalities"
     },
     {
       "topicKey": "issue-b06-1",
@@ -4011,8 +4159,10 @@
       "suggestedTitle": "若い女性が大都市へ出ていくのは地元に仕事が少ないからか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 120
+      "status": "done",
+      "priority": 120,
+      "done_at": "2026-12-29",
+      "published_slug": "young-women-outflow-local-jobs-daytime"
     },
     {
       "topicKey": "issue-b11",
@@ -4035,8 +4185,10 @@
       "suggestedTitle": "20代が地元に残る町は将来も人口が減りにくいのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 121
+      "status": "done",
+      "priority": 121,
+      "done_at": "2026-12-29",
+      "published_slug": "young-adults-retention-population-change"
     },
     {
       "topicKey": "issue-c06",
@@ -4059,8 +4211,10 @@
       "suggestedTitle": "高齢ドライバーの事故は本当に増えているのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 122
+      "status": "done",
+      "priority": 122,
+      "done_at": "2026-12-29",
+      "published_slug": "elderly-driver-accident-rate-and-share"
     },
     {
       "topicKey": "issue-d02",
@@ -4084,8 +4238,10 @@
       "suggestedTitle": "最低賃金を上げた県で、雇用は減ったか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 123
+      "status": "done",
+      "priority": 123,
+      "done_at": "2026-12-29",
+      "published_slug": "minimum-wage-raise-employment-change"
     },
     {
       "topicKey": "issue-d13-1",
@@ -4109,8 +4265,10 @@
       "suggestedTitle": "年収が高い世帯ほど、貯金も借金も多いのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 124
+      "status": "done",
+      "priority": 124,
+      "done_at": "2026-12-29",
+      "published_slug": "income-quintile-savings-and-debt"
     },
     {
       "topicKey": "issue-e11",
@@ -4157,8 +4315,10 @@
       "suggestedTitle": "肥満が多い県はどこで、車社会と関係するか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 126
+      "status": "done",
+      "priority": 126,
+      "done_at": "2026-12-29",
+      "published_slug": "bmi-car-commute-prefectures"
     },
     {
       "topicKey": "issue-f11",
@@ -4181,8 +4341,10 @@
       "suggestedTitle": "産婦人科が減った地域で、出産はどうなったか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 127
+      "status": "done",
+      "priority": 127,
+      "done_at": "2026-12-29",
+      "published_slug": "obstetric-facility-decline-births"
     },
     {
       "topicKey": "issue-h06-2",
@@ -4204,8 +4366,10 @@
       "suggestedTitle": "北海道の持ち家率はなぜ低いのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 128
+      "status": "done",
+      "priority": 128,
+      "done_at": "2026-12-29",
+      "published_slug": "hokkaido-owner-occupancy-sapporo"
     },
     {
       "topicKey": "issue-i15",
@@ -4229,8 +4393,10 @@
       "suggestedTitle": "人口が減る町は道路や橋の維持費を払い続けられるのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 129
+      "status": "done",
+      "priority": 129,
+      "done_at": "2026-12-29",
+      "published_slug": "population-decline-road-bridge-spending"
     },
     {
       "topicKey": "issue-j03",
@@ -4253,8 +4419,10 @@
       "suggestedTitle": "災害が多い地域から、人は出ていくか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 130
+      "status": "done",
+      "priority": 130,
+      "done_at": "2026-12-29",
+      "published_slug": "disaster-recovery-cost-outmigration"
     },
     {
       "topicKey": "issue-m02",
@@ -4303,8 +4471,10 @@
       "suggestedTitle": "建設業で働く人が多い県は公共工事も多いのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 132
+      "status": "done",
+      "priority": 132,
+      "done_at": "2026-12-29",
+      "published_slug": "construction-workers-public-works-contracts"
     },
     {
       "topicKey": "issue-m04",
@@ -4327,9 +4497,11 @@
       "suggestedTitle": "港が大きい県は製造業も強いのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
+      "status": "done",
       "priority": 133,
-      "exclusionReason": "海に面していない8県は、港湾の取扱貨物量が無いため"
+      "exclusionReason": "海に面していない8県は、港湾の取扱貨物量が無いため",
+      "done_at": "2026-12-29",
+      "published_slug": "port-cargo-manufacturing-shipment-coastal"
     },
     {
       "topicKey": "issue-m02-2",
@@ -4351,8 +4523,10 @@
       "suggestedTitle": "日本の食料自給率はなぜ低いのか、県で見るとどこが支えているのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 134
+      "status": "done",
+      "priority": 134,
+      "done_at": "2026-12-29",
+      "published_slug": "food-self-sufficiency-which-prefectures-support"
     },
     {
       "topicKey": "issue-j06-1",
@@ -4425,8 +4599,10 @@
       "suggestedTitle": "この 19 年で、47 の県庁所在市の食卓は似てきたのか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 137
+      "status": "done",
+      "priority": 137,
+      "done_at": "2026-12-29",
+      "published_slug": "city-food-spending-convergence"
     },
     {
       "topicKey": "issue-b10-1",
@@ -4450,8 +4626,10 @@
       "suggestedTitle": "宿泊客が増えた地域で、若い人は残るようになったか",
       "combinedScore": 0,
       "lane": "opportunity",
-      "status": "pending",
-      "priority": 138
+      "status": "done",
+      "priority": 138,
+      "done_at": "2026-12-29",
+      "published_slug": "lodging-growth-young-people-migration"
     },
     {
       "topicKey": "issue-e07-1",

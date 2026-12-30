@@ -38,6 +38,7 @@ on:
           - tourism-consumption
           - jma-seismic-count
           - jma-hot-days
+          - prefecture-traits
       dry_run:
         description: 'false のときだけ R2 へ上げる (それ以外は取得・検査・差分の表示のみ)'
         required: false
@@ -96,6 +97,7 @@ jobs:
             rice-crop) script=packages/ops/src/open-data/ingest-rice-crop.mjs; report=.local/verification/themes/rice-crop-source.json; args="--src-dir .local/rice-crop-src" ;;
             jma-seismic-count) script=packages/ops/src/open-data/ingest-jma-seismic-count.mjs; report=.local/verification/themes/jma-seismic-count-source.json ;;
             jma-hot-days) script=packages/ops/src/open-data/ingest-jma-hot-days.mjs; report=.local/verification/themes/jma-hot-days-source.json ;;
+            prefecture-traits) script=packages/ops/src/open-data/ingest-prefecture-traits.mjs; report=.local/verification/themes/prefecture-traits-source.json ;;
             tourism-consumption) script=packages/ops/src/themes/ingest-tourism-consumption.mjs; report=.local/verification/themes/tourism-consumption-source.json ;;
             flood-zone-population) script=packages/ops/src/data/ingest-flood-zone-population.mjs; report=.local/verification/themes/flood-zone-population-source.json ;;
             geo-growth-metrics) script=packages/ops/src/data/ingest-geo-growth-metrics.mjs; report=.local/verification/themes/geo-growth-metrics-source.json ;;
@@ -115,7 +117,7 @@ jobs:
           } >> "$GITHUB_ENV"
 
       - name: 🧾 PDF の読み取り (pdftotext) を入れる
-        if: inputs.ingest == 'national-assessment' || inputs.ingest == 'after-school-clubs' || inputs.ingest == 'dv-consultations' || inputs.ingest == 'tourism-consumption'
+        if: inputs.ingest == 'national-assessment' || inputs.ingest == 'after-school-clubs' || inputs.ingest == 'dv-consultations' || inputs.ingest == 'tourism-consumption' || inputs.ingest == 'prefecture-traits'
         run: sudo apt-get update && sudo apt-get install -y poppler-utils
 
       - name: 🧾 PDF の読み取り (pdftotext・pdfinfo) を入れる (文化・観光)

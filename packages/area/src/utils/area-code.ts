@@ -115,3 +115,11 @@ export function prefCodeFromTopoProperties(
   const code = to2DigitPrefCode(text);
   return PREFECTURE_CODE_2DIGIT_RE.test(code) ? code : null;
 }
+
+/** 市区町村の形データ (国土数値情報の行政区域) から 5 桁の市区町村コードを読む。市区町村の形でなければ null。 */
+export function cityCodeFromTopoProperties(
+  properties: Readonly<Record<string, unknown>> | null | undefined,
+): string | null {
+  const text = String(properties?.N03_007 ?? "").trim();
+  return isCityAreaCode(text) ? text : null;
+}

@@ -1,0 +1,11 @@
+{
+  "kind": "derived",
+  "chartType": "bar",
+  "year": "2026",
+  "unit": "か所",
+  "label": "標高2,000m以上の主な山の山頂の数",
+  "formula": "標高値が2,000m以上の行を、都道府県の列に書かれた県のすべてに数えた (県境の山頂は重ねて数える)",
+  "source": "https://www.gsi.go.jp/KOKUJYOHO/MOUNTAIN/1003zan20260331.csv (sha256 461f7c5fddc3d4a9…)",
+  "upstream": "国土地理院「日本の主な山岳標高」2026年3月31日版",
+  "fetchedAt": "2026-12-29"
+}

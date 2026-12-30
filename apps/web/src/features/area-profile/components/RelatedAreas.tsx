@@ -14,11 +14,15 @@ import { hrefFor } from "@stats47/data-configs/content/href";
 import Link from "@/components/atoms/SiteLink";
 import { RailCard } from "@/components/surface";
 
+import type { AreaChildRoute } from "@/config/area-child-pages";
+
 interface Props {
     areaCode: string;
+    /** 行き先のページの種類。子ページでは、近くの県の同じ子ページへつなぐ */
+    route?: "area" | AreaChildRoute;
 }
 
-export function RelatedAreas({ areaCode }: Props) {
+export function RelatedAreas({ areaCode, route = "area" }: Props) {
     const regionCode = PREFECTURE_TO_REGION_MAP[areaCode];
     if (!regionCode) return null;
 
@@ -47,7 +51,7 @@ export function RelatedAreas({ areaCode }: Props) {
                             <SidebarMenuItem key={pref.code}>
                                 <SidebarMenuSubButton
                                     className="h-auto min-h-11 translate-x-0 py-1.5 sm:min-h-8"
-                                    render={<Link href={hrefFor("area", { areaCode: pref.code })} />}
+                                    render={<Link href={hrefFor(route, { areaCode: pref.code })} />}
                                 >
                                     <span>{pref.name}</span>
                                 </SidebarMenuSubButton>

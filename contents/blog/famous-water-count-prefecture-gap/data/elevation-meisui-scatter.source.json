@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "highest-point-elevation",
+  "yKey": "famous-water-count",
+  "year": "x:2025/y:2008",
+  "source": "r2:app/stats/{highest-point-elevation,famous-water-count}/values.json",
+  "pearsonR": 0.58,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 最高地点の標高・縦軸 名水百選の数) で計算した",
+  "upstream": "国土地理院「都道府県の最高地点」、環境省「名水百選」「平成の名水百選」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "highest-point-elevation",
+      "year": "2025年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "famous-water-count",
+      "year": "2008年",
+      "proof": "values"
+    }
+  }
+}

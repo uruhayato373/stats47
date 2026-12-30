@@ -10,16 +10,19 @@ import {
 import { Grid, Section, Stack } from '@/components/layout-primitives';
 import { ErrorNote } from '@/components/ops/primitives';
 import { readDecisions, readEffects } from '@/lib/server/decisions';
-import { searchDecline } from '@/lib/server/search-decline';
+import { searchDecline, statusLookup } from '@/lib/server/search-decline';
 import { hasError } from '@/lib/server/state-io';
 import {
-  DECLINE_FLAGS,
-  FLAG_KEYS,
+  DECLINE_STATUSES,
+  STATUS_KEYS,
   declineHref,
   filterDecline,
+  nextStep,
   parseDeclineState,
+  plainText,
   sortDecline,
-  type DeclineFlag,
+  type DeclineState,
+  type DeclineStatusKey,
 } from '@/lib/search-decline';
 
 const yen = (n: number | null) =>
@@ -37,6 +40,7 @@ const paths: Record<string, string> = {
 };
 const link = 'underline underline-offset-4';
 const shortcuts = [
+  ['収益と施策の進捗', '/strategy/growth'],
   ['検索登録', '/site/index-coverage'],
   ['ページ別実績', '/strategy/revenue?tab=pages'],
   ['回遊と操作', '/site/page-audit?tab=impact'],
@@ -71,40 +75,34 @@ function shortTitle(title: string) {
   return subject.length > 24 ? subject.slice(0, 23) + '…' : subject;
 }
 
-/** 検索が減ったページの上位。ここから同じ期間のまま根拠と確認日へ進む */
+/** 検索が減り、まだ手を付けていないページ。更新済みで判定を待つページと、変えないと決めたページは件数だけ出す */
 export function SearchDeclines() {
   const data = searchDecline({ before: null, after: null });
-  if (hasError(data)) return <Section title="検索が減ったページ"><ErrorNote error={data.error} /></Section>;
-  const state = { ...parseDeclineState({}), before: data.before.week, after: data.after.week };
-  const count = (flag: DeclineFlag) => data.rows.filter((r) => r.flags.includes(flag)).length;
-  const clicks = sortDecline(filterDecline(data.rows, { ...state, flag: 'impressions' }), 'impact').slice(0, 3);
-  const landing = sortDecline(filterDecline(data.rows, { ...state, flag: 'landing' }), 'landing').slice(0, 2);
+  if (hasError(data)) return <Section title="今日やること"><ErrorNote error={data.error} /></Section>;
+  const lookup = statusLookup();
+  if (hasError(lookup)) return <Section title="今日やること"><ErrorNote error={lookup.error} /></Section>;
+  const state: DeclineState = { ...parseDeclineState({}), before: data.before.week, after: data.after.week, flag: 'impressions' };
+  const declined = filterDecline(data.rows, state);
+  const count = (key: DeclineStatusKey) => declined.filter((r) => lookup(r.path).state === key).length;
+  const rows = sortDecline(declined.filter((r) => r.published && lookup(r.path).state === 'todo'), 'impact').slice(0, 5);
   return (
     <Section
-      title="検索が減ったページ"
-      count={data.before.period.periodStart + '〜' + data.before.period.periodEnd + ' と ' + data.after.period.periodStart + '〜' + data.after.period.periodEnd}
-      note="検索は GSC・全世界・28 日、着地後は GA4・国内・28 日。"
+      title="今日やること"
+      note={'検索が減り、まだ手を付けていないページ。GSC・全世界・28 日で ' + data.before.period.periodStart + '〜' + data.before.period.periodEnd + ' と ' + data.after.period.periodStart + '〜' + data.after.period.periodEnd + ' を比べ、クリックの減りが大きい順。'}
     >
-      <nav aria-label="減り方の種類" className="flex flex-wrap gap-2">
-        {FLAG_KEYS.map((flag) => (
-          <Link key={flag} className={buttonVariants({ variant: 'outline', size: 'sm' })} href={declineHref(state, { flag, sort: flag === 'landing' ? 'landing' : 'impact' })}>
-            {DECLINE_FLAGS[flag].label} {count(flag).toLocaleString('ja-JP')}
+      <nav aria-label="対応の状況" className="flex flex-wrap gap-2">
+        {STATUS_KEYS.map((key) => (
+          <Link key={key} className={buttonVariants({ variant: 'outline', size: 'sm' })} href={declineHref(state, { status: key })}>
+            {DECLINE_STATUSES[key].label} {count(key).toLocaleString('ja-JP')}
           </Link>
         ))}
       </nav>
-      <DataTable columns={['ページ', '減り方', '前 → 後']}>
-        {clicks.map((r) => (
+      <DataTable columns={['ページ', 'クリック', '次にすること']}>
+        {rows.map((r) => (
           <Row key={r.path}>
-            <Cell><Link className={link} href={declineHref(state, { url: r.path })}>{r.title}</Link></Cell>
-            <Cell nowrap>検索クリック</Cell>
+            <Cell><Link className={link} href={declineHref(state, { status: 'todo', url: r.path })}>{r.title}</Link></Cell>
             <Cell nowrap>{r.search.before?.clicks} → {r.search.after?.clicks}</Cell>
-          </Row>
-        ))}
-        {landing.map((r) => (
-          <Row key={'landing' + r.path}>
-            <Cell><Link className={link} href={declineHref(state, { url: r.path })}>{r.title}</Link></Cell>
-            <Cell nowrap>着地あたりのページ数</Cell>
-            <Cell nowrap>{r.landing.before?.pagesPerSession} → {r.landing.after?.pagesPerSession}</Cell>
+            <Cell>{plainText(nextStep(r, lookup(r.path)), 80)}</Cell>
           </Row>
         ))}
       </DataTable>
@@ -133,52 +131,6 @@ export function Decisions() {
   const active = trial?.status === 'running' || trial?.status === 'planned';
   return (
     <>
-      <Section
-        title="広告収益の増減"
-        count={
-          period.periodStart +
-          ' 〜 ' +
-          period.periodEnd +
-          ' · 7日間 · ' +
-          d.week
-        }
-      >
-        <Stack gap="sm">
-          <Grid min="sm">
-            <StatCard
-              label="AdSense 推定収益"
-              value={yen(current.yen)}
-              sub={delta ? '前週比 ' + change(delta.difference) : '比較不可'}
-            />
-            <StatCard
-              label="広告計測のPV"
-              value={current.pv.toLocaleString('ja-JP')}
-              sub="AdSense・全世界"
-            />
-            <StatCard
-              label="ページRPM"
-              value={yen(current.rpm)}
-              sub="AdSense・全世界の1,000PV当たり"
-            />
-            <StatCard
-              label="国内の訪問数"
-              value={jp.visits.toLocaleString('ja-JP')}
-              sub={'GA4・1訪問 ' + (jp.depth?.toFixed(2) ?? '—') + ' PV'}
-            />
-          </Grid>
-          {delta && (
-            <p className="text-sm">
-              前週の単価で計算したPV増減分{' '}
-              <strong>{change(delta.volume)}</strong>　単価・構成の変化分{' '}
-              <strong>{change(delta.price)}</strong>。原因の特定には{' '}
-              <Link className={link} href="/strategy/revenue">
-                端末・広告形式別の実績
-              </Link>{' '}
-              を確認します。
-            </p>
-          )}
-        </Stack>
-      </Section>
       <Section title="今週の判断">
         <Stack gap="sm" className="text-sm">
           {d.stale && (
@@ -268,6 +220,52 @@ export function Decisions() {
               作業と承認待ち
             </Link>
           </p>
+        </Stack>
+      </Section>
+      <Section
+        title="広告収益の増減"
+        count={
+          period.periodStart +
+          ' 〜 ' +
+          period.periodEnd +
+          ' · 7日間 · ' +
+          d.week
+        }
+      >
+        <Stack gap="sm">
+          <Grid min="sm">
+            <StatCard
+              label="AdSense 推定収益"
+              value={yen(current.yen)}
+              sub={delta ? '前週比 ' + change(delta.difference) : '比較不可'}
+            />
+            <StatCard
+              label="広告計測のPV"
+              value={current.pv.toLocaleString('ja-JP')}
+              sub="AdSense・全世界"
+            />
+            <StatCard
+              label="ページRPM"
+              value={yen(current.rpm)}
+              sub="AdSense・全世界の1,000PV当たり"
+            />
+            <StatCard
+              label="国内の訪問数"
+              value={jp.visits.toLocaleString('ja-JP')}
+              sub={'GA4・1訪問 ' + (jp.depth?.toFixed(2) ?? '—') + ' PV'}
+            />
+          </Grid>
+          {delta && (
+            <p className="text-sm">
+              前週の単価で計算したPV増減分{' '}
+              <strong>{change(delta.volume)}</strong>　単価・構成の変化分{' '}
+              <strong>{change(delta.price)}</strong>。原因の特定には{' '}
+              <Link className={link} href="/strategy/revenue">
+                端末・広告形式別の実績
+              </Link>{' '}
+              を確認します。
+            </p>
+          )}
         </Stack>
       </Section>
       <Section

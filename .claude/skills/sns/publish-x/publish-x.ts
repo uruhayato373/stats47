@@ -221,7 +221,7 @@ function parseArgs(): { posts: PostConfig[]; immediate: boolean; fromQueue?: boo
         domain: dom,
         captionPath,
         imagePaths,
-        isVideo: false,
+        isVideo: mediaAbs.toLowerCase().endsWith(".mp4"),
         scheduledDate: new Date(String(d.scheduled_at)),
         postType: "original" as const,
         recordId: Number(d.id),

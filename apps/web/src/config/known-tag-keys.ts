@@ -9,12 +9,11 @@
  * 更新方法: `cd apps/web && npx tsx scripts/generate-known-tag-keys.ts`
  * 更新タイミング: ブログ公開で R2 blog snapshot が変わった後。commit + デプロイで反映。
  *
- * 最終生成日: 2026-12-28
- * 件数: 897
+ * 最終生成日: 2026-12-30
+ * 件数: 896
  */
 export const KNOWN_TAG_KEYS: ReadonlySet<string> = new Set([
   "1000世帯あたり",
-  "2019年",
   "2020年",
   "2023年",
   "2024年",

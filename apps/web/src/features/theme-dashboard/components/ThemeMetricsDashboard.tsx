@@ -75,6 +75,8 @@ interface Props {
    * 短い章のテーマでモバイルの最初の画面に入る (labor-wages で 567px に出た)
    */
   chapterAdRows?: AdRowCell[][];
+  /** 章の key → 章の解説 (監査を通った文だけ)。見出しの下に答えの文と同じ体裁で出す。無い章は何も出さない */
+  chapterCommentary?: Readonly<Record<string, string>>;
 }
 
 /** KPI 計算に十分な観測数（47 都道府県の大半が揃っている指標のみ採用） */
@@ -155,6 +157,7 @@ export function ThemeMetricsDashboard({
   selectedPrefectureCode,
   cardsOnly,
   chapterAdRows,
+  chapterCommentary,
 }: Props) {
   const areaName = selectedPrefectureCode
     ? (lookupArea(selectedPrefectureCode)?.areaName ?? '選択地域')
@@ -610,6 +613,7 @@ export function ThemeMetricsDashboard({
           isPrefecture: selectedPrefectureCode !== null,
         })
       : null;
+    const commentary = chapterCommentary?.[chapter.key];
     // 章の中の表は枠の帯を持たないので、その出典は章の見出しの帯のシートにまとめる (2026-11-03)
     const tableMetrics = panels.filter((panel) => panel.view === 'table').flatMap((panel) => panel.metrics);
     const chapterSheetGroups = [
@@ -629,10 +633,20 @@ export function ThemeMetricsDashboard({
       <SectionHeader
         title={chapter.title}
         description={
-          answer ? (
-            <span className="mt-1 block leading-6 text-foreground" data-section-answer>
-              {answer}
-            </span>
+          answer || commentary ? (
+            <>
+              {answer && (
+                <span className="mt-1 block leading-6 text-foreground" data-section-answer>
+                  {answer}
+                </span>
+              )}
+              {commentary && (
+                <span className="mt-1 block leading-6 text-foreground" data-chapter-commentary>
+                  {commentary}
+                  <span className="ml-1 whitespace-nowrap text-xs text-muted-foreground">AI生成</span>
+                </span>
+              )}
+            </>
           ) : undefined
         }
         action={

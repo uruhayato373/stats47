@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "forest-area-ratio",
+  "yKey": "shell-mound-count",
+  "year": "x:2019/y:2021",
+  "source": "r2:app/stats/{forest-area-ratio,shell-mound-count}/values.json",
+  "pearsonR": -0.52,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 森林の割合・縦軸 貝塚の数) で計算した",
+  "upstream": "社会・人口統計体系、文化庁「周知の埋蔵文化財包蔵地数」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "forest-area-ratio",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shell-mound-count",
+      "year": "2021年度",
+      "proof": "values"
+    }
+  }
+}

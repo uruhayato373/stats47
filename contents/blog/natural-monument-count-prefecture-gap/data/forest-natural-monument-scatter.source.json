@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "forest-area-ratio",
+  "yKey": "natural-monument-count",
+  "year": "x:2019/y:2026",
+  "source": "r2:app/stats/{forest-area-ratio,natural-monument-count}/values.json",
+  "pearsonR": 0.33,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 森林の割合・縦軸 天然記念物の件数) で計算した",
+  "upstream": "社会・人口統計体系・文化庁「国宝・重要文化財等都道府県別指定件数一覧」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "forest-area-ratio",
+      "year": "2019年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "natural-monument-count",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}

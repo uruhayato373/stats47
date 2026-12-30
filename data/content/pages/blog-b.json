@@ -1,0 +1,1889 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "blog:bacon-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "bacon-consumption-expenditure-prefecture-gap",
+      "title": "ベーコンへの支出、首位と最下位で約1.7倍？",
+      "href": "/blog/bacon-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bacon-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bacon-consumption-expenditure-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "bacon-consumption-expenditure-top10-overlap-prefecture-gap",
+      "title": "ベーコン支出の上位と納豆支出の上位は重なる？",
+      "href": "/blog/bacon-consumption-expenditure-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bacon-consumption-expenditure",
+        "natto-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bacon-consumption-quantity-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "bacon-consumption-quantity-peak-year-prefecture-gap",
+      "title": "ベーコン消費量は2020年を境に減ったのか？",
+      "href": "/blog/bacon-consumption-quantity-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bacon-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bacon-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bacon-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "ベーコン購入量13位の岐阜市、支出は39位？",
+      "href": "/blog/bacon-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bacon-consumption-expenditure",
+        "bacon-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bags-group-consumption-expenditure-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "bags-group-consumption-expenditure-four-groups-prefecture-gap",
+      "title": "かばん類1位の広島市は、通学用かばんでは中位？",
+      "href": "/blog/bags-group-consumption-expenditure-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bags-group-consumption-expenditure",
+        "school-bag-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:balanced-diet-rate-20plus-top10-overlap-basics",
+      "kind": "blog",
+      "key": "balanced-diet-rate-20plus-top10-overlap-basics",
+      "title": "食事のバランスが良い県ほど喫煙率は低い？",
+      "href": "/blog/balanced-diet-rate-20plus-top10-overlap-basics",
+      "published": true,
+      "rankingKeys": [
+        "balanced-diet-rate-20plus",
+        "smoking-rate-20plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bamboo-shoot-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "bamboo-shoot-consumption-expenditure-top-prefecture-history",
+      "title": "たけのこへの支出の1位は25年で16回交代した？",
+      "href": "/blog/bamboo-shoot-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "bamboo-shoot-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bamboo-shoot-consumption-expenditure-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "bamboo-shoot-consumption-expenditure-top10-overlap-prefecture-gap",
+      "title": "たけのこへの支出は東京都区部7位、消費量は25位？",
+      "href": "/blog/bamboo-shoot-consumption-expenditure-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bamboo-shoot-consumption-expenditure",
+        "bamboo-shoot-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:banana-consumption-quantity",
+      "kind": "blog",
+      "key": "banana-consumption-quantity",
+      "title": "バナナ消費、最下位は沖縄、上位は近畿と中国の一部",
+      "href": "/blog/banana-consumption-quantity",
+      "published": true,
+      "rankingKeys": [
+        "apple-consumption-quantity",
+        "banana-consumption-expenditure",
+        "banana-consumption-quantity",
+        "fresh-fruit-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-10c3fb1ad6c0",
+        "tag:t-7b96c26b45e8",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-3dfcbdc38d3e",
+        "tag:t-170f06f60bbe"
+      ]
+    },
+    {
+      "id": "blog:banana-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "banana-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "バナナ消費量15位の和歌山市、支出は39位？",
+      "href": "/blog/banana-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "banana-consumption-expenditure",
+        "banana-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bank-deposit-balance-shikoku-anomaly",
+      "kind": "blog",
+      "key": "bank-deposit-balance-shikoku-anomaly",
+      "title": "預金残高トップは東京2641万円｜徳島が3位に入る",
+      "href": "/blog/bank-deposit-balance-shikoku-anomaly",
+      "published": true,
+      "rankingKeys": [
+        "avg-savings-rate-worker-households",
+        "bank-deposit-balance-per-person",
+        "consumption-expenditure-multi-person-households-per-month"
+      ],
+      "tagIds": [
+        "tag:t-36f41f2ddbc1",
+        "tag:t-3dfcbdc38d3e",
+        "tag:savings",
+        "tag:regional-economy",
+        "tag:t-9503fba9c3be"
+      ]
+    },
+    {
+      "id": "blog:bank-loan-balance-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bank-loan-balance-rank-shift-prefecture-gap",
+      "title": "奈良県と鹿児島県は貸出と預金で順位が11ずれる？",
+      "href": "/blog/bank-loan-balance-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bank-loan-balance",
+        "domestic-bank-deposit-balance"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bank-personal-deposit-long-term-growth-by-prefecture",
+      "kind": "blog",
+      "key": "bank-personal-deposit-long-term-growth-by-prefecture",
+      "title": "個人預金の35年の増え方、東京都と和歌山県でどう違う？",
+      "href": "/blog/bank-personal-deposit-long-term-growth-by-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "bank-personal-deposit"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bank-personal-deposit-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bank-personal-deposit-rank-shift-prefecture-gap",
+      "title": "個人預金だけで見ると奈良県は4つ順位が上がる？",
+      "href": "/blog/bank-personal-deposit-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bank-personal-deposit",
+        "domestic-bank-deposit-balance"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:barber-beauty-salon-count-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "barber-beauty-salon-count-five-year-change-prefecture-gap",
+      "title": "理容・美容所の増減率が最大なのは大阪府？",
+      "href": "/blog/barber-beauty-salon-count-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "barber-beauty-salon-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:barber-beauty-salon-regional-gap",
+      "kind": "blog",
+      "key": "barber-beauty-salon-regional-gap",
+      "title": "理容所・美容所の密度は秋田が神奈川の約3倍",
+      "href": "/blog/barber-beauty-salon-regional-gap",
+      "published": true,
+      "rankingKeys": [
+        "barber-beauty-salon-count-per-100k",
+        "cleaning-shop-count-per-100k"
+      ],
+      "tagIds": [
+        "tag:barbershops",
+        "tag:beauty-salons",
+        "tag:service-industry",
+        "tag:per-capita"
+      ]
+    },
+    {
+      "id": "blog:barber-shop-count-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "barber-shop-count-top10-overlap-prefecture-gap",
+      "title": "理容所の上位10県は美容所の上位10県と一致するか？",
+      "href": "/blog/barber-shop-count-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "barber-shop-count",
+        "beauty-salon-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:barbershop-consumption-quantity-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "barbershop-consumption-quantity-top10-overlap-prefecture-gap",
+      "title": "理髪の回数が多い街ほど支出も多い？8市が重なる",
+      "href": "/blog/barbershop-consumption-quantity-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "barbershop-consumption-expenditure",
+        "barbershop-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:barrier-free-housing-rate-four-groups-basics",
+      "kind": "blog",
+      "key": "barrier-free-housing-rate-four-groups-basics",
+      "title": "バリアフリー住宅とリフォームの順位が食い違う県は？",
+      "href": "/blog/barrier-free-housing-rate-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "barrier-free-housing-rate",
+        "renovation-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:baseball-field-public-change-since-2015-prefecture-gap",
+      "kind": "blog",
+      "key": "baseball-field-public-change-since-2015-prefecture-gap",
+      "title": "野球場・ソフトボール場は6年で減った？",
+      "href": "/blog/baseball-field-public-change-since-2015-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "baseball-field-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bath-soap-consumption-expenditure-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "bath-soap-consumption-expenditure-four-groups-prefecture-gap",
+      "title": "浴用石けん支出1位は高知市、化粧品全体では？",
+      "href": "/blog/bath-soap-consumption-expenditure-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bath-soap-consumption-expenditure",
+        "soap-cosmetics-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:batteries-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "batteries-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "電池への支出、大阪市は5年で43.8%増えたのか？",
+      "href": "/blog/batteries-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "batteries-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bean-sprouts-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "bean-sprouts-consumption-expenditure-turnaround-year-prefectures",
+      "title": "もやしへの支出、2000年から2025年の底は2007年",
+      "href": "/blog/bean-sprouts-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "bean-sprouts-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bean-sprouts-consumption-quantity-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "bean-sprouts-consumption-quantity-four-groups-prefecture-gap",
+      "title": "もやしの購入量と支出で順位が大きくずれる市はどこ？",
+      "href": "/blog/bean-sprouts-consumption-quantity-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bean-sprouts-consumption-expenditure",
+        "bean-sprouts-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bean-sprouts-consumption-quantity-prefecture-gap",
+      "kind": "blog",
+      "key": "bean-sprouts-consumption-quantity-prefecture-gap",
+      "title": "もやし消費量1位山形、沖縄の2.8倍差",
+      "href": "/blog/bean-sprouts-consumption-quantity-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bean-sprouts-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:t-5f22fa112083",
+        "tag:t-8c39f0203b51",
+        "tag:food-culture",
+        "tag:t-db83c3b2e6e6"
+      ]
+    },
+    {
+      "id": "blog:beans-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "beans-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "豆類の支出、金沢市は倍増し大阪市は6割減？",
+      "href": "/blog/beans-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beans-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beans-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "beans-consumption-expenditure-prefecture-gap",
+      "title": "豆類への支出が最も多い県はどこなのか？",
+      "href": "/blog/beans-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beans-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beauty-appliance-consumption-expenditure-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "beauty-appliance-consumption-expenditure-change-direction-prefecture-gap",
+      "title": "理美容家電の支出は増えても、炊事家電の購入数は減った？",
+      "href": "/blog/beauty-appliance-consumption-expenditure-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beauty-appliance-consumption-expenditure",
+        "cooking-appliance-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beauty-products-group-consumption-expenditure-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "beauty-products-group-consumption-expenditure-similar-pairs-prefecture-gap",
+      "title": "理美容用品の支出が近い市で、サービス支出は何円違う？",
+      "href": "/blog/beauty-products-group-consumption-expenditure-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beauty-products-group-consumption-expenditure",
+        "beauty-services-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beauty-services-group-consumption-expenditure-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "beauty-services-group-consumption-expenditure-number-one-history-prefecture-gap",
+      "title": "理美容サービスへの支出、1位は20年で19回交代したのか？",
+      "href": "/blog/beauty-services-group-consumption-expenditure-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beauty-services-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beauty-services-group-consumption-expenditure-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "beauty-services-group-consumption-expenditure-top10-overlap-prefecture-gap",
+      "title": "理美容の支出が上位の福島市、娯楽は34位？",
+      "href": "/blog/beauty-services-group-consumption-expenditure-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beauty-services-group-consumption-expenditure",
+        "recreational-services-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bed-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "bed-consumption-expenditure-prefecture-gap",
+      "title": "ベッドへの支出はなぜ県ごとにこれほど割れるのか？",
+      "href": "/blog/bed-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bed-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bed-utilization-rate-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "bed-utilization-rate-similar-pairs-prefecture-gap",
+      "title": "病床利用率が近い県で病床数はどれほど違う？",
+      "href": "/blog/bed-utilization-rate-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bed-utilization-rate",
+        "hospital-bed-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bedding-group-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "bedding-group-consumption-expenditure-prefecture-gap",
+      "title": "寝具支出、最下位の奈良は前の年5位だった",
+      "href": "/blog/bedding-group-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bedding-group-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:household-finance",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
+      "id": "blog:beef-cattle-count-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "beef-cattle-count-four-groups-prefecture-gap",
+      "title": "肉用牛が多い県は生乳も多い？佐賀県は逆",
+      "href": "/blog/beef-cattle-count-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beef-cattle-count",
+        "raw-milk-production"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beef-cattle-count-prefecture-gap",
+      "kind": "blog",
+      "key": "beef-cattle-count-prefecture-gap",
+      "title": "肉用牛が多い都道府県はどこにあるのか",
+      "href": "/blog/beef-cattle-count-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beef-cattle-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beef-consumption-expenditure-turnaround-year-prefecture-gap",
+      "kind": "blog",
+      "key": "beef-consumption-expenditure-turnaround-year-prefecture-gap",
+      "title": "牛肉への支出、2011年の底から2025年は戻ったか",
+      "href": "/blog/beef-consumption-expenditure-turnaround-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beef-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beef-consumption-quantity",
+      "kind": "blog",
+      "key": "beef-consumption-quantity",
+      "title": "牛肉消費の首位、なぜ毎年入れ替わる?",
+      "href": "/blog/beef-consumption-quantity",
+      "published": true,
+      "rankingKeys": [
+        "beef-consumption-quantity",
+        "chicken-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-70099ea01925",
+        "tag:t-5f22fa112083",
+        "tag:food-culture",
+        "tag:t-91c255548698",
+        "tag:t-ba8e4beb69bf"
+      ]
+    },
+    {
+      "id": "blog:beef-consumption-quantity-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "beef-consumption-quantity-top10-overlap-prefecture-gap",
+      "title": "牛肉の購入量は大阪市が3位、支出は10位と食い違う",
+      "href": "/blog/beef-consumption-quantity-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beef-consumption-expenditure",
+        "beef-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beef-consumption-quantity-vs-municipal-road-paving-rate",
+      "kind": "blog",
+      "key": "beef-consumption-quantity-vs-municipal-road-paving-rate",
+      "title": "牛肉消費量と市町村道舗装率に関係はある？",
+      "href": "/blog/beef-consumption-quantity-vs-municipal-road-paving-rate",
+      "published": true,
+      "rankingKeys": [
+        "beef-consumption-quantity",
+        "municipal-road-paving-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "kind": "blog",
+      "key": "beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "title": "牛肉消費量と45〜49歳男性未婚者割合はなぜ重なる?",
+      "href": "/blog/beef-consumption-quantity-vs-unmarried-ratio-male-45-49",
+      "published": true,
+      "rankingKeys": [
+        "beef-consumption-quantity",
+        "unmarried-ratio-male-45-49"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beef-unmarried-ratio",
+      "kind": "blog",
+      "key": "beef-unmarried-ratio",
+      "title": "牛肉を食べる県は未婚が少ない?",
+      "href": "/blog/beef-unmarried-ratio",
+      "published": true,
+      "rankingKeys": [
+        "beef-consumption-quantity",
+        "pork-consumption-quantity",
+        "unmarried-ratio-male-45-49"
+      ],
+      "tagIds": [
+        "tag:t-70099ea01925",
+        "tag:unmarried",
+        "tag:t-69a2d84ae7bb",
+        "tag:t-ba8e4beb69bf"
+      ]
+    },
+    {
+      "id": "blog:beer-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "beer-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "ビール支出は消費量と順位が近い？最大は大阪市の順位差9",
+      "href": "/blog/beer-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beer-consumption-expenditure",
+        "beer-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beer-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "beer-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "ビール1位の盛岡市、牛乳は24位？那覇市は47位",
+      "href": "/blog/beer-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beer-consumption-quantity",
+        "milk-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beer-happoshu-liquor-tax-steps-household-response",
+      "kind": "blog",
+      "key": "beer-happoshu-liquor-tax-steps-household-response",
+      "title": "発泡酒の増税、家計は買い方を変えたか?",
+      "href": "/blog/beer-happoshu-liquor-tax-steps-household-response",
+      "published": true,
+      "rankingKeys": [],
+      "tagIds": [
+        "tag:t-ba8e4beb69bf",
+        "tag:t-a94cc75c0b1c",
+        "tag:liquor-tax-reform",
+        "tag:t-446345e93bd5",
+        "tag:t-b92f795d7f0c",
+        "tag:alcohol-consumption"
+      ]
+    },
+    {
+      "id": "blog:beer-peak-month-july-to-december",
+      "kind": "blog",
+      "key": "beer-peak-month-july-to-december",
+      "title": "ビールの旬、夏から冬へ？",
+      "href": "/blog/beer-peak-month-july-to-december",
+      "published": true,
+      "rankingKeys": [
+        "chuhai-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-b92f795d7f0c",
+        "tag:t-446345e93bd5",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-a94cc75c0b1c",
+        "tag:consumption-expenditure"
+      ]
+    },
+    {
+      "id": "blog:beer-vs-happoshu-shift",
+      "kind": "blog",
+      "key": "beer-vs-happoshu-shift",
+      "title": "ビールと発泡酒、首位は青森と鳥取",
+      "href": "/blog/beer-vs-happoshu-shift",
+      "published": true,
+      "rankingKeys": [
+        "beer-consumption-expenditure",
+        "happoshu-consumption-expenditure",
+        "shochu-consumption-expenditure",
+        "shochu-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-b92f795d7f0c",
+        "tag:t-446345e93bd5",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-a94cc75c0b1c",
+        "tag:t-6f414497615e"
+      ]
+    },
+    {
+      "id": "blog:bento-consumption-expenditure-long-term-growth-prefecture-gap",
+      "kind": "blog",
+      "key": "bento-consumption-expenditure-long-term-growth-prefecture-gap",
+      "title": "弁当への支出、全地域が増えたのに1位は入れ替わった",
+      "href": "/blog/bento-consumption-expenditure-long-term-growth-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bento-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bento-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "bento-consumption-expenditure-prefecture-gap",
+      "title": "弁当への支出が最も多いのはどこの県？",
+      "href": "/blog/bento-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bento-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:beverages-group-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "beverages-group-consumption-expenditure-prefecture-gap",
+      "title": "飲料への支出が最も多い県はどこ？",
+      "href": "/blog/beverages-group-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "beverages-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bicycle-involved-traffic-accident-share-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "bicycle-involved-traffic-accident-share-four-groups-prefecture-gap",
+      "title": "自転車事故の割合が高い県は夜間事故も多い？",
+      "href": "/blog/bicycle-involved-traffic-accident-share-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bicycle-involved-traffic-accident-share",
+        "night-traffic-accident-share"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:birth-death-gap-decline",
+      "kind": "blog",
+      "key": "birth-death-gap-decline",
+      "title": "東京は婚姻率1位なのに出生率は最下位",
+      "href": "/blog/birth-death-gap-decline",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "dependent-population-index",
+        "marriages-per-total-population",
+        "mothers-age-at-first-birth",
+        "natural-increase-rate",
+        "population-growth-rate",
+        "total-fertility-rate",
+        "unmarried-ratio-male-45-49"
+      ],
+      "tagIds": [
+        "tag:population-decline",
+        "tag:declining-birthrate",
+        "tag:birth-rate",
+        "tag:late-marriage"
+      ]
+    },
+    {
+      "id": "blog:births-decline-women-or-rate",
+      "kind": "blog",
+      "key": "births-decline-women-or-rate",
+      "title": "出生数の減少は、女性の減少か、出生率の低下か",
+      "href": "/blog/births-decline-women-or-rate",
+      "published": true,
+      "rankingKeys": [
+        "total-fertility-rate"
+      ],
+      "tagIds": [
+        "tag:t-7e3781ea90e9",
+        "tag:declining-birthrate",
+        "tag:t-6a7ffd13b8ff",
+        "tag:birth-rate",
+        "tag:t-0a0d805c8717"
+      ]
+    },
+    {
+      "id": "blog:births-first-child-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "births-first-child-top10-overlap-prefecture-gap",
+      "title": "第1子の上位10県は第2子でも同じ顔ぶれか？",
+      "href": "/blog/births-first-child-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-first-child",
+        "births-second-child"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-mother-age25to29-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "births-mother-age25to29-size-comparison-prefecture-gap",
+      "title": "25〜29歳の母の出生数は全47都道府県で30〜34歳を下回る？",
+      "href": "/blog/births-mother-age25to29-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-mother-age25to29",
+        "births-mother-age30to34"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-mother-age30to34-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "births-mother-age30to34-rank-shift-prefecture-gap",
+      "title": "長野県は若い母の出生数で30〜34歳より13位下がる？",
+      "href": "/blog/births-mother-age30to34-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-mother-age30to34",
+        "births-mother-under25"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-mother-age35to39-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "births-mother-age35to39-difference-prefecture-gap",
+      "title": "母が35〜39歳の出生数が25〜29歳を上回る地域は？",
+      "href": "/blog/births-mother-age35to39-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-mother-age25to29",
+        "births-mother-age35to39"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-mother-age40plus-four-groups-basics",
+      "kind": "blog",
+      "key": "births-mother-age40plus-four-groups-basics",
+      "title": "40歳以上の出産が多い県、人口順位から外れるのは？",
+      "href": "/blog/births-mother-age40plus-four-groups-basics",
+      "published": true,
+      "rankingKeys": [
+        "births-mother-age40plus",
+        "population-aged-40-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-mother-under25-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "births-mother-under25-size-comparison-prefecture-gap",
+      "title": "25歳未満の母の出生数が40歳以上を下回る6地域はどこ？",
+      "href": "/blog/births-mother-under25-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-mother-age40plus",
+        "births-mother-under25"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-municipal-per-capita-prefecture-gap",
+      "kind": "blog",
+      "key": "births-municipal-per-capita-prefecture-gap",
+      "title": "出生数1位の横浜市は人口当たりで何位?",
+      "href": "/blog/births-municipal-per-capita-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-municipal-range-prefecture-gap",
+      "kind": "blog",
+      "key": "births-municipal-range-prefecture-gap",
+      "title": "出生数の県内差が最大の京都府、開きは何人？",
+      "href": "/blog/births-municipal-range-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-second-child-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "births-second-child-similar-pairs-prefecture-gap",
+      "title": "第2子が近い県でも、第3子以降の差は開くのか？",
+      "href": "/blog/births-second-child-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-second-child",
+        "births-third-child-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-similar-size-cities-basics",
+      "kind": "blog",
+      "key": "births-similar-size-cities-basics",
+      "title": "人口20万人台の48市区、出生数は2.4倍の開き",
+      "href": "/blog/births-similar-size-cities-basics",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-third-child-plus-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "births-third-child-plus-similar-pairs-prefecture-gap",
+      "title": "第3子以降が近い県でも、第1子の出生数は大きく違う？",
+      "href": "/blog/births-third-child-plus-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births-first-child",
+        "births-third-child-plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:births-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "births-top10-overlap-prefecture-gap",
+      "title": "出生数1位の東京都、出生率は47位。数と率はなぜずれる？",
+      "href": "/blog/births-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "births",
+        "total-fertility-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:biscuit-consumption-expenditure-top-prefecture-history",
+      "kind": "blog",
+      "key": "biscuit-consumption-expenditure-top-prefecture-history",
+      "title": "ビスケット支出の1位は25年で19回交代したのか",
+      "href": "/blog/biscuit-consumption-expenditure-top-prefecture-history",
+      "published": true,
+      "rankingKeys": [
+        "biscuit-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:black-tea-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "black-tea-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "紅茶は購入量35位でも支出10位、仙台市のずれを読む",
+      "href": "/blog/black-tea-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "black-tea-consumption-expenditure",
+        "black-tea-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:black-tea-expenditure-ranking",
+      "kind": "blog",
+      "key": "black-tea-expenditure-ranking",
+      "title": "紅茶は大都市の飲み物か?",
+      "href": "/blog/black-tea-expenditure-ranking",
+      "published": true,
+      "rankingKeys": [
+        "black-tea-consumption-expenditure",
+        "green-tea-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-dbc55ac10a59",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-fba278ab9ab4",
+        "tag:t-735120cb7ebb",
+        "tag:t-70334ac3d1eb"
+      ]
+    },
+    {
+      "id": "blog:black-tea-income-gap",
+      "kind": "blog",
+      "key": "black-tea-income-gap",
+      "title": "紅茶を飲む県ほど年収も高いのか",
+      "href": "/blog/black-tea-income-gap",
+      "published": true,
+      "rankingKeys": [
+        "annual-income-per-household",
+        "black-tea-consumption-expenditure",
+        "black-tea-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-dbc55ac10a59",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-14fd9d310d3f",
+        "tag:consumption-expenditure",
+        "tag:income"
+      ]
+    },
+    {
+      "id": "blog:blank-media-consumption-expenditure-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "blank-media-consumption-expenditure-change-direction-prefecture-gap",
+      "title": "録画用メディアは減り、CDやDVDは増えた市がある？",
+      "href": "/blog/blank-media-consumption-expenditure-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "blank-media-consumption-expenditure",
+        "recorded-media-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:blanket-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "blanket-consumption-expenditure-prefecture-gap",
+      "title": "毛布の支出は富山が1位、徳島の11.1倍",
+      "href": "/blog/blanket-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "blanket-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:block-park-area-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "block-park-area-similar-pairs-prefecture-gap",
+      "title": "街区公園の面積が近いのに数は2,693箇所違う?",
+      "href": "/blog/block-park-area-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "block-park-area",
+        "block-park-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:block-park-count-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "block-park-count-top10-overlap-prefecture-gap",
+      "title": "街区公園が多い県は近隣公園も多い？",
+      "href": "/blog/block-park-count-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "block-park-count",
+        "neighborhood-park-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:blouse-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "blouse-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "ブラウスを買う枚数と支出は岡山市で食い違う？",
+      "href": "/blog/blouse-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "blouse-consumption-expenditure",
+        "blouse-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bmi-car-commute-prefectures",
+      "kind": "blog",
+      "key": "bmi-car-commute-prefectures",
+      "title": "肥満が多い県はどこで、車社会と関係するのか",
+      "href": "/blog/bmi-car-commute-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "bmi-male-20to69-age-adjusted",
+        "commute-by-bicycle",
+        "commute-by-bus",
+        "commute-by-car",
+        "commute-by-motorcycle",
+        "commute-by-train",
+        "commute-on-foot",
+        "health-checkup-bmi-25-plus-rate"
+      ],
+      "tagIds": [
+        "tag:health",
+        "tag:t-e2f4e57b1b26",
+        "tag:automobiles",
+        "tag:t-0a0d805c8717",
+        "tag:t-c66f8ee1a95e"
+      ]
+    },
+    {
+      "id": "blog:bod-pollution-load-size-comparison-basics",
+      "kind": "blog",
+      "key": "bod-pollution-load-size-comparison-basics",
+      "title": "BODよりCODが大きい県は？新潟県だけ逆転",
+      "href": "/blog/bod-pollution-load-size-comparison-basics",
+      "published": true,
+      "rankingKeys": [
+        "bod-pollution-load",
+        "cod-pollution-load"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bonito-catch-prefecture",
+      "kind": "blog",
+      "key": "bonito-catch-prefecture",
+      "title": "カツオ日本一が静岡と宮城で割れる理由",
+      "href": "/blog/bonito-catch-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "bonito-consumption-quantity",
+        "fishery-species-catch-bonito",
+        "fishery-species-catch-tuna"
+      ],
+      "tagIds": [
+        "tag:t-adf046c3e61b",
+        "tag:fish-catch",
+        "tag:t-4cadc5a5458b",
+        "tag:t-c95c0411f5ea",
+        "tag:t-7ed77cb84962"
+      ]
+    },
+    {
+      "id": "blog:bonito-catch-zero-prefectures-gap",
+      "kind": "blog",
+      "key": "bonito-catch-zero-prefectures-gap",
+      "title": "カツオ漁獲「ゼロの県」は年ごとに顔ぶれが変わる",
+      "href": "/blog/bonito-catch-zero-prefectures-gap",
+      "published": true,
+      "rankingKeys": [
+        "fishery-species-catch-bonito"
+      ],
+      "tagIds": [
+        "tag:t-adf046c3e61b",
+        "tag:fish-catch",
+        "tag:t-4cadc5a5458b",
+        "tag:t-c95c0411f5ea",
+        "tag:t-f682ae8c1e91"
+      ]
+    },
+    {
+      "id": "blog:bonito-consumption-expenditure-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "bonito-consumption-expenditure-long-term-prefecture-gap",
+      "title": "かつおへの支出の県差は2000年から25年で縮んだ？",
+      "href": "/blog/bonito-consumption-expenditure-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bonito-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bonito-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bonito-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "かつおへの支出は奈良市が購入量より22位も高い？",
+      "href": "/blog/bonito-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bonito-consumption-expenditure",
+        "bonito-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bonito-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bonito-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "かつお消費量1位の高知市、削り節支出では那覇市が首位",
+      "href": "/blog/bonito-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bonito-consumption-quantity",
+        "katsuobushi-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bonito-vs-oyster-fish-map",
+      "kind": "blog",
+      "key": "bonito-vs-oyster-fish-map",
+      "title": "かつお太平洋・かき瀬戸内｜魚食は「面する海」で分かれる?",
+      "href": "/blog/bonito-vs-oyster-fish-map",
+      "published": true,
+      "rankingKeys": [
+        "bonito-consumption-expenditure",
+        "oyster-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-d66da1ca10b1",
+        "tag:t-49205ff850d6",
+        "tag:consumption-expenditure",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-d92bc91d74b0"
+      ]
+    },
+    {
+      "id": "blog:bonus-admin-prefecture-prefecture-gap",
+      "kind": "blog",
+      "key": "bonus-admin-prefecture-prefecture-gap",
+      "title": "公務員ボーナスは県でどれだけ違う？1.29倍の差",
+      "href": "/blog/bonus-admin-prefecture-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bonus-admin-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bonus-admin-prefecture-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bonus-admin-prefecture-rank-shift-prefecture-gap",
+      "title": "公務員ボーナスの高い県は警察職の月給も高い？",
+      "href": "/blog/bonus-admin-prefecture-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "avg-salary-police-prefecture",
+        "bonus-admin-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:books-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "books-consumption-expenditure-prefecture-gap",
+      "title": "書籍代が最も多い県と最少の県の差は？",
+      "href": "/blog/books-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "books-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:books-consumption-expenditure-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "books-consumption-expenditure-top10-overlap-prefecture-gap",
+      "title": "書籍代1位の千葉市、雑誌や新聞を含めると3位に？",
+      "href": "/blog/books-consumption-expenditure-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "books-consumption-expenditure",
+        "books-printed-matter-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:books-printed-matter-group-consumption-expenditure",
+      "kind": "blog",
+      "key": "books-printed-matter-group-consumption-expenditure",
+      "title": "本への支出が多い県と少ない県はどこ？",
+      "href": "/blog/books-printed-matter-group-consumption-expenditure",
+      "published": true,
+      "rankingKeys": [
+        "books-printed-matter-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:books-printed-matter-multi-person-households-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "books-printed-matter-multi-person-households-rank-shift-prefecture-gap",
+      "title": "書籍の支出が多い県は消費支出も多い？秋田県は40位",
+      "href": "/blog/books-printed-matter-multi-person-households-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "books-printed-matter-multi-person-households-kakei",
+        "consumption-expenditure-multi-person-households-kakei"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:boys-school-uniform-consumption-expenditure-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "boys-school-uniform-consumption-expenditure-difference-prefecture-gap",
+      "title": "男子用の学校制服代0円で女子用1位の市は？",
+      "href": "/blog/boys-school-uniform-consumption-expenditure-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "boys-school-uniform-consumption-expenditure",
+        "girls-school-uniform-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:boys-school-uniform-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "boys-school-uniform-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "男子用学校制服の購入数が多い市は支出も多い？",
+      "href": "/blog/boys-school-uniform-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "boys-school-uniform-consumption-expenditure",
+        "boys-school-uniform-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:brazilian-resident-population-prefecture-gap",
+      "kind": "blog",
+      "key": "brazilian-resident-population-prefecture-gap",
+      "title": "なぜトヨタの街に日系ブラジル人が集まったのか──1990年入管法改正が生んだ自動車産業ベルト",
+      "href": "/blog/brazilian-resident-population-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-foreigner-south-america"
+      ],
+      "tagIds": [
+        "tag:t-41e9c0243283",
+        "tag:t-d0ab1e271509",
+        "tag:t-233c311e7a92",
+        "tag:t-01173faf6766",
+        "tag:t-71e69a814d46"
+      ]
+    },
+    {
+      "id": "blog:bread-city-ranking-kyoto-quiz",
+      "kind": "blog",
+      "key": "bread-city-ranking-kyoto-quiz",
+      "title": "京都のパンは全国何位?",
+      "href": "/blog/bread-city-ranking-kyoto-quiz",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "bread-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-433c68371a3d",
+        "tag:t-5f9fd605f1f7",
+        "tag:t-ba8e4beb69bf",
+        "tag:consumption-expenditure",
+        "tag:t-a29f6cf0520d"
+      ]
+    },
+    {
+      "id": "blog:bread-consumption-expenditure-long-term-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bread-consumption-expenditure-long-term-rank-shift-prefecture-gap",
+      "title": "パンへの支出、25年で札幌市は47位、宮崎市は29位に",
+      "href": "/blog/bread-consumption-expenditure-long-term-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bread-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "パンの支出と購入量で岐阜市は14位ずれるのか？",
+      "href": "/blog/bread-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "bread-group-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-consumption-expenditure-vs-final-education-university",
+      "kind": "blog",
+      "key": "bread-consumption-expenditure-vs-final-education-university",
+      "title": "パンの支出が多い県は、大学を出た人の割合も高い傾向",
+      "href": "/blog/bread-consumption-expenditure-vs-final-education-university",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "final-education-university-graduate-school-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-consumption-expenditure-vs-high-school-advancement",
+      "kind": "blog",
+      "key": "bread-consumption-expenditure-vs-high-school-advancement",
+      "title": "パン消費が多い県は進学率も高いのか?",
+      "href": "/blog/bread-consumption-expenditure-vs-high-school-advancement",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "high-school-advancement-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-consumption-expenditure-vs-site-area-per-dwelling",
+      "kind": "blog",
+      "key": "bread-consumption-expenditure-vs-site-area-per-dwelling",
+      "title": "パン好きな県ほど家の敷地は狭いのか",
+      "href": "/blog/bread-consumption-expenditure-vs-site-area-per-dwelling",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "site-area-per-dwelling"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "bread-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "パン消費量と支出、東京都区部は20位も上がる?",
+      "href": "/blog/bread-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "bread-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-consumption-quantity-vs-health-checkup-daily-snacking-rate-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "bread-consumption-quantity-vs-health-checkup-daily-snacking-rate-four-groups-prefecture-gap",
+      "title": "パン消費量が多い市は間食も多い？長崎県は逆の例",
+      "href": "/blog/bread-consumption-quantity-vs-health-checkup-daily-snacking-rate-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-quantity",
+        "health-checkup-daily-snacking-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-group-consumption-quantity-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "bread-group-consumption-quantity-four-groups-prefecture-gap",
+      "title": "食パン消費量は高知市が8位、パン全体は31位？",
+      "href": "/blog/bread-group-consumption-quantity-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bread-group-consumption-quantity",
+        "white-bread-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bread-vs-rice-expenditure",
+      "kind": "blog",
+      "key": "bread-vs-rice-expenditure",
+      "title": "米の支出が2年で2倍、パンを逆転",
+      "href": "/blog/bread-vs-rice-expenditure",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "rice-consumption-expenditure",
+        "rice-consumption-quantity"
+      ],
+      "tagIds": [
+        "tag:t-433c68371a3d",
+        "tag:t-1aac8b956f80",
+        "tag:t-ba8e4beb69bf",
+        "tag:food-culture",
+        "tag:t-6f414497615e"
+      ]
+    },
+    {
+      "id": "blog:breast-cancer-asr75-mortality-female-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "breast-cancer-asr75-mortality-female-five-year-change-prefecture-gap",
+      "title": "乳がん死亡率、徳島県は5年で半減した？",
+      "href": "/blog/breast-cancer-asr75-mortality-female-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "breast-cancer-asr75-mortality-female"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:breast-cancer-screening-rate-40plus-female-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "breast-cancer-screening-rate-40plus-female-rank-shift-prefecture-gap",
+      "title": "乳がん検診の受診率は沖縄県で5位、健診は37位？",
+      "href": "/blog/breast-cancer-screening-rate-40plus-female-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "breast-cancer-screening-rate-40plus-female",
+        "health-checkup-rate-20plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broadband-contract-count-excluding-39-4g-five-year-change-basics",
+      "kind": "blog",
+      "key": "broadband-contract-count-excluding-39-4g-five-year-change-basics",
+      "title": "ブロードバンド契約数、東京都は5年で79.3%増、4県は減少",
+      "href": "/blog/broadband-contract-count-excluding-39-4g-five-year-change-basics",
+      "published": true,
+      "rankingKeys": [
+        "broadband-contract-count-excluding-39-4g"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broadcast-media-time-all-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "broadcast-media-time-all-similar-pairs-prefecture-gap",
+      "title": "テレビ等の接触時間が近い県でも有業男性は16分違う？",
+      "href": "/blog/broadcast-media-time-all-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "average-broadcast-media-consumption-time-employed-man",
+        "broadcast-media-time-all"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broadcast-reception-contracts-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "broadcast-reception-contracts-five-year-change-prefecture-gap",
+      "title": "テレビ受信契約、5年で46地域が減少し増えたのは沖縄県",
+      "href": "/blog/broadcast-reception-contracts-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "broadcast-reception-contracts"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broadcasting-fees-group-consumption-expenditure-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "broadcasting-fees-group-consumption-expenditure-peak-year-prefecture-gap",
+      "title": "放送受信料の支出、中央値は2017年がピーク？",
+      "href": "/blog/broadcasting-fees-group-consumption-expenditure-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "broadcasting-fees-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broccoli-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "broccoli-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "ブロッコリーへの支出、最下位から中位へ上がった長崎市は？",
+      "href": "/blog/broccoli-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "broccoli-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broccoli-consumption-quantity-change-direction-prefecture-gap",
+      "kind": "blog",
+      "key": "broccoli-consumption-quantity-change-direction-prefecture-gap",
+      "title": "ブロッコリーは買う量が減り、支出は増えた？",
+      "href": "/blog/broccoli-consumption-quantity-change-direction-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "broccoli-consumption-expenditure",
+        "broccoli-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broccoli-consumption-quantity-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "broccoli-consumption-quantity-number-one-history-prefecture-gap",
+      "title": "ブロッコリー購入量の1位は17回交代、いまはどこ？",
+      "href": "/blog/broccoli-consumption-quantity-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "broccoli-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:broccoli-harvest-volume-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "broccoli-harvest-volume-rank-shift-prefecture-gap",
+      "title": "ブロッコリー収穫量1位の北海道、カリフラワーは20位？",
+      "href": "/blog/broccoli-harvest-volume-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "broccoli-harvest-volume",
+        "cauliflower-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:buddhist-believers-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "buddhist-believers-count-rank-shift-prefecture-gap",
+      "title": "仏教系信者数36位の宮城県、神道系では10位？",
+      "href": "/blog/buddhist-believers-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "buddhist-believers-count",
+        "shinto-believers-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:building-fire-count-per-100-thousand-people-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "building-fire-count-per-100-thousand-people-peak-year-prefecture-gap",
+      "title": "火災出火件数の中央値は1978年が頂点、減り方は？",
+      "href": "/blog/building-fire-count-per-100-thousand-people-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "building-fire-count-per-100-thousand-people"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:building-fire-count-per-100-thousand-people-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "building-fire-count-per-100-thousand-people-rank-shift-prefecture-gap",
+      "title": "出火件数の順位と損害額の順位が38もずれる県とは",
+      "href": "/blog/building-fire-count-per-100-thousand-people-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "building-fire-count-per-100-thousand-people",
+        "fire-damage-amount"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:building-fire-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "building-fire-count-similar-pairs-prefecture-gap",
+      "title": "件数が近い県でも火災の損害額は最大857万円違う?",
+      "href": "/blog/building-fire-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "building-fire-count",
+        "building-fire-damage-amount-per-building-fire"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:building-fire-damage-amount-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "building-fire-damage-amount-rank-shift-prefecture-gap",
+      "title": "建物火災の損害総額が3位の東京都、1件当たりは最下位？",
+      "href": "/blog/building-fire-damage-amount-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "building-fire-damage-amount",
+        "building-fire-damage-amount-per-building-fire"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bullying-recognized-cases-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "bullying-recognized-cases-similar-pairs-prefecture-gap",
+      "title": "いじめ認知件数が近い県で児童数は何万人違う？",
+      "href": "/blog/bullying-recognized-cases-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bullying-recognized-cases",
+        "elementary-school-children-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bullying-resolved-cases-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "bullying-resolved-cases-top10-overlap-prefecture-gap",
+      "title": "いじめ解消件数1位は大阪府、暴力行為と重なる県は？",
+      "href": "/blog/bullying-resolved-cases-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bullying-resolved-cases",
+        "violence-incidents"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:burdock-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "burdock-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "ごぼうへの支出が多い市は購入量も多い？",
+      "href": "/blog/burdock-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "burdock-consumption-expenditure",
+        "burdock-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:burdock-consumption-quantity-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "burdock-consumption-quantity-long-term-prefecture-gap",
+      "title": "ごぼうの購入量、最大と最小の比は2.18倍から2.78倍へ",
+      "href": "/blog/burdock-consumption-quantity-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "burdock-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:burdock-consumption-quantity-prefecture-gap",
+      "kind": "blog",
+      "key": "burdock-consumption-quantity-prefecture-gap",
+      "title": "ごぼうを一番買う県はどこか？山形が1位、徳島が47位",
+      "href": "/blog/burdock-consumption-quantity-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "burdock-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:burdock-consumption-quantity-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "burdock-consumption-quantity-top10-overlap-prefecture-gap",
+      "title": "ごぼう1位の山形市は、れんこんで34位？",
+      "href": "/blog/burdock-consumption-quantity-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "burdock-consumption-quantity",
+        "lotus-root-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:burdock-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "burdock-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "ごぼうの収穫量は青森県が1位、ほうれんそうでは29位？",
+      "href": "/blog/burdock-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "burdock-harvest-volume",
+        "spinach-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bus-fare-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "bus-fare-consumption-expenditure-prefecture-gap",
+      "title": "バス代支出の1位は最下位の14.67倍も違う",
+      "href": "/blog/bus-fare-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bus-fare-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:bus-passenger-transport-persons-commercial-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "bus-passenger-transport-persons-commercial-top10-overlap-prefecture-gap",
+      "title": "バス輸送人員1位の東京都、タクシー等も1位なのか？",
+      "href": "/blog/bus-passenger-transport-persons-commercial-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bus-passenger-transport-persons-commercial",
+        "passenger-car-transport-persons-commercial"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-closure-rate-prefecture-gap",
+      "kind": "blog",
+      "key": "business-closure-rate-prefecture-gap",
+      "title": "廃業が多い県はどこ？大阪と山梨の違い",
+      "href": "/blog/business-closure-rate-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-closure-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-closure-rate-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "business-closure-rate-top10-overlap-prefecture-gap",
+      "title": "廃業率が高い県でも開業率は低い？山形県と高知県の落差",
+      "href": "/blog/business-closure-rate-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-closure-rate",
+        "business-opening-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-opening-base-establishments-difference-basics",
+      "kind": "blog",
+      "key": "business-opening-base-establishments-difference-basics",
+      "title": "事業所の基準数は消滅数の何倍？山梨県と大阪府で開き",
+      "href": "/blog/business-opening-base-establishments-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "business-closure-establishments",
+        "business-opening-base-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-opening-establishments-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "business-opening-establishments-size-comparison-prefecture-gap",
+      "title": "新規が消滅を上回るのは18地域だけ？東京都の突出",
+      "href": "/blog/business-opening-establishments-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-closure-establishments",
+        "business-opening-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-opening-rate-prefecture-gap",
+      "kind": "blog",
+      "key": "business-opening-rate-prefecture-gap",
+      "title": "新しい事業所の生まれ方は2.43倍違う",
+      "href": "/blog/business-opening-rate-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-opening-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-sideline-income-incl-agri-worker-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "business-sideline-income-incl-agri-worker-difference-prefecture-gap",
+      "title": "事業・内職収入、福島市は含む19位で含まない1位？",
+      "href": "/blog/business-sideline-income-incl-agri-worker-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-sideline-income-incl-agri-worker-households",
+        "business-sideline-income-worker-households"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-tax-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "business-tax-five-year-change-prefecture-gap",
+      "title": "事業税は全県で増えたのに東京都と鳥取県の差は110.04倍？",
+      "href": "/blog/business-tax-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-tax"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:business-tax-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "business-tax-rank-shift-prefecture-gap",
+      "title": "福井県は事業税29位から地方税38位へ下がる？",
+      "href": "/blog/business-tax-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "business-tax",
+        "local-tax-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:butter-consumption-expenditure-long-term-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "butter-consumption-expenditure-long-term-rank-shift-prefecture-gap",
+      "title": "バターへの支出、19年で順位が23動いた市とは？",
+      "href": "/blog/butter-consumption-expenditure-long-term-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "butter-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:butter-consumption-expenditure-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "butter-consumption-expenditure-rank-shift-prefecture-gap",
+      "title": "バターへの支出は奈良市が1位、福岡市は消費量で上がる？",
+      "href": "/blog/butter-consumption-expenditure-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "butter-consumption-expenditure",
+        "butter-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:butter-consumption-quantity-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "butter-consumption-quantity-top10-overlap-prefecture-gap",
+      "title": "バター消費量1位の奈良市、パンも上位？",
+      "href": "/blog/butter-consumption-quantity-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-quantity",
+        "butter-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:butter-vs-margarine-expenditure",
+      "kind": "blog",
+      "key": "butter-vs-margarine-expenditure",
+      "title": "バターとマーガリン、北海道はなぜ両極端?",
+      "href": "/blog/butter-vs-margarine-expenditure",
+      "published": true,
+      "rankingKeys": [
+        "bread-consumption-expenditure",
+        "butter-consumption-expenditure",
+        "margarine-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-0e846682b4e5",
+        "tag:t-b9b1818d19e9",
+        "tag:t-ba8e4beb69bf",
+        "tag:t-7b96c26b45e8",
+        "tag:t-3dfcbdc38d3e"
+      ]
+    }
+  ]
+}

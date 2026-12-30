@@ -16,6 +16,7 @@ import { resolvePageCacheHeaders } from '@/lib/cache-policy';
 import { isRetiredPath } from '@/lib/retired-path';
 import { UrlPolicy } from '@/lib/url-policy';
 
+import { AREA_CHILD_PAGE_SLUGS } from '@/config/area-child-pages';
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
 import { GEO_BASELINE_REDIRECTS } from '@/config/geo-redirects';
 import { LEGACY_CATEGORY_KEYS_SET } from '@/config/legacy-category-keys';
@@ -438,13 +439,13 @@ function checkAreasPolicy(pathname: string, req: NextRequest): Response | null {
   // tourism のようにカテゴリ名と同じテーマ名は、下のカテゴリの判定を通り抜けるのでここで止める
   if (seg.length === 4 && seg[3] === 'cities' && /^\d{5}$/.test(seg[1])) return gone();
 
-  // /areas/{prefCode}/{themeSlug} — Type A テーマページは通過させる (410 対象外)
+  // /areas/{prefCode}/{themeSlug} — Type A テーマページと県の子ページ (全国1位など) は通過させる (410 対象外)
   // TYPE_A_THEME_SLUGS は module スコープに hoist 済 (per-request の new Set を回避)。
   if (
     seg.length === 3 &&
     /^\d{5}$/.test(seg[1]) &&
     UrlPolicy.area.isValidPrefCode(seg[1]) &&
-    TYPE_A_THEME_SLUGS.has(seg[2])
+    (TYPE_A_THEME_SLUGS.has(seg[2]) || AREA_CHILD_PAGE_SLUGS.has(seg[2]))
   ) {
     return null; // Next.js に委譲
   }

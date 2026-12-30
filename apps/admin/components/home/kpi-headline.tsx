@@ -6,6 +6,7 @@ import { Grid, Section } from "@/components/layout-primitives";
 import { ErrorNote } from "@/components/ops/primitives";
 import { hasError } from "@/lib/server/state-io";
 import { kpiPeriod } from "@/lib/kpi-period";
+import { kpiChange, signedPercent, targetRate } from "@/lib/kpi-progress";
 import { readKpiSummary, readWeeklyRevenue, type KpiNode } from "@/lib/server/kpi";
 
 /**
@@ -20,25 +21,19 @@ function formatValue(v: string): string {
   return /^-?\d+(\.\d+)?$/.test(v) ? Number(v).toLocaleString("ja-JP") : v;
 }
 
-/** 増減は数値のチップに出し、比べた相手・目標は乗せたときの詳細の枠に出す */
+/** 増減は数値のチップに出し、比べた相手は乗せたときの詳細の枠に、目標は値の下に出す */
 function trendOf(n: KpiNode, fallbackCompareWeek: string): StatTrend | undefined {
-  const now = Number.parseFloat(n.value ?? "");
-  const prev = Number.parseFloat(n.previous ?? "");
-  if (!Number.isFinite(now) || !Number.isFinite(prev) || prev === 0) return undefined;
-  const pct = ((now - prev) / Math.abs(prev)) * 100;
+  const pct = kpiChange(n);
+  if (pct === null) return undefined;
   const week = n.compareWeek ?? fallbackCompareWeek;
 
   const rows: NonNullable<StatTrend["rows"]> = [
-    { label: "増減", value: `${pct >= 0 ? "+" : ""}${pct.toFixed(1)}%` },
+    { label: "増減", value: signedPercent(pct) },
     { label: "比較対象", value: kpiPeriod(n.id,n.unit,week) },
     { label: "その値", value: formatValue(n.previous ?? "") },
   ];
-  if (n.target) {
-    rows.push({ label: "目標", value: `${n.target.value.toLocaleString("ja-JP")} (${n.target.dueWeek})` });
-    if (n.target.value > 0) rows.push({ label: "達成率", value: `${Math.round((now / n.target.value) * 100)}%` });
-  }
   return {
-    label: `${pct >= 0 ? "+" : ""}${pct.toFixed(1)}%`,
+    label: signedPercent(pct),
     rows,
     direction: pct > 0 ? "up" : pct < 0 ? "down" : "flat",
   };
@@ -46,9 +41,8 @@ function trendOf(n: KpiNode, fallbackCompareWeek: string): StatTrend | undefined
 
 function targetText(n: KpiNode): string | null {
   if (!n.target) return null;
-  const now = Number.parseFloat(n.value ?? "");
-  const rate = Number.isFinite(now) && n.target.value > 0 ? ` (達成 ${Math.round((now / n.target.value) * 100)}%)` : "";
-  return `目標 ${n.target.value.toLocaleString("ja-JP")} / ${n.target.dueWeek}${rate}`;
+  const rate = targetRate(n);
+  return `目標 ${n.target.value.toLocaleString("ja-JP")} / ${n.target.dueWeek}${rate === null ? "" : ` (${rate >= 100 ? "達成" : "未達"} ${rate}%)`}`;
 }
 
 /** 見出しの右の小さな矢印。詳細の画面へ飛ぶ (画面の中の移動なので外部リンクの矢印にしない) */
@@ -93,7 +87,7 @@ export function KpiHeadline() {
             <DetailLink href="/strategy/status#kpi" label="経営状況で全指標の一覧を見る" />
             {attention > 0 ? (
               <Link href="/strategy/status#kpi" className="ml-2 align-middle">
-                <StatusBadge tone="warn">要確認 {attention} 件</StatusBadge>
+                <StatusBadge tone="warn">計測の確認 {attention} 件</StatusBadge>
               </Link>
             ) : null}
           </>
@@ -109,7 +103,7 @@ export function KpiHeadline() {
                 value={n.value ? formatValue(n.value) : "判定不能"}
                 tone={n.value ? "neutral" : "warn"}
                 trend={trend}
-                sub={<>{kpiPeriod(n.id,n.unit,summary.week)}{n.compareWeek && trend && <span className="block">比較 {n.compareWeek}{n.id==="site-circulation-rate"?"（21日重複）":""}</span>}{!trend && <span className="block">{targetText(n) ?? n.note}</span>}</>}
+                sub={<>{kpiPeriod(n.id,n.unit,summary.week)}{n.compareWeek && trend && <span className="block">比較 {n.compareWeek}{n.id==="site-circulation-rate"?"（21日重複）":""}</span>}{targetText(n) ? <span className="block">{targetText(n)}</span> : !trend && <span className="block">{n.note}</span>}</>}
               />
             );
           })}

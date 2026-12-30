@@ -10,8 +10,8 @@ import { IG_FONT, IG_HEADLINE_STYLE, IG_SERIES, IgSeriesCard, IgSeriesFrame } fr
 import { type RankingQuizSpec, type ResolvedRankingQuiz } from "./quiz";
 import { to2DigitPrefCode } from "@stats47/area/area-code";
 
-/** 地図下端と出典行 (IgSeriesFooter) の間隔（出典行は下端から約 76px を占める） */
-const FOOTER_CLEARANCE = 90;
+/** 地図下端と出典行 (IgSeriesFooter) の間隔（出典行と「答えは次へ」が下端から約 140px を占める） */
+const FOOTER_CLEARANCE = 180;
 
 const palette = IG_SERIES.quiz;
 /** タイル地図はカード内（白地）に置くので、塗りはカード基準の色（#111 系）で作る */
@@ -19,7 +19,9 @@ const TILE_MASKED_FILL = palette.accent; // 「?」= 伏せた候補（濃い金
 const TILE_REVEALED_FILL = palette.bg; // 順位を明かした県（黄）
 const TILE_DEFAULT_FILL = "#F1F5F9"; // それ以外の県（淡いグレー）
 /** The shared tile map (all47-svg.ts): candidates as "?", revealed ranks, everything else name only. */
-export const HINT_MAP = { width: IMAGE_TILE_LAYOUT.cols * 46, height: IMAGE_TILE_LAYOUT.rows * 46 };
+/** The text has a minimum size, so each cell must be wide enough for a two-character name; the SVG is scaled to fit the card. */
+const HINT_PITCH = 72;
+export const HINT_MAP = { width: IMAGE_TILE_LAYOUT.cols * HINT_PITCH, height: IMAGE_TILE_LAYOUT.rows * HINT_PITCH };
 export function hintTiles(quiz: ResolvedRankingQuiz) {
   const entries = prefectureEntries();
   const names = new Map(entries.map((e) => [to2DigitPrefCode(e.areaCode), prefectureShortName(e.areaName)]));

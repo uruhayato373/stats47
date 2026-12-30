@@ -39,7 +39,7 @@ test("領域と構えの表は ID を出さず、領域名を押すと詳細の�
   const table = page.locator("main table").first();
   await expect(table.getByText(/\b[A-Z][A-Z0-9]*(?:-[A-Z0-9]+)+\b/)).toHaveCount(0);
 
-  const open = page.getByRole("button", { name: "広告", exact: true });
+  const open = page.locator("main").getByRole("button", { name: "広告", exact: true });
   await expect(async () => {
     await open.click();
     await expect(page.getByRole("dialog")).toBeVisible({ timeout: 1_000 });

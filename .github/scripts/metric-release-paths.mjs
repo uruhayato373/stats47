@@ -39,6 +39,7 @@ export const METRIC_RELEASE_KINDS = [
     overlay: false,
     reason: "テーマのトップ (全国) の解説。都道府県×テーマのページの解説と同じく、E2E で確かめるまでは手元から返さない",
   },
+  { id: "area-top-ranks", pattern: String.raw`areas\/[0-9]{5}\/top-ranks\.json`, overlay: true },
   { id: "city-databook", pattern: String.raw`areas\/[0-9]{5}\/cities\/[0-9]{5}\/databook\.json`, overlay: true },
   { id: "city-profile", pattern: String.raw`areas\/[0-9]{5}\/cities\/[0-9]{5}\/profile\.json`, overlay: true },
   { id: "city-industry-leaders", pattern: String.raw`municipalities\/industry-leaders\.json`, overlay: true },

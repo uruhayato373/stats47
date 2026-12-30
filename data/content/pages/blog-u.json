@@ -1,0 +1,859 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "blog:udon-soba-food-culture-prefecture-map",
+      "kind": "blog",
+      "key": "udon-soba-food-culture-prefecture-map",
+      "title": "近畿は家、関東は外食｜生うどん・そばの地図",
+      "href": "/blog/udon-soba-food-culture-prefecture-map",
+      "published": true,
+      "rankingKeys": [
+        "dried-udon-soba-consumption-quantity",
+        "fresh-udon-soba-consumption-quantity",
+        "soba-udon-dining-consumption-expenditure"
+      ],
+      "tagIds": [
+        "tag:t-3808ac45a1de",
+        "tag:t-db3bff9f3e29",
+        "tag:t-df4ca97a1669",
+        "tag:t-ba8e4beb69bf"
+      ]
+    },
+    {
+      "id": "blog:umbrella-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "umbrella-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "傘への支出は5年で東京都区部が2倍超、金沢市は4割減",
+      "href": "/blog/umbrella-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "umbrella-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:umbrella-consumption-quantity-prefecture-gap",
+      "kind": "blog",
+      "key": "umbrella-consumption-quantity-prefecture-gap",
+      "title": "傘を最も買う県はどこ？1位の広島と47位の青森",
+      "href": "/blog/umbrella-consumption-quantity-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "umbrella-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:umbrella-consumption-quantity-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "umbrella-consumption-quantity-rank-shift-prefecture-gap",
+      "title": "傘は広島市が最多でも、支出は東京都区部が首位？",
+      "href": "/blog/umbrella-consumption-quantity-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "umbrella-consumption-expenditure",
+        "umbrella-consumption-quantity"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ume-harvest-volume-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "ume-harvest-volume-top10-overlap-prefecture-gap",
+      "title": "梅の収穫量1位の和歌山県、ぶどうでは何位？",
+      "href": "/blog/ume-harvest-volume-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "grape-harvest-volume",
+        "ume-harvest-volume"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:underwear-group-consumption-expenditure-prefecture-gap",
+      "kind": "blog",
+      "key": "underwear-group-consumption-expenditure-prefecture-gap",
+      "title": "下着類への支出が最も多いのはどの県？",
+      "href": "/blog/underwear-group-consumption-expenditure-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "underwear-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:underwear-group-consumption-expenditure-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "underwear-group-consumption-expenditure-similar-pairs-prefecture-gap",
+      "title": "下着の支出が同水準でも男性用は1,457円違う？",
+      "href": "/blog/underwear-group-consumption-expenditure-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "mens-underwear-group-consumption-expenditure",
+        "underwear-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unemployed-persons-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "unemployed-persons-five-year-change-prefecture-gap",
+      "title": "完全失業者数が全県で減少、大阪府は-18.1%",
+      "href": "/blog/unemployed-persons-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unemployed-persons"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unemployment-rate-municipal-range-prefecture-gap",
+      "kind": "blog",
+      "key": "unemployment-rate-municipal-range-prefecture-gap",
+      "title": "完全失業率、北海道は同じ道内で10.3ポイントの差",
+      "href": "/blog/unemployment-rate-municipal-range-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unemployment-rate-similar-size-cities-basics",
+      "kind": "blog",
+      "key": "unemployment-rate-similar-size-cities-basics",
+      "title": "人口10万市の失業率は最大2.1倍も違う？",
+      "href": "/blog/unemployment-rate-similar-size-cities-basics",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unemployment-rate-top100-municipalities-prefecture-gap",
+      "kind": "blog",
+      "key": "unemployment-rate-top100-municipalities-prefecture-gap",
+      "title": "失業率が高い市区町村は沖縄県と福岡県に多い？",
+      "href": "/blog/unemployment-rate-top100-municipalities-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unemployment-structure",
+      "kind": "blog",
+      "key": "unemployment-structure",
+      "title": "求人が多い県ほど失業率は低いのか",
+      "href": "/blog/unemployment-structure",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "unemployment-rate",
+        "unemployment-rate-man"
+      ],
+      "tagIds": [
+        "tag:employment",
+        "tag:unemployment-rate",
+        "tag:labor-market"
+      ]
+    },
+    {
+      "id": "blog:unemployment-tertiary-industry-link",
+      "kind": "blog",
+      "key": "unemployment-tertiary-industry-link",
+      "title": "東京はサービス業だらけなのに、なぜ失業率が低い？──業種構成という盲点",
+      "href": "/blog/unemployment-tertiary-industry-link",
+      "published": true,
+      "rankingKeys": [
+        "active-job-opening-ratio",
+        "employed-people-ratio-tertiary",
+        "unemployment-rate"
+      ],
+      "tagIds": [
+        "tag:unemployment-rate",
+        "tag:t-c8a7e8ec3f3f",
+        "tag:service-industry",
+        "tag:industrial-structure",
+        "tag:t-c95c0411f5ea"
+      ]
+    },
+    {
+      "id": "blog:unhealthy-period-gender-prefecture-gap",
+      "kind": "blog",
+      "key": "unhealthy-period-gender-prefecture-gap",
+      "title": "不健康期間の男女差はなぜ京都で最大",
+      "href": "/blog/unhealthy-period-gender-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "healthy-life-expectancy-female",
+        "healthy-life-expectancy-male",
+        "life-expectancy-0-female",
+        "life-expectancy-0-male"
+      ],
+      "tagIds": [
+        "tag:health",
+        "tag:medical-care",
+        "tag:welfare",
+        "tag:aging-population"
+      ]
+    },
+    {
+      "id": "blog:university-advancement-capacity",
+      "kind": "blog",
+      "key": "university-advancement-capacity",
+      "title": "大学が多い県ほど進学率は高い?",
+      "href": "/blog/university-advancement-capacity",
+      "published": true,
+      "rankingKeys": [
+        "final-education-university-graduate-school-ratio",
+        "high-school-advancement-rate",
+        "in-pref-university-entrance-ratio-by-highschool-origin",
+        "per-capita-prefectural-income-h27",
+        "university-capacity-index"
+      ],
+      "tagIds": [
+        "tag:universities",
+        "tag:advancement-rate",
+        "tag:capacity-index",
+        "tag:education-inequality",
+        "tag:population-outflow"
+      ]
+    },
+    {
+      "id": "blog:university-advancement-rate-definitions",
+      "kind": "blog",
+      "key": "university-advancement-rate-definitions",
+      "title": "大学進学率はなぜ数え方で動くのか",
+      "href": "/blog/university-advancement-rate-definitions",
+      "published": true,
+      "rankingKeys": [
+        "high-school-advancement-rate",
+        "in-pref-university-entrance-ratio-by-highschool-origin"
+      ],
+      "tagIds": [
+        "tag:universities",
+        "tag:advancement-rate",
+        "tag:t-12410b3840aa",
+        "tag:school-education",
+        "tag:t-beb8f56ae090"
+      ]
+    },
+    {
+      "id": "blog:university-capacity-index-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "university-capacity-index-long-term-prefecture-gap",
+      "title": "大学収容力の県差は48年で14.68倍から5.1倍へ",
+      "href": "/blog/university-capacity-index-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-capacity-index"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-count-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "university-count-four-groups-prefecture-gap",
+      "title": "大学数が少なくても進学の受け皿が広い県はどこ？",
+      "href": "/blog/university-count-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-capacity-index",
+        "university-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-entrants-from-in-prefecture-high-school-turnaround-year-prefecture-gap",
+      "kind": "blog",
+      "key": "university-entrants-from-in-prefecture-high-school-turnaround-year-prefecture-gap",
+      "title": "高校出身の大学入学者数は1985年度が底だったのか",
+      "href": "/blog/university-entrants-from-in-prefecture-high-school-turnaround-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-entrants-from-in-prefecture-high-school"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-entrants-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "university-entrants-size-comparison-prefecture-gap",
+      "title": "大学入学者数は京都府が地元出身者の2.19倍？",
+      "href": "/blog/university-entrants-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-entrants",
+        "university-entrants-from-in-prefecture-high-school"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-graduate-count-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "university-graduate-count-difference-prefecture-gap",
+      "title": "大学卒業者数は熊本県20位、短大就職は40位？",
+      "href": "/blog/university-graduate-count-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-college-graduates-employed",
+        "university-graduate-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-graduates-advancing-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "university-graduates-advancing-rank-shift-prefecture-gap",
+      "title": "大学卒業後の進学者数、沖縄県と徳島県で順位が逆転する？",
+      "href": "/blog/university-graduates-advancing-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "high-school-graduates-advancing",
+        "university-graduates-advancing"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-graduates-employed-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "university-graduates-employed-size-comparison-prefecture-gap",
+      "title": "大学卒の就職者数は短大卒の最大44.91倍に開く",
+      "href": "/blog/university-graduates-employed-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-college-graduates-employed",
+        "university-graduates-employed"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-graduates-job-ratio-share-check-prefecture-gap",
+      "kind": "blog",
+      "key": "university-graduates-job-ratio-share-check-prefecture-gap",
+      "title": "大卒の就職者と無業者、足しても100に届かない差は？",
+      "href": "/blog/university-graduates-job-ratio-share-check-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-graduates-job-ratio",
+        "university-new-graduates-unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-graduates-job-ratio-turnaround-year-prefecture-gap",
+      "kind": "blog",
+      "key": "university-graduates-job-ratio-turnaround-year-prefecture-gap",
+      "title": "大学卒業者の就職率は1999年度に底、2023年度は?",
+      "href": "/blog/university-graduates-job-ratio-turnaround-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-graduates-job-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-new-graduates-unemployment-rate-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "university-new-graduates-unemployment-rate-peak-year-prefecture-gap",
+      "title": "大学新卒の無業者率、ピークから30年でどう減った？",
+      "href": "/blog/university-new-graduates-unemployment-rate-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-new-graduates-unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-new-graduates-unemployment-rate-prefecture-gap",
+      "kind": "blog",
+      "key": "university-new-graduates-unemployment-rate-prefecture-gap",
+      "title": "大卒の無業者率、沖縄と福井で6倍の差",
+      "href": "/blog/university-new-graduates-unemployment-rate-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-new-graduates-unemployment-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-professor-annual-income-prefecture-gap",
+      "kind": "blog",
+      "key": "university-professor-annual-income-prefecture-gap",
+      "title": "大学教授の年収、東京都と宮崎県で1.53倍の差",
+      "href": "/blog/university-professor-annual-income-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-professor-annual-income"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-students-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "university-students-four-groups-prefecture-gap",
+      "title": "大学学生数は多いのに公立が少ない県はどこ？",
+      "href": "/blog/university-students-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "university-students",
+        "university-students-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-students-national-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "university-students-national-four-groups-prefecture-gap",
+      "title": "大学学生数1位の東京都、国立の割合は45位なのか",
+      "href": "/blog/university-students-national-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "national-university-student-ratio",
+        "university-students-national"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-students-private-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "university-students-private-similar-pairs-prefecture-gap",
+      "title": "大学学生数が近い県でも私立の割合は違う？",
+      "href": "/blog/university-students-private-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "private-university-student-ratio",
+        "university-students-private"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:university-students-public-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "university-students-public-four-groups-prefecture-gap",
+      "title": "公立大学の学生数が多い県は、公立の割合も高い？",
+      "href": "/blog/university-students-public-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "public-university-student-ratio",
+        "university-students-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unlicensed-nursery-children-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "unlicensed-nursery-children-count-similar-pairs-prefecture-gap",
+      "title": "認可外保育の利用児童数が近い県、施設数は何施設違う？",
+      "href": "/blog/unlicensed-nursery-children-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unlicensed-nursery-children-count",
+        "unlicensed-nursery-facility-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-rate-40years-crisis",
+      "kind": "blog",
+      "key": "unmarried-rate-40years-crisis",
+      "title": "30代前半の男性、39都道府県で過半数が未婚",
+      "href": "/blog/unmarried-rate-40years-crisis",
+      "published": true,
+      "rankingKeys": [
+        "marriages-per-total-population",
+        "total-fertility-rate",
+        "unmarried-ratio-female-30-34",
+        "unmarried-ratio-male-30-34",
+        "unmarried-ratio-male-45-49"
+      ],
+      "tagIds": [
+        "tag:population",
+        "tag:t-69a2d84ae7bb",
+        "tag:declining-birthrate",
+        "tag:unmarried"
+      ]
+    },
+    {
+      "id": "blog:unmarried-ratio-female-25-29-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "unmarried-ratio-female-25-29-difference-prefecture-gap",
+      "title": "女性の未婚割合、30代前半への下がり幅が最大の県は？",
+      "href": "/blog/unmarried-ratio-female-25-29-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-female-25-29",
+        "unmarried-ratio-female-30-34"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-ratio-female-35-39-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "unmarried-ratio-female-35-39-difference-prefecture-gap",
+      "title": "35〜39歳の未婚割合、男女差が最大の栃木県は？",
+      "href": "/blog/unmarried-ratio-female-35-39-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-female-35-39",
+        "unmarried-ratio-male-35-39"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-ratio-female-40-44-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "unmarried-ratio-female-40-44-difference-prefecture-gap",
+      "title": "40〜44歳の未婚者割合、男女差は茨城県で最大？",
+      "href": "/blog/unmarried-ratio-female-40-44-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-female-40-44",
+        "unmarried-ratio-male-40-44"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-ratio-female-45-49-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "unmarried-ratio-female-45-49-difference-prefecture-gap",
+      "title": "45〜49歳の未婚率、男女差が最大の栃木県は？",
+      "href": "/blog/unmarried-ratio-female-45-49-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-female-45-49",
+        "unmarried-ratio-male-45-49"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-ratio-male-25-29-difference-basics",
+      "kind": "blog",
+      "key": "unmarried-ratio-male-25-29-difference-basics",
+      "title": "25〜29歳の未婚率、男女差が最大の栃木県は？",
+      "href": "/blog/unmarried-ratio-male-25-29-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-female-25-29",
+        "unmarried-ratio-male-25-29"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-ratio-male-40-44-difference-basics",
+      "kind": "blog",
+      "key": "unmarried-ratio-male-40-44-difference-basics",
+      "title": "未婚者割合の男女差が最大の県は？栃木県18.67ポイント",
+      "href": "/blog/unmarried-ratio-male-40-44-difference-basics",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-female-45-49",
+        "unmarried-ratio-male-40-44"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unmarried-ratio-male-40-44-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "unmarried-ratio-male-40-44-number-one-history-prefecture-gap",
+      "title": "未婚者割合の首位は、1980年から2025年でどう動いた？",
+      "href": "/blog/unmarried-ratio-male-40-44-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "unmarried-ratio-male-40-44"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:unoccupied-dwellings-municipal-per-capita-prefecture-gap",
+      "kind": "blog",
+      "key": "unoccupied-dwellings-municipal-per-capita-prefecture-gap",
+      "title": "総数1位の大阪市、人口当たりでは何位か",
+      "href": "/blog/unoccupied-dwellings-municipal-per-capita-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "unoccupied-dwellings"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urban-parks-green-infrastructure",
+      "kind": "blog",
+      "key": "urban-parks-green-infrastructure",
+      "title": "都市公園、1人何m2？",
+      "href": "/blog/urban-parks-green-infrastructure",
+      "published": true,
+      "rankingKeys": [
+        "block-park-count",
+        "urban-park-area-per-person",
+        "urban-park-count-per-100km2"
+      ],
+      "tagIds": [
+        "tag:urban-parks",
+        "tag:green-space",
+        "tag:park-area",
+        "tag:livability",
+        "tag:community-development"
+      ]
+    },
+    {
+      "id": "blog:urban-parks-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "urban-parks-number-one-history-prefecture-gap",
+      "title": "都市公園数の1位は2008年度に北海道から東京都へ替わった？",
+      "href": "/blog/urban-parks-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "urban-parks"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urban-parks-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "urban-parks-top10-overlap-prefecture-gap",
+      "title": "都市公園が多い県は面積も広い？東京都は数で1位、面積で3位",
+      "href": "/blog/urban-parks-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "urban-parks",
+        "urban-parks-area"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urban-planning-area-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "urban-planning-area-rank-shift-prefecture-gap",
+      "title": "山口県は区域13位でも緑地43位？両指標の食い違い",
+      "href": "/blog/urban-planning-area-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "urban-green-space-area",
+        "urban-planning-area"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urban-planning-expenses-prefecture-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "urban-planning-expenses-prefecture-five-year-change-prefecture-gap",
+      "title": "都市計画費、5年で増えた県と減った県はどこ？",
+      "href": "/blog/urban-planning-expenses-prefecture-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "urban-planning-expenses-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urbanization-area-change-direction-basics",
+      "kind": "blog",
+      "key": "urbanization-area-change-direction-basics",
+      "title": "市街化区域が増えた県で調整区域は減ったのか？",
+      "href": "/blog/urbanization-area-change-direction-basics",
+      "published": true,
+      "rankingKeys": [
+        "urbanization-area",
+        "urbanization-control-area-city"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urbanization-control-area-city-top10-overlap-basics",
+      "kind": "blog",
+      "key": "urbanization-control-area-city-top10-overlap-basics",
+      "title": "市街化調整区域は面積と比率で上位が入れ替わる？",
+      "href": "/blog/urbanization-control-area-city-top10-overlap-basics",
+      "published": true,
+      "rankingKeys": [
+        "urbanization-control-area-city",
+        "urbanization-control-area-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:urbanization-control-area-ratio-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "urbanization-control-area-ratio-five-year-change-prefecture-gap",
+      "title": "調整区域の割合、5年で最も減った県はどこ？",
+      "href": "/blog/urbanization-control-area-ratio-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "urbanization-control-area-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:usage-fees-municipal-municipal-per-capita-prefecture-gap",
+      "kind": "blog",
+      "key": "usage-fees-municipal-municipal-per-capita-prefecture-gap",
+      "title": "使用料は人口当たりで見ると順位がどう変わるか",
+      "href": "/blog/usage-fees-municipal-municipal-per-capita-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "usage-fees-municipal"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:usage-fees-municipal-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "usage-fees-municipal-similar-pairs-prefecture-gap",
+      "title": "使用料が並ぶ兵庫県と神奈川県、自主財源額の差は？",
+      "href": "/blog/usage-fees-municipal-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "own-source-revenue-municipal",
+        "usage-fees-municipal"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:usage-fees-prefecture-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "usage-fees-prefecture-rank-shift-prefecture-gap",
+      "title": "沖縄県と山梨県で使用料と手数料の順位が15も違う？",
+      "href": "/blog/usage-fees-prefecture-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "commission-fees-prefecture",
+        "usage-fees-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:use-district-area-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "use-district-area-similar-pairs-prefecture-gap",
+      "title": "用途地域面積が近い県で商業地域は最大3,015ｈａ違う？",
+      "href": "/blog/use-district-area-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "commercial-district-area",
+        "use-district-area"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:usual-workers-secondary-work-peak-year-prefecture-gap",
+      "kind": "blog",
+      "key": "usual-workers-secondary-work-peak-year-prefecture-gap",
+      "title": "仕事は従な有業者は1992年を境に減ったのか",
+      "href": "/blog/usual-workers-secondary-work-peak-year-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "usual-workers-secondary-work"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-budget-share-kakei-long-term-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-budget-share-kakei-long-term-prefecture-gap",
+      "title": "光熱・水道の割合は25年で上がり、差は1.93倍に広がった？",
+      "href": "/blog/utilities-budget-share-kakei-long-term-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "utilities-budget-share-kakei"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-budget-share-kakei-top10-overlap-basics",
+      "kind": "blog",
+      "key": "utilities-budget-share-kakei-top10-overlap-basics",
+      "title": "光熱・水道費の割合が高い市は金額も高いのか",
+      "href": "/blog/utilities-budget-share-kakei-top10-overlap-basics",
+      "published": true,
+      "rankingKeys": [
+        "utilities-budget-share-kakei",
+        "utilities-expenditure-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-expenditure-multi-person-households-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-expenditure-multi-person-households-four-groups-prefecture-gap",
+      "title": "光熱・水道費1位の青森県、食料費は42位？",
+      "href": "/blog/utilities-expenditure-multi-person-households-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "food-expenditure-two-or-more-person-households-kakei-survey",
+        "utilities-expenditure-multi-person-households-kakei"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-expenditure-total-number-one-history-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-expenditure-total-number-one-history-prefecture-gap",
+      "title": "光熱・水道費の1位は25年で7回替わったのか",
+      "href": "/blog/utilities-expenditure-total-number-one-history-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "utilities-expenditure-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-expenditure-total-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-expenditure-total-prefecture-gap",
+      "title": "光熱・水道費が最も重いのは青森県？47県の差を読む",
+      "href": "/blog/utilities-expenditure-total-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "utilities-expenditure-total"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-expenditure-total-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-expenditure-total-rank-shift-prefecture-gap",
+      "title": "光熱・水道費が高い県は上下水道料も高い？",
+      "href": "/blog/utilities-expenditure-total-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "utilities-expenditure-total",
+        "water-sewer-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-private-establishments-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-private-establishments-rank-shift-prefecture-gap",
+      "title": "電気・ガス・水道業は福井県の事業所数46位が従業者数17位に？",
+      "href": "/blog/utilities-private-establishments-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "utilities-private-employees",
+        "utilities-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:utilities-worker-households-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "utilities-worker-households-four-groups-prefecture-gap",
+      "title": "光熱・水道が高い県は住居費も高いのか？",
+      "href": "/blog/utilities-worker-households-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "housing-worker-households",
+        "utilities-worker-households"
+      ],
+      "tagIds": []
+    }
+  ]
+}

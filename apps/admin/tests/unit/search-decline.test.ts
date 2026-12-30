@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 
-import { buildDeclineRows, comparableError, declineFlags, declineHref, filterDecline, findInRecord, parseDeclineState, plainText, relatedCards, shortName, sortDecline, type SearchRecord } from "@/lib/search-decline";
+import { buildDeclineRows, comparableError, decisionIndex, declineFlags, declineHref, filterDecline, findInRecord, nextStep, parseDeclineState, plainText, relatedCards, settling, shortName, sortDecline, statusOf, type SearchRecord } from "@/lib/search-decline";
 
 const rec = (clicks: number, impressions: number, position: number | null = 5): SearchRecord => ({ clicks, impressions, position });
 const none = { before: null, after: null };
@@ -51,7 +51,7 @@ describe("期間・地域・URL の復元", () => {
   });
 
   it("壊れた値は既定に戻す", () => {
-    expect(parseDeclineState({ before: "../x", flag: "toString", region: "abc", sort: "x", p: "-2", url: "//evil.example" })).toEqual({ before: null, after: null, flag: null, region: null, surface: null, q: "", sort: "impact", page: 1, url: null });
+    expect(parseDeclineState({ before: "../x", flag: "toString", status: "toString", region: "abc", sort: "x", p: "-2", url: "//evil.example" })).toEqual({ before: null, after: null, flag: null, status: null, region: null, surface: null, q: "", sort: "impact", page: 1, url: null });
   });
 
   it("地域は県内版だけ、national は県を持たないページだけに絞る", () => {
@@ -94,5 +94,55 @@ describe("過去の判断と原票の逆引き", () => {
   it("短い指標名では引かない (「人口」で全部の原票が当たるのを防ぐ)", () => {
     expect(shortName("人口の市区町村ランキング")).toBeNull();
     expect(shortName("製造品出荷額等（総額）の市区町村ランキング")).toBe("製造品出荷額");
+  });
+});
+
+describe("対応の状況", () => {
+  const loss = { date: "2026-12-25", body: "|パス|クリック|処置と理由|\n|---|---:|---|\n|/blog/a|450→80|12/23更新（#1481）。1/24の判定まで変更しない|\n\n|パス|処置|根拠|\n|---|---|---|\n|/ranking/b|変更しない（需要・季節を照合）|x|\n|/ranking/c|年を更新|x|" };
+  const ctr = { date: "2026-12-26", body: "|#|URL|判定|理由|\n|---:|---|---|---|\n|1|`/blog/a`|見送り|x|\n|2|`/ranking/c`|見送り|x|\n\n|#|URL|仮説|変更|\n|---|---|---|---|\n|3|`/blog/d`|x|題に首位を追加|\n\n本文で /blog/e に触れる" };
+  const index = decisionIndex([loss, ctr]);
+  const at = (path: string, today = "2026-12-29") => statusOf(index.get(path) ?? [], today);
+
+  it("更新済みのページは、別の点検の「見送り」が後にあっても判定日まで判定待ちにする", () => {
+    expect(at("/blog/a")).toMatchObject({ state: "waiting", decision: { until: "2027-01-24" } });
+    expect(at("/blog/a", "2027-01-24").state).toBe("waiting");
+  });
+
+  it("判定日を過ぎたら未対応へ戻し、見直すことを示す", () => {
+    const status = at("/blog/a", "2027-01-25");
+    expect(status).toMatchObject({ state: "todo", expired: true });
+    expect(nextStep({ flags: ["impressions"] }, status)).toContain("見直す");
+  });
+
+  it("変えないと決めたページは様子見、残った作業は未対応、変えたページは判定待ち", () => {
+    expect(at("/ranking/b").state).toBe("watch");
+    expect(at("/ranking/c")).toMatchObject({ state: "todo", decision: { text: "年を更新" } });
+    expect(at("/blog/d").state).toBe("waiting");
+  });
+
+  it("本文で触れただけ・記録の無いページは未対応で、減り方ごとの確かめ方を出す", () => {
+    expect(at("/blog/e")).toEqual({ state: "todo", decision: null, expired: false });
+    expect(nextStep({ flags: ["ctr"] }, at("/blog/e"))).toContain("題と冒頭");
+  });
+
+  it("日付の無い判断は 28 日で見直しに戻す", () => {
+    expect(at("/ranking/b", "2027-01-22").state).toBe("watch");
+    expect(at("/ranking/b", "2027-01-23").state).toBe("todo");
+  });
+
+  it("状況の絞り込みはリンクから復元でき、知らない値は無視する", () => {
+    const state = parseDeclineState({ status: "todo" });
+    expect(declineHref(state)).toContain("status=todo");
+    expect(parseDeclineState({ status: "x" }).status).toBeNull();
+  });
+
+  it("公開・更新から 28 日の記事は、記録に残った作業があっても判定待ち。過ぎた記事は見直しに出さない", () => {
+    const today = "2026-12-29";
+    const wait = settling({ publishedAt: "2026-03-27", updatedAt: "2026-12-26" }, today);
+    expect(wait).toEqual({ state: "waiting", text: "2026-12-26 に更新。2027-01-23 から見る", until: "2027-01-22" });
+    expect(statusOf([...(index.get("/ranking/c") ?? []), wait!], today).state).toBe("waiting");
+    expect(settling({ publishedAt: "2026-12-28" }, today)?.text).toContain("公開");
+    expect(settling({ publishedAt: "2026-03-27", updatedAt: "2026-12-01" }, today)).toBeNull();
+    expect(settling({}, today)).toBeNull();
   });
 });

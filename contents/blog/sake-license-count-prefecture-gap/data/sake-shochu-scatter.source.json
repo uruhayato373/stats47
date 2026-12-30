@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "sake-license-count",
+  "yKey": "shochu-license-count",
+  "year": "2024",
+  "source": "r2:app/stats/{sake-license-count,shochu-license-count}/values.json",
+  "pearsonR": -0.14,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 清酒の製造免許場の数・縦軸 単式蒸留焼酎の製造免許場の数) で計算した",
+  "upstream": "国税庁「国税庁統計年報」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "sake-license-count",
+      "year": "2024年度",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "shochu-license-count",
+      "year": "2024年度",
+      "proof": "values"
+    }
+  }
+}

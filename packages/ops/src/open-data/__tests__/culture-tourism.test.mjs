@@ -103,8 +103,8 @@ test('宗教年鑑: 総数と合わない・日付が違う表は取り込まな
   assert.throws(() => parseShukyoNenkan({ tablePage: shukyoText(), datePage: '令和 5 年 12 月 31 日現在' }), /令和6年12月31日現在/);
 });
 
-test('12 指標は取得定義・台帳・指標定義でつながり、温泉の外す年度は定義の年の範囲に収まる', () => {
-  assert.equal(METRIC_KEYS.length, 12);
+test('16 指標は取得定義・台帳・指標定義でつながり、温泉の外す年度は定義の年の範囲に収まる', () => {
+  assert.equal(METRIC_KEYS.length, 16);
   const catalog = loadCatalog(ROOT);
   for (const key of METRIC_KEYS) {
     const config = METRICS_REGISTRY[key];

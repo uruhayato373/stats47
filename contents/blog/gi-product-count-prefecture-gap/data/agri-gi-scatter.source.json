@@ -1,0 +1,23 @@
+{
+  "kind": "scatter",
+  "xKey": "agricultural-output",
+  "yKey": "gi-product-count",
+  "year": "x:2024/y:2026",
+  "source": "r2:app/stats/{agricultural-output,gi-product-count}/values.json",
+  "pearsonR": 0.58,
+  "formula": "ピアソンの積率相関係数。47都道府県の点 (横軸 農業産出額・縦軸 GI産品の数) で計算した",
+  "upstream": "社会・人口統計体系、農林水産省「地理的表示 登録産品一覧」",
+  "fetchedAt": "2026-12-29",
+  "axes": {
+    "x": {
+      "metricKey": "agricultural-output",
+      "year": "2024年",
+      "proof": "values"
+    },
+    "y": {
+      "metricKey": "gi-product-count",
+      "year": "2026年",
+      "proof": "values"
+    }
+  }
+}

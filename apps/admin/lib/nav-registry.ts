@@ -52,7 +52,7 @@ export type WorkEntry = { label: string; href: string; screens: readonly NavItem
 
 /**
  * 左メニューの最上部に置く 5 つの作業の入口 (TRAFFIC-ADMIN-01)。画面は増やさず、下の領域のメニューにある画面を作業の順に束ねる。
- * 領域のメニューは今までどおり全部残す。現在地 (パンくず) は領域の側だけで決める。
+ * 領域のメニューは全部残し、普段は見出しだけに畳む (openGroupTitle)。現在地 (パンくず) は領域の側だけで決める。
  */
 export const WORK_ENTRIES: readonly WorkEntry[] = [
   {
@@ -173,4 +173,32 @@ export function isNavItemActive(
   allHrefs: readonly string[],
 ): boolean {
   return isActive(pathname, searchParams, href) && !hasMoreSpecificMatch(pathname, href, allHrefs);
+}
+
+/** 開いた状態で描く領域の見出し。作業の入口に出ている画面では、同じ項目を二重に見せないために null (全部畳む) */
+export function openGroupTitle(
+  pathname: string,
+  searchParams: Pick<URLSearchParams, "get">,
+  groups: readonly NavGroup[] = NAV_GROUPS,
+  work: readonly WorkEntry[] = WORK_ENTRIES,
+): string | null {
+  if (work.some((entry) => entry.screens.some((screen) => isWorkScreenActive(pathname, searchParams, screen.href)))) return null;
+  return navTrail(pathname, searchParams, groups)[0]?.label ?? null;
+}
+
+/** 検索中は枝の中も一段にし、項目名・領域・URL から直接開けるようにする。 */
+export function filterNav(groups: readonly NavGroup[], query: string): readonly NavGroup[] {
+  const normalize = (s: string) => s.normalize("NFKC").toLowerCase();
+  const terms = normalize(query).trim().split(/\s+/);
+  if (!terms[0]) return groups;
+  return groups.flatMap((group) => {
+    const items = group.items.flatMap((entry) => {
+      const children = isBranch(entry) ? entry.children : [entry];
+      return children.filter((item) => {
+        const text = normalize([group.title, entry.label, item.label, item.href].join(" "));
+        return terms.every((term) => text.includes(term));
+      });
+    });
+    return items.length ? [{ ...group, items }] : [];
+  });
 }

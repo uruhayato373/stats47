@@ -42,6 +42,7 @@ import { themeHref } from '@/features/theme-dashboard/config/theme-urls';
 
 import { MIN_INDEXABLE_TAG_ARTICLES, UrlPolicy } from '@/lib/url-policy';
 
+import { AREA_CHILD_PAGES } from '@/config/area-child-pages';
 import { BLOG_SLUG_REDIRECTS } from '@/config/blog-redirects';
 import { isCityThemeIndexable } from '@/config/city-theme-index-stage';
 import { FINANCE_GUIDE_PATH } from '@/config/local-finance-guide';
@@ -170,6 +171,14 @@ const AREA_PAGES: MetadataRoute.Sitemap = [
     changeFrequency: 'weekly' as const,
     priority: 0.8,
   })),
+  // 県のページから分けた子ページ (全国1位・特産品と食・データブック)
+  ...PREFECTURE_AREA_CODES.flatMap((code) =>
+    AREA_CHILD_PAGES.map((page) => ({
+      url: `${BASE_URL}${hrefFor(page.route, { areaCode: code })}`,
+      changeFrequency: 'weekly' as const,
+      priority: 0.7,
+    }))
+  ),
   // /areas/[code]/[themeSlug] — Type A テーマ（都道府県単位）× 47 県
   ...PREFECTURE_AREA_CODES.flatMap((code) =>
     TYPE_A_THEME_SLUGS.map((slug) => ({

@@ -242,9 +242,129 @@
       "count": 47
     },
     {
-      "key": "blog",
+      "key": "blog-2",
       "kind": "blog",
-      "count": 1101
+      "count": 3
+    },
+    {
+      "key": "blog-a",
+      "kind": "blog",
+      "count": 226
+    },
+    {
+      "key": "blog-b",
+      "kind": "blog",
+      "count": 137
+    },
+    {
+      "key": "blog-c",
+      "kind": "blog",
+      "count": 393
+    },
+    {
+      "key": "blog-d",
+      "kind": "blog",
+      "count": 231
+    },
+    {
+      "key": "blog-e",
+      "kind": "blog",
+      "count": 234
+    },
+    {
+      "key": "blog-f",
+      "kind": "blog",
+      "count": 290
+    },
+    {
+      "key": "blog-g",
+      "kind": "blog",
+      "count": 213
+    },
+    {
+      "key": "blog-h",
+      "kind": "blog",
+      "count": 262
+    },
+    {
+      "key": "blog-i",
+      "kind": "blog",
+      "count": 133
+    },
+    {
+      "key": "blog-j",
+      "kind": "blog",
+      "count": 111
+    },
+    {
+      "key": "blog-k",
+      "kind": "blog",
+      "count": 113
+    },
+    {
+      "key": "blog-l",
+      "kind": "blog",
+      "count": 146
+    },
+    {
+      "key": "blog-m",
+      "kind": "blog",
+      "count": 276
+    },
+    {
+      "key": "blog-n",
+      "kind": "blog",
+      "count": 240
+    },
+    {
+      "key": "blog-o",
+      "kind": "blog",
+      "count": 182
+    },
+    {
+      "key": "blog-p",
+      "kind": "blog",
+      "count": 503
+    },
+    {
+      "key": "blog-q",
+      "kind": "blog",
+      "count": 3
+    },
+    {
+      "key": "blog-r",
+      "kind": "blog",
+      "count": 203
+    },
+    {
+      "key": "blog-s",
+      "kind": "blog",
+      "count": 440
+    },
+    {
+      "key": "blog-t",
+      "kind": "blog",
+      "count": 270
+    },
+    {
+      "key": "blog-u",
+      "kind": "blog",
+      "count": 63
+    },
+    {
+      "key": "blog-v",
+      "kind": "blog",
+      "count": 60
+    },
+    {
+      "key": "blog-w",
+      "kind": "blog",
+      "count": 161
+    },
+    {
+      "key": "blog-y",
+      "kind": "blog",
+      "count": 59
     },
     {
       "key": "category",
@@ -289,22 +409,22 @@
     {
       "key": "ranking-a",
       "kind": "ranking",
-      "count": 1603
+      "count": 1609
     },
     {
       "key": "ranking-f",
       "kind": "ranking",
-      "count": 2060
+      "count": 2069
     },
     {
       "key": "ranking-o",
       "kind": "ranking",
-      "count": 2449
+      "count": 2456
     },
     {
       "key": "survey",
       "kind": "survey",
-      "count": 180
+      "count": 181
     },
     {
       "key": "tag",
@@ -337,6 +457,11 @@
       "from": "geo:population-flood-risk",
       "to": "blog:2050-population-flood-exposure",
       "relation": "explains"
+    },
+    {
+      "from": "geo:population-flood-risk",
+      "to": "ranking:flood-zone-population-share",
+      "relation": "uses"
     },
     {
       "from": "geo:population-flood-risk",
@@ -2542,6 +2667,11 @@
       "from": "ranking:flood-damage-general-assets",
       "to": "theme:safety",
       "relation": "contains"
+    },
+    {
+      "from": "ranking:flood-zone-population-share",
+      "to": "geo:population-flood-risk",
+      "relation": "geo"
     },
     {
       "from": "ranking:floor-area-new-owner-dwelling",

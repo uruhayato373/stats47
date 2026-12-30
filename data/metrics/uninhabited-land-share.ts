@@ -58,5 +58,5 @@ export const uninhabitedLandShare: MetricConfig = {
   },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "国土数値情報の位置・区画のデータから計算した派生値で、統計調査そのものの集計表ではないため",
-  "isActive": false,
+  "isActive": true,
 };

@@ -16,7 +16,10 @@ import "dotenv/config";
  *   NODE_OPTIONS='--conditions react-server' R2_PUBLIC_FETCH_URL=<公開 R2 の URL> \
  *   CLAUDE_CLI_BIN=$HOME/.local/bin/claude npx tsx packages/ai-content/src/scripts/generate-area-theme-commentary.ts \
  *     --themes manufacturing,aging-society|overview [--areas 13000,23000 | --national] [--model claude-sonnet] [--critic claude-sonnet|none]
- *     [--retries 2] [--concurrency 4] [--force] [--dry-run] [--report <file>]
+ *     [--chapters] [--retries 2] [--concurrency 4] [--force] [--dry-run] [--report <file>]
+ *
+ * `--chapters` は章ごとの解説 (`chapters`) を足す。既にある summary・faq は書き直さず、今の配信値の監査に落ちるときだけ書き直す。
+ * 章は 1 つずつ監査と独立審査にかけ、直しても通らない章だけを外して書く。
  */
 import fs from "node:fs";
 import path from "node:path";
@@ -31,11 +34,16 @@ import { rankingR2Key } from "@stats47/r2-storage/keys";
 import {
   AREA_OVERVIEW_HIGHLIGHTS_PER_GROUP,
   AREA_OVERVIEW_THEME_KEY,
+  areaThemeChapterPlans,
+  auditAreaThemeChapters,
   auditAreaThemeCommentary,
   buildAreaOverviewFacts,
+  buildAreaThemeChapterFacts,
   buildAreaThemeFacts,
   nationalSeriesToValuesInput,
   parseAreaThemeCommentary,
+  type AreaThemeChapterCommentary,
+  type AreaThemeChapterPlan,
   type AreaThemeCommentary,
   type AreaThemeFacts,
   type AreaThemeMetricInput,
@@ -49,9 +57,14 @@ import { callClaudeCli } from "../services/claude-cli-runner";
 import {
   AREA_THEME_COMMENTARY_SYSTEM_PROMPT,
   AREA_THEME_CRITIC_SYSTEM_PROMPT,
+  buildAreaThemeChapterPrompt,
   buildAreaThemeCommentaryPrompt,
   buildAreaThemeCriticPrompt,
+  parseAreaThemeChapterOutput,
+  parseAreaThemeChapterVerdict,
   parseAreaThemeCommentaryOutput,
+  selectChapterMetrics,
+  type AreaThemeChapterText,
   type AreaThemeCommentaryRevision,
 } from "../services/prompts/area-theme-commentary-prompt";
 import { parseMunicipalityCriticVerdict } from "../services/prompts/municipality-commentary-prompt";
@@ -71,6 +84,7 @@ interface Options {
   retries: number;
   concurrency: number;
   force: boolean;
+  chapters: boolean;
   dryRun: boolean;
   report: string | null;
 }
@@ -99,6 +113,7 @@ function parseArgs(argv: string[]): Options {
     retries: Number(get("--retries") ?? 2),
     concurrency: Math.max(1, Number(get("--concurrency") ?? 4)),
     force: argv.includes("--force"),
+    chapters: argv.includes("--chapters"),
     dryRun: argv.includes("--dry-run"),
     report: get("--report") ?? null,
   };
@@ -137,9 +152,22 @@ interface ThemeInputs {
   title: string;
   metrics: AreaThemeMetricInput[];
   metricText: string[];
+  /** --chapters のときだけ。章の構成と、章に並ぶ指標 (context も含む) の配信値・定義文 */
+  chapters: { plans: AreaThemeChapterPlan[]; sources: Map<string, { values: AreaThemeValuesInput; text: string[] }> } | null;
 }
 
-async function loadTheme(themeKey: string, national: boolean): Promise<ThemeInputs> {
+async function loadChapters(themeKey: string): Promise<ThemeInputs["chapters"]> {
+  const plans = areaThemeChapterPlans(THEME_CATALOGS[themeKey]);
+  const sources = new Map<string, { values: AreaThemeValuesInput; text: string[] }>();
+  for (const rankingKey of new Set(plans.flatMap((plan) => plan.metrics.map((metric) => metric.rankingKey)))) {
+    const values = (await fetchR2Json(rankingR2Key(rankingKey, "values"))) as AreaThemeValuesInput | null;
+    if (values) sources.set(rankingKey, { values, text: await metricTextOf(rankingKey) });
+    else process.stdout.write(`  [skip-metric] ${themeKey}/${rankingKey}: 配信されていない\n`);
+  }
+  return { plans, sources };
+}
+
+async function loadTheme(themeKey: string, national: boolean, withChapters: boolean): Promise<ThemeInputs> {
   const catalog = THEME_CATALOGS[themeKey];
   const main = catalog.metrics.filter((m) => m.role !== "context");
   const metrics: AreaThemeMetricInput[] = [];
@@ -162,7 +190,7 @@ async function loadTheme(themeKey: string, national: boolean): Promise<ThemeInpu
       process.stdout.write(`  [skip-metric] ${themeKey}/${m.rankingKey}: ${e instanceof Error ? e.message : String(e)}\n`);
     }
   }
-  return { title: catalog.title, metrics, metricText };
+  return { title: catalog.title, metrics, metricText, chapters: withChapters ? await loadChapters(themeKey) : null };
 }
 
 interface PairResult {
@@ -174,6 +202,8 @@ interface PairResult {
   inputTokens: number;
   outputTokens: number;
   costUsd: number;
+  /** --chapters のとき: 章の事実がある章の数・書いた章・外した章と理由 */
+  chapters?: { eligible: number; written: string[]; dropped: Record<string, string[]> };
 }
 
 /** 県のトップの解説の事実。県のデータブックから、ページの「特徴」と同じ選定関数で上位・下位を取る */
@@ -201,10 +231,101 @@ function printFacts(label: string, facts: AreaThemeFacts): void {
   }
 }
 
+type CallRecorder = (call: Awaited<ReturnType<typeof callClaudeCli>>) => void;
+/** 1 回の prompt で書かせる章の数。多いと 1 章ごとの読み取りが浅くなる */
+const CHAPTERS_PER_CALL = 5;
+
+/** 監査と独立審査を通った章だけを返す。summary と faq は変えない */
+async function writeChapters(
+  base: AreaThemeCommentary,
+  facts: AreaThemeFacts,
+  chapterInputs: NonNullable<ThemeInputs["chapters"]>,
+  opts: Options,
+  record: CallRecorder,
+): Promise<{ chapters: AreaThemeChapterCommentary[]; outcome: NonNullable<PairResult["chapters"]> }> {
+  const all = buildAreaThemeChapterFacts({ areaCode: base.areaCode, plans: chapterInputs.plans, sources: chapterInputs.sources })
+    .map(selectChapterMetrics)
+    // 関係も推移も言えない章 (値が 1 つだけ) は書かない
+    .filter((chapter) => chapter.metrics.length >= 2 || chapter.metrics.some((metric) => metric.trend));
+  const accepted = new Map<string, AreaThemeChapterCommentary>();
+  const dropped: Record<string, string[]> = {};
+  const inOrder = () => all.flatMap((chapter) => accepted.get(chapter.key) ?? []);
+  const label = `${base.themeKey}/${base.areaCode}`;
+
+  for (let start = 0; start < all.length; start += CHAPTERS_PER_CALL) {
+    let pending = all.slice(start, start + CHAPTERS_PER_CALL);
+    let previous: AreaThemeChapterText[] = [];
+    let problems: Record<string, string[]> = {};
+    for (let attempt = 0; attempt <= opts.retries && pending.length > 0; attempt++) {
+      const author = await callClaudeCli({
+        model: opts.model,
+        prompt: buildAreaThemeChapterPrompt(facts, pending, base.summary, attempt > 0 ? { previous, problems } : undefined),
+        systemPrompt: AREA_THEME_COMMENTARY_SYSTEM_PROMPT,
+        effort: EFFORT,
+        maxThinking: MAX_THINKING,
+      });
+      record(author);
+      problems = {};
+      try {
+        previous = parseAreaThemeChapterOutput(author.text).filter((entry) => pending.some((chapter) => chapter.key === entry.key));
+      } catch (e) {
+        for (const chapter of pending) problems[chapter.key] = [`JSON の形が違う: ${e instanceof Error ? e.message : String(e)}`];
+        continue;
+      }
+      // 出力から外した章は「言えることが無い」という判断なので、書かせ直さない
+      for (const chapter of pending) if (!previous.some((entry) => entry.key === chapter.key)) dropped[chapter.key] = ["書き手が外した"];
+      const drafts = previous.map((entry): AreaThemeChapterCommentary => ({
+        ...entry,
+        basedOn: (pending.find((chapter) => chapter.key === entry.key)?.metrics ?? []).map(({ rankingKey, yearCode }) => ({ rankingKey, yearCode })),
+      }));
+      const audit = auditAreaThemeChapters([...inOrder(), ...drafts], { ...facts, chapters: all }, base.summary);
+      for (const draft of drafts) if (audit[draft.key]) problems[draft.key] = audit[draft.key];
+      const audited = drafts.filter((draft) => !problems[draft.key]);
+      if (audited.length > 0 && opts.critic !== "none") {
+        const critic = await callClaudeCli({
+          model: opts.critic,
+          prompt: buildAreaThemeCriticPrompt(
+            facts,
+            { summary: base.summary, faq: base.faq, chapters: audited.map(({ key, body }) => ({ key, body })) },
+            all.filter((chapter) => audited.some((draft) => draft.key === chapter.key)),
+          ),
+          systemPrompt: AREA_THEME_CRITIC_SYSTEM_PROMPT,
+          effort: EFFORT,
+          maxThinking: MAX_THINKING,
+        });
+        record(critic);
+        let verdict: Record<string, string[]>;
+        try {
+          verdict = parseAreaThemeChapterVerdict(critic.text, audited.map((draft) => draft.key));
+        } catch (e) {
+          // 審査の結果が読めない章は通さない
+          verdict = Object.fromEntries(audited.map((draft) => [draft.key, [`審査の出力が読めない: ${e instanceof Error ? e.message : String(e)}`]]));
+        }
+        Object.assign(problems, verdict);
+      }
+      for (const draft of audited) if (!problems[draft.key]) accepted.set(draft.key, draft);
+      for (const [key, reasons] of Object.entries(problems))
+        process.stdout.write(`  [chapter] ${label}/${key} attempt ${attempt + 1}: ${reasons.join(" / ")}\n`);
+      pending = pending.filter((chapter) => problems[chapter.key]);
+    }
+    for (const chapter of pending) dropped[chapter.key] = problems[chapter.key] ?? ["不明"];
+  }
+  const chapters = inOrder();
+  return { chapters, outcome: { eligible: all.length, written: chapters.map((chapter) => chapter.key), dropped } };
+}
+
+function writeCommentary(outFile: string, content: AreaThemeCommentary): void {
+  fs.mkdirSync(path.dirname(outFile), { recursive: true });
+  fs.writeFileSync(outFile, `${JSON.stringify(content, null, 2)}\n`, "utf8");
+}
+
 async function processPair(theme: string, area: string, inputs: ThemeInputs | null, opts: Options): Promise<PairResult> {
   const result: PairResult = { theme, area, status: "failed", reason: "", calls: 0, inputTokens: 0, outputTokens: 0, costUsd: 0 };
   const outFile = path.join(OUT_DIR, theme, `${area}.json`);
-  if (!opts.force && !opts.dryRun && fs.existsSync(outFile)) return { ...result, status: "skipped", reason: "既にある (--force で書き直す)" };
+  const existing =
+    opts.chapters && inputs?.chapters && fs.existsSync(outFile) ? parseAreaThemeCommentary(JSON.parse(fs.readFileSync(outFile, "utf8"))) : null;
+  if (existing?.chapters && !opts.force && !opts.dryRun) return { ...result, status: "skipped", reason: "章の解説が既にある (--force で書き直す)" };
+  if (!existing && !opts.force && !opts.dryRun && fs.existsSync(outFile)) return { ...result, status: "skipped", reason: "既にある (--force で書き直す)" };
   let facts: AreaThemeFacts;
   let metricText: string[];
   if (inputs) {
@@ -223,6 +344,22 @@ async function processPair(theme: string, area: string, inputs: ThemeInputs | nu
     result.outputTokens += r.usage.outputTokens;
     result.costUsd += r.costUsd;
   };
+  /** 章を足して書く。章を扱わない呼び出しでは summary と faq だけを書く */
+  const finish = async (base: AreaThemeCommentary, reason: string): Promise<PairResult> => {
+    if (!inputs?.chapters) {
+      writeCommentary(outFile, base);
+      return { ...result, status: "written", reason };
+    }
+    const { chapters, outcome } = await writeChapters(base, facts, inputs.chapters, opts, record);
+    writeCommentary(outFile, chapters.length > 0 ? { ...base, chapters } : base);
+    return { ...result, status: "written", reason: `${reason}・章 ${chapters.length}/${outcome.eligible}`, chapters: outcome };
+  };
+  if (existing && !opts.dryRun) {
+    const { chapters: _replaced, ...base } = existing;
+    const { blockers } = auditAreaThemeCommentary(base, facts, metricText);
+    if (blockers.length === 0) return finish(base, "本文は既存のまま");
+    process.stdout.write(`  [audit] ${theme}/${area} 既存の本文を書き直す: ${blockers.join(" / ")}\n`);
+  }
   let revision: AreaThemeCommentaryRevision | undefined;
   for (let attempt = 0; attempt <= opts.retries; attempt++) {
     const prompt = buildAreaThemeCommentaryPrompt(facts, revision);
@@ -264,9 +401,7 @@ async function processPair(theme: string, area: string, inputs: ThemeInputs | nu
         continue;
       }
     }
-    fs.mkdirSync(path.dirname(outFile), { recursive: true });
-    fs.writeFileSync(outFile, `${JSON.stringify(content, null, 2)}\n`, "utf8");
-    return { ...result, status: "written", reason: `attempt ${attempt + 1}` };
+    return finish(content, `attempt ${attempt + 1}`);
   }
   return { ...result, status: "rejected" };
 }
@@ -284,7 +419,7 @@ async function main(): Promise<void> {
       continue;
     }
     if (opts.areas?.includes(NATIONAL_AREA_CODE) && !isNational) throw new Error("全国 (00000) は県と混ぜずに --national で渡す");
-    const inputs = await loadTheme(theme, isNational);
+    const inputs = await loadTheme(theme, isNational, opts.chapters && !isNational);
     const first = inputs.metrics[0]?.values.partitions[0]?.values ?? [];
     const areas = opts.areas ?? first.map((v) => v.areaCode).filter((code) => isPrefectureAreaCode(code)).sort();
     for (const area of areas) pairs.push({ theme, area, inputs });
@@ -315,6 +450,11 @@ async function main(): Promise<void> {
     `\n=== 完了: 書いた ${count("written")} / 監査・審査で不合格 ${count("rejected")} / 失敗 ${count("failed")} / 飛ばした ${count("skipped")} ===\n` +
       `tokens: input ${sum("inputTokens")} / output ${sum("outputTokens")} / cost(API換算) $${sum("costUsd").toFixed(3)}\n`,
   );
+  if (opts.chapters) {
+    const outcomes = results.flatMap((r) => r.chapters ?? []);
+    const total = (pick: (o: (typeof outcomes)[number]) => number) => outcomes.reduce((a, o) => a + pick(o), 0);
+    process.stdout.write(`章: 書いた ${total((o) => o.written.length)} / 外した ${total((o) => Object.keys(o.dropped).length)} / 対象 ${total((o) => o.eligible)}\n`);
+  }
   if (opts.report) fs.writeFileSync(opts.report, `${JSON.stringify({ startedAt: new Date().toISOString(), opts, results }, null, 2)}\n`);
   if (!opts.dryRun && count("written") === 0) process.exitCode = 1;
 }

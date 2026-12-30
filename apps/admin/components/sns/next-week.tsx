@@ -204,7 +204,7 @@ export function NextWeek({
           選定元の実績
         </Link>
       }
-      description="初週の計測後に1回だけ制作。Xは昼と夜に地図、Instagramは夜に家計調査の順位動画を用意します。日本時間で表示しています。"
+      description="自動制作は停止中です。登録済みの案がある場合だけ、内容を確認して承認できます。日本時間で表示しています。"
     >
       {error ? (
         <p role="alert">{error}</p>
@@ -214,7 +214,7 @@ export function NextWeek({
             初週の集計確認　{count} / 21本　　題材候補　{total}件
           </p>
           <p>
-            1月3〜13日の朝に確認し、集計と欠測の再確認が終わった翌日から7日分を組みます。制作前の候補や未承認の案は配信しません。
+            2026年12月28日に自動制作を止め、見せ方の違う動画の見本作りに切り替えました。12月の21本の計測は続けています。
           </p>
           <Link className="underline" href="/ops/mac-schedule">
             朝の実行記録を確認

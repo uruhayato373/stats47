@@ -58,5 +58,5 @@ export const risingResidentialLandPointShare: MetricConfig = {
   },
   "surveyScope": "not-applicable",
   "surveyScopeReason": "地価公示の地点ごとの価格から計算した派生値で、統計調査そのものの集計表ではないため",
-  "isActive": false,
+  "isActive": true,
 };

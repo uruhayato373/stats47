@@ -3,12 +3,23 @@
 投稿済み全件。`posted_at` 降順。
 スクリプトで自動生成 — 手編集しない (`sns-posts-store.cjs` が `insert()`/`updateById()` のたびに再生成)。
 
-**768 件** (最終更新: 2026-12-25)
+**779 件** (最終更新: 2026-12-29)
 
 | 日付 | 媒体 | コンテンツ | キャプション | URL |
 |---|---|---|---|---|
+| 2026-12-29 | 📸 Instagram | buzz-map/motion-region-kinki | 江若鉄道、篠山線、淡路交通。 近畿で1950年より後に消えた線路です。名前を覚えている路線はありますか？  くわしい数字… | [🔗](https://www.instagram.com/p/Dhh4QTQlhZk/) |
+| 2026-12-29 | ▶️ YouTube | theme/finance-black-but-tight | 赤字のまちはゼロ。なのに、なぜ財政難？｜全国1,741市区町村の決算でわかる3つの数字 | [🔗](https://www.youtube.com/watch?v=1w4Hr65GKTM) |
+| 2026-12-28 | 📸 Instagram | buzz-map/motion-local-34 | 広島県の人口を山の高さにしました。 2050年の推計では、いま人が住む1km四方の区画の21%で人口が0になります。  … | [🔗](https://www.instagram.com/reel/DhghwFyuEsK/) |
+| 2026-12-26 | 𝕏 X | buzz-map/dec26-shrine-count | 初詣を前に、神社の数を地図にしました。 宗教法人の神社が4,000社を超えるのは新潟県だけ。4,656社で、2位の兵庫県… | [🔗](https://x.com/stats47jp373/status/2136779054665572661) |
+| 2026-12-26 | 𝕏 X | buzz-map/dec26-temple-count | お寺の数が最も多いのは愛知県の4,480か所。 宗教法人の寺院が3,000か所以上あるのは愛知、大阪、兵庫、滋賀の4府県… | [🔗](https://x.com/stats47jp373/status/2136662033248436441) |
+| 2026-12-25 | 𝕏 X | buzz-map/dec26-sports-participation-rate-skiing | スキーやスノーボードをした人の割合は、北海道8.3%、長野7.8%。 2021年調査で5%以上だったのは5道県。ゲレンデ… | [🔗](https://x.com/stats47jp373/status/2136416674366787776) |
 | 2026-12-25 | 📸 Instagram | ranking/yellowtail-consumption-quantity | ぶりの年間購入量。富山市を65g差で抜いたのは？  2024年の首位は富山市で3,040g。翌年は前年3位の街が2,31… | [🔗](https://www.instagram.com/reel/DhXine3w7CM/) |
+| 2026-12-25 | 𝕏 X | buzz-map/dec26-forest-area-ratio | 県の面積の8割以上が森林だったのは、高知県だけ。 2019年の森林面積割合は高知83.3%、岐阜79%、島根78%。4分… | [🔗](https://x.com/stats47jp373/status/2136299645232136660) |
+| 2026-12-24 | 𝕏 X | buzz-map/dec26-inn-hotel-rooms | 大阪と北海道、旅館・ホテルの客室が多いのは？ 大阪は123,056室、北海道は121,688室。ともに12万室を超え、そ… | [🔗](https://x.com/stats47jp373/status/2136054300631798194) |
 | 2026-12-24 | 📸 Instagram | ranking/cake-consumption-expenditure | ケーキにいちばんお金を使う街。金沢市を抜いて3年連続1位はどこ？  2022年は金沢市が9,484円で首位。2023年か… | [🔗](https://www.instagram.com/reel/DhU80GqFbF4/) |
+| 2026-12-24 | 𝕏 X | buzz-map/dec26-raw-milk-production | 北海道の生乳生産量は約432万t。ほかの46都府県を合わせた約310万tを上回ります。 2位は栃木、3位は熊本。地元では… | [🔗](https://x.com/stats47jp373/status/2135937255856390641) |
+| 2026-12-23 | 𝕏 X | buzz-map/dec26-national-treasure-count | 国宝の指定件数、東京293件、京都242件、奈良208件。 では、4位はどこでしょう？ 大阪の63件です。 美術工芸品と… | [🔗](https://x.com/stats47jp373/status/2135691919921418364) |
+| 2026-12-23 | 𝕏 X | buzz-map/dec26-traditional-building-preservation-district-count | 古い町並みを歩くなら、どの県へ？ 重要伝統的建造物群保存地区が最も多いのは石川と長野。両県とも8地区で、京都は7地区です… | [🔗](https://x.com/stats47jp373/status/2135574870327173601) |
 | 2026-12-22 | 𝕏 X | buzz-map/dec26-onsen-source-count | 大分県の温泉の源泉は5,094か所。2位の鹿児島と3位の北海道を足しても届きません。 未利用分も含めて1,000か所以上… | [🔗](https://x.com/stats47jp373/status/2135329518529208541) |
 | 2026-12-22 | 𝕏 X | buzz-map/dec26-detached-house-ratio | 住宅の4軒に3軒以上が一戸建て。該当する3県はすべて東北です。 秋田79.4%、山形76.1%、青森75.3%。4位の福… | [🔗](https://x.com/stats47jp373/status/2135212480070840431) |
 | 2026-12-21 | 𝕏 X | buzz-map/dec26-floor-area-per-dwelling-rented | 借家の広さ、1位と2位はわずか0.1㎡差。 1戸当たりの平均は佐賀県53.7㎡、奈良県53.6㎡。東京は39.8㎡でした… | [🔗](https://x.com/stats47jp373/status/2134967139043786918) |

@@ -1,10 +1,11 @@
 "use client";
 
+import { useState } from "react";
 import { ChevronRight } from "lucide-react";
 import { usePathname, useSearchParams } from "next/navigation";
 
-import { Collapsible, CollapsibleContent, CollapsibleTrigger, SidebarGroup, SidebarGroupLabel, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarMenuSub, SidebarMenuSubButton, SidebarMenuSubItem } from "@stats47/components";
-import { isBranch, isNavItemActive, isWorkScreenActive, navHrefs, type NavBranch, type NavGroup, type WorkEntry } from "@/lib/nav-registry";
+import { Collapsible, CollapsibleContent, CollapsibleTrigger, Input, SidebarGroup, SidebarGroupLabel, SidebarMenu, SidebarMenuButton, SidebarMenuItem, SidebarMenuSub, SidebarMenuSubButton, SidebarMenuSubItem } from "@stats47/components";
+import { filterNav, isBranch, isNavItemActive, isWorkScreenActive, navHrefs, openGroupTitle, type NavBranch, type NavGroup, type WorkEntry } from "@/lib/nav-registry";
 
 type IsActive = (href: string) => boolean;
 
@@ -70,30 +71,45 @@ function WorkEntries({ entries, isActive }: { entries: readonly WorkEntry[]; isA
   );
 }
 
-/** メニュー本体 (公式 Sidebar の Group / Menu)。現在地の判定は lib/nav-registry の純関数。 */
+/**
+ * メニュー本体 (公式 Sidebar の Group / Menu)。現在地の判定は lib/nav-registry の純関数。
+ * 検索中は入口を隠し、当てはまる領域を開いて並べる。
+ * 普段は作業の入口だけを開き、領域は見出しだけにする。いまの画面が入口に無いときだけ、その領域を開いて現在地を見せる。
+ */
 export function ConsoleNavLinks({ groups, work }: { groups: readonly NavGroup[]; work: readonly WorkEntry[] }) {
   const pathname = usePathname() ?? "";
   const searchParams = useSearchParams();
   const hrefs = navHrefs(groups);
   const isActive: IsActive = (href) => isNavItemActive(pathname, searchParams, href, hrefs);
 
+  const [query, setQuery] = useState("");
+  const searching = Boolean(query.trim());
+  const visible = filterNav(groups, query);
+  const openTitle = openGroupTitle(pathname, searchParams, groups, work);
+
   return (
     <>
-      <WorkEntries entries={work} isActive={(href) => isWorkScreenActive(pathname, searchParams, href)} />
-      {groups.map((group, i) => (
-        <SidebarGroup key={group.title ?? `group-${i}`}>
-          {group.title ? (
-            group.href ? (
-              <SidebarGroupLabel
-                render={<a href={group.href} aria-current={pathname === group.href ? "page" : undefined} className="font-semibold hover:text-sidebar-foreground" />}
-              >
-                {group.title}
-              </SidebarGroupLabel>
-            ) : (
-              <SidebarGroupLabel className="font-semibold">{group.title}</SidebarGroupLabel>
-            )
-          ) : null}
-          <SidebarMenu>
+      <div className="px-3 pt-3">
+        <Input type="search" aria-label="メニュー検索" placeholder="メニューを検索" value={query} onChange={(e) => setQuery(e.target.value)} />
+      </div>
+      {searching ? null : <WorkEntries entries={work} isActive={(href) => isWorkScreenActive(pathname, searchParams, href)} />}
+      {visible.length ? null : <p role="status" className="px-3 pt-3 text-sm text-muted-foreground">該当する画面はありません</p>}
+      {visible.map((group) => (
+        // 開閉の初期値は現在地で決まるので、現在地が別の領域へ移ったら作り直す
+        <Collapsible key={`${group.title}-${group.title === openTitle}-${searching}`} defaultOpen={searching || group.title === openTitle} render={<SidebarGroup />} className="group/domain py-0">
+          <SidebarGroupLabel render={<CollapsibleTrigger />} className="w-full gap-2 font-semibold hover:text-sidebar-foreground">
+            <ChevronRight aria-hidden="true" className="size-3.5 shrink-0 opacity-60 transition-transform group-data-[open]/domain:rotate-90" />
+            {group.title}
+          </SidebarGroupLabel>
+          <CollapsibleContent>
+            <SidebarMenu>
+            {group.href && !searching ? (
+              <SidebarMenuItem>
+                <SidebarMenuButton isActive={pathname === group.href} className={ITEM} render={<a href={group.href} aria-current={pathname === group.href ? "page" : undefined} />}>
+                  {group.title}の概要
+                </SidebarMenuButton>
+              </SidebarMenuItem>
+            ) : null}
             {group.items.map((entry) => {
               if (isBranch(entry)) return <NavBranchItem key={`${group.title}-${entry.label}`} branch={entry} isActive={isActive} />;
               const active = isActive(entry.href);
@@ -106,7 +122,8 @@ export function ConsoleNavLinks({ groups, work }: { groups: readonly NavGroup[];
               );
             })}
           </SidebarMenu>
-        </SidebarGroup>
+          </CollapsibleContent>
+        </Collapsible>
       ))}
     </>
   );

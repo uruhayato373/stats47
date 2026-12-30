@@ -111,6 +111,7 @@
         "populationChangeRate",
         "exposedMeshCount"
       ],
+      "relatedRankingKey": "flood-zone-population-share",
       "r2Key": "app/geo/population-flood-risk/item.json",
       "evidenceManifestKey": "app/geo/population-flood-risk/manifest.json",
       "detailR2KeyPattern": "app/geo/population-flood-risk/pref/{NN}.json",

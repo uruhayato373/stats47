@@ -8,6 +8,9 @@
 
 // クライアントコンポーネント
 export { AreaProfilePageClient } from './components/AreaProfilePageClient';
+export { AreaPageNav } from './components/AreaPageNav';
+export { AreaSubPage } from './components/AreaSubPage';
+export { AreaTopRanksSection, AreaTopRanksPreview } from './components/AreaTopRanks';
 export { RelatedAreas } from './components/RelatedAreas';
 export { CitiesNavCard } from './components/CitiesNavCard';
 export { CityPageFooter } from './components/CityPageFooter';
