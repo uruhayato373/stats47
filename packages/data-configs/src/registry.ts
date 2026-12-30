@@ -1107,6 +1107,8 @@ import { driverLicenseHoldersClass1SemiMediumUnder75t } from "../../../data/metr
 import { drivingSchoolConsumptionExpenditure } from "../../../data/metrics/driving-school-consumption-expenditure";
 import { drugEnforcementArrestCountPerPopulation } from "../../../data/metrics/drug-enforcement-arrest-count-per-population";
 import { drugEnforcementArrestCount } from "../../../data/metrics/drug-enforcement-arrest-count";
+import { drugstoreSales } from "../../../data/metrics/drugstore-sales";
+import { drugstoreStoreCount } from "../../../data/metrics/drugstore-store-count";
 import { drugstores } from "../../../data/metrics/drugstores";
 import { dualIncomeHouseholdRatio } from "../../../data/metrics/dual-income-household-ratio";
 import { dualIncomeHouseholdsWithoutChildren } from "../../../data/metrics/dual-income-households-without-children";
@@ -2481,6 +2483,8 @@ import { homeCareSupportClinicCount } from "../../../data/metrics/home-care-supp
 import { homeCareSupportOfficeCount } from "../../../data/metrics/home-care-support-office-count";
 import { homeCareSupportUsers } from "../../../data/metrics/home-care-support-users";
 import { homeCareWorkerAnnualIncome } from "../../../data/metrics/home-care-worker-annual-income";
+import { homeCenterSales } from "../../../data/metrics/home-center-sales";
+import { homeCenterStoreCount } from "../../../data/metrics/home-center-store-count";
 import { homeHelperCountPer100k } from "../../../data/metrics/home-helper-count-per-100k";
 import { homeHelperCount } from "../../../data/metrics/home-helper-count";
 import { homeHelperUsersPerOffice } from "../../../data/metrics/home-helper-users-per-office";
@@ -2964,6 +2968,8 @@ import { laptopPcOwnershipMultiPersonHouseholds } from "../../../data/metrics/la
 import { largeDisplayClassroomRateElementary } from "../../../data/metrics/large-display-classroom-rate-elementary";
 import { largeDisplayClassroomRateHighSchool } from "../../../data/metrics/large-display-classroom-rate-high-school";
 import { largeDisplayClassroomRateJuniorHigh } from "../../../data/metrics/large-display-classroom-rate-junior-high";
+import { largeElectronicsStoreCount } from "../../../data/metrics/large-electronics-store-count";
+import { largeElectronicsStoreSales } from "../../../data/metrics/large-electronics-store-sales";
 import { largeEmbankmentPopulationShare } from "../../../data/metrics/large-embankment-population-share";
 import { largeHospitalOver10kmPopulationShare } from "../../../data/metrics/large-hospital-over-10km-population-share";
 import { largeRetailStoreCountPer100kAlt } from "../../../data/metrics/large-retail-store-count-per-100k-alt";
@@ -7245,6 +7251,8 @@ const METRICS: readonly MetricConfig[] = [
   drivingSchoolConsumptionExpenditure,
   drugEnforcementArrestCountPerPopulation,
   drugEnforcementArrestCount,
+  drugstoreSales,
+  drugstoreStoreCount,
   drugstores,
   dualIncomeHouseholdRatio,
   dualIncomeHouseholdsWithoutChildren,
@@ -8619,6 +8627,8 @@ const METRICS: readonly MetricConfig[] = [
   homeCareSupportOfficeCount,
   homeCareSupportUsers,
   homeCareWorkerAnnualIncome,
+  homeCenterSales,
+  homeCenterStoreCount,
   homeHelperCountPer100k,
   homeHelperCount,
   homeHelperUsersPerOffice,
@@ -9102,6 +9112,8 @@ const METRICS: readonly MetricConfig[] = [
   largeDisplayClassroomRateElementary,
   largeDisplayClassroomRateHighSchool,
   largeDisplayClassroomRateJuniorHigh,
+  largeElectronicsStoreCount,
+  largeElectronicsStoreSales,
   largeEmbankmentPopulationShare,
   largeHospitalOver10kmPopulationShare,
   largeRetailStoreCountPer100kAlt,

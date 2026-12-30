@@ -2372,6 +2372,48 @@
       "themes": []
     },
     {
+      "metricKey": "home-center-sales",
+      "pageId": null,
+      "title": "ホームセンター販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004032511",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "01040110",
+            "cdCat03": "01030100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004032511",
+          "cdCat01": "0101300",
+          "cdCat02": "01040110",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual"
+        },
+        "derived": true,
+        "configHash": "ddefea3ee62379bd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:home-center-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housekeeping-service-consumption-expenditure",
       "pageId": "ranking:housekeeping-service-consumption-expenditure",
       "title": "家事代行料消費支出額",

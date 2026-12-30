@@ -6938,6 +6938,22 @@
       "published": true
     },
     {
+      "id": "ranking:home-center-sales",
+      "kind": "ranking",
+      "key": "home-center-sales",
+      "title": "ホームセンター販売額",
+      "href": "/ranking/home-center-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:home-center-store-count",
+      "kind": "ranking",
+      "key": "home-center-store-count",
+      "title": "ホームセンター店舗数",
+      "href": "/ranking/home-center-store-count",
+      "published": false
+    },
+    {
       "id": "ranking:home-helper-count",
       "kind": "ranking",
       "key": "home-helper-count",
@@ -10800,6 +10816,22 @@
       "title": "普通教室の大型提示装置整備率",
       "href": "/ranking/large-display-classroom-rate-junior-high",
       "published": true
+    },
+    {
+      "id": "ranking:large-electronics-store-count",
+      "kind": "ranking",
+      "key": "large-electronics-store-count",
+      "title": "家電大型専門店店舗数",
+      "href": "/ranking/large-electronics-store-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-electronics-store-sales",
+      "kind": "ranking",
+      "key": "large-electronics-store-sales",
+      "title": "家電大型専門店販売額",
+      "href": "/ranking/large-electronics-store-sales",
+      "published": false
     },
     {
       "id": "ranking:large-embankment-population-share",

@@ -2864,6 +2864,48 @@
       "themes": []
     },
     {
+      "metricKey": "drugstore-store-count",
+      "pageId": null,
+      "title": "ドラッグストア店舗数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004032508",
+          "filters": {
+            "cdCat01": "0105200",
+            "cdCat02": "01040200",
+            "cdCat03": "01030100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004032508",
+          "cdCat01": "0105200",
+          "cdCat02": "01040200",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual"
+        },
+        "derived": true,
+        "configHash": "371cd52f1c323bb4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:drugstore-store-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-class-lecture-count-per-million",
       "pageId": "ranking:elderly-class-lecture-count-per-million",
       "title": "高齢者学級・講座数",

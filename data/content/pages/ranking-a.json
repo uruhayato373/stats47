@@ -8818,6 +8818,22 @@
       "published": false
     },
     {
+      "id": "ranking:drugstore-sales",
+      "kind": "ranking",
+      "key": "drugstore-sales",
+      "title": "ドラッグストア販売額",
+      "href": "/ranking/drugstore-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:drugstore-store-count",
+      "kind": "ranking",
+      "key": "drugstore-store-count",
+      "title": "ドラッグストア店舗数",
+      "href": "/ranking/drugstore-store-count",
+      "published": false
+    },
+    {
       "id": "ranking:drugstores",
       "kind": "ranking",
       "key": "drugstores",

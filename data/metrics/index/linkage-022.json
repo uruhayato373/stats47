@@ -1362,6 +1362,48 @@
       "themes": []
     },
     {
+      "metricKey": "drugstore-sales",
+      "pageId": null,
+      "title": "ドラッグストア販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004032508",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "01040110",
+            "cdCat03": "01030100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004032508",
+          "cdCat01": "0101300",
+          "cdCat02": "01040110",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual"
+        },
+        "derived": true,
+        "configHash": "025e7114ed19226f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:drugstore-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dual-income-households",
       "pageId": "ranking:dual-income-households",
       "title": "共働き世帯数",

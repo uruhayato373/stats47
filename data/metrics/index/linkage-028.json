@@ -4047,6 +4047,48 @@
       ]
     },
     {
+      "metricKey": "large-electronics-store-sales",
+      "pageId": null,
+      "title": "家電大型専門店販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004032505",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "01040110",
+            "cdCat03": "01030100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004032505",
+          "cdCat01": "0101300",
+          "cdCat02": "01040110",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual"
+        },
+        "derived": true,
+        "configHash": "0f7fd801a256bcb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:large-electronics-store-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mail-items-handled",
       "pageId": "ranking:mail-items-handled",
       "title": "郵便物引受数",

@@ -2280,6 +2280,8 @@ updated: 2026-12-15
 4. 本番反映はユーザー承認後にまとめて1回行い、HTTP 200、年、単位、代表値を実測する。
 5. 完了した行は削除する。
 - 都道府県の追加候補は open-data/prefecture-statistics/indicator-candidates.json を参照。
+- **残り (2026-12-30・オーナーの公開の指示待ち)** 家電大型専門店・ドラッグストア・ホームセンターの販売額と店舗数の 6 指標 (`large-electronics-store-*`・`drugstore-{sales,store-count}`・`home-center-*`、2022〜2024 年) を `isActive: false` で定義した。`npm run data:check` は 6 件とも通過。公開するときは有効にし、`build:estat-availability -- --table` で 3 表を年の台帳に載せ、`npm run metrics:regen-derived` を最後まで流す (この日は手元の e-Stat の認証が無く、最後の `products:analysis:build` だけ未実行)。
+- **観測 (2026-12-30)** 同じ台帳の covered の規則 43 本のうち 42 本に、根拠の `metricKeys` が無い。「公開済み」が正しいかを機械で確かめられないので、根拠のキーを書く。
 - 12/18 決定。公開を計測待ちにしない。計測は追加投資判断用（事業戦略 §4.10）。
 - 取り下げ8件は同値1件を除外、准看護師の医療施設・後期高齢者1人当たり医療費を照合して復帰。2016年止まり5件は承認待ち。
 - 拡充監査の残り (12/18 a〜j)。派生再生成の一括化、withdrawn の key 保存、空の categoryTraffic 加点、ranking-publisher と CI の手順重複、旧スキル統合、R2 の公開元、SSDS と workflow 選択肢、メタ調査と取込前確認の分担を順に照合。

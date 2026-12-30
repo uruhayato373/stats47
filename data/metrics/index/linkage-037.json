@@ -5707,6 +5707,48 @@
       ]
     },
     {
+      "metricKey": "large-electronics-store-count",
+      "pageId": null,
+      "title": "家電大型専門店店舗数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004032505",
+          "filters": {
+            "cdCat01": "0105200",
+            "cdCat02": "01040200",
+            "cdCat03": "01030100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004032505",
+          "cdCat01": "0105200",
+          "cdCat02": "01040200",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual"
+        },
+        "derived": true,
+        "configHash": "c96ad38a81447b3d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:large-electronics-store-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "laundry-beauty-bath-industry-revenue",
       "pageId": "ranking:laundry-beauty-bath-industry-revenue",
       "title": "洗濯・理容・美容・浴場業の企業売上高",
