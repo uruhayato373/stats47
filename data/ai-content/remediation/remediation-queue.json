@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T23:30:28.613Z",
+  "generatedAt": "2026-12-30T23:36:59.443Z",
   "gscSnapshot": "2026-W51",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 7005,
-    "done": 6030,
-    "needsRegen": 975,
+    "done": 6033,
+    "needsRegen": 972,
     "needsByReason": {
-      "missing": 975
+      "missing": 972
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -88684,20 +88684,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:33:10 GMT",
+      "updatedAt": "2026-12-30T10:18:29.323Z"
     },
     {
       "rankingKey": "standing-long-jump-junior-high2-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:33:10 GMT",
+      "updatedAt": "2026-12-30T10:19:08.082Z"
     },
     {
       "rankingKey": "started-building-construction-cost",
@@ -91285,10 +91294,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:33:10 GMT",
+      "updatedAt": "2026-12-30T09:31:09.103Z"
     },
     {
       "rankingKey": "ulcerative-colitis-recipient-count",
