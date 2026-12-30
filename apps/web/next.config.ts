@@ -175,6 +175,15 @@ const nextConfig: NextConfig = {
       );
     }
 
+    if (isServer && !dev) {
+      // 指標の定義 14MB を約 1MB に圧縮して束ねる (Worker の上限 64MiB。理由は loader の先頭)
+      config.module.rules.push({
+        test: path.resolve(__dirname, "../../packages/data-configs/src/registry.ts"),
+        enforce: "pre",
+        use: path.resolve(__dirname, "webpack/pack-metric-registry-loader.cjs"),
+      });
+    }
+
     if (isProduction && !isServer) {
       // 本番ビルド時にモックデータへの参照を削除
       config.resolve.alias = {
