@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-30T23:17:42.377Z",
+  "generatedAt": "2026-12-30T23:23:25.521Z",
   "gscSnapshot": "2026-W51",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 7005,
-    "done": 5950,
-    "needsRegen": 1055,
+    "done": 5990,
+    "needsRegen": 1015,
     "needsByReason": {
       "stale-year": 3,
-      "missing": 1052
+      "missing": 1012
     },
     "notEligible": 0,
     "notEligibleByCode": {},
@@ -40013,40 +40013,55 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:09:35.340Z"
     },
     {
       "rankingKey": "business-machinery-manufacturing-establishment-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:09:55.352Z"
     },
     {
       "rankingKey": "business-machinery-manufacturing-shipment-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:10:15.963Z"
     },
     {
       "rankingKey": "business-machinery-manufacturing-value-added",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:09:57.488Z"
     },
     {
       "rankingKey": "business-sideline-income-annual-income",
@@ -40109,20 +40124,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:11:06.599Z"
     },
     {
       "rankingKey": "butter-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:20:42.214Z"
     },
     {
       "rankingKey": "cabbage-harvest-volume",
@@ -40144,10 +40167,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:10:58.228Z"
     },
     {
       "rankingKey": "cable-television-subscribing-households",
@@ -40169,43 +40194,59 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:36 GMT",
+      "updatedAt": "2026-12-30T10:10:44.729Z"
     },
     {
       "rankingKey": "calf-slaughter-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:11:27.947Z",
       "dataWarns": [
         "thin-coverage"
-      ],
-      "reviewTier": "manual-escalation"
+      ]
     },
     {
       "rankingKey": "calligraphy-lesson-fee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:11:27.888Z"
     },
     {
       "rankingKey": "camembert-cheese-imported-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:11:29.038Z"
     },
     {
       "rankingKey": "campground-count-private",
@@ -40227,10 +40268,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:11:48.356Z"
     },
     {
       "rankingKey": "canned-sweet-corn-price",
@@ -40251,20 +40294,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:12:08.870Z"
     },
     {
       "rankingKey": "canola-oil-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:12:11.890Z"
     },
     {
       "rankingKey": "cap-price",
@@ -40283,10 +40335,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:20:44.940Z"
     },
     {
       "rankingKey": "car-insurance-mandatory-consumption-expenditure",
@@ -40305,10 +40359,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:37 GMT",
+      "updatedAt": "2026-12-30T10:12:33.752Z"
     },
     {
       "rankingKey": "car-ownership-multi-person-households",
@@ -40343,60 +40401,86 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:12:35.748Z"
     },
     {
       "rankingKey": "car-tire-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:39 GMT",
+      "updatedAt": "2026-12-30T10:13:32.224Z"
     },
     {
       "rankingKey": "car-wash-fee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:13:16.119Z"
     },
     {
       "rankingKey": "carbonated-water-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:13:15.373Z"
     },
     {
       "rankingKey": "cardiomyopathy-death-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:13:16.788Z"
     },
     {
       "rankingKey": "care-facility-death-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:13:51.948Z"
     },
     {
       "rankingKey": "care-home-yogo-residents",
@@ -40446,30 +40530,39 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:13:52.650Z"
     },
     {
       "rankingKey": "caregiver-employee-leave-system-use-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:38 GMT",
+      "updatedAt": "2026-12-30T10:13:52.410Z"
     },
     {
       "rankingKey": "caregiver-employee-short-hours-use-rate",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:14:15.101Z"
     },
     {
       "rankingKey": "carpenter-daily-wage-fee",
@@ -40491,20 +40584,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:14:30.925Z"
     },
     {
       "rankingKey": "carport-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:14:14.828Z"
     },
     {
       "rankingKey": "carrot-harvest-volume",
@@ -40526,10 +40627,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:39 GMT",
+      "updatedAt": "2026-12-30T10:14:52.260Z"
     },
     {
       "rankingKey": "carryover-municipal",
@@ -40551,20 +40656,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:15:12.806Z"
     },
     {
       "rankingKey": "castella-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:15:10.321Z"
     },
     {
       "rankingKey": "casting-forging-worker-annual-income",
@@ -40615,10 +40728,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:39 GMT",
+      "updatedAt": "2026-12-30T10:15:33.760Z"
     },
     {
       "rankingKey": "celery-harvest-volume",
@@ -40643,10 +40760,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:39 GMT",
+      "updatedAt": "2026-12-30T10:15:59.571Z"
     },
     {
       "rankingKey": "cemetery-park-count",
@@ -40668,40 +40790,56 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:20:27.603Z"
     },
     {
       "rankingKey": "ceramic-stone-clay-manufacturing-employee-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:16:01.032Z"
     },
     {
       "rankingKey": "ceramic-stone-clay-manufacturing-establishment-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:16:00.062Z"
     },
     {
       "rankingKey": "ceramic-stone-clay-manufacturing-shipment-amount",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:16:46.181Z"
     },
     {
       "rankingKey": "ceramic-stone-clay-manufacturing-value-added",
@@ -40720,20 +40858,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:16:41.148Z"
     },
     {
       "rankingKey": "cerebrovascular-disease-average-length-of-stay",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:17:07.040Z"
     },
     {
       "rankingKey": "certified-child-center-count-integrated",
@@ -40854,20 +41000,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:17:28.925Z"
     },
     {
       "rankingKey": "cheeseburger-eating-out-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:20:40 GMT",
+      "updatedAt": "2026-12-30T10:17:28.516Z"
     },
     {
       "rankingKey": "chemical-engineer-annual-income",
@@ -40877,7 +41029,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chemical-manufacturing-employee-count",
@@ -40887,7 +41039,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chemical-manufacturing-establishment-count",
@@ -40897,7 +41049,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chemical-manufacturing-shipment-amount",
@@ -40907,7 +41059,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chemical-manufacturing-value-added",
@@ -40917,7 +41069,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chemical-product-worker-annual-income",
@@ -40927,7 +41079,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cherry-harvest-volume",
@@ -40940,7 +41092,7 @@
       "dataWarns": [
         "thin-coverage"
       ],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cherry-price",
@@ -40950,7 +41102,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chestnut-harvest-volume",
@@ -40975,7 +41127,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chicken-thigh-price",
@@ -40985,7 +41137,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "chikuwa-price",
@@ -40995,7 +41147,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-abuse-consultation-cases-age-0-2",
@@ -41154,7 +41306,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-cancer-recipient-count",
@@ -41164,7 +41316,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-chromosomal-genetic-syndrome-recipient-count",
@@ -41174,7 +41326,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-collagen-disease-recipient-count",
@@ -41184,7 +41336,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-diabetes-recipient-count",
@@ -41194,7 +41346,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-digestive-disease-recipient-count",
@@ -41204,7 +41356,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-disease-recipient-count",
@@ -41214,7 +41366,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-endocrine-disease-recipient-count",
@@ -41224,7 +41376,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-heart-disease-recipient-count",
@@ -41234,7 +41386,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-kidney-disease-recipient-count",
@@ -41244,7 +41396,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-metabolic-disorder-recipient-count",
@@ -41254,7 +41406,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-neuromuscular-disease-recipient-count",
@@ -41264,7 +41416,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-chronic-respiratory-disease-recipient-count",
@@ -41274,7 +41426,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "child-consultation-center-cases-per-1000",
@@ -41419,7 +41571,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "childbirth-average-length-of-stay",
@@ -41429,7 +41581,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "childcare-avg-time-female-employed",
