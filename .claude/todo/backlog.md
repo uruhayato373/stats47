@@ -2464,6 +2464,7 @@ updated: 2026-12-15
 - **注意**: domutils 4 は大きな版の更新なので、overrides で上げる場合は cheerio・css-select・htmlparser2 が動くことを確かめる。
 - **完了条件**: 3 件の警告が閉じ、cheerio を使うスクリプトのテストが通る。
 - **起票元** Dependabot run 51473046771
+- **観測 (2026-12-30)** 2026-12-30 に minimatch の警告 #273 (medium・runtime・修正版 11.0.25) が加わった。ルートの package.json の overrides「minimatch@^10」が 11.0.10 に固定しているので、overrides と lock を同時に上げる
 
 ### [BLOG-MUNI-ARTICLE-LINT-01] 市区町村の記事で出る照合の誤検知と、図の条件の行の桁区切りの崩れを直す
 タグ: [コンテンツ品質] [種類:不具合] [実行:機械] [起票:2026-12-24] [領域:サイト]
