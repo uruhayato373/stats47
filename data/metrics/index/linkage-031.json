@@ -4775,7 +4775,7 @@
     },
     {
       "metricKey": "median-commute-time",
-      "pageId": null,
+      "pageId": "ranking:median-commute-time",
       "title": "通勤時間の中央値",
       "sources": [
         {
@@ -4809,7 +4809,7 @@
     },
     {
       "metricKey": "mens-wool-sweater-price",
-      "pageId": null,
+      "pageId": "ranking:mens-wool-sweater-price",
       "title": "男性用セーターの価格",
       "sources": [
         {

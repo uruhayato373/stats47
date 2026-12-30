@@ -5652,7 +5652,7 @@
     },
     {
       "metricKey": "mapo-tofu-mix-price",
-      "pageId": null,
+      "pageId": "ranking:mapo-tofu-mix-price",
       "title": "麻婆豆腐の素の価格",
       "sources": [
         {
@@ -5723,7 +5723,7 @@
     },
     {
       "metricKey": "median-commute-time-owner-households",
-      "pageId": null,
+      "pageId": "ranking:median-commute-time-owner-households",
       "title": "持ち家世帯の通勤時間の中央値",
       "sources": [
         {
@@ -5789,7 +5789,7 @@
     },
     {
       "metricKey": "mens-polo-shirt-short-sleeve-price",
-      "pageId": null,
+      "pageId": "ranking:mens-polo-shirt-short-sleeve-price",
       "title": "男性用ポロシャツの価格",
       "sources": [
         {

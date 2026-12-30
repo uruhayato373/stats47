@@ -5680,7 +5680,7 @@
     },
     {
       "metricKey": "meal-service-cook-count",
-      "pageId": null,
+      "pageId": "ranking:meal-service-cook-count",
       "title": "給食施設の調理師の数",
       "sources": [
         {
@@ -5725,7 +5725,7 @@
     },
     {
       "metricKey": "mens-dress-shirt-long-sleeve-price",
-      "pageId": null,
+      "pageId": "ranking:mens-dress-shirt-long-sleeve-price",
       "title": "ワイシャツ（長袖）の価格",
       "sources": [
         {
@@ -5764,7 +5764,7 @@
     },
     {
       "metricKey": "mens-slacks-spring-summer-price",
-      "pageId": null,
+      "pageId": "ranking:mens-slacks-spring-summer-price",
       "title": "男性用ズボンの価格",
       "sources": [
         {

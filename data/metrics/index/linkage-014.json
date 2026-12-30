@@ -6344,7 +6344,7 @@
     },
     {
       "metricKey": "meal-service-facility-count",
-      "pageId": null,
+      "pageId": "ranking:meal-service-facility-count",
       "title": "給食施設の数",
       "sources": [
         {
@@ -6390,7 +6390,7 @@
     },
     {
       "metricKey": "medicated-patch-price",
-      "pageId": null,
+      "pageId": "ranking:medicated-patch-price",
       "title": "はり薬の価格",
       "sources": [
         {
