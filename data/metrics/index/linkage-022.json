@@ -1393,7 +1393,7 @@
     },
     {
       "metricKey": "covid19-death-count",
-      "pageId": null,
+      "pageId": "ranking:covid19-death-count",
       "title": "新型コロナウイルス感染症による死亡者数",
       "sources": [
         {
@@ -1467,7 +1467,7 @@
     },
     {
       "metricKey": "curtain-price",
-      "pageId": null,
+      "pageId": "ranking:curtain-price",
       "title": "カーテンの価格",
       "sources": [
         {

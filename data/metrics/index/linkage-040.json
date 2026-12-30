@@ -452,7 +452,7 @@
     },
     {
       "metricKey": "clinic-teleradiology-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-teleradiology-rate",
       "title": "遠隔画像診断をする診療所の割合",
       "sources": [
         {
@@ -918,7 +918,7 @@
     },
     {
       "metricKey": "continuous-employment-years-nonregular",
-      "pageId": null,
+      "pageId": "ranking:continuous-employment-years-nonregular",
       "title": "非正規の人が今の勤め先で働いている平均年数",
       "sources": [
         {

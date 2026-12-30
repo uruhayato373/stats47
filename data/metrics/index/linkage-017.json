@@ -718,7 +718,7 @@
     },
     {
       "metricKey": "continuous-employment-years-regular",
-      "pageId": null,
+      "pageId": "ranking:continuous-employment-years-regular",
       "title": "正社員が今の勤め先で働いている平均年数",
       "sources": [
         {
@@ -858,7 +858,7 @@
     },
     {
       "metricKey": "daifuku-price",
-      "pageId": null,
+      "pageId": "ranking:daifuku-price",
       "title": "だいふく餅の価格",
       "sources": [
         {

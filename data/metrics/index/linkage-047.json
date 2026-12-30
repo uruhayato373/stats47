@@ -2205,7 +2205,7 @@
     },
     {
       "metricKey": "cola-price",
-      "pageId": null,
+      "pageId": "ranking:cola-price",
       "title": "コーラの価格",
       "sources": [
         {
@@ -2479,7 +2479,7 @@
     },
     {
       "metricKey": "dashboard-camera-price",
-      "pageId": null,
+      "pageId": "ranking:dashboard-camera-price",
       "title": "ドライブレコーダーの価格",
       "sources": [
         {

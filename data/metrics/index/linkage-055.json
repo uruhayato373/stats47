@@ -2340,7 +2340,7 @@
     },
     {
       "metricKey": "crematorium-count",
-      "pageId": null,
+      "pageId": "ranking:crematorium-count",
       "title": "火葬場の数",
       "sources": [
         {
@@ -2597,7 +2597,7 @@
     },
     {
       "metricKey": "curry-rice-eating-out-price",
-      "pageId": null,
+      "pageId": "ranking:curry-rice-eating-out-price",
       "title": "外食のカレーライスの価格",
       "sources": [
         {
