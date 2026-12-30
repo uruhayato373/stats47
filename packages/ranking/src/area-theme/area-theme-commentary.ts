@@ -324,7 +324,7 @@ export function auditAreaThemeChapters(
     for (const match of body.replace(COUNTING_PHRASES, '').matchAll(NUMBER_PATTERN))
       if (!matchesAllowed(match[0], allowed)) add(key, `根拠の無い数「${match[0]}」`);
     // 順位は値や年の数と偶然一致しても通さない
-    const ranks = [...body.matchAll(/(\d+)\s*位/g)].map((match) => Number(match[1]));
+    const ranks = [...body.matchAll(/(\d{1,4})\s{0,4}位/g)].map((match) => Number(match[1]));
     for (const rank of ranks) if (!metrics.some((metric) => metric.rank === rank)) add(key, `事実に無い順位「${rank}位」`);
     if (ranks.length > CHAPTER_MAX_RANKS) add(key, `順位が ${ranks.length} つある (${CHAPTER_MAX_RANKS} つまで。順位の列挙にしない)`);
 
