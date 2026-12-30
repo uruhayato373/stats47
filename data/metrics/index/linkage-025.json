@@ -2147,7 +2147,7 @@
     },
     {
       "metricKey": "farm-restaurant-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-restaurant-sales",
       "title": "農家レストランの売上",
       "sources": [
         {
@@ -2187,7 +2187,7 @@
     },
     {
       "metricKey": "field-wasabi-shipment",
-      "pageId": null,
+      "pageId": "ranking:field-wasabi-shipment",
       "title": "畑わさびの出荷量",
       "sources": [
         {

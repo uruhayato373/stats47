@@ -3279,7 +3279,7 @@
     },
     {
       "metricKey": "electricity-fee",
-      "pageId": null,
+      "pageId": "ranking:electricity-fee",
       "title": "電気代",
       "sources": [
         {
@@ -3506,7 +3506,7 @@
     },
     {
       "metricKey": "factory-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:factory-floor-area-starts",
       "title": "工場の着工床面積",
       "sources": [
         {
