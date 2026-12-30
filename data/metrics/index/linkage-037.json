@@ -9357,7 +9357,7 @@
     },
     {
       "metricKey": "seal-certificate-fee",
-      "pageId": null,
+      "pageId": "ranking:seal-certificate-fee",
       "title": "印鑑登録証明の手数料",
       "sources": [
         {
@@ -9546,7 +9546,7 @@
     },
     {
       "metricKey": "sjogren-syndrome-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:sjogren-syndrome-recipient-count",
       "title": "シェーグレン症候群の受給者数",
       "sources": [
         {

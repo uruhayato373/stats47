@@ -8749,7 +8749,7 @@
     },
     {
       "metricKey": "scallop-price",
-      "pageId": null,
+      "pageId": "ranking:scallop-price",
       "title": "ほたて貝の価格",
       "sources": [
         {
@@ -9346,7 +9346,7 @@
     },
     {
       "metricKey": "shinto-teacher-count",
-      "pageId": null,
+      "pageId": "ranking:shinto-teacher-count",
       "title": "神道系の宗教教師の数",
       "sources": [
         {

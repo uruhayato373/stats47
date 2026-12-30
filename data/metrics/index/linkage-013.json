@@ -8520,7 +8520,7 @@
     },
     {
       "metricKey": "sarcoidosis-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:sarcoidosis-recipient-count",
       "title": "サルコイドーシスの受給者数",
       "sources": [
         {
@@ -8841,7 +8841,7 @@
     },
     {
       "metricKey": "specialized-cooperation-pharmacy-count",
-      "pageId": null,
+      "pageId": "ranking:specialized-cooperation-pharmacy-count",
       "title": "専門医療機関連携薬局の数",
       "sources": [
         {

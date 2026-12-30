@@ -7100,7 +7100,7 @@
     },
     {
       "metricKey": "seat-cushion-price",
-      "pageId": null,
+      "pageId": "ranking:seat-cushion-price",
       "title": "シートクッションの価格",
       "sources": [
         {
@@ -7174,7 +7174,7 @@
     },
     {
       "metricKey": "self-service-cafe-coffee-price",
-      "pageId": null,
+      "pageId": "ranking:self-service-cafe-coffee-price",
       "title": "セルフサービス店のコーヒーの価格",
       "sources": [
         {
@@ -7478,7 +7478,7 @@
     },
     {
       "metricKey": "somen-noodles-price",
-      "pageId": null,
+      "pageId": "ranking:somen-noodles-price",
       "title": "そうめんの価格",
       "sources": [
         {
