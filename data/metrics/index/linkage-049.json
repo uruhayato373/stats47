@@ -3808,7 +3808,7 @@
     },
     {
       "metricKey": "green-bean-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:green-bean-harvest-volume",
       "title": "さやいんげんの収穫量",
       "sources": [
         {
@@ -3846,7 +3846,7 @@
     },
     {
       "metricKey": "green-pea-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:green-pea-harvest-volume",
       "title": "グリーンピースの収穫量",
       "sources": [
         {

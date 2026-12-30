@@ -2971,7 +2971,7 @@
     },
     {
       "metricKey": "general-bed-occupancy-rate",
-      "pageId": null,
+      "pageId": "ranking:general-bed-occupancy-rate",
       "title": "一般病床の利用率",
       "sources": [
         {
@@ -3376,7 +3376,7 @@
     },
     {
       "metricKey": "granola-cereal-price",
-      "pageId": null,
+      "pageId": "ranking:granola-cereal-price",
       "title": "シリアルの価格",
       "sources": [
         {
@@ -3517,7 +3517,7 @@
     },
     {
       "metricKey": "gyudon-eating-out-price",
-      "pageId": null,
+      "pageId": "ranking:gyudon-eating-out-price",
       "title": "外食の牛丼の価格",
       "sources": [
         {

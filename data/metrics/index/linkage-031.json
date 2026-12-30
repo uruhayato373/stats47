@@ -3701,7 +3701,7 @@
     },
     {
       "metricKey": "golf-iron-set-price",
-      "pageId": null,
+      "pageId": "ranking:golf-iron-set-price",
       "title": "ゴルフクラブの価格",
       "sources": [
         {
@@ -3782,7 +3782,7 @@
     },
     {
       "metricKey": "high-rise-apartment-15-floors-ratio",
-      "pageId": null,
+      "pageId": "ranking:high-rise-apartment-15-floors-ratio",
       "title": "15階建て以上の共同住宅の割合",
       "sources": [
         {

@@ -3845,7 +3845,7 @@
     },
     {
       "metricKey": "general-bed-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:general-bed-average-length-of-stay",
       "title": "一般病床の平均在院日数",
       "sources": [
         {
@@ -3879,7 +3879,7 @@
     },
     {
       "metricKey": "ginger-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:ginger-harvest-volume",
       "title": "しょうがの収穫量",
       "sources": [
         {
@@ -3949,7 +3949,7 @@
     },
     {
       "metricKey": "hair-wax-price",
-      "pageId": null,
+      "pageId": "ranking:hair-wax-price",
       "title": "整髪料（ヘアワックス）の価格",
       "sources": [
         {

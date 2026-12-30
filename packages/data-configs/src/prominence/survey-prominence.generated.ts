@@ -1125,6 +1125,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "中山間地域の直接支払の交付面積",
         "readerLabel": "中山間地域の直接支払の交付面積",
         "subtitle": "協定にもとづく農用地"
+      },
+      {
+        "rankingKey": "hilly-area-direct-payment-amount",
+        "title": "中山間地域の直接支払の交付金額",
+        "readerLabel": "中山間地域の直接支払の交付金額"
       }
     ]
   },
@@ -3168,7 +3173,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "vital-statistics": {
-    "categoryKey": "population",
+    "categoryKey": "socialsecurity",
     "representatives": [
       {
         "rankingKey": "total-fertility-rate",

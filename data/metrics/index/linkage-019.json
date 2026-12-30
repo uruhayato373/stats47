@@ -1753,7 +1753,7 @@
     },
     {
       "metricKey": "gardener-daily-wage-fee",
-      "pageId": null,
+      "pageId": "ranking:gardener-daily-wage-fee",
       "title": "植木職の手間代",
       "sources": [
         {
@@ -1866,7 +1866,7 @@
     },
     {
       "metricKey": "green-bean-price",
-      "pageId": null,
+      "pageId": "ranking:green-bean-price",
       "title": "さやいんげんの価格",
       "sources": [
         {

@@ -2073,7 +2073,7 @@
     },
     {
       "metricKey": "ground-coffee-price",
-      "pageId": null,
+      "pageId": "ranking:ground-coffee-price",
       "title": "レギュラーコーヒー（粉）の価格",
       "sources": [
         {
@@ -2112,7 +2112,7 @@
     },
     {
       "metricKey": "hair-coloring-salon-fee",
-      "pageId": null,
+      "pageId": "ranking:hair-coloring-salon-fee",
       "title": "美容院のヘアカラーリング料金",
       "sources": [
         {

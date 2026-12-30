@@ -2829,7 +2829,7 @@
     },
     {
       "metricKey": "gummy-candy-price",
-      "pageId": null,
+      "pageId": "ranking:gummy-candy-price",
       "title": "グミの価格",
       "sources": [
         {
@@ -3327,7 +3327,7 @@
     },
     {
       "metricKey": "highway-bus-fare-fee",
-      "pageId": null,
+      "pageId": "ranking:highway-bus-fare-fee",
       "title": "高速バスの運賃",
       "sources": [
         {

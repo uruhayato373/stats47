@@ -2615,7 +2615,7 @@
     },
     {
       "metricKey": "happoshu-price",
-      "pageId": null,
+      "pageId": "ranking:happoshu-price",
       "title": "発泡酒の価格",
       "sources": [
         {
@@ -2654,7 +2654,7 @@
     },
     {
       "metricKey": "home-center-sales",
-      "pageId": null,
+      "pageId": "ranking:home-center-sales",
       "title": "ホームセンター販売額",
       "sources": [
         {
