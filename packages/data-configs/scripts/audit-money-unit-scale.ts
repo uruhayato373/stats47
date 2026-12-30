@@ -34,6 +34,7 @@ import {
   checkCombinationUnitsAgree,
   checkMoneyUnitScale,
   moneyUnitExponent,
+  pinnedClassUnit,
   resolvePinnedSourceUnit,
   type MoneyUnitVerdict,
 } from "../src/money-unit.js";
@@ -169,7 +170,7 @@ function pinnedCategoryUnits(
     if (typeof code !== "string" || code === "") continue;
     const dim = meta.dimensions?.find((d) => d.id === axis);
     const v = dim?.sampleValues?.find((x) => String(x.code) === code);
-    out.push(v?.unit ?? null);
+    out.push(pinnedClassUnit(dim?.name, v));
   }
   return out;
 }

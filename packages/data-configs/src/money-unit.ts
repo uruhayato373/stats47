@@ -113,6 +113,20 @@ export function applyValueScale(value: number | null, scale: number | undefined)
 }
 
 /**
+ * pin された分類コード 1 つが示す原単位。無ければ null。
+ *
+ * 商業動態統計の表 (0004032502 など) は `@unit` を持たず、「単位_db」という軸の項目名
+ * (「百万円」「店」) に単位を書く。軸の名前が「単位」で始まるときだけ、項目名を単位として読む。
+ */
+export function pinnedClassUnit(
+  axisName: string | null | undefined,
+  item: { name?: string | null; unit?: string | null } | null | undefined,
+): string | null {
+  if (item?.unit) return item.unit;
+  return axisName?.startsWith("単位") ? (item?.name ?? null) : null;
+}
+
+/**
  * pin されている軸の単位から、この metric の原単位を 1 つに決める。
  *
  * ## なぜ tab だけでは足りないか (2026-08-17 実測)

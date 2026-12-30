@@ -5,6 +5,7 @@ import {
   checkCombinationUnitsAgree,
   checkMoneyUnitScale,
   moneyUnitExponent,
+  pinnedClassUnit,
   resolvePinnedSourceUnit,
 } from "../money-unit";
 import { KNOWN_UNIT_SAMPLES, parseUnit } from "../unit/unit-semantics";
@@ -176,6 +177,21 @@ describe("applyValueScale", () => {
   it("不正な scale は無視する (壊れた宣言で値を化けさせない)", () => {
     expect(applyValueScale(100, Number.NaN)).toBe(100);
     expect(applyValueScale(100, Number.POSITIVE_INFINITY)).toBe(100);
+  });
+});
+
+describe("pinnedClassUnit", () => {
+  it("商業動態統計の「単位」軸は項目名を単位として読み、桁違いの config を見つけられる", () => {
+    const sourceUnit = pinnedClassUnit("単位_db", { name: "百万円", unit: null });
+    expect(sourceUnit).toBe("百万円");
+    expect(checkMoneyUnitScale({ sourceUnit, configUnit: "百万円", declaredScale: 1 }).kind).toBe("ok");
+    expect(checkMoneyUnitScale({ sourceUnit, configUnit: "億円", declaredScale: 1 }).kind).toBe("mismatch");
+  });
+
+  it("ほかの軸の項目名は単位と見なさず、@unit があればそれを使う", () => {
+    expect(pinnedClassUnit("表頭_集計項目_db", { name: "販売額等", unit: null })).toBeNull();
+    expect(pinnedClassUnit("単位_db", { name: "百万円", unit: "千円" })).toBe("千円");
+    expect(pinnedClassUnit(undefined, undefined)).toBeNull();
   });
 });
 

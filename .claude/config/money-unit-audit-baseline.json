@@ -11,9 +11,9 @@
     },
     {
       "code": "no-unit-on-pinned-axes",
-      "count": 8,
+      "count": 3,
       "owner": "data-ingester",
-      "reason": "Eight table metadata mirrors expose no unit on the pinned tab or category axes.",
+      "reason": "Three table metadata mirrors expose no unit on the pinned tab or category axes.",
       "expiresAt": "2027-03-31"
     }
   ]
