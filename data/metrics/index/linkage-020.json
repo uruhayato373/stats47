@@ -1157,7 +1157,7 @@
     },
     {
       "metricKey": "chemical-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:chemical-manufacturing-value-added",
       "title": "化学工業の付加価値額",
       "sources": [
         {
@@ -1548,7 +1548,7 @@
     },
     {
       "metricKey": "clinic-death-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-death-rate",
       "title": "診療所で亡くなった人の割合",
       "sources": [
         {

@@ -468,7 +468,7 @@
     },
     {
       "metricKey": "cherry-price",
-      "pageId": null,
+      "pageId": "ranking:cherry-price",
       "title": "さくらんぼの価格",
       "sources": [
         {
@@ -539,7 +539,7 @@
     },
     {
       "metricKey": "childcare-employee-short-hours-use-rate",
-      "pageId": null,
+      "pageId": "ranking:childcare-employee-short-hours-use-rate",
       "title": "育児をしながら勤める人の時短勤務の利用率",
       "sources": [
         {
