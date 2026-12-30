@@ -309,7 +309,7 @@
     },
     {
       "metricKey": "air-freshener-price",
-      "pageId": null,
+      "pageId": "ranking:air-freshener-price",
       "title": "芳香・消臭剤の価格",
       "sources": [
         {
@@ -655,7 +655,7 @@
     },
     {
       "metricKey": "bed-price",
-      "pageId": null,
+      "pageId": "ranking:bed-price",
       "title": "ベッドの価格",
       "sources": [
         {
@@ -961,7 +961,7 @@
     },
     {
       "metricKey": "beverage-tobacco-feed-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:beverage-tobacco-feed-manufacturing-establishment-count",
       "title": "飲料・たばこ・飼料製造業の事業所数",
       "sources": [
         {
@@ -1012,7 +1012,7 @@
     },
     {
       "metricKey": "breast-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:breast-cancer-death-count",
       "title": "乳がんによる死亡者数",
       "sources": [
         {

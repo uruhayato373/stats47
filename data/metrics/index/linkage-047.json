@@ -609,7 +609,7 @@
     },
     {
       "metricKey": "avocado-price",
-      "pageId": null,
+      "pageId": "ranking:avocado-price",
       "title": "アボカドの価格",
       "sources": [
         {
@@ -1800,7 +1800,7 @@
     },
     {
       "metricKey": "bowling-game-fee",
-      "pageId": null,
+      "pageId": "ranking:bowling-game-fee",
       "title": "ボウリングの料金",
       "sources": [
         {
@@ -1884,7 +1884,7 @@
     },
     {
       "metricKey": "boys-t-shirt-long-sleeve-price",
-      "pageId": null,
+      "pageId": "ranking:boys-t-shirt-long-sleeve-price",
       "title": "子供用Tシャツの価格",
       "sources": [
         {

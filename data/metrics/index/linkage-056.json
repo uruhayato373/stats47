@@ -234,7 +234,7 @@
     },
     {
       "metricKey": "asparagus-price",
-      "pageId": null,
+      "pageId": "ranking:asparagus-price",
       "title": "アスパラガスの価格",
       "sources": [
         {
@@ -273,7 +273,7 @@
     },
     {
       "metricKey": "beef-holstein-cattle-count",
-      "pageId": null,
+      "pageId": "ranking:beef-holstein-cattle-count",
       "title": "肉用に飼うホルスタインなどの牛の頭数",
       "sources": [
         {
@@ -311,7 +311,7 @@
     },
     {
       "metricKey": "body-soap-refill-price",
-      "pageId": null,
+      "pageId": "ranking:body-soap-refill-price",
       "title": "ボディーソープの価格",
       "sources": [
         {

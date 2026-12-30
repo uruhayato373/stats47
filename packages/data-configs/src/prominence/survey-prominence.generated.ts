@@ -2684,6 +2684,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "retail-price-trend-survey": {
+    "categoryKey": "economy",
+    "representatives": [
+      {
+        "rankingKey": "aa-alkaline-battery-price",
+        "title": "乾電池の価格",
+        "readerLabel": "乾電池の価格",
+        "subtitle": "1パック（単3形4個入り）"
+      },
+      {
+        "rankingKey": "adult-sneakers-price",
+        "title": "大人用運動靴の価格",
+        "readerLabel": "大人用運動靴の価格",
+        "subtitle": "1足"
+      },
+      {
+        "rankingKey": "air-freshener-price",
+        "title": "芳香・消臭剤の価格",
+        "readerLabel": "芳香・消臭剤の価格",
+        "subtitle": "1個（400mL入り）"
+      }
+    ]
+  },
   "road-statistics": {
     "categoryKey": "infrastructure",
     "representatives": [

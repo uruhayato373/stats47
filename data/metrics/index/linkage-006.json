@@ -284,7 +284,7 @@
     },
     {
       "metricKey": "anemia-death-count",
-      "pageId": null,
+      "pageId": "ranking:anemia-death-count",
       "title": "貧血による死亡者数",
       "sources": [
         {
@@ -322,7 +322,7 @@
     },
     {
       "metricKey": "bidet-toilet-seat-price",
-      "pageId": null,
+      "pageId": "ranking:bidet-toilet-seat-price",
       "title": "温水洗浄便座の価格",
       "sources": [
         {
