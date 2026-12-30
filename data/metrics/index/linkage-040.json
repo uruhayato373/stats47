@@ -452,7 +452,7 @@
     },
     {
       "metricKey": "clinic-teleradiology-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-teleradiology-rate",
       "title": "遠隔画像診断をする診療所の割合",
       "sources": [
         {
@@ -918,7 +918,7 @@
     },
     {
       "metricKey": "continuous-employment-years-nonregular",
-      "pageId": null,
+      "pageId": "ranking:continuous-employment-years-nonregular",
       "title": "非正規の人が今の勤め先で働いている平均年数",
       "sources": [
         {
@@ -1893,7 +1893,7 @@
     },
     {
       "metricKey": "dog-grooming-fee",
-      "pageId": null,
+      "pageId": "ranking:dog-grooming-fee",
       "title": "ペット美容院の料金",
       "sources": [
         {
@@ -2347,7 +2347,7 @@
     },
     {
       "metricKey": "esophageal-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:esophageal-cancer-death-count",
       "title": "食道がんによる死亡者数",
       "sources": [
         {
@@ -3314,7 +3314,7 @@
     },
     {
       "metricKey": "general-machinery-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:general-machinery-manufacturing-value-added",
       "title": "はん用機械製造業の付加価値額",
       "sources": [
         {
@@ -3399,7 +3399,7 @@
     },
     {
       "metricKey": "grilled-fish-price",
-      "pageId": null,
+      "pageId": "ranking:grilled-fish-price",
       "title": "焼き魚の価格",
       "sources": [
         {
@@ -4188,7 +4188,7 @@
     },
     {
       "metricKey": "instant-coffee-price",
-      "pageId": null,
+      "pageId": "ranking:instant-coffee-price",
       "title": "インスタントコーヒーの価格",
       "sources": [
         {
@@ -4262,7 +4262,7 @@
     },
     {
       "metricKey": "job-leaving-reason-childbirth-childcare-rate",
-      "pageId": null,
+      "pageId": "ranking:job-leaving-reason-childbirth-childcare-rate",
       "title": "出産・育児を理由に仕事を辞めた人の割合",
       "sources": [
         {
@@ -7209,7 +7209,7 @@
     },
     {
       "metricKey": "periodontal-screening-participants-count",
-      "pageId": null,
+      "pageId": "ranking:periodontal-screening-participants-count",
       "title": "歯周病検診の受診者数",
       "sources": [
         {
@@ -7738,7 +7738,7 @@
     },
     {
       "metricKey": "prefab-wooden-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:prefab-wooden-housing-starts",
       "title": "木造プレハブ住宅の着工戸数",
       "sources": [
         {
@@ -7996,7 +7996,7 @@
     },
     {
       "metricKey": "primary-nephrotic-syndrome-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:primary-nephrotic-syndrome-recipient-count",
       "title": "一次性ネフローゼ症候群の受給者数",
       "sources": [
         {
@@ -8032,7 +8032,7 @@
     },
     {
       "metricKey": "professional-technical-services-sales",
-      "pageId": null,
+      "pageId": "ranking:professional-technical-services-sales",
       "title": "学術研究・専門技術サービス業の売上高",
       "sources": [
         {
@@ -8885,7 +8885,7 @@
     },
     {
       "metricKey": "seasoned-pork-price",
-      "pageId": null,
+      "pageId": "ranking:seasoned-pork-price",
       "title": "味付け肉の価格",
       "sources": [
         {
@@ -9589,7 +9589,7 @@
     },
     {
       "metricKey": "transport-equipment-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:transport-equipment-manufacturing-establishment-count",
       "title": "輸送用機械製造業の事業所数",
       "sources": [
         {
@@ -9715,7 +9715,7 @@
     },
     {
       "metricKey": "unit-bath-price",
-      "pageId": null,
+      "pageId": "ranking:unit-bath-price",
       "title": "システムバスの価格",
       "sources": [
         {
@@ -10012,7 +10012,7 @@
     },
     {
       "metricKey": "watermelon-price",
-      "pageId": null,
+      "pageId": "ranking:watermelon-price",
       "title": "すいかの価格",
       "sources": [
         {
@@ -10051,7 +10051,7 @@
     },
     {
       "metricKey": "weekday-dinner-before-18-ratio",
-      "pageId": null,
+      "pageId": "ranking:weekday-dinner-before-18-ratio",
       "title": "平日の夕方6時より前に夕食を食べ始める人の割合",
       "sources": [
         {
@@ -10162,7 +10162,7 @@
     },
     {
       "metricKey": "womens-suit-spring-summer-standard-price",
-      "pageId": null,
+      "pageId": "ranking:womens-suit-spring-summer-standard-price",
       "title": "女性用スーツの価格",
       "sources": [
         {

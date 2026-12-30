@@ -2205,7 +2205,7 @@
     },
     {
       "metricKey": "cola-price",
-      "pageId": null,
+      "pageId": "ranking:cola-price",
       "title": "コーラの価格",
       "sources": [
         {
@@ -2479,7 +2479,7 @@
     },
     {
       "metricKey": "dashboard-camera-price",
-      "pageId": null,
+      "pageId": "ranking:dashboard-camera-price",
       "title": "ドライブレコーダーの価格",
       "sources": [
         {
@@ -4025,7 +4025,7 @@
     },
     {
       "metricKey": "horse-mackerel-price",
-      "pageId": null,
+      "pageId": "ranking:horse-mackerel-price",
       "title": "あじの価格",
       "sources": [
         {
@@ -4339,7 +4339,7 @@
     },
     {
       "metricKey": "job-leaving-reason-marriage-rate",
-      "pageId": null,
+      "pageId": "ranking:job-leaving-reason-marriage-rate",
       "title": "結婚を理由に仕事を辞めた人の割合",
       "sources": [
         {
@@ -5652,7 +5652,7 @@
     },
     {
       "metricKey": "mapo-tofu-mix-price",
-      "pageId": null,
+      "pageId": "ranking:mapo-tofu-mix-price",
       "title": "麻婆豆腐の素の価格",
       "sources": [
         {
@@ -5723,7 +5723,7 @@
     },
     {
       "metricKey": "median-commute-time-owner-households",
-      "pageId": null,
+      "pageId": "ranking:median-commute-time-owner-households",
       "title": "持ち家世帯の通勤時間の中央値",
       "sources": [
         {
@@ -5789,7 +5789,7 @@
     },
     {
       "metricKey": "mens-polo-shirt-short-sleeve-price",
-      "pageId": null,
+      "pageId": "ranking:mens-polo-shirt-short-sleeve-price",
       "title": "男性用ポロシャツの価格",
       "sources": [
         {
@@ -6511,7 +6511,7 @@
     },
     {
       "metricKey": "prefab-rc-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:prefab-rc-housing-starts",
       "title": "鉄筋コンクリート造プレハブ住宅の着工戸数",
       "sources": [
         {
@@ -7065,7 +7065,7 @@
     },
     {
       "metricKey": "psychiatric-bed-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:psychiatric-bed-average-length-of-stay",
       "title": "精神病床の平均在院日数",
       "sources": [
         {
@@ -8077,7 +8077,7 @@
     },
     {
       "metricKey": "salted-salmon-price",
-      "pageId": null,
+      "pageId": "ranking:salted-salmon-price",
       "title": "塩さけの価格",
       "sources": [
         {
@@ -8116,7 +8116,7 @@
     },
     {
       "metricKey": "sandwich-price",
-      "pageId": null,
+      "pageId": "ranking:sandwich-price",
       "title": "サンドイッチの価格",
       "sources": [
         {
@@ -9050,7 +9050,7 @@
     },
     {
       "metricKey": "washer-dryer-price",
-      "pageId": null,
+      "pageId": "ranking:washer-dryer-price",
       "title": "全自動洗濯乾燥機の価格",
       "sources": [
         {
@@ -9153,7 +9153,7 @@
     },
     {
       "metricKey": "womens-suit-fall-winter-mid-grade-price",
-      "pageId": null,
+      "pageId": "ranking:womens-suit-fall-winter-mid-grade-price",
       "title": "女性用スーツの価格",
       "sources": [
         {
@@ -9192,7 +9192,7 @@
     },
     {
       "metricKey": "worker-average-age-mining",
-      "pageId": null,
+      "pageId": "ranking:worker-average-age-mining",
       "title": "鉱業・採石業で働く人の平均年齢",
       "sources": [
         {
@@ -9230,7 +9230,7 @@
     },
     {
       "metricKey": "worker-training-self-development-rate",
-      "pageId": null,
+      "pageId": "ranking:worker-training-self-development-rate",
       "title": "仕事の訓練や自己啓発をした人の割合",
       "sources": [
         {

@@ -1956,7 +1956,7 @@
     },
     {
       "metricKey": "cooperative-association-sales",
-      "pageId": null,
+      "pageId": "ranking:cooperative-association-sales",
       "title": "農協・漁協などの協同組合の売上高",
       "sources": [
         {
@@ -5267,7 +5267,7 @@
     },
     {
       "metricKey": "hourly-parking-fee",
-      "pageId": null,
+      "pageId": "ranking:hourly-parking-fee",
       "title": "時間貸し駐車場の料金",
       "sources": [
         {
@@ -5907,7 +5907,7 @@
     },
     {
       "metricKey": "izakaya-yakitori-price",
-      "pageId": null,
+      "pageId": "ranking:izakaya-yakitori-price",
       "title": "居酒屋のやきとりの価格",
       "sources": [
         {
@@ -6968,7 +6968,7 @@
     },
     {
       "metricKey": "napa-cabbage-price",
-      "pageId": null,
+      "pageId": "ranking:napa-cabbage-price",
       "title": "はくさいの価格",
       "sources": [
         {
@@ -7311,7 +7311,7 @@
     },
     {
       "metricKey": "nonferrous-metal-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-metal-manufacturing-shipment-amount",
       "title": "非鉄金属製造業の出荷額",
       "sources": [
         {
@@ -9019,7 +9019,7 @@
     },
     {
       "metricKey": "shiranui-citrus-price",
-      "pageId": null,
+      "pageId": "ranking:shiranui-citrus-price",
       "title": "しらぬひの価格",
       "sources": [
         {
@@ -9058,7 +9058,7 @@
     },
     {
       "metricKey": "shirasu-boshi-price",
-      "pageId": null,
+      "pageId": "ranking:shirasu-boshi-price",
       "title": "しらす干しの価格",
       "sources": [
         {
@@ -9397,7 +9397,7 @@
     },
     {
       "metricKey": "telepathology-clinic-count",
-      "pageId": null,
+      "pageId": "ranking:telepathology-clinic-count",
       "title": "遠隔病理診断をする診療所数",
       "sources": [
         {
@@ -10518,7 +10518,7 @@
     },
     {
       "metricKey": "work-hours-adjustment-rate",
-      "pageId": null,
+      "pageId": "ranking:work-hours-adjustment-rate",
       "title": "収入を抑えるため就業調整をしている人の割合",
       "sources": [
         {

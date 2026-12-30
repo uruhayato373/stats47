@@ -1125,6 +1125,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "中山間地域の直接支払の交付面積",
         "readerLabel": "中山間地域の直接支払の交付面積",
         "subtitle": "協定にもとづく農用地"
+      },
+      {
+        "rankingKey": "hilly-area-direct-payment-amount",
+        "title": "中山間地域の直接支払の交付金額",
+        "readerLabel": "中山間地域の直接支払の交付金額"
       }
     ]
   },
@@ -1455,6 +1460,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "後期高齢者医療の1人当たり保険料",
         "readerLabel": "後期高齢者医療の1人当たり保険料",
         "subtitle": "年額"
+      },
+      {
+        "rankingKey": "late-elderly-income-per-insured",
+        "title": "後期高齢者医療の加入者1人当たりの所得",
+        "readerLabel": "後期高齢者医療の加入者1人当たりの所得"
+      },
+      {
+        "rankingKey": "late-elderly-no-income-rate",
+        "title": "所得がない後期高齢者の割合",
+        "readerLabel": "所得がない後期高齢者の割合"
       }
     ]
   },
@@ -1982,6 +1997,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "衆議院議員選挙投票率（比例代表）",
         "readerLabel": "衆議院議員選挙投票率（比例代表）",
         "subtitle": "比例代表制"
+      }
+    ]
+  },
+  "national-forest-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "national-forest-land-area",
+        "title": "国有林野の面積",
+        "readerLabel": "国有林野の面積"
+      },
+      {
+        "rankingKey": "national-forest-protection-forest-area",
+        "title": "国有林にある保安林の面積",
+        "readerLabel": "国有林にある保安林の面積"
       }
     ]
   },
@@ -3168,7 +3198,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "vital-statistics": {
-    "categoryKey": "population",
+    "categoryKey": "socialsecurity",
     "representatives": [
       {
         "rankingKey": "total-fertility-rate",

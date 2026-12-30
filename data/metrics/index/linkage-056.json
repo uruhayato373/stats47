@@ -1751,7 +1751,7 @@
     },
     {
       "metricKey": "fisher-guesthouse-count",
-      "pageId": null,
+      "pageId": "ranking:fisher-guesthouse-count",
       "title": "漁家民宿を営む漁業経営体の数",
       "sources": [
         {
@@ -1851,7 +1851,7 @@
     },
     {
       "metricKey": "food-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:food-manufacturing-value-added",
       "title": "食料品製造業の付加価値額",
       "sources": [
         {
@@ -5727,7 +5727,7 @@
     },
     {
       "metricKey": "private-rented-home-monthly-rent",
-      "pageId": null,
+      "pageId": "ranking:private-rented-home-monthly-rent",
       "title": "民間の賃貸住宅の1か月の家賃",
       "sources": [
         {
@@ -6279,7 +6279,7 @@
     },
     {
       "metricKey": "rented-home-rent-24-to-30-tatami",
-      "pageId": null,
+      "pageId": "ranking:rented-home-rent-24-to-30-tatami",
       "title": "居室の合計が24畳以上30畳未満の借家の家賃",
       "sources": [
         {
@@ -6400,7 +6400,7 @@
     },
     {
       "metricKey": "salad-chicken-price",
-      "pageId": null,
+      "pageId": "ranking:salad-chicken-price",
       "title": "サラダチキンの価格",
       "sources": [
         {
@@ -6439,7 +6439,7 @@
     },
     {
       "metricKey": "scissors-price",
-      "pageId": null,
+      "pageId": "ranking:scissors-price",
       "title": "はさみの価格",
       "sources": [
         {
@@ -6572,7 +6572,7 @@
     },
     {
       "metricKey": "shine-muscat-grape-price",
-      "pageId": null,
+      "pageId": "ranking:shine-muscat-grape-price",
       "title": "シャインマスカット（ぶどう）の価格",
       "sources": [
         {
@@ -6643,7 +6643,7 @@
     },
     {
       "metricKey": "slippers-price",
-      "pageId": null,
+      "pageId": "ranking:slippers-price",
       "title": "スリッパの価格",
       "sources": [
         {
@@ -8298,7 +8298,7 @@
     },
     {
       "metricKey": "wheat-flour-price",
-      "pageId": null,
+      "pageId": "ranking:wheat-flour-price",
       "title": "小麦粉の価格",
       "sources": [
         {
@@ -8382,7 +8382,7 @@
     },
     {
       "metricKey": "worker-average-age-finance-insurance",
-      "pageId": null,
+      "pageId": "ranking:worker-average-age-finance-insurance",
       "title": "金融業・保険業で働く人の平均年齢",
       "sources": [
         {

@@ -1566,7 +1566,7 @@
     },
     {
       "metricKey": "dining-set-price",
-      "pageId": null,
+      "pageId": "ranking:dining-set-price",
       "title": "食堂セットの価格",
       "sources": [
         {
@@ -1605,7 +1605,7 @@
     },
     {
       "metricKey": "dress-fall-winter-price",
-      "pageId": null,
+      "pageId": "ranking:dress-fall-winter-price",
       "title": "ワンピースの価格",
       "sources": [
         {
@@ -1679,7 +1679,7 @@
     },
     {
       "metricKey": "driving-school-fee",
-      "pageId": null,
+      "pageId": "ranking:driving-school-fee",
       "title": "自動車教習所の教習料",
       "sources": [
         {
@@ -1753,7 +1753,7 @@
     },
     {
       "metricKey": "electronic-parts-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:electronic-parts-manufacturing-establishment-count",
       "title": "電子部品製造業の事業所数",
       "sources": [
         {
@@ -2479,7 +2479,7 @@
     },
     {
       "metricKey": "gas-stove-price",
-      "pageId": null,
+      "pageId": "ranking:gas-stove-price",
       "title": "ガステーブルの価格",
       "sources": [
         {
@@ -2849,7 +2849,7 @@
     },
     {
       "metricKey": "hospital-pet-unit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-pet-unit-count",
       "title": "病院のPET検査装置の台数",
       "sources": [
         {
@@ -3198,7 +3198,7 @@
     },
     {
       "metricKey": "intestinal-obstruction-hernia-death-count",
-      "pageId": null,
+      "pageId": "ranking:intestinal-obstruction-hernia-death-count",
       "title": "腸閉塞・ヘルニアによる死亡者数",
       "sources": [
         {
@@ -3645,7 +3645,7 @@
     },
     {
       "metricKey": "kiwi-fruit-price",
-      "pageId": null,
+      "pageId": "ranking:kiwi-fruit-price",
       "title": "キウイフルーツの価格",
       "sources": [
         {
@@ -3918,7 +3918,7 @@
     },
     {
       "metricKey": "laundry-worker-annual-income",
-      "pageId": null,
+      "pageId": "ranking:laundry-worker-annual-income",
       "title": "クリーニング職の平均年収",
       "sources": [
         {
@@ -3970,7 +3970,7 @@
     },
     {
       "metricKey": "leather-fur-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:leather-fur-manufacturing-shipment-amount",
       "title": "革製品・毛皮製造業の出荷額",
       "sources": [
         {
@@ -4052,7 +4052,7 @@
     },
     {
       "metricKey": "meal-service-dietitian-count",
-      "pageId": null,
+      "pageId": "ranking:meal-service-dietitian-count",
       "title": "給食施設の栄養士の数",
       "sources": [
         {
@@ -4378,7 +4378,7 @@
     },
     {
       "metricKey": "mochi-price",
-      "pageId": null,
+      "pageId": "ranking:mochi-price",
       "title": "もちの価格",
       "sources": [
         {
@@ -4464,7 +4464,7 @@
     },
     {
       "metricKey": "mood-disorder-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:mood-disorder-average-length-of-stay",
       "title": "うつ病など気分障害の平均在院日数",
       "sources": [
         {
@@ -5289,7 +5289,7 @@
     },
     {
       "metricKey": "orange-price",
-      "pageId": null,
+      "pageId": "ranking:orange-price",
       "title": "オレンジの価格",
       "sources": [
         {
@@ -5606,7 +5606,7 @@
     },
     {
       "metricKey": "private-junior-high-school-admission-fee",
-      "pageId": null,
+      "pageId": "ranking:private-junior-high-school-admission-fee",
       "title": "私立中学校の入学金",
       "sources": [
         {
@@ -5845,7 +5845,7 @@
     },
     {
       "metricKey": "registered-drug-seller-count",
-      "pageId": null,
+      "pageId": "ranking:registered-drug-seller-count",
       "title": "登録販売者の数",
       "sources": [
         {
@@ -5879,7 +5879,7 @@
     },
     {
       "metricKey": "rented-home-monthly-rent",
-      "pageId": null,
+      "pageId": "ranking:rented-home-monthly-rent",
       "title": "借家の1か月の家賃",
       "sources": [
         {
@@ -6922,7 +6922,7 @@
     },
     {
       "metricKey": "senbei-price",
-      "pageId": null,
+      "pageId": "ranking:senbei-price",
       "title": "せんべいの価格",
       "sources": [
         {
@@ -7951,7 +7951,7 @@
     },
     {
       "metricKey": "wakame-seaweed-price",
-      "pageId": null,
+      "pageId": "ranking:wakame-seaweed-price",
       "title": "わかめの価格",
       "sources": [
         {
@@ -8281,7 +8281,7 @@
     },
     {
       "metricKey": "worker-average-age-real-estate",
-      "pageId": null,
+      "pageId": "ranking:worker-average-age-real-estate",
       "title": "不動産業・物品賃貸業で働く人の平均年齢",
       "sources": [
         {

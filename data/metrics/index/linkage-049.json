@@ -2283,7 +2283,7 @@
     },
     {
       "metricKey": "delivery-midwifery-home-count",
-      "pageId": null,
+      "pageId": "ranking:delivery-midwifery-home-count",
       "title": "お産ができる助産所の数",
       "sources": [
         {
@@ -2424,7 +2424,7 @@
     },
     {
       "metricKey": "discharged-patient-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:discharged-patient-average-length-of-stay",
       "title": "退院患者の平均在院日数",
       "sources": [
         {
@@ -2572,7 +2572,7 @@
     },
     {
       "metricKey": "duvet-cover-price",
-      "pageId": null,
+      "pageId": "ranking:duvet-cover-price",
       "title": "掛け布団カバーの価格",
       "sources": [
         {
@@ -2611,7 +2611,7 @@
     },
     {
       "metricKey": "elementary-cram-school-fee",
-      "pageId": null,
+      "pageId": "ranking:elementary-cram-school-fee",
       "title": "小学生の学習塾の授業料",
       "sources": [
         {
@@ -2867,7 +2867,7 @@
     },
     {
       "metricKey": "fall-death-count",
-      "pageId": null,
+      "pageId": "ranking:fall-death-count",
       "title": "転倒・転落事故による死亡者数",
       "sources": [
         {
@@ -3622,7 +3622,7 @@
     },
     {
       "metricKey": "freelance-main-job-ratio",
-      "pageId": null,
+      "pageId": "ranking:freelance-main-job-ratio",
       "title": "働く人に占めるフリーランスの割合",
       "sources": [
         {
@@ -3808,7 +3808,7 @@
     },
     {
       "metricKey": "green-bean-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:green-bean-harvest-volume",
       "title": "さやいんげんの収穫量",
       "sources": [
         {
@@ -3846,7 +3846,7 @@
     },
     {
       "metricKey": "green-pea-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:green-pea-harvest-volume",
       "title": "グリーンピースの収穫量",
       "sources": [
         {
@@ -3991,7 +3991,7 @@
     },
     {
       "metricKey": "hypopituitarism-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:hypopituitarism-recipient-count",
       "title": "下垂体前葉機能低下症の受給者数",
       "sources": [
         {
@@ -4278,7 +4278,7 @@
     },
     {
       "metricKey": "iron-steel-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:iron-steel-manufacturing-employee-count",
       "title": "鉄鋼業の従業者数",
       "sources": [
         {
@@ -5680,7 +5680,7 @@
     },
     {
       "metricKey": "meal-service-cook-count",
-      "pageId": null,
+      "pageId": "ranking:meal-service-cook-count",
       "title": "給食施設の調理師の数",
       "sources": [
         {
@@ -5725,7 +5725,7 @@
     },
     {
       "metricKey": "mens-dress-shirt-long-sleeve-price",
-      "pageId": null,
+      "pageId": "ranking:mens-dress-shirt-long-sleeve-price",
       "title": "ワイシャツ（長袖）の価格",
       "sources": [
         {
@@ -5764,7 +5764,7 @@
     },
     {
       "metricKey": "mens-slacks-spring-summer-price",
-      "pageId": null,
+      "pageId": "ranking:mens-slacks-spring-summer-price",
       "title": "男性用ズボンの価格",
       "sources": [
         {
@@ -5803,7 +5803,7 @@
     },
     {
       "metricKey": "mikan-price",
-      "pageId": null,
+      "pageId": "ranking:mikan-price",
       "title": "みかんの価格",
       "sources": [
         {
@@ -6268,7 +6268,7 @@
     },
     {
       "metricKey": "necktie-price",
-      "pageId": null,
+      "pageId": "ranking:necktie-price",
       "title": "ネクタイの価格",
       "sources": [
         {
@@ -7631,7 +7631,7 @@
     },
     {
       "metricKey": "plastic-products-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:plastic-products-manufacturing-value-added",
       "title": "プラスチック製品製造業の付加価値額",
       "sources": [
         {
@@ -7799,7 +7799,7 @@
     },
     {
       "metricKey": "potting-soil-price",
-      "pageId": null,
+      "pageId": "ranking:potting-soil-price",
       "title": "園芸用の培養土の価格",
       "sources": [
         {
@@ -8949,7 +8949,7 @@
     },
     {
       "metricKey": "running-shoes-price",
-      "pageId": null,
+      "pageId": "ranking:running-shoes-price",
       "title": "ランニングシューズの価格",
       "sources": [
         {
@@ -10002,7 +10002,7 @@
     },
     {
       "metricKey": "tofu-price",
-      "pageId": null,
+      "pageId": "ranking:tofu-price",
       "title": "豆腐の価格",
       "sources": [
         {
@@ -10185,7 +10185,7 @@
     },
     {
       "metricKey": "unclaimed-grave-reburial-count",
-      "pageId": null,
+      "pageId": "ranking:unclaimed-grave-reburial-count",
       "title": "無縁墓の改葬件数",
       "sources": [
         {
@@ -10533,7 +10533,7 @@
     },
     {
       "metricKey": "womens-cashmere-scarf-price",
-      "pageId": null,
+      "pageId": "ranking:womens-cashmere-scarf-price",
       "title": "女性用マフラーの価格",
       "sources": [
         {
@@ -10623,7 +10623,7 @@
     },
     {
       "metricKey": "yakitori-price",
-      "pageId": null,
+      "pageId": "ranking:yakitori-price",
       "title": "やきとりの価格",
       "sources": [
         {

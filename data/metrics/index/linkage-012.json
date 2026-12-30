@@ -2904,7 +2904,7 @@
     },
     {
       "metricKey": "drugstore-store-count",
-      "pageId": null,
+      "pageId": "ranking:drugstore-store-count",
       "title": "ドラッグストア店舗数",
       "sources": [
         {
@@ -4080,7 +4080,7 @@
     },
     {
       "metricKey": "frozen-croquette-price",
-      "pageId": null,
+      "pageId": "ranking:frozen-croquette-price",
       "title": "冷凍コロッケの価格",
       "sources": [
         {
@@ -5807,7 +5807,7 @@
     },
     {
       "metricKey": "late-pregnancy-notification-rate",
-      "pageId": null,
+      "pageId": "ranking:late-pregnancy-notification-rate",
       "title": "妊娠20週以降に妊娠を届け出た人の割合",
       "sources": [
         {
@@ -5856,7 +5856,7 @@
     },
     {
       "metricKey": "liver-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:liver-cancer-death-count",
       "title": "肝臓がんによる死亡者数",
       "sources": [
         {
@@ -5980,7 +5980,7 @@
     },
     {
       "metricKey": "lotus-root-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:lotus-root-harvest-volume",
       "title": "れんこんの収穫量",
       "sources": [
         {
@@ -9003,7 +9003,7 @@
     },
     {
       "metricKey": "plastic-products-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:plastic-products-manufacturing-shipment-amount",
       "title": "プラスチック製品製造業の出荷額",
       "sources": [
         {
@@ -10865,7 +10865,7 @@
     },
     {
       "metricKey": "towel-price",
-      "pageId": null,
+      "pageId": "ranking:towel-price",
       "title": "タオルの価格",
       "sources": [
         {
@@ -11459,7 +11459,7 @@
     },
     {
       "metricKey": "wagyu-slaughter-count",
-      "pageId": null,
+      "pageId": "ranking:wagyu-slaughter-count",
       "title": "和牛のと畜頭数",
       "sources": [
         {
@@ -11497,7 +11497,7 @@
     },
     {
       "metricKey": "welder-annual-income",
-      "pageId": null,
+      "pageId": "ranking:welder-annual-income",
       "title": "溶接工の平均年収",
       "sources": [
         {
@@ -11549,7 +11549,7 @@
     },
     {
       "metricKey": "whey-protein-powder-price",
-      "pageId": null,
+      "pageId": "ranking:whey-protein-powder-price",
       "title": "プロテインパウダーの価格",
       "sources": [
         {

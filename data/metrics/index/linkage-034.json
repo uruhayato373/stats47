@@ -1516,7 +1516,7 @@
     },
     {
       "metricKey": "copd-death-count",
-      "pageId": null,
+      "pageId": "ranking:copd-death-count",
       "title": "COPDによる死亡者数",
       "sources": [
         {
@@ -1625,7 +1625,7 @@
     },
     {
       "metricKey": "dermatomyositis-polymyositis-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:dermatomyositis-polymyositis-recipient-count",
       "title": "皮膚筋炎・多発性筋炎の受給者数",
       "sources": [
         {
@@ -3235,7 +3235,7 @@
     },
     {
       "metricKey": "fruit-jelly-price",
-      "pageId": null,
+      "pageId": "ranking:fruit-jelly-price",
       "title": "フルーツゼリーの価格",
       "sources": [
         {
@@ -3274,7 +3274,7 @@
     },
     {
       "metricKey": "fusuma-repapering-fee",
-      "pageId": null,
+      "pageId": "ranking:fusuma-repapering-fee",
       "title": "ふすま張替費",
       "sources": [
         {
@@ -4095,7 +4095,7 @@
     },
     {
       "metricKey": "general-machinery-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:general-machinery-manufacturing-establishment-count",
       "title": "はん用機械製造業の事業所数",
       "sources": [
         {
@@ -5691,7 +5691,7 @@
     },
     {
       "metricKey": "kikurage-production",
-      "pageId": null,
+      "pageId": "ranking:kikurage-production",
       "title": "きくらげの生産量",
       "sources": [
         {
@@ -6152,7 +6152,7 @@
     },
     {
       "metricKey": "move-reason-child-education-rate",
-      "pageId": null,
+      "pageId": "ranking:move-reason-child-education-rate",
       "title": "子育てや教育のために引っ越した人の割合",
       "sources": [
         {
@@ -6810,7 +6810,7 @@
     },
     {
       "metricKey": "non-taxi-passenger-car-driver-annual-income",
-      "pageId": null,
+      "pageId": "ranking:non-taxi-passenger-car-driver-annual-income",
       "title": "タクシー以外の乗用車の運転手の平均年収",
       "sources": [
         {
@@ -7507,7 +7507,7 @@
     },
     {
       "metricKey": "power-substation-operator-annual-income",
-      "pageId": null,
+      "pageId": "ranking:power-substation-operator-annual-income",
       "title": "発電所・変電所の運転員の平均年収",
       "sources": [
         {
@@ -8195,7 +8195,7 @@
     },
     {
       "metricKey": "strawberry-shortcake-price",
-      "pageId": null,
+      "pageId": "ranking:strawberry-shortcake-price",
       "title": "いちごショートケーキの価格",
       "sources": [
         {
@@ -8357,7 +8357,7 @@
     },
     {
       "metricKey": "tatami-resurfacing-fee",
-      "pageId": null,
+      "pageId": "ranking:tatami-resurfacing-fee",
       "title": "畳の表替え代",
       "sources": [
         {
@@ -9054,7 +9054,7 @@
     },
     {
       "metricKey": "wood-paper-product-worker-annual-income",
-      "pageId": null,
+      "pageId": "ranking:wood-paper-product-worker-annual-income",
       "title": "木・紙製品の製造作業者の平均年収",
       "sources": [
         {

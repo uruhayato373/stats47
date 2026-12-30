@@ -941,7 +941,7 @@
     },
     {
       "metricKey": "farm-guesthouse-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-guesthouse-sales",
       "title": "農家民宿の売上",
       "sources": [
         {
@@ -1040,7 +1040,7 @@
     },
     {
       "metricKey": "fisher-guesthouse-guests",
-      "pageId": null,
+      "pageId": "ranking:fisher-guesthouse-guests",
       "title": "漁家民宿の宿泊者数",
       "sources": [
         {
@@ -1721,7 +1721,7 @@
     },
     {
       "metricKey": "fukinoto-production",
-      "pageId": null,
+      "pageId": "ranking:fukinoto-production",
       "title": "ふきのとうの生産量",
       "sources": [
         {
@@ -3167,7 +3167,7 @@
     },
     {
       "metricKey": "job-leaving-reason-nursing-care-rate",
-      "pageId": null,
+      "pageId": "ranking:job-leaving-reason-nursing-care-rate",
       "title": "介護・看護を理由に仕事を辞めた人の割合",
       "sources": [
         {
@@ -3511,7 +3511,7 @@
     },
     {
       "metricKey": "kidney-bean-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:kidney-bean-harvest-volume",
       "title": "いんげん豆の収穫量",
       "sources": [
         {
@@ -5410,7 +5410,7 @@
     },
     {
       "metricKey": "prefab-steel-housing-ratio",
-      "pageId": null,
+      "pageId": "ranking:prefab-steel-housing-ratio",
       "title": "プレハブ住宅に占める鉄骨造の割合",
       "sources": [
         {
@@ -6662,7 +6662,7 @@
     },
     {
       "metricKey": "religious-cemetery-rate",
-      "pageId": null,
+      "pageId": "ranking:religious-cemetery-rate",
       "title": "寺院など宗教法人の墓地の割合",
       "sources": [
         {
@@ -7100,7 +7100,7 @@
     },
     {
       "metricKey": "seat-cushion-price",
-      "pageId": null,
+      "pageId": "ranking:seat-cushion-price",
       "title": "シートクッションの価格",
       "sources": [
         {
@@ -7174,7 +7174,7 @@
     },
     {
       "metricKey": "self-service-cafe-coffee-price",
-      "pageId": null,
+      "pageId": "ranking:self-service-cafe-coffee-price",
       "title": "セルフサービス店のコーヒーの価格",
       "sources": [
         {
@@ -7478,7 +7478,7 @@
     },
     {
       "metricKey": "somen-noodles-price",
-      "pageId": null,
+      "pageId": "ranking:somen-noodles-price",
       "title": "そうめんの価格",
       "sources": [
         {
@@ -8296,7 +8296,7 @@
     },
     {
       "metricKey": "zenmai-production",
-      "pageId": null,
+      "pageId": "ranking:zenmai-production",
       "title": "乾ぜんまいの生産量",
       "sources": [
         {

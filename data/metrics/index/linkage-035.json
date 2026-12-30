@@ -1526,7 +1526,7 @@
     },
     {
       "metricKey": "cremation-count",
-      "pageId": null,
+      "pageId": "ranking:cremation-count",
       "title": "火葬された遺体の数",
       "sources": [
         {
@@ -1820,7 +1820,7 @@
     },
     {
       "metricKey": "dried-shiitake-price",
-      "pageId": null,
+      "pageId": "ranking:dried-shiitake-price",
       "title": "干ししいたけの価格",
       "sources": [
         {
@@ -2919,7 +2919,7 @@
     },
     {
       "metricKey": "electronic-parts-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:electronic-parts-manufacturing-value-added",
       "title": "電子部品製造業の付加価値額",
       "sources": [
         {
@@ -5889,7 +5889,7 @@
     },
     {
       "metricKey": "hospital-colonoscopy-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-colonoscopy-patient-count",
       "title": "病院で大腸内視鏡検査を受けた患者数",
       "sources": [
         {
@@ -6042,7 +6042,7 @@
     },
     {
       "metricKey": "influenza-death-count",
-      "pageId": null,
+      "pageId": "ranking:influenza-death-count",
       "title": "インフルエンザによる死亡者数",
       "sources": [
         {
@@ -6341,7 +6341,7 @@
     },
     {
       "metricKey": "japanese-butterbur-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:japanese-butterbur-harvest-volume",
       "title": "ふきの収穫量",
       "sources": [
         {
@@ -6536,7 +6536,7 @@
     },
     {
       "metricKey": "knee-supporter-price",
-      "pageId": null,
+      "pageId": "ranking:knee-supporter-price",
       "title": "ひざ用サポーターの価格",
       "sources": [
         {
@@ -7270,7 +7270,7 @@
     },
     {
       "metricKey": "lung-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:lung-cancer-death-count",
       "title": "肺がんによる死亡者数",
       "sources": [
         {
@@ -7308,7 +7308,7 @@
     },
     {
       "metricKey": "margarine-price",
-      "pageId": null,
+      "pageId": "ranking:margarine-price",
       "title": "マーガリンの価格",
       "sources": [
         {
@@ -7621,7 +7621,7 @@
     },
     {
       "metricKey": "multiple-sclerosis-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:multiple-sclerosis-recipient-count",
       "title": "多発性硬化症・視神経脊髄炎の受給者数",
       "sources": [
         {
@@ -8086,7 +8086,7 @@
     },
     {
       "metricKey": "nursing-care-job-leaver-count",
-      "pageId": null,
+      "pageId": "ranking:nursing-care-job-leaver-count",
       "title": "介護・看護を理由に仕事を辞めた人数",
       "sources": [
         {
@@ -8337,7 +8337,7 @@
     },
     {
       "metricKey": "oyster-price",
-      "pageId": null,
+      "pageId": "ranking:oyster-price",
       "title": "かき（貝）の価格",
       "sources": [
         {
@@ -8412,7 +8412,7 @@
     },
     {
       "metricKey": "periodontal-screening-guidance-rate",
-      "pageId": null,
+      "pageId": "ranking:periodontal-screening-guidance-rate",
       "title": "歯周病検診で要指導となった人の割合",
       "sources": [
         {
@@ -8621,7 +8621,7 @@
     },
     {
       "metricKey": "rented-home-rent-6-to-12-tatami",
-      "pageId": null,
+      "pageId": "ranking:rented-home-rent-6-to-12-tatami",
       "title": "居室の合計が6畳以上12畳未満の借家の家賃",
       "sources": [
         {
@@ -8655,7 +8655,7 @@
     },
     {
       "metricKey": "rheumatic-heart-disease-death-count",
-      "pageId": null,
+      "pageId": "ranking:rheumatic-heart-disease-death-count",
       "title": "リウマチ性の心臓病による死亡者数",
       "sources": [
         {
@@ -8693,7 +8693,7 @@
     },
     {
       "metricKey": "rice-bowl-price",
-      "pageId": null,
+      "pageId": "ranking:rice-bowl-price",
       "title": "茶わんの価格",
       "sources": [
         {
@@ -10415,7 +10415,7 @@
     },
     {
       "metricKey": "textile-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:textile-manufacturing-shipment-amount",
       "title": "繊維工業の出荷額",
       "sources": [
         {
@@ -10711,7 +10711,7 @@
     },
     {
       "metricKey": "ulcerative-colitis-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:ulcerative-colitis-recipient-count",
       "title": "潰瘍性大腸炎の受給者数",
       "sources": [
         {
@@ -11054,7 +11054,7 @@
     },
     {
       "metricKey": "vegetable-juice-price",
-      "pageId": null,
+      "pageId": "ranking:vegetable-juice-price",
       "title": "野菜ジュースの価格",
       "sources": [
         {
@@ -11125,7 +11125,7 @@
     },
     {
       "metricKey": "wiener-sausage-price",
-      "pageId": null,
+      "pageId": "ranking:wiener-sausage-price",
       "title": "ソーセージの価格",
       "sources": [
         {
@@ -11164,7 +11164,7 @@
     },
     {
       "metricKey": "womens-socks-price",
-      "pageId": null,
+      "pageId": "ranking:womens-socks-price",
       "title": "女性用靴下の価格",
       "sources": [
         {
