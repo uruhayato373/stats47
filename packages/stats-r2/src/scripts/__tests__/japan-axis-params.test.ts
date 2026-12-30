@@ -24,13 +24,13 @@ describe("axisParams — e-Stat 分類軸の取りこぼし防止", () => {
     expect(p.cdTab).toBe("10");
   });
 
-  it("cdCat01〜05 をすべて渡す", () => {
+  it("cdCat01〜06 をすべて渡す", () => {
     const p = axisParams({
       source: {
-        cdCat01: "1", cdCat02: "2", cdCat03: "3", cdCat04: "4", cdCat05: "5",
+        cdCat01: "1", cdCat02: "2", cdCat03: "3", cdCat04: "4", cdCat05: "5", cdCat06: "6",
       },
     });
-    expect(p).toEqual({ cdCat01: "1", cdCat02: "2", cdCat03: "3", cdCat04: "4", cdCat05: "5" });
+    expect(p).toEqual({ cdCat01: "1", cdCat02: "2", cdCat03: "3", cdCat04: "4", cdCat05: "5", cdCat06: "6" });
   });
 
   it("未指定の軸は送らない (空文字も送らない)", () => {

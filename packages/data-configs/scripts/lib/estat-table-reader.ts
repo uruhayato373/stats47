@@ -39,7 +39,7 @@ function object(value: unknown): ObjectValue {
 function array(value: unknown): unknown[] { return value == null ? [] : Array.isArray(value) ? value : [value]; }
 const parameter = (axis: string) => `cd${axis[0].toUpperCase()}${axis.substring(1)}`;
 function filters(source: EstatSource): [string, string[]][] {
-  return ["tab", "cat01", "cat02", "cat03", "cat04", "cat05"].flatMap((axis) => {
+  return ["tab", "cat01", "cat02", "cat03", "cat04", "cat05", "cat06"].flatMap((axis) => {
     const value = (source as unknown as Record<string, unknown>)[parameter(axis)];
     return typeof value === "string" && value ? [[axis, value.split(",")] as [string, string[]]] : [];
   });

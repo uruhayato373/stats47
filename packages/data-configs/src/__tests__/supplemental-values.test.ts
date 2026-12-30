@@ -2,7 +2,7 @@ import { NATIONAL_AREA_CODE } from '@stats47/area';
 import { describe, expect, it } from 'vitest';
 
 import { buildRecipe, parseRecipe } from '../recipe';
-import { remapCapitalCityCodes } from '../ingest/city-source';
+import { remapCapitalCityCodes, remapPrimaryAreas } from '../ingest/city-source';
 import { remapSupplementAreas, rescaleSupplementValues } from '../ingest/shape';
 import { mergeSupplementalValues } from '../supplemental-values';
 import type { MetricConfig } from '../types';
@@ -174,6 +174,29 @@ describe('補完の地域写像と率の作り方', () => {
   it('県庁所在市コードを県コードへ写し、県庁所在市ではない政令市と全国・地方は捨てる', () => {
     const rows = ['13100', '01100', '14100', '14130', '27140', NATIONAL_AREA_CODE, '00042', '47201'].map((a) => v(a, '2025', '1'));
     expect(remapCapitalCityCodes(rows).map((x) => x['@area'])).toEqual(['13000', '01000', '14000', '47000']);
+  });
+
+  it('県庁所在市ではない一般の市は捨てる (小売物価統計は函館・八王子・宇部なども持ち、県の行が重なる)', () => {
+    const rows = ['01100', '01202', '13100', '13201', '35202', '35203', '40100', '40130'].map((a) => v(a, '2025', a));
+    expect(remapCapitalCityCodes(rows).map((x) => x.$)).toEqual(['01100', '13100', '35203', '40130']);
+  });
+
+  it('政令市になる前のコードは、同じ年に今のコードの行が無いときだけ使う', () => {
+    const rows = [v('22201', '2004', '10'), v('22100', '2025', '20'), v('22201', '2025', '99')];
+    expect(remapCapitalCityCodes(rows).map((x) => [x['@area'], x['@time'].slice(0, 4), x.$])).toEqual([
+      ['22000', '2025', '20'],
+      ['22000', '2004', '10'],
+    ]);
+  });
+
+  it('主出典の areaRemap は県庁所在市の表だけに当たり、configHash を動かす', () => {
+    const plain: MetricConfig = { ...cfg({}), supplementalSources: undefined, source: { kind: 'estat', statsDataId: '0003420453', cdCat02: '03701' } };
+    const city: MetricConfig = { ...plain, source: { kind: 'estat', statsDataId: '0003420453', cdCat02: '03701', areaRemap: 'capital-city-code' } };
+    const rows = [v('01100', '2025', '1'), v('01202', '2025', '2')];
+    expect(remapPrimaryAreas(plain.source, rows)).toBe(rows);
+    expect(remapPrimaryAreas(city.source, rows).map((x) => x['@area'])).toEqual(['01000']);
+    expect(buildRecipe(city).configHash).not.toBe(buildRecipe(plain).configHash);
+    expect(parseRecipe(JSON.parse(JSON.stringify(buildRecipe(city))))?.ops?.areaRemap).toBe('capital-city-code');
   });
 
   it('家計調査の地域コード (NN003) も県コードへ写し、方式を指定しなければそのまま', () => {

@@ -157,6 +157,7 @@ const CATEGORY_AXES = [
   ["cat03", "cdCat03"],
   ["cat04", "cdCat04"],
   ["cat05", "cdCat05"],
+  ["cat06", "cdCat06"],
 ] as const;
 
 /** pin された分類コードが持つ単位を集める (単位を持たない pin は null) */
@@ -216,6 +217,8 @@ function evaluate(config: MetricConfig, meta: MetaDump | null): Row | null {
   }
 
   const map = tabUnitMap(meta);
+  // 表章項目が 1 つだけの表は、config が cdTab を書いていなくても値の単位がそれに決まる
+  if (tabs.length === 0 && map.size === 1) tabs.push(...map.keys());
   const sourceUnits = tabs.map((t) => map.get(t) ?? null);
 
   const agree = checkCombinationUnitsAgree(sourceUnits);

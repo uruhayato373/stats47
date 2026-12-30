@@ -23,7 +23,7 @@ export function readMetricScope(rankingKey, dir = METRICS_DIR) {
   if (!fs.existsSync(file)) return null;
   const text = fs.readFileSync(file, "utf8");
   return {
-    capitalCity: /"kind": "kakei-chousa"/.test(text) || /県庁所在市[（(]二人以上/.test(text),
+    capitalCity: /"kind": "kakei-chousa"/.test(text) || /値は都道府県庁所在市/.test(text) || /県庁所在市[（(]二人以上/.test(text),
     prefectureFinance: /"subtitle": "[^"]*都道府県財政/.test(text),
   };
 }
@@ -40,7 +40,7 @@ export function lintMetricScope(markdown, charts, scopeOf = readMetricScope) {
 
   const city = scopes.filter((s) => s.capitalCity);
   if (city.length > 0 && !CITY_NOTICE.test(body)) {
-    blockers.push(`METRIC_SCOPE_CITY: ${city.map((s) => s.key).join("・")} は県庁所在市 (東京は区部) の二人以上の世帯の値ですが、本文に断りがありません。最初に値を書く所で示してください`);
+    blockers.push(`METRIC_SCOPE_CITY: ${city.map((s) => s.key).join("・")} は県庁所在市 (東京は区部) の値 (家計調査は二人以上の世帯) ですが、本文に断りがありません。最初に値を書く所で示してください`);
   }
   const finance = scopes.filter((s) => s.prefectureFinance);
   const sentence = finance.length > 0 && body.split(/[。\n]/).find((s) => INCLUDES_MUNICIPAL.test(s) && !/含みません|含まない|含めない|含まず|合わせると|かどうか|別/.test(s));

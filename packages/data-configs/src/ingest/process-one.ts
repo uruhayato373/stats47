@@ -11,7 +11,7 @@ import { PREFECTURE_COUNT, classifyShape, findExpectedShapeAnomaly, hasShapeErro
 import type { MetricConfig, SourceConfig } from "../types.js";
 import { R2_LOCAL } from "./batch-context.js";
 import { fetchEstatData, type EstatFetchResult } from "./estat-fetch.js";
-import { kakeiEstatSource, remapKakeiAreas, fetchCityData } from "./city-source.js";
+import { kakeiEstatSource, remapPrimaryAreas, fetchCityData } from "./city-source.js";
 import { applySupplements, fetchSampleCounts, shapeForPrefecture, shapeForCity, type ShapedRow } from "./shape.js";
 
 // known-broken は「公開済みの欠陥を認知している」だけなので新規書き込みを許可しない。
@@ -336,8 +336,7 @@ export async function processOne(
       const fetched = await applySupplements(
         appId, config, await fetchEstatData(appId, src), supplementCache, notes, "prefecture",
       );
-      const values =
-        config.source.kind === "kakei-chousa" ? remapKakeiAreas(fetched.values) : fetched.values;
+      const values = remapPrimaryAreas(config.source, fetched.values);
       const sampleSpec = config.source.kind === "estat" ? config.source.sampleCount : undefined;
       const counts = sampleSpec ? await fetchSampleCounts(appId, src, sampleSpec) : null;
       const sample = sampleSpec && counts ? { counts, spec: sampleSpec } : undefined;

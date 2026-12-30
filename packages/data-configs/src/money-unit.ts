@@ -123,6 +123,10 @@ export function pinnedClassUnit(
   item: { name?: string | null; unit?: string | null } | null | undefined,
 ): string | null {
   if (item?.unit) return item.unit;
+  // 経済構造実態調査は単位を項目名の末尾に書く (例「製造品出荷額等【百万円】」)。
+  // 小売物価統計の【】は銘柄の補足なので、金額の単位として読めるものだけを使う
+  const inName = item?.name?.match(/【([^【】]+)】$/)?.[1];
+  if (inName && moneyUnitExponent(inName) !== null) return inName;
   return axisName?.startsWith("単位") ? (item?.name ?? null) : null;
 }
 

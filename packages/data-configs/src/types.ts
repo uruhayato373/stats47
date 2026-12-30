@@ -46,6 +46,8 @@ export interface EstatSource {
    * (例 スマートフォン使用者の行動: 男女 × 曜日 × 教育 × 使用時間 × 行動の種類)。
    */
   cdCat05?: string;
+  /** 第6カテゴリ軸。就業構造基本調査 (0004008467) が 6 本持つ */
+  cdCat06?: string;
   /**
    * 表章項目 (tab) の絞り込み。
    * cat 軸ではなく tab に複数系列を持つ表がある (例 経済センサスの 701=事業所数 / 703=販売額、
@@ -108,12 +110,14 @@ export interface EstatSource {
    *     (就業構造基本調査の cat04 = 321:正規 / 322:非正規 → 非正規率)
    * 1 コードだけの場合も配列で書く (2 通りの書き方を作らない)。
    *
+   * 分子と分母が別の表章項目の表 (接種者数と対象者数など) は `axis: 'tab'` で作る。
+   *
    * 分母が null または 0 以下の (area, time) は欠測 `"-"` にする (0 除算も 0% も捏造しない)。
    * 分子側の欠測メンバーは 0 扱い (`axisSum` と同じ)。ただし分子が全欠測なら欠測。
    * 値域は shape-gate の percent 検査が自動で見る (分子分母を取り違えると 100 を超えて落ちる)。
    */
   axisRatio?: {
-    axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
+    axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05' | 'tab';
     numeratorCodes: readonly string[];
     denominatorCodes: readonly string[];
   };
@@ -146,6 +150,11 @@ export interface EstatSource {
       }
     | { axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05'; scheme: 'seq-municipality' }
     | CompoundNameAreaAxis;
+  /**
+   * 市区町村コード 5 桁の表から、県庁所在市 (東京は特別区部) の値を都道府県の値として採る (小売物価統計の都市別の表)。
+   * 県全体の値ではないので、`note` に県庁所在市の値であることを書く。家計調査は `kakei-chousa` を使う。
+   */
+  areaRemap?: 'capital-city-code';
   /**
    * 時間軸の粒度を年計に限定する。
    * 月次・四半期を同じ表に持つ統計がある (例 商業動態統計は 1 年あたり 年計1 + 四半期4 + 月次12 = 17 行)。
@@ -199,6 +208,11 @@ export interface CompoundNameAreaAxis {
   fields: readonly CompoundNameField[];
   /** 残す分類コード (例 産業 `00`=製造業計)。他の分類の行は落とす */
   classCode: string;
+  /**
+   * 名称の時間に足す年数。名称の時間は金額の実績年 (2024) だが、事業所数と従業者数は翌年 6 月 1 日の値なので、
+   * それらの指標だけ `1` を書いて調べた年に直す。
+   */
+  yearOffset?: number;
 }
 
 /** 推計の人数の取り方と、順位から外す下限 (`EstatSource.sampleCount`) */
@@ -312,7 +326,7 @@ export type CalculationFormula =
  */
 export type EstatSupplementSource = Pick<
   EstatSource,
-  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
 >;
 
 /**

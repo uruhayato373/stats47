@@ -140,6 +140,27 @@ describe("resolveAreaAxis — seq-pref (患者調査)", () => {
   });
 });
 
+describe("resolveAreaAxis — name (県番号を前に付ける表)", () => {
+  const numbered = (gap: string): AreaAxisMember[] => [
+    { code: "1001", name: "2024年4月1日" },
+    { code: "1002", name: "北海道" }, // 森林管理局。県の北海道ではない
+    ...PREFECTURES.map((p, i) => ({ code: String(1009 + i), name: `${i < 9 ? "１２３４５６７８９"[i] : i + 1}${gap}${p.short}` })),
+  ];
+
+  it.each([["国有林野事業統計書「１北海道」", ""], ["医療施設調査「01　　北海道」", "　　"]])("%s を番号と名前の両方で解決する", (_label, gap) => {
+    const r = resolveAreaAxis(numbered(gap), "name");
+    expect(r.byCode.size).toBe(47);
+    expect(r.byCode.get("1009")).toBe("01000");
+    expect(r.byCode.has("1002")).toBe(false);
+    expect(r.missingPrefectures).toEqual([]);
+  });
+
+  it("番号と名前が 1 県でも食い違えば、番号付きとしては解決しない", () => {
+    const broken = numbered("").map((m) => (m.code === "1010" ? { ...m, name: "３青森" } : m));
+    expect(resolveAreaAxis(broken, "name").missingPrefectures).toContain("青森県");
+  });
+});
+
 describe("resolveAreaAxis — name (畜産統計)", () => {
   it("都道府県_<名前> を解決する", () => {
     const r = resolveAreaAxis(DAIRY_CAT01, "name");

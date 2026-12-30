@@ -193,6 +193,11 @@ describe("pinnedClassUnit", () => {
     expect(pinnedClassUnit("単位_db", { name: "百万円", unit: "千円" })).toBe("千円");
     expect(pinnedClassUnit(undefined, undefined)).toBeNull();
   });
+
+  it("経済構造実態調査は項目名の末尾の【百万円】を単位として読み、単位でない【】は読まない", () => {
+    expect(pinnedClassUnit("集計項目", { name: "製造品出荷額等【百万円】", unit: null })).toBe("百万円");
+    expect(pinnedClassUnit("銘柄", { name: "豚肉（国産品）【バラ】", unit: null })).toBeNull();
+  });
 });
 
 describe("resolvePinnedSourceUnit", () => {

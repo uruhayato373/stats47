@@ -57,6 +57,7 @@ const QUERY_KEYS = [
   'cdCat03',
   'cdCat04',
   'cdCat05',
+  'cdCat06',
   'cdTab',
   'tabCombination',
   'axisSum',

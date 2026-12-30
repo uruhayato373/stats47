@@ -98,6 +98,7 @@ const AXIS_PARAM = {
   cat03: "cdCat03",
   cat04: "cdCat04",
   cat05: "cdCat05",
+  tab: "cdTab",
 } as const;
 
 export type EstatAxisName = keyof typeof AXIS_PARAM;
@@ -281,6 +282,7 @@ export async function fetchEstatData(
     // 4 軸目以降と表章項目 (tab)。絞り忘れると同じ県が複数行になり rank が通し番号化する
     if (config.cdCat04) params.set("cdCat04", config.cdCat04);
     if (config.cdCat05) params.set("cdCat05", config.cdCat05);
+    if (config.cdCat06) params.set("cdCat06", config.cdCat06);
     if (config.cdTab) params.set("cdTab", config.cdTab);
     const url = `${ESTAT_API.BASE_URL}${ESTAT_ENDPOINTS.GET_STATS_DATA}?${params}`;
     const res = await fetch(url);

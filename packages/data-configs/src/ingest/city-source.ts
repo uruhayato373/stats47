@@ -1,4 +1,4 @@
-import { isCityAreaCode, PREFECTURE_CAPITAL_CITIES, prefectureAreaCodeOf } from "@stats47/area";
+import { isCityAreaCode, PREFECTURE_CAPITAL_CITIES, prefectureAreaCodeOf, to2DigitPrefCode } from "@stats47/area";
 import { prefToCityStatsDataId } from "../ssds/entity-source";
 import type { AreaAxisMember } from "../area-axis.js";
 import type { KakeiChousaSource, MetricConfig, SourceConfig } from "../types.js";
@@ -91,21 +91,37 @@ export function remapKakeiAreas(values: EstatValue[]): EstatValue[] {
   return out;
 }
 
-/** 都道府県庁所在市ではない政令市。市区町村コードの先頭 2 桁が同じでも都道府県の値にしない */
-const NON_CAPITAL_DESIGNATED_CITIES = new Set(["14130", "14150", "22130", "27140", "40100"]);
+/** 県庁所在市が政令市 (と東京都区部) で、市区町村コードが NN100 の県。福岡市は 40130、山口市は 35203、ほかは NN201 */
+const DESIGNATED_CAPITAL_PREFECTURES = ["01", "04", "11", "12", "13", "14", "15", "22", "23", "26", "27", "28", "33", "34", "43"];
+const IRREGULAR_CAPITAL_CITY_CODES: Readonly<Record<string, string>> = { "35": "35203", "40": "40130" };
+/** 政令市になる前の市のコード。同じ年に今のコードの行が無いときだけ使う (小売物価統計の 2000 年からの表が両方を持つ) */
+const FORMER_CAPITAL_CITY_CODES = new Set(["11244", "15201", "22201", "33201", "43201"]);
+const CAPITAL_CITY_CODES = new Set(
+  PREFECTURE_CAPITAL_CITIES.map(({ prefectureCode }) => {
+    const pref = to2DigitPrefCode(prefectureCode);
+    return IRREGULAR_CAPITAL_CITY_CODES[pref] ?? `${pref}${DESIGNATED_CAPITAL_PREFECTURES.includes(pref) ? "100" : "201"}`;
+  }),
+);
 
 /**
- * 市区町村コード 5 桁の地域を、県庁所在市なら都道府県コード (NN000) へ写す (消費者物価指数など)。
- * 全国・地方・都市階級 (00xxx) と、県庁所在市ではない政令市は捨てる。
+ * 市区町村コード 5 桁の地域を、県庁所在市なら都道府県コード (NN000) へ写す (消費者物価指数・小売物価統計など)。
+ * 全国・地方・都市階級 (00xxx) と、県庁所在市ではない市は捨てる。
  */
 export function remapCapitalCityCodes(values: EstatValue[]): EstatValue[] {
-  const out: EstatValue[] = [];
-  for (const v of values) {
-    const area = v["@area"];
-    if (!isCityAreaCode(area) || NON_CAPITAL_DESIGNATED_CITIES.has(area)) continue;
-    out.push({ ...v, "@area": prefectureAreaCodeOf(area) });
-  }
-  return out;
+  const toPrefecture = (v: EstatValue): EstatValue => ({ ...v, "@area": prefectureAreaCodeOf(v["@area"]) });
+  const identity = (v: EstatValue): string =>
+    JSON.stringify(Object.entries(v).filter(([key]) => key.startsWith("@") && key !== "@unit").sort(([a], [b]) => a.localeCompare(b)));
+  const current = values.filter((v) => CAPITAL_CITY_CODES.has(v["@area"])).map(toPrefecture);
+  const covered = new Set(current.map(identity));
+  const former = values.filter((v) => FORMER_CAPITAL_CITY_CODES.has(v["@area"])).map(toPrefecture).filter((v) => !covered.has(identity(v)));
+  return [...current, ...former];
+}
+
+/** 主出典の地域を都道府県コードへそろえる。家計調査と、`areaRemap` を宣言した県庁所在市の表だけが対象 */
+export function remapPrimaryAreas(source: SourceConfig, values: EstatValue[]): EstatValue[] {
+  if (source.kind === "kakei-chousa") return remapKakeiAreas(values);
+  if (source.kind === "estat" && source.areaRemap === "capital-city-code") return remapCapitalCityCodes(values);
+  return values;
 }
 
 /**
@@ -145,8 +161,7 @@ export async function fetchPrefectureRowsAllYears(
   src: Extract<SourceConfig, { kind: "estat" }>,
 ): Promise<{ rows: ReadonlyArray<{ areaCode: string; yearCode: string; value: number | null }>; raw: EstatFetchResult["raw"] }> {
   const fetched = await fetchEstatData(appId, src);
-  const values =
-    config.source.kind === "kakei-chousa" ? remapKakeiAreas(fetched.values) : fetched.values;
+  const values = remapPrimaryAreas(config.source, fetched.values);
   return { rows: shapeForPrefecture({ ...config, years: "all" }, values).rows, raw: fetched.raw };
 }
 

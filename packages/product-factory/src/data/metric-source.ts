@@ -161,7 +161,7 @@ function describeTransform(cfg: Cfg, key: string, year: string, registry: Metric
     steps.push(`算出式：分類（${r.axis}）のコード ${r.numeratorCodes.join("・")} の合計 ÷ コード ${r.denominatorCodes.join("・")} の合計 × 100。`);
   }
   if (ops.valueScale !== undefined) steps.push(`原表の値に ×${ops.valueScale} を掛けて単位を換算。`);
-  if (ops.areaRemap === "kakei-capital-city") steps.push("県庁所在市の値を、その都道府県のコードに対応付け（県全体の値ではない）。");
+  if (ops.areaRemap) steps.push("県庁所在市の値を、その都道府県のコードに対応付け（県全体の値ではない）。");
   return steps.length > 0 ? `${base}${steps.join("")}` : base;
 }
 

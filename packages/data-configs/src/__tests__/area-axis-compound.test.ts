@@ -126,6 +126,23 @@ describe("resolveCompoundAreaAxis", () => {
   it("県の行が欠ければ missingPrefectures に出す", () => {
     expect(resolveCompoundAreaAxis(PREFS.slice(1), SPEC, CITY_CODES).missingPrefectures).toEqual(["北海道"]);
   });
+
+  it("県の後ろに 61 から並ぶ政令市の行は使わない (0004068336)", () => {
+    const r = resolveCompoundAreaAxis([...PREFS, member(name("61", "札幌市"))], SPEC, CITY_CODES);
+    expect(r.byCode.size).toBe(47);
+    expect(r.missingPrefectures).toEqual([]);
+  });
+
+  it("yearOffset は名称の年に足す (事業所数は実績年の翌年 6 月の値)", () => {
+    const r = resolveCompoundAreaAxis(PREFS, { ...SPEC, yearOffset: 1 }, CITY_CODES);
+    expect(r.byCode.get(PREFS[0].code)).toEqual({ area: "01000", time: "2024000000" });
+  });
+
+  it("その分類の事業所が無い県は、写像の誤りにせず値なしにする", () => {
+    const r = resolveCompoundAreaAxis([...PREFS, HOKKAIDO_FOOD], { ...SPEC, classCode: "09" }, CITY_CODES);
+    expect([...r.byCode.values()].map((v) => v.area)).toEqual(["01000"]);
+    expect(r.missingPrefectures).toEqual([]);
+  });
 });
 
 /** 製造品出荷額等 (070) と粗付加価値額 (080) の値。豊田市・川崎市は 2026-12-18 の実測値 */

@@ -290,10 +290,11 @@ export function resolveAttribution(
 const CAPITAL_CITY_VALUE_SURVEY_IDS: ReadonlySet<string> = new Set(['kakei-chousa', 'household-survey']);
 
 /**
- * metric の値が「県全体」ではなく「県庁所在市」の値か。家計調査は県庁所在市の値を県のコードへ写して配信するので、
+ * metric の値が「県全体」ではなく「県庁所在市」の値か (areaRemap を宣言した表も含む)。家計調査は県庁所在市の値を県のコードへ写して配信するので、
  * 地域名を市で書く面 (調査ハブの代表ランキングの 1 位など) はこの判定を使う。
  */
 export function isCapitalCityValueMetric(metric: MetricConfig, registry?: MetricRegistry): boolean {
+  if (metric.source.kind === 'estat' && metric.source.areaRemap) return true;
   return resolveMetricProvenance(metric, registry).some((survey) => CAPITAL_CITY_VALUE_SURVEY_IDS.has(survey.id));
 }
 

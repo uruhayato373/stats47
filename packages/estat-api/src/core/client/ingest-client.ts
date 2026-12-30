@@ -55,6 +55,11 @@ function integer(value: unknown, name: string): number {
   return n;
 }
 
+/** 手元の設定ファイルから読んだ ID を環境変数へ入れる。環境変数だけを読む `@stats47/estat-api/api` を import する前に呼ぶ */
+export function exposeEstatAppId(): void {
+  process.env.NEXT_PUBLIC_ESTAT_APP_ID ||= resolveEstatAppId();
+}
+
 /** API may echo appId in PARAMETER. Never persist credentials, even in an error body. */
 function removeCredentials(value: unknown, appId: string): unknown {
   if (typeof value === "string") return value.split(appId).join("[REDACTED]");

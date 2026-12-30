@@ -38,6 +38,7 @@ export interface EstatQueryParams {
   cdCat03?: string;
   cdCat04?: string;
   cdCat05?: string;
+  cdCat06?: string;
   cdTab?: string;
 }
 
@@ -103,9 +104,9 @@ export interface RecipeOps {
   areaAxis?:
     | { axis: EstatAxis; scheme: "seq-pref" | "name"; coverage?: "coastal" }
     | { axis: EstatAxis; scheme: "seq-municipality" }
-    | { axis: EstatAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string };
-  /** 家計調査の県庁所在市 → 都道府県 写像 */
-  areaRemap?: "kakei-capital-city";
+    | { axis: EstatAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string; yearOffset?: number };
+  /** 県庁所在市 → 都道府県 写像 (家計調査の地域コードか、市区町村コード 5 桁) */
+  areaRemap?: "kakei-capital-city" | "capital-city-code";
   /**
    * 指定年を別表から補う (`MetricConfig.supplementalSources`)。
    * 主出典の単発クエリではその年が取れないので、あれば derived になる。
@@ -132,7 +133,7 @@ export interface RecipeOps {
   };
 }
 
-export type EstatAxis = "cat01" | "cat02" | "cat03" | "cat04" | "cat05";
+export type EstatAxis = "cat01" | "cat02" | "cat03" | "cat04" | "cat05" | "tab";
 
 /** external / mlit の再取得キー (機械再取得できる source だけが値を持つ) */
 export interface RefetchKeys {
@@ -267,6 +268,7 @@ function buildAreaAxisOp(areaAxis: NonNullable<EstatSource["areaAxis"]>): AreaAx
       separator: areaAxis.separator,
       fields: [...areaAxis.fields],
       classCode: areaAxis.classCode,
+      ...(areaAxis.yearOffset ? { yearOffset: areaAxis.yearOffset } : {}),
     };
   }
   if (areaAxis.scheme === "seq-municipality") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
@@ -280,7 +282,7 @@ const COMPOUND_FIELDS: ReadonlySet<string> = new Set<CompoundNameField>(["time",
 function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined {
   const axis = parseAxis(value.axis);
   const scheme = value.scheme;
-  if (!axis) return undefined;
+  if (!axis || axis === "tab") return undefined;
   if (scheme === "compound-name") {
     const fields = Array.isArray(value.fields) ? value.fields : [];
     if (
@@ -296,6 +298,7 @@ function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined
       separator: value.separator,
       fields: fields as CompoundNameField[],
       classCode: value.classCode,
+      yearOffset: typeof value.yearOffset === "number" ? value.yearOffset : undefined,
     });
   }
   if (scheme === "seq-municipality") return buildAreaAxisOp({ axis, scheme });
@@ -316,6 +319,7 @@ function buildEstatParams(
     cdCat03: pickString(s, "cdCat03"),
     cdCat04: pickString(s, "cdCat04"),
     cdCat05: pickString(s, "cdCat05"),
+    cdCat06: pickString(s, "cdCat06"),
     cdTab: pickString(s, "cdTab"),
   }) as EstatQueryParams;
 }
@@ -371,6 +375,7 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
       ops.valueScale = s.valueScale;
     }
     if (s.areaAxis) ops.areaAxis = buildAreaAxisOp(s.areaAxis);
+    if (s.areaRemap) ops.areaRemap = s.areaRemap;
     if (s.sampleCount) {
       ops.sampleCount = { cdTab: s.sampleCount.cdTab, factor: s.sampleCount.factor, minimum: s.sampleCount.minimum };
     }
@@ -515,7 +520,7 @@ export function buildRecipe(config: MetricConfig): MetricRecipe {
 // parseRecipe (読み側)
 // ---------------------------------------------------------------------------
 
-const AXES = new Set<string>(["cat01", "cat02", "cat03", "cat04", "cat05"]);
+const AXES = new Set<string>(["cat01", "cat02", "cat03", "cat04", "cat05", "tab"]);
 
 function isRecord(v: unknown): v is Record<string, unknown> {
   return typeof v === "object" && v !== null && !Array.isArray(v);
@@ -571,7 +576,7 @@ function parseOps(value: unknown): RecipeOps | undefined {
     if (areaAxis) ops.areaAxis = areaAxis;
   }
 
-  if (value.areaRemap === "kakei-capital-city") ops.areaRemap = "kakei-capital-city";
+  if (value.areaRemap === "kakei-capital-city" || value.areaRemap === "capital-city-code") ops.areaRemap = value.areaRemap;
 
   if (isRecord(value.sampleCount)) {
     const cdTab = optString(value.sampleCount.cdTab);
@@ -679,6 +684,7 @@ export function parseRecipe(value: unknown): MetricRecipe | null {
           cdCat03: optString(params.cdCat03),
           cdCat04: optString(params.cdCat04),
           cdCat05: optString(params.cdCat05),
+          cdCat06: optString(params.cdCat06),
           cdTab: optString(params.cdTab),
         }) as EstatQueryParams)
       : undefined;

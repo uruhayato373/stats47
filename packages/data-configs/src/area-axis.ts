@@ -25,6 +25,7 @@ import {
   prefectureNameOf,
   prefectureShortName,
   to5DigitPrefCode,
+  to2DigitPrefCode,
 } from "@stats47/area";
 import type { CompoundNameField } from "./types";
 
@@ -161,6 +162,20 @@ export function resolveAreaAxis(
   members: readonly AreaAxisMember[],
   scheme: "seq-pref" | "name",
 ): AreaAxisMapping {
+  // 「１北海道」「01　北海道」のように県番号を前に付ける表は、番号と名前が一致する行だけを県とする。
+  // 番号の無い「北海道」(国有林の森林管理局) や医療圏の行を県と取り違えないため
+  if (scheme === "name") {
+    const numbered = new Map<string, string>();
+    for (const m of members) {
+      const parts = /^(\d{1,2})\s*(\D.*)$/.exec(m.name.normalize("NFKC"));
+      const code = parts && lookupPrefectureCode(normalizeAreaName(parts[2]));
+      if (code && to2DigitPrefCode(code) === to2DigitPrefCode(parts[1])) numbered.set(m.code, code);
+    }
+    if (new Set(numbered.values()).size === PREFECTURES.length && numbered.size === PREFECTURES.length) {
+      return { byCode: numbered, unresolved: members.filter((m) => !numbered.has(m.code)), missingPrefectures: [] };
+    }
+  }
+
   const byCode = new Map<string, string>();
   const unresolved: AreaAxisMember[] = [];
 
@@ -198,6 +213,7 @@ export interface CompoundNameSpec {
   separator: string;
   fields: readonly CompoundNameField[];
   classCode: string;
+  yearOffset?: number;
 }
 
 /** 名称を分解した結果。`areaCode` は名称のままの桁 (2 桁=全国・県 / 5 桁=市区町村) */
@@ -260,7 +276,7 @@ export function parseCompoundName(name: string, spec: CompoundNameSpec): Compoun
 export interface CompoundAreaMapping {
   /** 分類軸コード → 取り込みの `@area` (県 NN000 / 市区町村 5 桁) と `@time`。classCode の行だけ */
   byCode: Map<string, { area: string; time: string }>;
-  /** classCode の行に現れなかった都道府県 (完全名) */
+  /** 軸のどの分類の行にも現れなかった都道府県 (完全名)。空でなければ写像の誤り */
   missingPrefectures: string[];
   /** classCode の行に現れた市区町村コードの数 (診断用) */
   cityCount: number;
@@ -285,6 +301,7 @@ export function resolveCompoundAreaAxis(
   const byCode = new Map<string, { area: string; time: string }>();
   const seen = new Map<string, string>();
   const prefNameByCode = new Map(PREFECTURES.map((p) => [p.code, p.name]));
+  const axisPrefectures = new Set<string>();
   let cityCount = 0;
 
   for (const m of members) {
@@ -292,12 +309,15 @@ export function resolveCompoundAreaAxis(
     let area: string;
     if (parsed.areaCode.length === 2) {
       if (parsed.areaCode === "00") continue; // 全国
+      // 経済構造実態調査は県 (01〜47) の後ろに東京特別区と政令市を 61 からの連番で並べる。市区町村コードではないので使わない
+      if (Number(parsed.areaCode) >= 61) continue;
       area = to5DigitPrefCode(parsed.areaCode);
       const prefName = prefNameByCode.get(area);
       if (!prefName) throw new Error(`compound-name: 都道府県コード ${parsed.areaCode} が 01〜47 にない: ${m.name}`);
       if (lookupPrefectureCode(normalizeAreaName(parsed.areaName)) !== area) {
         throw new Error(`compound-name: 地域名 ${parsed.areaName} が県コード ${parsed.areaCode} (${prefName}) と一致しない: ${m.name}`);
       }
+      axisPrefectures.add(area);
     } else {
       if (!currentCityCodes.has(parsed.areaCode)) {
         throw new Error(`compound-name: 市区町村コード ${parsed.areaCode} が現行の市区町村マスタに無い: ${m.name}`);
@@ -306,16 +326,17 @@ export function resolveCompoundAreaAxis(
     }
     if (parsed.classCode !== spec.classCode) continue;
 
-    const key = `${area}|${parsed.time}`;
+    const time = `${Number(parsed.time.slice(0, 4)) + (spec.yearOffset ?? 0)}${parsed.time.slice(4)}`;
+    const key = `${area}|${time}`;
     const previous = seen.get(key);
     if (previous) throw new Error(`compound-name: ${key} に分類 ${spec.classCode} の行が 2 つある (${previous} / ${m.code})`);
     seen.set(key, m.code);
-    byCode.set(m.code, { area, time: parsed.time });
+    byCode.set(m.code, { area, time });
     if (area.length === 5 && !isPrefectureAreaCode(area)) cityCount++;
   }
 
-  const mapped = new Set([...byCode.values()].map((v) => v.area));
-  const missingPrefectures = PREFECTURES.filter((p) => !mapped.has(p.code)).map((p) => p.name);
+  // 事業所の無い県は、その分類の行ごと表に載らない。県の写像の誤りとは区別し、軸全体で 47 県そろうかを見る
+  const missingPrefectures = PREFECTURES.filter((p) => !axisPrefectures.has(p.code)).map((p) => p.name);
   return { byCode, missingPrefectures, cityCount };
 }
 

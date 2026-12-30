@@ -138,7 +138,7 @@ export async function fetchEstatAreaAxis(
  * (0004069480 は SURVEY_DATE が 2024 年調査、名称の時間は 2023 年の実績で、メタから補うと 1 年ずれる)。
  *
  * 県と市区町村の両方の `@area` を返す。県の行は `shapeForPrefecture`、市区町村の行は `shapeForCity`
- * (`isIngestableCityCode`) がそれぞれ選ぶ。47 県そろわなければ写像の誤りとして fail する。
+ * (`isIngestableCityCode`) がそれぞれ選ぶ。軸全体に 47 県そろわなければ写像の誤りとして fail する。
  */
 export function applyCompoundAreaAxis(
   statsDataId: string,
@@ -150,7 +150,7 @@ export function applyCompoundAreaAxis(
   const mapping = resolveCompoundAreaAxis(members, areaAxis, currentCityCodes);
   if (mapping.missingPrefectures.length > 0) {
     throw new Error(
-      `areaAxis (${areaAxis.axis}/compound-name) の分類 ${areaAxis.classCode} に県の行が欠ける (statsDataId=${statsDataId}): ` +
+      `areaAxis (${areaAxis.axis}/compound-name) の軸に県の行が欠ける (statsDataId=${statsDataId}): ` +
         `${mapping.missingPrefectures.slice(0, 5).join(",")}${mapping.missingPrefectures.length > 5 ? "…" : ""}`,
     );
   }

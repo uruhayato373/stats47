@@ -27,6 +27,7 @@ export function metricSourceReferences(
       | 'cdCat03'
       | 'cdCat04'
       | 'cdCat05'
+      | 'cdCat06'
     >,
     role: MetricSourceReference['role'],
     years?: readonly number[]
@@ -39,6 +40,7 @@ export function metricSourceReferences(
       'cdCat03',
       'cdCat04',
       'cdCat05',
+      'cdCat06',
     ] as const) {
       if (source[key]) filters[key] = source[key];
     }

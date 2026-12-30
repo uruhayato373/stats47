@@ -1,6 +1,6 @@
 /** 商品LPの分析台帳 → 原典取得 → CSV/Excel/共通画像 → 未公開の改訂案。公開版の納品は変更しない。 */
 // The shared loader resolves local/CI credentials before the API package is imported.
-import { getAppId } from '../../../packages/ops/src/estat/catalog-api.mjs';
+import { exposeEstatAppId } from '../../../packages/estat-api/src/ingest';
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -120,7 +120,7 @@ export async function buildAnalysisPack(productId: string, refresh = false, chec
       if (!knownHash || knownHash !== hash(fs.readFileSync(file)) || cached.sourceHash !== hash(JSON.stringify(cached.source))) throw Error(source.id + ': 保存した原典と検査記録が一致しません。--refreshで再取得してください');
       if (cached.source.inputs && acquisitionHash(cached.source) !== acquisitionHash(source)) throw Error(source.id + ': 取得指定が変わりました。--refreshで再取得してください');
     }
-    if (!cached) getAppId();
+    if (!cached) exposeEstatAppId();
     const result = cached ? { ...cached, source, sourceHash,
       rows: cached.source.inputs ? cached.rows : relinkCachedRows(cached.source, source, cached.rows),
     } : { source, sourceHash, ...await fetchResolvedSource(source) };
