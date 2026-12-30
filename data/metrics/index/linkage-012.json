@@ -5807,7 +5807,7 @@
     },
     {
       "metricKey": "late-pregnancy-notification-rate",
-      "pageId": null,
+      "pageId": "ranking:late-pregnancy-notification-rate",
       "title": "妊娠20週以降に妊娠を届け出た人の割合",
       "sources": [
         {
@@ -5856,7 +5856,7 @@
     },
     {
       "metricKey": "liver-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:liver-cancer-death-count",
       "title": "肝臓がんによる死亡者数",
       "sources": [
         {
@@ -5980,7 +5980,7 @@
     },
     {
       "metricKey": "lotus-root-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:lotus-root-harvest-volume",
       "title": "れんこんの収穫量",
       "sources": [
         {

@@ -3410,7 +3410,7 @@
     },
     {
       "metricKey": "kombu-kelp-price",
-      "pageId": null,
+      "pageId": "ranking:kombu-kelp-price",
       "title": "こんぶの価格",
       "sources": [
         {
@@ -3487,7 +3487,7 @@
     },
     {
       "metricKey": "leather-fur-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:leather-fur-manufacturing-employee-count",
       "title": "革製品・毛皮製造業の従業者数",
       "sources": [
         {

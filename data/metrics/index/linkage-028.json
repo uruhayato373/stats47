@@ -4109,7 +4109,7 @@
     },
     {
       "metricKey": "kyoho-grape-price",
-      "pageId": null,
+      "pageId": "ranking:kyoho-grape-price",
       "title": "巨峰（ぶどう）の価格",
       "sources": [
         {
@@ -4382,7 +4382,7 @@
     },
     {
       "metricKey": "large-electronics-store-sales",
-      "pageId": null,
+      "pageId": "ranking:large-electronics-store-sales",
       "title": "家電大型専門店販売額",
       "sources": [
         {

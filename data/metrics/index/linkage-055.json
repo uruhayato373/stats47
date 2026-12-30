@@ -4738,7 +4738,7 @@
     },
     {
       "metricKey": "konjac-price",
-      "pageId": null,
+      "pageId": "ranking:konjac-price",
       "title": "こんにゃくの価格",
       "sources": [
         {
@@ -4777,7 +4777,7 @@
     },
     {
       "metricKey": "leather-fur-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:leather-fur-manufacturing-establishment-count",
       "title": "革製品・毛皮製造業の事業所数",
       "sources": [
         {
@@ -5170,7 +5170,7 @@
     },
     {
       "metricKey": "lumber-wood-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:lumber-wood-manufacturing-establishment-count",
       "title": "木材・木製品製造業の事業所数",
       "sources": [
         {
@@ -5221,7 +5221,7 @@
     },
     {
       "metricKey": "lumber-wood-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:lumber-wood-manufacturing-shipment-amount",
       "title": "木材・木製品製造業の出荷額",
       "sources": [
         {
@@ -5271,7 +5271,7 @@
     },
     {
       "metricKey": "machinery-electrical-equipment-repairer-annual-income",
-      "pageId": null,
+      "pageId": "ranking:machinery-electrical-equipment-repairer-annual-income",
       "title": "機械・電気機器の整備・修理工の平均年収",
       "sources": [
         {
@@ -5425,7 +5425,7 @@
     },
     {
       "metricKey": "malignant-lymphoma-death-count",
-      "pageId": null,
+      "pageId": "ranking:malignant-lymphoma-death-count",
       "title": "悪性リンパ腫による死亡者数",
       "sources": [
         {

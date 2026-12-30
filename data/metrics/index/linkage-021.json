@@ -4774,7 +4774,7 @@
     },
     {
       "metricKey": "kombu-tsukudani-price",
-      "pageId": null,
+      "pageId": "ranking:kombu-tsukudani-price",
       "title": "こんぶのつくだ煮の価格",
       "sources": [
         {
@@ -4813,7 +4813,7 @@
     },
     {
       "metricKey": "liquid-garden-fertilizer-price",
-      "pageId": null,
+      "pageId": "ranking:liquid-garden-fertilizer-price",
       "title": "園芸用の液体肥料の価格",
       "sources": [
         {
@@ -4852,7 +4852,7 @@
     },
     {
       "metricKey": "liver-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:liver-disease-average-length-of-stay",
       "title": "肝臓病の平均在院日数",
       "sources": [
         {

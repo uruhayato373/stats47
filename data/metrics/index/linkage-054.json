@@ -2729,7 +2729,7 @@
     },
     {
       "metricKey": "konjac-potato-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:konjac-potato-harvest-volume",
       "title": "こんにゃくいもの収穫量",
       "sources": [
         {
@@ -2839,7 +2839,7 @@
     },
     {
       "metricKey": "mackerel-fillet-price",
-      "pageId": null,
+      "pageId": "ranking:mackerel-fillet-price",
       "title": "さばの価格",
       "sources": [
         {

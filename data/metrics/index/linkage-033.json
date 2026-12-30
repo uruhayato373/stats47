@@ -4088,7 +4088,7 @@
     },
     {
       "metricKey": "laundry-hanger-price",
-      "pageId": null,
+      "pageId": "ranking:laundry-hanger-price",
       "title": "物干し用ハンガーの価格",
       "sources": [
         {
@@ -4181,7 +4181,7 @@
     },
     {
       "metricKey": "liver-cirrhosis-death-count",
-      "pageId": null,
+      "pageId": "ranking:liver-cirrhosis-death-count",
       "title": "肝硬変による死亡者数",
       "sources": [
         {

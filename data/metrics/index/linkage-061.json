@@ -3836,7 +3836,7 @@
     },
     {
       "metricKey": "local-bus-fare-fee",
-      "pageId": null,
+      "pageId": "ranking:local-bus-fare-fee",
       "title": "路線バスの運賃",
       "sources": [
         {
@@ -3875,7 +3875,7 @@
     },
     {
       "metricKey": "long-term-care-bed-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:long-term-care-bed-average-length-of-stay",
       "title": "療養病床の平均在院日数",
       "sources": [
         {
