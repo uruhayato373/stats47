@@ -5896,7 +5896,7 @@
     },
     {
       "metricKey": "pork-belly-domestic-price",
-      "pageId": null,
+      "pageId": "ranking:pork-belly-domestic-price",
       "title": "国産豚バラ肉の価格",
       "sources": [
         {
@@ -5935,7 +5935,7 @@
     },
     {
       "metricKey": "pork-loin-imported-price",
-      "pageId": null,
+      "pageId": "ranking:pork-loin-imported-price",
       "title": "輸入豚ロース肉の価格",
       "sources": [
         {
@@ -6028,7 +6028,7 @@
     },
     {
       "metricKey": "potato-salad-price",
-      "pageId": null,
+      "pageId": "ranking:potato-salad-price",
       "title": "ポテトサラダの価格",
       "sources": [
         {

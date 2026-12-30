@@ -4868,7 +4868,7 @@
     },
     {
       "metricKey": "periodontal-screening-no-abnormality-rate",
-      "pageId": null,
+      "pageId": "ranking:periodontal-screening-no-abnormality-rate",
       "title": "歯周病検診で異常なしだった人の割合",
       "sources": [
         {
@@ -4915,7 +4915,7 @@
     },
     {
       "metricKey": "persimmon-price",
-      "pageId": null,
+      "pageId": "ranking:persimmon-price",
       "title": "柿の価格",
       "sources": [
         {
@@ -5299,7 +5299,7 @@
     },
     {
       "metricKey": "plate-price",
-      "pageId": null,
+      "pageId": "ranking:plate-price",
       "title": "皿の価格",
       "sources": [
         {
@@ -5576,7 +5576,7 @@
     },
     {
       "metricKey": "potato-price",
-      "pageId": null,
+      "pageId": "ranking:potato-price",
       "title": "じゃがいもの価格",
       "sources": [
         {

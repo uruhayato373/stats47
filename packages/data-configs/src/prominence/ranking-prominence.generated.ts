@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 434,
+    "count": 441,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -181,7 +181,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 206,
+    "count": 207,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -225,7 +225,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 67,
+    "count": 75,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -319,7 +319,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1950,
+    "count": 1972,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -364,7 +364,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 201,
+    "count": 205,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -642,7 +642,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1082,
+    "count": 1090,
     "representatives": [
       {
         "rankingKey": "death-count",

@@ -3962,7 +3962,7 @@
     },
     {
       "metricKey": "petroleum-coal-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:petroleum-coal-manufacturing-shipment-amount",
       "title": "石油・石炭製品製造業の出荷額",
       "sources": [
         {
@@ -4278,7 +4278,7 @@
     },
     {
       "metricKey": "prefab-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:prefab-housing-starts",
       "title": "プレハブ住宅の着工戸数",
       "sources": [
         {

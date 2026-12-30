@@ -7209,7 +7209,7 @@
     },
     {
       "metricKey": "periodontal-screening-participants-count",
-      "pageId": null,
+      "pageId": "ranking:periodontal-screening-participants-count",
       "title": "歯周病検診の受診者数",
       "sources": [
         {
@@ -7738,7 +7738,7 @@
     },
     {
       "metricKey": "prefab-wooden-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:prefab-wooden-housing-starts",
       "title": "木造プレハブ住宅の着工戸数",
       "sources": [
         {

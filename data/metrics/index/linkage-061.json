@@ -5633,7 +5633,7 @@
     },
     {
       "metricKey": "parking-lot-paving-fee",
-      "pageId": null,
+      "pageId": "ranking:parking-lot-paving-fee",
       "title": "駐車場工事費",
       "sources": [
         {
@@ -5704,7 +5704,7 @@
     },
     {
       "metricKey": "peach-price",
-      "pageId": null,
+      "pageId": "ranking:peach-price",
       "title": "桃の価格",
       "sources": [
         {
