@@ -2655,7 +2655,7 @@
     },
     {
       "metricKey": "hospital-emr-adoption-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-emr-adoption-rate",
       "title": "電子カルテを導入した病院の割合",
       "sources": [
         {
@@ -2931,7 +2931,7 @@
     },
     {
       "metricKey": "ikura-price",
-      "pageId": null,
+      "pageId": "ranking:ikura-price",
       "title": "いくらの価格",
       "sources": [
         {

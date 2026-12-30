@@ -1587,7 +1587,7 @@
     },
     {
       "metricKey": "hospital-ri-unit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-ri-unit-count",
       "title": "病院のシンチグラム装置の台数",
       "sources": [
         {

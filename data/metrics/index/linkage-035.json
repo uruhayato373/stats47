@@ -5889,7 +5889,7 @@
     },
     {
       "metricKey": "hospital-colonoscopy-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-colonoscopy-patient-count",
       "title": "病院で大腸内視鏡検査を受けた患者数",
       "sources": [
         {
@@ -6042,7 +6042,7 @@
     },
     {
       "metricKey": "influenza-death-count",
-      "pageId": null,
+      "pageId": "ranking:influenza-death-count",
       "title": "インフルエンザによる死亡者数",
       "sources": [
         {

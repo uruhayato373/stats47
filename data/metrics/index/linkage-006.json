@@ -4305,7 +4305,7 @@
     },
     {
       "metricKey": "house-call-clinic-count",
-      "pageId": null,
+      "pageId": "ranking:house-call-clinic-count",
       "title": "往診をする診療所数",
       "sources": [
         {

@@ -5342,7 +5342,7 @@
     },
     {
       "metricKey": "household-income-under-3m-yen-rate",
-      "pageId": null,
+      "pageId": "ranking:household-income-under-3m-yen-rate",
       "title": "世帯所得300万円未満の世帯の割合",
       "sources": [
         {
@@ -6069,7 +6069,7 @@
     },
     {
       "metricKey": "ict-equipment-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:ict-equipment-manufacturing-employee-count",
       "title": "情報通信機械製造業の従業者数",
       "sources": [
         {
@@ -6120,7 +6120,7 @@
     },
     {
       "metricKey": "ict-equipment-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:ict-equipment-manufacturing-shipment-amount",
       "title": "情報通信機械製造業の出荷額",
       "sources": [
         {

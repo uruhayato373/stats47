@@ -3989,7 +3989,7 @@
     },
     {
       "metricKey": "household-income-10m-yen-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:household-income-10m-yen-plus-rate",
       "title": "世帯所得1,000万円以上の世帯の割合",
       "sources": [
         {
@@ -4088,7 +4088,7 @@
     },
     {
       "metricKey": "idiopathic-femoral-head-necrosis-recipient-count",
-      "pageId": null,
+      "pageId": "ranking:idiopathic-femoral-head-necrosis-recipient-count",
       "title": "特発性大腿骨頭壊死症の受給者数",
       "sources": [
         {

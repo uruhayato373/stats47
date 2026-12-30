@@ -4328,7 +4328,7 @@
     },
     {
       "metricKey": "hospital-ct-unit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-ct-unit-count",
       "title": "病院のCTの台数",
       "sources": [
         {
@@ -4412,7 +4412,7 @@
     },
     {
       "metricKey": "intestinal-infection-death-count",
-      "pageId": null,
+      "pageId": "ranking:intestinal-infection-death-count",
       "title": "腸の感染症による死亡者数",
       "sources": [
         {

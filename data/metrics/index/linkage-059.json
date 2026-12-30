@@ -4053,7 +4053,7 @@
     },
     {
       "metricKey": "home-center-store-count",
-      "pageId": null,
+      "pageId": "ranking:home-center-store-count",
       "title": "ホームセンター店舗数",
       "sources": [
         {
@@ -4095,7 +4095,7 @@
     },
     {
       "metricKey": "hospital-death-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-death-rate",
       "title": "病院で亡くなった人の割合",
       "sources": [
         {

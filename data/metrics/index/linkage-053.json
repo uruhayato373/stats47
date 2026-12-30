@@ -2849,7 +2849,7 @@
     },
     {
       "metricKey": "hospital-pet-unit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-pet-unit-count",
       "title": "病院のPET検査装置の台数",
       "sources": [
         {
@@ -3198,7 +3198,7 @@
     },
     {
       "metricKey": "intestinal-obstruction-hernia-death-count",
-      "pageId": null,
+      "pageId": "ranking:intestinal-obstruction-hernia-death-count",
       "title": "腸閉塞・ヘルニアによる死亡者数",
       "sources": [
         {

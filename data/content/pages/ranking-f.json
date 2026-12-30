@@ -7927,7 +7927,7 @@
       "key": "home-center-store-count",
       "title": "ホームセンター店舗数",
       "href": "/ranking/home-center-store-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:home-death-rate",
@@ -7935,7 +7935,7 @@
       "key": "home-death-rate",
       "title": "自宅で亡くなった人の割合",
       "href": "/ranking/home-death-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:home-end-of-life-care-case-count",
@@ -7943,7 +7943,7 @@
       "key": "home-end-of-life-care-case-count",
       "title": "診療所が在宅で看取った件数",
       "href": "/ranking/home-end-of-life-care-case-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:home-end-of-life-care-clinic-count",
@@ -7951,7 +7951,7 @@
       "key": "home-end-of-life-care-clinic-count",
       "title": "在宅看取りをする診療所数",
       "href": "/ranking/home-end-of-life-care-clinic-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:home-helper-count",
@@ -8087,7 +8087,7 @@
       "key": "horse-mackerel-price",
       "title": "あじの価格",
       "href": "/ranking/horse-mackerel-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-assistant-nurse-count",
@@ -8143,7 +8143,7 @@
       "key": "hospital-clinic-floor-area-starts",
       "title": "病院・診療所の着工床面積",
       "href": "/ranking/hospital-clinic-floor-area-starts",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-colonoscopy-patient-count",
@@ -8151,7 +8151,7 @@
       "key": "hospital-colonoscopy-patient-count",
       "title": "病院で大腸内視鏡検査を受けた患者数",
       "href": "/ranking/hospital-colonoscopy-patient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-count-100-199-beds",
@@ -8223,7 +8223,7 @@
       "key": "hospital-ct-unit-count",
       "title": "病院のCTの台数",
       "href": "/ranking/hospital-ct-unit-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-death-rate",
@@ -8231,7 +8231,7 @@
       "key": "hospital-death-rate",
       "title": "病院で亡くなった人の割合",
       "href": "/ranking/hospital-death-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-delivery-cases",
@@ -8271,7 +8271,7 @@
       "key": "hospital-emr-adoption-rate",
       "title": "電子カルテを導入した病院の割合",
       "href": "/ranking/hospital-emr-adoption-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-home-dental-acceptance-rate",
@@ -8287,7 +8287,7 @@
       "key": "hospital-mammography-unit-count",
       "title": "病院のマンモグラフィーの台数",
       "href": "/ranking/hospital-mammography-unit-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-mri-unit-count",
@@ -8295,7 +8295,7 @@
       "key": "hospital-mri-unit-count",
       "title": "病院のMRIの台数",
       "href": "/ranking/hospital-mri-unit-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-nurse-count",
@@ -8319,7 +8319,7 @@
       "key": "hospital-pet-unit-count",
       "title": "病院のPET検査装置の台数",
       "href": "/ranking/hospital-pet-unit-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-pharmacist-count",
@@ -8351,7 +8351,7 @@
       "key": "hospital-ri-unit-count",
       "title": "病院のシンチグラム装置の台数",
       "href": "/ranking/hospital-ri-unit-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospital-sick-child-daycare-count",
@@ -8375,7 +8375,7 @@
       "key": "hospital-upper-gi-endoscopy-patient-count",
       "title": "病院で胃カメラの検査を受けた患者数",
       "href": "/ranking/hospital-upper-gi-endoscopy-patient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hospitals-with-long-term-care-beds",
@@ -8391,7 +8391,7 @@
       "key": "hourly-parking-fee",
       "title": "時間貸し駐車場の料金",
       "href": "/ranking/hourly-parking-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:house-call-case-count",
@@ -8399,7 +8399,7 @@
       "key": "house-call-case-count",
       "title": "診療所の往診の件数",
       "href": "/ranking/house-call-case-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:house-call-clinic-count",
@@ -8407,7 +8407,7 @@
       "key": "house-call-clinic-count",
       "title": "往診をする診療所数",
       "href": "/ranking/house-call-clinic-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:household-consumables-group-consumption-expenditure",
@@ -8487,7 +8487,7 @@
       "key": "household-income-10m-yen-plus-rate",
       "title": "世帯所得1,000万円以上の世帯の割合",
       "href": "/ranking/household-income-10m-yen-plus-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:household-income-by-type",
@@ -8503,7 +8503,7 @@
       "key": "household-income-under-3m-yen-rate",
       "title": "世帯所得300万円未満の世帯の割合",
       "href": "/ranking/household-income-under-3m-yen-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:household-members-outside-dwellings",
@@ -9039,7 +9039,7 @@
       "key": "hpv-vaccination-third-dose-count",
       "title": "HPVワクチンの3回目を接種した女性の人数",
       "href": "/ranking/hpv-vaccination-third-dose-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:hr-general-affairs-clerk-annual-income",
@@ -9047,7 +9047,7 @@
       "key": "hr-general-affairs-clerk-annual-income",
       "title": "庶務・人事事務員の平均年収",
       "href": "/ranking/hr-general-affairs-clerk-annual-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:husband-childcare-rate",
@@ -9079,7 +9079,7 @@
       "key": "hypopituitarism-recipient-count",
       "title": "下垂体前葉機能低下症の受給者数",
       "href": "/ranking/hypopituitarism-recipient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:icecream-consumption-expenditure",
@@ -9095,7 +9095,7 @@
       "key": "ict-equipment-manufacturing-employee-count",
       "title": "情報通信機械製造業の従業者数",
       "href": "/ranking/ict-equipment-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ict-equipment-manufacturing-establishment-count",
@@ -9103,7 +9103,7 @@
       "key": "ict-equipment-manufacturing-establishment-count",
       "title": "情報通信機械製造業の事業所数",
       "href": "/ranking/ict-equipment-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ict-equipment-manufacturing-shipment-amount",
@@ -9111,7 +9111,7 @@
       "key": "ict-equipment-manufacturing-shipment-amount",
       "title": "情報通信機械製造業の出荷額",
       "href": "/ranking/ict-equipment-manufacturing-shipment-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ict-equipment-manufacturing-value-added",
@@ -9119,7 +9119,7 @@
       "key": "ict-equipment-manufacturing-value-added",
       "title": "情報通信機械製造業の付加価値額",
       "href": "/ranking/ict-equipment-manufacturing-value-added",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:icu-bed-count",
@@ -9135,7 +9135,7 @@
       "key": "idiopathic-dilated-cardiomyopathy-recipient-count",
       "title": "特発性拡張型心筋症の受給者数",
       "href": "/ranking/idiopathic-dilated-cardiomyopathy-recipient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:idiopathic-femoral-head-necrosis-recipient-count",
@@ -9143,7 +9143,7 @@
       "key": "idiopathic-femoral-head-necrosis-recipient-count",
       "title": "特発性大腿骨頭壊死症の受給者数",
       "href": "/ranking/idiopathic-femoral-head-necrosis-recipient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:idiopathic-interstitial-pneumonia-recipient-count",
@@ -9151,7 +9151,7 @@
       "key": "idiopathic-interstitial-pneumonia-recipient-count",
       "title": "特発性間質性肺炎の受給者数",
       "href": "/ranking/idiopathic-interstitial-pneumonia-recipient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:iga-nephropathy-recipient-count",
@@ -9159,7 +9159,7 @@
       "key": "iga-nephropathy-recipient-count",
       "title": "IgA腎症の受給者数",
       "href": "/ranking/iga-nephropathy-recipient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ikura-price",
@@ -9167,7 +9167,7 @@
       "key": "ikura-price",
       "title": "いくらの価格",
       "href": "/ranking/ikura-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:immigration-control-act-referral-count",
@@ -9191,7 +9191,7 @@
       "key": "immune-thrombocytopenia-recipient-count",
       "title": "特発性血小板減少性紫斑病の受給者数",
       "href": "/ranking/immune-thrombocytopenia-recipient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:important-cultural-property-count",
@@ -9215,7 +9215,7 @@
       "key": "imported-wine-price",
       "title": "輸入ワインの価格",
       "href": "/ranking/imported-wine-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:in-pref-university-entrance-ratio-by-highschool-origin",
@@ -9271,7 +9271,7 @@
       "key": "inari-sushi-price",
       "title": "いなりずしの価格",
       "href": "/ranking/inari-sushi-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:inbound-travel-consumption-by-destination",
@@ -9431,7 +9431,7 @@
       "key": "industrial-machinery-assembler-annual-income",
       "title": "はん用・生産用・業務用機械の組立作業者の平均年収",
       "href": "/ranking/industrial-machinery-assembler-annual-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:industrial-water-usage",
@@ -9615,7 +9615,7 @@
       "key": "influenza-death-count",
       "title": "インフルエンザによる死亡者数",
       "href": "/ranking/influenza-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:influenza-vaccination-fee",
@@ -9623,7 +9623,7 @@
       "key": "influenza-vaccination-fee",
       "title": "インフルエンザ予防接種の料金",
       "href": "/ranking/influenza-vaccination-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:information-communication-coefficient",
@@ -9687,7 +9687,7 @@
       "key": "information-services-internet-industry-sales",
       "title": "情報サービス・インターネット業の売上高",
       "href": "/ranking/information-services-internet-industry-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:inherited-vacant-home-count",
@@ -9695,7 +9695,7 @@
       "key": "inherited-vacant-home-count",
       "title": "住民が相続・贈与で得た空き家の数",
       "href": "/ranking/inherited-vacant-home-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:inland-aquaculture-harvest",
@@ -9815,7 +9815,7 @@
       "key": "insecticide-spray-price",
       "title": "殺虫剤の価格",
       "href": "/ranking/insecticide-spray-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:instant-coffee-price",
@@ -9823,7 +9823,7 @@
       "key": "instant-coffee-price",
       "title": "インスタントコーヒーの価格",
       "href": "/ranking/instant-coffee-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:instant-corn-soup-price",
@@ -9831,7 +9831,7 @@
       "key": "instant-corn-soup-price",
       "title": "粉末コーンクリームスープの価格",
       "href": "/ranking/instant-corn-soup-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:instant-noodles-consumption-expenditure",
@@ -9871,7 +9871,7 @@
       "key": "insulated-bottle-price",
       "title": "水筒の価格",
       "href": "/ranking/insulated-bottle-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:insurance-premiums-worker-households",
@@ -9895,7 +9895,7 @@
       "key": "insurance-sales-representative-annual-income",
       "title": "保険の営業職の平均年収",
       "href": "/ranking/insurance-sales-representative-annual-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:integrated-childcare-center-education-cost-per-student",
@@ -10167,7 +10167,7 @@
       "key": "international-marriage-rate",
       "title": "国際結婚の割合",
       "href": "/ranking/international-marriage-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:internet-fee-consumption-expenditure",
@@ -10207,7 +10207,7 @@
       "key": "interstitial-lung-disease-death-count",
       "title": "間質性肺疾患による死亡者数",
       "href": "/ranking/interstitial-lung-disease-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:intestinal-infection-death-count",
@@ -10215,7 +10215,7 @@
       "key": "intestinal-infection-death-count",
       "title": "腸の感染症による死亡者数",
       "href": "/ranking/intestinal-infection-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:intestinal-obstruction-hernia-death-count",
@@ -10223,7 +10223,7 @@
       "key": "intestinal-obstruction-hernia-death-count",
       "title": "腸閉塞・ヘルニアによる死亡者数",
       "href": "/ranking/intestinal-obstruction-hernia-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:intracerebral-hemorrhage-death-count",
@@ -10231,7 +10231,7 @@
       "key": "intracerebral-hemorrhage-death-count",
       "title": "脳内出血による死亡者数",
       "href": "/ranking/intracerebral-hemorrhage-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:inventory-change-nominal-h23",

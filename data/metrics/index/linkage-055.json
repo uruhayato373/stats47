@@ -4365,7 +4365,7 @@
     },
     {
       "metricKey": "hospital-mri-unit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-mri-unit-count",
       "title": "病院のMRIの台数",
       "sources": [
         {
