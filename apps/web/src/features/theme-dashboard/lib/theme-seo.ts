@@ -132,13 +132,13 @@ export function leadFactFromValues(item: RankingItem, values: RankingValue[]): T
 }
 
 /**
- * 全年の値 (新しい年から順) から、yearCode の年の値だけを取り出す。
+ * 値 (新しい年から順) から、yearCode の年の値だけを取り出す。
  * 年は先頭 4 桁で探し、最初に見つかった年コードの行だけを返す (readRankingValuesFromR2 が 1 つの年の区切りを返すのと同じ結果)。
  */
-function valuesOfYear(allYears: RankingValue[], yearCode: string): RankingValue[] {
+function valuesOfYear(values: RankingValue[], yearCode: string): RankingValue[] {
   const year = yearCode.slice(0, 4);
-  const first = allYears.find((v) => String(v.yearCode).slice(0, 4) === year);
-  return first ? allYears.filter((v) => v.yearCode === first.yearCode) : [];
+  const first = values.find((v) => String(v.yearCode).slice(0, 4) === year);
+  return first ? values.filter((v) => v.yearCode === first.yearCode) : [];
 }
 
 /**
@@ -153,8 +153,8 @@ export async function readThemeLeadFact(themeKey: string): Promise<ThemeLeadFact
     const item = isOk(itemResult) ? itemResult.data : null;
     const yearCode = item?.latestYear?.yearCode;
     if (!item || !yearCode) return null;
-    const valuesResult = await readThemePrefectureValues(key);
-    return isOk(valuesResult) ? leadFactFromValues(item, valuesOfYear(valuesResult.data, yearCode)) : null;
+    const valuesResult = await readThemePrefectureValues(key, yearCode);
+    return isOk(valuesResult) ? leadFactFromValues(item, valuesOfYear(valuesResult.data.values, yearCode)) : null;
   } catch {
     return null;
   }

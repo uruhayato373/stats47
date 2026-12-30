@@ -24,29 +24,6 @@ export interface ThemePageData {
 }
 
 /**
- * 各年の都道府県平均。県系列を取得できないときの推移用で、公式の全国値とは区別する。
- */
-function buildNationalSeries(
-  allYears: RankingValue[],
-): { year: number; value: number }[] {
-  const byYear = new Map<number, number[]>();
-  for (const v of allYears) {
-    if (typeof v.value !== "number" || !Number.isFinite(v.value)) continue;
-    const y = Number(String(v.yearCode).slice(0, 4));
-    if (!Number.isFinite(y)) continue;
-    const arr = byYear.get(y);
-    if (arr) arr.push(v.value);
-    else byYear.set(y, [v.value]);
-  }
-  return [...byYear.entries()]
-    .map(([year, vals]) => ({
-      year,
-      value: vals.reduce((a, b) => a + b, 0) / vals.length,
-    }))
-    .sort((a, b) => a.year - b.year);
-}
-
-/**
  * 1 回の loadThemeData が R2 へ同時に投げる取得の上限 (定義・値・全国の系列を通した合計)。
  *
  * 指標ごとの取得を上限なしで一斉に投げると、指標の多いテーマ (家計の食料支出は 189 指標 = 567 取得) で
@@ -163,13 +140,10 @@ export async function loadThemeData(
 
     // prefecture: R2 から全年度を 1 read (e-Stat ライブ取得しない。/ranking/* と同一 source)。
     // 最新年の値と都道府県平均の推移を構築。公式の全国値は別に取得する。
-    return limit(() => readThemePrefectureValues(key))
+    return limit(() => readThemePrefectureValues(key, yearCode))
       .then((result) => {
         if (!isOk(result)) throw result.error;
-        const all = result.data;
-        const ny = yearCode.slice(0, 4);
-        const values = all.filter((v) => String(v.yearCode).slice(0, 4) === ny);
-        const nationalSeries = buildNationalSeries(all);
+        const { values, nationalSeries } = result.data;
         return {
           key,
           values,
