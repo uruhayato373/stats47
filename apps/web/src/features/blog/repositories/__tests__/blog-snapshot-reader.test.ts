@@ -12,6 +12,10 @@ import { beforeEach, describe, expect, it, vi } from 'vitest';
 const loadSnapshot = vi.fn();
 
 vi.mock('server-only', () => ({}));
+// 仮の slug を使うので、開ける記事の判定は「not-deployed 以外は開ける」に置き換える
+vi.mock('../../../../config/known-published-blog-slugs', () => ({
+  KNOWN_PUBLISHED_BLOG_SLUGS: { has: (slug: string) => slug !== 'not-deployed' },
+}));
 vi.mock('@stats47/r2-storage/server', () => ({
   createSnapshotReader: () => loadSnapshot,
 }));
@@ -451,5 +455,22 @@ describe('readArticleSummariesByTagKeysFromR2', () => {
       'population',
       'economy',
     ]);
+  });
+});
+
+// 2026-12-30: 記事一覧だけ先に新しくなってデプロイが失敗し、/blog の 28 件中 24 件が 410 の記事を指した
+describe('この版のサイトが開けない記事', () => {
+  it('R2 の一覧に載っていても、一覧・タグ・題の読み取りに出さない', async () => {
+    loadSnapshot.mockResolvedValue({
+      ...SNAPSHOT,
+      articles: [...SNAPSHOT.articles, article('not-deployed', '2026-12-30')],
+    });
+    const reader = await importReader();
+
+    const index = await reader.readBlogIndexPageFromR2(10, 0);
+    expect(index.articles.map((row) => row.slug)).toEqual(['a5', 'a4', 'a3', 'a2', 'a1']);
+    expect(index.meta.tagMeta.map((tag) => tag.articleCount)).toEqual([5]);
+    expect((await reader.readNavigationArticlesFromR2()).map((row) => row.slug)).not.toContain('not-deployed');
+    expect(await reader.readArticleTitlesBySlugsFromR2(['not-deployed'])).toEqual({});
   });
 });

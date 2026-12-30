@@ -36,6 +36,10 @@ vi.mock('react', async (importOriginal) => ({
   cache: requestCache,
 }));
 vi.mock('server-only', () => ({}));
+// 仮の slug を使うので、開ける記事の判定は「not-deployed 以外は開ける」に置き換える
+vi.mock('../../../../config/known-published-blog-slugs', () => ({
+  KNOWN_PUBLISHED_BLOG_SLUGS: { has: (slug: string) => slug !== 'not-deployed' },
+}));
 vi.mock('@stats47/r2-storage/server', () => ({
   createSnapshotReader: () => readSnapshot,
 }));

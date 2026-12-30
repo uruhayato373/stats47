@@ -7,6 +7,7 @@ import { normalizeUnitsInText } from '@stats47/data-configs/unit';
 import { createSnapshotReader } from '@stats47/r2-storage/server';
 
 import { BLOG_SLUG_REDIRECTS } from '../../../config/blog-redirects';
+import { KNOWN_PUBLISHED_BLOG_SLUGS } from '../../../config/known-published-blog-slugs';
 import { POPULAR_BLOG_ARTICLE_SLUGS } from '../config/popular-articles';
 import {
   BLOG_SNAPSHOT_KEY,
@@ -35,6 +36,10 @@ const readSnapshot = createSnapshotReader<BlogSnapshot, BlogSnapshot>({
   },
 });
 
+/** この版の middleware が開かせる記事か。下書きのプレビュー (npm run blog:preview) の記事も通す。 */
+const isOpenable = (slug: string) =>
+  KNOWN_PUBLISHED_BLOG_SLUGS.has(slug) || slug === process.env.BLOG_PREVIEW_SLUG;
+
 /**
  * 同じリクエストの中では 1 回だけ読む (React の cache() はリクエストごとに記憶を捨てる)。
  *
@@ -48,7 +53,7 @@ const loadSnapshot = cache(async (): Promise<BlogSnapshot> => {
   const snapshot = excludeGoneBlogArticles(await readSnapshot());
   const counts = new Map<string, number>();
   const articles = snapshot.articles
-    .filter(article => !Object.hasOwn(BLOG_SLUG_REDIRECTS, article.slug))
+    .filter(article => !Object.hasOwn(BLOG_SLUG_REDIRECTS, article.slug) && isOpenable(article.slug))
     .map(article => {
       const tags = new Map(article.tags.map(value => {
         const tag = resolveContentTag(value.tagKey);
