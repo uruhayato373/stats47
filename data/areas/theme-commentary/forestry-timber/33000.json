@@ -20,95 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "岡山県の林業経営体数は2025年2月1日調査で672経営体と、47都道府県中12位です。森林面積は2019年に484,721haで17位、素材生産量は2024年（確報）に427千m³で17位、製材品出荷量は125千m³で18位でした。林道延長は2022年度に2,347kmで19位です。一方、製材工場数（7.5kW以上）は56工場で32位となっています。",
+  "summary": "岡山県はひのきの素材生産量が2024年（確報）に263千m³で、47都道府県中1位、最も多い県です。素材生産量全体は427千m³で17位、製材品出荷量は125千m³で18位です。森林面積は2019年に484,721haで17位、林野面積割合は68.1%で20位でした。一方、製材工場数（7.5kW以上）は56工場で32位、すぎの素材生産量は135千m³で22位です。",
   "faq": [
     {
-      "question": "岡山県の林業経営体数は全国で何位？",
-      "answer": "岡山県の林業経営体数は、2025年2月1日調査で672経営体です。47都道府県中12位で、この分野の指標の中では最も順位が高くなっています。"
+      "question": "岡山県のひのきの素材生産量は全国で何位？",
+      "answer": "岡山県のひのきの素材生産量は2024年（確報）に263千m³で、47都道府県中1位です。全国で最も多い結果でした。"
     },
     {
-      "question": "岡山県の森林面積と林野面積割合は？",
-      "answer": "2019年の森林面積は484,721haで、47都道府県中17位です。林野面積割合は68.1%で20位です。1980年は森林面積が489,274ha、林野面積割合が69%でした。"
+      "question": "岡山県の森林面積は全国で何位？",
+      "answer": "岡山県の森林面積は2019年に484,721haで、47都道府県中17位です。1980年は489,274haでした。林野面積割合は2019年に68.1%で20位です。"
     },
     {
-      "question": "岡山県の素材生産量や製材品出荷量は全国で何位？",
-      "answer": "2024年（確報）の素材生産量は427千m³で47都道府県中17位です。製材品出荷量は125千m³で18位です。製材工場数（7.5kW以上）は56工場で32位でした。"
+      "question": "岡山県の林道延長はどれくらい？",
+      "answer": "岡山県の林道延長は2022年度に2,347kmで、47都道府県中19位です。1980年度は1,749kmでした。"
     },
     {
-      "question": "岡山県の林道延長はどのくらい？",
-      "answer": "2022年度の林道延長は2,347kmで、47都道府県中19位です。1980年度は1,749kmでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "産出額も素材生産量も、全国の中では中ほどにそろっています。中でも木材生産産出額は15位と、林業産出額全体の23位より上です。木材生産が林業産出額の中で比較的大きな位置にあることが読み取れます。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積も林野面積割合も林道延長も、全国の中では中ほどです。森林面積と林野面積割合は1980年より減った一方、林道延長は1,749kmから2,347kmへ増えましたが、最大は2008年度の2,430kmで、2022年度はそれより短くなっています。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は12位と上位に近い一方、その雇用者数は24位で中ほどです。経営体数の位置の方が、雇用者数の位置より高くなっています。どちらも2025年2月1日調査の1年分の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "岡山県の製材工場数と製材品出荷量は？",
+      "answer": "岡山県の製材工場数（7.5kW以上）は2024年（確報）に56工場で32位です。製材品出荷量は125千m³で18位でした。"
     }
   ]
 }

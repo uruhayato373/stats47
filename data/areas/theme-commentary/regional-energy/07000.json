@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "福島県のFIT・FIP導入設備容量の合計は2026年3月31日時点で4,657,822.19kWで、47都道府県中2位です。制度開始後の新規認定分の導入容量も4,362,007.52kWで2位でした。太陽光発電機のある住宅率は2023年に7.7％で14位です。電力需要量は2023年度に14,631,771MWhで19位です。最終エネルギー消費量は2022年度に175,295TJで25位となり、2007年度の227,627TJより少なくなっています。",
+  "summary": "福島県の太陽光発電機のある住宅率は2023年に7.7%で、47都道府県中14位と上位です。電力需要量は2023年度に14,631,771MWhで19位、家庭部門の最終エネルギー消費量は2023年度（暫定値）に24,754.87TJで同じく19位です。最終エネルギー消費量は2022年度に175,295TJで25位、1人当たりでは96.39GJで30位でした。最終エネルギー消費量は2007年度の227,627TJから2022年度は175,295TJになっています。",
   "faq": [
     {
-      "question": "福島県の再生可能エネルギー(FIT・FIP)の導入容量は全国で何位？",
-      "answer": "福島県のFIT・FIP導入設備容量の合計は、2026年3月31日時点で4,657,822.19kWです。47都道府県中2位で、最も多い方から2番目にあたります。"
-    },
-    {
       "question": "福島県の最終エネルギー消費量は全国で何位？",
-      "answer": "福島県の最終エネルギー消費量は2022年度に175,295TJで、47都道府県中25位です。2007年度は227,627TJでした。1人当たりでは96.39GJで30位です。"
+      "answer": "福島県の最終エネルギー消費量は2022年度に175,295TJで、47都道府県中25位です。2007年度は227,627TJでした。"
     },
     {
       "question": "福島県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "福島県の太陽光発電機のある住宅率は2023年に7.7％で、47都道府県中14位です。上位から14番目に位置しています。"
+      "answer": "福島県の太陽光発電機のある住宅率は2023年に7.7%で、47都道府県中14位です。この分野では上位に入っています。"
     },
     {
       "question": "福島県の電力需要量は全国で何位？",
       "answer": "福島県の電力需要量は2023年度に14,631,771MWhで、47都道府県中19位です。2016年度は14,962,896MWhでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "福島県は、エネルギーの消費量も電力需要量も全国の中ほどですが、発電電力量だけは大きい方に位置しています。最終エネルギー消費量は2007年度の227,627TJが最も大きく、2022年度は175,295TJまで下がっています。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
     },
     {
-      "key": "sector-energy-breakdown",
-      "body": "県庁所在市の世帯あたりでは、電気使用量が大きい方、ガソリン消費量は中ほどで、位置に差があります。電気使用量は2007年の4,935.55kWhから増え、2025年は5,696.91kWhです。産業部門と家庭部門の最終エネルギー消費量は、どちらも中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "CO₂排出量の推計は、合計も産業・家庭・運輸の各部門も、全国の中ほどに収まっています。部門別では家庭部門が16位でもっとも上に位置し、産業部門は24位です。運輸部門は航空を含まない値です。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "福島県は、FIT・FIPの導入設備容量と風力発電の設備容量が全国の大きい方にある一方、太陽光発電機のある住宅率は中ほどです。FIT・FIPの合計は2位、風力発電は2010年度の143,860kWから2017年度は183,585kWに増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "福島県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "福島県の1人当たり最終エネルギー消費量は2022年度に96.39GJで、47都道府県中30位です。2007年度は110.1GJでした。"
     }
   ]
 }

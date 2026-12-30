@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "愛媛県の1人当たり最終エネルギー消費量は2022年度に174.32GJで、47都道府県中8位と上位です。産業部門の最終エネルギー消費量も2023年度（暫定値）に180,548.77TJで14位です。最終エネルギー消費量は2022年度に231,352TJで18位、2007年度は288,697TJでした。一方、家庭部門は2023年度（暫定値）に17,193.65TJで30位、電力需要量は2023年度に8,104,475MWhで31位です。太陽光発電機のある住宅率は2023年に6.7%で23位です。",
+  "summary": "愛媛県の1人当たり最終エネルギー消費量は2022年度に174.32GJで、47都道府県中8位と最も高い方に入ります。産業部門の最終エネルギー消費量は2023年度（暫定値）で180,548.77TJと14位です。最終エネルギー消費量全体は2022年度に231,352TJで18位、2007年度の288,697TJから減っています。一方、電力需要量は2023年度に8,104,475MWhで31位、家庭部門の最終エネルギー消費量は2023年度（暫定値）で17,193.65TJの30位です。",
   "faq": [
     {
       "question": "愛媛県の1人当たり最終エネルギー消費量は全国で何位？",
-      "answer": "愛媛県の1人当たり最終エネルギー消費量は2022年度に174.32GJで、47都道府県中8位です。2007年度は198.7GJでした。"
+      "answer": "愛媛県の1人当たり最終エネルギー消費量は2022年度で174.32GJ、47都道府県中8位です。2007年度は198.7GJでした。"
     },
     {
       "question": "愛媛県の最終エネルギー消費量は全国で何位？",
-      "answer": "愛媛県の最終エネルギー消費量は2022年度に231,352TJで、47都道府県中18位です。2007年度は288,697TJでした。"
+      "answer": "2022年度の最終エネルギー消費量は231,352TJで、47都道府県中18位です。2007年度の288,697TJと比べると、値は小さくなっています。"
     },
     {
-      "question": "愛媛県の産業部門と家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の産業部門の最終エネルギー消費量は180,548.77TJで14位、家庭部門は17,193.65TJで30位です。"
+      "question": "愛媛県の電力需要量は全国で何位？",
+      "answer": "2023年度の電力需要量は8,104,475MWhで、47都道府県中31位です。2016年度は9,024,407MWhでした。"
     },
     {
       "question": "愛媛県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "愛媛県の太陽光発電機のある住宅率は2023年に6.7%で、47都道府県中23位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "1人あたりの最終エネルギー消費量は全国で大きい方ですが、総量や電力需要量は中ほどにとどまります。最終エネルギー消費量は2007年度の288,697TJから減り、2022年度は231,352TJで、この間の最小の値でした。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "産業部門は全国で14位と上位に近い一方、家庭部門は中ほどの30位で、部門による位置の差が見えます。産業部門は農林水産鉱建設業と製造業の直接利用分の合計で、180,548.77TJです。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "CO₂排出量の推計は、合計も各部門も全国の中ほどに収まっています。部門別では産業部門が7,644.08千t-CO2で、家庭部門の1,456.23千t-CO2より大きい値です。運輸部門は航空を含みません。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "再生可能エネルギーの導入は、FIT・FIPの容量、太陽光発電機のある住宅率、風力の設備容量のいずれも全国の中ほどです。風力は2010年度の67,700kWから増え、2016年度の96,200kWが最大でした。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "answer": "2023年の太陽光発電機のある住宅率は6.7%で、47都道府県中23位です。"
     }
   ]
 }

@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "三重県の1人当たり最終エネルギー消費量は2022年度に183.57GJで、47都道府県中5位と最も高い水準の上位に入ります。2007年度は190.32GJでした。産業部門の最終エネルギー消費量は2023年度（暫定値）で308,431.41TJと9位です。最終エネルギー消費量は2022年度に325,356TJで16位、2007年度は356,488TJでした。太陽光発電機のある住宅率は2023年に7.8%で13位です。",
+  "summary": "三重県の1人当たり最終エネルギー消費量は2022年度に183.57GJで、47都道府県中5位です。2007年度の190.32GJと比べると、数値は下がっています。産業部門の最終エネルギー消費量は2023年度（暫定値）で308,431.41TJと9位です。電力需要量は2023年度に19,291,974MWhで12位、太陽光発電機のある住宅率は2023年に7.8%で13位でした。最終エネルギー消費量の総量は2022年度に325,356TJで16位で、2007年度の356,488TJより少なくなっています。",
   "faq": [
     {
       "question": "三重県の1人当たり最終エネルギー消費量は全国で何位？",
       "answer": "2022年度の三重県の1人当たり最終エネルギー消費量は183.57GJで、47都道府県中5位です。2007年度は190.32GJでした。"
     },
     {
-      "question": "三重県の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の三重県の最終エネルギー消費量は325,356TJで、47都道府県中16位です。2007年度は356,488TJでした。"
+      "question": "三重県の産業部門のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の三重県の産業部門の最終エネルギー消費量は308,431.41TJで、47都道府県中9位です。"
     },
     {
-      "question": "三重県の産業部門と家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の三重県の産業部門の最終エネルギー消費量は308,431.41TJで9位、家庭部門は22,183.12TJで22位です。"
+      "question": "三重県の電力需要量は全国で何位？",
+      "answer": "2023年度の三重県の電力需要量は19,291,974MWhで、47都道府県中12位です。2016年度は18,335,457MWhでした。"
     },
     {
-      "question": "三重県のFIT・FIP導入設備容量は全国で何位？",
-      "answer": "2026年3月31日時点の三重県のFIT・FIP導入設備容量の合計は3,355,182.71kWで、47都道府県中9位です。制度開始後の新規認定分は3,185,909.31kWで、こちらも9位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "総量は全国の中ほどですが、1人当たりでは大きい方に入ります。発電電力量は2016年度の28,625,251MWhから減り、2023年度は18,365,001MWhで、電力需要量とは逆の動きでした。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "産業部門のエネルギー消費量は大きい方で、家庭部門は中ほどです。県庁所在市の世帯あたりでは、電気使用量は2007年から減り、ガソリン消費量は9位と大きい方に入ります。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "部門別では産業部門が12,137.84千t-CO2と群を抜いて大きく、家庭部門と運輸部門は中ほどです。合計は19,794.02千t-CO2で16位です。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "FIT・FIPの導入容量と風力発電の設備容量は大きい方ですが、太陽光発電機のある住宅率は中ほどです。風力は2010年度の72,056.5kWから増え、2017年度は180,300kWでした。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "三重県の太陽光発電機のある住宅率は全国で何位？",
+      "answer": "2023年の三重県の太陽光発電機のある住宅率は7.8%で、47都道府県中13位です。"
     }
   ]
 }

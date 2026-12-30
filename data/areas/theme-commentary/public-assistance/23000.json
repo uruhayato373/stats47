@@ -42,31 +42,5 @@
       "question": "愛知県の生活保護費は全国で何位？",
       "answer": "都道府県財政の生活保護費は2022年度に36.4億円で、47都道府県中17位です。1975年度は22.5億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人と世帯のどちらの割合も、全国の中では中ほどです。人口千人あたりの実人員は2013年度の10.71人が最も大きく、2023年度は10.35人とそこから下がった位置にあります。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は2004年度の59.4億円が最も大きく、2022年度の36.4億円はそこから下がった水準ですが、最初の1975年度の22.5億円よりは大きくなっています。全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    }
   ]
 }

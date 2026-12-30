@@ -20,95 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "石川県の林業関連で順位が最も低い側にあるのは、林業経営体の雇用者数で、2025年2月1日調査では288人（47都道府県中37位）です。素材生産量は2024年（確報）で102千m³（35位）、製材品出荷量は31千m³（35位）、製材工場数は52工場（34位）でした。一方、林野面積割合は2019年に66.3%で24位です。森林面積は1980年の280,954haから2019年には277,598haとなり、32位でした。",
+  "summary": "石川県の森林面積は2019年に277,598haで、47都道府県中32位です。1980年の280,954haから少し減りました。林野面積割合は2019年に66.3%で24位、1980年の66.9%とほぼ同じ水準です。林道延長は2022年度に2,100kmで24位となり、1980年度の1,394kmより長くなっています。2024年（確報）の素材生産量は102千m³で35位、製材品出荷量は31千m³で35位です。",
   "faq": [
     {
+      "question": "石川県の森林面積は全国で何位？",
+      "answer": "石川県の森林面積は2019年に277,598haで、47都道府県中32位です。1980年は280,954haでした。"
+    },
+    {
+      "question": "石川県の林道延長は全国で何位？",
+      "answer": "石川県の林道延長は2022年度に2,100kmで、47都道府県中24位です。1980年度の1,394kmと比べて長くなっています。"
+    },
+    {
       "question": "石川県の素材生産量は全国で何位？",
-      "answer": "石川県の素材生産量は、2024年（確報）で102千m³です。47都道府県中35位で、順位は下位の側にあります。"
+      "answer": "石川県の素材生産量は2024年（確報）で102千m³、47都道府県中35位です。すぎは86千m³で30位、ひのきは4千m³で35位です。"
     },
     {
-      "question": "石川県の林野面積割合は全国で何位？",
-      "answer": "石川県の林野面積割合は、2019年で66.3%です。47都道府県中24位で、1980年は66.9%でした。"
-    },
-    {
-      "question": "石川県の林業経営体数と雇用者数は？",
-      "answer": "2025年2月1日調査で、石川県の林業経営体数は247経営体で32位、林業経営体の雇用者数は288人で37位です。"
-    },
-    {
-      "question": "石川県の林道延長はどのくらい？",
-      "answer": "石川県の林道延長は、2022年度で2,100kmです。47都道府県中24位で、1980年度は1,394kmでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "産出額も素材生産量も、全国の中では中ほどから小さい方に並んでいます。産出額の内訳では、木材生産が12.6億円で中ほど、栽培きのこ類は5.2億円で小さい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積・林野面積割合・林道延長はいずれも全国の中ほどで、森林面積と割合は1980年から減り、林道だけが増えました。林道延長は1980年度の1,394kmから、最も大きかった2018年度と同じ2,100kmになっています。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は全国の中ほどですが、雇用者数は小さい方にあり、2つの指標で位置に差があります。経営体は247経営体、雇用者は288人で、いずれも2025年2月1日調査の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "石川県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "石川県の製材工場数（7.5kW以上）は2024年（確報）で52工場、47都道府県中34位です。製材品出荷量は31千m³で35位です。"
     }
   ]
 }

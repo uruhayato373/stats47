@@ -54,57 +54,5 @@
       "question": "岡山県の商業の1事業所あたり年間商品販売額は全国で何位？",
       "answer": "岡山県の商業の1事業所あたり年間商品販売額は2022年に3.5億円で、47都道府県中17位です。1975年は8,690万円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "retail-store-convenience",
-      "body": "小売業事業所数もコンビニ店舗数も全国では中ほどで、百貨店・総合スーパーは人口あたりでも中ほどです。ただし百貨店・総合スーパーは2009年の4店が最も大きく、2021年の0.69店が最も小さい値で、減ってきた形です。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-establishments-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "department-supermarket-count-per-100k",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "convenience-store-count-commercial",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "retail-market-scale",
-      "body": "売り上げ、売場面積、1事業所あたりの販売額のいずれも全国では中ほどで、規模は全体として中位にまとまっています。商業の1事業所あたり年間商品販売額は1975年の8,690万円から増え、2022年の3.5億円が最も大きい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-sales-amount-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "retail-sales-area-by-class",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "annual-sales-amount-per-establishment",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "retail-employment-opportunities",
-      "body": "商業の従業者1人あたりの年間商品販売額は、全国の中ほどの位置にあり、最初の1975年の2,019万円から2022年の4,271万円へ増え、2022年が最も大きい値です。小売業の従業者数も2021年の9.8万人で、全国の中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "annual-sales-amount-per-employee",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "retail-employees",
-          "yearCode": "2021"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "石川県の生活困窮者支援の新規相談受付件数は全国で何位？",
       "answer": "石川県の生活困窮者支援の新規相談受付件数は2,175件（2024年度）で、47都道府県中32位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの人数も世帯あたりの世帯数も、全国の中では小さい方で、位置は同じです。人数は最も大きかった2015年度の6.65人に近い6.44人ですが、世帯数は最も小さかった1995年度の6.36世帯から13.39世帯まで戻っています。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "石川県の生活保護費は、最も大きかった1995年度の26.3億円から、2022年度には最も小さい10億円になり、ピークを下回った水準にあります。最初の1975年度は13.7億円で、2022年度はそれよりも小さい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、被保護実人員千人あたりで全国の中では大きい方に位置します。最も大きかった1995年度の108人からは下がり、最初の1975年度の42.7人よりはやや増えた44.8人です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

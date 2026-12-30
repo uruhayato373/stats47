@@ -16,6 +16,10 @@
       "yearCode": "2021"
     },
     {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
       "rankingKey": "construction-employed-under30",
       "yearCode": "2020"
     },
@@ -30,103 +34,25 @@
     {
       "rankingKey": "architect-annual-income",
       "yearCode": "2023"
-    },
-    {
-      "rankingKey": "public-construction-contract-count",
-      "yearCode": "2024"
     }
   ],
-  "summary": "栃木県の建設業は、多くの指標で47都道府県中20位台前半に並んでいます。従業者数は2021年に5.5万人で20位、建築技術者の推計年収は2023年に564万円で20位、公共工事の請負契約件数（施工地別）は2024年度に5,517件で20位です。元請完成工事高は2023年度に7,813億円で22位で、1975年度の1,931億円と比べて大きくなっています。許可業者数は2023年度に5,465業者で26位で、2000年度の5,544業者と並べると少なくなっています。",
+  "summary": "栃木県の建設業は、従業者数が2021年に5.5万人で47都道府県中20位、建築技術者の推計年収が2023年に564万円で20位と、20位台前半までの位置にあります。建設業就業者総数（常住地別）は2020年に6.4万人で21位です。元請完成工事高は2023年度に7,813億円で22位で、1975年度の1,931億円から増えています。許可業者数は2023年度に5,465業者で26位となり、2000年度の5,544業者と並べると少し減っています。",
   "faq": [
     {
-      "question": "栃木県の建設業の従業者数は全国で何位？",
-      "answer": "栃木県の建設業の従業者数は2021年に5.5万人で、47都道府県中20位です。2011年は6.1万人でした。"
-    },
-    {
       "question": "栃木県の元請完成工事高は全国で何位？",
-      "answer": "栃木県の元請完成工事高は2023年度に7,813億円で、47都道府県中22位です。1975年度は1,931億円でした。"
+      "answer": "栃木県の元請完成工事高は2023年度に7,813億円で、47都道府県中22位です。最初の年である1975年度は1,931億円でした。"
     },
     {
       "question": "栃木県の建設業の許可業者数は全国で何位？",
       "answer": "栃木県の建設業の許可業者数は2023年度に5,465業者で、47都道府県中26位です。2000年度は5,544業者でした。"
     },
     {
-      "question": "栃木県の公共工事の請負契約件数は全国で何位？",
-      "answer": "栃木県の公共工事の請負契約件数（施工地別）は2024年度に5,517件で、47都道府県中20位です。2014年度は4,763件でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "architect-wages",
-      "body": "大工・電気工事従事者・建築技術者の年収は、全国の中ではいずれも中ほどに位置しています。電気工事従事者は2020年の444万円から2023年の523万円へ増えた一方、建築技術者は2020年と2023年で同じ564万円でした。",
-      "basedOn": [
-        {
-          "rankingKey": "carpenter-annual-income",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electrician-annual-income",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "architect-annual-income",
-          "yearCode": "2023"
-        }
-      ]
+      "question": "栃木県の建設業の従業者数は全国で何位？",
+      "answer": "栃木県の建設業の従業者数は2021年に5.5万人で、47都道府県中20位です。2011年は6.1万人でした。"
     },
     {
-      "key": "construction-demand",
-      "body": "住宅の着工戸数も公共工事の件数・契約額も、全国の中では中ほどです。ただ動きは逆で、着工戸数は1990年度の29,704戸から2024年度の9,185戸へ下がり、公共工事の契約件数は2024年度の5,517件が最も大きい年でした。",
-      "basedOn": [
-        {
-          "rankingKey": "new-housing-starts",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "public-construction-contract-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "public-construction-contract-amount",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "construction-output",
-      "body": "元請完成工事高も許可業者数も、全国の中では中ほどですが、動きは分かれています。元請完成工事高は1975年度の1,931億円から2023年度の7,813億円へ増えた一方、許可業者数は2000年度の5,544業者から減りました。",
-      "basedOn": [
-        {
-          "rankingKey": "prime-contractor-completed-construction",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "construction-industry-count",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "workforce-demographics",
-      "body": "30歳未満・55歳以上・女性の就業者数と従業者数は、いずれも全国の中では中ほどにあります。従業者数は2011年の6.1万人が最も大きく、2021年の5.5万人が最も小さい年で、今は最も小さい位置にいます。",
-      "basedOn": [
-        {
-          "rankingKey": "construction-employed-under30",
-          "yearCode": "2020"
-        },
-        {
-          "rankingKey": "construction-employed-age55plus",
-          "yearCode": "2020"
-        },
-        {
-          "rankingKey": "construction-employed-female",
-          "yearCode": "2020"
-        },
-        {
-          "rankingKey": "construction-private-employees",
-          "yearCode": "2021"
-        }
-      ]
+      "question": "栃木県の建設業で働く女性や30歳未満は全国で何位？",
+      "answer": "2020年の栃木県の女性の建設業就業者は1.1万人で21位、30歳未満の建設業就業者は6,401人で21位です。いずれも47都道府県中の順位です。"
     }
   ]
 }

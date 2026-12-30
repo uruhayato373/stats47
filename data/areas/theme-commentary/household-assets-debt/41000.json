@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "佐賀県で順位が最も低い側に目立つのは、預貯金が金融資産に占める割合の62.3%（2019年）で、47都道府県中42位です。金融資産残高（二人以上世帯1世帯当たり）は1,045万円で40位、有価証券の現在高（県庁所在市）は2025年に196万円で40位でした。有価証券は2002年の248万円から減っています。一方、負債現在高（県庁所在市）は2025年に665万円で23位と中位で、2002年の271万円から増えました。",
+  "summary": "佐賀県の勤労者世帯の平均貯蓄率は2024年に27.3%で、47都道府県中45位と下位です。預貯金が金融資産に占める割合は2019年に62.3%で42位、二人以上世帯1世帯当たりの金融資産残高は1,045万円で40位でした。県庁所在市の有価証券の現在高は2025年に196万円で40位で、2002年の248万円から減っています。一方、県庁所在市の負債現在高は2025年に665万円で23位、2002年は271万円でした。",
   "faq": [
     {
-      "question": "佐賀県の有価証券の現在高は全国で何位？",
-      "answer": "県庁所在市の有価証券の現在高は2025年に196万円で、47都道府県中40位です。2002年は248万円でした。"
+      "question": "佐賀県の平均貯蓄率は全国で何位？",
+      "answer": "佐賀県の勤労者世帯の平均貯蓄率は2024年に27.3%で、47都道府県中45位です。1975年は15.1%でした。"
+    },
+    {
+      "question": "佐賀県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高(貯蓄現在高)は2019年に1,045万円で、47都道府県中40位です。預貯金が金融資産に占める割合は62.3%で42位でした。"
     },
     {
       "question": "佐賀県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に665万円で、47都道府県中23位です。2002年の271万円から増えています。住宅・土地のための負債は595万円で、同じく23位です。"
+      "answer": "県庁所在市の負債現在高は2025年に665万円で、47都道府県中23位です。2002年は271万円でした。住宅・土地のための負債は595万円で、同じく23位です。"
     },
     {
-      "question": "佐賀県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "2019年の預貯金が金融資産に占める割合は62.3%で、47都道府県中42位です。全国では低い側に位置します。"
-    },
-    {
-      "question": "佐賀県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に33.8%で、47都道府県中34位です。1975年は15.1%でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "金融資産の内訳では、預貯金の割合は全国の中で小さい方、生命保険などの割合は大きい方と、位置が逆になっています。有価証券の割合も小さい方で、生命保険などは28.4%で3位です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、有価証券だけが2002年より減り、貯蓄や負債、住宅・土地のための負債は増えています。住宅・土地のための負債は2024年の618万円が最も大きく、2025年の595万円は全国の中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、最も小さかった1981年の4.1%から上がり、2025年の33.8%が最も大きい値です。全国の中での位置は中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "二人以上世帯の金融負債残高は446万円で、全国の中では中ほどです。住宅・土地のための負債が金融負債に占める割合も81.5%で中ほどにあたります。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "question": "佐賀県の貯蓄現在高はどのくらい？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,627万円で、47都道府県中36位です。2002年は1,613万円でした。"
     }
   ]
 }

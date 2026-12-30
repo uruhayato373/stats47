@@ -16,6 +16,10 @@
       "yearCode": "2021"
     },
     {
+      "rankingKey": "construction-employed-residents",
+      "yearCode": "2020"
+    },
+    {
       "rankingKey": "construction-employed-under30",
       "yearCode": "2020"
     },
@@ -30,103 +34,25 @@
     {
       "rankingKey": "architect-annual-income",
       "yearCode": "2023"
-    },
-    {
-      "rankingKey": "public-construction-contract-count",
-      "yearCode": "2024"
     }
   ],
-  "summary": "大分県の建設業は、建築技術者の推計年収が2023年に545万円で47都道府県中26位と、中位に位置します。許可業者数は2023年度に4,311業者で30位、従業者数は2021年に3.8万人で33位です。元請完成工事高は2023年度に5,136億円で37位、公共工事の請負契約件数（施工地別）は2024年度に3,845件で35位でした。元請完成工事高は1975年度の1,894億円から2023年度の5,136億円へ、許可業者数は2000年度の3,778業者から4,311業者へ推移しています。",
+  "summary": "大分県の建設業で順位が最も高いのは、建築技術者の推計年収です。2023年は545万円で、47都道府県中26位でした。許可業者数は2023年度に4,311業者で30位、2000年度の3,778業者から数が増えています。従業者数は2021年に3.8万人で33位、2011年の4.2万人より少なくなりました。元請完成工事高は2023年度に5,136億円で37位ですが、1975年度の1,894億円と比べると大きな金額になっています。",
   "faq": [
     {
-      "question": "大分県の元請完成工事高は全国で何位？",
-      "answer": "大分県の元請完成工事高は2023年度に5,136億円で、47都道府県中37位（大きい順）です。1975年度は1,894億円でした。"
+      "question": "大分県の建設業の元請完成工事高は全国で何位？",
+      "answer": "大分県の元請完成工事高は2023年度に5,136億円で、47都道府県中37位です。最初の年である1975年度は1,894億円でした。"
     },
     {
-      "question": "大分県の建設業の許可業者数は全国で何位？",
-      "answer": "大分県の建設業の許可業者数は2023年度に4,311業者で、47都道府県中30位（大きい順）です。2000年度は3,778業者でした。"
+      "question": "大分県の建設業の許可業者数は何業者で、全国何位？",
+      "answer": "大分県の建設業の許可業者数は2023年度に4,311業者で、47都道府県中30位です。2000年度は3,778業者でした。"
+    },
+    {
+      "question": "大分県の建設業の従業者数は増えている？減っている？",
+      "answer": "大分県の建設業の従業者数は2011年に4.2万人、2021年に3.8万人でした。2021年の順位は47都道府県中33位です。"
     },
     {
       "question": "大分県の建築技術者の推計年収は全国で何位？",
-      "answer": "大分県の建築技術者の推計年収は2023年に545万円で、47都道府県中26位（大きい順）です。2020年は544万円でした。"
-    },
-    {
-      "question": "大分県の建設業の従業者数は何人で、全国で何位？",
-      "answer": "大分県の建設業の従業者数は2021年に3.8万人で、47都道府県中33位（大きい順）です。2011年は4.2万人でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "architect-wages",
-      "body": "大工の年収は全国で大きい方ですが、電気工事従事者と建築技術者は中ほどです。大工は2020年の534万円から2023年は522万円に減り、電気工事従事者は424万円から562万円に増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "carpenter-annual-income",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electrician-annual-income",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "architect-annual-income",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "construction-demand",
-      "body": "住宅の着工戸数と公共工事の件数は全国の中ほどですが、公共工事の請負契約額は小さい方です。着工戸数は1989年度の16,797戸が最も多く、2024年度は6,252戸です。",
-      "basedOn": [
-        {
-          "rankingKey": "new-housing-starts",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "public-construction-contract-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "public-construction-contract-amount",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "construction-output",
-      "body": "許可業者数は全国の中ほどですが、元請完成工事高は小さい方に位置します。元請完成工事高は1996年度の6,293億円が最も大きく、2023年度は5,136億円です。",
-      "basedOn": [
-        {
-          "rankingKey": "prime-contractor-completed-construction",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "construction-industry-count",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "workforce-demographics",
-      "body": "30歳未満は32位、55歳以上は34位で、どちらも全国の中ほどにあり、人数の順位では若い層と高い年齢層に大きな差は見られません。ただしこれは人数の順位で、年齢の構成比ではないため、高齢化の度合いまでは言えません。",
-      "basedOn": [
-        {
-          "rankingKey": "construction-employed-under30",
-          "yearCode": "2020"
-        },
-        {
-          "rankingKey": "construction-employed-age55plus",
-          "yearCode": "2020"
-        },
-        {
-          "rankingKey": "construction-employed-female",
-          "yearCode": "2020"
-        },
-        {
-          "rankingKey": "construction-private-employees",
-          "yearCode": "2021"
-        }
-      ]
+      "answer": "大分県の建築技術者の推計年収は2023年に545万円で、47都道府県中26位です。2020年は544万円でした。"
     }
   ]
 }

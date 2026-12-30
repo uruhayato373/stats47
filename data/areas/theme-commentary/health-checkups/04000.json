@@ -54,53 +54,5 @@
       "question": "宮城県の歯科健診受診延人員は増えている？",
       "answer": "宮城県の歯科健診受診延人員は人口千人あたり、2021年度が26.7人、2023年度が24.9人でした。2023年度は47都道府県中15位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "dental-health-checkup",
-      "body": "歯科健診の受診延人員は人口千人当たりで全国の中ほどにあり、2021年度の26.7人から2023年度の24.9人へ減りました。調査した期間では、2023年度が最も小さい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "dental-checkup-persons-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "eating-lifestyle-habits",
-      "body": "遅い夕食も朝食抜きも、週3回以上の人の割合は全国で中ほどに位置し、どちらかが突出して目立つ形ではありません。夕食は26.4%、朝食抜きは17.85%で、いずれも40〜74歳の健診受診者への質問の結果です。",
-      "basedOn": [
-        {
-          "rankingKey": "health-checkup-late-dinner-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "health-checkup-breakfast-skipping-rate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "vegetable-and-salt-intake",
-      "body": "野菜摂取量は女性が全国で大きい方なのに対し、男性は中ほどで、男女で位置が異なります。食塩摂取量は男女とも全国で大きい方で、女性は9.8g/日と1位です。",
-      "basedOn": [
-        {
-          "rankingKey": "vegetable-intake-male-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "vegetable-intake-female-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "salt-intake-male-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "salt-intake-female-age-adjusted",
-          "yearCode": "2024"
-        }
-      ]
-    }
   ]
 }

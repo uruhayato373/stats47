@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "新潟県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で33,039.22TJ、47都道府県中13位で、最も多い側に入ります。電力需要量は2023年度に15,636,181MWhで14位です。最終エネルギー消費量は2022年度に237,915TJで17位、1人当たりでは109.95GJで18位でした。一方、太陽光発電機のある住宅率は2023年に2.4%で、47都道府県中44位と低い水準です。",
+  "summary": "新潟県の太陽光発電機のある住宅率は2023年で2.4%で、47都道府県中44位と、全国で低い側にあります。一方、家庭部門の最終エネルギー消費量は2023年度（暫定値）で33,039.22TJと13位、電力需要量は2023年度に15,636,181MWhで14位です。最終エネルギー消費量は2022年度に237,915TJで17位、1人当たりでは109.95GJで18位でした。最終エネルギー消費量は2007年度の300,867TJから2022年度の237,915TJになっています。",
   "faq": [
     {
-      "question": "新潟県の最終エネルギー消費量は全国で何位？",
-      "answer": "新潟県の2022年度の最終エネルギー消費量は237,915TJで、47都道府県中17位です。2007年度は300,867TJで、最新の値はそれより小さくなっています。"
-    },
-    {
       "question": "新潟県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "新潟県の2023年の太陽光発電機のある住宅率は2.4%で、47都道府県中44位です。順位は最も低い側に近い位置です。"
+      "answer": "新潟県の太陽光発電機のある住宅率は2023年で2.4%で、47都道府県中44位です。全国では低い側に位置しています。"
     },
     {
       "question": "新潟県の家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "新潟県の家庭部門の最終エネルギー消費量は、2023年度（暫定値）で33,039.22TJです。47都道府県中13位で、最も多い側に入ります。"
+      "answer": "新潟県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で33,039.22TJです。47都道府県中13位で、全国では多い側に入ります。"
+    },
+    {
+      "question": "新潟県の最終エネルギー消費量は全国で何位？",
+      "answer": "新潟県の最終エネルギー消費量は2022年度で237,915TJ、47都道府県中17位です。2007年度は300,867TJでした。1人当たりでは109.95GJで18位です。"
     },
     {
       "question": "新潟県の電力需要量は全国で何位？",
-      "answer": "新潟県の2023年度の電力需要量は15,636,181MWhで、47都道府県中14位です。2016年度は16,834,321MWhでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "エネルギーの消費量は、総量でも1人あたりでも全国の中ほどですが、発電電力量だけは大きい方に入ります。最終エネルギー消費量は2013年度の308,082TJが最も大きく、2022年度の237,915TJが最も小さい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "家庭と産業のエネルギー消費量、世帯あたりの電気とガソリンの使用量は、いずれも全国の中ほどです。ただし世帯あたりの値は県庁所在市のもので、電気使用量は2013年の5,605.48kWhから2025年は4,877.86kWhになっています。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "CO₂排出量は合計も産業・家庭・運輸の各部門も、全国の中ほどに収まっています。部門別では産業部門が5,606.44千t-CO2で、家庭部門の2,972.89千t-CO2より数値が大きく出ています。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "FIT・FIPの導入容量と太陽光発電機のある住宅率は全国の小さい方で、風力発電だけが中ほどです。住宅率は2023年に2.4%で44位、FIT・FIPの導入容量は2026年3月31日時点の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "answer": "新潟県の電力需要量は2023年度で15,636,181MWhで、47都道府県中14位です。2016年度は16,834,321MWhでした。"
     }
   ]
 }

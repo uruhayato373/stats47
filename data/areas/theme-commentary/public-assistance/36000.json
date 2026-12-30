@@ -42,41 +42,5 @@
       "question": "徳島県の生活保護費は全国で何位？",
       "answer": "2022年度の都道府県財政における生活保護費は44.8億円で、47都道府県中15位です。1975年度は46.9億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの被保護実人員は全国で中ほどですが、一般世帯あたりの被保護実世帯数は大きい方に入ります。実人員は1975年度の19.54人より少なく、2023年度は17.83人で、最も小さかった1998年度の10.67人よりは大きい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、最も大きかった1985年度の83.3億円から下がり、2022年度は44.8億円と、最初の1975年度の46.9億円も下回っています。2022年度の44.8億円は、全国の中では中ほどの15位です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、被保護実人員千人あたりで1975年度の15.3人より増えており、全国では中ほどです。ただし、最も大きかった1998年度の32.8人よりは少なく、2023年度は22.6人です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

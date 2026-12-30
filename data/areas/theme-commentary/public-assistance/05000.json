@@ -42,41 +42,5 @@
       "question": "秋田県の生活保護費（都道府県財政）はいくら？",
       "answer": "2022年度の生活保護費（都道府県財政）は14.6億円で、47都道府県中35位です。1975年度は39.7億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの人数も世帯あたりの世帯数も、全国の中では中ほどで、そろって同じ位置にあります。人員は2015年度の14.99人を最も大きい年として、今は14.08人です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、最も大きかった1985年度の62.4億円から下がり、2020年度の14.6億円という最も小さい水準に今も並んでいます。全国の中では中ほどです。都道府県財政の金額で、人口あたりではありません。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、1997年度の31人を最も大きい年として下がり、2015年度の14.7人を底に、今は17.5人です。被保護実人員千人あたりの定員で、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

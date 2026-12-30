@@ -42,41 +42,5 @@
       "question": "山形県の生活困窮者支援の新規相談受付件数は何件？",
       "answer": "山形県の生活困窮者支援の新規相談受付件数は、2024年度に2,076件でした。47都道府県中35位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの受給者数は全国の中で小さい方ですが、世帯あたりでも同じく小さい方にあり、2つの指標の位置は重なっています。人口千人あたりは最初の1975年度の9.97人から減った一方、一般世帯千世帯あたりは1980年度の15.4世帯から増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は全国の中ほどの規模で、最初の1975年度からは増えたものの、最も大きかった1982年度の32.3億円には届いていません。2022年度は20.4億円で、最も小さかった2007年度は17.4億円です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人あたりの保護施設定員数は、全国の中で大きい方にあるものの、最も大きかった1997年度の86.1人からは下がってきました。2023年度は36.8人で、最も小さかった2019年度の36人に近い水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

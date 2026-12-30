@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "滋賀県で順位が最も高いのは、太陽光発電機のある住宅率で、2023年は8.4%、47都道府県中10位です。電力需要量は2023年度に12,497,669MWhで23位でした。1人当たり最終エネルギー消費量は2022年度に100.9GJで26位、最終エネルギー消費量は142,673TJで29位です。最終エネルギー消費量は2007年度の180,485TJから2022年度は142,673TJになりました。FIT・FIP導入設備容量の合計は2026年3月31日時点で1,100,867.79kWで、32位です。",
+  "summary": "滋賀県で最も目立つのは、太陽光発電機のある住宅率で、2023年は8.4%と47都道府県中10位です。2022年度の最終エネルギー消費量は142,673TJで29位、1人当たりでは100.9GJで26位でした。2023年度（暫定値）の部門別では、産業部門が44,456.72TJで27位、家庭部門が18,499.04TJで27位です。電力需要量は2023年度に12,497,669MWhで23位となっています。",
   "faq": [
     {
       "question": "滋賀県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "滋賀県の太陽光発電機のある住宅率は2023年に8.4%で、47都道府県中10位です。今回の指標の中では最も順位が高い項目です。"
+      "answer": "2023年の滋賀県の太陽光発電機のある住宅率は8.4%で、47都道府県中10位（大きい順）です。今回の指標の中では最も順位が高い項目です。"
     },
     {
       "question": "滋賀県の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の最終エネルギー消費量は142,673TJで、47都道府県中29位です。2007年度は180,485TJでした。1人当たりでは100.9GJで26位です。"
+      "answer": "2022年度の滋賀県の最終エネルギー消費量は142,673TJで、47都道府県中29位（大きい順）です。2007年度は180,485TJでした。1人当たりでは100.9GJで26位です。"
     },
     {
       "question": "滋賀県の電力需要量は全国で何位？",
-      "answer": "2023年度の電力需要量は12,497,669MWhで、47都道府県中23位です。2016年度は13,238,093MWhでした。"
+      "answer": "2023年度の滋賀県の電力需要量は12,497,669MWhで、47都道府県中23位（大きい順）です。2016年度は13,238,093MWhでした。"
     },
     {
-      "question": "滋賀県のFIT・FIP導入設備容量は全国で何位？",
-      "answer": "2026年3月31日時点のFIT・FIP導入設備容量の合計は1,100,867.79kWで、47都道府県中32位です。制度開始後の新規認定分は1,012,430.29kWで31位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "エネルギーの使い方は、総量でも1人あたりでも全国の中ほどで、どちらも2007年度より減っています。一方、発電電力量は全国で小さい方ですが、2016年度からは増えています。最終エネルギー消費量の最大は2012年度の181,252TJです。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "家庭と産業の部門別の消費量も、世帯あたりの電気やガソリンの使用量も、全国の中ほどに並んでいます。ガソリン消費量は2007年の609.55lから、2025年は409.9lになりました。電気とガソリンは県庁所在市の世帯あたりの値です。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "合計も産業・家庭・運輸の各部門も、全国の中では中ほどに位置しています。部門別の推計では、産業部門の3,054.23千t-CO2が、運輸部門（航空を除く）の2,178.82千t-CO2、家庭部門の1,349.94千t-CO2より大きい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "太陽光発電機のある住宅率は全国で大きい方ですが、FIT・FIPの導入設備容量は中ほどで、風力発電は小さい方です。住宅率は8.4%で10位です。導入容量は2026年、住宅率は2023年の値で、風力は2017年度の1,500kWです。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "滋賀県の部門別のエネルギー消費量は全国で何位？",
+      "answer": "2023年度（暫定値）の滋賀県は、産業部門が44,456.72TJで27位、業務他部門が18,383.98TJで26位、家庭部門が18,499.04TJで27位、家庭乗用車が11,768.7TJで24位です。"
     }
   ]
 }

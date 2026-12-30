@@ -54,57 +54,5 @@
       "question": "北海道の商業の販売額は事業所や従業者1人あたりで見るとどうなっている？",
       "answer": "2022年の商業の1事業所あたり年間商品販売額は4.3億円で9位、従業者1人あたりは4,912万円で7位です。1975年はそれぞれ1.5億円、2,590万円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "retail-store-convenience",
-      "body": "店の数そのものは全国で大きい方ですが、百貨店・総合スーパーは人口10万人あたりで小さい方にとどまります。百貨店・総合スーパーは2009年の1.96店から、2021年は0.6店になりました。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-establishments-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "department-supermarket-count-per-100k",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "convenience-store-count-commercial",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "retail-market-scale",
-      "body": "小売業の売り上げと売場面積はどちらも全国で大きい方に位置し、商業の事業所あたりの販売額も大きい方です。事業所あたりの年間商品販売額は1975年の1.5億円から、2022年は4.3億円に増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-sales-amount-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "retail-sales-area-by-class",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "annual-sales-amount-per-establishment",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "retail-employment-opportunities",
-      "body": "小売業で働く人の数も、商業の従業者1人あたりの販売額も、全国で大きい方にあります。1人あたりの年間商品販売額は1975年の2,590万円から、2022年は4,912万円に増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "annual-sales-amount-per-employee",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "retail-employees",
-          "yearCode": "2021"
-        }
-      ]
-    }
   ]
 }

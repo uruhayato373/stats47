@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "和歌山県の金融負債残高（二人以上世帯）は2019年に361万円で、47都道府県中46位と、全国でも少ない側に位置します。負債現在高（県庁所在市）も2025年に462万円で40位でした。一方、預貯金が金融資産に占める割合は2019年に66.8%で12位と高く、平均貯蓄率（勤労者世帯）は2025年に37.9%で18位です。貯蓄現在高（県庁所在市）は2025年に1,675万円で35位で、2002年の1,711万円から減っています。",
+  "summary": "和歌山県は、勤労者世帯の平均貯蓄率が2024年に39.5%で、47都道府県中9位と上位です。預貯金が金融資産に占める割合も2019年に66.8%で12位です。一方、二人以上世帯の金融負債残高は2019年に361万円で46位と、最も少ない側に近い水準です。県庁所在市の負債現在高は2025年に462万円で40位、貯蓄現在高は1,675万円で35位でした。",
   "faq": [
     {
-      "question": "和歌山県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に462万円で、47都道府県中40位です。2002年は319万円でした。住宅・土地のための負債は2025年に420万円で39位です。"
+      "question": "和歌山県の平均貯蓄率は全国で何位？",
+      "answer": "和歌山県の勤労者世帯の平均貯蓄率は2024年に39.5%で、47都道府県中9位です。1975年は16%でした。"
+    },
+    {
+      "question": "和歌山県の金融負債残高は全国で何位？",
+      "answer": "和歌山県の二人以上世帯の金融負債残高は2019年に361万円で、47都道府県中46位です。全国でも負債が少ない側にあります。"
     },
     {
       "question": "和歌山県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に1,675万円で、47都道府県中35位です。2002年は1,711万円でした。有価証券の現在高は2025年に354万円で22位です。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,675万円で、47都道府県中35位です。2002年は1,711万円でした。"
     },
     {
-      "question": "和歌山県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に37.9%で、47都道府県中18位です。1975年は16%でした。"
-    },
-    {
-      "question": "和歌山県は預貯金の割合が高い？",
-      "answer": "預貯金が金融資産に占める割合は2019年に66.8%で、47都道府県中12位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,336万円で27位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "貯蓄の平均額も、預貯金・生命保険・有価証券の3つの割合も、全国では中ほどに収まっています。2019年の内訳は預貯金が66.8%、生命保険などが21.6%、有価証券が10.8%です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄現在高は全国の中ほどですが、負債現在高と住宅・土地のための負債は小さい方にあります。貯蓄は2002年の1,711万円から減り、負債は同年の319万円から増えて2025年に462万円です。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、1985年の4.7%から上がり、2025年は37.9%で全国の中ほどです。最も高かったのは2019年の40.6%で、今はそこから少し下がった位置です。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "二人以上世帯の金融負債残高は全国で小さい方で、そのうち住宅・土地のための負債が占める割合も小さい方です。2019年の負債残高は361万円、住宅・土地の割合は79.1%でした。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "question": "和歌山県の預貯金が金融資産に占める割合は？",
+      "answer": "和歌山県で預貯金が金融資産に占める割合は2019年に66.8%で、47都道府県中12位です。"
     }
   ]
 }

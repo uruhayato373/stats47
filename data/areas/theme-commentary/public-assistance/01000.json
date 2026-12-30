@@ -42,41 +42,5 @@
       "question": "北海道の生活困窮者支援の新規相談は全国で何位？",
       "answer": "2024年度の北海道の生活困窮者支援の新規相談受付件数は1.2万件で、47都道府県中8位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人でも世帯でも、全国の中で値が大きい方に位置しており、どちらの割合も高い側にそろっています。被保護実人員は2013年度の31.63人が最も大きく、2023年度は29.5人と、その水準に近いところにあります。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は2022年度に296億円で、全国の中では値が大きい方です。最も大きかった2003年度の379億円からは下がってきていますが、最初の1975年度の198億円よりは大きい位置にあります。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、被保護実人員千人当たりでみると全国の中では小さい方です。1993年度の11.6人から下がり、2012年度の4.8人が最も小さく、2023年度は6.2人と、その底からは戻した位置にあります。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

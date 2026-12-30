@@ -42,41 +42,5 @@
       "question": "長野県の生活困窮者支援の新規相談受付件数は何件？",
       "answer": "2024年度の生活困窮者支援の新規相談受付件数は4,132件で、47都道府県中18位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人でも世帯でも、全国の中では小さい方という同じ位置が出ています。人口千人あたりの被保護実人員は、最も大きかった1975年度の8.19人から5.42人へ下がっています。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は全国の中ほどで、最も大きかった1978年度の60.8億円からは小さくなっています。最も小さかった2008年度は28.2億円で、2022年度は30.6億円です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人あたりの保護施設定員は、全国の中で大きい方に位置しますが、推移では1994年度の451.3人が最も大きく、2023年度の54.3人が最も小さい値です。最初の年の1975年度は142人で、そこからは減った形になっています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

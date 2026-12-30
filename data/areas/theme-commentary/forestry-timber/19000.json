@@ -20,91 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "山梨県は林野面積割合が77.8%で、47都道府県中4位と最も高い水準に近い県です。一方、製材工場数（7.5kW以上）は18工場で44位、製材品出荷量は11千m³で43位、林業経営体数は122経営体で41位と、木材の加工や担い手の面では下位にあります。森林面積は2019年に347,359ha（26位）で、1980年は347,097haでした。林道延長は2022年度に2,188kmで22位となり、1980年度の1,244kmから長くなっています。",
+  "summary": "山梨県の林野面積割合は2019年に77.8%で、47都道府県中4位と最も高い水準に近い位置にあります。1980年も77.8%でした。一方、製材工場数（7.5kW以上）は2024年（確報）で18工場、47都道府県中44位です。製材品出荷量は11千m³で43位、すぎの素材生産量は21千m³で43位と、いずれも下位です。森林面積は2019年に347,359haで26位でした。",
   "faq": [
     {
       "question": "山梨県の林野面積割合は全国で何位？",
-      "answer": "山梨県の林野面積割合は2019年に77.8%で、47都道府県中4位です。大きい順に並べた順位で、上位に入ります。1980年も77.8%でした。"
+      "answer": "2019年の山梨県の林野面積割合は77.8%で、47都道府県中4位です。1980年も77.8%でした。全国の中でも上位に入ります。"
     },
     {
-      "question": "山梨県の製材工場数は全国で何位？",
-      "answer": "山梨県の製材工場数（7.5kW以上）は2024年（確報）で18工場です。47都道府県中44位で、少ない側に位置しています。"
+      "question": "山梨県の森林面積は全国で何位？",
+      "answer": "2019年の山梨県の森林面積は347,359haで、47都道府県中26位です。1980年は347,097haでした。"
     },
     {
       "question": "山梨県の素材生産量は全国で何位？",
-      "answer": "山梨県の素材生産量は2024年（確報）で94千m³です。47都道府県中36位となっています。"
+      "answer": "2024年（確報）の山梨県の素材生産量は94千m³で、47都道府県中36位です。内訳では、すぎが21千m³で43位、ひのきが11千m³で32位です。"
     },
     {
-      "question": "山梨県の林道延長はどのくらい？",
-      "answer": "山梨県の林道延長は2022年度に2,188kmで、47都道府県中22位です。1980年度は1,244kmでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "山梨県の林業関係の4つの指標は、いずれも全国の中では値が小さい方に入っています。林業産出額は12.8億円で42位、素材生産量は94千m³で36位です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場数も製材品出荷量も、全国の中では値が小さい方で並んでいます。工場数は18工場で44位、出荷量は11千m³で43位です。工場の数と出荷された量は、どちらも小さい側に位置しています。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は全国で小さい方ですが、雇用者数は中ほどで、2つの指標の位置が異なります。経営体数は122経営体で41位、雇用者数は445人で31位です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "山梨県の製材工場数は全国で何位？",
+      "answer": "2024年（確報）の山梨県の製材工場数（7.5kW以上）は18工場で、47都道府県中44位です。製材品出荷量は11千m³で43位となっています。"
     }
   ]
 }

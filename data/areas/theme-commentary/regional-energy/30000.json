@@ -24,19 +24,19 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "和歌山県の1人当たり最終エネルギー消費量は2022年度に186.76GJで、47都道府県中4位と、最も高い水準に近い位置にあります。2007年度は214.87GJでした。産業部門の最終エネルギー消費量は2023年度（暫定値）に111,276.62TJで16位です。一方、電力需要量は2023年度に5,720,611MWhで44位、家庭部門の最終エネルギー消費量は2023年度（暫定値）に11,440.26TJで41位と、少ない側にあります。最終エネルギー消費量は2022年度に172,658TJで26位でした。",
+  "summary": "和歌山県の1人当たり最終エネルギー消費量は2022年度に186.76GJで、47都道府県中4位と、最も高い水準の一つです。2007年度は214.87GJでした。一方、家庭部門の最終エネルギー消費量は2023年度（暫定値）に11,440.26TJで41位、業務他部門は12,532.65TJで40位と少なめです。電力需要量は2023年度に5,720,611MWhで44位でした。産業部門は111,276.62TJで16位です。",
   "faq": [
     {
       "question": "和歌山県の1人当たり最終エネルギー消費量は全国で何位？",
@@ -47,102 +47,12 @@
       "answer": "和歌山県の電力需要量は2023年度に5,720,611MWhで、47都道府県中44位です。2016年度は6,220,506MWhでした。"
     },
     {
-      "question": "和歌山県の家庭部門と産業部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の和歌山県の産業部門の最終エネルギー消費量は111,276.62TJで16位、家庭部門は11,440.26TJで41位です。"
+      "question": "和歌山県の最終エネルギー消費量は何位で、以前と比べてどうなった？",
+      "answer": "和歌山県の最終エネルギー消費量は2022年度に172,658TJで、47都道府県中26位です。2007年度は219,388TJでした。"
     },
     {
-      "question": "和歌山県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "和歌山県の太陽光発電機のある住宅率は2023年に7%で、47都道府県中19位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "総量は全国の中ほどなのに、1人当たりでは大きい方にあります。1人当たりは2007年度の214.87GJから2022年度は186.76GJへ減っていますが、最も大きかった2010年度は228.58GJでした。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "県全体の部門別では、産業は全国の中ほど、家庭は小さい方と、位置がはっきり分かれます。産業部門は111,276.62TJ、家庭部門は11,440.26TJです。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "部門別のCO₂では、産業が合計の大半を占める形です。産業部門は6,879.22千t-CO2で、合計の10,537.01千t-CO2に対し、家庭と運輸は全国の中で小さい方に位置します。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "FIT・FIPの導入容量、太陽光発電機のある住宅率、風力の設備容量は、いずれも全国の中ほどに収まっています。風力は2010年度の65,330kWから2017年度は94,930kWへ増えましたが、最も大きかった2014年度は94,950kWでした。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "和歌山県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "和歌山県の家庭部門の最終エネルギー消費量は2023年度（暫定値）に11,440.26TJで、47都道府県中41位です。家庭乗用車は7,328.17TJで40位でした。"
     }
   ]
 }

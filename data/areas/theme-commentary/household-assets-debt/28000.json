@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "兵庫県の県庁所在市では、負債現在高が2025年に448万円で47都道府県中41位、住宅・土地のための負債は417万円で40位と、全国で少ない側に位置します。負債現在高は2002年の642万円から減っています。一方、貯蓄現在高は2025年に2,144万円で13位、有価証券の現在高は402万円で15位です。2019年の金融資産残高は二人以上世帯1世帯当たり1,605万円で7位でした。勤労者世帯の平均貯蓄率は2025年に35.2%で30位です。",
+  "summary": "兵庫県の貯蓄と負債では、県庁所在市の負債現在高が2025年に448万円で、47都道府県中41位と下位です。住宅・土地のための負債も417万円で40位です。負債現在高は2002年の642万円から減っています。一方、金融資産残高（二人以上世帯1世帯当たり）は2019年に1,605万円で7位と上位です。貯蓄現在高（県庁所在市）は2025年に2,144万円で13位で、2002年は2,188万円でした。",
   "faq": [
     {
       "question": "兵庫県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に2,144万円で、47都道府県中13位です。2002年は2,188万円でした。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,144万円で、47都道府県中13位です。最も高い方から数えた順位です。2002年は2,188万円でした。"
+    },
+    {
+      "question": "兵庫県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高（貯蓄現在高）は2019年に1,605万円で、47都道府県中7位です。最も高い方から数えた順位です。"
     },
     {
       "question": "兵庫県の負債現在高は全国で何位？",
       "answer": "県庁所在市の負債現在高は2025年に448万円で、47都道府県中41位です。2002年の642万円から減っています。住宅・土地のための負債は417万円で40位です。"
     },
     {
-      "question": "兵庫県の金融資産残高は全国で何位？",
-      "answer": "二人以上世帯1世帯当たりの金融資産残高は2019年に1,605万円で、47都道府県中7位です。同じ年の金融負債残高は548万円で15位でした。"
-    },
-    {
       "question": "兵庫県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に35.2%で、47都道府県中30位です。1975年は5.4%でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "貯蓄の総額は全国の中で大きい方ですが、中身を見ると預貯金の割合は中ほどで、生命保険などの割合は小さい方です。有価証券の割合は大きい方で、16.2%を占めています。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄は中ほどの水準にある一方、負債は住宅・土地のための負債も含めて小さい方に位置します。負債現在高は2002年の642万円から2025年は448万円へ減り、最も大きかった2019年は787万円でした。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、1975年の5.4%から増えており、全国の中では中ほどです。最も小さかった2002年は0.6%、最も大きかった2022年は39.3%で、2025年の35.2%は最大の年に近い位置です。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "二人以上世帯の負債は、金額も、そのうち住宅・土地のための負債が占める割合も、全国の中では中ほどです。負債残高は548万円で、住宅・土地のための負債の割合は87%です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "answer": "勤労者世帯の平均貯蓄率は2024年に34.9%で、47都道府県中27位です。最も高い方から数えた順位です。1975年は5.4%でした。"
     }
   ]
 }

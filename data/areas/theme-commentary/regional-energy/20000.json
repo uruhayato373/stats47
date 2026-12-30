@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "長野県で目立つのは、太陽光発電機のある住宅率です。2023年は10%で、47都道府県中2位と、最も高い水準の一つです。家庭部門の最終エネルギー消費量は2023年度（暫定値）で31,018.59TJ、15位でした。最終エネルギー消費量は2022年度に179,438TJで24位、1人当たりでは87.8GJで37位です。2007年度は222,533TJでした。電力需要量は2023年度に14,467,173MWhで21位です。",
+  "summary": "長野県で目立つのは、太陽光発電機のある住宅率が2023年に10%で、47都道府県中2位（最も高い側）にあることです。家庭乗用車の最終エネルギー消費量は2023年度（暫定値）で19,911.13TJと13位、家庭部門は31,018.59TJで15位、業務他部門は28,709.53TJで16位です。一方、1人当たり最終エネルギー消費量は2022年度に87.8GJで37位でした。2007年度の101.99GJと比べると、2022年度は87.8GJです。",
   "faq": [
     {
       "question": "長野県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "長野県の太陽光発電機のある住宅率は2023年に10%で、47都道府県中2位です。全国でも最も高い水準の一つといえます。"
+      "answer": "長野県の太陽光発電機のある住宅率は2023年に10%で、47都道府県中2位です。全国でも最も高い側に位置しています。"
     },
     {
       "question": "長野県の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の最終エネルギー消費量は179,438TJで、47都道府県中24位です。2007年度は222,533TJでした。1人当たりでは87.8GJで37位です。"
+      "answer": "長野県の最終エネルギー消費量は2022年度に179,438TJで、47都道府県中24位です。2007年度は222,533TJでした。"
+    },
+    {
+      "question": "長野県の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "2022年度の長野県の1人当たり最終エネルギー消費量は87.8GJで、47都道府県中37位です。2007年度は101.99GJでした。"
     },
     {
       "question": "長野県の家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の家庭部門の最終エネルギー消費量は31,018.59TJで、47都道府県中15位です。産業部門は37,398.48TJで30位です。"
-    },
-    {
-      "question": "長野県のFIT・FIP導入設備容量は全国で何位？",
-      "answer": "2026年3月31日時点のFIT・FIP導入設備容量の合計は2,238,684.51kWで、47都道府県中19位です。制度開始後の新規認定分は2,038,918.91kWで、同じく19位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "長野県では、エネルギーの総量も1人あたりも、最初の年より減っています。最終エネルギー消費量は2007年度の222,533TJが最も大きく、2022年度は179,438TJで、全国の中では中ほどです。1人あたりは全国の中で小さい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "世帯あたりでは、電気は全国の中で中ほどですが、ガソリンは大きい方に位置しています。ガソリン消費量は2012年の700.98lが最も大きく、2025年は574.37lです。いずれも県庁所在市の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "長野県のCO₂排出量は、合計も部門別も全国の中ほどですが、運輸部門と家庭部門は、合計や産業部門より順位が上寄りです。運輸は13位、家庭は15位で、運輸には航空を含みません。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "長野県は、太陽光発電機のある住宅の割合が全国で2位と高い一方、風力発電の導入量は2010年度から2017年度まで0kWのままで、小さい方です。FIT・FIPの導入容量の合計は2,238,684.51kWで、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "answer": "長野県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で31,018.59TJあり、47都道府県中15位です。"
     }
   ]
 }

@@ -1156,6 +1156,7 @@ updated: 2026-11-25
 
 - **前提**: 2026-12-09 に解説 2,332 件を本番へ出した (改善ログ AREA-THEME-RELEASE-2026-12-09-2・判定は improvements.md の AREA-THEME-COMMENTARY-OBS-01 / OBS-02)。
 - **次**: 判定で悪化が無ければ、対照に残した fishery-marine・labor-wages・climate・local-economy・waste-recycling の都道府県×テーマに解説を書く (`packages/ai-content/src/scripts/generate-area-theme-commentary.ts --themes <5 テーマ>`)。審査で 4 回落ちた water-services/05000 (秋田県の水道) も同時に書き直す。
+- **観測 (2026-12-30)** デプロイは `data/areas/theme-commentary/` をそのまま R2 へ送るので、章ごとの解説 10 テーマ × 47 県 (470 件。うち対照の waste-recycling 47 件は新規) が判定前に公開されるところだった。develop の中身を main と同じに戻した。文章は git の `625d2c4891` にある。判定後に `git restore --source=625d2c4891 -- data/areas/theme-commentary` で戻し、配信値の監査を通してから出す。
 - **停止条件**: 判定前に対照 5 テーマへ付けない。判定が悪化なら付けず、OBS の次の一手 (R2 から外す) を先に行う。
 - **完了条件**: 5 テーマ (と 05000) の解説が本番に出ているか、付けないと決めた理由が改善ログにある。
 

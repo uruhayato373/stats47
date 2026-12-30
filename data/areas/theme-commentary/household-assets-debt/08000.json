@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "茨城県は、預貯金が金融資産に占める割合が68.6%(2019年)で全国5位、勤労者世帯の平均貯蓄率が43.3%(2025年)で6位と、堅実な貯蓄の姿勢が目立ちます。有価証券の現在高(県庁所在市)は441万円で10位です。一方、負債現在高(県庁所在市)は525万円で34位、住宅・土地のための負債は463万円で36位でした。貯蓄現在高(県庁所在市)は2002年の1,833万円から2025年は2,139万円となり、14位です。",
+  "summary": "茨城県の勤労者世帯の平均貯蓄率は2024年に44%で、47都道府県中4位と上位です。預貯金が金融資産に占める割合は2019年に68.6%で5位でした。県庁所在市の有価証券の現在高は2025年に441万円で10位、貯蓄現在高は2,139万円で14位です。一方、負債現在高は525万円で34位と、順位は中位から下位にあります。貯蓄現在高は2002年の1,833万円から2025年の2,139万円になりました。",
   "faq": [
     {
       "question": "茨城県の平均貯蓄率は全国で何位？",
-      "answer": "茨城県の勤労者世帯の平均貯蓄率は2025年に43.3%で、47都道府県中6位です。1975年は13.8%でした。"
+      "answer": "茨城県の勤労者世帯の平均貯蓄率は2024年に44%で、47都道府県中4位です。1975年は13.8%でした。"
     },
     {
       "question": "茨城県の貯蓄現在高は全国で何位？",
-      "answer": "茨城県の県庁所在市の貯蓄現在高は2025年に2,139万円で、47都道府県中14位です。2002年は1,833万円でした。"
-    },
-    {
-      "question": "茨城県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "茨城県の預貯金が金融資産に占める割合は2019年に68.6%で、47都道府県中5位です。全国でも高い水準にあります。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,139万円で、47都道府県中14位です。2002年は1,833万円でした。"
     },
     {
       "question": "茨城県の負債現在高は全国で何位？",
-      "answer": "茨城県の県庁所在市の負債現在高は2025年に525万円で、47都道府県中34位です。2002年は285万円でした。住宅・土地のための負債は463万円で36位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "貯蓄の総額は全国の中ほどですが、中身は預貯金に寄っています。預貯金の割合は68.6%で大きい方、生命保険などは19.6%で小さい方です。有価証券は9.9%で中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "answer": "県庁所在市の負債現在高は2025年に525万円で、47都道府県中34位です。2002年は285万円でした。住宅・土地のための負債は463万円で36位です。"
     },
     {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄現在高が2002年の1,833万円から増え、2025年の2,139万円が最も大きい値です。負債現在高は2024年の900万円が最も大きく、2025年は525万円でした。有価証券は10位と大きい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、最も小さかった1978年の5.1%から上がり、2025年は最も大きかった2024年の44%に近い43.3%です。全国では6位と大きい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "負債の平均額は全国で大きい方ですが、そのうち住宅・土地のための負債が占める割合は小さい方です。金融負債残高は581万円で11位、住宅・土地負債の割合は80.9%です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "question": "茨城県は金融資産に占める預貯金の割合が高い？",
+      "answer": "預貯金が金融資産に占める割合は2019年に68.6%で、47都道府県中5位です。同じ年の金融資産残高は二人以上世帯1世帯当たり1,449万円で18位でした。"
     }
   ]
 }

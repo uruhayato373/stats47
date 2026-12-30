@@ -42,41 +42,5 @@
       "question": "熊本県の生活保護を受けている世帯の割合は全国で何位？",
       "answer": "2023年度の月平均の被保護実世帯数は、一般世帯千世帯あたり27.23世帯で、47都道府県中19位です。1980年度は32.35世帯でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりでも世帯あたりでも全国の中ほどで、どちらも最初の年から減った形です。人口千人当たりの被保護実人員は1975年度の20.86人から、最も小さかった1996年度の7.35人を経て、2023年度は13.97人です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は1982年度の123億円を最も大きい年として、2007年度の37.3億円まで下がり、2022年度は47.9億円です。全国の中では中ほどで、最初の年の1975年度(89.7億円)よりは小さい額です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人当たりの保護施設定員数は、最初の年から増え、全国の中では中ほどにあります。最も大きかった1996年度の24.1人からは下がり、2023年度は15.9人で、1975年度の8.9人は上回っています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "茨城県の生活保護を受けている世帯の割合は全国で何位？",
       "answer": "茨城県の被保護実世帯数（月平均）は2023年度に一般世帯千世帯あたり20.33世帯で、47都道府県中30位です。1980年度は11.34世帯でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "茨城県では、人口あたりの被保護実人員も一般世帯あたりの被保護実世帯数も、全国の中では中ほどです。どちらも最も大きいのは2023年度で、実人員は1975年度の6.98人、世帯数は1980年度の11.34世帯より増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、2022年度の55.3億円が全国の中で大きい方で、最も大きかった2003年度の102億円には届いていません。最も小さかったのは2007年度の32.4億円で、これは都道府県財政の総額であり、人口あたりの額ではありません。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人あたりの保護施設定員は、2023年度は全国の中ほどで、最も大きかった1992年度の40.1人を下回っています。1975年度の20.2人よりも減っています。この指標は人員あたりなので、分母の被保護実人員が増えると、定員が同じでも値は小さくなります。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "和歌山県の生活保護費はいくらで、全国で何位？",
       "answer": "県財政の生活保護費は2022年度に35.5億円で、47都道府県中19位です。1975年度は28.9億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人にあたる指標も世帯にあたる指標も、全国では中ほどに位置し、どちらも最も大きかった年(2018年度、2017年度)から今は少し下がっています。人口千人あたりの被保護実人員は、1996年度の7.13人が最も小さい値でした。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は最初の1975年度より増えており、全国では中ほどの位置です。最も大きかったのは2004年度の44.8億円で、2022年度の35.5億円はそこから下がってきた水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、被保護実人員千人あたりで全国の中ほどです。1996年度に32.5人まで大きくなりましたが、2023年度は17.3人と、最初の1975年度の16.2人に近い水準に戻っています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

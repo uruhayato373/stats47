@@ -54,43 +54,5 @@
       "question": "愛媛県の従業者1人あたり年間商品販売額は全国で何位？",
       "answer": "愛媛県の商業の従業者1人あたり年間商品販売額は2022年に4,396万円で、47都道府県中13位です。1975年は1,515万円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "retail-store-convenience",
-      "body": "小売業事業所数、百貨店・総合スーパー数、コンビニ店舗数は、いずれも全国の中では中ほどです。百貨店・総合スーパー数は人口10万人あたりで2009年の3.2店から2021年は1.06店に、コンビニは2022年度の583店から2024年度は566店に減っています。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-establishments-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "department-supermarket-count-per-100k",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "convenience-store-count-commercial",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "retail-market-scale",
-      "body": "年間商品販売額と売場面積はどちらも大きい順で26位と中ほどで、1事業所あたりの販売額はやや上の19位です。1事業所あたりの年間商品販売額は1975年の5,800万円から2022年は3.2億円に増え、この年が最も大きい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-sales-amount-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "retail-sales-area-by-class",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "annual-sales-amount-per-establishment",
-          "yearCode": "2022"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "東京都の保護施設の定員は全国で何位？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり8.9人で、47都道府県中31位です。1975年度は18人でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりでも世帯あたりでも、全国の中では大きい方に位置します。人は2013年度の22.03人、世帯は2014年度の35.82世帯が最も大きく、2023年度はそこから下がっています。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "東京都の生活保護費は、最も大きかった2011年度の352億円から下がってきましたが、全国の中では今も大きい方です。1975年度の55.9億円が最も小さい値でした。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人当たりの保護施設定員数は、1992年度の23.2人を最も大きい値として下がり、2013年度の7.3人が最も小さい値でした。2023年度の8.9人は、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

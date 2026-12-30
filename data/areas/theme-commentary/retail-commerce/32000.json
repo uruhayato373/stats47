@@ -54,39 +54,5 @@
       "question": "島根県のコンビニは何店ある？",
       "answer": "島根県のコンビニ店舗数は2024年度に270店で、47都道府県中46位です。2022年度は267店でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "retail-market-scale",
-      "body": "年間商品販売額も売場面積も全国では小さい方で、規模は全体に小さい側にそろっています。一方、商業の1事業所あたり年間商品販売額は1975年の5,730万円から2022年は2億円に増えましたが、全国では46位です。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-sales-amount-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "retail-sales-area-by-class",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "annual-sales-amount-per-establishment",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "retail-employment-opportunities",
-      "body": "小売業従業者数は全国で小さい方にあり、商業の従業者1人あたりの販売額も45位と小さい側です。1人あたりの販売額は1975年の1,489万円から増え、最も大きかった1996年は3,078万円、2022年は3,000万円です。",
-      "basedOn": [
-        {
-          "rankingKey": "annual-sales-amount-per-employee",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "retail-employees",
-          "yearCode": "2021"
-        }
-      ]
-    }
   ]
 }

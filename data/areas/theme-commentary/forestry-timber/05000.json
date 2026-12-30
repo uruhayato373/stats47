@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "秋田県の素材生産量は2024年（確報）で1,098千m³あり、47都道府県中4位で最も多い側に入ります。森林面積は2019年に817,659haで6位、林道延長は2022年度に5,354kmで6位です。林業経営体の雇用者数は2025年2月1日調査で1,228人、8位でした。林野面積割合は2019年に70.3%で、1980年の71.1%から並べると小さくなっています。",
+  "summary": "秋田県の森林面積は2019年に817,659haで、47都道府県中6位です。素材生産量は2024年（確報）で1,098千m³と4位、すぎの素材生産量は1,015千m³と2位で、すぎの生産が目立ちます。林道延長は2022年度に5,354kmで6位、製材品出荷量は2024年（確報）に259千m³で9位です。一方、ひのきの素材生産量は0千m³で41位です。",
   "faq": [
-    {
-      "question": "秋田県の素材生産量は全国で何位？",
-      "answer": "秋田県の素材生産量は2024年（確報）で1,098千m³です。47都道府県中4位で、全国でも多い県の一つです。"
-    },
     {
       "question": "秋田県の森林面積は全国で何位？",
       "answer": "秋田県の森林面積は2019年に817,659haで、47都道府県中6位です。1980年は825,381haでした。"
     },
     {
-      "question": "秋田県の林道延長はどのくらい？",
+      "question": "秋田県のすぎの素材生産量は全国で何位？",
+      "answer": "秋田県のすぎの素材生産量は2024年（確報）で1,015千m³で、47都道府県中2位です。素材生産量全体では1,098千m³で4位です。"
+    },
+    {
+      "question": "秋田県の林道延長は全国で何位？",
       "answer": "秋田県の林道延長は2022年度に5,354kmで、47都道府県中6位です。1980年度は3,580kmでした。"
     },
     {
-      "question": "秋田県の林業経営体数と雇用者数は？",
-      "answer": "2025年2月1日調査で、秋田県の林業経営体数は710経営体で11位です。林業経営体の雇用者数は1,228人で、8位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "産出額でも素材生産量でも全国の大きい方に入りますが、栽培きのこ類だけは中ほどです。林業の産出額の中では、木材生産が6位と、林業産出額全体の9位より上に来ています。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積と林道延長は全国の大きい方ですが、森林面積が県土に占める割合は中ほどです。森林面積は1980年の825,381haから減り、林道延長は3,580kmから5,354kmに増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場の数は全国の中ほどですが、製材品の出荷量は大きい方に入っています。工場数は71工場で、出荷量は259千m³です。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数も雇用者数も全国の大きい方で、雇用者数のほうがやや上の8位です。経営体数は710経営体で、どちらも2025年2月1日調査の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "秋田県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "秋田県の製材工場数（7.5kW以上）は2024年（確報）に71工場で23位です。製材品出荷量は259千m³で9位です。"
     }
   ]
 }

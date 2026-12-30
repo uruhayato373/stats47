@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "佐賀県の製材品出荷量は2024年（確報）で115千m³、47都道府県中20位で、この分野では比較的上位にあります。素材生産量は118千m³で33位です。一方、森林面積は2019年に110,501haで42位、林野面積割合は45.3%で39位と下位です。森林面積は1980年の105,081haから2019年の110,501haへ、林野面積割合は1980年の43.2%から45.3%へ、それぞれ増えています。林道延長は2022年度に1,346kmで、1980年度の828kmより長く、37位です。",
+  "summary": "佐賀県の製材品出荷量は2024年（確報）で115千m³、47都道府県中20位で、この分野では上位に入ります。ひのきの素材生産量も55千m³で21位です。一方、すぎの素材生産量は63千m³で35位、素材生産量全体は118千m³で33位です。製材工場数（7.5kW以上）は43工場で38位、森林面積は2019年に110,501haで42位でした。",
   "faq": [
     {
       "question": "佐賀県の製材品出荷量は全国で何位？",
-      "answer": "佐賀県の製材品出荷量は2024年（確報）で115千m³で、47都道府県中20位です。この分野の指標の中では、最も順位が高くなっています。"
+      "answer": "佐賀県の製材品出荷量は2024年（確報）で115千m³で、47都道府県中20位です。この分野で順位が高い指標の一つです。"
+    },
+    {
+      "question": "佐賀県のひのきの素材生産量は全国で何位？",
+      "answer": "佐賀県のひのきの素材生産量は2024年（確報）で55千m³で、47都道府県中21位です。すぎは63千m³で35位となっています。"
     },
     {
       "question": "佐賀県の森林面積は全国で何位？",
-      "answer": "佐賀県の森林面積は2019年に110,501haで、47都道府県中42位です。1980年は105,081haでした。林野面積割合は2019年に45.3%で39位です。"
+      "answer": "佐賀県の森林面積は2019年で110,501haで、47都道府県中42位です。1980年は105,081haでした。林野面積割合は2019年に45.3%で39位です。"
     },
     {
-      "question": "佐賀県の素材生産量は全国で何位？",
-      "answer": "佐賀県の素材生産量は2024年（確報）で118千m³で、47都道府県中33位です。製材工場数（7.5kW以上）は43工場で38位です。"
-    },
-    {
-      "question": "佐賀県の林業経営体数と雇用者数は全国で何位？",
-      "answer": "2025年2月1日調査で、佐賀県の林業経営体数は219経営体で47都道府県中35位です。林業経営体の雇用者数は287人で38位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "佐賀県は、木材を切り出す素材生産量と木材生産産出額が全国の中ほどなのに対し、栽培きのこ類産出額は最下位で、林業の中でも位置に差があります。栽培きのこ類産出額は1億円、林業産出額全体は17.5億円です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積も林野面積割合も林道延長も、全国では小さい方にあります。ただし3つとも1980年より増えています。森林面積の最大は2009年の110,554haで、2019年はそれに近い水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場数は全国で小さい方ですが、製材品出荷量は中ほどで、工場の数に比べて出荷量の位置が高い県です。出荷量は115千m³、工場数は43工場です。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は全国の中ほどですが、雇用者数は小さい方で、2つの指標の位置にずれがあります。経営体は219経営体、雇用者は287人です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "佐賀県の製材工場数は全国で何位？",
+      "answer": "佐賀県の製材工場数（7.5kW以上）は2024年（確報）で43工場で、47都道府県中38位です。素材生産量は118千m³で33位です。"
     }
   ]
 }

@@ -54,53 +54,5 @@
       "question": "高知県の野菜摂取量は全国で何位？",
       "answer": "2024年10〜11月の年齢調整した野菜摂取量は、男性が1日259gで47都道府県中34位、女性が1日262gで16位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "dental-health-checkup",
-      "body": "歯科健診の受診延人員は人口千人当たりで全国の中ほどですが、2021年度の17.5人から2023年度の21.2人へ増え、最初の年より多い今の値が最も大きい年になっています。",
-      "basedOn": [
-        {
-          "rankingKey": "dental-checkup-persons-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "eating-lifestyle-habits",
-      "body": "遅い夕食も朝食抜きも、週3回以上の人の割合は全国の中ほどで、どちらかが突出して目立つ形ではありません。夕食は25位、朝食抜きは18位で、いずれも40〜74歳の特定健診質問票への回答の割合です。",
-      "basedOn": [
-        {
-          "rankingKey": "health-checkup-late-dinner-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "health-checkup-breakfast-skipping-rate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "vegetable-and-salt-intake",
-      "body": "野菜の摂取量は男女とも全国の中ほどですが、食塩の摂取量は男女とも小さい方に位置しています。男性の食塩は9.3g/日で45位、女性は8.2g/日で42位です。",
-      "basedOn": [
-        {
-          "rankingKey": "vegetable-intake-male-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "vegetable-intake-female-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "salt-intake-male-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "salt-intake-female-age-adjusted",
-          "yearCode": "2024"
-        }
-      ]
-    }
   ]
 }

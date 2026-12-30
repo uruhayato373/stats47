@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "大阪府の電力需要量は2023年度に53,301,121MWhで、47都道府県中3位の多さです。家庭部門の最終エネルギー消費量も2023年度（暫定値）で118,657.93TJあり、3位です。最終エネルギー消費量は2022年度に718,561TJで5位ですが、2007年度の858,594TJから減っています。一方、太陽光発電機のある住宅率は2023年に2.7%で、43位と低い水準です。1人当たりの最終エネルギー消費量は81.8GJで40位でした。",
+  "summary": "大阪府の2023年度（暫定値）の業務他部門の最終エネルギー消費量は142,831.14TJで、47都道府県中2位です。電力需要量は2023年度に53,301,121MWhで3位、家庭部門の最終エネルギー消費量も118,657.93TJで3位と上位に入ります。一方、2022年度の1人当たり最終エネルギー消費量は81.8GJで40位、2023年の太陽光発電機のある住宅率は2.7％で43位と下位です。最終エネルギー消費量は2007年度の858,594TJから2022年度は718,561TJになりました。",
   "faq": [
     {
-      "question": "大阪府の電力需要量は全国で何位？",
-      "answer": "大阪府の電力需要量は2023年度に53,301,121MWhで、47都道府県中3位です。最初の年の2016年度は56,239,560MWhでした。"
+      "question": "大阪府の最終エネルギー消費量は全国で何位？",
+      "answer": "大阪府の2022年度の最終エネルギー消費量は718,561TJで、47都道府県中5位です。2007年度は858,594TJでした。"
     },
     {
-      "question": "大阪府の最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の最終エネルギー消費量は718,561TJで、47都道府県中5位です。2007年度の858,594TJと比べると、値は小さくなっています。"
+      "question": "大阪府の電力需要量は全国で何位？",
+      "answer": "大阪府の2023年度の電力需要量は53,301,121MWhで、47都道府県中3位です。2016年度は56,239,560MWhでした。"
     },
     {
       "question": "大阪府の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "2023年の太陽光発電機のある住宅率は2.7%で、47都道府県中43位です。全国でも低いほうに入ります。"
+      "answer": "大阪府の2023年の太陽光発電機のある住宅率は2.7％で、47都道府県中43位です。全国でも低い水準にあります。"
     },
     {
-      "question": "大阪府の家庭部門のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の家庭部門の最終エネルギー消費量は118,657.93TJで、47都道府県中3位です。産業部門は237,485.71TJで11位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "総量は全国の中で大きい方なのに、1人あたりでは小さい方にとどまります。最終エネルギー消費量は2007年度の858,594TJが最大で、2022年度は718,561TJです。電力需要量も2017年度の57,258,705MWhから、2023年度は53,301,121MWhへ下がっています。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "部門ごとの総量では家庭部門が大きい方に入る一方、世帯あたりの値は電気が中ほど、ガソリンが小さい方です。県庁所在市の世帯あたりのガソリン消費量は、2019年の190.37lから2025年は168.66lになっています。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "合計、家庭部門、運輸部門(航空を除く)は全国で大きい方に入り、産業部門だけが中ほどです。家庭部門は5位、運輸部門は6位で、部門別の位置は産業部門より上にあります。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "FIT・FIPの導入容量は全国の中ほどですが、太陽光発電機のある住宅率は小さい方です。住宅率は2023年の2.7%で、導入容量は2026年3月31日時点の値です。風力発電の設備容量は2010年度から2017年度まで0kWのままです。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "大阪府の1人当たり最終エネルギー消費量は全国で何位？",
+      "answer": "大阪府の2022年度の1人当たり最終エネルギー消費量は81.8GJで、47都道府県中40位です。2007年度は97.14GJでした。"
     }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "高知県の保護施設定員数は全国で何位？",
       "answer": "2023年度の高知県の保護施設定員数は、被保護実人員千人あたり7.8人です。47都道府県中35位でした。1975年度は11.6人でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりでも世帯あたりでも、全国の中では大きい方に位置しています。どちらも最も大きかった2013年度(人口千人当たり28.55人、一般世帯千世帯当たり49.09世帯)より、2023年度は低い水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、2022年度の33.3億円が観測された中で最も小さく、最も大きかった1985年度の78億円とは開きがあります。全国の中では中ほどで、最初の1975年度の53.1億円より少ない額です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、最も小さかった2020年度の5.5人より2023年度の7.8人は大きい一方、最も大きかった1979年度の12.8人には届いていません。被保護実人員千人あたりの定員で、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "滋賀県の生活困窮者支援の新規相談受付件数は全国で何位？",
       "answer": "滋賀県の生活困窮者支援の新規相談受付件数は2024年度に3,232件で、47都道府県中23位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの被保護実人員も、一般世帯あたりの被保護実世帯数も、全国の中では小さい方に並びます。どちらも最も大きかった年(2015年度8.26人、2014年度15.75世帯)から見ると、今はそれより低い水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費（都道府県財政）の2022年度は、最も大きかった2003年度の38.2億円を大きく下回り、最も小さかった2012年度の10.4億円には近い位置にあります。最初の1975年度は17.4億円で、そこからは減っており、全国の中では小さい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人あたりの保護施設定員数は、全国で大きい方に位置します。2009年度の21.1人を底に、2020年度の58.4人まで増え、今はその最大に近い水準です。定員は被保護者の人数に対する比で表されています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

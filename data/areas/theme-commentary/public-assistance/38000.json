@@ -42,41 +42,5 @@
       "question": "愛媛県の生活保護費は全国で何位？",
       "answer": "2022年度の都道府県財政における生活保護費は32.9億円で、47都道府県中23位です。1975年度は39.4億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人の割合も世帯の割合も、全国の中では同じく中ほどで、どちらも最初の年より増えています。人の割合は最小の1997年度の7.66人から増えて2015年度の16.02人が最大となり、2023年度の15.15人はその近くにあります。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、1975年度の39.4億円から1984年度に56.6億円まで増えたあと、2008年度の30.8億円まで下がる山と谷の形です。2022年度は32.9億円で、最も小さかった年に近い水準にあり、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、被保護実人員千人あたりで見ると、1994年度の54.5人をピークに下がってきました。2017年度の19.5人が最も小さく、今の20.2人はその水準に近く、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

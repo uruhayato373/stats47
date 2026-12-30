@@ -54,57 +54,5 @@
       "question": "福井県の商業の従業者1人あたり年間商品販売額は全国で何位？",
       "answer": "福井県の商業の従業者1人あたり年間商品販売額は2022年に3,565万円で、47都道府県中27位です。1975年は1,987万円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "retail-store-convenience",
-      "body": "人口あたりの百貨店・総合スーパーは全国の中で大きい方の3位ですが、小売業事業所数とコンビニ店舗数はどちらも小さい方です。百貨店・総合スーパーは2009年の1.98店から2021年は1.45店に減っています。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-establishments-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "department-supermarket-count-per-100k",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "convenience-store-count-commercial",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "retail-market-scale",
-      "body": "福井県の小売業は、年間商品販売額も売場面積も全国の中では小さい方に位置します。一方、商業の1事業所あたり年間商品販売額は中ほどで、1975年の7,930万円から2022年の2.6億円に増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-sales-amount-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "retail-sales-area-by-class",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "annual-sales-amount-per-establishment",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "retail-employment-opportunities",
-      "body": "商業の従業者1人あたり年間商品販売額は全国の中ほどですが、小売業従業者数は小さい方です。1人あたりの額は1975年の1,987万円から増え、最も大きかった1996年は3,967万円で、2022年は3,565万円です。",
-      "basedOn": [
-        {
-          "rankingKey": "annual-sales-amount-per-employee",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "retail-employees",
-          "yearCode": "2021"
-        }
-      ]
-    }
   ]
 }

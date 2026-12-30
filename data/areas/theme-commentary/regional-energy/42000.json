@@ -24,19 +24,19 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "長崎県の2022年度の1人当たり最終エネルギー消費量は76.29GJで、47都道府県中43位と、少ない側に位置します。産業部門の最終エネルギー消費量（2023年度暫定値）も19,239.42TJで43位です。最終エネルギー消費量は99,639TJで37位、2007年度の112,195TJから2022年度は99,639TJになりました。一方、太陽光発電機のある住宅率は2023年に6.8%で20位です。",
+  "summary": "長崎県の家庭乗用車の最終エネルギー消費量は2023年度（暫定値）で5,624.8TJで、47都道府県中46位と、全国で最も少ない水準に近い位置です。産業部門の最終エネルギー消費量も19,239.42TJで43位と下位にあります。1人当たり最終エネルギー消費量は2022年度に76.29GJで43位で、2007年度は77.09GJでした。一方、太陽光発電機のある住宅率は2023年に6.8％で20位と、中位より上です。",
   "faq": [
     {
       "question": "長崎県の最終エネルギー消費量は全国で何位？",
@@ -44,105 +44,15 @@
     },
     {
       "question": "長崎県の1人当たり最終エネルギー消費量は全国で何位？",
-      "answer": "長崎県の2022年度の1人当たり最終エネルギー消費量は76.29GJで、47都道府県中43位です。2007年度は77.09GJでした。"
+      "answer": "2022年度の長崎県の1人当たり最終エネルギー消費量は76.29GJで、47都道府県中43位です。2007年度は77.09GJでした。"
     },
     {
       "question": "長崎県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "長崎県の2023年の太陽光発電機のある住宅率は6.8%で、47都道府県中20位です。"
+      "answer": "長崎県の2023年の太陽光発電機のある住宅率は6.8％で、47都道府県中20位です。"
     },
     {
-      "question": "長崎県の部門別のエネルギー消費量は全国で何位？",
-      "answer": "2023年度（暫定値）の長崎県の産業部門の最終エネルギー消費量は19,239.42TJで43位、家庭部門は14,091.58TJで35位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "長崎県は、電力需要量が全国で中ほど(32位)なのに対し、発電電力量は大きい方(10位)で、2つの指標の位置に開きがあります。発電電力量は2023年度が2016年度以降で最も小さく、最も大きかった2022年度の28,817,140MWhから下がっています。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "部門別では、産業部門は全国で小さい方(43位)、家庭部門は中ほど(35位)で、家庭部門の方が全国での位置は上です。県庁所在市の世帯あたり電気使用量は、2007年の4,590.33kWhから2025年は4,411.26kWhに減りましたが、県全体の値ではありません。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "運輸部門(航空を除く)は全国の中ほど(30位)で、産業部門は小さい方(42位)、家庭部門も小さい方です。運輸部門は2,319.32千t-CO2で、産業部門の1,257.89千t-CO2、家庭部門の892.64千t-CO2より大きい値です。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "2026年3月末のFIT・FIP導入容量(28位)と、2023年の太陽光発電機のある住宅率(20位)は、ともに全国の中ほどです。風力発電の設備容量は、2017年度が109,860kWで、最初の2010年度の97,160kWから増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "長崎県の家庭部門の最終エネルギー消費量は全国で何位？",
+      "answer": "長崎県の家庭部門の最終エネルギー消費量は、2023年度（暫定値）で14,091.58TJです。47都道府県中35位です。"
     }
   ]
 }

@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "神奈川県の2019年の金融資産残高(二人以上世帯1世帯当たり)は1,822万円で、47都道府県中1位、最も高い水準です。金融負債残高(二人以上世帯)も930万円で1位です。一方、預貯金が金融資産に占める割合は57.8%で47位、最も低くなっています。県庁所在市の2025年の貯蓄現在高は2,614万円で3位で、2002年の1,928万円から増えました。有価証券の現在高は718万円で3位、2002年は229万円でした。",
+  "summary": "神奈川県の二人以上世帯の金融資産残高は2019年に1,822万円で、47都道府県中1位(最も多い)です。同じ年の金融負債残高も930万円で1位でした。県庁所在市の貯蓄現在高は2025年に2,614万円で3位となり、2002年の1,928万円から増えています。一方、預貯金が金融資産に占める割合は2019年に57.8%で、47位(最も低い)です。",
   "faq": [
     {
-      "question": "神奈川県の貯蓄現在高は全国で何位?",
-      "answer": "県庁所在市の2025年の貯蓄現在高は2,614万円で、47都道府県中3位です。2002年は1,928万円でした。2019年の金融資産残高(二人以上世帯1世帯当たり)は1,822万円で1位でした。"
+      "question": "神奈川県の金融資産残高は全国で何位?",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高(貯蓄現在高)は、2019年に1,822万円で、47都道府県中1位です。全国で最も多い水準にあります。"
+    },
+    {
+      "question": "神奈川県の貯蓄現在高は以前と比べてどう変わった?",
+      "answer": "県庁所在市の貯蓄現在高は、2002年の1,928万円から2025年は2,614万円になりました。2025年の順位は47都道府県中3位です。"
     },
     {
       "question": "神奈川県の負債現在高は全国で何位?",
-      "answer": "県庁所在市の2025年の負債現在高は804万円で、47都道府県中12位です。2002年は759万円でした。住宅・土地のための負債は717万円で、こちらも12位です。"
+      "answer": "県庁所在市の負債現在高は2025年に804万円で、47都道府県中12位です。そのうち住宅・土地のための負債は717万円で、こちらも12位です。"
     },
     {
-      "question": "神奈川県の預貯金が金融資産に占める割合は全国で何位?",
-      "answer": "2019年の預貯金が金融資産に占める割合は57.8%で、47都道府県中47位、最も低い水準です。県庁所在市の有価証券の現在高は2025年に718万円で3位でした。"
-    },
-    {
-      "question": "神奈川県の平均貯蓄率は全国で何位?",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に35.2%で、47都道府県中30位です。1975年は19.1%でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "神奈川県は貯蓄の平均額が全国で最も大きい一方、預貯金の割合は最も小さく、有価証券の割合は最も大きい県です。生命保険などの割合も小さい方で、貯蓄の中身は預貯金から離れ、有価証券に寄っています。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄と有価証券が全国で3位と大きい方にある一方、負債は12位で中ほどです。有価証券は2002年の229万円から2016年に750万円まで増え、2025年は718万円です。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、2004年の5.8%を底に上がり、2020年の39.9%を頂点として、2025年は35.2%とその近くにあります。全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "負債の平均額は全国で最も大きく、その大半を住宅・土地のための負債が占める県です。住宅・土地の負債の割合も91.8%で全国1位です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "question": "神奈川県は預貯金が金融資産に占める割合が高い?",
+      "answer": "預貯金が金融資産に占める割合は2019年に57.8%で、47都道府県中47位、つまり全国で最も低い値です。"
     }
   ]
 }

@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "栃木県は林業経営体数が2025年2月1日調査で956経営体と、47都道府県中6位です。素材生産量は2024年（確報）で633千m³、製材品出荷量は214千m³で、どちらも10位に入っています。製材工場数（7.5kW以上）は97工場で13位です。一方、林野面積割合は2019年に52.9%で35位、森林面積は338,814haで28位です。森林面積は1980年の356,561haから2019年に338,814haとなりました。",
+  "summary": "栃木県の2024年（確報）の素材生産量は633千m³で、47都道府県中10位です。内訳ではすぎが439千m³で10位、ひのきが103千m³で11位となっています。製材品出荷量も214千m³で10位、製材工場数（7.5kW以上）は97工場で13位です。一方、2019年の林野面積割合は52.9%で35位、森林面積は338,814haで28位にあたります。森林面積は1980年の356,561haから減っています。",
   "faq": [
     {
-      "question": "栃木県の林業経営体数は全国で何位？",
-      "answer": "栃木県の林業経営体数は、2025年2月1日調査で956経営体です。47都道府県中6位で、大きい順に並べると上位に入ります。"
-    },
-    {
       "question": "栃木県の素材生産量は全国で何位？",
-      "answer": "栃木県の素材生産量は、2024年（確報）で633千m³です。47都道府県中10位です。同じ年の製材品出荷量は214千m³で、こちらも10位です。"
+      "answer": "2024年（確報）の栃木県の素材生産量は633千m³で、47都道府県中10位です。すぎは439千m³で10位、ひのきは103千m³で11位です。"
     },
     {
       "question": "栃木県の森林面積は全国で何位？",
-      "answer": "栃木県の森林面積は、2019年で338,814haで、47都道府県中28位です。1980年は356,561haでした。林野面積割合は2019年に52.9%で35位です。"
+      "answer": "2019年の栃木県の森林面積は338,814haで、47都道府県中28位です。1980年は356,561haでした。林野面積割合は2019年に52.9%で、35位です。"
     },
     {
-      "question": "栃木県の製材工場は何工場ある？",
-      "answer": "栃木県の製材工場数（7.5kW以上）は、2024年（確報）で97工場です。47都道府県中13位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "林業産出額も素材生産量も全国の大きい方にあり、栽培きのこ類産出額だけが中ほどです。木材の生産を中心に、林業の産出が上位に位置しています。素材生産量は633千m³です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
+      "question": "栃木県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "2024年（確報）の栃木県の製材工場数（7.5kW以上）は97工場で13位です。製材品出荷量は214千m³で、47都道府県中10位です。"
     },
     {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積も林野面積割合も林道延長も、全国の中では中ほどです。森林面積と林野面積割合は1980年が最も大きく、2019年が最も小さくなっています。林道延長は1980年度の1,446kmから増え、2021年度の2,038kmが最大です。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材品出荷量は全国の大きい方ですが、製材工場数は中ほどです。工場数の位置に比べて、出荷量の位置がやや高くなっています。製材品出荷量は214千m³です。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は全国の大きい方にある一方、雇用者数は中ほどです。経営体数は6位、雇用者数は16位で、経営体の数に比べると雇用者数の位置は低めです。雇用者数は898人です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "栃木県の林道延長はどのくらい？",
+      "answer": "2022年度の栃木県の林道延長は2,038kmで、47都道府県中25位です。1980年度は1,446kmでした。"
     }
   ]
 }

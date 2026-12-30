@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "福島県の県庁所在市の住宅・土地のための負債は2025年に672万円で、47都道府県中16位（最も高い側から数えて16番目）です。負債現在高は731万円で17位、貯蓄現在高は1,967万円で19位でした。貯蓄現在高は2002年の1,570万円から増え、負債現在高も2002年の526万円から増えています。一方、預貯金が金融資産に占める割合は2019年に63.5%で34位、金融資産残高は1,190万円で33位でした。",
+  "summary": "福島県の県庁所在市の住宅・土地のための負債は2025年に672万円で、47都道府県中16位と上位です。負債現在高も731万円で17位、貯蓄現在高は1,967万円で19位でした。貯蓄現在高は2002年の1,570万円から、負債現在高は2002年の526万円から増えています。一方、勤労者世帯の平均貯蓄率は2024年に32.4%で35位、預貯金が金融資産に占める割合は2019年に63.5%で34位と、順位は下位です。",
   "faq": [
     {
       "question": "福島県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に1,967万円で、47都道府県中19位です。2002年は1,570万円でした。有価証券の現在高は287万円で29位です。"
+      "answer": "福島県の県庁所在市の貯蓄現在高は2025年に1,967万円で、47都道府県中19位です。2002年は1,570万円でした。"
     },
     {
       "question": "福島県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に731万円で、47都道府県中17位です。2002年の526万円から増えました。そのうち住宅・土地のための負債は672万円で16位です。"
+      "answer": "福島県の県庁所在市の負債現在高は2025年に731万円で、47都道府県中17位です。住宅・土地のための負債は672万円で16位でした。2002年の負債現在高は526万円です。"
     },
     {
       "question": "福島県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に37.4%で、47都道府県中21位です。1975年は18%でした。"
+      "answer": "福島県の勤労者世帯の平均貯蓄率は2024年に32.4%で、47都道府県中35位です。1975年は18%でした。"
     },
     {
       "question": "福島県の預貯金が金融資産に占める割合は全国で何位？",
-      "answer": "2019年の預貯金が金融資産に占める割合は63.5%で、47都道府県中34位です。同じ年の二人以上世帯の金融負債残高は469万円で25位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "貯蓄の総額も、預貯金・生命保険・有価証券への分け方も、全国の中では中ほどに集まっています。その中で生命保険などの割合は23.5%と、4つの指標のなかで位置が最も大きい方に近くなっています。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄も負債も有価証券も、2002年より増えて全国の中ほどにあります。貯蓄現在高は2025年の1,967万円が最も大きく、負債現在高は2004年の807万円が最も大きい年でした。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の貯蓄率は、1975年の18%から増え、2020年の41.2%を最も大きい値として、2025年は37.4%まで下がっています。1980年の9.1%が最も小さく、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "負債の平均額も、その中で住宅・土地のための負債が占める割合も、全国の中では中ほどです。金融負債残高は469万円で、そのうち住宅・土地のための負債の割合は81.8%と、負債の大部分を占めています。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "answer": "福島県の預貯金が金融資産に占める割合は2019年に63.5%で、47都道府県中34位です。二人以上世帯1世帯当たりの金融資産残高は1,190万円で33位でした。"
     }
   ]
 }

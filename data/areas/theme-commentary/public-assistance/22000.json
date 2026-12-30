@@ -42,41 +42,5 @@
       "question": "静岡県の生活保護費は全国で何位？",
       "answer": "都道府県財政の生活保護費は2022年度に40.4億円で、47都道府県中16位です。1975年度は20.8億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの被保護実人員も、一般世帯あたりの被保護実世帯数も、最も大きいのは2023年度で、全国の中では中ほどから小さい方にあります。人員は1993年度の2.07人が最も小さく、そこから9.22人まで増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は1975年度の20.8億円から増え、2014年度の47.6億円が最も大きい年でした。2022年度の40.4億円はそこから下がった位置で、全国の中では中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人当たりの保護施設定員数は、1993年度の75.2人が最も大きく、その後は下がって2023年度の16.2人が最も小さい値です。全国の中では中ほどで、1975年度の40.1人よりも低くなっています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

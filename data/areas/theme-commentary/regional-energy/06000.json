@@ -24,125 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "山形県の最終エネルギー消費量は2022年度に96,538TJで、47都道府県中40位と少ない側です。2007年度の125,999TJから、2022年度は96,538TJになりました。2023年度（暫定値）の産業部門の最終エネルギー消費量は20,602.86TJで41位です。FIT・FIP導入設備容量の合計は2026年3月31日時点で713,506.16kWあり、43位でした。1人当たり最終エネルギー消費量は2022年度に92.61GJで、34位です。",
+  "summary": "山形県の産業部門の最終エネルギー消費量は2023年度（暫定値）で20,602.86TJで、47都道府県中41位と下位です。業務他部門は13,491.3TJで38位、最終エネルギー消費量は2022年度に96,538TJで40位でした。この最終エネルギー消費量は2007年度の125,999TJから減っています。太陽光発電機のある住宅率は2023年に4.4％で36位です。",
   "faq": [
     {
       "question": "山形県の最終エネルギー消費量は全国で何位？",
-      "answer": "山形県の最終エネルギー消費量は2022年度に96,538TJで、47都道府県中40位です。全国では少ない側にあたります。2007年度は125,999TJでした。"
+      "answer": "山形県の最終エネルギー消費量は2022年度に96,538TJで、47都道府県中40位です。2007年度は125,999TJでした。"
     },
     {
       "question": "山形県の1人当たり最終エネルギー消費量は全国で何位？",
-      "answer": "2022年度の1人当たり最終エネルギー消費量は92.61GJで、47都道府県中34位です。2007年度は105.16GJでした。"
-    },
-    {
-      "question": "山形県のFIT・FIP導入設備容量は全国で何位？",
-      "answer": "2026年3月31日時点のFIT・FIP導入設備容量の合計は713,506.16kWで、47都道府県中43位です。制度開始後の新規認定分の導入容量は612,316.46kWで、42位でした。"
+      "answer": "2022年度の山形県の1人当たり最終エネルギー消費量は92.61GJで、47都道府県中34位です。2007年度は105.16GJでした。"
     },
     {
       "question": "山形県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "2023年の太陽光発電機のある住宅率は4.4%で、47都道府県中36位です。全国では低い側にあたります。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "総量では全国の小さい方なのに、1人あたりでは中ほどに上がります。最終エネルギー消費量は2007年度の125,999TJが最も大きく、2022年度は96,538TJまで下がっています。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
+      "answer": "山形県の太陽光発電機のある住宅率は2023年に4.4％で、47都道府県中36位です。"
     },
     {
-      "key": "sector-energy-breakdown",
-      "body": "県庁所在市の世帯あたりでは電気とガソリンがともに全国の大きい方ですが、県全体の部門別では産業が小さい方、家庭が中ほどです。電気使用量は県庁所在市で2007年の4,983.51kWhから2025年は6,378.82kWhに増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "co2-emissions",
-      "body": "CO₂排出量の合計と産業部門は全国の小さい方で、家庭部門と運輸部門は中ほどにあります。産業部門は37位で、合計と同じ順位です。",
-      "basedOn": [
-        {
-          "rankingKey": "regional-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-industry-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-co2-emissions-estimate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-transport-co2-emissions-estimate",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "山形県では、FIT・FIPの導入容量の合計も住宅の太陽光発電機の率も、全国の中では小さい方です。風力発電の設備容量は2017年度の値で、2010年度の42,000kWから61,230kWに増えましたが、年が異なるため、ほかの指標の位置とは直接比べられません。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
+      "question": "山形県の家庭部門のエネルギー消費量は全国で何位？",
+      "answer": "山形県の家庭部門の最終エネルギー消費量は2023年度（暫定値）で15,401.15TJ、47都道府県中34位です。家庭乗用車は8,798.22TJで、同じく34位です。"
     }
   ]
 }

@@ -54,57 +54,5 @@
       "question": "兵庫県の商業の1事業所あたり年間商品販売額はどのくらい？",
       "answer": "兵庫県の商業の1事業所あたり年間商品販売額は2022年で4.1億円で、47都道府県中10位です。1975年は9,160万円でした。従業者1人あたりでは2022年に4,548万円で11位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "retail-store-convenience",
-      "body": "店の数は全国の中で大きい方ですが、百貨店・総合スーパーは人口10万人あたりでは中ほどにとどまります。百貨店・総合スーパーは2009年の2.04店が最も大きく、2021年の1.03店が最も小さい値で、そこから減ってきました。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-establishments-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "department-supermarket-count-per-100k",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "convenience-store-count-commercial",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "retail-market-scale",
-      "body": "売り上げも売場も全国の中で大きい方に並び、商業の1事業所あたりの販売額も大きい方です。1事業所あたりの年間商品販売額は1975年の9,160万円から、最も大きい2022年の4.1億円へ増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "retail-sales-amount-by-prefecture",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "retail-sales-area-by-class",
-          "yearCode": "2021"
-        },
-        {
-          "rankingKey": "annual-sales-amount-per-establishment",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "retail-employment-opportunities",
-      "body": "兵庫県では、商業の従業者1人あたりの年間商品販売額が全国の中で大きい方に入り、小売業の従業者数も大きい方です。1人あたりの販売額は、最も小さかった1975年の2,183万円から、最も大きい2022年の4,548万円まで増えてきました。",
-      "basedOn": [
-        {
-          "rankingKey": "annual-sales-amount-per-employee",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "retail-employees",
-          "yearCode": "2021"
-        }
-      ]
-    }
   ]
 }

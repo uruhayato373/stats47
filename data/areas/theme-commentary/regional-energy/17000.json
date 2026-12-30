@@ -24,103 +24,35 @@
       "yearCode": "2023"
     },
     {
+      "rankingKey": "regional-business-final-energy-consumption",
+      "yearCode": "2023"
+    },
+    {
       "rankingKey": "regional-household-final-energy-consumption",
       "yearCode": "2023"
     },
     {
-      "rankingKey": "fit-fip-installed-capacity",
-      "yearCode": "2026"
-    },
-    {
-      "rankingKey": "fit-fip-new-approved-installed-capacity",
-      "yearCode": "2026"
+      "rankingKey": "regional-household-car-final-energy-consumption",
+      "yearCode": "2023"
     }
   ],
-  "summary": "石川県で順位が低い側に目立つのは、太陽光発電機のある住宅率です。2023年は3.4%で、47都道府県中39位でした。産業部門の最終エネルギー消費量は24,377.77TJ(2023年度、暫定値)で38位、FIT・FIP導入設備容量の合計は951,481.92kW(2026年3月31日時点)で36位です。最終エネルギー消費量は2022年度に105,695TJで34位で、2007年度は126,702TJでした。",
+  "summary": "石川県の太陽光発電機のある住宅率は2023年に3.4%で、47都道府県中39位と最も低い側です。産業部門の最終エネルギー消費量は2023年度（暫定値）に24,377.77TJで38位でした。家庭乗用車は8,762.79TJで35位、2022年度の最終エネルギー消費量は105,695TJで34位です。この最終エネルギー消費量は2007年度の126,702TJから減っています。",
   "faq": [
     {
       "question": "石川県の最終エネルギー消費量は全国で何位？",
-      "answer": "石川県の2022年度の最終エネルギー消費量は105,695TJで、47都道府県中34位です。2007年度は126,702TJでした。"
+      "answer": "石川県の2022年度の最終エネルギー消費量は105,695TJで、47都道府県中34位です。2007年度は126,702TJで、最新の値はそれより小さくなっています。"
     },
     {
       "question": "石川県の太陽光発電機のある住宅率は全国で何位？",
-      "answer": "石川県の2023年の太陽光発電機のある住宅率は3.4%で、47都道府県中39位です。全国の中では低い側にあたります。"
+      "answer": "石川県の2023年の太陽光発電機のある住宅率は3.4%で、47都道府県中39位です。順位は全国で最も低い側にあたります。"
     },
     {
-      "question": "石川県の1人当たり最終エネルギー消費量は全国で何位？",
+      "question": "石川県の1人当たり最終エネルギー消費量はどれくらい？",
       "answer": "石川県の2022年度の1人当たり最終エネルギー消費量は94.6GJで、47都道府県中32位です。2007年度は108.03GJでした。"
     },
     {
       "question": "石川県の電力需要量は全国で何位？",
       "answer": "石川県の2023年度の電力需要量は8,819,780MWhで、47都道府県中29位です。2016年度は9,327,067MWhでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "energy-consumption-scale",
-      "body": "エネルギーの使用量は総量も1人あたりも全国の中ほどで、どちらも2007年度が最も大きく、2022年度はそこから減った位置にあります。電気は、電力需要量が2017年度の9,705,158MWhを頂点に、2023年度は8,819,780MWhと最も小さくなりました。",
-      "basedOn": [
-        {
-          "rankingKey": "final-energy-consumption",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "final-energy-consumption-per-capita",
-          "yearCode": "2022"
-        },
-        {
-          "rankingKey": "electricity-demand",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "electricity-generation-capacity",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "sector-energy-breakdown",
-      "body": "県庁所在市の世帯あたりでは電気もガソリンも全国で大きい方ですが、県全体の部門別では産業が小さい方、家庭は中ほどです。世帯あたりの電気使用量は県庁所在市で3位、ガソリン消費量は7位です。",
-      "basedOn": [
-        {
-          "rankingKey": "electricity-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "gasoline-consumption-quantity",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "regional-industry-final-energy-consumption",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "regional-household-final-energy-consumption",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "renewable-energy-adoption",
-      "body": "太陽光や制度による再エネの導入は全国で小さい方ですが、風力発電の設備容量だけは大きい方です。風力は2017年度の124,500kWで9位、太陽光発電機のある住宅率は3.4%で39位です。",
-      "basedOn": [
-        {
-          "rankingKey": "fit-fip-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "fit-fip-new-approved-installed-capacity",
-          "yearCode": "2026"
-        },
-        {
-          "rankingKey": "solar-panel-housing-rate",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "wind-power-capacity",
-          "yearCode": "2017"
-        }
-      ]
     }
   ]
 }

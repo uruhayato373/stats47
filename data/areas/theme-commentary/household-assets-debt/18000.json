@@ -29,18 +29,18 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "福井県の�—勤労者世帯の平均貯蓄率は2025年に48%で、47都道府県中1位(最も高い)です。1975年は18.5%でした。一方、県庁所在市の負債現在高は2025年に387万円で45位、住宅・土地のための負債は365万円で44位と、いずれも少ない側です。貯蓄現在高は2,102万円で15位、有価証券の現在高は425万円で11位です。有価証券は2002年の161万円から増えました。",
+  "summary": "福井県の勤労者世帯の平均貯蓄率は2024年に44.5%で、47都道府県中2位と全国でも最も高い水準にあります。1975年は18.5%でした。県庁所在市の負債現在高は2025年に387万円で45位、住宅・土地のための負債は365万円で44位と、いずれも少ない側です。一方、貯蓄現在高は2,102万円で15位、有価証券の現在高は425万円で11位です。貯蓄現在高は2002年の1,924万円から2025年の2,102万円になりました。",
   "faq": [
     {
       "question": "福井県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に48%で、47都道府県中1位です。最も高い水準にあります。1975年は18.5%でした。"
+      "answer": "福井県の勤労者世帯の平均貯蓄率は2024年に44.5%で、47都道府県中2位です。1975年は18.5%でした。"
     },
     {
       "question": "福井県の貯蓄現在高は全国で何位？",
@@ -48,81 +48,11 @@
     },
     {
       "question": "福井県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に387万円で、47都道府県中45位です。少ない側にあたります。2002年は342万円でした。住宅・土地のための負債は365万円で44位です。"
+      "answer": "県庁所在市の負債現在高は2025年に387万円で、47都道府県中45位と少ない側です。2002年は342万円でした。住宅・土地のための負債は365万円で44位です。"
     },
     {
       "question": "福井県の有価証券の現在高は全国で何位？",
       "answer": "県庁所在市の有価証券の現在高は2025年に425万円で、47都道府県中11位です。2002年は161万円でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "福井県の金融資産残高は全国の中ほどで、内訳では生命保険などの割合だけが大きい方に位置します。生命保険などは24.6%で11位、預貯金と有価証券の割合はどちらも中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄現在高は中ほどですが、負債現在高と住宅・土地のための負債は小さい方で、貯蓄に比べて負債が少ない位置にあります。有価証券の現在高は2025年の425万円が最も大きく、2018年の102万円から増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、最初の1975年の18.5%から増え、2025年の48%が最も大きい値で、全国でも大きい方に位置します。最も小さかったのは1984年の-1.8%で、現在とは大きく離れています。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "金融負債残高も、その中で住宅・土地のための負債が占める割合も、全国の中ほどです。借入の平均額は454万円で、そのうち住宅・土地のための負債が81.6%を占めます。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
     }
   ]
 }

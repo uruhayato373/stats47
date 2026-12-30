@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "群馬県の2019年の金融負債残高（二人以上世帯）は596万円で、47都道府県中9位と上位です。2025年の負債現在高（県庁所在市）は758万円で15位、住宅・土地のための負債は706万円で14位でした。一方、2025年の平均貯蓄率（勤労者世帯）は30.1%で41位と下位です。貯蓄現在高（県庁所在市）は1,763万円で29位、2002年の1,673万円から数字が上がっています。",
+  "summary": "群馬県の平均貯蓄率（勤労者世帯）は2024年に28.1%で、47都道府県中43位と低い水準です。1975年は12.9%でした。一方、2019年の金融負債残高（二人以上世帯）は596万円で9位と上位にあります。2025年の県庁所在市の住宅・土地のための負債は706万円で14位、負債現在高は758万円で15位です。貯蓄現在高は1,763万円で29位、2002年の1,673万円から増えています。",
   "faq": [
     {
-      "question": "群馬県の負債現在高は全国で何位？",
-      "answer": "2025年の群馬県の負債現在高（県庁所在市）は758万円で、47都道府県中15位です。2002年は324万円でした。住宅・土地のための負債は706万円で14位です。"
-    },
-    {
-      "question": "群馬県の貯蓄現在高は全国で何位？",
-      "answer": "2025年の群馬県の貯蓄現在高（県庁所在市）は1,763万円で、47都道府県中29位です。2002年は1,673万円でした。有価証券の現在高は315万円で28位です。"
-    },
-    {
       "question": "群馬県の平均貯蓄率は全国で何位？",
-      "answer": "2025年の群馬県の平均貯蓄率（勤労者世帯）は30.1%で、47都道府県中41位です。1975年は12.9%でした。"
+      "answer": "群馬県の平均貯蓄率（勤労者世帯）は2024年に28.1%で、47都道府県中43位です。1975年は12.9%でした。"
     },
     {
       "question": "群馬県の金融負債残高は全国で何位？",
-      "answer": "2019年の群馬県の金融負債残高（二人以上世帯）は596万円で、47都道府県中9位です。同じ年の金融資産残高は1,333万円で28位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "金融資産の総額も、預貯金・生命保険・有価証券の内訳も、全国の中ほどに収まっています。その中で有価証券の割合だけは14位と上寄りで、13%です。ここでの割合は金融資産に占める比率で、額そのものではありません。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "answer": "2019年の群馬県の金融負債残高（二人以上世帯）は596万円で、47都道府県中9位です。上位に入っています。"
     },
     {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄・負債・有価証券・住宅土地負債のいずれも2002年より増え、全国での位置はどれも中ほどです。負債758万円と住宅・土地のための負債706万円は2025年が最も大きく、貯蓄は2012年の2,280万円が最大でした。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "群馬県の貯蓄現在高は全国で何位？",
+      "answer": "県庁所在市の貯蓄現在高は2025年に1,763万円で、47都道府県中29位です。2002年は1,673万円でした。"
     },
     {
-      "key": "savings-rate-trend",
-      "body": "貯蓄率は1975年の12.9%から増えましたが、全国の中では41位と小さい方です。2000年の-0.5%を底に、最も大きかった2021年の39%を経て、2025年は30.1%です。勤労者世帯の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "負債の平均額は全国で大きい方ですが、その中で住宅・土地のための負債が占める割合は47位で、小さい方の端にあります。金融負債残高は596万円、住宅・土地負債の割合は77.1%で、二人以上世帯の2019年の値です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "question": "群馬県の負債現在高は全国で何位？",
+      "answer": "県庁所在市の負債現在高は2025年に758万円で、47都道府県中15位です。2002年は324万円でした。住宅・土地のための負債は706万円で14位です。"
     }
   ]
 }

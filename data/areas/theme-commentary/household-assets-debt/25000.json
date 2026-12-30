@@ -29,14 +29,14 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "滋賀県の県庁所在市の貯蓄現在高は2025年に2,419万円で、47都道府県中5位と上位です。2019年の二人以上世帯の金融資産残高(貯蓄現在高)も1世帯当たり1,692万円で5位、金融負債残高は619万円で7位でした。勤労者世帯の平均貯蓄率は2025年に38.2%で16位、1975年は17.5%でした。負債現在高は2025年に673万円で22位、住宅・土地のための負債は543万円で27位です。",
+  "summary": "滋賀県の貯蓄現在高（県庁所在市）は2025年に2,419万円で、47都道府県中5位と上位です。2019年の金融資産残高（二人以上世帯1世帯当たり）も1,692万円で5位でした。金融負債残高（二人以上世帯）は2019年に619万円で7位です。2025年の負債現在高（県庁所在市）は673万円で22位、2025年の有価証券の現在高（県庁所在市）は358万円で21位と、中位にあります。貯蓄現在高は2002年の1,931万円から2025年の2,419万円になりました。",
   "faq": [
     {
       "question": "滋賀県の貯蓄現在高は全国で何位？",
@@ -44,85 +44,15 @@
     },
     {
       "question": "滋賀県の金融負債残高は全国で何位？",
-      "answer": "2019年の二人以上世帯の金融負債残高は619万円で、47都道府県中7位でした。同じ年の金融資産残高は1世帯当たり1,692万円で5位です。"
+      "answer": "二人以上世帯の金融負債残高は2019年に619万円で、47都道府県中7位です。同じ年の金融資産残高は1,692万円で5位でした。"
     },
     {
       "question": "滋賀県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に38.2%で、47都道府県中16位です。1975年は17.5%でした。"
+      "answer": "勤労者世帯の平均貯蓄率は2024年に34.4%で、47都道府県中29位です。1975年は17.5%でした。"
     },
     {
-      "question": "滋賀県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に673万円で、47都道府県中22位です。うち住宅・土地のための負債は543万円で27位でした。2002年の負債現在高は595万円です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "滋賀県の貯蓄は、金額では全国の大きい方に入る一方、預貯金と生命保険などの割合は中ほどで、有価証券の割合だけが大きい方です。有価証券は金融資産の13.5%で、11位でした。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄現在高が全国の大きい方なのに対し、負債現在高と住宅・土地のための負債は中ほどです。貯蓄は2007年の1,431万円から2024年の2,797万円まで大きく動きました。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、1975年の17.5%から増えて、今は全国の中ほどです。最も大きかった2021年は43.3%、最も小さかった2009年は0.6%で、年による振れ幅が大きい指標です。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "負債の平均額は全国の大きい方ですが、そのうち住宅・土地のための負債が占める割合は中ほどです。金融負債残高は619万円で7位、住宅・土地の割合は85.2%でした。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "question": "滋賀県の預貯金が金融資産に占める割合は何位？",
+      "answer": "2019年の預貯金が金融資産に占める割合は65%で、47都道府県中25位です。中位に当たります。"
     }
   ]
 }

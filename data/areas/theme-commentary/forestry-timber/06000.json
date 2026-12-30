@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "山形県の森林面積は2019年に643,605haで、47都道府県中8位と上位です。1980年は645,002haでした。林道延長は2022年度に3,092kmで14位で、1980年度の2,130kmから伸びています。製材品出荷量は2024年（確報）で153千m³、14位です。製材工場数は87工場で17位、素材生産量は293千m³で21位でした。林野面積割合は2019年に69%で19位で、1980年は69.2%でした。",
+  "summary": "山形県の森林面積は2019年に643,605haで、47都道府県中8位です。1980年の645,002haとほぼ同じ水準を保っています。すぎの素材生産量は2024年（確報）で282千m³、13位です。製材品出荷量は153千m³で14位、林道延長は2022年度に3,092kmで14位でした。林道延長は1980年度の2,130kmから伸びています。一方、ひのきの素材生産量は0千m³で41位です。",
   "faq": [
     {
       "question": "山形県の森林面積は全国で何位？",
-      "answer": "山形県の森林面積は2019年に643,605haで、47都道府県中8位です。1980年は645,002haでした。"
+      "answer": "山形県の森林面積は2019年に643,605haで、47都道府県中8位です。1980年は645,002haでした。林野面積割合は2019年に69%で、19位です。"
     },
     {
-      "question": "山形県の製材品出荷量は全国で何位？",
-      "answer": "山形県の製材品出荷量は2024年（確報）で153千m³で、47都道府県中14位です。製材工場数（7.5kW以上）は87工場で17位でした。"
+      "question": "山形県のすぎの素材生産量は全国で何位？",
+      "answer": "2024年（確報）のすぎの素材生産量は282千m³で、47都道府県中13位です。素材生産量全体は293千m³で、21位です。"
     },
     {
-      "question": "山形県の林道延長はどれくらい？",
-      "answer": "山形県の林道延長は2022年度に3,092kmで、47都道府県中14位です。1980年度は2,130kmでした。"
+      "question": "山形県の林道延長はどのくらい？",
+      "answer": "2022年度の林道延長は3,092kmで、47都道府県中14位です。1980年度は2,130kmでしたので、最新の値のほうが長くなっています。"
     },
     {
-      "question": "山形県の林業経営体数は全国で何位？",
-      "answer": "山形県の林業経営体数は2025年2月1日調査で309経営体で、47都道府県中28位です。林業経営体の雇用者数は717人で20位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "山形県は、林業産出額、木材生産産出額、栽培きのこ類産出額、素材生産量のどれも全国の中では中ほどに位置します。木材だけでなく栽培きのこ類も、木材生産産出額と同じ36.6億円で、林業産出額74.7億円の中で並ぶ規模です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積は全国で大きい方ですが、林野面積割合と林道延長は中ほどで、面積の大きさほどには割合や林道では上位に出ていません。林道延長は1980年度の2,130kmから2022年度の3,092kmへ増え、最も長い年が今です。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場数と製材品出荷量は、どちらも全国の中では中ほどに位置します。工場数は87工場で17位、出荷量は153千m³で14位と、出荷量の方がやや上です。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は中ほどの中でも下寄りの28位ですが、雇用者数は20位で、経営体数より全国での位置が上です。数は309経営体と717人で、いずれも2025年2月1日の調査です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "山形県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "2024年（確報）の製材工場数（7.5kW以上）は87工場で、47都道府県中17位です。製材品出荷量は153千m³で、14位です。"
     }
   ]
 }

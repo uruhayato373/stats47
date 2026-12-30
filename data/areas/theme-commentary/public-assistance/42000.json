@@ -42,41 +42,5 @@
       "question": "長崎県の生活保護費は全国で何位？",
       "answer": "2022年度の長崎県の生活保護費（都道府県財政）は23.2億円で、47都道府県中30位です。1975年度は79.4億円でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりでも世帯あたりでも、全国の中では大きい方に位置しています。人数は最も大きかった1975年度の24.52人から減っていますが、世帯の割合は2014年度の39.81世帯が最も大きく、2023年度は36.91世帯です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は最も大きかった1985年度から下がり、2022年度は最も小さい水準になっています。全国の中では中ほどです。1985年度は116億円、2022年度は23.2億円です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、1997年度の15.6人を頂点に下がり、2013年度の6.7人を底にして、2023年度は8.2人と最小値よりやや上にあります。全国の中では中ほどで、1975年度の8.3人と比べると、今の水準は少し小さい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "山梨県の保護施設定員数は全国で何位？",
       "answer": "山梨県の保護施設定員数は2023年度に被保護実人員千人あたり35.9人で、47都道府県中7位です。1975年度は37.8人でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたり、一般世帯あたりのどちらで見ても、全国の中では小さい方に位置しています。人口千人あたりの被保護実人員は2023年度に8.75人で、最も大きかった2021年度の8.76人とほぼ並ぶ水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、最も大きかった1978年度の28.2億円から下がり、2022年度は最も小さかった2008年度の9億円よりは大きい水準です。1975年度の19.7億円と比べても減っており、全国の中では小さい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人あたりの保護施設定員は、1992年度に130.2人で最も大きくなった後に下がり、2016年度の25.7人を経て2023年度は35.9人です。1975年度の37.8人よりは少ないものの、全国の中では大きい方です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

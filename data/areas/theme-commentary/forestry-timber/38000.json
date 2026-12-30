@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "愛媛県の製材品出荷量は2024年（確報）で395千m³、47都道府県中6位で、最も目立つ指標です。林業経営体数は2025年2月1日調査で753経営体、9位でした。素材生産量は2024年（確報）で520千m³、13位です。林道延長は2022年度に2,919kmで16位となり、1980年度の1,692kmから延びています。森林面積は2019年に399,954haで23位、1980年は399,462haでした。",
+  "summary": "愛媛県のひのきの素材生産量は2024年（確報）で224千m³あり、47都道府県中3位で、最も目立つ指標です。製材品出荷量は395千m³で6位、素材生産量は520千m³で13位、すぎの素材生産量は292千m³で12位と、生産面は上位に入っています。林野面積割合は2019年に70.5%で17位です。林道延長は2022年度に2,919kmで16位となり、1980年度の1,692kmから延びています。",
   "faq": [
     {
+      "question": "愛媛県のひのきの素材生産量は全国で何位？",
+      "answer": "愛媛県のひのきの素材生産量は2024年（確報）で224千m³あり、47都道府県中3位です。同じ年のすぎの素材生産量は292千m³で12位です。"
+    },
+    {
       "question": "愛媛県の製材品出荷量は全国で何位？",
-      "answer": "愛媛県の製材品出荷量は2024年（確報）で395千m³で、47都道府県中6位です。この分野の指標の中で最も順位が高くなっています。"
+      "answer": "愛媛県の製材品出荷量は2024年（確報）で395千m³あり、47都道府県中6位です。製材工場数（7.5kW以上）は78工場で21位です。"
     },
     {
-      "question": "愛媛県の林業経営体数は全国で何位？",
-      "answer": "愛媛県の林業経営体数は2025年2月1日調査で753経営体、47都道府県中9位です。林業経営体の雇用者数は691人で21位でした。"
+      "question": "愛媛県の森林面積と林野面積割合はどのくらい？",
+      "answer": "愛媛県の森林面積は2019年に399,954haで、47都道府県中23位です。林野面積割合は70.5%で17位です。1980年の森林面積は399,462haでした。"
     },
     {
-      "question": "愛媛県の素材生産量は全国で何位？",
-      "answer": "愛媛県の素材生産量は2024年（確報）で520千m³、47都道府県中13位です。製材工場数（7.5kW以上）は78工場で21位でした。"
-    },
-    {
-      "question": "愛媛県の森林面積と林野面積割合はどれくらい？",
-      "answer": "愛媛県の森林面積は2019年に399,954haで23位です。林野面積割合は70.5%で17位で、1980年も70.5%でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "木材生産産出額と素材生産量は全国の中ほどですが、林業産出額全体も栽培きのこ類も中ほどにとどまります。林業産出額は79億円で、そのうち木材生産産出額が66.9億円を占めます。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積も林野面積割合も林道延長も、全国の中では中ほどに位置します。森林の広さはほぼ変わらない一方、林道延長は1980年度の1,692kmから2022年度の2,919kmへ増え、この期間で最も長くなっています。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場数は全国の中ほどなのに、製材品出荷量は6位と大きい方で、2つの位置に開きがあります。出荷量は395千m³、工場数は78工場です。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は9位と大きい方ですが、経営体の雇用者数は21位で中ほどにとどまります。経営体は753経営体、雇用者は691人です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "愛媛県の林道延長は以前と比べてどう変わった？",
+      "answer": "愛媛県の林道延長は1980年度に1,692kmでしたが、2022年度には2,919kmとなりました。2022年度の順位は47都道府県中16位です。"
     }
   ]
 }

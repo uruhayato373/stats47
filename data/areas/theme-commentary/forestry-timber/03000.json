@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "岩手県の森林面積は2019年に1,140,190haで、47都道府県中2位と全国で上位です。素材生産量は2024年（確報）に1,170千m³で3位、林業経営体数は2025年2月1日調査で1,341経営体、林業経営体の雇用者数は1,871人で、いずれも3位でした。林道延長は2022年度に5,965kmで4位です。林野面積割合は2019年に74.6%で10位で、1980年の76.2%から2019年には74.6%となっています。",
+  "summary": "岩手県の森林面積は2019年に1,140,190haで、47都道府県中2位と広く、林野面積割合は74.6%で10位です。2024年（確報）の素材生産量は1,170千m³で3位、うちすぎは703千m³で4位です。一方、ひのきの素材生産量は0千m³で41位にとどまります。林道延長は2022年度に5,965kmで4位でした。製材品出荷量は266千m³で8位です。",
   "faq": [
     {
       "question": "岩手県の森林面積は全国で何位？",
-      "answer": "岩手県の森林面積は2019年に1,140,190haで、47都道府県中2位です。1980年は1,164,422haでした。"
+      "answer": "岩手県の森林面積は2019年で1,140,190haあり、47都道府県中2位です。1980年は1,164,422haでした。林野面積割合は2019年に74.6%で、10位です。"
     },
     {
       "question": "岩手県の素材生産量は全国で何位？",
-      "answer": "岩手県の素材生産量は2024年（確報）で1,170千m³となり、47都道府県中3位です。全国でも上位の木材の産地といえます。"
+      "answer": "岩手県の2024年（確報）の素材生産量は1,170千m³で、47都道府県中3位です。このうちすぎは703千m³で4位、ひのきは0千m³で41位となっています。"
     },
     {
-      "question": "岩手県の林業経営体数と雇用者数は全国で何位？",
-      "answer": "2025年2月1日調査で、岩手県の林業経営体数は1,341経営体、林業経営体の雇用者数は1,871人です。どちらも47都道府県中3位でした。"
+      "question": "岩手県の林道延長は全国で何位？",
+      "answer": "岩手県の林道延長は2022年度に5,965kmで、47都道府県中4位です。1980年度は4,309kmでした。"
     },
     {
       "question": "岩手県の製材工場数や製材品出荷量は全国で何位？",
-      "answer": "2024年（確報）の岩手県の製材工場数（7.5kW以上）は104工場で47都道府県中11位、製材品出荷量は266千m³で8位です。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "産出額も素材生産量も全国の大きい方に並ぶ中で、栽培きのこ類だけは中ほどです。林業の産出額185億円のうち、木材生産が140億円を占める形で、木を伐り出す部分が全国での位置を支えています。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積は2019年に全国2位の大きさで、林道延長も4位と大きい方です。一方、森林面積は1980年の1,164,422haから減り、林道延長は1980年度の4,309kmから増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場数も製材品出荷量も全国の大きい方ですが、位置は工場数が11位、出荷量が8位で、出荷量の方がやや上です。ここでの工場数は7.5kW以上の工場に限った数です。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数と、その雇用者数は、全国の中での位置がどちらも3位で、ともに大きい方にそろっています。ただし2025年2月1日調査の1時点の値で、推移は分かりません。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "answer": "岩手県の2024年（確報）の製材工場数は7.5kW以上で104工場あり、47都道府県中11位です。製材品出荷量は266千m³で、8位となっています。"
     }
   ]
 }

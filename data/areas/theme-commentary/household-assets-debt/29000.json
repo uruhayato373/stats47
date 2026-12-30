@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "奈良県の県庁所在市の貯蓄現在高は2025年に2,359万円で、47都道府県中6位です。2002年は1,807万円でした。有価証券の現在高は2025年に578万円で5位、2002年の237万円から並べると増えています。二人以上世帯1世帯当たりの金融資産残高は2019年に1,700万円で4位でした。一方、負債現在高は2025年に512万円で36位、2002年は513万円でした。預貯金が金融資産に占める割合は2019年に63.3%で、36位です。",
+  "summary": "奈良県は、二人以上世帯1世帯当たりの金融資産残高が2019年に1,700万円で47都道府県中4位と高い水準です。県庁所在市の有価証券の現在高は2025年に578万円で5位、貯蓄現在高は2,359万円で6位でした。有価証券は2002年の237万円から増えています。勤労者世帯の平均貯蓄率は2024年に41.7%で7位です。一方、県庁所在市の負債現在高は2025年に512万円で36位にあたります。",
   "faq": [
     {
       "question": "奈良県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に2,359万円で、47都道府県中6位です。2002年は1,807万円でした。"
+      "answer": "県庁所在市の貯蓄現在高は2025年に2,359万円で、47都道府県中6位でした。2002年は1,807万円で、最新の値はそれより高くなっています。"
     },
     {
-      "question": "奈良県の金融資産残高は全国で何位？",
-      "answer": "二人以上世帯1世帯当たりの金融資産残高(貯蓄現在高)は2019年に1,700万円で、47都道府県中4位でした。"
+      "question": "奈良県の有価証券の現在高は全国で何位？",
+      "answer": "県庁所在市の有価証券の現在高は2025年に578万円で、47都道府県中5位です。2002年は237万円でした。"
     },
     {
       "question": "奈良県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に512万円で、47都道府県中36位です。2002年は513万円でした。住宅・土地のための負債は2025年に477万円で34位です。"
+      "answer": "県庁所在市の負債現在高は2025年に512万円で、47都道府県中36位でした。2002年は513万円です。住宅・土地のための負債は2025年に477万円で34位です。"
     },
     {
       "question": "奈良県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に38.5%で、47都道府県中15位です。1975年は15.7%でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "金融資産の残高は全国の中で大きい方ですが、その中身は預貯金と生命保険などの割合が小さい方で、有価証券の割合が大きい方です。有価証券の割合は17.1%で、5位です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市では、貯蓄現在高と有価証券の現在高が2002年より増え、負債現在高は2002年の513万円からほぼ同じ水準で、全国では小さい方です。貯蓄現在高と有価証券の現在高は、どちらも2024年が最も大きい年でした。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "貯蓄率は1975年の15.7%から増え、2025年は全国の中ほどです。最も大きかった2024年の41.7%よりは下がり、最も小さかった1980年は9.4%でした。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "負債の平均額は全国の中ほどですが、そのうち住宅・土地のための負債が占める割合は大きい方です。割合は89.7%で、3位です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "answer": "勤労者世帯の平均貯蓄率は2024年に41.7%で、47都道府県中7位です。1975年は15.7%でした。"
     }
   ]
 }

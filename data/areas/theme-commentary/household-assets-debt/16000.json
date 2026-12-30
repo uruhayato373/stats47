@@ -29,100 +29,30 @@
     },
     {
       "rankingKey": "avg-savings-rate-worker-households",
-      "yearCode": "2025"
+      "yearCode": "2024"
     },
     {
       "rankingKey": "current-deposit-balance-ratio-multi-person-households",
       "yearCode": "2019"
     }
   ],
-  "summary": "富山県の金融資産残高（二人以上世帯1世帯当たり）は2019年に1,623万円で、47都道府県中6位と上位です。平均貯蓄率（勤労者世帯）は2025年に39.2%で13位、県庁所在市の貯蓄現在高は2025年に2,176万円で11位でした。一方、負債現在高は613万円で26位、住宅・土地のための負債は526万円で29位と中位にあります。貯蓄現在高は2002年の1,925万円から2025年は2,176万円になりました。",
+  "summary": "富山県の金融資産残高（二人以上世帯1世帯当たり）は2019年に1,623万円で、47都道府県中6位と上位です。県庁所在市の貯蓄現在高は2025年に2,176万円で11位で、2002年の1,925万円から増えています。勤労者世帯の平均貯蓄率は2024年に38.4%で15位です。一方、県庁所在市の負債現在高は2025年に613万円で26位、金融負債残高は2019年に453万円で28位と中位です。",
   "faq": [
     {
-      "question": "富山県の貯蓄現在高は全国で何位？",
-      "answer": "県庁所在市の貯蓄現在高は2025年に2,176万円で、47都道府県中11位（大きい順）です。2002年は1,925万円でした。"
+      "question": "富山県の金融資産残高は全国で何位？",
+      "answer": "二人以上世帯1世帯当たりの金融資産残高（貯蓄現在高）は、2019年に1,623万円で、47都道府県中6位です。上位に入っています。"
+    },
+    {
+      "question": "富山県の貯蓄現在高は以前より増えた？",
+      "answer": "県庁所在市の貯蓄現在高は、2002年の1,925万円から2025年は2,176万円になりました。2025年の順位は47都道府県中11位です。"
     },
     {
       "question": "富山県の平均貯蓄率は全国で何位？",
-      "answer": "勤労者世帯の平均貯蓄率は2025年に39.2%で、47都道府県中13位（大きい順）です。1975年は21.9%でした。"
+      "answer": "勤労者世帯の平均貯蓄率は2024年に38.4%で、47都道府県中15位です。1975年は21.9%でした。"
     },
     {
       "question": "富山県の負債現在高は全国で何位？",
-      "answer": "県庁所在市の負債現在高は2025年に613万円で、47都道府県中26位（大きい順）です。2002年は411万円でした。住宅・土地のための負債は526万円で29位です。"
-    },
-    {
-      "question": "富山県の金融資産残高は全国で何位？",
-      "answer": "二人以上世帯1世帯当たりの金融資産残高は2019年に1,623万円で、47都道府県中6位（大きい順）です。預貯金が金融資産に占める割合は66.1%で19位でした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "financial-assets-and-portfolio",
-      "body": "貯蓄の総額は全国の中で大きい方ですが、預貯金・生命保険・有価証券の3つの割合はどれも中ほどで、持ち方に目立った偏りはありません。預貯金が66.1%と最も大きな割合を占め、有価証券は10.3%です。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-assets-balance-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-deposit-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-life-insurance-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "current-securities-balance-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
-    },
-    {
-      "key": "capital-city-savings-debt",
-      "body": "県庁所在市の貯蓄現在高は全国の中で大きい方ですが、負債現在高や住宅・土地のための負債は中ほどです。貯蓄現在高は2002年の1,925万円から増え、2022年の2,309万円が最も大きな値でした。",
-      "basedOn": [
-        {
-          "rankingKey": "household-savings-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-debt-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-securities-balance",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "household-housing-debt-balance",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "savings-rate-trend",
-      "body": "勤労者世帯の平均貯蓄率は、1975年の21.9%から増え、2020年の45.2%を頂点に今は少し下がった位置にあります。全国の中では中ほどです。最も小さかったのは1980年の14.9%です。",
-      "basedOn": [
-        {
-          "rankingKey": "avg-savings-rate-worker-households",
-          "yearCode": "2025"
-        }
-      ]
-    },
-    {
-      "key": "financial-debt-and-housing-loans",
-      "body": "二人以上世帯の負債額も、そのうち住宅・土地のための負債が占める割合も、全国の中では中ほどです。負債の平均は453万円で、住宅・土地のための負債はその84.6%を占めています。",
-      "basedOn": [
-        {
-          "rankingKey": "financial-debt-balance",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "housing-land-liabilities-ratio-multi-person-households",
-          "yearCode": "2019"
-        }
-      ]
+      "answer": "県庁所在市の負債現在高は2025年に613万円で、47都道府県中26位です。2002年は411万円でした。住宅・土地のための負債は526万円で29位です。"
     }
   ]
 }

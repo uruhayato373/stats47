@@ -42,41 +42,5 @@
       "question": "大分県の保護施設定員数は被保護者に対してどのくらい？",
       "answer": "2023年度の保護施設定員数は被保護実人員千人あたり11.4人で、47都道府県中28位です。1975年度は10.4人でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの人数と世帯あたりの世帯数は、どちらも全国の中では中ほどです。人数は1975年度の17.02人から減った一方、世帯数は1980年度の29.96世帯から増えており、2つの動きは分かれています。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は1985年度の59.5億円を最も大きい年として下がり、2022年度の14.4億円が最も小さい値で、全国の中でも小さい方です。1975年度の35.3億円からも減っています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "被保護実人員千人当たりの保護施設定員数は、1996年度の18.3人から下がり、2021年度の7.9人を最も小さい年として、2023年度は11.4人です。全国の中では中ほどで、1975年度の10.4人よりは増えています。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

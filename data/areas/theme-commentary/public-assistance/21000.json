@@ -42,41 +42,5 @@
       "question": "岐阜県の生活困窮者支援の新規相談受付件数は何件？",
       "answer": "2024年度の生活困窮者支援の新規相談受付件数は2,871件で、47都道府県中28位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりでも世帯あたりでも、全国の中では小さい方で並んでいます。人数の割合は1997年度の1.88人を底に、2023年度は6.01人と最も大きくなりました。世帯の割合は2014年度の13.04世帯が最大です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は、最も大きかった1981年度の24.8億円から、2008年度の12.2億円まで下がり、2022年度は20.7億円です。全国の中では中ほどの位置です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は、被保護実人員千人あたりで1996年度の17.6人が最も大きく、その後は下がって2023年度は6人です。全国の中でも小さい方で、最も小さかった2013年度の5.8人に近い水準です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

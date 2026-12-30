@@ -54,57 +54,5 @@
       "question": "佐賀県の歯科健診受診延人員は増えている？",
       "answer": "佐賀県の歯科健診受診延人員は人口千人あたり、2021年度が23.8人、2023年度が24.1人です。2023年度の順位は47都道府県中18位でした。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "health-checkup-and-metabolic",
-      "body": "健診の受診率は全国の中ほどですが、保健指導の実施率は大きい方に入っており、受診したあとの指導には比較的つながっています。受診率は57.72%で、メタボ該当割合は受診者を分母とするため、受診率とは分母が異なる指標です。",
-      "basedOn": [
-        {
-          "rankingKey": "specific-health-checkup-participation-rate",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "metabolic-syndrome-prevalence-among-checkup-recipients",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "specific-health-guidance-completion-rate",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "dental-health-checkup",
-      "body": "人口千人当たりの歯科健診受診延人員は、全国の中ほどにありながら、最初の2021年度から増えて、2023年度に最も大きくなりました。2023年度は24.1人で、最も小さかった2022年度は22.6人です。",
-      "basedOn": [
-        {
-          "rankingKey": "dental-checkup-persons-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "vegetable-and-salt-intake",
-      "body": "野菜は男性の方が女性より多く、食塩も男性の方が多くなっています。野菜は男性が288g/日、女性が261g/日で、食塩は男性が10.1g/日、女性が9g/日です。全国での位置は、男女とも中ほどです。",
-      "basedOn": [
-        {
-          "rankingKey": "vegetable-intake-male-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "vegetable-intake-female-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "salt-intake-male-age-adjusted",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "salt-intake-female-age-adjusted",
-          "yearCode": "2024"
-        }
-      ]
-    }
   ]
 }

@@ -42,41 +42,5 @@
       "question": "島根県の生活困窮者支援の新規相談受付件数は全国で何位？",
       "answer": "2024年度の新規相談受付件数は1,566件で、47都道府県中41位です。"
     }
-  ],
-  "chapters": [
-    {
-      "key": "public-assistance-recipient-trend",
-      "body": "人口あたりの人数も一般世帯あたりの世帯数も、全国の中では小さい方で、どちらも最初の年から減っています。人数は1975年度の14.08人が最も大きく、1997年度の4.2人が最も小さい年で、2023年度は8.28人です。",
-      "basedOn": [
-        {
-          "rankingKey": "persons-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        },
-        {
-          "rankingKey": "households-on-public-assistance-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-households-and-budget",
-      "body": "生活保護費は最も大きかった1979年度の44.6億円から下がり、2022年度は1億円で全国の最下位です。これは都道府県財政の額で、人口あたりの値ではありません。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-expenses-prefecture",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "public-assistance-facility-capacity",
-      "body": "保護施設の定員は被保護実人員千人あたりで、最初の年から増え、全国の中でも大きい方に位置します。1975年度の9.2人から、最も大きかった1998年度は81.3人で、2023年度は40.9人です。",
-      "basedOn": [
-        {
-          "rankingKey": "public-assistance-facility-capacity-per-1000",
-          "yearCode": "2023"
-        }
-      ]
-    }
   ]
 }

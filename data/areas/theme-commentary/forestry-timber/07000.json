@@ -20,109 +20,39 @@
       "yearCode": "2024"
     },
     {
+      "rankingKey": "roundwood-sugi-production-volume",
+      "yearCode": "2024"
+    },
+    {
+      "rankingKey": "roundwood-hinoki-production-volume",
+      "yearCode": "2024"
+    },
+    {
       "rankingKey": "sawmill-count",
       "yearCode": "2024"
     },
     {
       "rankingKey": "sawnwood-shipment-volume",
       "yearCode": "2024"
-    },
-    {
-      "rankingKey": "forestry-management-entities",
-      "yearCode": "2025"
-    },
-    {
-      "rankingKey": "forestry-hired-workers",
-      "yearCode": "2025"
     }
   ],
-  "summary": "福島県の森林面積は2019年に937,613haで、47都道府県中4位と上位です。林道延長は2022年度に5,850kmで5位、林業経営体の雇用者数は2025年2月1日調査で1,393人と5位でした。素材生産量は2024年（確報）で872千m³、製材品出荷量は308千m³で、どちらも7位です。林野面積割合は2019年に68%で21位でした。",
+  "summary": "福島県の森林面積は2019年に937,613haで、47都道府県中4位の広さです。林道延長は2022年度に5,850kmで5位でした。2024年（確報）の素材生産量は872千m³で7位、そのうちすぎは593千m³で7位、ひのきは107千m³で10位です。製材工場数（7.5kW以上）は121工場、製材品出荷量は308千m³で、いずれも7位です。林野面積割合は68%で21位です。",
   "faq": [
     {
       "question": "福島県の森林面積は全国で何位？",
-      "answer": "福島県の森林面積は2019年に937,613haで、47都道府県中4位です。1980年は949,742haでした。"
+      "answer": "福島県の森林面積は2019年に937,613haで、47都道府県中4位です。1980年は949,742haでした。林野面積割合は2019年に68%で、21位です。"
     },
     {
       "question": "福島県の素材生産量は全国で何位？",
-      "answer": "福島県の素材生産量は2024年（確報）で872千m³となり、47都道府県中7位です。製材品出荷量も308千m³で7位でした。"
-    },
-    {
-      "question": "福島県の林業経営体数と雇用者数は全国でどのくらい？",
-      "answer": "2025年2月1日調査で、福島県の林業経営体数は603経営体で47都道府県中13位です。林業経営体の雇用者数は1,393人で5位でした。"
+      "answer": "福島県の2024年（確報）の素材生産量は872千m³で、47都道府県中7位です。内訳では、すぎが593千m³で7位、ひのきが107千m³で10位です。"
     },
     {
       "question": "福島県の林道延長は全国で何位？",
-      "answer": "福島県の林道延長は2022年度に5,850kmで、47都道府県中5位です。1980年度は4,128kmでした。"
-    }
-  ],
-  "chapters": [
-    {
-      "key": "timber-production-and-output",
-      "body": "林業産出額のうち、木材生産は全国の中で大きい方に位置し、栽培きのこ類は中ほどです。素材生産量も大きい方で、木材生産産出額と同じ7位です。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-timber-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "forestry-mushroom-output-value",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "roundwood-production-volume",
-          "yearCode": "2024"
-        }
-      ]
+      "answer": "福島県の林道延長は2022年度に5,850kmで、47都道府県中5位です。1980年度の4,128kmと比べると、最新の値のほうが長くなっています。"
     },
     {
-      "key": "forest-resources-and-roads",
-      "body": "森林面積と林道延長は全国で大きい方ですが、森林が県土に占める割合は中ほどです。1980年と比べると森林面積は減り、林道延長は4,128kmから5,850kmへ増えました。",
-      "basedOn": [
-        {
-          "rankingKey": "woodland-area",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-area-ratio",
-          "yearCode": "2019"
-        },
-        {
-          "rankingKey": "forest-road-length",
-          "yearCode": "2022"
-        }
-      ]
-    },
-    {
-      "key": "lumber-processing-industry",
-      "body": "製材工場数も製材品出荷量も、全国の中で大きい方に位置し、どちらも7位です。工場の数と出荷量が同じ位置にあり、素材生産量の7位とも重なっています。",
-      "basedOn": [
-        {
-          "rankingKey": "sawmill-count",
-          "yearCode": "2024"
-        },
-        {
-          "rankingKey": "sawnwood-shipment-volume",
-          "yearCode": "2024"
-        }
-      ]
-    },
-    {
-      "key": "forestry-workforce-and-entities",
-      "body": "林業経営体数は全国の中ほどですが、雇用者数は5位と大きい方に位置します。経営体の数に比べて、雇用者数の位置が高くなっています。",
-      "basedOn": [
-        {
-          "rankingKey": "forestry-management-entities",
-          "yearCode": "2025"
-        },
-        {
-          "rankingKey": "forestry-hired-workers",
-          "yearCode": "2025"
-        }
-      ]
+      "question": "福島県の製材工場数と製材品出荷量は全国で何位？",
+      "answer": "福島県の2024年（確報）の製材工場数（7.5kW以上）は121工場で、47都道府県中7位です。製材品出荷量は308千m³で、こちらも7位です。"
     }
   ]
 }
