@@ -276,6 +276,30 @@ for isr_url in "${ISR_PATHS[@]}"; do
   fi
 done
 
+# トップと記事一覧のリンク先が開けるか (2026-12-30 障害):
+#   記事一覧だけ新しくなってデプロイが失敗し、/blog の 28 件中 24 件が 410 の記事を指していた。
+#   ページ自体は 200 なので上の検査ではすり抜ける。4xx・5xx・接続不能だけを失敗にする (301 は開ける)。
+echo ""
+echo "🔗 link check (/ と /blog のリンク先)"
+LINKS="$(for page in / /blog; do
+  curl -s -A "$UA" --max-time 30 "${BASE_URL}${page}" | grep -oE 'href="/[a-z][^"#?]*"' | sed -E 's/^href="(.*)"$/\1/'
+done | grep -vE '^/(_next|api)/' | sort -u)"
+checked=$((checked + 1))
+if [ -z "$LINKS" ]; then
+  echo "  ❌ [links] リンクを 1 件も読めない"
+  fail=$((fail + 1))
+else
+  BROKEN="$(printf '%s\n' "$LINKS" | xargs -P 6 -I{} curl -s -o /dev/null -A "$UA" --max-time 30 --retry 2 \
+    -w '%{http_code} {}\n' "${BASE_URL}{}" | grep -vE '^[23]' | sort)"
+  if [ -n "$BROKEN" ]; then
+    echo "  ❌ [links] 開けないリンク $(printf '%s\n' "$BROKEN" | wc -l | tr -d ' ') 件"
+    printf '%s\n' "$BROKEN" | sed 's/^/        /'
+    fail=$((fail + 1))
+  else
+    echo "  ✅ $(printf '%s\n' "$LINKS" | wc -l | tr -d ' ') 件すべて開ける"
+  fi
+fi
+
 # home/featured.json の件数検査 (2026-07-27 障害の再発防止):
 #   master export (exportRankingItemsPerUrl) が R2 item.json を部分列挙して「全件」と
 #   誤認し、トップページの注目ランキングが count:0 で消えた。title/HTTPステータスは

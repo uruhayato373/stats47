@@ -1453,6 +1453,13 @@ jobs:
           include-hidden-files: true
           retention-days: 1
 
+      # デプロイと同じ形に束ねて、Worker の大きさが Cloudflare の上限に収まるかを main に入る前に確かめる
+      # (2026-12-30 に main へ入った後のデプロイで初めて超過が分かった)。上の next build の結果をそのまま使う
+      - name: Check Worker size
+        run: |
+          (cd apps/web && npx cross-env CLOUDFLARE_WORKERS=true opennextjs-cloudflare build --skipNextBuild)
+          bash .github/scripts/check-worker-size.sh apps/web
+
       - name: Stop build metadata overlay
         if: always()
         run: kill "$(cat /tmp/pr-build-r2-overlay.pid)" 2>/dev/null || true
