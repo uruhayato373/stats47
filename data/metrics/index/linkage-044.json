@@ -6380,7 +6380,7 @@
     },
     {
       "metricKey": "printer-ink-price",
-      "pageId": null,
+      "pageId": "ranking:printer-ink-price",
       "title": "プリンタ用インクの価格",
       "sources": [
         {
@@ -6419,7 +6419,7 @@
     },
     {
       "metricKey": "private-university-humanities-tuition-fee",
-      "pageId": null,
+      "pageId": "ranking:private-university-humanities-tuition-fee",
       "title": "私立大学の授業料",
       "sources": [
         {

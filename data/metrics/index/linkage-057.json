@@ -6842,7 +6842,7 @@
     },
     {
       "metricKey": "printing-manufacturing-shipment-amount",
-      "pageId": null,
+      "pageId": "ranking:printing-manufacturing-shipment-amount",
       "title": "印刷業の出荷額",
       "sources": [
         {
@@ -6931,7 +6931,7 @@
     },
     {
       "metricKey": "production-machinery-manufacturing-value-added",
-      "pageId": null,
+      "pageId": "ranking:production-machinery-manufacturing-value-added",
       "title": "生産用機械製造業の付加価値額",
       "sources": [
         {

@@ -7265,7 +7265,7 @@
     },
     {
       "metricKey": "private-high-school-admission-fee",
-      "pageId": null,
+      "pageId": "ranking:private-high-school-admission-fee",
       "title": "私立高校（普通科）の入学金",
       "sources": [
         {
@@ -7304,7 +7304,7 @@
     },
     {
       "metricKey": "private-junior-college-home-economics-tuition-fee",
-      "pageId": null,
+      "pageId": "ranking:private-junior-college-home-economics-tuition-fee",
       "title": "私立短大の授業料",
       "sources": [
         {
@@ -7343,7 +7343,7 @@
     },
     {
       "metricKey": "public-rented-home-monthly-rent",
-      "pageId": null,
+      "pageId": "ranking:public-rented-home-monthly-rent",
       "title": "公営住宅の1か月の家賃",
       "sources": [
         {
