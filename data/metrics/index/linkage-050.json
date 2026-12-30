@@ -6665,19 +6665,19 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004069480",
+          "statsDataId": "0004068343",
           "filters": {}
         },
         {
           "role": "city",
-          "statsDataId": "0004069480",
+          "statsDataId": "0004068343",
           "filters": {}
         }
       ],
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004069480"
+          "statsDataId": "0004068343"
         },
         "ops": {
           "axisRatio": {
@@ -6705,7 +6705,7 @@
           }
         },
         "derived": true,
-        "configHash": "669dfd961780b5a5"
+        "configHash": "def95863932ac186"
       },
       "dependencies": [],
       "normalizationDependencies": [],

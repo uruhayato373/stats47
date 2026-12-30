@@ -5,6 +5,7 @@ export const deathsHypertensiveDiseases: MetricConfig = {
   "key": "deaths-hypertensive-diseases",
   "title": "高血圧性疾患による死亡者数",
   "subtitle": "総数",
+  "note": "2017年に死因の分類の規則が変わり、高血圧性疾患の死亡数が増える方向に動いた。2016年以前とはそのまま比べられない。",
   "unit": "人",
   "category": "population",
   "source": {

@@ -8,7 +8,7 @@ export const publicHealthNurseAnnualIncome: MetricConfig = {
   "description": "保健師の都道府県別平均年収。賃金構造基本統計調査に基づく。対象は一般労働者・男女計。",
   "note": WAGE_STRUCTURE_COVERAGE_NOTE,
   "unit": "万円",
-  "category": "economy",
+  "category": "laborwage",
   "source": {
     "kind": "estat",
     "statsDataId": "0003445758",

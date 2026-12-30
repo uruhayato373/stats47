@@ -27,7 +27,7 @@ export const hillyAreaDirectPaymentArea: MetricConfig = {
     "from": 2024,
     "to": 2024
   },
-  "yearFormat": "calendar",
+  "yearFormat": "fiscal",
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateBlues",

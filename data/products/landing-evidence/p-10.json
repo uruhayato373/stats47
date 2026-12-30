@@ -87,7 +87,7 @@
           2020,
           2023
         ],
-        "retrievedAt": "2026-12-23T21:43:31.884Z",
+        "retrievedAt": "2026-12-15T22:49:50.921Z",
         "tableTitle": "Ｈ　居住",
         "rows": 5223,
         "areas": 1741,
@@ -127,7 +127,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "86d5e453e0e29aa15994d5b409cdb6decbb8d640fcde4787864032b006618ebe"
+        "inputSha256": "142952ec630181befb03f428f8f909eab636f8d9ae53dc4ff78798faf2a1c06c"
       }
     ],
     "results": 1747,
@@ -144,12 +144,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "19317ccdec32123a7b1ad0ec498c70bba9615eecf4cbb1947fb171f30aedac5d",
-        "bytes": 258038
+        "sha256": "a1c37724025ea61d7a4cafd9f81b236108b8a7e8392921d4d61f437b79a80945",
+        "bytes": 258037
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "dd6f59014a5ede137adfb6ff80290524fe929645f5bbe9e0c2cb4f7198f81085",
+        "sha256": "72fae338ea1d07d8196ddddacbb23f1e8f9632e61960574d5b67c144d99c88b3",
         "bytes": 829
       },
       {
@@ -194,7 +194,7 @@
       },
       {
         "file": "inputs/municipal-garbage-collection.json",
-        "sha256": "86d5e453e0e29aa15994d5b409cdb6decbb8d640fcde4787864032b006618ebe",
+        "sha256": "142952ec630181befb03f428f8f909eab636f8d9ae53dc4ff78798faf2a1c06c",
         "bytes": 15314103
       },
       {
@@ -204,8 +204,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "58b8530d8152d7f90ad76929f304c750ca08b82e6bf972d6191ffcc979b090dd",
-        "bytes": 1106371
+        "sha256": "909033e886de791b4d37bd03eb7e46c783c233906a9ab556b44eb36115c1876b",
+        "bytes": 1106367
       }
     ]
   },

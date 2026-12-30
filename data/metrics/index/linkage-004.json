@@ -5338,14 +5338,14 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004069480",
+          "statsDataId": "0004068343",
           "filters": {
             "cdCat01": "000004080080"
           }
         },
         {
           "role": "city",
-          "statsDataId": "0004069480",
+          "statsDataId": "0004068343",
           "filters": {
             "cdCat01": "000004080080"
           }
@@ -5354,7 +5354,7 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004069480",
+          "statsDataId": "0004068343",
           "cdCat01": "000004080080"
         },
         "ops": {
@@ -5375,7 +5375,7 @@
           }
         },
         "derived": true,
-        "configHash": "de5e08768f27bb15"
+        "configHash": "79a89ed1b1c32b64"
       },
       "dependencies": [],
       "normalizationDependencies": [

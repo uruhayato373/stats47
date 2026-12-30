@@ -20,6 +20,7 @@ export const pigSlaughterCount: MetricConfig = {
     "displayName": "畜産物流通調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004037197"
   },
+  "surveyId": "livestock-distribution-survey",
   "entities": [
     "prefecture"
   ],

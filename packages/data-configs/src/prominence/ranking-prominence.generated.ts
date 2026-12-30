@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 327,
+    "count": 326,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 354,
+    "count": 362,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -148,6 +148,12 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "完全失業率",
         "subtitle": "総数",
         "hook": "完全失業率が最も高い県は？"
+      },
+      {
+        "rankingKey": "high-school-teacher-annual-income",
+        "title": "高等学校教員の平均年収",
+        "readerLabel": "高等学校教員の平均年収",
+        "hook": "高等学校教員の平均年収が最も高い県は？"
       },
       {
         "rankingKey": "employed-persons",
@@ -168,13 +174,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "第3次産業就業者数",
         "readerLabel": "第3次産業就業者数",
         "hook": "第3次産業就業者数が最も多い県は？"
-      },
-      {
-        "rankingKey": "workers-by-place-of-work",
-        "title": "従業地による就業者数",
-        "readerLabel": "従業地による就業者数",
-        "subtitle": "総数",
-        "hook": "従業地による就業者数が最も多い県は？"
       }
     ]
   },
@@ -319,7 +318,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 1608,
+    "count": 1600,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -642,7 +641,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 944,
+    "count": 945,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -891,10 +890,10 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "japanese-population",
   "employed-people-ratio-primary",
   "unemployment-rate",
+  "high-school-teacher-annual-income",
   "employed-persons",
   "labor-force-population-city",
   "tertiary-industry-workers",
-  "workers-by-place-of-work",
   "cultivated-area",
   "fishery-species-catch-mackerel",
   "fishery-species-catch-snow-crab",

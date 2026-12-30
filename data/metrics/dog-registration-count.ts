@@ -8,7 +8,7 @@ export const dogRegistrationCount: MetricConfig = {
   "category": "socialsecurity",
   "source": {
     "kind": "estat",
-    "statsDataId": "0004026908",
+    "statsDataId": "0004066919",
     "cdTab": "1580",
     "displayName": "衛生行政報告例",
     "url": "https://www.mhlw.go.jp/toukei/list/36-19.html",
@@ -17,10 +17,10 @@ export const dogRegistrationCount: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 2020,
-    "to": 2020,
+    "from": 2022,
+    "to": 2022,
   },
-  "yearFormat": "calendar",
+  "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
     "colorScheme": "interpolateOranges",

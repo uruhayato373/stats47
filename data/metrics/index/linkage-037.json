@@ -3489,7 +3489,7 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004026908",
+          "statsDataId": "0004066919",
           "filters": {
             "cdTab": "1580"
           }
@@ -3498,11 +3498,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004026908",
+          "statsDataId": "0004066919",
           "cdTab": "1580"
         },
         "derived": false,
-        "configHash": "c1eec25eddd96b3d"
+        "configHash": "c97f42b0ff36b2bb"
       },
       "dependencies": [],
       "normalizationDependencies": [

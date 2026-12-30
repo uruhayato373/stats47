@@ -8,7 +8,7 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004026940",
+          "statsDataId": "0004068970",
           "filters": {
             "cdTab": "0160",
             "cdCat01": "100"
@@ -18,12 +18,12 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004026940",
+          "statsDataId": "0004068970",
           "cdCat01": "100",
           "cdTab": "0160"
         },
         "derived": false,
-        "configHash": "73ed6eb469b98de7"
+        "configHash": "7c99f4d1b8a56bc4"
       },
       "dependencies": [],
       "normalizationDependencies": [],

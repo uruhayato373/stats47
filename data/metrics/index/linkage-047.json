@@ -4409,7 +4409,7 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004026940",
+          "statsDataId": "0004068970",
           "filters": {
             "cdTab": "0180",
             "cdCat01": "100"
@@ -4419,12 +4419,12 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004026940",
+          "statsDataId": "0004068970",
           "cdCat01": "100",
           "cdTab": "0180"
         },
         "derived": false,
-        "configHash": "51ba99ee490622d1"
+        "configHash": "caaeee2b50f3ae6a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

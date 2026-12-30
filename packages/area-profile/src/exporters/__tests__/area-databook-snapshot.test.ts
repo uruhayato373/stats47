@@ -126,6 +126,6 @@ describe("農業産出額の上位品目", () => {
     expect(agriTop10).toHaveLength(10);
     expect(agriTop10[0]).toEqual({ name: "りんご", value: 1171, unit: "億円" });
     expect(agriTop10Source).toMatchObject({ year: "2024", name: expect.stringContaining("生産農業所得統計") });
-    expect(() => buildAgriTop10("00000")).toThrow("台帳に無い");
+    expect(() => buildAgriTop10("unknown")).toThrow("台帳に無い");
   });
 });

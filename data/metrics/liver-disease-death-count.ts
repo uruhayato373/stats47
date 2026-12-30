@@ -6,7 +6,7 @@ export const liverDiseaseDeathCount: MetricConfig = {
   "title": "肝疾患による死亡者数",
   "subtitle": "総数",
   "unit": "人",
-  "category": "population",
+  "category": "socialsecurity",
   "source": {
     "kind": "estat",
     "statsDataId": "0003412078",

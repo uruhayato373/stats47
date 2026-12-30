@@ -150,6 +150,10 @@ async function sumAxisMembers(
     const byKey = new Map<string, string>();
     for (const v of part.values) {
       const k = `${v["@area"]}|${v["@time"]}`;
+      // 絞っていない軸が残ると、同じ県と年に行が複数来る。最後の値で黙って上書きしない
+      if (byKey.has(k)) {
+        throw new Error(`${axis}=${code} が ${k} に複数の値を返した (絞っていない軸が残っている: 表 ${config.statsDataId})`);
+      }
       byKey.set(k, v.$);
       if (!meta.has(k)) {
         meta.set(k, { area: v["@area"], time: v["@time"] });

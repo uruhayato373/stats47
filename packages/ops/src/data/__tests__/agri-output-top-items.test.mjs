@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import test from "node:test";
 
-import { parseSheet, TOP_LIMIT } from "../../../../../.claude/scripts/data/fetch-agri-output-top-items.mjs";
+import { parseSheet, TOP_LIMIT } from "../agri-output-top-items.mjs";
 
 const require = createRequire(import.meta.url);
 const ExcelJS = require("exceljs");

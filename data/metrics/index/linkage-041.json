@@ -1100,7 +1100,7 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004048079",
+          "statsDataId": "0004066916",
           "filters": {
             "cdCat01": "100"
           }
@@ -1109,11 +1109,11 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004048079",
+          "statsDataId": "0004066916",
           "cdCat01": "100"
         },
         "derived": false,
-        "configHash": "580ba4927d65ada9"
+        "configHash": "18e5c47e7fc0ffe5"
       },
       "dependencies": [],
       "normalizationDependencies": [],

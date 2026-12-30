@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const dementiaDeathRate: MetricConfig = {
   "key": "dementia-death-rate",
   "title": "認知症死亡率",
+  "note": "2017年に死因の分類の規則が変わり、認知症の死亡数が増える方向に動いた。2016年以前とはそのまま比べられない。",
   "unit": "人",
   "category": "population",
   "source": {

@@ -5,6 +5,7 @@ export const pneumoniaDeathRate: MetricConfig = {
   "key": "pneumonia-death-rate",
   "title": "肺炎による死亡者数",
   "subtitle": "人口10万人当たり",
+  "note": "2017年に死因の分類の規則が変わり、肺炎の死亡数が減る方向に動いた。2016年以前とはそのまま比べられない。",
   "denominator": { "kind": "population", "per": 100000 },
   "unit": "人",
   "category": "population",

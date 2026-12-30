@@ -2,13 +2,13 @@ import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
 import type { EstatSource, MetricConfig } from "../../packages/data-configs/src/types";
 
 /**
- * 経済構造実態調査 (製造業事業所調査) 地域編 0004069480。time・area 軸が無く、年・地域・産業は
- * cat02 の名称 `2023000000_2023_23211_豊田市_00_製造業計` に入っている。産業 00 (製造業計) だけを残す。
+ * 経済構造実態調査 (製造業事業所調査) 地域編 0004068343。time・area 軸が無く、年・地域・産業は
+ * cat02 の名称 `2024000000_2024_23211_豊田市_00_製造業計` に入っている。産業 00 (製造業計) だけを残す。
  * 表の単位は名称の【万円】(@unit は空) なので、既存の製造業の指標 (百万円) に合わせて 0.01 倍する。
  */
 const source: EstatSource = {
   "kind": "estat",
-  "statsDataId": "0004069480",
+  "statsDataId": "0004068343",
   "cdCat01": "000004080080",
   "areaAxis": {
     "axis": "cat02",
@@ -19,14 +19,14 @@ const source: EstatSource = {
   },
   "valueScale": 0.01,
   "displayName": "経済構造実態調査（製造業事業所調査）",
-  "url": "https://www.e-stat.go.jp/dbview?sid=0004069480",
+  "url": "https://www.e-stat.go.jp/dbview?sid=0004068343",
 };
 
 export const manufacturingGrossValueAdded: MetricConfig = {
   "key": "manufacturing-gross-value-added",
   "title": "製造業の粗付加価値額",
   "description": "製造業の全事業所について、1年間の製造品出荷額等から原材料・燃料・電力の使用額等と内国消費税額等を差し引いた金額。減価償却費を差し引く前の値。",
-  "note": "2024年経済構造実態調査（製造業事業所調査）の二次集計で、値は2023年1年間の実績。表の単位は万円で、百万円に換算している。秘匿の市区町村は値なしとして扱う。",
+  "note": "2025年経済構造実態調査（製造業事業所調査）の二次集計で、値は2024年1年間の実績。表の単位は万円で、百万円に換算している。秘匿の市区町村は値なしとして扱う。",
   "unit": "百万円",
   "category": "miningindustry",
   "surveyId": "economic-structure-survey",
@@ -38,8 +38,8 @@ export const manufacturingGrossValueAdded: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "from": 2024,
+    "to": 2024,
   },
   "yearFormat": "calendar",
   "visualization": {

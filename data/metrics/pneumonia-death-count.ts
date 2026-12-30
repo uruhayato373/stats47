@@ -5,6 +5,7 @@ export const pneumoniaDeathCount: MetricConfig = {
   "key": "pneumonia-death-count",
   "title": "肺炎による死亡者数",
   "subtitle": "総数",
+  "note": "2017年に死因の分類の規則が変わり、肺炎の死亡数が減る方向に動いた。2016年以前とはそのまま比べられない。",
   "unit": "人",
   "category": "population",
   "source": {

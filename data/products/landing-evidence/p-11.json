@@ -73,7 +73,7 @@
       {
         "productId": "P-01",
         "version": "analysis-20261112",
-        "manifestSha256": "5cb12744743d2b1602629d0dacdb88a3e5fb8e27a22beca607d83518a072d971"
+        "manifestSha256": "6dc215ac4ee1c0785de5a58060b056217eff1e8ec1dda6da144d866f950eeb03"
       }
     ],
     "files": [
@@ -94,7 +94,7 @@
       },
       {
         "file": "sources/P-01/SOURCES.csv",
-        "sha256": "806c50ab7cf690b059b99f09e76550ecaa14e1719e7a6f298b9bc70ce9383399",
+        "sha256": "022cdc71024ccfe87ecc93ce5f255db3c1511e0f8ed717c17b58622bd2cd7d4b",
         "bytes": 9604
       },
       {
@@ -119,7 +119,7 @@
       },
       {
         "file": "dependencies.json",
-        "sha256": "ff4427b4f2972f6e4d7ab03c94c550719cd9d7dadd8a463b0e5137e3367331fd",
+        "sha256": "5021dc54120e9655fb8229641aa04a62d5815876fe517f59e93548c17cf84fc6",
         "bytes": 162
       },
       {
@@ -134,8 +134,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "76b1e9e44ed8a5da3ea5dc20b7f17543d2f2ed74a0d66d902d1a5dbc079b61e4",
-        "bytes": 496459
+        "sha256": "37c577e2a675334c3e0aecf5a361c6b53c19616e899e6b219cf347758977594e",
+        "bytes": 496458
       },
       {
         "file": "preview-product.json",

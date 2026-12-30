@@ -9,7 +9,7 @@ export const acupuncturistRate: MetricConfig = {
   "category": "socialsecurity",
   "source": {
     "kind": "estat",
-    "statsDataId": "0004026940",
+    "statsDataId": "0004068970",
     "cdTab": "0160",
     "cdCat01": "100",
     "displayName": "衛生行政報告例",
@@ -19,8 +19,8 @@ export const acupuncturistRate: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 2020,
-    "to": 2020,
+    "from": 2022,
+    "to": 2022,
   },
   "yearFormat": "calendar",
   "visualization": {
