@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "acute-myocardial-infarction-death-count",
-      "pageId": null,
+      "pageId": "ranking:acute-myocardial-infarction-death-count",
       "title": "急性心筋梗塞による死亡者数",
       "sources": [
         {
@@ -594,7 +594,7 @@
     },
     {
       "metricKey": "blood-immune-disease-death-count",
-      "pageId": null,
+      "pageId": "ranking:blood-immune-disease-death-count",
       "title": "血液や免疫の病気による死亡者数",
       "sources": [
         {

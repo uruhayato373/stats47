@@ -46,7 +46,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fishery-building-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fishery-building-floor-area-starts",
       "title": "農林水産業の建物の着工床面積",
       "sources": [
         {
@@ -317,7 +317,7 @@
     },
     {
       "metricKey": "antiperspirant-spray-price",
-      "pageId": null,
+      "pageId": "ranking:antiperspirant-spray-price",
       "title": "制汗剤の価格",
       "sources": [
         {
@@ -645,7 +645,7 @@
     },
     {
       "metricKey": "blood-pressure-monitor-price",
-      "pageId": null,
+      "pageId": "ranking:blood-pressure-monitor-price",
       "title": "血圧計の価格",
       "sources": [
         {

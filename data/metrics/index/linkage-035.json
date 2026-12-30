@@ -71,7 +71,7 @@
     },
     {
       "metricKey": "bicycle-helmet-price",
-      "pageId": null,
+      "pageId": "ranking:bicycle-helmet-price",
       "title": "自転車用ヘルメットの価格",
       "sources": [
         {
@@ -110,7 +110,7 @@
     },
     {
       "metricKey": "black-tea-bag-price",
-      "pageId": null,
+      "pageId": "ranking:black-tea-bag-price",
       "title": "紅茶ティーバッグの価格",
       "sources": [
         {
@@ -149,7 +149,7 @@
     },
     {
       "metricKey": "bottled-green-tea-price",
-      "pageId": null,
+      "pageId": "ranking:bottled-green-tea-price",
       "title": "緑茶飲料の価格",
       "sources": [
         {

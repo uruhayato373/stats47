@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "aburaage-price",
-      "pageId": null,
+      "pageId": "ranking:aburaage-price",
       "title": "油揚げの価格",
       "sources": [
         {
@@ -321,7 +321,7 @@
     },
     {
       "metricKey": "beef-domestic-price",
-      "pageId": null,
+      "pageId": "ranking:beef-domestic-price",
       "title": "国産牛肉の価格",
       "sources": [
         {

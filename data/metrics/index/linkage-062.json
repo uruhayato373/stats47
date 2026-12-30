@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abandoned-farmland-conversion-area",
-      "pageId": null,
+      "pageId": "ranking:abandoned-farmland-conversion-area",
       "title": "荒廃農地になって減った耕地の面積",
       "sources": [
         {
@@ -1007,7 +1007,7 @@
     },
     {
       "metricKey": "baby-coverall-price",
-      "pageId": null,
+      "pageId": "ranking:baby-coverall-price",
       "title": "乳児服の価格",
       "sources": [
         {
@@ -1099,7 +1099,7 @@
     },
     {
       "metricKey": "biliary-tract-cancer-death-count",
-      "pageId": null,
+      "pageId": "ranking:biliary-tract-cancer-death-count",
       "title": "胆のう・胆道がんによる死亡者数",
       "sources": [
         {

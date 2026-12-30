@@ -336,7 +336,7 @@
     },
     {
       "metricKey": "almond-price",
-      "pageId": null,
+      "pageId": "ranking:almond-price",
       "title": "アーモンドの価格",
       "sources": [
         {
@@ -676,7 +676,7 @@
     },
     {
       "metricKey": "bacon-price",
-      "pageId": null,
+      "pageId": "ranking:bacon-price",
       "title": "ベーコンの価格",
       "sources": [
         {
@@ -756,7 +756,7 @@
     },
     {
       "metricKey": "bok-choy-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:bok-choy-harvest-volume",
       "title": "ちんげんさいの収穫量",
       "sources": [
         {
@@ -794,7 +794,7 @@
     },
     {
       "metricKey": "boys-t-shirt-short-sleeve-price",
-      "pageId": null,
+      "pageId": "ranking:boys-t-shirt-short-sleeve-price",
       "title": "子供用Tシャツの価格",
       "sources": [
         {

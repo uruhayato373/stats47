@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "acute-kidney-failure-death-count",
-      "pageId": null,
+      "pageId": "ranking:acute-kidney-failure-death-count",
       "title": "急性腎不全による死亡者数",
       "sources": [
         {
@@ -174,7 +174,7 @@
     },
     {
       "metricKey": "broiler-shipment-count",
-      "pageId": null,
+      "pageId": "ranking:broiler-shipment-count",
       "title": "ブロイラーの出荷羽数",
       "sources": [
         {

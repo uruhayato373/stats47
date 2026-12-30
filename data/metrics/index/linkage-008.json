@@ -471,7 +471,7 @@
     },
     {
       "metricKey": "banana-price",
-      "pageId": null,
+      "pageId": "ranking:banana-price",
       "title": "バナナの価格",
       "sources": [
         {
@@ -545,7 +545,7 @@
     },
     {
       "metricKey": "bath-additive-price",
-      "pageId": null,
+      "pageId": "ranking:bath-additive-price",
       "title": "入浴剤の価格",
       "sources": [
         {

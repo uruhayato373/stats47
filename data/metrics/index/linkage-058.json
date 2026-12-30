@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "agriculture-forestry-corporate-sales",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-corporate-sales",
       "title": "農業・林業の法人の売上高",
       "sources": [
         {
@@ -130,7 +130,7 @@
     },
     {
       "metricKey": "arrhythmia-death-count",
-      "pageId": null,
+      "pageId": "ranking:arrhythmia-death-count",
       "title": "不整脈による死亡者数",
       "sources": [
         {
@@ -467,7 +467,7 @@
     },
     {
       "metricKey": "beer-flavored-alcoholic-beverage-price",
-      "pageId": null,
+      "pageId": "ranking:beer-flavored-alcoholic-beverage-price",
       "title": "ビール風アルコール飲料の価格",
       "sources": [
         {

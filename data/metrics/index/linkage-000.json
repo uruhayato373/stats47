@@ -1036,7 +1036,7 @@
     },
     {
       "metricKey": "apple-price",
-      "pageId": null,
+      "pageId": "ranking:apple-price",
       "title": "りんごの価格",
       "sources": [
         {
@@ -1617,7 +1617,7 @@
     },
     {
       "metricKey": "birth-rate-japanese-father-foreign-mother",
-      "pageId": null,
+      "pageId": "ranking:birth-rate-japanese-father-foreign-mother",
       "title": "母が外国人の出生の割合",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "acupuncturist-count",
-      "pageId": null,
+      "pageId": "ranking:acupuncturist-count",
       "title": "はり師の数",
       "sources": [
         {
@@ -378,7 +378,7 @@
     },
     {
       "metricKey": "birthday-portrait-photo-fee",
-      "pageId": null,
+      "pageId": "ranking:birthday-portrait-photo-fee",
       "title": "記念写真の撮影料金",
       "sources": [
         {
