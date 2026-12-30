@@ -22,7 +22,7 @@ import Link from '@/components/atoms/SiteLink';
 import { PageHeader, PageShell, PanelGrid } from '@/components/layout';
 import { ValueTable } from '@/components/surface';
 
-import { getSpecialWardCodes, readMunicipalityRanking } from '@/features/municipalities/server';
+import { getSpecialWardCodes, pickFromMunicipalityRankings } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
 import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
@@ -91,18 +91,23 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
   const { prefecture, theme } = resolved;
   const specialWardCodes = getSpecialWardCodes();
 
-  const loaded = await Promise.all(
-    // 対応する市区町村テーマ (1 対 1 の対応と、市区町村テーマ側から寄せた分) の指標をまとめる (4 段目でそろえた)
-    municipalityMetricKeysForPrefectureTheme(theme.themeKey).map(async (rankingKey) => {
-      // 読み取りの失敗は投げる。欠けた画面を返すと ISR が 24 時間保存する
-      const { item, values } = await readMunicipalityRanking(rankingKey);
-      if (!item || !values) return null;
-      const ranking = buildMunicipalityPrefectureRanking(values.values, prefecture.prefCode, specialWardCodes);
+  // 対応する市区町村テーマ (1 対 1 の対応と、市区町村テーマ側から寄せた分) の指標をまとめる (4 段目でそろえた)
+  const metrics = await pickFromMunicipalityRankings(
+    municipalityMetricKeysForPrefectureTheme(theme.themeKey),
+    (rankingKey, item, { values, unit, yearName }) => {
+      const ranking = buildMunicipalityPrefectureRanking(values, prefecture.prefCode, specialWardCodes);
       if (!ranking) return null;
-      return { rankingKey, item, values, ranking };
-    })
+      return {
+        rankingKey,
+        item,
+        unit: formatUnitForDisplay(unit),
+        yearName,
+        areaLabel: municipalityPrefectureAreaLabel(ranking.hasSpecialWards),
+        rowCount: ranking.rows.length,
+        topRows: ranking.rows.slice(0, TOP_ROWS),
+      };
+    }
   );
-  const metrics = loaded.filter((entry) => entry !== null);
 
   return (
     <PageShell>
@@ -127,9 +132,7 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
           </p>
         ) : (
           <PanelGrid className="@md:grid-cols-2">
-            {metrics.map(({ rankingKey, item, values, ranking }) => {
-              const areaLabel = municipalityPrefectureAreaLabel(ranking.hasSpecialWards);
-              const unit = formatUnitForDisplay(values.unit);
+            {metrics.map(({ rankingKey, item, unit, yearName, areaLabel, rowCount, topRows }) => {
               // 県別の独立ページがある指標はそこへ、無い指標はクエリなしの全国の市区町村ランキングへ (?pref= は付けない)
               const hasPrefectureRanking = isMunicipalityPrefectureRankingPage(rankingKey, prefecture.prefCode);
               const href = municipalityMetricHref(rankingKey, prefecture.prefCode);
@@ -137,7 +140,7 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
                 <ChartPanel
                   key={rankingKey}
                   title={municipalityRankingDisplayTitle(item)}
-                  description={`${values.yearName}・県内 ${ranking.rows.length.toLocaleString('ja-JP')} ${areaLabel}`}
+                  description={`${yearName}・県内 ${rowCount.toLocaleString('ja-JP')} ${areaLabel}`}
                   footer={
                     <Link href={href} className="text-sm font-medium text-primary underline-offset-4 hover:underline">
                       {hasPrefectureRanking ? `${prefecture.prefName}の${areaLabel}ランキングを見る` : `全国の${areaLabel}ランキングを見る`}
@@ -150,7 +153,7 @@ export default async function AreaThemeCitiesPage({ params }: { params: Promise<
                       { key: 'area', header: areaLabel, rowHeader: true, align: 'left' },
                       { key: 'value', header: '値' },
                     ]}
-                    rows={ranking.rows.slice(0, TOP_ROWS).map((row) => ({
+                    rows={topRows.map((row) => ({
                       key: row.areaCode,
                       cells: [
                         `${row.prefectureRank}位`,

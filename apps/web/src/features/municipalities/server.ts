@@ -3,6 +3,7 @@
 export { MunicipalityRankingMapSection } from './components/MunicipalityRankingMapSection';
 export { MunicipalityWardBreakdownSection } from './components/MunicipalityWardBreakdownSection';
 export {
+  pickFromMunicipalityRankings,
   readMunicipalityRanking,
   readMunicipalityRankingCommentary,
 } from './services/read-municipality-ranking';

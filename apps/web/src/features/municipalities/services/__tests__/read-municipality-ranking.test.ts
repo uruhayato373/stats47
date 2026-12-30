@@ -1,7 +1,7 @@
 import { buildMunicipalityRankingMeta } from '@stats47/ranking';
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
-import { readMunicipalityRanking } from '../read-municipality-ranking';
+import { pickFromMunicipalityRankings, readMunicipalityRanking } from '../read-municipality-ranking';
 
 /**
  * 守る意図: 市区町村ランキングページが使う年名 (題の【2023年】・最新年・説明文) は、R2 の配信値ではなく
@@ -53,5 +53,48 @@ describe('readMunicipalityRanking の年名', () => {
     const { values } = await readMunicipalityRanking('some-fiscal-metric');
 
     expect(values!.yearName).toBe('2023年度');
+  });
+});
+
+/**
+ * 守る意図: 市区町村のテーマのページは最大 148 指標を読む。全国の値を一度に開くとメモリの上限に近づくので、
+ * 同時に開く数を絞り、選んだ分だけを返す (THEME-R2-FETCH-FANOUT-01)。
+ */
+describe('pickFromMunicipalityRankings', () => {
+  const keys = Array.from({ length: 40 }, (_, i) => `metric-${i}`);
+
+  beforeEach(() => {
+    vi.mocked(getMetricConfig).mockReturnValue(undefined as never);
+    vi.mocked(readMunicipalityRankingItem).mockResolvedValue({ title: '指標' } as never);
+  });
+
+  it('同時に開く値を 12 指標までに絞り、指標の順に返す', async () => {
+    let open = 0;
+    let peak = 0;
+    vi.mocked(readMunicipalityRankingValues).mockImplementation(async () => {
+      open += 1;
+      peak = Math.max(peak, open);
+      await new Promise((resolve) => setTimeout(resolve, 1));
+      open -= 1;
+      return { values: [] } as never;
+    });
+
+    expect(await pickFromMunicipalityRankings(keys, (key) => key)).toEqual(keys);
+    expect(peak).toBe(12);
+  });
+
+  it('値が無い指標と、選ぶものが無い指標は落とす', async () => {
+    vi.mocked(readMunicipalityRankingValues).mockImplementation(async (key) => (key === 'metric-0' ? null : ({ values: [] } as never)));
+
+    expect(await pickFromMunicipalityRankings(['metric-0', 'metric-1', 'metric-2'], (key) => (key === 'metric-1' ? null : key))).toEqual(['metric-2']);
+  });
+
+  it('1 つでも読み取りに失敗したら投げる', async () => {
+    vi.mocked(readMunicipalityRankingValues).mockImplementation(async (key) => {
+      if (key === 'metric-3') throw new Error('R2 timeout');
+      return { values: [] } as never;
+    });
+
+    await expect(pickFromMunicipalityRankings(keys, (key) => key)).rejects.toThrow('R2 timeout');
   });
 });
