@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-12-30T23:11:52.234Z",
+  "generatedAt": "2026-12-30T23:17:42.377Z",
   "gscSnapshot": "2026-W51",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 7005,
-    "done": 5910,
-    "needsRegen": 1095,
+    "done": 5950,
+    "needsRegen": 1055,
     "needsByReason": {
       "stale-year": 3,
-      "missing": 1092
+      "missing": 1052
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 252929,
-    "needsImpressions": 242,
+    "doneImpressions": 252943,
+    "needsImpressions": 228,
     "manualEscalationTier": 30
   },
   "entries": [
@@ -18304,10 +18304,14 @@
       "impressions": 14,
       "clicks": 1,
       "position": 5.79,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T09:26:00.483Z"
     },
     {
       "rankingKey": "child-welfare-facility-count-per-100k",
@@ -38748,10 +38752,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:02:07.064Z"
     },
     {
       "rankingKey": "beef-domestic-price",
@@ -38773,50 +38779,71 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:01:50.970Z"
     },
     {
       "rankingKey": "beef-imported-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:01:54.386Z"
     },
     {
       "rankingKey": "beer-flavored-alcoholic-beverage-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:02:29.487Z"
     },
     {
       "rankingKey": "beer-six-pack-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:02:32.825Z"
     },
     {
       "rankingKey": "behcet-disease-recipient-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:02:48.761Z"
     },
     {
       "rankingKey": "bell-pepper-harvest-volume",
@@ -38851,10 +38878,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:03:10.722Z"
     },
     {
       "rankingKey": "beverage-tobacco-feed-manufacturing-shipment-amount",
@@ -38875,20 +38904,24 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:45 GMT",
+      "updatedAt": "2026-12-30T10:03:08.941Z"
     },
     {
       "rankingKey": "bicycle-helmet-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:03:08.588Z"
     },
     {
       "rankingKey": "bicycle-involved-traffic-accident-share",
@@ -38938,50 +38971,71 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:03:31.093Z"
     },
     {
       "rankingKey": "birth-rate-japanese-father-foreign-mother",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:03:31.627Z"
     },
     {
       "rankingKey": "birth-rate-japanese-mother-foreign-father",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:03:47.687Z"
     },
     {
       "rankingKey": "birth-rate-one-foreign-parent",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:04:15.694Z"
     },
     {
       "rankingKey": "birthday-portrait-photo-fee",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:04:13.308Z"
     },
     {
       "rankingKey": "births-female",
@@ -39015,10 +39069,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:04:25.725Z"
     },
     {
       "rankingKey": "black-tea-bag-price",
@@ -39040,10 +39098,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:46 GMT",
+      "updatedAt": "2026-12-30T10:04:53.540Z"
     },
     {
       "rankingKey": "blank-media-consumption-expenditure",
@@ -39067,10 +39130,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:04:56.515Z"
     },
     {
       "rankingKey": "blind-children-facility-count",
@@ -39156,10 +39221,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:05:28.203Z"
     },
     {
       "rankingKey": "blouse-consumption-expenditure",
@@ -39181,20 +39250,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:05:27.470Z"
     },
     {
       "rankingKey": "blouse-short-sleeve-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:05:28.360Z"
     },
     {
       "rankingKey": "body-soap-refill-price",
@@ -39215,40 +39292,59 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:06:13.573Z"
     },
     {
       "rankingKey": "bok-choy-harvest-volume",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:05:53.786Z"
     },
     {
       "rankingKey": "bonito-dashi-seasoning-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:05:54.414Z"
     },
     {
       "rankingKey": "bonito-tataki-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:47 GMT",
+      "updatedAt": "2026-12-30T10:06:09.636Z"
     },
     {
       "rankingKey": "book-magazine-retail-annual-sales-per-capita",
@@ -39365,10 +39461,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:20:03.879Z"
     },
     {
       "rankingKey": "bowling-alley-count-private",
@@ -39389,20 +39489,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:06:36.824Z"
     },
     {
       "rankingKey": "boys-fall-winter-trousers-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:06:36.853Z"
     },
     {
       "rankingKey": "boys-junior-high-uniform-price",
@@ -39424,10 +39530,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:07:19.625Z"
     },
     {
       "rankingKey": "boys-t-shirt-long-sleeve-price",
@@ -39448,30 +39558,41 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:07:17.160Z"
     },
     {
       "rankingKey": "boys-underwear-price",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:08:00.853Z"
     },
     {
       "rankingKey": "breast-cancer-death-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:08:01.178Z"
     },
     {
       "rankingKey": "breast-cancer-screening-rate-40plus-female",
@@ -39505,10 +39626,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:48 GMT",
+      "updatedAt": "2026-12-30T10:07:59.404Z"
     },
     {
       "rankingKey": "broadcasting-fees-group-consumption-expenditure",
@@ -39543,46 +39669,62 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:08:15.633Z"
     },
     {
       "rankingKey": "broiler-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:08:42.473Z",
       "dataWarns": [
         "thin-coverage"
-      ],
-      "reviewTier": "batch"
+      ]
     },
     {
       "rankingKey": "broiler-holdings",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:08:40.461Z"
     },
     {
       "rankingKey": "broiler-shipment-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:08:40.778Z",
       "dataWarns": [
         "thin-coverage"
-      ],
-      "reviewTier": "batch"
+      ]
     },
     {
       "rankingKey": "buddhist-believers-count",
@@ -39618,10 +39760,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:19:47.515Z"
     },
     {
       "rankingKey": "building-cleaner-annual-income",
@@ -39710,10 +39856,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:09:20.730Z"
     },
     {
       "rankingKey": "bullying-recognized-cases",
@@ -39764,10 +39912,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:14:49 GMT",
+      "updatedAt": "2026-12-30T10:09:19.523Z"
     },
     {
       "rankingKey": "bus-commuter-pass-consumption-expenditure",
@@ -39863,7 +40016,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "business-machinery-manufacturing-establishment-count",
@@ -39873,7 +40026,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "business-machinery-manufacturing-shipment-amount",
@@ -39883,7 +40036,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "business-machinery-manufacturing-value-added",
@@ -39893,7 +40046,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "business-sideline-income-annual-income",
@@ -39959,7 +40112,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "butter-price",
@@ -39969,7 +40122,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cabbage-harvest-volume",
@@ -39994,7 +40147,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cable-television-subscribing-households",
@@ -40019,7 +40172,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "calf-slaughter-count",
@@ -40032,7 +40185,7 @@
       "dataWarns": [
         "thin-coverage"
       ],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "calligraphy-lesson-fee",
@@ -40042,7 +40195,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "camembert-cheese-imported-price",
@@ -40052,7 +40205,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "campground-count-private",
@@ -40077,7 +40230,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "canned-sweet-corn-price",
@@ -40101,7 +40254,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "canola-oil-price",
@@ -40111,7 +40264,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cap-price",
@@ -40133,7 +40286,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "car-insurance-mandatory-consumption-expenditure",
@@ -40155,7 +40308,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "car-ownership-multi-person-households",
@@ -40193,7 +40346,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "car-tire-price",
@@ -40203,7 +40356,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "car-wash-fee",
@@ -40213,7 +40366,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "carbonated-water-price",
@@ -40223,7 +40376,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "cardiomyopathy-death-count",
@@ -40233,7 +40386,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "care-facility-death-rate",
@@ -40243,7 +40396,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "care-home-yogo-residents",
@@ -40296,7 +40449,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "caregiver-employee-leave-system-use-rate",
@@ -40306,7 +40459,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "caregiver-employee-short-hours-use-rate",
@@ -40316,7 +40469,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "carpenter-daily-wage-fee",
@@ -40341,7 +40494,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "carport-price",
