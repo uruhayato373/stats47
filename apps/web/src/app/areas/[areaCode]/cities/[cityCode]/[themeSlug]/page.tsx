@@ -19,7 +19,7 @@ import { SectionHeader } from '@/components/section';
 
 import { getCityRouteContext } from '@/features/area-profile';
 import { CITY_FINANCE_NATIONAL_LABEL, CityFinanceExercise, CityFinanceTrendChart, cityFinanceTrendView, cityFinanceTypeLabel } from '@/features/municipalities';
-import { getSpecialWardCodes, readCityFinanceTrend, readMunicipalityRanking } from '@/features/municipalities/server';
+import { getSpecialWardCodes, pickFromMunicipalityRankings, readCityFinanceTrend } from '@/features/municipalities/server';
 import { ThemeRegionNav } from '@/features/theme-dashboard';
 import { ALL_THEMES, isAreaTheme, prefectureCityOptions, MUNICIPALITY_SWITCHER_THEMES } from '@/features/theme-dashboard/region.server';
 
@@ -100,21 +100,26 @@ export default async function CityThemePage({ params }: PageProps) {
   const { context, theme } = resolved;
   const specialWardCodes = getSpecialWardCodes();
 
-  const loaded = await Promise.all(
-    // 対応する市区町村テーマ (1 対 1 の対応と、市区町村テーマ側から寄せた分) の指標をまとめる (4 段目でそろえた)
-    municipalityMetricKeysForPrefectureTheme(theme.themeKey).map(async (rankingKey) => {
-      // 読み取りの失敗は投げる。欠けた画面を返すと ISR が 24 時間保存する
-      const { item, values } = await readMunicipalityRanking(rankingKey);
-      if (!item || !values) return null;
-      const row = values.values.find((v) => v.areaCode === cityCode);
+  // 対応する市区町村テーマ (1 対 1 の対応と、市区町村テーマ側から寄せた分) の指標をまとめる (4 段目でそろえた)
+  const metrics = await pickFromMunicipalityRankings(
+    municipalityMetricKeysForPrefectureTheme(theme.themeKey),
+    (rankingKey, item, { values, unit, yearName, count }) => {
+      const row = values.find((v) => v.areaCode === cityCode);
       if (!row) return null;
-      const prefectureRow = buildMunicipalityPrefectureRanking(values.values, areaCode, specialWardCodes)?.rows.find(
+      const prefectureRow = buildMunicipalityPrefectureRanking(values, areaCode, specialWardCodes)?.rows.find(
         (r) => r.areaCode === cityCode
       );
-      return { rankingKey, item, values, row, prefectureRank: prefectureRow?.prefectureRank ?? null };
-    })
+      return {
+        rankingKey,
+        item,
+        unit: formatUnitForDisplay(unit),
+        yearName,
+        nationalCount: count,
+        row,
+        prefectureRank: prefectureRow?.prefectureRank ?? null,
+      };
+    }
   );
-  const metrics = loaded.filter((entry) => entry !== null);
   // 財政の指標の推移 (照合した観測値から作った派生ファイル)。まだ無い県・町は図なしで値だけを出す
   const trendKeys = new Set<string>(CITY_FINANCE_TREND_METRIC_KEYS);
   const trend = metrics.some((metric) => trendKeys.has(metric.rankingKey)) ? await readCityFinanceTrend(areaCode) : null;
@@ -209,7 +214,7 @@ export default async function CityThemePage({ params }: PageProps) {
                   </>
                 )}
                 <StatTileGrid>
-                  {group.metrics.map(({ rankingKey, item, values, row, prefectureRank }) => {
+                  {group.metrics.map(({ rankingKey, item, unit, yearName, nationalCount, row, prefectureRank }) => {
                     const trendView = trendViews.get(rankingKey);
                     return (
                     <StatTile
@@ -220,17 +225,17 @@ export default async function CityThemePage({ params }: PageProps) {
                         </Link>
                       }
                       value={row.value.toLocaleString('ja-JP', { maximumFractionDigits: 2 })}
-                      unit={formatUnitForDisplay(values.unit) || undefined}
+                      unit={unit || undefined}
                       meta={[
-                        values.yearName,
+                        yearName,
                         prefectureRank ? `県内 ${prefectureRank}位` : null,
-                        `全国 ${row.rank.toLocaleString('ja-JP')}位 / ${values.count.toLocaleString('ja-JP')}`,
+                        `全国 ${row.rank.toLocaleString('ja-JP')}位 / ${nationalCount.toLocaleString('ja-JP')}`,
                       ]
                         .filter(Boolean)
                         .join('・')}
                       chart={
                         trendView ? (
-                          <CityFinanceTrendChart view={trendView} label={context.cityShortName} unit={formatUnitForDisplay(values.unit)} />
+                          <CityFinanceTrendChart view={trendView} label={context.cityShortName} unit={unit} />
                         ) : undefined
                       }
                     />

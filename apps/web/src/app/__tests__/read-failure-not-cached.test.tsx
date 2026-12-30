@@ -68,6 +68,11 @@ vi.mock('@stats47/ranking/server', async (original) => ({
 vi.mock('@/features/municipalities/services/read-municipality-ranking', async (original) => ({
   ...(await original<object>()),
   readMunicipalityRanking: reads.municipality,
+  // 失敗を投げることの検査は read-municipality-ranking.test.ts。ここではページが握りつぶさないことを見る
+  pickFromMunicipalityRankings: async (keys: string[]) => {
+    await Promise.all(keys.map((key) => reads.municipality(key)));
+    return [];
+  },
 }));
 vi.mock('@/features/geo-analysis', async (original) => ({
   ...(await original<object>()),

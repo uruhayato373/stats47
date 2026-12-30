@@ -7,6 +7,7 @@ import { readRankingValuesFromR2 } from "@stats47/ranking/server";
 import { readJapanSeries } from "@stats47/stats-r2/readers";
 import { isOk, type AreaType } from "@stats47/types";
 
+import { createLimiter } from "@/lib/create-limiter";
 import { logger } from "@/lib/logger";
 
 import { readThemePrefectureValues, readThemeRankingItem, readWithOneRetry } from "./theme-ranking-readers";
@@ -40,24 +41,6 @@ const R2_FETCH_CONCURRENCY = 24;
 const JAPAN_SERIES_KEYS = new Set(
   Object.values(JAPAN_CATALOGS).flatMap((catalog) => catalog.metrics.map((metric) => metric.metricKey)),
 );
-
-/** 同時に走らせる数を max までに絞る実行器。空きが出たら、待っている順に次を始める。 */
-function createLimiter(max: number) {
-  let active = 0;
-  const waiting: (() => void)[] = [];
-  return async function run<T>(task: () => Promise<T>): Promise<T> {
-    // 満杯のときは枠を譲り受けるまで待つ (譲る側は active を減らさないので、上限を超える瞬間が無い)
-    if (active >= max) await new Promise<void>((resolve) => waiting.push(resolve));
-    else active += 1;
-    try {
-      return await task();
-    } finally {
-      const next = waiting.shift();
-      if (next) next();
-      else active -= 1;
-    }
-  };
-}
 
 /**
  * テーマダッシュボード用のデータを一括取得
