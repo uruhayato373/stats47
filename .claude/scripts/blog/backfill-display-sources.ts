@@ -6,6 +6,7 @@
  *    全 chart source.json に書き足す (既に displaySources を持つ図は変更しない)。
  * 2. charts.<base>.add: 図ごとに、調査の紐付けに要る項目 (statsDataIds・surveyScope など) を書き足す
  *    (2026-11-14 追加)。足すだけで、既にある項目は上書きしない (同じ値なら何もしない。違う値なら止める)。
+ * 3. charts.<base>.replace: この表で書いた誤りを直す。いまの値が from と一致するときだけ to へ替え、to が無ければ消す。
  *
  * 置換表: `.claude/scripts/blog/data/display-sources-backfill.json`
  * 出力: `.local/blog-datasource-fix/out/<slug>/data/<base>.source.json` (+ 原本を `_src/` に保存)
@@ -25,10 +26,14 @@ const TABLE = path.join(ROOT, ".claude/scripts/blog/data/display-sources-backfil
 const WORK_DIR = path.join(ROOT, ".local/blog-datasource-fix");
 const APPLY = process.argv.includes("--apply");
 
+interface Replacement {
+  from: unknown;
+  to?: unknown;
+}
 interface ArticleEntry {
   displaySources?: unknown[];
   /** 図ごとに書き足す項目。key は図の base 名 (data/<base>.svg) */
-  charts?: Record<string, { add: Record<string, unknown> }>;
+  charts?: Record<string, { add: Record<string, unknown>; replace?: Record<string, Replacement> }>;
 }
 interface BackfillTable {
   articles: Record<string, ArticleEntry>;
@@ -61,6 +66,17 @@ export function missingFields(source: Record<string, unknown>, add: Record<strin
   return out;
 }
 
+/** いまの値が from と一致する項目だけを to へ替える (to が無ければ消す)。一致しない項目は触らない */
+export function replaceFields(source: Record<string, unknown>, replace: Record<string, Replacement>): Record<string, unknown> {
+  const out = { ...source };
+  for (const [key, { from, to }] of Object.entries(replace)) {
+    if (JSON.stringify(out[key]) !== JSON.stringify(from)) continue;
+    if (to === undefined) delete out[key];
+    else out[key] = to;
+  }
+  return out;
+}
+
 async function main(): Promise<void> {
   const table = JSON.parse(fs.readFileSync(TABLE, "utf8")) as BackfillTable;
   let written = 0;
@@ -78,12 +94,13 @@ async function main(): Promise<void> {
       if (entry.displaySources && source.kind !== "authored" && !Array.isArray(source.displaySources)) {
         next = { ...next, displaySources: entry.displaySources };
       }
-      const add = entry.charts?.[base]?.add;
+      const { add, replace } = entry.charts?.[base] ?? {};
+      if (replace) next = replaceFields(next, replace);
       if (add) next = { ...next, ...missingFields(next, add, `${slug}/${key}`) };
       if (JSON.stringify(next) === JSON.stringify(source)) continue;
       written++;
-      const changed = Object.keys(next).filter((k) => JSON.stringify(next[k]) !== JSON.stringify(source[k]));
-      console.log(`  ${slug}/${key}  足す項目: ${changed.join(", ")}`);
+      const changed = [...new Set([...Object.keys(source), ...Object.keys(next)])].filter((k) => JSON.stringify(next[k]) !== JSON.stringify(source[k]));
+      console.log(`  ${slug}/${key}  変える項目: ${changed.join(", ")}`);
       if (!APPLY) continue;
       writeFile(path.join(WORK_DIR, "_src", slug, key), original);
       writeFile(path.join(WORK_DIR, "out", slug, key), `${JSON.stringify(next, null, 2)}\n`);

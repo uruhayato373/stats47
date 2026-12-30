@@ -177,22 +177,34 @@
       "charts": {
         "profession-income-ranking": {
           "add": {
-            "displaySources": [
-              {
-                "label": "賃金構造基本統計調査",
-                "surveyId": "wage-structure-survey"
-              }
-            ]
+            "statsDataId": "0003445758",
+            "statsName": "賃金構造基本統計調査"
+          },
+          "replace": {
+            "displaySources": {
+              "from": [
+                {
+                  "label": "賃金構造基本統計調査",
+                  "surveyId": "wage-structure-survey"
+                }
+              ]
+            }
           }
         },
         "profession-income-middle-ranking": {
           "add": {
-            "displaySources": [
-              {
-                "label": "賃金構造基本統計調査",
-                "surveyId": "wage-structure-survey"
-              }
-            ]
+            "statsDataId": "0003445758",
+            "statsName": "賃金構造基本統計調査"
+          },
+          "replace": {
+            "displaySources": {
+              "from": [
+                {
+                  "label": "賃金構造基本統計調査",
+                  "surveyId": "wage-structure-survey"
+                }
+              ]
+            }
           }
         }
       },
@@ -209,9 +221,33 @@
               },
               {
                 "label": "家計調査（2014年）",
-                "surveyId": "kakei-chousa"
+                "surveyId": "household-survey"
               }
             ]
+          },
+          "replace": {
+            "displaySources": {
+              "from": [
+                {
+                  "label": "全国消費実態調査（2014年）",
+                  "surveyId": "national-household-survey"
+                },
+                {
+                  "label": "家計調査（2014年）",
+                  "surveyId": "kakei-chousa"
+                }
+              ],
+              "to": [
+                {
+                  "label": "全国消費実態調査（2014年）",
+                  "surveyId": "national-household-survey"
+                },
+                {
+                  "label": "家計調査（2014年）",
+                  "surveyId": "household-survey"
+                }
+              ]
+            }
           }
         }
       },
