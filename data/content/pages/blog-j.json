@@ -27,6 +27,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:japan-health-insurance-society-benefit-amount-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "japan-health-insurance-society-benefit-amount-difference-prefecture-gap",
+      "title": "協会けんぽの給付金額は全県で国保より少ないのか",
+      "href": "/blog/japan-health-insurance-society-benefit-amount-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "japan-health-insurance-society-benefit-amount-medical-fee",
+        "national-health-insurance-benefits"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap",
       "kind": "blog",
       "key": "japan-health-insurance-society-benefit-amount-medical-fee-dependents-number-one-history-prefecture-gap",
@@ -112,6 +125,19 @@
       "rankingKeys": [
         "japan-health-insurance-society-enrollees-per-1000",
         "japan-health-insurance-society-insured-count"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap",
+      "title": "協会けんぽ診療費は被保険者分が最大2.02倍",
+      "href": "/blog/japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+        "japan-health-insurance-society-benefit-amount-medical-fee-insured"
       ],
       "tagIds": []
     },
@@ -419,6 +445,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:job-change-seekers-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "job-change-seekers-similar-pairs-prefecture-gap",
+      "title": "転職希望者数が近い埼玉県と愛知県、離職者数は違う？",
+      "href": "/blog/job-change-seekers-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "job-change-seekers",
+        "job-leavers"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:job-changers-employment-structure-survey-turnaround-year-prefecture-gap",
       "kind": "blog",
       "key": "job-changers-employment-structure-survey-turnaround-year-prefecture-gap",
@@ -427,6 +466,19 @@
       "published": true,
       "rankingKeys": [
         "job-changers-employment-structure-survey"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:job-leavers-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "job-leavers-similar-pairs-prefecture-gap",
+      "title": "離職者数が近い県でも転職者数は最大37千人違う？",
+      "href": "/blog/job-leavers-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "job-changers-employment-structure-survey",
+        "job-leavers"
       ],
       "tagIds": []
     },
@@ -477,6 +529,32 @@
       "published": true,
       "rankingKeys": [
         "jr-freight-shipment"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:judo-kendo-hall-count-public-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "judo-kendo-hall-count-public-similar-pairs-prefecture-gap",
+      "title": "柔道・剣道場が近い県で野球場は最大161施設違う？",
+      "href": "/blog/judo-kendo-hall-count-public-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "baseball-field-public",
+        "judo-kendo-hall-count-public"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:judo-therapist-count-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "judo-therapist-count-rank-shift-prefecture-gap",
+      "title": "柔道整復師数は徳島県で37位から人口当たり9位？",
+      "href": "/blog/judo-therapist-count-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "judo-therapist-count",
+        "judo-therapist-rate"
       ],
       "tagIds": []
     },
@@ -557,6 +635,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:junior-college-graduates-advancing-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-college-graduates-advancing-rank-shift-prefecture-gap",
+      "title": "短大の進学者数、卒業者数12位の宮城県は35位とずれる？",
+      "href": "/blog/junior-college-graduates-advancing-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-college-graduates",
+        "junior-college-graduates-advancing"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:junior-college-graduates-employed-peak-year-prefecture-gap",
       "kind": "blog",
       "key": "junior-college-graduates-employed-peak-year-prefecture-gap",
@@ -565,6 +656,32 @@
       "published": true,
       "rankingKeys": [
         "junior-college-graduates-employed"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-college-graduates-homemaker-or-undecided-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-college-graduates-homemaker-or-undecided-four-groups-prefecture-gap",
+      "title": "短大の進路未定者は進学者が多い県で多い？",
+      "href": "/blog/junior-college-graduates-homemaker-or-undecided-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-college-graduates-advancing",
+        "junior-college-graduates-homemaker-or-undecided"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-college-graduates-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-college-graduates-rank-shift-prefecture-gap",
+      "title": "短大卒業者が多い鹿児島県、大学では31位？",
+      "href": "/blog/junior-college-graduates-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-college-graduates",
+        "university-graduate-count"
       ],
       "tagIds": []
     },
@@ -590,6 +707,19 @@
       "published": true,
       "rankingKeys": [
         "junior-college-students"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-college-teachers-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-college-teachers-similar-pairs-prefecture-gap",
+      "title": "短大教員数が同じ京都府と大分県、大学教員数は9,408人差",
+      "href": "/blog/junior-college-teachers-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-college-teachers",
+        "university-teachers"
       ],
       "tagIds": []
     },
@@ -696,6 +826,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:junior-high-club-per100-swimming-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-club-per100-swimming-top10-overlap-prefecture-gap",
+      "title": "中学の水泳部2位の秋田県、サッカー部は47位？",
+      "href": "/blog/junior-high-club-per100-swimming-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-club-per100-soccer",
+        "junior-high-club-per100-swimming"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:junior-high-club-per100-table-tennis-middle-half-prefecture-gap",
       "kind": "blog",
       "key": "junior-high-club-per100-table-tennis-middle-half-prefecture-gap",
@@ -756,6 +899,19 @@
       "rankingKeys": [
         "high-school-advancement-rate",
         "junior-high-school-advancement-rate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-high-school-classes-public-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-classes-public-size-comparison-prefecture-gap",
+      "title": "公立中学の学級数は全県で私立を上回る？",
+      "href": "/blog/junior-high-school-classes-public-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-classes-private",
+        "junior-high-school-classes-public"
       ],
       "tagIds": []
     },
@@ -848,6 +1004,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:junior-high-school-count-public-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-count-public-similar-pairs-prefecture-gap",
+      "title": "中学校数が近い県でも学級数は最大1,042学級違う？",
+      "href": "/blog/junior-high-school-count-public-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-classes-public",
+        "junior-high-school-count-public"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:junior-high-school-education-cost-per-student-long-term-prefecture-gap",
       "kind": "blog",
       "key": "junior-high-school-education-cost-per-student-long-term-prefecture-gap",
@@ -869,6 +1038,58 @@
       "rankingKeys": [
         "high-school-expenses-prefecture",
         "junior-high-school-expenses-prefecture"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-high-school-graduates-advancing-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-graduates-advancing-difference-prefecture-gap",
+      "title": "中学卒業後の進学者数、東京都は鳥取県の22.32倍？",
+      "href": "/blog/junior-high-school-graduates-advancing-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "high-school-graduates-advancing-to-junior-college",
+        "junior-high-school-graduates-advancing"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-high-school-graduates-employed-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-graduates-employed-top10-overlap-prefecture-gap",
+      "title": "沖縄県は中卒就職4位なのに高卒は34位、どれだけずれる？",
+      "href": "/blog/junior-high-school-graduates-employed-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "high-school-graduates-employed",
+        "junior-high-school-graduates-employed"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-high-school-graduates-entering-vocational-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-graduates-entering-vocational-four-groups-prefecture-gap",
+      "title": "中卒の専修学校進学、新潟県は46位で高校は16位？",
+      "href": "/blog/junior-high-school-graduates-entering-vocational-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-graduates-advancing",
+        "junior-high-school-graduates-entering-vocational-school"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-high-school-gymnasium-count-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-gymnasium-count-difference-prefecture-gap",
+      "title": "中学校の体育館数は小学校の0.42〜0.66倍に収まる",
+      "href": "/blog/junior-high-school-gymnasium-count-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elementary-school-gymnasium-count",
+        "junior-high-school-gymnasium-count"
       ],
       "tagIds": []
     },
@@ -907,6 +1128,19 @@
       "rankingKeys": [
         "junior-high-school-long-absence-ratio-over-30days-per-1000",
         "long-absence-middle-school-illness-per-1000"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:junior-high-school-long-term-absence-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "junior-high-school-long-term-absence-difference-prefecture-gap",
+      "title": "中学の長期欠席は病気の中央値6.36倍、県別に比較",
+      "href": "/blog/junior-high-school-long-term-absence-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "junior-high-school-long-term-absence",
+        "junior-high-school-long-term-absent-students-illness-30-days-plus"
       ],
       "tagIds": []
     },
@@ -1084,6 +1318,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:juvenile-fraud-crime-arrestees-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "juvenile-fraud-crime-arrestees-difference-prefecture-gap",
+      "title": "少年の知能犯検挙人員、福島県は全体18位でも37位？",
+      "href": "/blog/juvenile-fraud-crime-arrestees-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "fraud-crime-arrestees",
+        "juvenile-fraud-crime-arrestees"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:juvenile-law-violators-guided-turnaround-year-prefecture-gap",
       "kind": "blog",
       "key": "juvenile-law-violators-guided-turnaround-year-prefecture-gap",
@@ -1092,6 +1339,45 @@
       "published": true,
       "rankingKeys": [
         "juvenile-law-violators-guided"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap",
+      "title": "少年保護事件の受入が近い県でも窃盗検挙は最大132人違う？",
+      "href": "/blog/juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "juvenile-protection-case-new-received-count",
+        "juvenile-theft-arrestees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:juvenile-serious-crime-arrestees-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "juvenile-serious-crime-arrestees-difference-prefecture-gap",
+      "title": "少年の凶悪犯検挙人員、少年以外の分は県でどう違う？",
+      "href": "/blog/juvenile-serious-crime-arrestees-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "juvenile-serious-crime-arrestees",
+        "serious-crime-arrestees"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:juvenile-theft-arrestees-similar-pairs-prefecture-gap",
+      "kind": "blog",
+      "key": "juvenile-theft-arrestees-similar-pairs-prefecture-gap",
+      "title": "少年の窃盗検挙が近い県でも総数に差が出る？",
+      "href": "/blog/juvenile-theft-arrestees-similar-pairs-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "juvenile-theft-arrestees",
+        "theft-arrestees"
       ],
       "tagIds": []
     },

@@ -449,6 +449,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:average-life-expectancy-female-20-difference-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:average-life-expectancy-female-20-top-prefecture-history",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:average-life-expectancy-female-20",
           "kind": "ranking"
         },
@@ -975,6 +983,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:dental-checkup-guidance-person-days-pregnant-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:dental-checkup-guidance-person-days-pregnant",
           "kind": "ranking"
         }
@@ -1042,6 +1054,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:digital-textbook-deployment-rate-junior-high-middle-half-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:digital-textbook-deployment-rate-junior-high",
           "kind": "ranking"
@@ -1975,6 +1995,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-count-plastic-surgery-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-clinic-count-plastic-surgery",
           "kind": "ranking"
         }
@@ -2011,6 +2035,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:general-furniture-group-consumption-expenditure-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-furniture-group-consumption-expenditure",
           "kind": "ranking"
@@ -3480,6 +3508,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:kagawa-kindergarten-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kindergarten-capacity-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:kindergarten-count-city-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -3489,6 +3525,14 @@
         },
         {
           "pageId": "blog:kindergarten-count-per-100k-3-5-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-kindergarten-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-kindergarten-count-municipalities",
           "kind": "blog"
         },
         {
@@ -3996,6 +4040,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:okinawa-moving-in-rate-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-fiscal-strength-index-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-employed-people-ratio-secondary-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:moving-in-rate",
           "kind": "municipality-ranking"
         },
@@ -4070,6 +4126,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:new-graduate-starting-salary-highschool-female-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:new-graduate-starting-salary-highschool-male-long-term-prefecture-gap",
           "kind": "blog"
@@ -4352,6 +4412,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:icu-bed-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:nicu-bed-count",
           "kind": "ranking"
         },
@@ -4543,6 +4607,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:child-welfare-facility-staff-count-excl-nursery-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nursery-capacity-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:nursery-teacher-count",
           "kind": "ranking"
         }
@@ -4581,6 +4653,22 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:occupation-personal-service-workers-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-personal-service-workers-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-personal-service-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-occupation-personal-service-workers-municipal-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:occupation-personal-service-workers",
           "kind": "municipality-ranking"
@@ -4969,6 +5057,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:paved-road-length-general-prefectural-road-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:paved-road-length-national-highway-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:paved-road-length-general-prefectural-road",
           "kind": "ranking"
@@ -5626,6 +5722,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:sales-private-electricity-gas-heat-water-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:sales-private-electricity-gas-heat-water",
           "kind": "municipality-ranking"
@@ -6424,6 +6524,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:induced-stillbirth-rate-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:stillbirths-rank-shift-basics",
           "kind": "blog"
@@ -7561,6 +7665,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:employment-insurance-job-seeker-benefit-amount-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:workers-compensation-insurance-benefit-amount-number-one-history-prefecture-gap",
           "kind": "blog"

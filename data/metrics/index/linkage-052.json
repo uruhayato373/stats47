@@ -30,6 +30,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:adult-general-class-lecture-count-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:adult-general-class-lecture-count",
           "kind": "ranking"
         }
@@ -211,6 +215,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:community-center-staff-full-time-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:community-center-staff-full-time",
           "kind": "ranking"
@@ -656,6 +664,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:chiba-donations-received-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:donations-received-municipal-municipal-concentration-prefecture-gap",
           "kind": "blog"
         },
@@ -665,6 +677,10 @@
         },
         {
           "pageId": "blog:donations-received-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-donations-received-municipal-municipal-gap",
           "kind": "blog"
         },
         {
@@ -878,6 +894,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:finance-insurance-private-establishments-municipal-concentration",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:finance-insurance-private-establishments-similar-pairs-prefecture-gap",
           "kind": "blog"
@@ -1298,6 +1318,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:fraud-crime-arrestees-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:juvenile-fraud-crime-arrestees-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fraud-crime-arrestees",
           "kind": "ranking"
         }
@@ -1676,6 +1704,18 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:cabbage-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:komatsuna-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:lettuce-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:green-onion-harvest-volume",
           "kind": "ranking"
         }
@@ -1981,6 +2021,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:high-school-count-public-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:high-school-count-public",
           "kind": "ranking"
@@ -2541,6 +2585,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:housing-charges-consumption-expenditure-peak-year-prefectures",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:housing-charges-consumption-expenditure",
           "kind": "ranking"
         }
@@ -2794,6 +2842,10 @@
         {
           "pageId": "area-theme:47000:household-assets-debt",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:housing-land-liabilities-two-or-more-person-four-groups-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:housing-land-liabilities-two-or-more-person-households-national-household-survey",
@@ -3295,6 +3347,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:main-households-with-employee-head-commute-60-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:main-households-with-employee-head-commute-60-90min",
           "kind": "municipality-ranking"
@@ -4182,6 +4238,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:okayama-municipal-bonds-outstanding-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-municipal-bonds-outstanding-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:municipal-bonds-outstanding",
           "kind": "municipality-ranking"
         },
@@ -4992,6 +5056,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:population-aged-65-plus-male-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:population-aged-5-male",
           "kind": "municipality-ranking"
         },
@@ -5401,6 +5469,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:psychiatric-hospital-assistant-nurse-count-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:psychiatric-hospital-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -5435,6 +5507,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:public-assistance-started-households-other-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:public-assistance-started-households-other",
           "kind": "ranking"
@@ -6204,6 +6280,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:mie-regular-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:part-time-workers-difference-prefecture-gap",
           "kind": "blog"
         },
@@ -6913,6 +6993,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:small-scale-nursery-enrolled-children-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:small-scale-nursery-enrolled-children",
           "kind": "ranking"
         },
@@ -7097,6 +7181,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:transport-postal-private-employees-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:transport-postal-private-employees-municipalities-per-capita",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:transport-postal-private-employees-similar-pairs-prefecture-gap",
           "kind": "blog"
@@ -7368,6 +7460,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:unlicensed-nursery-children-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:unlicensed-nursery-children-count",
           "kind": "ranking"
         },
@@ -7489,6 +7585,10 @@
         },
         {
           "pageId": "blog:waste-treated-total-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-waste-treated-total-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7639,6 +7739,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:yam-harvest-volume-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:yam-harvest-volume",
           "kind": "ranking"
         }
@@ -7673,6 +7777,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:youth-education-facility-count-top10-overlap-basics",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:youth-education-facility-count",
           "kind": "ranking"

@@ -34,6 +34,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:accommodation-food-services-private-net-value-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:accommodation-food-services-private-net-value-added",
           "kind": "municipality-ranking"
         },
@@ -325,6 +329,10 @@
       "consumers": [
         {
           "pageId": "blog:damaged-vacant-housing-ratio-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-damaged-vacant-housing-ratio-two-indicators",
           "kind": "blog"
         },
         {
@@ -775,6 +783,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-count-gynecology-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:general-clinic-count-obstetrics-gynecology-size-comparison-prefecture-gap",
           "kind": "blog"
         },
@@ -813,6 +825,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:food-retail-floor-area-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:general-merchandise-retail-floor-area",
           "kind": "ranking"
@@ -1769,6 +1785,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:landfill-disposal-site-capacity-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:landfill-disposal-site-capacity",
           "kind": "ranking"
         }
@@ -2231,6 +2251,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:low-cost-care-home-staff-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:low-cost-care-home-staff",
           "kind": "ranking"
         },
@@ -2271,6 +2295,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:main-households-with-employee-head-commute-under-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:main-households-with-employee-head",
           "kind": "municipality-ranking"
@@ -3154,6 +3182,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:university-students-national-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:national-university-student-ratio",
           "kind": "ranking"
         }
@@ -3734,6 +3766,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fukuoka-paid-nursing-home-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-paid-nursing-home-capacity-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:paid-nursing-home-capacity-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -3747,6 +3787,10 @@
         },
         {
           "pageId": "blog:paid-nursing-home-capacity-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-paid-nursing-home-capacity-municipalities",
           "kind": "blog"
         },
         {
@@ -3982,6 +4026,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:future-population-tokyo-paradox",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:projected-population-2030",
           "kind": "municipality-ranking"
         },
@@ -4206,7 +4254,15 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:public-assistance-aided-persons-living-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:public-assistance-nursing-beneficiaries-per-1000-middle-half-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:welfare-facility-staff-per-1000-on-assistance-four-groups-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -4516,6 +4572,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:chiba-septic-tank-flush-rate-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:non-flush-toilet-population-city-rank-shift-prefecture-gap",
           "kind": "blog"
         },
@@ -4571,6 +4631,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:sharing-household-members-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sharing-household-members",
           "kind": "ranking"
         }
@@ -4605,6 +4669,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:buddhist-believers-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:shinto-believers-count",
           "kind": "ranking"
@@ -5316,6 +5384,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:sleep-under-6hours-rate-12plus-four-groups-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sleep-under-6hours-rate-12plus",
           "kind": "ranking"
         },
@@ -5560,6 +5632,10 @@
         },
         {
           "pageId": "blog:spinach-consumption-quantity-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:spinach-consumption-quantity-long-term-growth-by-prefecture",
           "kind": "blog"
         },
         {
@@ -7578,6 +7654,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:private-life-insurance-in-force-amount-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:voluntary-auto-insurance-claims-paid-amount-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:voluntary-auto-insurance-claims-paid-amount",
           "kind": "ranking"

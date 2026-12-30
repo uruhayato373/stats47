@@ -376,6 +376,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:avg-general-household-size-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:avg-general-household-size",
           "kind": "ranking"
         }
@@ -1239,6 +1243,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:city-planning-expense-municipal-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:city-planning-expense-municipal",
           "kind": "municipality-ranking"
         },
@@ -1317,6 +1325,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:construction-mining-workers-from2010-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:construction-mining-workers-from2010",
           "kind": "ranking"
@@ -4552,6 +4564,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:icu-bed-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:icu-bed-count",
           "kind": "ranking"
         },
@@ -6833,6 +6849,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:population-age-7-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:population-age-7",
           "kind": "ranking"
         }
@@ -7536,6 +7556,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:sea-bream-consumption-expenditure-long-term-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:sea-bream-consumption-quantity-rank-shift-prefecture-gap",
           "kind": "blog"
         },
@@ -7631,6 +7655,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:special-needs-school-students-elementary-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:special-needs-school-students-elementary-division-public",
           "kind": "ranking"
@@ -7750,6 +7778,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:tatami-per-household-member-households-in-non-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:tatami-per-household-member-households-in-non-dwelling-building",
           "kind": "ranking"
@@ -8491,6 +8523,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:workers-agriculture-forestry-fishery-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:workers-agriculture-forestry-fishery",
           "kind": "municipality-ranking"
         },
@@ -8530,6 +8566,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:female-parttime-workers-count-upto2019-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-general-upto2019-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:workers-general-upto2019",
           "kind": "ranking"

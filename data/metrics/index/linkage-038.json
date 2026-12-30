@@ -639,11 +639,19 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:commuters-using-two-modes-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commuters-within-own-municipality-municipal-concentration-prefecture-gap",
           "kind": "blog"
         },
         {
           "pageId": "blog:commuters-within-own-municipality-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commuters-within-own-municipality-municipal-range",
           "kind": "blog"
         },
         {
@@ -1349,6 +1357,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nursing-care-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:domestic-services-group-consumption-expenditure",
           "kind": "ranking"
         }
@@ -1556,6 +1568,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:employees-pension-covered-establishment-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:employees-pension-covered-establishment-count",
           "kind": "ranking"
         }
@@ -1705,6 +1721,10 @@
       "consumers": [
         {
           "pageId": "blog:financial-assets-per-household-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:financial-assets-per-household-top-prefecture-history",
           "kind": "blog"
         },
         {
@@ -1876,6 +1896,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:golf-course-count-private-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:golf-course-count-private",
           "kind": "ranking"
         }
@@ -1978,6 +2002,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:day-service-users-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:home-care-support-users-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:home-visit-care-users-number-one-history-prefecture-gap",
           "kind": "blog"
@@ -2140,6 +2172,10 @@
       "consumers": [
         {
           "pageId": "blog:job-changers-employment-structure-survey-turnaround-year-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:job-leavers-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2603,6 +2639,18 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:national-health-insurance-consultation-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-health-insurance-medical-cost-count-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:national-health-insurance-medical-cost-treatment-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:national-health-insurance-consultation-rate",
           "kind": "municipality-ranking"
@@ -4856,6 +4904,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:protective-facility-capacity-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:protective-facility-residents-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:protective-facility-capacity",
           "kind": "ranking"
         },
@@ -6184,6 +6240,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sharing-household-members-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tatami-per-household-sharing-households-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:tatami-per-household-sharing-households",
           "kind": "ranking"
         }
@@ -6270,6 +6334,10 @@
         },
         {
           "pageId": "blog:total-dwellings-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-total-dwellings-municipal-gap",
           "kind": "blog"
         },
         {

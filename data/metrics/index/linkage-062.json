@@ -27,6 +27,22 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:actual-income-worker-households-difference-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:food-worker-households-difference-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:furniture-household-worker-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:transport-communication-worker-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:actual-income-worker-households",
           "kind": "municipality-ranking"
         },
@@ -1110,6 +1126,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:business-sideline-income-incl-agri-worker-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:business-sideline-income-worker-households",
           "kind": "municipality-ranking"
         },
@@ -1789,6 +1809,10 @@
         {
           "pageId": "area-theme:47000:retail-commerce",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:department-supermarket-apparel-sales-difference-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:department-supermarket-apparel-sales",
@@ -2591,6 +2615,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:hyogo-employed-persons-female-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:employed-persons-female",
           "kind": "municipality-ranking"
         },
@@ -3028,6 +3056,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-count-dermatology-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-clinic-count-dermatology",
           "kind": "ranking"
         }
@@ -3412,6 +3444,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:iwate-geriatric-health-facility-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-geriatric-health-facility-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:geriatric-health-facility-capacity",
           "kind": "municipality-ranking"
         },
@@ -3747,6 +3787,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:juvenile-protection-case-new-received-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:juvenile-protection-case-new-received-count",
           "kind": "ranking"
@@ -4619,6 +4663,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:neighborhood-park-area-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:neighborhood-park-area",
           "kind": "ranking"
         }
@@ -4685,6 +4733,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:chiba-nuclear-family-household-count-municipal-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:nuclear-family-household-count-top10-overlap-prefecture-gap",
           "kind": "blog"
@@ -5168,6 +5220,14 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:patient-survey-inpatients-lifestyle-disease-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:patient-survey-inpatients-total-facility-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:patient-survey-outpatients-total-facility-location",
           "kind": "ranking"
         }
@@ -5511,6 +5571,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:private-establishments-size-10-29-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:private-establishments-size-10-29",
           "kind": "municipality-ranking"
@@ -7643,7 +7707,19 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:akita-vs-yamagata-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:foreign-overnight-guests-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-vs-kumamoto-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-vs-mie-comparison",
           "kind": "blog"
         },
         {
@@ -7659,11 +7735,63 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:ishikawa-vs-fukui-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-vs-ehime-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-vs-saitama-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-vs-fukushima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-vs-kagoshima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-vs-nagano-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-vs-miyazaki-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-vs-hiroshima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-vs-hyogo-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:overnight-guests-inbound-recovery",
           "kind": "blog"
         },
         {
+          "pageId": "blog:saga-vs-nagasaki-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-vs-chiba-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-vs-kyoto-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:total-overnight-guests-foreign-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-vs-ishikawa-comparison",
           "kind": "blog"
         },
         {
@@ -8138,6 +8266,10 @@
       "consumers": [
         {
           "pageId": "blog:commuters-to-other-municipalities-male-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-workers-in-own-municipality-male-municipal-gap",
           "kind": "blog"
         },
         {

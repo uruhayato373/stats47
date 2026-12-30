@@ -89,6 +89,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:tottori-agriculture-forestry-fisheries-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:agriculture-forestry-fisheries-expense-municipal",
           "kind": "municipality-ranking"
         },
@@ -350,6 +354,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:annual-income-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:annual-income",
           "kind": "municipality-ranking"
@@ -1561,6 +1569,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:chinese-noodles-consumption-quantity-peak-year-prefectures",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:chinese-noodles-consumption-quantity-rank-shift-prefecture-gap",
           "kind": "blog"
@@ -2790,6 +2802,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:divorced-ratio-male-age-40-49-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:divorced-ratio-male-age-40-49",
           "kind": "ranking"
         },
@@ -3008,6 +3024,10 @@
       "consumers": [
         {
           "pageId": "blog:elderly-welfare-expenses-prefecture-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:prefecture-welfare-expense-growth-by-field",
           "kind": "blog"
         },
         {
@@ -3366,6 +3386,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:fire-hydrant-count-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:fire-hydrant-count",
           "kind": "ranking"
@@ -3873,6 +3897,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-passport-issuance-count-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-passport-issuance-count",
           "kind": "ranking"
         }
@@ -4270,6 +4298,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:home-visit-nursing-station-users-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:home-visit-nursing-station-users",
           "kind": "ranking"
@@ -5721,6 +5753,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:small-scale-nursery-enrolled-children-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:nursery-type-ece-center-enrolled-children",
           "kind": "municipality-ranking"
         },
@@ -5839,6 +5875,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:monthly-parking-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:other-parking-fee-consumption-expenditure-top-prefecture-history",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:other-parking-fee-consumption-expenditure",
           "kind": "ranking"
@@ -6888,6 +6932,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:nara-public-health-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:public-health-expense-municipal-difference-basics",
           "kind": "blog"
         },
@@ -6897,6 +6945,10 @@
         },
         {
           "pageId": "blog:public-health-expense-municipal-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:public-health-expense-municipal-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -7560,6 +7612,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:sales-private-wholesale-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sales-private-wholesale",
           "kind": "ranking"
         }
@@ -7698,6 +7754,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:tatami-per-household-sharing-households-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:tatami-per-person-main-households-long-term-prefecture-gap",
           "kind": "blog"
@@ -8694,6 +8754,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:vocational-school-students-specialized-course-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:vocational-school-students-upper-secondary-course",
           "kind": "ranking"
         }
@@ -8767,6 +8831,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:watermelon-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:watermelon-harvest-volume",
           "kind": "ranking"

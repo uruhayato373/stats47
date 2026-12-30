@@ -27,6 +27,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:age-specific-death-rate-0-4-per-1000",
           "kind": "ranking"
         }
@@ -533,6 +537,14 @@
           "kind": "area"
         },
         {
+          "pageId": "blog:aichi-vs-hyogo-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-vs-shizuoka-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:annual-precipitation-rainy-season-gap",
           "kind": "blog"
         },
@@ -545,7 +557,23 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:hokkaido-vs-fukuoka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-vs-okinawa-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-vs-saitama-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:maximum-temperature-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-vs-hiroshima-comparison",
           "kind": "blog"
         },
         {
@@ -557,7 +585,27 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:shiga-vs-kyoto-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:temperature-extremes-map",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-vs-gunma-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-vs-kochi-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-vs-kanagawa-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-vs-osaka-comparison",
           "kind": "blog"
         },
         {
@@ -1251,6 +1299,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:clerical-workers-from2010-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:clerical-workers-from2010",
           "kind": "ranking"
         }
@@ -1831,6 +1883,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:apartment-with-elevator-non-wooden-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:dwellings-with-elderly-equipment-bathroom-heater-dryer",
           "kind": "ranking"
         }
@@ -2254,6 +2310,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:fish-tsukudani-type2-consumption-expenditure-top-prefecture-history",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fish-tsukudani-type2-consumption-expenditure",
           "kind": "ranking"
         }
@@ -2329,6 +2389,18 @@
         },
         {
           "pageId": "blog:rooms-per-owner-occupied-dwelling-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:site-area-per-dwelling-detached-owner-occupied-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:site-area-per-dwelling-detached-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:site-area-per-dwelling-row-house-owner-occupied-four-groups-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2601,6 +2673,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-count-breast-surgery-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-hospital-count-breast-surgery",
           "kind": "ranking"
         }
@@ -2722,6 +2798,22 @@
         },
         {
           "pageId": "blog:miscellaneous-school-students-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-high-school-students-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-high-school-students-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-high-school-students-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-high-school-students-municipalities",
           "kind": "blog"
         },
         {
@@ -4408,6 +4500,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:paved-road-length-general-prefectural-road-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:paved-road-length-main-prefectural-road",
           "kind": "ranking"
@@ -6722,7 +6818,15 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:driver-license-holders-class1-semi-medium-under-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:traffic-accident-casualties-elderly-65plus-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:traffic-accident-casualties-infants-0-6-size-comparison-prefecture-gap",
           "kind": "blog"
         },
         {

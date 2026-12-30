@@ -97,6 +97,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:apartment-with-elevator-non-wooden-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:apartment-with-elevator-non-wooden",
           "kind": "ranking"
         }
@@ -410,6 +414,10 @@
         },
         {
           "pageId": "blog:residential-district-area-size-comparison-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:use-district-area-similar-pairs-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -841,6 +849,18 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:day-service-office-count-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:day-service-staff-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:home-visit-bathing-office-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:day-service-office-count",
           "kind": "ranking"
         }
@@ -1241,6 +1261,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:employed-persons-accommodation-food-services-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:employed-persons-accommodation-food-services-from2010",
           "kind": "ranking"
@@ -2769,6 +2793,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:general-hospital-assistant-nurse-count-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-clinic-assistant-nurse-count",
           "kind": "ranking"
         }
@@ -4053,6 +4081,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:other-womens-shirt-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-womens-shirt-consumption-expenditure",
           "kind": "ranking"
         }
@@ -4091,6 +4123,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:for-sale-housing-floor-area-starts-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:owner-housing-floor-area-starts-top10-overlap-prefecture-gap",
           "kind": "blog"
@@ -4143,6 +4179,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:miyazaki-paid-nursing-home-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:paid-nursing-home-count-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -4193,6 +4233,18 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:personal-services-entertainment-private-establishments-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personal-services-entertainment-private-establishments-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personal-services-entertainment-private-establishments-top100-municipalities",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:personal-services-entertainment-private-rank-shift-prefecture-gap",
           "kind": "blog"
@@ -5449,6 +5501,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:regional-co2-emissions-estimate",
           "kind": "ranking"
         },
@@ -5527,6 +5583,10 @@
       "consumers": [
         {
           "pageId": "blog:resident-registry-population-japanese-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:standardized-mortality-japanese-four-groups-basics",
           "kind": "blog"
         },
         {
@@ -7146,6 +7206,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:youth-class-lecture-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:youth-class-lecture-count",
           "kind": "ranking"

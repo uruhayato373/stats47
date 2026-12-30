@@ -552,6 +552,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:commercial-and-neighborhood-commercial-area-four-groups-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:commercial-and-neighborhood-commercial-area",
           "kind": "municipality-ranking"
         },
@@ -641,6 +645,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:chiba-commute-60min-plus-main-household-ratio-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commute-60min-plus-main-household-ratio-municipal-range-prefecture-gap",
           "kind": "blog"
         },
@@ -650,6 +658,14 @@
         },
         {
           "pageId": "blog:commute-60min-plus-main-household-ratio-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-census-population-change-5y-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-commute-60min-plus-main-household-ratio-two-indicators",
           "kind": "blog"
         },
         {
@@ -1467,6 +1483,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:hiroshima-death-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-death-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:population-decline-natural-or-migration",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:death-count",
           "kind": "municipality-ranking"
         },
@@ -1862,6 +1890,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:divorce-rate-per-1000-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:divorce-rate-per-1000",
           "kind": "ranking"
@@ -3416,6 +3448,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:ume-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:grape-harvest-volume",
           "kind": "ranking"
         }
@@ -3711,6 +3747,14 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:accommodation-food-services-private-net-value-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:information-communication-private-net-value-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:information-communication-private-net-value-added",
           "kind": "municipality-ranking"
@@ -4205,6 +4249,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:main-households-with-employee-head-commute-90min-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:main-households-with-employee-head-commute-90min-plus",
           "kind": "municipality-ranking"
@@ -5511,6 +5559,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:other-owned-dwellings-main-households-for-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:other-residential-land-holdings-main-households-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-owned-dwellings-main-households-for-rent",
           "kind": "ranking"
         }
@@ -5545,6 +5601,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:other-residential-land-holdings-main-households-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:other-residential-land-holdings-main-households",
           "kind": "ranking"
@@ -5931,6 +5991,14 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:private-life-insurance-in-force-amount-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-life-insurance-in-force-count-individual-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:private-life-insurance-in-force-amount",
           "kind": "ranking"
         }
@@ -5969,6 +6037,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:okinawa-property-income-municipal-municipal-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:property-income-municipal-size-comparison-basics",
           "kind": "blog"
@@ -6105,6 +6177,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:public-athletics-stadium-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:public-athletics-stadium-count",
           "kind": "ranking"
@@ -6693,6 +6769,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:accommodation-food-services-private-establishments-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:accommodation-food-services-private-establishments-top100-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:accommodation-food-services-private-sales-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -6713,6 +6797,54 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:agriculture-forestry-fisheries-private-sales-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:agriculture-forestry-fisheries-private-sales-top100-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:agriculture-forestry-private-employees-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-kindergarten-enrollment-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-local-tax-revenue-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-manufacturing-shipment-amount-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-nhi-insured-persons-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-primary-industry-workers-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aichi-wholesale-annual-sales-amount-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:akita-births-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:akita-japanese-movers-out-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:akita-restaurant-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:annual-sales-amount-similar-size-cities-basics",
           "kind": "blog"
         },
@@ -6721,7 +6853,35 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:aomori-cleaning-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-commuters-total-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-double-glazed-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-integrated-kindergarten-enrollment-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-municipal-tax-assessed-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-primary-industry-workers-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:apartment-dwellings-wooden-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:arrivals-from-abroad-foreign-municipalities-per-capita",
           "kind": "blog"
         },
         {
@@ -6745,6 +6905,30 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:chiba-commuters-to-other-prefecture-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chiba-detached-houses-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chiba-donations-received-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chiba-kei-car-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chiba-kindergarten-enrollment-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:chiba-nuclear-family-household-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:child-welfare-expense-municipal-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -6758,6 +6942,10 @@
         },
         {
           "pageId": "blog:cleaning-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:cleaning-expense-municipal-municipal-range",
           "kind": "blog"
         },
         {
@@ -6793,7 +6981,15 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:commute-by-bicycle-municipal-range",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commute-by-bicycle-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-bus-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -6801,7 +6997,27 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:commute-by-car-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-car-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-train-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-by-train-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commute-by-train-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:commute-on-foot-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -6825,6 +7041,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:commuters-within-own-municipality-municipal-range",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:company-executives-top100-municipalities-prefecture-gap",
           "kind": "blog"
         },
@@ -6838,6 +7058,14 @@
         },
         {
           "pageId": "blog:construction-private-employees-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:construction-private-establishments-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:construction-private-establishments-municipalities-per-capita",
           "kind": "blog"
         },
         {
@@ -6874,6 +7102,14 @@
         },
         {
           "pageId": "blog:disaster-recovery-project-expense-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dispatched-workers-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:dispatched-workers-municipalities-per-capita",
           "kind": "blog"
         },
         {
@@ -6946,6 +7182,14 @@
         },
         {
           "pageId": "blog:education-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ehime-kei-car-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ehime-public-nursery-facility-count-municipalities",
           "kind": "blog"
         },
         {
@@ -7037,6 +7281,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:employee-head-households-commute-90min-plus-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:employer-provided-dwellings-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -7078,6 +7326,74 @@
         },
         {
           "pageId": "blog:foreign-population-per-100k-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-civil-engineering-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-double-glazed-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-information-private-employees-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-owner-occupied-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukui-special-nursing-home-capacity-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-garbage-final-disposal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-manufacturing-shipment-amount-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-paid-nursing-home-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-rented-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-row-houses-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukuoka-tertiary-industry-workers-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-child-welfare-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-disaster-relief-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-kindergarten-enrollment-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-seismic-retrofit-owner-houses-since-2019-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:fukushima-single-mother-households-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7141,7 +7457,31 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:gifu-elderly-single-households-male-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-japanese-movers-out-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gifu-workers-in-own-municipality-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:golf-course-tax-grant-municipal-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-golf-course-tax-grant-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-retail-annual-sales-municipalities",
           "kind": "blog"
         },
         {
@@ -7154,6 +7494,74 @@
         },
         {
           "pageId": "blog:high-school-count-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-births-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-commercial-farm-households-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-death-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-japanese-movers-out-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-local-allocation-tax-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hiroshima-workers-in-own-municipality-male-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-civil-engineering-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-employed-persons-female-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-integrated-kindergarten-enrollment-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-manufacturing-private-establishments-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hyogo-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-arrivals-from-abroad-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-elementary-school-children-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-occupation-engineer-workers-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ibaraki-transport-postal-private-establishments-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7174,6 +7582,34 @@
         },
         {
           "pageId": "blog:integrated-kindergarten-enrollment-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ishikawa-integrated-kindergarten-enrollment-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ishikawa-municipal-general-administration-staff-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-geriatric-health-facility-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-manufacturing-shipment-amount-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-nursery-facility-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-physicians-in-medical-facilities-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:iwate-social-welfare-expense-municipal-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7217,6 +7653,78 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:kagawa-garbage-total-output-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-kindergarten-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-low-cost-care-home-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-minicar-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-public-hall-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-single-mother-households-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-welfare-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-agriculture-forestry-fisheries-private-sales-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-donations-received-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-elementary-school-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-solar-power-housing-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-waste-recycled-after-processing-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-commute-by-bus-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-public-assistance-purpose-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-restaurant-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:kei-car-count-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -7230,6 +7738,66 @@
         },
         {
           "pageId": "blog:kindergarten-enrollment-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-elementary-school-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-fire-service-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-paid-nursing-home-capacity-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-pharmacists-pharmacies-medical-facilities-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kochi-unoccupied-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kumamoto-disaster-recovery-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kumamoto-dwellings-built-2016-2020-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kumamoto-education-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kumamoto-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kumamoto-investment-expenditure-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kyoto-commute-by-car-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kyoto-private-establishments-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kyoto-special-nursing-home-capacity-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7305,6 +7873,22 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:manufacturing-private-employees-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-private-employees-top100-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-private-establishments-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-private-establishments-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:manufacturing-shipment-amount-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -7329,7 +7913,75 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:medical-welfare-private-employees-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-elderly-single-households-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-elderly-welfare-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-manufacturing-shipment-amount-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-regular-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-special-nursing-home-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:mie-taxable-income-total-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:minimum-housing-standard-households-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-double-glazed-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-dwellings-built-2011-2015-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-information-private-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyagi-japanese-movers-in-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-high-school-students-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-paid-nursing-home-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-physicians-in-medical-facilities-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-self-employed-and-family-workers-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7385,6 +8037,62 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nagano-garbage-total-output-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-local-bond-balance-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-medical-welfare-private-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-public-hall-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-solar-power-housing-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-clinics-with-beds-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-elementary-school-teachers-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-garbage-final-disposal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-local-allocation-tax-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-nhi-insured-persons-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-medical-welfare-private-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-public-health-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nara-retail-annual-sales-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:nhi-insured-persons-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -7394,6 +8102,54 @@
         },
         {
           "pageId": "blog:nhi-insured-persons-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-commute-by-car-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-construction-private-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-death-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-general-clinic-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-public-assistance-purpose-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-employees-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-employees-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-establishments-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-establishments-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-establishments-top100-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:non-agriculture-excl-public-private-sales-top100-municipalities",
           "kind": "blog"
         },
         {
@@ -7413,6 +8169,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:number-of-establishments-construction-top100-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:number-of-establishments-information-communication-top100-municipalities-prefecture-gap",
           "kind": "blog"
         },
@@ -7422,6 +8182,10 @@
         },
         {
           "pageId": "blog:number-of-establishments-medical-welfare-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:number-of-establishments-medical-welfare-top100-municipalities",
           "kind": "blog"
         },
         {
@@ -7441,6 +8205,42 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:occupation-engineer-workers-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-engineer-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-engineer-workers-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-personal-service-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-professional-workers-top100-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-security-workers-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-security-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-shop-owner-workers-municipal-range",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-shop-owner-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:occupation-skilled-workers-municipal-range-prefecture-gap",
           "kind": "blog"
         },
@@ -7449,11 +8249,87 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:occupation-skilled-workers-top100-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-teacher-clergy-workers-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:occupation-writer-artist-entertainer-workers-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:occupation-writer-artist-entertainer-workers-top100-municipalities-prefecture-gap",
           "kind": "blog"
         },
         {
           "pageId": "blog:occupied-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-clinics-with-beds-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-dwellings-built-2021-2023-sep-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-integrated-kindergarten-enrollment-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-local-tax-revenue-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-public-assistance-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-civil-engineering-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-elementary-school-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-kindergarten-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-municipal-bonds-outstanding-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-special-nursing-home-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-subsistence-farm-households-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-high-school-students-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-property-income-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-public-assistance-purpose-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-restaurant-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-single-mother-households-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7466,6 +8342,10 @@
         },
         {
           "pageId": "blog:ordinary-construction-expense-municipal-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-commute-by-bicycle-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7506,6 +8386,14 @@
         },
         {
           "pageId": "blog:per-taxpayer-taxable-income-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personal-services-entertainment-private-establishments-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:personal-services-entertainment-private-establishments-top100-municipalities",
           "kind": "blog"
         },
         {
@@ -7569,7 +8457,31 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:private-employees-individual-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-employees-individual-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:private-establishments-individual-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-establishments-individual-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-establishments-individual-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-establishments-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:private-establishments-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -7586,6 +8498,14 @@
         },
         {
           "pageId": "blog:production-age-population-ratio-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:professional-services-private-employees-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:professional-services-private-employees-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -7625,6 +8545,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:public-health-expense-municipal-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:public-nursery-enrolled-children-top100-municipalities-prefecture-gap",
           "kind": "blog"
         },
@@ -7649,7 +8573,15 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:public-ur-corporation-rented-dwellings-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:ratio-never-married-15-plus-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:real-estate-leasing-private-establishments-municipalities-per-capita",
           "kind": "blog"
         },
         {
@@ -7677,6 +8609,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:residence-20-years-plus-ratio-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:resident-registry-population-total-four-groups-basics",
           "kind": "blog"
         },
@@ -7698,6 +8634,14 @@
         },
         {
           "pageId": "blog:retail-employees-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:retail-private-establishments-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:retail-private-establishments-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -7730,6 +8674,34 @@
         },
         {
           "pageId": "blog:row-houses-wooden-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-clinics-with-beds-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-municipal-general-administration-staff-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-paid-nursing-home-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-single-mother-households-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-unoccupied-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-commute-by-car-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-education-expense-municipal-municipal-gap",
           "kind": "blog"
         },
         {
@@ -7782,6 +8754,38 @@
         },
         {
           "pageId": "blog:self-employed-and-family-workers-similar-size-cities-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-large-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-manufacturing-shipment-amount-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-single-person-households-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-taxpayer-count-income-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-dispatched-workers-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-elderly-single-households-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-garbage-total-output-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-kindergarten-count-municipalities",
           "kind": "blog"
         },
         {
@@ -7885,6 +8889,42 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:tochigi-civil-engineering-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-municipal-bonds-outstanding-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-physicians-in-medical-facilities-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-retail-annual-sales-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-births-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-hospital-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-kindergarten-enrollment-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokushima-pharmacist-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-manufacturing-establishments-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:total-dwellings-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -7898,6 +8938,62 @@
         },
         {
           "pageId": "blog:total-revenue-municipal-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-agriculture-forestry-fisheries-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-employed-persons-65plus-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-general-hospital-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-high-school-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-information-private-establishments-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-large-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-education-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-information-private-establishments-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-low-cost-care-home-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-public-hall-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:toyama-single-mother-households-1-child-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:transport-postal-private-employees-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:transport-postal-private-sales-top100-municipalities",
           "kind": "blog"
         },
         {
@@ -7929,6 +9025,34 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:wakayama-garbage-final-disposal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-general-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-junior-high-school-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-occupation-personal-service-workers-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-public-nursery-facility-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-total-dwellings-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:waste-per-capita-per-day-similar-size-cities-basics",
           "kind": "blog"
         },
@@ -7949,7 +9073,19 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:wholesale-retail-private-employees-similar-size-cities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:wholesale-retail-private-employees-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wholesale-retail-private-establishments-municipalities-per-capita",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wholesale-retail-private-sales-municipalities-per-capita",
           "kind": "blog"
         },
         {
@@ -7958,6 +9094,10 @@
         },
         {
           "pageId": "blog:wooden-dwellings-municipal-per-capita-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:workers-agriculture-forestry-fishery-similar-size-cities",
           "kind": "blog"
         },
         {
@@ -7978,6 +9118,62 @@
         },
         {
           "pageId": "blog:workers-in-own-municipality-municipal-range-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-dentists-in-medical-facilities-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-geriatric-health-facility-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-high-school-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-kindergarten-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamagata-retail-employees-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-high-school-students-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-hospital-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-kindergarten-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-low-cost-care-home-capacity-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-accommodation-food-services-private-sales-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-general-clinic-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-high-school-students-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-large-retail-store-count-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamanashi-waste-treated-total-municipal-gap",
           "kind": "blog"
         },
         {
@@ -8618,6 +9814,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:sheets-consumption-quantity-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:sheets-consumption-quantity",
           "kind": "ranking"
         }
@@ -8961,6 +10161,10 @@
         "per-child-student-special-support-school-expenditure-pref-municipal"
       ],
       "consumers": [
+        {
+          "pageId": "blog:special-support-school-expenses-prefecture-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:special-support-school-expenses-prefecture",
           "kind": "ranking"
@@ -9666,6 +10870,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:welfare-facility-staff-per-1000-on-assistance-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:welfare-facility-staff-per-1000-on-assistance",
           "kind": "ranking"

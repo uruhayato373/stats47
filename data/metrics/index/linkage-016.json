@@ -832,6 +832,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:bank-personal-deposit-long-term-growth-by-prefecture",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:bank-personal-deposit-rank-shift-prefecture-gap",
           "kind": "blog"
         },
@@ -1370,6 +1374,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:business-opening-base-establishments-difference-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:business-opening-establishments-size-comparison-prefecture-gap",
           "kind": "blog"
         },
@@ -1710,6 +1718,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nagasaki-clinics-with-beds-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-clinics-with-beds-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-clinics-with-beds-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:clinics-with-beds",
           "kind": "municipality-ranking"
         },
@@ -1793,6 +1813,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:construction-private-net-value-added-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:construction-private-net-value-added",
           "kind": "municipality-ranking"
@@ -2477,6 +2501,10 @@
         {
           "pageId": "area:47000",
           "kind": "area"
+        },
+        {
+          "pageId": "blog:age-specific-death-rate-0-4-per-1000-rank-shift-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "blog:crude-birth-rate-difference-prefecture-gap",
@@ -4451,6 +4479,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:household-members-with-65plus-rank-shift-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:household-members-with-65plus",
           "kind": "ranking"
         }
@@ -5219,6 +5251,14 @@
         {
           "pageId": "area-theme:47000:regional-transport",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:monthly-parking-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:monthly-parking-consumption-expenditure-top-prefecture-history",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:monthly-parking-consumption-expenditure",
@@ -5990,6 +6030,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:nursing-care-consumption-expenditure-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:nursing-care-consumption-expenditure",
           "kind": "ranking"
         },
@@ -6258,6 +6302,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:other-consumption-expenditure-worker-households-difference-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:other-consumption-expenditure-worker-households",
           "kind": "municipality-ranking"
@@ -6589,6 +6637,14 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:iwate-physicians-in-medical-facilities-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-physicians-in-medical-facilities-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:physicians-in-medical-facilities-municipal-per-capita-prefecture-gap",
           "kind": "blog"
         },
@@ -6606,6 +6662,10 @@
         },
         {
           "pageId": "blog:physicians-per-capita-life-expectancy-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tochigi-physicians-in-medical-facilities-municipalities",
           "kind": "blog"
         },
         {
@@ -7053,6 +7113,14 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:clerical-worker-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:production-process-worker-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:production-process-worker-rate",
           "kind": "ranking"
         },
@@ -7280,6 +7348,10 @@
         {
           "pageId": "area-theme:47000:public-assistance",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:protective-facility-staff-difference-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:protective-facility-staff",
@@ -7649,6 +7721,22 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:akita-public-sewer-housing-ratio-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:gunma-public-sewer-housing-ratio-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kanagawa-public-sewer-housing-ratio-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagasaki-public-sewer-housing-ratio-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:public-sewer-housing-ratio",
           "kind": "municipality-ranking"
         },
@@ -7854,7 +7942,19 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:hyogo-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagawa-retail-store-count-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:retail-store-count-vs-nurses-per-100k-population",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:wakayama-retail-store-count-municipal-gap",
           "kind": "blog"
         },
         {
@@ -8166,6 +8266,10 @@
         {
           "pageId": "area-theme:47000:agriculture-production",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:hokkaido-rice-yield-per-10a-municipal-gap",
+          "kind": "blog"
         },
         {
           "pageId": "blog:rice-harvest-volume-prefecture-gap",

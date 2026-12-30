@@ -1,8 +1,0 @@
-{
-  "kind": "scatter",
-  "xKey": "moving-in-excess-rate",
-  "yKey": "future-population-change-rate-2050",
-  "year": "x:2023/y:2050",
-  "pearsonR": 0.81,
-  "formula": "ピアソンの積率相関係数。47都道府県の点で計算した"
-}

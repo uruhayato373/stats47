@@ -2595,6 +2595,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:fire-station-count-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:fire-station-count",
           "kind": "ranking"
         },
@@ -3831,6 +3835,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:japan-health-insurance-society-japan-health-insurance-society-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-insured",
           "kind": "ranking"
         }
@@ -3866,6 +3874,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:juvenile-serious-crime-arrestees-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:juvenile-serious-crime-arrestees",
           "kind": "ranking"
         }
@@ -3897,6 +3909,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:late-elderly-insurance-premium-per-person-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:late-stage-elderly-medical-expenses-per-person-rank-shift-basics",
           "kind": "blog"
@@ -4380,6 +4396,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:non-consumption-expenditure-worker-households-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:non-consumption-expenditure-worker-households",
           "kind": "municipality-ranking"
@@ -5791,6 +5811,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:drinking-3plus-days-rate-20plus-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:smoking-rate-20plus-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -6528,6 +6552,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:mie-taxable-income-total-municipal-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:taxable-income-total-municipal-per-capita-prefecture-gap",
           "kind": "blog"
@@ -7451,6 +7479,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:voluntary-auto-insurance-penetration-passenger-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:voluntary-auto-insurance-penetration-passenger-injury",
           "kind": "ranking"
         }
@@ -7517,6 +7549,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:voter-list-registrants-five-year-change-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:voter-list-registrants",
           "kind": "ranking"

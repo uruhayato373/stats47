@@ -265,6 +265,31 @@
       "tagIds": []
     },
     {
+      "id": "blog:real-estate-leasing-private-establishments-municipal-concentration",
+      "kind": "blog",
+      "key": "real-estate-leasing-private-establishments-municipal-concentration",
+      "title": "不動産業の事業所、県内最大の市に何割が集まる?",
+      "href": "/blog/real-estate-leasing-private-establishments-municipal-concentration",
+      "published": true,
+      "rankingKeys": [
+        "real-estate-leasing-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:real-estate-leasing-private-establishments-municipalities-per-capita",
+      "kind": "blog",
+      "key": "real-estate-leasing-private-establishments-municipalities-per-capita",
+      "title": "不動産業の事業所数、人口当たりで見ると何が変わる？",
+      "href": "/blog/real-estate-leasing-private-establishments-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "real-estate-leasing-private-establishments",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:real-estate-leasing-private-establishments-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "real-estate-leasing-private-establishments-similar-pairs-prefecture-gap",
@@ -367,6 +392,19 @@
       "rankingKeys": [
         "recreation-goods-multi-person-households-kakei",
         "recreation-services-expenditure-multi-person-households-kakei"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:recreation-services-multi-person-households-top10-overlap-prefecture-gap",
+      "kind": "blog",
+      "key": "recreation-services-multi-person-households-top10-overlap-prefecture-gap",
+      "title": "教養娯楽サービス2位の香川県、別の指標では41位？",
+      "href": "/blog/recreation-services-multi-person-households-top10-overlap-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "recreation-services-expenditure-multi-person-households-kakei",
+        "recreation-services-multi-person-households"
       ],
       "tagIds": []
     },
@@ -544,6 +582,19 @@
       "rankingKeys": [
         "regional-co2-emissions-estimate",
         "regional-household-co2-emissions-estimate"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap",
+      "kind": "blog",
+      "key": "regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap",
+      "title": "CO₂排出量1位の東京都は産業のエネルギー消費で21位？",
+      "href": "/blog/regional-co2-emissions-estimate-vs-regional-industry-final-energy-consumption-four-groups-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "regional-co2-emissions-estimate",
+        "regional-industry-final-energy-consumption"
       ],
       "tagIds": []
     },
@@ -755,6 +806,32 @@
       "tagIds": []
     },
     {
+      "id": "blog:relatives-only-household-members-with-65plus-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "relatives-only-household-members-with-65plus-difference-prefecture-gap",
+      "title": "高齢者の親族のみ世帯は施設の8.20〜22.84倍",
+      "href": "/blog/relatives-only-household-members-with-65plus-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "institutional-household-members",
+        "relatives-only-household-members-with-65plus"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:relatives-only-households-size-comparison-prefecture-gap",
+      "kind": "blog",
+      "key": "relatives-only-households-size-comparison-prefecture-gap",
+      "title": "親族のみの世帯数は高齢夫婦のみの何倍？沖縄県は6.40倍",
+      "href": "/blog/relatives-only-households-size-comparison-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "elderly-couple-households",
+        "relatives-only-households"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:relaxation-avg-time-female-difference-prefecture-gap",
       "kind": "blog",
       "key": "relaxation-avg-time-female-difference-prefecture-gap",
@@ -840,6 +917,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:rent-per-tatami-company-housing-difference-prefecture-gap",
+      "kind": "blog",
+      "key": "rent-per-tatami-company-housing-difference-prefecture-gap",
+      "title": "給与住宅の畳家賃は民営借家より全県で安い？",
+      "href": "/blog/rent-per-tatami-company-housing-difference-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "rent-per-tatami-company-housing",
+        "rent-per-tatami-private-rented"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:rent-per-tatami-exclusive-dwellings-four-groups-prefecture-gap",
       "kind": "blog",
       "key": "rent-per-tatami-exclusive-dwellings-four-groups-prefecture-gap",
@@ -889,6 +979,18 @@
       "rankingKeys": [
         "rent-per-tatami-private-rented",
         "rent-per-tatami-public-rented"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:rental-car-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "rental-car-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "レンタカー・カーシェア支出、福島市の急増は本物か？",
+      "href": "/blog/rental-car-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "rental-car-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -1034,6 +1136,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:residence-20-years-plus-ratio-similar-size-cities",
+      "kind": "blog",
+      "key": "residence-20-years-plus-ratio-similar-size-cities",
+      "title": "同じ規模の市でも長く住む人の割合は1.9倍違う",
+      "href": "/blog/residence-20-years-plus-ratio-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "residence-20-years-plus-ratio",
+        "resident-registry-population-total"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:residence-20-years-plus-ratio-top100-municipalities-prefecture-gap",
       "kind": "blog",
       "key": "residence-20-years-plus-ratio-top100-municipalities-prefecture-gap",
@@ -1042,6 +1157,19 @@
       "published": true,
       "rankingKeys": [
         "residence-20-years-plus-ratio"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:residence-since-birth-ratio-rank-shift-prefecture-gap",
+      "kind": "blog",
+      "key": "residence-since-birth-ratio-rank-shift-prefecture-gap",
+      "title": "ずっと同じ場所に住む人が多い県は、入れ替わりが少ない？",
+      "href": "/blog/residence-since-birth-ratio-rank-shift-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "residence-since-birth-ratio",
+        "residence-under-5-years-ratio"
       ],
       "tagIds": []
     },
@@ -1302,6 +1430,18 @@
       "tagIds": []
     },
     {
+      "id": "blog:residential-telephone-subscriptions-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "residential-telephone-subscriptions-five-year-change-prefecture-gap",
+      "title": "住宅電話の加入数、5年で全47都道府県が減少？",
+      "href": "/blog/residential-telephone-subscriptions-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "residential-telephone-subscriptions"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:restaurant-count-municipal-concentration-prefecture-gap",
       "kind": "blog",
       "key": "restaurant-count-municipal-concentration-prefecture-gap",
@@ -1444,7 +1584,7 @@
       "id": "blog:retail-establishments-by-prefecture",
       "kind": "blog",
       "key": "retail-establishments-by-prefecture",
-      "title": "高知が「お店の多い県」で東京を超える──小売業の商業密度、絶対数と逆転する真因 (2021)",
+      "title": "高知が「お店の多い県」で東京を超える",
       "href": "/blog/retail-establishments-by-prefecture",
       "published": true,
       "rankingKeys": [
@@ -1500,6 +1640,19 @@
       "tagIds": []
     },
     {
+      "id": "blog:retail-private-establishments-municipalities-per-capita",
+      "kind": "blog",
+      "key": "retail-private-establishments-municipalities-per-capita",
+      "title": "小売の事業所数、総数1位の大阪市は人口当たりで447位？",
+      "href": "/blog/retail-private-establishments-municipalities-per-capita",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
+        "retail-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
       "id": "blog:retail-private-establishments-similar-pairs-prefecture-gap",
       "kind": "blog",
       "key": "retail-private-establishments-similar-pairs-prefecture-gap",
@@ -1508,6 +1661,19 @@
       "published": true,
       "rankingKeys": [
         "manufacturing-private-establishments",
+        "retail-private-establishments"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:retail-private-establishments-similar-size-cities",
+      "kind": "blog",
+      "key": "retail-private-establishments-similar-size-cities",
+      "title": "同じ人口10万人台の市で小売事業所数は3.2倍違う",
+      "href": "/blog/retail-private-establishments-similar-size-cities",
+      "published": true,
+      "rankingKeys": [
+        "resident-registry-population-total",
         "retail-private-establishments"
       ],
       "tagIds": []
@@ -1679,10 +1845,11 @@
       "id": "blog:rice-harvest-volume-prefecture-gap",
       "kind": "blog",
       "key": "rice-harvest-volume-prefecture-gap",
-      "title": "日本の米作はなぜ東北・北陸に集中するのか",
+      "title": "東北・北陸に米作りが多い理由、どこまで言える?",
       "href": "/blog/rice-harvest-volume-prefecture-gap",
       "published": true,
       "rankingKeys": [
+        "cultivated-area",
         "rice-cultivated-area",
         "rice-harvest-volume",
         "rice-yield-per-10a"
@@ -1692,7 +1859,7 @@
         "tag:t-1aac8b956f80",
         "tag:t-7ab4225df7fc",
         "tag:t-0ac94159cb69",
-        "tag:t-5e7ebd86f19a"
+        "tag:agriculture"
       ]
     },
     {
@@ -1772,6 +1939,18 @@
       "published": true,
       "rankingKeys": [
         "rice-yield-per-10a"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:ritual-goods-tombstone-consumption-expenditure-five-year-change-prefecture-gap",
+      "kind": "blog",
+      "key": "ritual-goods-tombstone-consumption-expenditure-five-year-change-prefecture-gap",
+      "title": "祭具・墓石への支出、1位は最下位の28.71倍",
+      "href": "/blog/ritual-goods-tombstone-consumption-expenditure-five-year-change-prefecture-gap",
+      "published": true,
+      "rankingKeys": [
+        "ritual-goods-tombstone-consumption-expenditure"
       ],
       "tagIds": []
     },
@@ -2345,6 +2524,30 @@
       "rankingKeys": [
         "floor-area-per-owner-occupied-dwelling",
         "rooms-per-owner-occupied-dwelling"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:root-vegetables-group-consumption-expenditure-turnaround-year-prefectures",
+      "kind": "blog",
+      "key": "root-vegetables-group-consumption-expenditure-turnaround-year-prefectures",
+      "title": "根菜への支出は25年で増えた？中央値の最低は2019年",
+      "href": "/blog/root-vegetables-group-consumption-expenditure-turnaround-year-prefectures",
+      "published": true,
+      "rankingKeys": [
+        "root-vegetables-group-consumption-expenditure"
+      ],
+      "tagIds": []
+    },
+    {
+      "id": "blog:root-vegetables-group-consumption-quantity-long-term-growth-by-prefecture",
+      "kind": "blog",
+      "key": "root-vegetables-group-consumption-quantity-long-term-growth-by-prefecture",
+      "title": "根菜の購入量は18年でどこまで減ったのか？",
+      "href": "/blog/root-vegetables-group-consumption-quantity-long-term-growth-by-prefecture",
+      "published": true,
+      "rankingKeys": [
+        "root-vegetables-group-consumption-quantity"
       ],
       "tagIds": []
     },

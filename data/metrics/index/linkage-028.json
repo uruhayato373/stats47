@@ -1712,6 +1712,18 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:elementary-school-count-public-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-pupils-public-peak-year-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-pupils-public-similar-pairs-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:elementary-school-pupils-public",
           "kind": "ranking"
         }
@@ -1777,6 +1789,10 @@
         },
         {
           "pageId": "blog:elementary-school-within-1km-household-ratio-top100-municipalities-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:nagano-census-population-change-rate-5y-two-indicators",
           "kind": "blog"
         },
         {
@@ -2009,6 +2025,10 @@
         },
         {
           "pageId": "blog:employed-people-ratio-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-employed-people-ratio-two-indicators",
           "kind": "blog"
         },
         {
@@ -2436,6 +2456,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:wholesale-private-establishments-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:fisheries-private-establishments",
           "kind": "municipality-ranking"
         },
@@ -2750,6 +2774,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:general-clinic-bed-count-public-interest-medical-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:general-clinic-bed-count-public-interest-medical-institutions",
           "kind": "ranking"
         }
@@ -2969,6 +2997,10 @@
         },
         {
           "pageId": "blog:high-school-graduates-employed-size-comparison-basics",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-high-school-graduates-employed-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -3698,6 +3730,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:juvenile-fraud-crime-arrestees-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:juvenile-fraud-crime-arrestees",
           "kind": "ranking"
         }
@@ -3990,6 +4026,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:land-house-debt-repayment-worker-households-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:land-house-debt-repayment-worker-households",
           "kind": "municipality-ranking"
         },
@@ -4263,6 +4303,10 @@
         {
           "pageId": "area-theme:47000:health-checkups",
           "kind": "area-theme"
+        },
+        {
+          "pageId": "blog:mammography-hospital-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
         },
         {
           "pageId": "ranking:mammography-hospital-count",
@@ -5503,6 +5547,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:pachinko-shop-density-per-10k-vs-production-age-population-ratio-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:pachinko-shop-density-per-10k",
           "kind": "ranking"
         },
@@ -5979,6 +6027,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:private-employees-size-5-9-similar-pairs-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-employees-size-5-9",
           "kind": "municipality-ranking"
         },
@@ -6140,6 +6192,10 @@
         "secondary-activity-avg-time-male-age-75plus"
       ],
       "consumers": [
+        {
+          "pageId": "blog:secondary-activity-avg-time-male-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:secondary-activity-avg-time-male",
           "kind": "ranking"
@@ -6465,6 +6521,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:short-stay-recuperation-users-geriatric-health-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:short-stay-recuperation-users-geriatric-health-facility",
           "kind": "ranking"
@@ -6992,6 +7052,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:welfare-office-public-assistance-application-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:welfare-office-public-assistance-applications-per-1000-households-turnaround-year-prefecture-gap",
           "kind": "blog"
         },
@@ -7501,11 +7565,27 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:chiba-commute-60min-plus-main-household-ratio-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:children-more-than-elderly-muni",
           "kind": "blog"
         },
         {
           "pageId": "blog:elementary-school-children-count",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ishikawa-young-population-ratio-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:kagoshima-vacant-housing-rate-for-rent-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okayama-general-clinic-count-per-100k-two-indicators",
           "kind": "blog"
         },
         {
@@ -7526,6 +7606,14 @@
         },
         {
           "pageId": "blog:sex-young-population-ratio-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-young-population-ratio-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shizuoka-young-population-ratio-municipal-gap",
           "kind": "blog"
         },
         {

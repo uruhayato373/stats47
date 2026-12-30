@@ -1055,6 +1055,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:commute-by-bicycle-municipal-range",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:commute-by-bicycle-prefecture-gap",
           "kind": "blog"
         },
@@ -1072,6 +1076,10 @@
         },
         {
           "pageId": "blog:commute-on-foot-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:osaka-commute-by-bicycle-municipal-gap",
           "kind": "blog"
         },
         {
@@ -1582,6 +1590,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:mammography-hospital-count-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:delivery-hospital-count",
           "kind": "ranking"
         },
@@ -1622,6 +1634,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:dental-guidance-person-days-pregnant-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:dental-guidance-person-days-pregnant",
           "kind": "ranking"
@@ -1762,6 +1778,10 @@
       "consumers": [
         {
           "pageId": "blog:elementary-school-classes-change-direction-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:elementary-school-expenses-prefecture-rank-shift-prefecture-gap",
           "kind": "blog"
         },
         {
@@ -2072,6 +2092,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:nagasaki-elementary-school-teachers-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:school-teacher-annual-income",
           "kind": "blog"
         },
@@ -2308,6 +2332,10 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:ehime-employed-people-ratio-secondary-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:employed-people-ratio-primary-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
@@ -2332,11 +2360,31 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:gunma-employed-people-ratio-secondary-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:ishikawa-employed-people-ratio-secondary-two-indicators",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:per-capita-income-gap",
           "kind": "blog"
         },
         {
+          "pageId": "blog:saga-employed-people-ratio-secondary-municipal-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:secondary-industry-workers-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shimane-employed-people-ratio-secondary-two-indicators",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:yamaguchi-employed-people-ratio-secondary-two-indicators",
           "kind": "blog"
         },
         {
@@ -3006,6 +3054,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:for-sale-housing-floor-area-starts-size-comparison-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "municipality-ranking:for-sale-housing-floor-area-starts",
           "kind": "municipality-ranking"
@@ -5681,6 +5733,18 @@
           "kind": "blog"
         },
         {
+          "pageId": "blog:manufacturing-private-employees-municipal-concentration",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-private-employees-similar-size-cities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:manufacturing-private-employees-top100-municipalities",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:private-employees-company-four-groups-prefecture-gap",
           "kind": "blog"
         },
@@ -7023,6 +7087,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:other-living-expenditure-total-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:other-living-expenditure-total",
           "kind": "ranking"
         }
@@ -7665,6 +7733,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:crime-prevention-volunteer-member-count-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:police-officer-count-rank-shift-prefecture-gap",
           "kind": "blog"
@@ -8362,6 +8434,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:private-establishments-size-1-4-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "municipality-ranking:private-establishments-size-1-4",
           "kind": "municipality-ranking"
         },
@@ -8446,6 +8522,18 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:kanagawa-public-assistance-purpose-expense-municipal-municipalities",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-public-assistance-purpose-expense-municipal-municipal-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:okinawa-public-assistance-purpose-expense-municipal-municipalities",
+          "kind": "blog"
+        },
         {
           "pageId": "blog:public-assistance-expense-municipal-rank-shift-basics",
           "kind": "blog"
@@ -8856,6 +8944,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "blog:secondary-activity-avg-time-unemployed-male-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:secondary-activity-avg-time-unemployed-male",
           "kind": "ranking"
         }
@@ -8960,6 +9052,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:social-education-supervisors-difference-prefecture-gap",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:social-education-supervisors-full-time-peak-year-prefecture-gap",
           "kind": "blog"
         },
@@ -9044,6 +9140,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "blog:burdock-harvest-volume-top10-overlap-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:spinach-harvest-volume",
           "kind": "ranking"
@@ -9365,6 +9465,10 @@
       ],
       "consumers": [
         {
+          "pageId": "blog:tertiary-activity-avg-time-male-similar-pairs-basics",
+          "kind": "blog"
+        },
+        {
           "pageId": "ranking:tertiary-activity-avg-time-male",
           "kind": "ranking"
         }
@@ -9593,6 +9697,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:hearing-impairment-teachers-public-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:junior-college-teachers-similar-pairs-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:university-teachers",
           "kind": "ranking"
@@ -9909,11 +10021,67 @@
           "kind": "area-theme"
         },
         {
+          "pageId": "blog:aichi-vs-shizuoka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:akita-vs-yamagata-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:aomori-vs-iwate-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-vs-fukuoka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:hokkaido-vs-okinawa-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:housing-expenditure-ratio-multi-person-top10-overlap-prefecture-gap",
           "kind": "blog"
         },
         {
+          "pageId": "blog:ibaraki-vs-tochigi-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:miyazaki-vs-kagoshima-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:niigata-vs-nagano-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:oita-vs-miyazaki-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saga-vs-nagasaki-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:saitama-vs-chiba-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:shiga-vs-nara-comparison",
+          "kind": "blog"
+        },
+        {
           "pageId": "blog:solar-panel-housing-rate-four-groups-prefecture-gap",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tokyo-vs-osaka-comparison",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:tottori-vs-shimane-comparison",
           "kind": "blog"
         },
         {
@@ -10495,6 +10663,14 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "blog:women-class-lecture-count-peak-year-prefectures",
+          "kind": "blog"
+        },
+        {
+          "pageId": "blog:women-class-lecture-count-rank-shift-prefecture-gap",
+          "kind": "blog"
+        },
         {
           "pageId": "ranking:women-class-lecture-count",
           "kind": "ranking"
