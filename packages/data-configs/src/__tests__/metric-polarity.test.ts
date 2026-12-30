@@ -12,6 +12,7 @@ import {
   MIN_POLARITY_COVERAGE,
   findMetricPolarity,
 } from "../../../../data/metrics/policy/polarity";
+import { ESTAT_SURVEY_GAP_POLARITY } from "../../../../data/metrics/policy/polarity-estat-survey-gaps";
 import { listAllMetrics } from "../registry";
 
 const keys = new Set(listAllMetrics().map((m) => m.key));
@@ -41,6 +42,13 @@ describe("極性カタログ", () => {
 
   it("★カバレッジのラチェット (減らさない)", () => {
     expect(Object.keys(METRIC_POLARITY).length).toBeGreaterThanOrEqual(MIN_POLARITY_COVERAGE);
+  });
+
+  it("★分けたファイルの key を本体に書いていない (本体が黙って上書きする)", () => {
+    const overridden = Object.keys(ESTAT_SURVEY_GAP_POLARITY).filter(
+      (key) => METRIC_POLARITY[key] !== ESTAT_SURVEY_GAP_POLARITY[key],
+    );
+    expect(overridden).toEqual([]);
   });
 
   it("収載と除外が重複しない", () => {

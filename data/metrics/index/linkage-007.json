@@ -819,6 +819,45 @@
       "themes": []
     },
     {
+      "metricKey": "carport-price",
+      "pageId": null,
+      "title": "カーポートの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03106",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "592d07e7c2a8b3ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:carport-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cleaning-shop-count-per-100k",
       "pageId": "ranking:cleaning-shop-count-per-100k",
       "title": "クリーニング業数",
@@ -2148,6 +2187,58 @@
       "themes": []
     },
     {
+      "metricKey": "divorce-rate-cohabitation-under-5-years",
+      "pageId": null,
+      "title": "同居5年未満の離婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003412072",
+          "filters": {
+            "cdCat01": "00100",
+            "cdCat03": "00100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003412072",
+          "cdCat01": "00100",
+          "cdCat03": "00100"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "00110"
+            ],
+            "denominatorCodes": [
+              "00110",
+              "00170",
+              "00180",
+              "00190",
+              "00200",
+              "00210",
+              "00220",
+              "00230"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "37ae8e4ab7ea8635"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorce-rate-cohabitation-under-5-years",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-built-1971-1980",
       "pageId": "ranking:dwellings-built-1971-1980",
       "title": "建築時期別住宅数",
@@ -2476,6 +2567,45 @@
       "themes": []
     },
     {
+      "metricKey": "elderly-day-care-fee",
+      "pageId": null,
+      "title": "通所介護（デイサービス）の利用料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09915"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09915",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ae7d76b1ef5d84c8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-day-care-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employee-ratio-100-299-employee-establishments-private",
       "pageId": "ranking:employee-ratio-100-299-employee-establishments-private",
       "title": "100〜299人事業所の従業者割合",
@@ -2590,6 +2720,58 @@
       "themes": []
     },
     {
+      "metricKey": "entertainment-venue-attendant-annual-income",
+      "pageId": null,
+      "title": "娯楽施設の接客員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1406"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1406"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "428f61451f5e465c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:entertainment-venue-attendant-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "environmental-sanitation-expenses-prefecture",
       "pageId": "ranking:environmental-sanitation-expenses-prefecture",
       "title": "環境衛生費",
@@ -2627,6 +2809,133 @@
         },
         {
           "pageId": "ranking:environmental-sanitation-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "exterior-wall-painting-fee",
+      "pageId": null,
+      "title": "外壁塗装費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03178"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03178",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e2c0d3da64da5fb5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:exterior-wall-painting-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fabricated-metal-manufacturing-value-added",
+      "pageId": null,
+      "title": "金属製品製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "24"
+          }
+        },
+        "derived": true,
+        "configHash": "41eed85c1686f6ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fabricated-metal-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farm-restaurant-sales-per-business",
+      "pageId": null,
+      "title": "農家レストラン1事業体当たりの売上",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004038822",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004038822",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "99089bc934503456"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farm-restaurant-sales-per-business",
           "kind": "ranking"
         }
       ],
@@ -3263,6 +3572,44 @@
       "themes": [
         "retail-commerce"
       ]
+    },
+    {
+      "metricKey": "foreign-population-thailand",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445246",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "104",
+            "cdCat03": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445246",
+          "cdCat01": "0",
+          "cdCat02": "104",
+          "cdCat03": "00"
+        },
+        "derived": false,
+        "configHash": "bddab0cb0611130e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-population-thailand",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "foreign-resident-count-per-100k",
@@ -7920,6 +8267,45 @@
       "themes": []
     },
     {
+      "metricKey": "non-jr-work-commuter-pass-fee",
+      "pageId": null,
+      "title": "JR以外の鉄道の通勤定期代",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07699"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07699",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4c9ed6b6e5502489"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-jr-work-commuter-pass-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "occupation-shop-owner-workers",
       "pageId": "ranking:occupation-shop-owner-workers",
       "title": "職業別就業者数",
@@ -8275,6 +8661,57 @@
         },
         {
           "pageId": "ranking:per-capita-elderly-welfare-expenditure-65plus-pref-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "petroleum-coal-manufacturing-employee-count",
+      "pageId": null,
+      "title": "石油・石炭製品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "17",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "edf29631f831405a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:petroleum-coal-manufacturing-employee-count",
           "kind": "ranking"
         }
       ],
@@ -9614,6 +10051,45 @@
       ]
     },
     {
+      "metricKey": "sencha-green-tea-leaf-price",
+      "pageId": null,
+      "title": "緑茶（煎茶）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01902",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "46f9c6d95e347de8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sencha-green-tea-leaf-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "service-industry-sales-total",
       "pageId": "ranking:service-industry-sales-total",
       "title": "サービス産業の売上高",
@@ -10499,6 +10975,57 @@
       "themes": []
     },
     {
+      "metricKey": "textile-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "繊維工業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "11",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "f25defb664a20011"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:textile-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "training-gym-public",
       "pageId": "ranking:training-gym-public",
       "title": "トレーニング場数",
@@ -10532,6 +11059,56 @@
         },
         {
           "pageId": "ranking:training-gym-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "transport-equipment-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "輸送用機械製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "31"
+          }
+        },
+        "derived": true,
+        "configHash": "3fd7207d5ef12800"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:transport-equipment-manufacturing-shipment-amount",
           "kind": "ranking"
         }
       ],
@@ -10872,6 +11449,44 @@
         },
         {
           "pageId": "ranking:two-wheeled-light-vehicle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "warabi-production",
+      "pageId": null,
+      "title": "わらびの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042785",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042785",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "ab775adf8413d6b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:warabi-production",
           "kind": "ranking"
         }
       ],

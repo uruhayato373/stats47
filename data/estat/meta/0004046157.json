@@ -1,0 +1,381 @@
+{
+ "statsDataId": "0004046157",
+ "title": "耕地面積及び耕地の拡張・かい廃面積（2024年２月27日公表） 耕地の拡張・かい廃面積",
+ "statName": "作物統計調査",
+ "govOrg": "農林水産省",
+ "surveyDate": "202301-202312",
+ "overallTotalNumber": 558,
+ "dimensions": [
+  {
+   "id": "cat01",
+   "name": "(F001-r05-2-001)全国農業地域・都道府県",
+   "valueCount": 62,
+   "sampleValues": [
+    {
+     "code": "1001",
+     "name": "全国",
+     "unit": null
+    },
+    {
+     "code": "1002",
+     "name": "（全国農業地域）_北海道",
+     "unit": null
+    },
+    {
+     "code": "1003",
+     "name": "（全国農業地域）_都府県",
+     "unit": null
+    },
+    {
+     "code": "1004",
+     "name": "（全国農業地域）_東北",
+     "unit": null
+    },
+    {
+     "code": "1005",
+     "name": "（全国農業地域）_北陸",
+     "unit": null
+    },
+    {
+     "code": "1006",
+     "name": "（全国農業地域）_関東・東山",
+     "unit": null
+    },
+    {
+     "code": "1007",
+     "name": "（全国農業地域）_東海",
+     "unit": null
+    },
+    {
+     "code": "1008",
+     "name": "（全国農業地域）_近畿",
+     "unit": null
+    },
+    {
+     "code": "1009",
+     "name": "（全国農業地域）_中国",
+     "unit": null
+    },
+    {
+     "code": "1010",
+     "name": "（全国農業地域）_四国",
+     "unit": null
+    },
+    {
+     "code": "1011",
+     "name": "（全国農業地域）_九州",
+     "unit": null
+    },
+    {
+     "code": "1012",
+     "name": "（全国農業地域）_沖縄",
+     "unit": null
+    },
+    {
+     "code": "1013",
+     "name": "（都道府県）_北海道",
+     "unit": null
+    },
+    {
+     "code": "1014",
+     "name": "（都道府県）_青森",
+     "unit": null
+    },
+    {
+     "code": "1015",
+     "name": "（都道府県）_岩手",
+     "unit": null
+    },
+    {
+     "code": "1016",
+     "name": "（都道府県）_宮城",
+     "unit": null
+    },
+    {
+     "code": "1017",
+     "name": "（都道府県）_秋田",
+     "unit": null
+    },
+    {
+     "code": "1018",
+     "name": "（都道府県）_山形",
+     "unit": null
+    },
+    {
+     "code": "1019",
+     "name": "（都道府県）_福島",
+     "unit": null
+    },
+    {
+     "code": "1020",
+     "name": "（都道府県）_茨城",
+     "unit": null
+    },
+    {
+     "code": "1021",
+     "name": "（都道府県）_栃木",
+     "unit": null
+    },
+    {
+     "code": "1022",
+     "name": "（都道府県）_群馬",
+     "unit": null
+    },
+    {
+     "code": "1023",
+     "name": "（都道府県）_埼玉",
+     "unit": null
+    },
+    {
+     "code": "1024",
+     "name": "（都道府県）_千葉",
+     "unit": null
+    },
+    {
+     "code": "1025",
+     "name": "（都道府県）_東京",
+     "unit": null
+    },
+    {
+     "code": "1026",
+     "name": "（都道府県）_神奈川",
+     "unit": null
+    },
+    {
+     "code": "1027",
+     "name": "（都道府県）_新潟",
+     "unit": null
+    },
+    {
+     "code": "1028",
+     "name": "（都道府県）_富山",
+     "unit": null
+    },
+    {
+     "code": "1029",
+     "name": "（都道府県）_石川",
+     "unit": null
+    },
+    {
+     "code": "1030",
+     "name": "（都道府県）_福井",
+     "unit": null
+    },
+    {
+     "code": "1031",
+     "name": "（都道府県）_山梨",
+     "unit": null
+    },
+    {
+     "code": "1032",
+     "name": "（都道府県）_長野",
+     "unit": null
+    },
+    {
+     "code": "1033",
+     "name": "（都道府県）_岐阜",
+     "unit": null
+    },
+    {
+     "code": "1034",
+     "name": "（都道府県）_静岡",
+     "unit": null
+    },
+    {
+     "code": "1035",
+     "name": "（都道府県）_愛知",
+     "unit": null
+    },
+    {
+     "code": "1036",
+     "name": "（都道府県）_三重",
+     "unit": null
+    },
+    {
+     "code": "1037",
+     "name": "（都道府県）_滋賀",
+     "unit": null
+    },
+    {
+     "code": "1038",
+     "name": "（都道府県）_京都",
+     "unit": null
+    },
+    {
+     "code": "1039",
+     "name": "（都道府県）_大阪",
+     "unit": null
+    },
+    {
+     "code": "1040",
+     "name": "（都道府県）_兵庫",
+     "unit": null
+    },
+    {
+     "code": "1041",
+     "name": "（都道府県）_奈良",
+     "unit": null
+    },
+    {
+     "code": "1042",
+     "name": "（都道府県）_和歌山",
+     "unit": null
+    },
+    {
+     "code": "1043",
+     "name": "（都道府県）_鳥取",
+     "unit": null
+    },
+    {
+     "code": "1044",
+     "name": "（都道府県）_島根",
+     "unit": null
+    },
+    {
+     "code": "1045",
+     "name": "（都道府県）_岡山",
+     "unit": null
+    },
+    {
+     "code": "1046",
+     "name": "（都道府県）_広島",
+     "unit": null
+    },
+    {
+     "code": "1047",
+     "name": "（都道府県）_山口",
+     "unit": null
+    },
+    {
+     "code": "1048",
+     "name": "（都道府県）_徳島",
+     "unit": null
+    },
+    {
+     "code": "1049",
+     "name": "（都道府県）_香川",
+     "unit": null
+    },
+    {
+     "code": "1050",
+     "name": "（都道府県）_愛媛",
+     "unit": null
+    },
+    {
+     "code": "1051",
+     "name": "（都道府県）_高知",
+     "unit": null
+    },
+    {
+     "code": "1052",
+     "name": "（都道府県）_福岡",
+     "unit": null
+    },
+    {
+     "code": "1053",
+     "name": "（都道府県）_佐賀",
+     "unit": null
+    },
+    {
+     "code": "1054",
+     "name": "（都道府県）_長崎",
+     "unit": null
+    },
+    {
+     "code": "1055",
+     "name": "（都道府県）_熊本",
+     "unit": null
+    },
+    {
+     "code": "1056",
+     "name": "（都道府県）_大分",
+     "unit": null
+    },
+    {
+     "code": "1057",
+     "name": "（都道府県）_宮崎",
+     "unit": null
+    },
+    {
+     "code": "1058",
+     "name": "（都道府県）_鹿児島",
+     "unit": null
+    },
+    {
+     "code": "1059",
+     "name": "（都道府県）_沖縄",
+     "unit": null
+    },
+    {
+     "code": "1060",
+     "name": "関東農政局",
+     "unit": null
+    },
+    {
+     "code": "1061",
+     "name": "東海農政局",
+     "unit": null
+    },
+    {
+     "code": "1062",
+     "name": "中国四国農政局",
+     "unit": null
+    }
+   ],
+   "hasTotal": false
+  },
+  {
+   "id": "cat02",
+   "name": "(F001-r05-1-004)耕地の拡張・かい廃面積",
+   "valueCount": 9,
+   "sampleValues": [
+    {
+     "code": "1001",
+     "name": "田畑計_拡張（増加要因）",
+     "unit": "ha"
+    },
+    {
+     "code": "1002",
+     "name": "田畑計_かい廃（減少要因）",
+     "unit": "ha"
+    },
+    {
+     "code": "1003",
+     "name": "田畑計_かい廃（減少要因）_荒廃農地",
+     "unit": "ha"
+    },
+    {
+     "code": "1004",
+     "name": "田_拡張（増加要因）",
+     "unit": "ha"
+    },
+    {
+     "code": "1005",
+     "name": "田_かい廃（減少要因）",
+     "unit": "ha"
+    },
+    {
+     "code": "1006",
+     "name": "田_かい廃（減少要因）_荒廃農地",
+     "unit": "ha"
+    },
+    {
+     "code": "1007",
+     "name": "畑_拡張（増加要因）",
+     "unit": "ha"
+    },
+    {
+     "code": "1008",
+     "name": "畑_かい廃（減少要因）",
+     "unit": "ha"
+    },
+    {
+     "code": "1009",
+     "name": "畑_かい廃（減少要因）_荒廃農地",
+     "unit": "ha"
+    }
+   ],
+   "hasTotal": false
+  }
+ ]
+}

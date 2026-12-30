@@ -353,6 +353,97 @@
       "themes": []
     },
     {
+      "metricKey": "beauty-service-bath-worker-annual-income",
+      "pageId": null,
+      "title": "エステ・ネイル・浴場の従業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1383"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1383"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "af224eb319af8c66"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beauty-service-bath-worker-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "beef-imported-price",
+      "pageId": null,
+      "title": "輸入牛肉の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01203",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5ae0048b06fb9996"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-imported-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "births-mother-age25to29",
       "pageId": "ranking:births-mother-age25to29",
       "title": "母が25〜29歳の出生数",
@@ -859,6 +950,97 @@
       "themes": [
         "long-term-care"
       ]
+    },
+    {
+      "metricKey": "carton-milk-price",
+      "pageId": null,
+      "title": "紙パック入り牛乳の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01303"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01303",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "7d606ee0f2dffc1b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:carton-milk-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "casting-forging-worker-annual-income",
+      "pageId": null,
+      "title": "鋳物・鍛造の作業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1492"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1492"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "7f962732e076b605"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:casting-forging-worker-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "census-household-change-rate-5y",
@@ -1410,6 +1592,45 @@
       "themes": [
         "agriculture-production"
       ]
+    },
+    {
+      "metricKey": "cremation-fee",
+      "pageId": null,
+      "title": "火葬料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09962"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09962",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "573958a3844ea70a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cremation-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "debris-flow-special-warning-zone-count",
@@ -1972,6 +2193,45 @@
       "themes": []
     },
     {
+      "metricKey": "elementary-school-pta-fee",
+      "pageId": null,
+      "title": "小学校のPTA会費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08001",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2b68ede63ba0bf89"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-pta-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-agriculture-forestry-from2010",
       "pageId": "ranking:employed-persons-agriculture-forestry-from2010",
       "title": "就業者数（農業、林業）",
@@ -2339,6 +2599,44 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "foreign-population-india",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445246",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "107",
+            "cdCat03": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445246",
+          "cdCat01": "0",
+          "cdCat02": "107",
+          "cdCat03": "00"
+        },
+        "derived": false,
+        "configHash": "37643716c2964b15"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-population-india",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "foreign-resident-count",
@@ -3089,6 +3387,45 @@
       ]
     },
     {
+      "metricKey": "frozen-fried-rice-price",
+      "pageId": null,
+      "title": "冷凍炒飯の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01794"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01794",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c0dbee98d0b5e9ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:frozen-fried-rice-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "garden-maintenance-consumption-expenditure",
       "pageId": "ranking:garden-maintenance-consumption-expenditure",
       "title": "植木・庭手入れ代消費支出額",
@@ -3651,6 +3988,69 @@
       "themes": []
     },
     {
+      "metricKey": "household-income-10m-yen-plus-rate",
+      "pageId": null,
+      "title": "世帯所得1,000万円以上の世帯の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008601",
+          "filters": {
+            "cdTab": "003-2022",
+            "cdCat01": "0",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008601",
+          "cdCat01": "0",
+          "cdCat03": "0",
+          "cdTab": "003-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "11",
+              "12",
+              "13",
+              "14"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "289d8cd72877691a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:household-income-10m-yen-plus-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-expenditure-multi-person-households-national-survey",
       "pageId": "ranking:housing-expenditure-multi-person-households-national-survey",
       "title": "住居費",
@@ -3681,6 +4081,42 @@
         },
         {
           "pageId": "ranking:housing-expenditure-multi-person-households-national-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "idiopathic-femoral-head-necrosis-recipient-count",
+      "pageId": null,
+      "title": "特発性大腿骨頭壊死症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "810"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "810",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "fbb897994650960c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:idiopathic-femoral-head-necrosis-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -3789,6 +4225,45 @@
       "consumers": [
         {
           "pageId": "ranking:junior-high-school-graduate-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-high-school-pta-fee",
+      "pageId": null,
+      "title": "中学校のPTA会費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08002",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d32100db9493378a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-high-school-pta-fee",
           "kind": "ranking"
         }
       ],
@@ -4216,6 +4691,49 @@
         },
         {
           "pageId": "ranking:main-households-nearest-nursery-200-500m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "marriage-rate-japanese-wife-foreign-husband",
+      "pageId": null,
+      "title": "夫が外国人の結婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411851",
+          "filters": {
+            "cdTab": "10270"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411851",
+          "cdTab": "10270"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00250"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "cd87847c837d6f6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marriage-rate-japanese-wife-foreign-husband",
           "kind": "ranking"
         }
       ],
@@ -4669,6 +5187,84 @@
         },
         {
           "pageId": "ranking:occupation-home-based-piecework-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "osteoporosis-screening-participants-count",
+      "pageId": null,
+      "title": "女性の骨粗しょう症検診の受診者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004064885",
+          "filters": {
+            "cdTab": "400",
+            "cdCat01": "100",
+            "cdCat02": "020",
+            "cdCat03": "000000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004064885",
+          "cdCat01": "100",
+          "cdCat02": "020",
+          "cdCat03": "000000",
+          "cdTab": "400"
+        },
+        "derived": false,
+        "configHash": "9056e2b439ee992f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:osteoporosis-screening-participants-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ovarian-cancer-death-count",
+      "pageId": null,
+      "title": "卵巣がんによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02114"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02114",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "f162f5d8d0d17cd3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ovarian-cancer-death-count",
           "kind": "ranking"
         }
       ],
@@ -5347,6 +5943,56 @@
       "themes": []
     },
     {
+      "metricKey": "production-machinery-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "生産用機械製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "26"
+          }
+        },
+        "derived": true,
+        "configHash": "c7fc190946c08bd4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:production-machinery-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "projected-population-2050-city",
       "pageId": null,
       "title": "将来推計人口",
@@ -5771,6 +6417,40 @@
       "themes": []
     },
     {
+      "metricKey": "rented-home-rent-under-6-tatami",
+      "pageId": null,
+      "title": "居室の合計が6畳未満の借家の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021452",
+          "filters": {
+            "cdCat01": "1",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021452",
+          "cdCat01": "1",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "1d2b0c23839ff9a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rented-home-rent-under-6-tatami",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "residential-area-ratio",
       "pageId": "ranking:residential-area-ratio",
       "title": "住居専用地域面積比率",
@@ -6069,6 +6749,57 @@
       "themes": [
         "roads"
       ]
+    },
+    {
+      "metricKey": "rubber-products-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "ゴム製品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "19",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "bb2be52e3e68c299"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:rubber-products-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "side-job-workers-mainly-regular-employment-commercial-farms",
@@ -7148,6 +7879,45 @@
       ]
     },
     {
+      "metricKey": "training-pants-price",
+      "pageId": null,
+      "title": "トレーニングパンツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09145"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09145",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "86a661f8b8f1e393"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:training-pants-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tuition-consumption-expenditure",
       "pageId": "ranking:tuition-consumption-expenditure",
       "title": "授業料等消費支出額",
@@ -7505,6 +8275,99 @@
       "themes": []
     },
     {
+      "metricKey": "weekday-bed-before-22-ratio",
+      "pageId": null,
+      "title": "平日の夜10時より前に寝る人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003457807",
+          "filters": {
+            "cdTab": "202113A12",
+            "cdCat01": "1",
+            "cdCat02": "99000",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003457807",
+          "cdCat01": "1",
+          "cdCat02": "99000",
+          "cdCat03": "0",
+          "cdTab": "202113A12"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat04",
+            "codes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "60986769468fca5c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:weekday-bed-before-22-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wet-cat-food-price",
+      "pageId": null,
+      "title": "キャットフードの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09196"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09196",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8189a3a0ca6691cb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wet-cat-food-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "wheat-flour-consumption-quantity",
       "pageId": "ranking:wheat-flour-consumption-quantity",
       "title": "小麦粉消費量",
@@ -7564,6 +8427,83 @@
         },
         {
           "pageId": "ranking:wheat-flour-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-pumps-price",
+      "pageId": null,
+      "title": "女性用パンプスの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05611"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05611",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "1a68496432713ce7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-pumps-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-all",
+      "pageId": null,
+      "title": "働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "0db1df3078af6e43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-all",
           "kind": "ranking"
         }
       ],

@@ -69,6 +69,59 @@
       "themes": []
     },
     {
+      "metricKey": "adult-pneumococcal-vaccination-count",
+      "pageId": null,
+      "title": "65歳以上で肺炎球菌ワクチンの定期接種を受けた人数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065671",
+          "filters": {
+            "cdTab": "360",
+            "cdCat01": "120",
+            "cdCat03": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065671",
+          "cdCat01": "120",
+          "cdCat03": "100",
+          "cdTab": "360"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat02",
+            "codes": [
+              "650",
+              "660",
+              "670",
+              "680",
+              "690",
+              "700",
+              "710",
+              "720"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "c1a0e82a83c83dcd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:adult-pneumococcal-vaccination-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "adult-sandals-consumption-quantity",
       "pageId": "ranking:adult-sandals-consumption-quantity",
       "title": "大人用サンダル購入数量",
@@ -1086,6 +1139,45 @@
       ]
     },
     {
+      "metricKey": "car-navigation-system-price",
+      "pageId": null,
+      "title": "カーナビゲーションの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07313"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07313",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0259323b8979b98e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:car-navigation-system-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "carryover-municipal",
       "pageId": "ranking:carryover-municipal",
       "title": "繰越金",
@@ -1127,6 +1219,45 @@
         },
         {
           "pageId": "ranking:carryover-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ceiling-light-price",
+      "pageId": null,
+      "title": "LEDシーリングライトの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04115"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04115",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b3a67b6cf3bc1017"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ceiling-light-price",
           "kind": "ranking"
         }
       ],
@@ -1180,6 +1311,42 @@
         },
         {
           "pageId": "ranking:cheese-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-chromosomal-genetic-syndrome-recipient-count",
+      "pageId": null,
+      "title": "子どもの染色体・遺伝子の病気の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "230"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "230",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "b839e512826c3fd1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-chromosomal-genetic-syndrome-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -2225,6 +2392,46 @@
       "themes": []
     },
     {
+      "metricKey": "divorce-by-judgment-rate",
+      "pageId": null,
+      "title": "判決離婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411876",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411876"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00160"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "4416c9c1b2942d72"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorce-by-judgment-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dried-nori-consumption-expenditure",
       "pageId": "ranking:dried-nori-consumption-expenditure",
       "title": "干しのり消費支出額",
@@ -2264,6 +2471,45 @@
         },
         {
           "pageId": "ranking:dried-nori-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "edamame-price",
+      "pageId": null,
+      "title": "えだまめの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01430"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01430",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8ec6ed83184736e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:edamame-price",
           "kind": "ranking"
         }
       ],
@@ -2727,6 +2973,83 @@
         },
         {
           "pageId": "ranking:employees-compound-services",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "european-pear-harvest-volume",
+      "pageId": null,
+      "title": "西洋なしの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001931837",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001931837",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "a19ed24668d8dba9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:european-pear-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "face-cream-price",
+      "pageId": null,
+      "title": "化粧クリームの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09652"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09652",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3ba1a33df45b0504"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:face-cream-price",
           "kind": "ranking"
         }
       ],
@@ -3641,6 +3964,49 @@
       ]
     },
     {
+      "metricKey": "health-support-pharmacy-rate",
+      "pageId": null,
+      "title": "健康サポート薬局の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066885",
+          "filters": {
+            "cdTab": "1430"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066885",
+          "cdTab": "1430"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "110"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "7f879f9b912e5352"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:health-support-pharmacy-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-count-private",
       "pageId": "ranking:high-school-count-private",
       "title": "高等学校数",
@@ -4255,6 +4621,56 @@
       "themes": []
     },
     {
+      "metricKey": "iron-steel-manufacturing-value-added",
+      "pageId": null,
+      "title": "鉄鋼業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "22"
+          }
+        },
+        "derived": true,
+        "configHash": "037be98288dc1f15"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:iron-steel-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kindergarten-count-public",
       "pageId": "ranking:kindergarten-count-public",
       "title": "幼稚園数",
@@ -4727,6 +5143,45 @@
       "consumers": [
         {
           "pageId": "ranking:married-population-male-age-30-34",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mineral-water-price",
+      "pageId": null,
+      "title": "ミネラルウォーターの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01982"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01982",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ae047a8159423b80"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mineral-water-price",
           "kind": "ranking"
         }
       ],
@@ -5939,6 +6394,45 @@
         },
         {
           "pageId": "ranking:other-sports-equipment-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pantyhose-price",
+      "pageId": null,
+      "title": "女性用ストッキングの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05531"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05531",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "747084cfe8d35692"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pantyhose-price",
           "kind": "ranking"
         }
       ],
@@ -7192,6 +7686,45 @@
       ]
     },
     {
+      "metricKey": "potato-croquette-price",
+      "pageId": null,
+      "title": "コロッケの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01821"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01821",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8c9289e92ea712ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potato-croquette-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prenatal-postnatal-home-visit-count",
       "pageId": "ranking:prenatal-postnatal-home-visit-count",
       "title": "妊産婦訪問指導数",
@@ -7325,6 +7858,45 @@
       "consumers": [
         {
           "pageId": "ranking:private-final-consumption-expenditure-real-h27",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-junior-high-school-tuition-fee",
+      "pageId": null,
+      "title": "私立中学校の授業料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08011",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "1ad7040b8891ea86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-junior-high-school-tuition-fee",
           "kind": "ranking"
         }
       ],
@@ -8282,6 +8854,45 @@
       "themes": []
     },
     {
+      "metricKey": "roof-repair-fee",
+      "pageId": null,
+      "title": "屋根修理費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03162"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03162",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8b971ec9f9c737a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roof-repair-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rooms-per-dwelling-rented",
       "pageId": "ranking:rooms-per-dwelling-rented",
       "title": "居住室数",
@@ -8857,6 +9468,45 @@
       "consumers": [
         {
           "pageId": "ranking:secondary-industry-employees-per-establishment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "simmered-kintoki-beans-price",
+      "pageId": null,
+      "title": "金時豆の煮豆の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01812"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01812",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4d4c4fd3f9006f52"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:simmered-kintoki-beans-price",
           "kind": "ranking"
         }
       ],
@@ -10140,6 +10790,45 @@
         },
         {
           "pageId": "ranking:tofu-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "toilet-plumbing-repair-fee",
+      "pageId": null,
+      "title": "水道工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03176"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03176",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6cb6bef878baa4fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:toilet-plumbing-repair-fee",
           "kind": "ranking"
         }
       ],

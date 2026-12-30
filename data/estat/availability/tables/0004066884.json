@@ -1,0 +1,24 @@
+{
+  "statsDataId": "0004066884",
+  "statName": "衛生行政報告例",
+  "title": "医療 助産所数，都道府県別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdTab": "1410"
+      },
+      "fetchedAt": "2026-12-30T07:43:43.133Z",
+      "years": { "2022": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdTab": "1420"
+      },
+      "fetchedAt": "2026-12-30T07:43:43.133Z",
+      "years": { "2022": 42 },
+      "rawRows": 48
+    }
+  ]
+}

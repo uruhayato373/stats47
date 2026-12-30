@@ -1,0 +1,71 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const workerIncome10mYenPlusRate: MetricConfig = {
+  "key": "worker-income-10m-yen-plus-rate",
+  "title": "年収1,000万円以上の人の割合",
+  "subtitle": "有業者のうち・本業の税込み収入",
+  "description": "有業者のうち、主な仕事からの税込みの年間収入・収益が1,000万円以上の人の割合。",
+  "note": "2022年10月1日現在の就業構造基本調査 (標本調査) の推計値。パートなどの非正規も含む。自営業主は売上から必要経費を引いた額。1年以内に就職・転職した人は1年間働いた場合の見積額。所得の階級が分からない人と、所得を集計していない家族従業者は分母から除く。",
+  "unit": "％",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008481",
+    "cdTab": "001-2022",
+    "cdCat01": "0",
+    "cdCat02": "0",
+    "cdCat04": "00",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "14",
+        "15",
+        "16"
+      ],
+      "denominatorCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008481"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true,
+};

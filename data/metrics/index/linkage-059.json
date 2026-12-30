@@ -41,6 +41,58 @@
       "themes": []
     },
     {
+      "metricKey": "agriculture-forestry-fishery-employee-annual-income",
+      "pageId": null,
+      "title": "農林漁業で雇われて働く人の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1461"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1461"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "26711eb8c65d53b3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agriculture-forestry-fishery-employee-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "annual-income-decile-7-8-all-households",
       "pageId": "ranking:annual-income-decile-7-8-all-households",
       "title": "年間収入十分位階級（VII・VIII）",
@@ -321,6 +373,48 @@
       "themes": [
         "climate"
       ]
+    },
+    {
+      "metricKey": "asthma-average-length-of-stay",
+      "pageId": null,
+      "title": "喘息の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "34",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "34",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "0ca7c3f4c14da007"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:asthma-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "average-age-of-first-marriage-wife",
@@ -1024,6 +1118,158 @@
       ]
     },
     {
+      "metricKey": "car-wash-fee",
+      "pageId": null,
+      "title": "洗車の料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07347"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07347",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6778209afa44e4d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:car-wash-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cheeseburger-eating-out-price",
+      "pageId": null,
+      "title": "外食のチーズバーガーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02135"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02135",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a2adea9c2f9f79a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cheeseburger-eating-out-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cherry-harvest-volume",
+      "pageId": null,
+      "title": "さくらんぼ（おうとう）の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001931842",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001931842",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "f213c4d205bd6ff1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cherry-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-blood-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの血液疾患の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "190"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "190",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "8e852b79ebae99d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-blood-disease-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "childcare-applicants",
       "pageId": "ranking:childcare-applicants",
       "title": "保育所等利用申込者数",
@@ -1320,6 +1566,58 @@
       "consumers": [
         {
           "pageId": "ranking:commuters-to-other-municipality-same-prefecture-bicycle",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "crane-winch-operator-annual-income",
+      "pageId": null,
+      "title": "クレーン・ウインチの運転手の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1643"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1643"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "fc55cf02a1f5d941"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:crane-winch-operator-annual-income",
           "kind": "ranking"
         }
       ],
@@ -2379,6 +2677,45 @@
       "themes": []
     },
     {
+      "metricKey": "fabric-softener-price",
+      "pageId": null,
+      "title": "柔軟剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04442"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04442",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0515af0fd70b5b8e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fabric-softener-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-station-count",
       "pageId": "ranking:fire-station-count",
       "title": "消防本部・署数",
@@ -2651,6 +2988,51 @@
         },
         {
           "pageId": "ranking:fish-pickled-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishery-households-successor-rate",
+      "pageId": null,
+      "title": "後継者がいる個人の漁業経営体の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002144825",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002144825"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "1002"
+            ],
+            "denominatorCodes": [
+              "1001"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          }
+        },
+        "derived": true,
+        "configHash": "cb6e6ae89ea1a113"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-households-successor-rate",
           "kind": "ranking"
         }
       ],
@@ -3315,6 +3697,45 @@
       "themes": []
     },
     {
+      "metricKey": "futon-price",
+      "pageId": null,
+      "title": "敷き布団の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04211",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "757558018025f100"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:futon-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clinic-count-cardiovascular-surgery",
       "pageId": "ranking:general-clinic-count-cardiovascular-surgery",
       "title": "診療科目別一般診療所数",
@@ -3673,6 +4094,40 @@
       "themes": []
     },
     {
+      "metricKey": "hospital-death-rate",
+      "pageId": null,
+      "title": "病院で亡くなった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411653",
+          "filters": {
+            "cdTab": "10350",
+            "cdCat01": "001100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411653",
+          "cdCat01": "001100",
+          "cdTab": "10350"
+        },
+        "derived": false,
+        "configHash": "ed17f9ed1a86f58c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-death-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-expenses-prefecture",
       "pageId": "ranking:housing-expenses-prefecture",
       "title": "住宅費",
@@ -3927,6 +4382,83 @@
       "themes": []
     },
     {
+      "metricKey": "kerosene-price",
+      "pageId": null,
+      "title": "灯油の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03701",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "97b24c2485990ddf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kerosene-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kogomi-production",
+      "pageId": null,
+      "title": "こごみの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042785",
+          "filters": {
+            "cdCat02": "1022"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042785",
+          "cdCat02": "1022"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "48192c26f22ea7ed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kogomi-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-stage-elderly-medical-expenses-per-person",
       "pageId": "ranking:late-stage-elderly-medical-expenses-per-person",
       "title": "1人当たり後期高齢者医療費",
@@ -4033,6 +4565,45 @@
       "consumers": [
         {
           "pageId": "ranking:maternal-mortality-rate-per-100k-births",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-polo-shirt-long-sleeve-price",
+      "pageId": null,
+      "title": "男性用ポロシャツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05211",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "00d256604bfed2ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-polo-shirt-long-sleeve-price",
           "kind": "ranking"
         }
       ],
@@ -4158,6 +4729,61 @@
       "consumers": [
         {
           "pageId": "ranking:miscellaneous-school-students-agriculture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "move-reason-family-job-rate",
+      "pageId": null,
+      "title": "家族の仕事の都合で引っ越した人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008568",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008568",
+          "cdCat01": "0",
+          "cdCat02": "1",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "2"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "dcb6c6c13aa20730"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:move-reason-family-job-rate",
           "kind": "ranking"
         }
       ],
@@ -4382,6 +5008,44 @@
       ]
     },
     {
+      "metricKey": "nervous-system-disease-death-count",
+      "pageId": null,
+      "title": "神経の病気による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "06000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "06000",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "ecf52c9e602eda99"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nervous-system-disease-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "never-married-population-female-age-75-79",
       "pageId": null,
       "title": "未婚人口",
@@ -4507,6 +5171,45 @@
         },
         {
           "pageId": "ranking:non-flush-toilet-population-city",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "octopus-price",
+      "pageId": null,
+      "title": "たこの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01113"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01113",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f233900f965dfea6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:octopus-price",
           "kind": "ranking"
         }
       ],
@@ -6454,6 +7157,48 @@
       "themes": []
     },
     {
+      "metricKey": "stomach-cancer-average-length-of-stay",
+      "pageId": null,
+      "title": "胃がんの平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "9",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "9",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "e0be1bc6fccceca5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stomach-cancer-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sunshine-hours-annual",
       "pageId": "ranking:sunshine-hours-annual",
       "title": "日照時間",
@@ -6484,6 +7229,45 @@
         },
         {
           "pageId": "ranking:sunshine-hours-annual",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "table-salt-price",
+      "pageId": null,
+      "title": "食塩の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01611"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01611",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a855bf08b55d8e43"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:table-salt-price",
           "kind": "ranking"
         }
       ],
@@ -8160,6 +8944,44 @@
       "themes": [
         "daily-time-use"
       ]
+    },
+    {
+      "metricKey": "worker-average-age-manufacturing",
+      "pageId": null,
+      "title": "製造業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "E",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "E",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "f17569d1556a2cea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-manufacturing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

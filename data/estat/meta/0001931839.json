@@ -1,0 +1,376 @@
+{
+ "statsDataId": "0001931839",
+ "title": "統計表 令和２年産都道府県別の結果樹面積・10a当たり収量・収穫量・出荷量 びわ",
+ "statName": "作物統計調査",
+ "govOrg": "農林水産省",
+ "surveyDate": "202001-202012",
+ "overallTotalNumber": 496,
+ "dimensions": [
+  {
+   "id": "cat01",
+   "name": "(F006-02-2-004)都道府県",
+   "valueCount": 62,
+   "sampleValues": [
+    {
+     "code": "001",
+     "name": "全国",
+     "unit": null
+    },
+    {
+     "code": "002",
+     "name": "（全国農業地域）_北海道",
+     "unit": null
+    },
+    {
+     "code": "003",
+     "name": "（全国農業地域）_都府県",
+     "unit": null
+    },
+    {
+     "code": "004",
+     "name": "（全国農業地域）_東北",
+     "unit": null
+    },
+    {
+     "code": "005",
+     "name": "（全国農業地域）_北陸",
+     "unit": null
+    },
+    {
+     "code": "006",
+     "name": "（全国農業地域）_関東・東山",
+     "unit": null
+    },
+    {
+     "code": "007",
+     "name": "（全国農業地域）_東海",
+     "unit": null
+    },
+    {
+     "code": "008",
+     "name": "（全国農業地域）_近畿",
+     "unit": null
+    },
+    {
+     "code": "009",
+     "name": "（全国農業地域）_中国",
+     "unit": null
+    },
+    {
+     "code": "010",
+     "name": "（全国農業地域）_四国",
+     "unit": null
+    },
+    {
+     "code": "011",
+     "name": "（全国農業地域）_九州",
+     "unit": null
+    },
+    {
+     "code": "012",
+     "name": "（全国農業地域）_沖縄",
+     "unit": null
+    },
+    {
+     "code": "013",
+     "name": "（都道府県）_北海道",
+     "unit": null
+    },
+    {
+     "code": "014",
+     "name": "（都道府県）_青森",
+     "unit": null
+    },
+    {
+     "code": "015",
+     "name": "（都道府県）_岩手",
+     "unit": null
+    },
+    {
+     "code": "016",
+     "name": "（都道府県）_宮城",
+     "unit": null
+    },
+    {
+     "code": "017",
+     "name": "（都道府県）_秋田",
+     "unit": null
+    },
+    {
+     "code": "018",
+     "name": "（都道府県）_山形",
+     "unit": null
+    },
+    {
+     "code": "019",
+     "name": "（都道府県）_福島",
+     "unit": null
+    },
+    {
+     "code": "020",
+     "name": "（都道府県）_茨城",
+     "unit": null
+    },
+    {
+     "code": "021",
+     "name": "（都道府県）_栃木",
+     "unit": null
+    },
+    {
+     "code": "022",
+     "name": "（都道府県）_群馬",
+     "unit": null
+    },
+    {
+     "code": "023",
+     "name": "（都道府県）_埼玉",
+     "unit": null
+    },
+    {
+     "code": "024",
+     "name": "（都道府県）_千葉",
+     "unit": null
+    },
+    {
+     "code": "025",
+     "name": "（都道府県）_東京",
+     "unit": null
+    },
+    {
+     "code": "026",
+     "name": "（都道府県）_神奈川",
+     "unit": null
+    },
+    {
+     "code": "027",
+     "name": "（都道府県）_新潟",
+     "unit": null
+    },
+    {
+     "code": "028",
+     "name": "（都道府県）_富山",
+     "unit": null
+    },
+    {
+     "code": "029",
+     "name": "（都道府県）_石川",
+     "unit": null
+    },
+    {
+     "code": "030",
+     "name": "（都道府県）_福井",
+     "unit": null
+    },
+    {
+     "code": "031",
+     "name": "（都道府県）_山梨",
+     "unit": null
+    },
+    {
+     "code": "032",
+     "name": "（都道府県）_長野",
+     "unit": null
+    },
+    {
+     "code": "033",
+     "name": "（都道府県）_岐阜",
+     "unit": null
+    },
+    {
+     "code": "034",
+     "name": "（都道府県）_静岡",
+     "unit": null
+    },
+    {
+     "code": "035",
+     "name": "（都道府県）_愛知",
+     "unit": null
+    },
+    {
+     "code": "036",
+     "name": "（都道府県）_三重",
+     "unit": null
+    },
+    {
+     "code": "037",
+     "name": "（都道府県）_滋賀",
+     "unit": null
+    },
+    {
+     "code": "038",
+     "name": "（都道府県）_京都",
+     "unit": null
+    },
+    {
+     "code": "039",
+     "name": "（都道府県）_大阪",
+     "unit": null
+    },
+    {
+     "code": "040",
+     "name": "（都道府県）_兵庫",
+     "unit": null
+    },
+    {
+     "code": "041",
+     "name": "（都道府県）_奈良",
+     "unit": null
+    },
+    {
+     "code": "042",
+     "name": "（都道府県）_和歌山",
+     "unit": null
+    },
+    {
+     "code": "043",
+     "name": "（都道府県）_鳥取",
+     "unit": null
+    },
+    {
+     "code": "044",
+     "name": "（都道府県）_島根",
+     "unit": null
+    },
+    {
+     "code": "045",
+     "name": "（都道府県）_岡山",
+     "unit": null
+    },
+    {
+     "code": "046",
+     "name": "（都道府県）_広島",
+     "unit": null
+    },
+    {
+     "code": "047",
+     "name": "（都道府県）_山口",
+     "unit": null
+    },
+    {
+     "code": "048",
+     "name": "（都道府県）_徳島",
+     "unit": null
+    },
+    {
+     "code": "049",
+     "name": "（都道府県）_香川",
+     "unit": null
+    },
+    {
+     "code": "050",
+     "name": "（都道府県）_愛媛",
+     "unit": null
+    },
+    {
+     "code": "051",
+     "name": "（都道府県）_高知",
+     "unit": null
+    },
+    {
+     "code": "052",
+     "name": "（都道府県）_福岡",
+     "unit": null
+    },
+    {
+     "code": "053",
+     "name": "（都道府県）_佐賀",
+     "unit": null
+    },
+    {
+     "code": "054",
+     "name": "（都道府県）_長崎",
+     "unit": null
+    },
+    {
+     "code": "055",
+     "name": "（都道府県）_熊本",
+     "unit": null
+    },
+    {
+     "code": "056",
+     "name": "（都道府県）_大分",
+     "unit": null
+    },
+    {
+     "code": "057",
+     "name": "（都道府県）_宮崎",
+     "unit": null
+    },
+    {
+     "code": "058",
+     "name": "（都道府県）_鹿児島",
+     "unit": null
+    },
+    {
+     "code": "059",
+     "name": "（都道府県）_沖縄",
+     "unit": null
+    },
+    {
+     "code": "060",
+     "name": "関東農政局",
+     "unit": null
+    },
+    {
+     "code": "061",
+     "name": "東海農政局",
+     "unit": null
+    },
+    {
+     "code": "062",
+     "name": "中国四国農政局",
+     "unit": null
+    }
+   ],
+   "hasTotal": false
+  },
+  {
+   "id": "cat02",
+   "name": "(F006-02-1-004)面積・収量・収穫量・出荷量",
+   "valueCount": 8,
+   "sampleValues": [
+    {
+     "code": "001",
+     "name": "結果樹面積",
+     "unit": "ha"
+    },
+    {
+     "code": "002",
+     "name": "10ａ当たり収量",
+     "unit": "kg"
+    },
+    {
+     "code": "003",
+     "name": "収穫量",
+     "unit": "ｔ"
+    },
+    {
+     "code": "004",
+     "name": "出荷量",
+     "unit": "ｔ"
+    },
+    {
+     "code": "005",
+     "name": "対前年産比_結果樹面積",
+     "unit": "％"
+    },
+    {
+     "code": "006",
+     "name": "対前年産比_10ａ当たり収量",
+     "unit": "％"
+    },
+    {
+     "code": "007",
+     "name": "対前年産比_収穫量",
+     "unit": "％"
+    },
+    {
+     "code": "008",
+     "name": "対前年産比_出荷量",
+     "unit": "％"
+    }
+   ],
+   "hasTotal": false
+  }
+ ]
+}

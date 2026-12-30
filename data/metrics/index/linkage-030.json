@@ -288,6 +288,58 @@
       ]
     },
     {
+      "metricKey": "accounting-clerk-annual-income",
+      "pageId": null,
+      "title": "会計事務員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1261"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1261"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "78919e721d5b12a9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:accounting-clerk-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "air-passenger-transport",
       "pageId": "ranking:air-passenger-transport",
       "title": "航空輸送人員",
@@ -838,6 +890,45 @@
       ]
     },
     {
+      "metricKey": "biscuit-price",
+      "pageId": null,
+      "title": "ビスケットの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01721"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01721",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d3b635983565d5eb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:biscuit-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "blouse-consumption-quantity",
       "pageId": "ranking:blouse-consumption-quantity",
       "title": "ブラウス購入数量",
@@ -955,6 +1046,44 @@
         },
         {
           "pageId": "ranking:building-fire-damage-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "circulatory-disease-death-count",
+      "pageId": null,
+      "title": "循環器の病気による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "09000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "09000",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "d2e68663df204e68"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:circulatory-disease-death-count",
           "kind": "ranking"
         }
       ],
@@ -1172,6 +1301,45 @@
       "consumers": [
         {
           "pageId": "ranking:cupboard-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-vegetables-price",
+      "pageId": null,
+      "title": "カット野菜の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01444"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01444",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "015ad88ca4ce9bc7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-vegetables-price",
           "kind": "ranking"
         }
       ],
@@ -3490,6 +3658,44 @@
       "themes": []
     },
     {
+      "metricKey": "glomerular-tubulointerstitial-disease-death-count",
+      "pageId": null,
+      "title": "腎臓の糸球体や尿細管の病気による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "14100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "14100",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "a0c8e9d8598e6adb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:glomerular-tubulointerstitial-disease-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-health-social-h23",
       "pageId": "ranking:gross-prefectural-product-health-social-h23",
       "title": "県内総生産額",
@@ -4544,6 +4750,44 @@
       ]
     },
     {
+      "metricKey": "inherited-vacant-home-count",
+      "pageId": null,
+      "title": "住民が相続・贈与で得た空き家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004025682",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "4",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004025682",
+          "cdCat01": "0",
+          "cdCat02": "4",
+          "cdCat03": "0"
+        },
+        "derived": false,
+        "configHash": "875ddfe1fe276d22"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:inherited-vacant-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "interior-furnishings-group-consumption-expenditure",
       "pageId": "ranking:interior-furnishings-group-consumption-expenditure",
       "title": "室内装備・装飾品消費支出額",
@@ -4579,6 +4823,45 @@
         },
         {
           "pageId": "ranking:interior-furnishings-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "japanese-pear-price",
+      "pageId": null,
+      "title": "梨の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01521"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01521",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f15219ae25ef5925"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japanese-pear-price",
           "kind": "ranking"
         }
       ],
@@ -5797,6 +6080,45 @@
       "themes": []
     },
     {
+      "metricKey": "non-jr-student-commuter-pass-fee",
+      "pageId": null,
+      "title": "JR以外の鉄道の通学定期代",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07695"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07695",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c4d304ba102aa6cd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-jr-student-commuter-pass-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "number-of-establishments-medical-welfare",
       "pageId": "ranking:number-of-establishments-medical-welfare",
       "title": "事業所数",
@@ -5980,6 +6302,58 @@
       "consumers": [
         {
           "pageId": "ranking:other-sweets-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "packaging-worker-annual-income",
+      "pageId": null,
+      "title": "包装の作業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1721"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1721"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "571e083ffed24d86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:packaging-worker-annual-income",
           "kind": "ranking"
         }
       ],

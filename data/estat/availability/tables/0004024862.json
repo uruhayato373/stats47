@@ -1,0 +1,31 @@
+{
+  "statsDataId": "0004024862",
+  "statName": "医療施設調査",
+  "title": "第６３表　病院数，診療録電子化（電子カルテ）の状況・都道府県－指定都市・特別区・中核市（再掲）・精神科病院－一般病院別",
+  "updatedDate": "2025-03-13",
+  "queries": [
+    {
+      "query": {
+        "cdCat03": "1",
+        "cdTab": "50",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110",
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:08.516Z",
+      "years": { "2023": 47 },
+      "rawRows": 393
+    }
+  ]
+}

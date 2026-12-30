@@ -148,6 +148,45 @@
       "themes": []
     },
     {
+      "metricKey": "bottled-coffee-price",
+      "pageId": null,
+      "title": "ペットボトルコーヒーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01923"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01923",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8d40799c0156ef67"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bottled-coffee-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "broadcast-media-time-all",
       "pageId": "ranking:broadcast-media-time-all",
       "title": "テレビ・ラジオ・新聞・雑誌の総平均時間",
@@ -384,6 +423,42 @@
       "themes": [
         "daily-time-use"
       ]
+    },
+    {
+      "metricKey": "child-chronic-heart-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの慢性心疾患の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "140"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "140",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "b37933f42ffb3787"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-heart-disease-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "children-self-reliance-support-facility-count",
@@ -1421,6 +1496,45 @@
       "themes": []
     },
     {
+      "metricKey": "dvd-rental-fee",
+      "pageId": null,
+      "title": "DVDのレンタル料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09391"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09391",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "abf94ec30fd3031a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dvd-rental-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-built-1951-1960",
       "pageId": "ranking:dwellings-built-1951-1960",
       "title": "建築時期別住宅数",
@@ -2416,6 +2530,45 @@
       ]
     },
     {
+      "metricKey": "fire-insurance-condominium-fee",
+      "pageId": null,
+      "title": "火災保険料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03184"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03184",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2f7f5a2daf4e7270"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-insurance-condominium-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fisheries-private-establishments",
       "pageId": "ranking:fisheries-private-establishments",
       "title": "事業所数",
@@ -2473,6 +2626,45 @@
         },
         {
           "pageId": "ranking:fisheries-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishing-rod-price",
+      "pageId": null,
+      "title": "釣ざおの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09144"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09144",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a1f725cb2def9b6e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishing-rod-price",
           "kind": "ranking"
         }
       ],
@@ -3396,6 +3588,58 @@
       "themes": []
     },
     {
+      "metricKey": "industrial-machinery-assembler-annual-income",
+      "pageId": null,
+      "title": "はん用・生産用・業務用機械の組立作業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1511"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1511"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "a9bf0da0d8c680fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:industrial-machinery-assembler-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "internet-usage-rate-10plus",
       "pageId": "ranking:internet-usage-rate-10plus",
       "title": "インターネットの利用行動者率",
@@ -3622,6 +3866,57 @@
       ]
     },
     {
+      "metricKey": "iron-steel-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "鉄鋼業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "22",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "2434b9f07f60bec3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:iron-steel-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "japanese-population-male",
       "pageId": "ranking:japanese-population-male",
       "title": "男性の日本人人口",
@@ -3807,6 +4102,45 @@
         },
         {
           "pageId": "ranking:kindergarten-education-cost-per-student",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kyoho-grape-price",
+      "pageId": null,
+      "title": "巨峰（ぶどう）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01532"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01532",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "1e0a1cde7eb523d1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kyoho-grape-price",
           "kind": "ranking"
         }
       ],
@@ -4684,6 +5018,97 @@
       "themes": []
     },
     {
+      "metricKey": "metal-product-inspector-annual-income",
+      "pageId": null,
+      "title": "金属製品の検査員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1561"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1561"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "113cccdd40857b40"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:metal-product-inspector-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "morning-coat-rental-fee",
+      "pageId": null,
+      "title": "モーニングの貸衣装料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05731"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05731",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "292715e103b9a9ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:morning-coat-rental-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "movers-in-male",
       "pageId": null,
       "title": "転入者数",
@@ -4710,6 +5135,44 @@
       "consumers": [
         {
           "pageId": "ranking:movers-in-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nameko-production",
+      "pageId": null,
+      "title": "なめこの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002114816",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002114816",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "9ca79d48e3f63deb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nameko-production",
           "kind": "ranking"
         }
       ],
@@ -5606,6 +6069,44 @@
       ]
     },
     {
+      "metricKey": "peanut-harvest-volume",
+      "pageId": null,
+      "title": "落花生の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046421",
+          "filters": {
+            "cdCat02": "1023"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046421",
+          "cdCat02": "1023"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "8080b1945f7f4bef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:peanut-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "persimmon-harvest-volume",
       "pageId": "ranking:persimmon-harvest-volume",
       "title": "柿の収穫量",
@@ -6158,6 +6659,84 @@
       "themes": []
     },
     {
+      "metricKey": "room-air-conditioner-price",
+      "pageId": null,
+      "title": "ルームエアコンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04063"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04063",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4a62d55a6470d795"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:room-air-conditioner-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "salmon-sashimi-price",
+      "pageId": null,
+      "title": "刺身用のさけの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01106",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4606fb7de82c2dfc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:salmon-sashimi-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "savings-balance-gini-coefficient-worker-households",
       "pageId": "ranking:savings-balance-gini-coefficient-worker-households",
       "title": "貯蓄現在高のジニ係数",
@@ -6536,6 +7115,91 @@
       "themes": []
     },
     {
+      "metricKey": "senior-member-households-child-cohabiting-ratio",
+      "pageId": null,
+      "title": "高齢者のいる世帯で子と同居する割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021845",
+          "filters": {
+            "cdCat01": "S1",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021845",
+          "cdCat01": "S1",
+          "cdCat02": "0"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "11"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "e7aa3a9f18770804"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senior-member-households-child-cohabiting-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shishamo-price",
+      "pageId": null,
+      "title": "ししゃもの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01150",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "dd165bc65c9bffe1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shishamo-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "short-stay-recuperation-users-geriatric-health-facility",
       "pageId": "ranking:short-stay-recuperation-users-geriatric-health-facility",
       "title": "短期入所療養介護利用者数",
@@ -6670,6 +7334,45 @@
       "consumers": [
         {
           "pageId": "ranking:subcontractor-completed-work-civil-engineering",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "taro-price",
+      "pageId": null,
+      "title": "さといもの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01413"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01413",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "81d7bcf455e9ced7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:taro-price",
           "kind": "ranking"
         }
       ],
@@ -7164,6 +7867,73 @@
         },
         {
           "pageId": "ranking:wholesale-retail-private-net-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-income-under-2m-yen-rate",
+      "pageId": null,
+      "title": "年収200万円未満の人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008481",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat04": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008481",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat04": "00",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "01",
+              "02",
+              "03",
+              "04"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "fe286af7b2446e7c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-income-under-2m-yen-rate",
           "kind": "ranking"
         }
       ],

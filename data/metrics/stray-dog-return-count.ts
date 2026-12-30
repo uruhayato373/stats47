@@ -1,0 +1,49 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const strayDogReturnCount: MetricConfig = {
+  "key": "stray-dog-return-count",
+  "title": "飼い主に返還された徘徊犬の数",
+  "description": "抑留した徘徊犬のうち返還した頭数。",
+  "unit": "頭",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004066919",
+    "cdTab": "1620",
+    "displayName": "衛生行政報告例",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004066919"
+  },
+  "surveyId": "health-admin-report",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "頭/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true,
+};

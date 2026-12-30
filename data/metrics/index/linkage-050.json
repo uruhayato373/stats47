@@ -706,6 +706,57 @@
       "themes": []
     },
     {
+      "metricKey": "business-machinery-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "業務用機械製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "27",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "652618197c5cb992"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:business-machinery-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "butter-consumption-expenditure",
       "pageId": "ranking:butter-consumption-expenditure",
       "title": "バター消費支出額",
@@ -1018,6 +1069,48 @@
       "themes": []
     },
     {
+      "metricKey": "cancer-average-length-of-stay",
+      "pageId": null,
+      "title": "がんの平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "8",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "8",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "c916e0017eb1f462"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cancer-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "care-manager-annual-income",
       "pageId": "ranking:care-manager-annual-income",
       "title": "ケアマネージャーの平均年収",
@@ -1270,6 +1363,93 @@
       "themes": [
         "occupation-salary"
       ]
+    },
+    {
+      "metricKey": "cemetery-count",
+      "pageId": null,
+      "title": "墓地の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066832",
+          "filters": {
+            "cdTab": "0920",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066832",
+          "cdCat01": "100",
+          "cdTab": "0920"
+        },
+        "derived": false,
+        "configHash": "95ab531ae77b6629"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:cemetery-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "childcare-employee-childcare-leave-use-rate",
+      "pageId": null,
+      "title": "育児をしながら勤める人の育児休業の利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008581",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008581",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "11"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "052b075af3c4eb39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childcare-employee-childcare-leave-use-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "clothing-footwear-budget-share-kakei",
@@ -2948,6 +3128,45 @@
       "themes": []
     },
     {
+      "metricKey": "english-conversation-lesson-fee",
+      "pageId": null,
+      "title": "英会話教室の講習料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09328"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09328",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "426f62bf82c17726"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:english-conversation-lesson-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-department-employees",
       "pageId": "ranking:fire-department-employees",
       "title": "消防部門職員数",
@@ -3941,6 +4160,45 @@
         },
         {
           "pageId": "ranking:general-hospital-count-rheumatology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ginger-price",
+      "pageId": null,
+      "title": "しょうがの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01421"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01421",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f00231cd8a724978"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ginger-price",
           "kind": "ranking"
         }
       ],
@@ -5482,6 +5740,71 @@
       ]
     },
     {
+      "metricKey": "job-leaving-reason-contract-expiry-rate",
+      "pageId": null,
+      "title": "契約期間の満了で仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "05"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "75fbbdcf5c9b5f7e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-contract-expiry-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "labor-dispute-count",
       "pageId": "ranking:labor-dispute-count",
       "title": "労働争議件数",
@@ -5603,6 +5926,40 @@
         },
         {
           "pageId": "ranking:local-allocation-tax-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "long-term-care-bed-occupancy-rate",
+      "pageId": null,
+      "title": "療養病床の利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004045409",
+          "filters": {
+            "cdTab": "290",
+            "cdCat01": "140"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004045409",
+          "cdCat01": "140",
+          "cdTab": "290"
+        },
+        "derived": false,
+        "configHash": "aa863b0dd7d6bdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:long-term-care-bed-occupancy-rate",
           "kind": "ranking"
         }
       ],
@@ -5867,6 +6224,57 @@
         },
         {
           "pageId": "ranking:low-birth-weight-births-under-2500g",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lumber-wood-manufacturing-employee-count",
+      "pageId": null,
+      "title": "木材・木製品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "12",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "df746ba8b34402fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:lumber-wood-manufacturing-employee-count",
           "kind": "ranking"
         }
       ],
@@ -6516,6 +6924,45 @@
       ]
     },
     {
+      "metricKey": "meat-sauce-pasta-sauce-price",
+      "pageId": null,
+      "title": "ミートソースの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01658"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01658",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a44493ff6822e4fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:meat-sauce-pasta-sauce-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "medical-welfare-private-sales",
       "pageId": "ranking:medical-welfare-private-sales",
       "title": "売上金額",
@@ -6567,6 +7014,45 @@
       "themes": []
     },
     {
+      "metricKey": "mens-leather-shoes-price",
+      "pageId": null,
+      "title": "男性用革靴の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05601",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "82622611ff7f0aa0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-leather-shoes-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mens-pants-consumption-quantity",
       "pageId": "ranking:mens-pants-consumption-quantity",
       "title": "男子用ズボン購入数量",
@@ -6610,6 +7096,139 @@
         },
         {
           "pageId": "ranking:mens-pants-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mentsuyu-price",
+      "pageId": null,
+      "title": "めんつゆの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01659"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01659",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "32e0f06c03a73d5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mentsuyu-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "miso-marinated-fish-price",
+      "pageId": null,
+      "title": "魚のみそ漬の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01165"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01165",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "89fae1ca17318941"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miso-marinated-fish-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "move-reason-own-job-rate",
+      "pageId": null,
+      "title": "自分の仕事の都合で引っ越した人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008568",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008568",
+          "cdCat01": "0",
+          "cdCat02": "1",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "eb54ad36b33e25b1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:move-reason-own-job-rate",
           "kind": "ranking"
         }
       ],
@@ -7028,6 +7647,53 @@
         },
         {
           "pageId": "ranking:obstetrician-count-medical-facilities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "osteoporosis-screening-guidance-rate",
+      "pageId": null,
+      "title": "女性の骨粗しょう症検診で要指導となった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004064885",
+          "filters": {
+            "cdTab": "400",
+            "cdCat02": "020",
+            "cdCat03": "000000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004064885",
+          "cdCat02": "020",
+          "cdCat03": "000000",
+          "cdTab": "400"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "140"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "0bb7428fef41151a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:osteoporosis-screening-guidance-rate",
           "kind": "ranking"
         }
       ],
@@ -7861,6 +8527,45 @@
       "consumers": [
         {
           "pageId": "ranking:port-vehicle-ferry-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potato-chips-price",
+      "pageId": null,
+      "title": "ポテトチップスの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01783"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01783",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a9b776648a8b398f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potato-chips-price",
           "kind": "ranking"
         }
       ],
@@ -9088,6 +9793,45 @@
       ]
     },
     {
+      "metricKey": "social-dance-lesson-fee",
+      "pageId": null,
+      "title": "社交ダンス教室の講習料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09319"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09319",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e328cc534af2b46a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:social-dance-lesson-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "soy-sauce-consumption-quantity",
       "pageId": "ranking:soy-sauce-consumption-quantity",
       "title": "しょう油消費量",
@@ -10185,6 +10929,44 @@
       "themes": [
         "waste-recycling"
       ]
+    },
+    {
+      "metricKey": "worker-average-age-information-communications",
+      "pageId": null,
+      "title": "情報通信業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "G",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "G",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "ba97cb3774ffa80c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-information-communications",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

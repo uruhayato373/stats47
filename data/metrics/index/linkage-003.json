@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "accommodation-food-service-industry-sales",
+      "pageId": null,
+      "title": "宿泊業・飲食サービス業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004071753",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "M"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004071753",
+          "cdCat01": "M",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "fed64eaf12f74f26"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:accommodation-food-service-industry-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "accommodation-food-services-private-net-value-added",
       "pageId": "ranking:accommodation-food-services-private-net-value-added",
       "title": "業種別の純付加価値額",
@@ -206,6 +242,83 @@
         },
         {
           "pageId": "ranking:blank-media-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "blouse-long-sleeve-price",
+      "pageId": null,
+      "title": "ブラウスの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05231"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05231",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "89c4ea3205449b1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:blouse-long-sleeve-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chronic-kidney-disease-death-count",
+      "pageId": null,
+      "title": "慢性腎臓病による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "142022017"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "142022017",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "260215837e29dfe4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:chronic-kidney-disease-death-count",
           "kind": "ranking"
         }
       ],
@@ -417,6 +530,45 @@
       "consumers": [
         {
           "pageId": "ranking:donations-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dress-shirt-laundry-fee",
+      "pageId": null,
+      "title": "ワイシャツのクリーニング料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05711"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05711",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "02c221db31a6d5da"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dress-shirt-laundry-fee",
           "kind": "ranking"
         }
       ],
@@ -676,6 +828,52 @@
         },
         {
           "pageId": "ranking:enoki-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "entrepreneur-worker-ratio",
+      "pageId": null,
+      "title": "働く人に占める起業者の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008480",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008480",
+          "cdCat01": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "11",
+              "311"
+            ],
+            "denominatorCodes": [
+              "0"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "5cb4d837b82d0778"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:entrepreneur-worker-ratio",
           "kind": "ranking"
         }
       ],
@@ -1388,6 +1586,50 @@
       "themes": []
     },
     {
+      "metricKey": "hospital-ri-unit-count",
+      "pageId": null,
+      "title": "病院のシンチグラム装置の台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024873",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "21",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024873",
+          "cdCat01": "21",
+          "cdCat03": "1",
+          "cdTab": "53"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "0cd19ed71fe1e32e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-ri-unit-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hospitals-with-long-term-care-beds",
       "pageId": "ranking:hospitals-with-long-term-care-beds",
       "title": "療養病床を有する病院数",
@@ -2035,6 +2277,40 @@
       ]
     },
     {
+      "metricKey": "late-elderly-no-income-rate",
+      "pageId": null,
+      "title": "所得がない後期高齢者の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003371315",
+          "filters": {
+            "cdTab": "180",
+            "cdCat01": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003371315",
+          "cdCat01": "110",
+          "cdTab": "180"
+        },
+        "derived": false,
+        "configHash": "03c6e021aa319732"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:late-elderly-no-income-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "low-cost-care-home-staff",
       "pageId": "ranking:low-cost-care-home-staff",
       "title": "軽費老人ホーム従事者数",
@@ -2657,6 +2933,42 @@
         },
         {
           "pageId": "ranking:mochi-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "moyamoya-disease-recipient-count",
+      "pageId": null,
+      "title": "もやもや病の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "320"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "320",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "a143d81b1d83800a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:moyamoya-disease-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -3807,6 +4119,45 @@
         },
         {
           "pageId": "ranking:paid-nursing-home-capacity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pain-reliever-price",
+      "pageId": null,
+      "title": "解熱鎮痛剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06002",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "84b38311b25d1e44"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pain-reliever-price",
           "kind": "ranking"
         }
       ],
@@ -7741,6 +8092,123 @@
       "themes": []
     },
     {
+      "metricKey": "womens-blazer-price",
+      "pageId": null,
+      "title": "女性用ブレザーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05183"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05183",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "faeec3da3bd15681"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-blazer-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-blue-jeans-price",
+      "pageId": null,
+      "title": "女性用ブルージーンズの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05179"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05179",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e76bc107899ebf42"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-blue-jeans-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-cardigan-price",
+      "pageId": null,
+      "title": "女性用カーディガン（長袖・七分袖）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05241"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05241",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "077b8979516973f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-cardigan-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "womens-socks-consumption-expenditure",
       "pageId": "ranking:womens-socks-consumption-expenditure",
       "title": "婦人用ソックス消費支出額",
@@ -7776,6 +8244,120 @@
         },
         {
           "pageId": "ranking:womens-socks-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-employer-training-rate",
+      "pageId": null,
+      "title": "勤め先の研修や訓練を受けた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008534",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008534",
+          "cdCat01": "0",
+          "cdCat03": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "11"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "775877772d92e4d0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-employer-training-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-income-10m-yen-plus-rate",
+      "pageId": null,
+      "title": "年収1,000万円以上の人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008481",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat04": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008481",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat04": "00",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "14",
+              "15",
+              "16"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "340755c51eb8acb8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-income-10m-yen-plus-rate",
           "kind": "ranking"
         }
       ],

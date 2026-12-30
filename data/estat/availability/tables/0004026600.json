@@ -1,0 +1,83 @@
+{
+  "statsDataId": "0004026600",
+  "statName": "医療施設調査",
+  "title": "第１０７表　一般診療所数（重複計上）；実施件数，在宅医療サービス・都道府県－指定都市・特別区・中核市（再掲）・病床の有無・療養病床を有する一般診療所（再掲）別",
+  "updatedDate": "2025-03-13",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "cdCat04": "31",
+        "cdTab": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:31.488Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "cdCat04": "32",
+        "cdTab": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:31.287Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "cdCat04": "33",
+        "cdTab": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:30.533Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "cdCat04": "47",
+        "cdTab": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:30.533Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "cdCat04": "48",
+        "cdTab": "10",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:30.533Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    }
+  ]
+}

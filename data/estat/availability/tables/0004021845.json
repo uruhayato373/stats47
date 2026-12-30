@@ -1,0 +1,107 @@
+{
+  "statsDataId": "0004021845",
+  "statName": "住宅・土地統計調査",
+  "title": "高齢者世帯の状況 高齢世帯の型(3区分)、住宅の所有の関係(2区分)、子の居住地(6区分)別高齢者主世帯数－全国、都道府県、市区町村",
+  "updatedDate": "2025-03-27",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "11",
+            "12",
+            "13"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:57.764Z",
+      "years": { "2023": 47 },
+      "rawRows": 6415
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "15"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:57.764Z",
+      "years": { "2023": 47 },
+      "rawRows": 3849
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "2"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:57.764Z",
+      "years": { "2023": 47 },
+      "rawRows": 3849
+    },
+    {
+      "query": {
+        "cdCat01": "S1",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "11",
+            "12",
+            "13"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:00.570Z",
+      "years": { "2023": 47 },
+      "rawRows": 6415
+    },
+    {
+      "query": {
+        "cdCat01": "S1",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "11"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:01.627Z",
+      "years": { "2023": 47 },
+      "rawRows": 3849
+    }
+  ]
+}

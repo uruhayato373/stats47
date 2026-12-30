@@ -812,6 +812,56 @@
       "themes": []
     },
     {
+      "metricKey": "beverage-tobacco-feed-manufacturing-value-added",
+      "pageId": null,
+      "title": "飲料・たばこ・飼料製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "10"
+          }
+        },
+        "derived": true,
+        "configHash": "9d40b6633a2a0462"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:beverage-tobacco-feed-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "building-fire-count-per-100-thousand-people",
       "pageId": "ranking:building-fire-count-per-100-thousand-people",
       "title": "火災出火件数",
@@ -1056,6 +1106,44 @@
       "themes": [
         "safety"
       ]
+    },
+    {
+      "metricKey": "calf-slaughter-count",
+      "pageId": null,
+      "title": "子牛のと畜頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004037197",
+          "filters": {
+            "cdCat02": "1020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004037197",
+          "cdCat02": "1020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "fc91a7c5827a99c6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:calf-slaughter-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "child-welfare-facility-count",
@@ -1718,6 +1806,40 @@
       "consumers": [
         {
           "pageId": "ranking:divorced-population-male-age-40-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dog-new-registration-count",
+      "pageId": null,
+      "title": "犬の新規登録の件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066919",
+          "filters": {
+            "cdTab": "1570"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066919",
+          "cdTab": "1570"
+        },
+        "derived": false,
+        "configHash": "14f3fc29734693ac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dog-new-registration-count",
           "kind": "ranking"
         }
       ],
@@ -2848,6 +2970,40 @@
       ]
     },
     {
+      "metricKey": "general-bed-occupancy-rate",
+      "pageId": null,
+      "title": "一般病床の利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004045409",
+          "filters": {
+            "cdTab": "290",
+            "cdCat01": "150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004045409",
+          "cdCat01": "150",
+          "cdTab": "290"
+        },
+        "derived": false,
+        "configHash": "f8bddb8a735b4a1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-bed-occupancy-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-clinic-count-radiology",
       "pageId": "ranking:general-clinic-count-radiology",
       "title": "診療科目別一般診療所数",
@@ -3219,6 +3375,45 @@
       ]
     },
     {
+      "metricKey": "granola-cereal-price",
+      "pageId": null,
+      "title": "シリアルの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01090"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01090",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "92284a01d9d5c828"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:granola-cereal-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-agriculture-forestry-fisheries-h23",
       "pageId": "ranking:gross-prefectural-product-agriculture-forestry-fisheries-h23",
       "title": "県内総生産額",
@@ -3315,6 +3510,45 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-tertiary-h23",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gyudon-eating-out-price",
+      "pageId": null,
+      "title": "外食の牛丼の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02136"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02136",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "21a6d2cdb0247c14"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gyudon-eating-out-price",
           "kind": "ranking"
         }
       ],
@@ -3937,6 +4171,50 @@
       "themes": []
     },
     {
+      "metricKey": "hospital-upper-gi-endoscopy-patient-count",
+      "pageId": null,
+      "title": "病院で胃カメラの検査を受けた患者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024873",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "7",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024873",
+          "cdCat01": "7",
+          "cdCat03": "1",
+          "cdTab": "53"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "42cf6c093669216e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-upper-gi-endoscopy-patient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "household-head-income-annual-income",
       "pageId": "ranking:household-head-income-annual-income",
       "title": "世帯主収入",
@@ -4396,6 +4674,44 @@
       "consumers": [
         {
           "pageId": "ranking:light-oil-delivery-tax-grant-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "loquat-harvest-volume",
+      "pageId": null,
+      "title": "びわの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001931839",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001931839",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "b96dac70602945d3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:loquat-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -5314,6 +5630,45 @@
       "themes": []
     },
     {
+      "metricKey": "potted-pothos-price",
+      "pageId": null,
+      "title": "鉢植えの観葉植物（ポトス）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09184"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09184",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b0ef9b3f8a53091a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potted-pothos-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-establishments-company",
       "pageId": "ranking:private-establishments-company",
       "title": "事業所数",
@@ -5395,6 +5750,45 @@
         },
         {
           "pageId": "ranking:private-life-insurance-contract-amount-per-household",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-university-science-admission-fee",
+      "pageId": null,
+      "title": "私立大学の入学金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08065"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08065",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "1e9f24143ab19f57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-university-science-admission-fee",
           "kind": "ranking"
         }
       ],
@@ -5609,6 +6003,58 @@
       "themes": []
     },
     {
+      "metricKey": "reception-clerk-annual-income",
+      "pageId": null,
+      "title": "受付・案内事務員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1254"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1254"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "6a6d4ba297eda925"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:reception-clerk-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "rent-and-fees-per-tatami",
       "pageId": "ranking:rent-and-fees-per-tatami",
       "title": "専用住宅の1畳当たり家賃・間代",
@@ -5635,6 +6081,45 @@
       "consumers": [
         {
           "pageId": "ranking:rent-and-fees-per-tatami",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "roll-cake-price",
+      "pageId": null,
+      "title": "ロールケーキの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01715"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01715",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "aac67263035af1a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:roll-cake-price",
           "kind": "ranking"
         }
       ],
@@ -5870,6 +6355,42 @@
       "themes": []
     },
     {
+      "metricKey": "spinocerebellar-degeneration-recipient-count",
+      "pageId": null,
+      "title": "脊髄小脳変性症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "280"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "280",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "a2d7baca48dd436d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:spinocerebellar-degeneration-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "standing-long-jump-elementary5-male",
       "pageId": "ranking:standing-long-jump-elementary5-male",
       "title": "立ち幅跳びの平均記録",
@@ -5904,6 +6425,45 @@
         },
         {
           "pageId": "ranking:standing-long-jump-elementary5-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sweet-potato-price",
+      "pageId": null,
+      "title": "さつまいもの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01411"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01411",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "32576982de69779d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sweet-potato-price",
           "kind": "ranking"
         }
       ],
@@ -6445,6 +7005,58 @@
         "cultural-participation",
         "education-culture"
       ]
+    },
+    {
+      "metricKey": "university-lecturer-assistant-professor-annual-income",
+      "pageId": null,
+      "title": "大学講師・助教の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1198"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1198"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "1364e73d3d18ec00"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:university-lecturer-assistant-professor-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "university-professor-annual-income",

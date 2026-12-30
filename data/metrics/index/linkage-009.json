@@ -985,6 +985,45 @@
       "themes": []
     },
     {
+      "metricKey": "bath-mat-price",
+      "pageId": null,
+      "title": "バスマットの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04362"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04362",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "1edce9d030dd6753"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bath-mat-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bedding-group-consumption-expenditure",
       "pageId": "ranking:bedding-group-consumption-expenditure",
       "title": "寝具類消費支出額",
@@ -1056,6 +1095,45 @@
       "consumers": [
         {
           "pageId": "ranking:births-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "car-periodic-inspection-fee",
+      "pageId": null,
+      "title": "自動車の定期点検の料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07331"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07331",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b20386c3f539c1a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:car-periodic-inspection-fee",
           "kind": "ranking"
         }
       ],
@@ -1488,6 +1566,45 @@
       "consumers": [
         {
           "pageId": "ranking:cpi-change-rate-excl-fresh-food",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "curry-bread-price",
+      "pageId": null,
+      "title": "カレーパンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01023"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01023",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "da6aee93f3a63a2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:curry-bread-price",
           "kind": "ranking"
         }
       ],
@@ -2404,6 +2521,56 @@
       "themes": []
     },
     {
+      "metricKey": "electrical-machinery-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "電気機械製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "29"
+          }
+        },
+        "derived": true,
+        "configHash": "26517ed4cd4e4c6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:electrical-machinery-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elementary-school-classes-national",
       "pageId": "ranking:elementary-school-classes-national",
       "title": "小学校学級数",
@@ -2618,6 +2785,42 @@
       "consumers": [
         {
           "pageId": "ranking:fire-insurance-new-contracts-per-1000-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fisheries-corporate-sales",
+      "pageId": null,
+      "title": "漁業の法人の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068497",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "B"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068497",
+          "cdCat01": "B",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "4d09f3a158d3d74c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fisheries-corporate-sales",
           "kind": "ranking"
         }
       ],
@@ -3652,6 +3855,45 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-other-services-h23",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hair-conditioner-refill-price",
+      "pageId": null,
+      "title": "ヘアコンディショナーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09624"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09624",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "12af623876d9f913"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hair-conditioner-refill-price",
           "kind": "ranking"
         }
       ],
@@ -5089,6 +5331,72 @@
       "themes": []
     },
     {
+      "metricKey": "job-leaving-reason-bankruptcy-layoff-rate",
+      "pageId": null,
+      "title": "会社の倒産や人員整理で仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "01",
+              "02"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "698d27b7422243f8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-bankruptcy-layoff-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "juvenile-law-violators-guided",
       "pageId": "ranking:juvenile-law-violators-guided",
       "title": "触法少年補導人員",
@@ -5122,6 +5430,45 @@
         },
         {
           "pageId": "ranking:juvenile-law-violators-guided",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "karaage-price",
+      "pageId": null,
+      "title": "鶏のからあげの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01842"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01842",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "003f2252e9c69609"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:karaage-price",
           "kind": "ranking"
         }
       ],
@@ -5518,6 +5865,44 @@
       ]
     },
     {
+      "metricKey": "mizuna-harvest-volume",
+      "pageId": null,
+      "title": "みずなの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116342",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116342",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "e11ed02499e41bb7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mizuna-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "moped-count-over-90cc",
       "pageId": "ranking:moped-count-over-90cc",
       "title": "90cc超の原動機付自転車台数",
@@ -5567,6 +5952,46 @@
         },
         {
           "pageId": "ranking:moped-count-over-90cc",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "national-forest-protection-forest-area",
+      "pageId": null,
+      "title": "国有林にある保安林の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004049036",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004049036",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "077296bc23153d6f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:national-forest-protection-forest-area",
           "kind": "ranking"
         }
       ],
@@ -7824,6 +8249,84 @@
       "themes": []
     },
     {
+      "metricKey": "rice-koshihikari-price",
+      "pageId": null,
+      "title": "コシヒカリの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01001",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6e12bd9beaa81286"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-koshihikari-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "satsuma-age-price",
+      "pageId": null,
+      "title": "揚げかまぼこの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01151"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01151",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "def4c4e9b54d9c78"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:satsuma-age-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "scenic-park-count",
       "pageId": "ranking:scenic-park-count",
       "title": "風致公園数",
@@ -9531,6 +10034,57 @@
       "themes": []
     },
     {
+      "metricKey": "transport-equipment-manufacturing-employee-count",
+      "pageId": null,
+      "title": "輸送用機械製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "31",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "03ba5bd5280ac6a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:transport-equipment-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "unemployment-rate-man",
       "pageId": null,
       "title": "完全失業率",
@@ -9878,6 +10432,83 @@
       "consumers": [
         {
           "pageId": "ranking:vocational-school-students-education-welfare-related",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wasabi-paste-price",
+      "pageId": null,
+      "title": "わさびの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01660"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01660",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5d001aa8967139d3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wasabi-paste-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "water-wasabi-shipment",
+      "pageId": null,
+      "title": "水わさびの出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042784",
+          "filters": {
+            "cdCat02": "1007"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042784",
+          "cdCat02": "1007"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "1acf4c46e5952d39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:water-wasabi-shipment",
           "kind": "ranking"
         }
       ],

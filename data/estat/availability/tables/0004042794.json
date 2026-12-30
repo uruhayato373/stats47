@@ -1,0 +1,32 @@
+{
+  "statsDataId": "0004042794",
+  "statName": "特用林産物生産統計調査",
+  "title": "令和６年品目別資料 木炭等燃料・木酢液・竹酢液 その他燃料の生産量",
+  "updatedDate": "2026-04-17",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:51.422Z",
+      "years": { "2024": 28 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:51.422Z",
+      "years": { "2024": 42 },
+      "rawRows": 48
+    }
+  ]
+}

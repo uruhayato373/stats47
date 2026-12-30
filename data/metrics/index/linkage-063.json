@@ -64,6 +64,45 @@
       "themes": []
     },
     {
+      "metricKey": "asari-clam-price",
+      "pageId": null,
+      "title": "あさりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01131"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01131",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "56352477fe5cd702"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:asari-clam-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "assessed-total-land-area-ranch",
       "pageId": "ranking:assessed-total-land-area-ranch",
       "title": "評価総地積",
@@ -324,6 +363,95 @@
       "themes": []
     },
     {
+      "metricKey": "ceramic-stone-clay-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "窯業・土石製品製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "21"
+          }
+        },
+        "derived": true,
+        "configHash": "ef9e5eec6893fc67"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ceramic-stone-clay-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chewing-gum-price",
+      "pageId": null,
+      "title": "チューインガムの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01781"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01781",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0694cfb20465ea89"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chewing-gum-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "child-care-home-staff-count-fulltime",
       "pageId": "ranking:child-care-home-staff-count-fulltime",
       "title": "児童養護施設従事者数",
@@ -353,6 +481,42 @@
       "consumers": [
         {
           "pageId": "ranking:child-care-home-staff-count-fulltime",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-digestive-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの慢性消化器疾患の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "220"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "220",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "e971dafb0807b3da"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-digestive-disease-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -541,6 +705,84 @@
       "themes": []
     },
     {
+      "metricKey": "cucumber-price",
+      "pageId": null,
+      "title": "きゅうりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01434"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01434",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "12c4cc7fe566114a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cucumber-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "custard-pudding-price",
+      "pageId": null,
+      "title": "プリンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01714"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01714",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "025a409080d26c23"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:custard-pudding-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-lifestyle-diseases",
       "pageId": "ranking:deaths-lifestyle-diseases",
       "title": "生活習慣病による死亡者数",
@@ -582,6 +824,92 @@
         },
         {
           "pageId": "ranking:deaths-lifestyle-diseases",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "designated-meal-facility-dietitian-rate",
+      "pageId": null,
+      "title": "管理栄養士がいる特定給食施設の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066817",
+          "filters": {
+            "cdTab": "0790",
+            "cdCat01": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066817",
+          "cdCat01": "110",
+          "cdTab": "0790"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "110",
+              "120"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "108728206d903f03"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:designated-meal-facility-dietitian-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorce-by-settlement-rate",
+      "pageId": null,
+      "title": "和解離婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411876",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411876"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00140"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "3f9bfbeb8205d960"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorce-by-settlement-rate",
           "kind": "ranking"
         }
       ],
@@ -888,6 +1216,48 @@
       "consumers": [
         {
           "pageId": "ranking:fire-insurance-claims-received-per-1000-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fracture-average-length-of-stay",
+      "pageId": null,
+      "title": "骨折の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "57",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "57",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "a7891ccf2bcd09da"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fracture-average-length-of-stay",
           "kind": "ranking"
         }
       ],
@@ -1829,6 +2199,52 @@
       ]
     },
     {
+      "metricKey": "home-end-of-life-care-clinic-count",
+      "pageId": null,
+      "title": "在宅看取りをする診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026600",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "28",
+            "cdCat03": "1",
+            "cdCat04": "47"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026600",
+          "cdCat01": "28",
+          "cdCat03": "1",
+          "cdCat04": "47",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "d8f447792787cffe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:home-end-of-life-care-clinic-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hospital-assistant-nurses-hospital-report",
       "pageId": "ranking:hospital-assistant-nurses-hospital-report",
       "title": "病院准看護師数",
@@ -2685,6 +3101,84 @@
       "themes": []
     },
     {
+      "metricKey": "karaoke-room-fee",
+      "pageId": null,
+      "title": "カラオケルームの使用料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09395"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09395",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2f951bbf71dc2db6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:karaoke-room-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kinpira-price",
+      "pageId": null,
+      "title": "きんぴらの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01813"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01813",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b51528008d70f353"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kinpira-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "local-debt-current",
       "pageId": "ranking:local-debt-current",
       "title": "地方債現在高",
@@ -2777,6 +3271,84 @@
         },
         {
           "pageId": "ranking:machinery-store-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-leather-belt-price",
+      "pageId": null,
+      "title": "男性用ベルトの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05571"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05571",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d1d5d57be578650e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-leather-belt-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-suit-spring-summer-mid-grade-price",
+      "pageId": null,
+      "title": "男性用スーツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05101",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "96cc4a44de14e44f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-suit-spring-summer-mid-grade-price",
           "kind": "ranking"
         }
       ],
@@ -3646,6 +4218,42 @@
       "themes": []
     },
     {
+      "metricKey": "primary-biliary-cholangitis-recipient-count",
+      "pageId": null,
+      "title": "原発性胆汁性胆管炎の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "1030"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "1030",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "3c6a700e87a76225"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-biliary-cholangitis-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-establishments-individual",
       "pageId": "ranking:private-establishments-individual",
       "title": "事業所数",
@@ -4329,6 +4937,45 @@
         },
         {
           "pageId": "ranking:standard-fiscal-demand-municipality",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "system-kitchen-price",
+      "pageId": null,
+      "title": "システムキッチンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03105",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "09c19a0239745409"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:system-kitchen-price",
           "kind": "ranking"
         }
       ],

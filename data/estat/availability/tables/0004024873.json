@@ -1,0 +1,142 @@
+{
+  "statsDataId": "0004024873",
+  "statName": "医療施設調査",
+  "title": "第７４表　病院数（重複計上）；患者数；台数，検査等・都道府県－指定都市・特別区・中核市（再掲）・一般病院（再掲）別",
+  "updatedDate": "2025-03-13",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "16",
+        "cdCat03": "1",
+        "cdTab": "53",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:14.391Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "18",
+        "cdCat03": "1",
+        "cdTab": "53",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:11.383Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "21",
+        "cdCat03": "1",
+        "cdTab": "53",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:13.711Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "7",
+        "cdCat03": "1",
+        "cdTab": "53",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:13.882Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat01": "9",
+        "cdCat03": "1",
+        "cdTab": "53",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:11.383Z",
+      "years": { "2023": 47 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdCat03": "1",
+        "cdTab": "53",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "27",
+            "30"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:12.490Z",
+      "years": { "2023": 46 },
+      "rawRows": 262
+    },
+    {
+      "query": {
+        "cdCat03": "1",
+        "cdTab": "53",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "39",
+            "42",
+            "45"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:12.341Z",
+      "years": { "2023": 47 },
+      "rawRows": 393
+    },
+    {
+      "query": {
+        "cdCat03": "1",
+        "cdTab": "53",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "52",
+            "55",
+            "58",
+            "61",
+            "36"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:11.383Z",
+      "years": { "2023": 47 },
+      "rawRows": 655
+    }
+  ]
+}

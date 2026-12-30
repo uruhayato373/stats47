@@ -1,0 +1,92 @@
+{
+  "statsDataId": "0004042785",
+  "statName": "特用林産物生産統計調査",
+  "title": "令和６年品目別資料 たけのこ・山菜 山菜の生産量",
+  "updatedDate": "2026-04-17",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:49.825Z",
+      "years": { "2024": 41 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:50.307Z",
+      "years": { "2024": 29 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:49.777Z",
+      "years": { "2024": 41 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1012",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:49.853Z",
+      "years": { "2024": 41 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1013",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:49.170Z",
+      "years": { "2024": 39 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1022",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:49.170Z",
+      "years": { "2024": 31 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1025",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:49.170Z",
+      "years": { "2024": 26 },
+      "rawRows": 48
+    }
+  ]
+}

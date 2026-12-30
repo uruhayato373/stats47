@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004038818",
+  "statName": "６次産業化総合調査",
+  "title": "観光農園（農業経営体） 全国農業地域・都道府県別 年間売上金額及び年間売上金額規模別農業経営体数割合～取扱品目別農業経営体数割合（複数回答）",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:42.315Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:42.315Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:42.315Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    }
+  ]
+}

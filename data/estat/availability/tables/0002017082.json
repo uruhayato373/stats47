@@ -1,0 +1,56 @@
+{
+  "statsDataId": "0002017082",
+  "statName": "特用林産物生産統計調査",
+  "title": "概要 きのこ類の生産量",
+  "updatedDate": "2025-07-29",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:31:01.917Z",
+      "years": { "2021": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:31:01.407Z",
+      "years": { "2021": 35 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1011",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:31:01.407Z",
+      "years": { "2021": 28 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1014",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:31:01.407Z",
+      "years": { "2021": 47 },
+      "rawRows": 48
+    }
+  ]
+}

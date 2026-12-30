@@ -308,6 +308,45 @@
       ]
     },
     {
+      "metricKey": "air-freshener-price",
+      "pageId": null,
+      "title": "芳香・消臭剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04471"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04471",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "778ed055ceedbde0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:air-freshener-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "annual-income-decile-3-4-worker-households",
       "pageId": "ranking:annual-income-decile-3-4-worker-households",
       "title": "年間収入十分位階級（III・IV）",
@@ -615,6 +654,45 @@
       ]
     },
     {
+      "metricKey": "bed-price",
+      "pageId": null,
+      "title": "ベッドの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04201",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "410dd0d46b37bc07"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bed-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "beef-consumption-expenditure",
       "pageId": "ranking:beef-consumption-expenditure",
       "title": "牛肉消費支出額",
@@ -882,6 +960,220 @@
       ]
     },
     {
+      "metricKey": "beverage-tobacco-feed-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "飲料・たばこ・飼料製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "10",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "1fefb83b3bfbea34"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:beverage-tobacco-feed-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "breast-cancer-death-count",
+      "pageId": null,
+      "title": "乳がんによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02112"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02112",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "d90cb826aa623c7d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:breast-cancer-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "business-machinery-manufacturing-value-added",
+      "pageId": null,
+      "title": "業務用機械製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "27"
+          }
+        },
+        "derived": true,
+        "configHash": "5041215d245be7b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:business-machinery-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-metabolic-disorder-recipient-count",
+      "pageId": null,
+      "title": "子どもの先天性代謝異常の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "180"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "180",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "ae44e390cce8e81b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-metabolic-disorder-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "circular-fluorescent-lamp-price",
+      "pageId": null,
+      "title": "環形蛍光ランプの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04352"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04352",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "30f359bb8b73dbf6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:circular-fluorescent-lamp-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "clinical-laboratory-test-count",
       "pageId": "ranking:clinical-laboratory-test-count",
       "title": "臨床学的検査件数",
@@ -911,6 +1203,40 @@
       "consumers": [
         {
           "pageId": "ranking:clinical-laboratory-test-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "company-rented-home-monthly-rent",
+      "pageId": null,
+      "title": "社宅・官舎の1か月の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021479",
+          "filters": {
+            "cdCat01": "14",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021479",
+          "cdCat01": "14",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "2d5115c6c0730459"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:company-rented-home-monthly-rent",
           "kind": "ranking"
         }
       ],
@@ -1157,6 +1483,58 @@
       ]
     },
     {
+      "metricKey": "comprehensive-clerk-annual-income",
+      "pageId": null,
+      "title": "総合事務員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1257"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1257"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "6a4a803d8a671560"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:comprehensive-clerk-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumption-expenditure-worker-households-kakei",
       "pageId": "ranking:consumption-expenditure-worker-households-kakei",
       "title": "消費支出",
@@ -1199,6 +1577,45 @@
         },
         {
           "pageId": "ranking:consumption-expenditure-worker-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "curry-roux-price",
+      "pageId": null,
+      "title": "カレールウの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01652"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01652",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3eec1cc580057dbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:curry-roux-price",
           "kind": "ranking"
         }
       ],
@@ -1755,6 +2172,48 @@
       ]
     },
     {
+      "metricKey": "diabetes-average-length-of-stay",
+      "pageId": null,
+      "title": "糖尿病の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "15",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "15",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "fa7934d99182c4b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:diabetes-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "domestic-violence-consultations-per-100k",
       "pageId": "ranking:domestic-violence-consultations-per-100k",
       "title": "配偶者暴力相談支援センターの相談件数",
@@ -2165,6 +2624,45 @@
         },
         {
           "pageId": "ranking:elderly-recreation-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "electric-shaver-price",
+      "pageId": null,
+      "title": "電気かみそりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09602",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e844b3acdff55ce7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:electric-shaver-price",
           "kind": "ranking"
         }
       ],
@@ -3736,6 +4234,45 @@
         },
         {
           "pageId": "ranking:foundation-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "furikake-price",
+      "pageId": null,
+      "title": "ふりかけの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01656"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01656",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "1d8fed1910bf1748"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:furikake-price",
           "kind": "ranking"
         }
       ],
@@ -5547,6 +6084,45 @@
       "themes": []
     },
     {
+      "metricKey": "kamaboko-price",
+      "pageId": null,
+      "title": "かまぼこの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01153"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01153",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "cbaeffbb9b67128a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kamaboko-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kidney-failure-death-count",
       "pageId": "ranking:kidney-failure-death-count",
       "title": "腎不全による死亡者数",
@@ -5584,6 +6160,45 @@
         },
         {
           "pageId": "ranking:kidney-failure-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kitchen-cupboard-price",
+      "pageId": null,
+      "title": "食器戸棚の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04083"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04083",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a37e2dfc672db11f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kitchen-cupboard-price",
           "kind": "ranking"
         }
       ],
@@ -6200,6 +6815,45 @@
       "themes": []
     },
     {
+      "metricKey": "mens-umbrella-price",
+      "pageId": null,
+      "title": "男性用の傘の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09701",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "407de0e2e9f990e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-umbrella-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "milk-consumption-quantity",
       "pageId": "ranking:milk-consumption-quantity",
       "title": "牛乳消費量",
@@ -6441,6 +7095,42 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "moxibustionist-count",
+      "pageId": null,
+      "title": "きゅう師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068970",
+          "filters": {
+            "cdTab": "0130",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068970",
+          "cdCat01": "100",
+          "cdTab": "0130"
+        },
+        "derived": false,
+        "configHash": "bafca0e273e44f39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:moxibustionist-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "national-assessment-junior-high-future-goal-rate",
@@ -7579,6 +8269,58 @@
       ]
     },
     {
+      "metricKey": "office-equipment-operator-annual-income",
+      "pageId": null,
+      "title": "パソコンなど事務用機器の操作員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1311"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1311"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "c1e6777e9fbc07d1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:office-equipment-operator-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ordinary-households-owning-other-dwelling",
       "pageId": "ranking:ordinary-households-owning-other-dwelling",
       "title": "現住居以外の住宅所有普通世帯数",
@@ -8042,6 +8784,56 @@
       "themes": []
     },
     {
+      "metricKey": "pulp-paper-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "紙・パルプ製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "14"
+          }
+        },
+        "derived": true,
+        "configHash": "80523d347081a987"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pulp-paper-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "resident-foreigner-asia",
       "pageId": "ranking:resident-foreigner-asia",
       "title": "在留外国人数（アジア）",
@@ -8340,6 +9132,42 @@
         },
         {
           "pageId": "ranking:retail-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "retinitis-pigmentosa-recipient-count",
+      "pageId": null,
+      "title": "網膜色素変性症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "1000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "1000",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "aaa45a1132659386"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:retinitis-pigmentosa-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -8816,6 +9644,52 @@
         },
         {
           "pageId": "ranking:secondary-industry-employees-per-establishment-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "seismic-diagnosis-owner-home-rate",
+      "pageId": null,
+      "title": "耐震診断をした持ち家の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004025561",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004025561",
+          "cdCat01": "0",
+          "cdCat02": "0"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a5fb22eb03c78294"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:seismic-diagnosis-owner-home-rate",
           "kind": "ranking"
         }
       ],
@@ -9786,6 +10660,45 @@
       ]
     },
     {
+      "metricKey": "strawberry-jam-price",
+      "pageId": null,
+      "title": "いちごジャムの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01644"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01644",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e971c52af8fcde01"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:strawberry-jam-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "study-desk-chair-consumption-expenditure",
       "pageId": "ranking:study-desk-chair-consumption-expenditure",
       "title": "書斎・学習用机・椅子消費支出額",
@@ -10343,6 +11256,45 @@
       "consumers": [
         {
           "pageId": "ranking:worker-health-checkup-findings-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "zoo-aquarium-admission-fee",
+      "pageId": null,
+      "title": "動物園・水族館の入場料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09374"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09374",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8d2dc596d5510821"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:zoo-aquarium-admission-fee",
           "kind": "ranking"
         }
       ],

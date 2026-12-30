@@ -38,6 +38,57 @@
       "themes": []
     },
     {
+      "metricKey": "ceramic-stone-clay-manufacturing-employee-count",
+      "pageId": null,
+      "title": "窯業・土石製品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "21",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "cef09f8e2c3dbd01"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ceramic-stone-clay-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "child-obesity-rate-age-11",
       "pageId": "ranking:child-obesity-rate-age-11",
       "title": "肥満傾向の子どもの割合",
@@ -133,6 +184,87 @@
         },
         {
           "pageId": "ranking:childrens-clothes-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "city-bicycle-price",
+      "pageId": null,
+      "title": "シティ車（自転車）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07201",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a550f5e7c48c1e6e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:city-bicycle-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "colorectal-cancer-average-length-of-stay",
+      "pageId": null,
+      "title": "大腸がんの平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "10",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "10",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "6ba06e1a3edf14bd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:colorectal-cancer-average-length-of-stay",
           "kind": "ranking"
         }
       ],
@@ -971,6 +1103,44 @@
         },
         {
           "pageId": "ranking:employment-insurance-job-seeker-benefit-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farm-guesthouse-count",
+      "pageId": null,
+      "title": "農家民宿の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004038820",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004038820",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "d17c890a6c2e7565"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farm-guesthouse-count",
           "kind": "ranking"
         }
       ],
@@ -2484,6 +2654,56 @@
       ]
     },
     {
+      "metricKey": "hospital-emr-adoption-rate",
+      "pageId": null,
+      "title": "電子カルテを導入した病院の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024862",
+          "filters": {
+            "cdTab": "50",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024862",
+          "cdCat03": "1",
+          "cdTab": "50"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "110",
+              "120"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "07f36a02e98d7f49"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-emr-adoption-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-land-liabilities-ratio-multi-person-households",
       "pageId": "ranking:housing-land-liabilities-ratio-multi-person-households",
       "title": "住宅・土地のための負債割合",
@@ -2708,6 +2928,45 @@
       "themes": [
         "household-assets-debt"
       ]
+    },
+    {
+      "metricKey": "ikura-price",
+      "pageId": null,
+      "title": "いくらの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01167"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01167",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f1bb18bc0f0b6617"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ikura-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "individual-evacuation-plan-coverage-rate",
@@ -3430,6 +3689,71 @@
       "themes": []
     },
     {
+      "metricKey": "job-leaving-reason-unsuited-job-rate",
+      "pageId": null,
+      "title": "仕事が自分に向かず辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "12"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "b29c44630e283a7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-unsuited-job-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "laundry-service-consumption-expenditure",
       "pageId": "ranking:laundry-service-consumption-expenditure",
       "title": "洗濯代消費支出額",
@@ -3505,6 +3829,79 @@
         },
         {
           "pageId": "ranking:life-insurance-two-or-more-person-households-national-household-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "local-bus-fare-fee",
+      "pageId": null,
+      "title": "路線バスの運賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07701",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "22490ce075b9cb1b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:local-bus-fare-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "long-term-care-bed-average-length-of-stay",
+      "pageId": null,
+      "title": "療養病床の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004045409",
+          "filters": {
+            "cdTab": "310",
+            "cdCat01": "140"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004045409",
+          "cdCat01": "140",
+          "cdTab": "310"
+        },
+        "derived": false,
+        "configHash": "80865ef0b08f47e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:long-term-care-bed-average-length-of-stay",
           "kind": "ranking"
         }
       ],
@@ -3697,6 +4094,123 @@
         },
         {
           "pageId": "ranking:medical-facility-within-500m-household-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-suit-spring-summer-standard-price",
+      "pageId": null,
+      "title": "男性用スーツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05103",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "85646f12cea6fdb9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-suit-spring-summer-standard-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-undershirt-price",
+      "pageId": null,
+      "title": "男性用シャツ（肌着）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05301",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2f4fa0c2ab326fa9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-undershirt-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "microwave-oven-price",
+      "pageId": null,
+      "title": "電子レンジの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04003",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "59909b0437d3a817"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:microwave-oven-price",
           "kind": "ranking"
         }
       ],
@@ -4372,6 +4886,45 @@
         },
         {
           "pageId": "ranking:moped-count-50-90cc",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "movie-blu-ray-price",
+      "pageId": null,
+      "title": "映画ブルーレイソフトの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09174"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09174",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "85b3b64459ce1d77"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:movie-blu-ray-price",
           "kind": "ranking"
         }
       ],
@@ -5079,6 +5632,45 @@
       "themes": []
     },
     {
+      "metricKey": "parking-lot-paving-fee",
+      "pageId": null,
+      "title": "駐車場工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03179"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03179",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f546203d7bec7414"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:parking-lot-paving-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "patient-survey-outpatients-cerebrovascular-disease-facility-location",
       "pageId": "ranking:patient-survey-outpatients-cerebrovascular-disease-facility-location",
       "title": "医療施設推計外来患者数",
@@ -5105,6 +5697,45 @@
       "consumers": [
         {
           "pageId": "ranking:patient-survey-outpatients-cerebrovascular-disease-facility-location",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "peach-price",
+      "pageId": null,
+      "title": "桃の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01551"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01551",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4500ab1d195e4f64"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:peach-price",
           "kind": "ranking"
         }
       ],
@@ -5212,6 +5843,45 @@
       "consumers": [
         {
           "pageId": "ranking:primary-activity-avg-time-male-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-junior-college-humanities-admission-fee",
+      "pageId": null,
+      "title": "私立短大の入学金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08072"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08072",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "363a8c8431e3d0af"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-junior-college-humanities-admission-fee",
           "kind": "ranking"
         }
       ],
@@ -5559,6 +6229,45 @@
         },
         {
           "pageId": "ranking:public-multipurpose-sports-ground-count-per-million",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ramen-eating-out-price",
+      "pageId": null,
+      "title": "外食のラーメンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02102",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "40e2af22d0b1370d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ramen-eating-out-price",
           "kind": "ranking"
         }
       ],

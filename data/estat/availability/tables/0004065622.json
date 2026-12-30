@@ -1,0 +1,52 @@
+{
+  "statsDataId": "0004065622",
+  "statName": "地域保健・健康増進事業報告",
+  "title": "母子保健 市区町村への妊娠届出者数，市区町村、妊娠週（月）数別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdTab": "470",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "110",
+            "120",
+            "130",
+            "140",
+            "150"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:15.031Z",
+      "years": { "2022": 47 },
+      "rawRows": 10710
+    },
+    {
+      "query": {
+        "cdTab": "470",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "130",
+            "140",
+            "150"
+          ],
+          "denominatorCodes": [
+            "110",
+            "120",
+            "130",
+            "140",
+            "150"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:15.031Z",
+      "years": { "2022": 47 },
+      "rawRows": 14280
+    }
+  ]
+}

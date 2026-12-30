@@ -200,6 +200,45 @@
       "themes": []
     },
     {
+      "metricKey": "boiled-udon-price",
+      "pageId": null,
+      "title": "ゆでうどんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01031"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01031",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6f587574594c6067"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:boiled-udon-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "breast-cancer-screening-recipients-workplace",
       "pageId": "ranking:breast-cancer-screening-recipients-workplace",
       "title": "乳がん検診受診者数",
@@ -469,6 +508,56 @@
       "themes": [
         "safety"
       ]
+    },
+    {
+      "metricKey": "caregiver-employee-leave-system-use-rate",
+      "pageId": null,
+      "title": "介護をしながら勤める人の両立支援制度の利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008585",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008585",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a41b76211a7e5e8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:caregiver-employee-leave-system-use-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "chicken-consumption-expenditure",
@@ -1476,6 +1565,84 @@
       "themes": []
     },
     {
+      "metricKey": "dining-set-price",
+      "pageId": null,
+      "title": "食堂セットの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04092"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04092",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3a8c517acd3007f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dining-set-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dress-fall-winter-price",
+      "pageId": null,
+      "title": "ワンピースの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05163"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05163",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "540a1c7cd0953bb7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dress-fall-winter-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "driver-license-holders-class1-medium-under-11t",
       "pageId": "ranking:driver-license-holders-class1-medium-under-11t",
       "title": "運転免許保有者数",
@@ -1511,6 +1678,45 @@
       "themes": []
     },
     {
+      "metricKey": "driving-school-fee",
+      "pageId": null,
+      "title": "自動車教習所の教習料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09325"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09325",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d76f14d81cb4ed6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:driving-school-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-with-fire-suppression",
       "pageId": "ranking:dwellings-with-fire-suppression",
       "title": "自動消火設備あり住宅数",
@@ -1540,6 +1746,57 @@
       "consumers": [
         {
           "pageId": "ranking:dwellings-with-fire-suppression",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "electronic-parts-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "電子部品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "28",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "e275018a9f11d0e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:electronic-parts-manufacturing-establishment-count",
           "kind": "ranking"
         }
       ],
@@ -2221,6 +2478,45 @@
       "themes": []
     },
     {
+      "metricKey": "gas-stove-price",
+      "pageId": null,
+      "title": "ガステーブルの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04011",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "34757ba74a26ceba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gas-stove-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-hospital-count",
       "pageId": "ranking:general-hospital-count",
       "title": "一般病院数",
@@ -2552,6 +2848,55 @@
       "themes": []
     },
     {
+      "metricKey": "hospital-pet-unit-count",
+      "pageId": null,
+      "title": "病院のPET検査装置の台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024873",
+          "filters": {
+            "cdTab": "53",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024873",
+          "cdCat03": "1",
+          "cdTab": "53"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "27",
+              "30"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "ed4621c6a2838865"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-pet-unit-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "households-mainly-agricultural-income",
       "pageId": "ranking:households-mainly-agricultural-income",
       "title": "農業収入が主な世帯数",
@@ -2846,6 +3191,44 @@
       "consumers": [
         {
           "pageId": "ranking:infectious-disease-bed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intestinal-obstruction-hernia-death-count",
+      "pageId": null,
+      "title": "腸閉塞・ヘルニアによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "11200"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "11200",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "be888a0cc458dfaf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:intestinal-obstruction-hernia-death-count",
           "kind": "ranking"
         }
       ],
@@ -3261,6 +3644,45 @@
       "themes": []
     },
     {
+      "metricKey": "kiwi-fruit-price",
+      "pageId": null,
+      "title": "キウイフルーツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01582"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01582",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a69a783537c82504"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kiwi-fruit-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "landslide-special-warning-zone-count",
       "pageId": "ranking:landslide-special-warning-zone-count",
       "title": "土砂災害特別警戒区域数",
@@ -3495,6 +3917,108 @@
       ]
     },
     {
+      "metricKey": "laundry-worker-annual-income",
+      "pageId": null,
+      "title": "クリーニング職の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1385"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1385"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "69c14071e19d4fa0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:laundry-worker-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "leather-fur-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "革製品・毛皮製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "20"
+          }
+        },
+        "derived": true,
+        "configHash": "abf4f65b3db389ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:leather-fur-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "married-population-male-age-60-64",
       "pageId": null,
       "title": "有配偶人口",
@@ -3521,6 +4045,51 @@
       "consumers": [
         {
           "pageId": "ranking:married-population-male-age-60-64",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "meal-service-dietitian-count",
+      "pageId": null,
+      "title": "給食施設の栄養士の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066817",
+          "filters": {
+            "cdTab": "0810",
+            "cdCat02": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066817",
+          "cdCat02": "100",
+          "cdTab": "0810"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "110",
+              "120"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "601e828057f7a303"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:meal-service-dietitian-count",
           "kind": "ranking"
         }
       ],
@@ -3808,6 +4377,45 @@
       ]
     },
     {
+      "metricKey": "mochi-price",
+      "pageId": null,
+      "title": "もちの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01081"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01081",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "fca51363d7a2f6fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mochi-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "monthly-active-job-openings-general-annual-total",
       "pageId": "ranking:monthly-active-job-openings-general-annual-total",
       "title": "月間有効求人数（一般）",
@@ -3849,6 +4457,48 @@
         },
         {
           "pageId": "ranking:monthly-active-job-openings-general-annual-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mood-disorder-average-length-of-stay",
+      "pageId": null,
+      "title": "うつ病など気分障害の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "18",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "18",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "73b7cf421d573555"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mood-disorder-average-length-of-stay",
           "kind": "ranking"
         }
       ],
@@ -4638,6 +5288,45 @@
       "themes": []
     },
     {
+      "metricKey": "orange-price",
+      "pageId": null,
+      "title": "オレンジの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01515"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01515",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "12253d457e633814"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:orange-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-education-fee-consumption-expenditure",
       "pageId": "ranking:other-education-fee-consumption-expenditure",
       "title": "他の教育的月謝消費支出額",
@@ -4916,6 +5605,45 @@
       "themes": []
     },
     {
+      "metricKey": "private-junior-high-school-admission-fee",
+      "pageId": null,
+      "title": "私立中学校の入学金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08012"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08012",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5e9923165e4d738d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-junior-high-school-admission-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "production-process-workers-from2010",
       "pageId": "ranking:production-process-workers-from2010",
       "title": "生産工程従事者数",
@@ -5110,6 +5838,74 @@
       "consumers": [
         {
           "pageId": "ranking:ratio-65-plus-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "registered-drug-seller-count",
+      "pageId": null,
+      "title": "登録販売者の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066886",
+          "filters": {
+            "cdTab": "1450"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066886",
+          "cdTab": "1450"
+        },
+        "derived": false,
+        "configHash": "a0b13125bee28ba8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:registered-drug-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rented-home-monthly-rent",
+      "pageId": null,
+      "title": "借家の1か月の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021479",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021479",
+          "cdCat01": "0",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "bc67ca05090bff9e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rented-home-monthly-rent",
           "kind": "ranking"
         }
       ],
@@ -6125,6 +6921,45 @@
       "themes": []
     },
     {
+      "metricKey": "senbei-price",
+      "pageId": null,
+      "title": "せんべいの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01741"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01741",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ab54e1e6f4b72c55"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senbei-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sex-crime-clearance-count",
       "pageId": "ranking:sex-crime-clearance-count",
       "title": "風俗犯検挙件数",
@@ -7115,6 +7950,45 @@
       "themes": []
     },
     {
+      "metricKey": "wakame-seaweed-price",
+      "pageId": null,
+      "title": "わかめの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01462"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01462",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "29b03e88f9b4a853"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wakame-seaweed-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "widowed-population-female-age-60plus",
       "pageId": null,
       "title": "死別人口",
@@ -7404,6 +8278,44 @@
       "themes": [
         "living-housing"
       ]
+    },
+    {
+      "metricKey": "worker-average-age-real-estate",
+      "pageId": null,
+      "title": "不動産業・物品賃貸業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "K",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "K",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "123ed283cb096bb8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-real-estate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "workers-compensation-insurance-covered-workers",

@@ -1,0 +1,63 @@
+{
+  "statsDataId": "0004024904",
+  "statName": "医療施設調査",
+  "title": "第１０５表　一般診療所数（重複計上），遠隔医療システム・都道府県－指定都市・特別区・中核市（再掲）別",
+  "updatedDate": "2025-03-13",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "7",
+        "cdTab": "8",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:18.198Z",
+      "years": { "2023": 44 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdTab": "8",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "12"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:18.198Z",
+      "years": { "2023": 47 },
+      "rawRows": 262
+    },
+    {
+      "query": {
+        "cdTab": "8",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "2"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:18.198Z",
+      "years": { "2023": 47 },
+      "rawRows": 262
+    }
+  ]
+}

@@ -2,6 +2,44 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "acute-myocardial-infarction-death-count",
+      "pageId": null,
+      "title": "急性心筋梗塞による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "09202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "09202",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "cb55667360a99ad8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:acute-myocardial-infarction-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-private-sales",
       "pageId": "ranking:agriculture-forestry-private-sales",
       "title": "売上金額",
@@ -549,6 +587,44 @@
         },
         {
           "pageId": "ranking:block-park-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "blood-immune-disease-death-count",
+      "pageId": null,
+      "title": "血液や免疫の病気による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "03000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "03000",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "581e26a1e6daa30e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:blood-immune-disease-death-count",
           "kind": "ranking"
         }
       ],
@@ -1144,6 +1220,45 @@
       "themes": [
         "business-demography"
       ]
+    },
+    {
+      "metricKey": "canned-tuna-price",
+      "pageId": null,
+      "title": "まぐろの缶詰の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01173"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01173",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "849adbd1cb847004"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:canned-tuna-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "castella-consumption-expenditure",
@@ -2224,6 +2339,43 @@
       "themes": []
     },
     {
+      "metricKey": "crematorium-count",
+      "pageId": null,
+      "title": "火葬場の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066832",
+          "filters": {
+            "cdTab": "0940",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066832",
+          "cdCat01": "100",
+          "cdTab": "0940"
+        },
+        "derived": false,
+        "configHash": "e1d367fc1a2298b7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:crematorium-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "current-savings-balance-multi-person-households",
       "pageId": "ranking:current-savings-balance-multi-person-households",
       "title": "貯蓄現在高",
@@ -2438,6 +2590,45 @@
         },
         {
           "pageId": "ranking:current-savings-balance-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "curry-rice-eating-out-price",
+      "pageId": null,
+      "title": "外食のカレーライスの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02133"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02133",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "aba5001e79dbee7d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:curry-rice-eating-out-price",
           "kind": "ranking"
         }
       ],
@@ -3240,6 +3431,94 @@
       "themes": []
     },
     {
+      "metricKey": "foreign-population-vietnam",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445246",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "106",
+            "cdCat03": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445246",
+          "cdCat01": "0",
+          "cdCat02": "106",
+          "cdCat03": "00"
+        },
+        "derived": false,
+        "configHash": "3847aca98cd0cfd0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-population-vietnam",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "furniture-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "家具・装備品製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "13"
+          }
+        },
+        "derived": true,
+        "configHash": "74ea8a912a9a4c18"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:furniture-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gasoline-sales-volume",
       "pageId": "ranking:gasoline-sales-volume",
       "title": "ガソリン販売量",
@@ -3937,6 +4216,45 @@
       "themes": []
     },
     {
+      "metricKey": "hakusai-pickle-price",
+      "pageId": null,
+      "title": "はくさい漬の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01486"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01486",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "cc2b7bdec18b1b55"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hakusai-pickle-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "handball-throw-junior-high2-male",
       "pageId": "ranking:handball-throw-junior-high2-male",
       "title": "ハンドボール投げの平均記録",
@@ -4040,6 +4358,56 @@
         },
         {
           "pageId": "ranking:healthcare-expenditure-worker-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hospital-mri-unit-count",
+      "pageId": null,
+      "title": "病院のMRIの台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024873",
+          "filters": {
+            "cdTab": "53",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024873",
+          "cdCat03": "1",
+          "cdTab": "53"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "39",
+              "42",
+              "45"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "2073cfab447df840"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-mri-unit-count",
           "kind": "ranking"
         }
       ],
@@ -4367,6 +4735,96 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "konjac-price",
+      "pageId": null,
+      "title": "こんにゃくの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01481"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01481",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "70daf62f4913298a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:konjac-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "leather-fur-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "革製品・毛皮製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "20",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "1255efd2e29d3ba1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:leather-fur-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "library-main-count",
@@ -4711,6 +5169,159 @@
       "themes": []
     },
     {
+      "metricKey": "lumber-wood-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "木材・木製品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "12",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "12143ba967387372"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:lumber-wood-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lumber-wood-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "木材・木製品製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "12"
+          }
+        },
+        "derived": true,
+        "configHash": "52272dba745c5de5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:lumber-wood-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "machinery-electrical-equipment-repairer-annual-income",
+      "pageId": null,
+      "title": "機械・電気機器の整備・修理工の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1551"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1551"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "1b0181acfc61b0cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:machinery-electrical-equipment-repairer-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "main-households-meeting-guided-housing-standard-rented",
       "pageId": "ranking:main-households-meeting-guided-housing-standard-rented",
       "title": "誘導居住水準以上の主世帯数",
@@ -4807,6 +5418,44 @@
         },
         {
           "pageId": "ranking:main-households-with-65plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "malignant-lymphoma-death-count",
+      "pageId": null,
+      "title": "悪性リンパ腫による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "021182017"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "021182017",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "0c87d32e3b1291a1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:malignant-lymphoma-death-count",
           "kind": "ranking"
         }
       ],
@@ -5227,6 +5876,45 @@
         },
         {
           "pageId": "ranking:melon-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-handkerchief-price",
+      "pageId": null,
+      "title": "男性用のハンカチの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09761"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09761",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e0ad9e1c62ce63f7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-handkerchief-price",
           "kind": "ranking"
         }
       ],
@@ -6280,6 +6968,57 @@
       "themes": []
     },
     {
+      "metricKey": "petroleum-coal-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "石油・石炭製品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "17",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "9658f540a1a837e3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:petroleum-coal-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physical-disability-rehabilitation-cases-per-1000",
       "pageId": null,
       "title": "身体障害者更生援護取扱実人員",
@@ -6764,6 +7503,42 @@
       "themes": []
     },
     {
+      "metricKey": "real-estate-leasing-industry-sales",
+      "pageId": null,
+      "title": "不動産業・物品賃貸業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004071753",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "K"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004071753",
+          "cdCat01": "K",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "00c66a15b29fec10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:real-estate-leasing-industry-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "seafood-consumption-expenditure",
       "pageId": "ranking:seafood-consumption-expenditure",
       "title": "魚介類消費支出額",
@@ -7147,6 +7922,45 @@
       "themes": []
     },
     {
+      "metricKey": "shimeji-mushroom-price",
+      "pageId": null,
+      "title": "しめじの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01443"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01443",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "bd3cd5b1266b9dc0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shimeji-mushroom-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-mother-households-income-200to299",
       "pageId": "ranking:single-mother-households-income-200to299",
       "title": "所得200〜299万円の母子世帯数",
@@ -7481,6 +8295,81 @@
         },
         {
           "pageId": "ranking:subsidy-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "systemic-lupus-erythematosus-recipient-count",
+      "pageId": null,
+      "title": "全身性エリテマトーデスの受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "590"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "590",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "c15023aabc8a1f61"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:systemic-lupus-erythematosus-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "taxi-fare-fee",
+      "pageId": null,
+      "title": "タクシーの料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07711"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07711",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "59cad17d4e018a68"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:taxi-fare-fee",
           "kind": "ranking"
         }
       ],

@@ -53,5 +53,5 @@ export const drugstoreSales: MetricConfig = {
     ],
   },
   "groupKey": "drugstore-sales",
-  "isActive": false,
+  "isActive": true,
 };

@@ -1,0 +1,232 @@
+{
+  "statsDataId": "0004026126",
+  "statName": "患者調査",
+  "title": "第５４表　退院患者平均在院日数（患者住所地），都道府県 × 傷病分類 × 病院－一般診療所別",
+  "updatedDate": "2025-03-21",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "1",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:27.297Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "10",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:26.800Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "15",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:27.244Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "17",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:28.596Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "18",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:28.412Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "20",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:28.498Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "26",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:27.835Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "28",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:26.664Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "34",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:26.026Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "40",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:27.956Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "44",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:26.026Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "48",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:27.891Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "51",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:26.791Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "57",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:27.340Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "8",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:26.026Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat01": "9",
+        "cdCat02": "1",
+        "cdTab": "42",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:28.935Z",
+      "years": { "2023": 47 },
+      "rawRows": 49
+    }
+  ]
+}

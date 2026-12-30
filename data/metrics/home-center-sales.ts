@@ -53,5 +53,5 @@ export const homeCenterSales: MetricConfig = {
     ],
   },
   "groupKey": "home-center-sales",
-  "isActive": false,
+  "isActive": true,
 };

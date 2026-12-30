@@ -393,6 +393,44 @@
       "themes": []
     },
     {
+      "metricKey": "aspiration-pneumonia-death-count",
+      "pageId": null,
+      "title": "誤嚥性肺炎による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "106012017"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "106012017",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "0d8e24dc2e64838f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:aspiration-pneumonia-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-height-high-school-second-grade-female",
       "pageId": "ranking:average-height-high-school-second-grade-female",
       "title": "平均身長",
@@ -1185,6 +1223,57 @@
       "themes": []
     },
     {
+      "metricKey": "chemical-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "化学工業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "16",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "649371a5c702e726"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:chemical-manufacturing-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "chestnut-harvest-volume",
       "pageId": "ranking:chestnut-harvest-volume",
       "title": "栗の収穫量",
@@ -1478,6 +1567,45 @@
       "themes": [
         "childcare-services"
       ]
+    },
+    {
+      "metricKey": "children-swimming-lesson-fee",
+      "pageId": null,
+      "title": "水泳教室の講習料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09313"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09313",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2f975629a57f2100"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:children-swimming-lesson-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "community-center-like-facility-lectures-held",
@@ -3429,6 +3557,53 @@
       "themes": []
     },
     {
+      "metricKey": "early-pregnancy-notification-rate",
+      "pageId": null,
+      "title": "妊娠11週以内に妊娠を届け出た人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065622",
+          "filters": {
+            "cdTab": "470"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065622",
+          "cdTab": "470"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "110"
+            ],
+            "denominatorCodes": [
+              "110",
+              "120",
+              "130",
+              "140",
+              "150"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "bd4fbbd75a4988a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:early-pregnancy-notification-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-single-households-male",
       "pageId": "ranking:elderly-single-households-male",
       "title": "65歳以上世帯員の単独世帯数",
@@ -3648,6 +3823,45 @@
         },
         {
           "pageId": "ranking:employees-transport-postal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "engine-oil-change-fee",
+      "pageId": null,
+      "title": "エンジンオイル交換の料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07341"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07341",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f042c25047e3822b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:engine-oil-change-fee",
           "kind": "ranking"
         }
       ],
@@ -4158,6 +4372,45 @@
       "consumers": [
         {
           "pageId": "ranking:fishery-workers-coastal-offshore",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fruit-juice-drink-price",
+      "pageId": null,
+      "title": "果汁入り飲料の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01931"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01931",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5c37329f4b9bab2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fruit-juice-drink-price",
           "kind": "ranking"
         }
       ],
@@ -5139,6 +5392,45 @@
       ]
     },
     {
+      "metricKey": "inari-sushi-price",
+      "pageId": null,
+      "title": "いなりずしの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01798"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01798",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "621b01ec450f9f5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inari-sushi-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "interactive-whiteboard-classroom-rate-high-school",
       "pageId": "ranking:interactive-whiteboard-classroom-rate-high-school",
       "title": "普通教室の電子黒板整備率",
@@ -5245,6 +5537,71 @@
         },
         {
           "pageId": "ranking:japanese-population-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "job-leaving-reason-illness-old-age-rate",
+      "pageId": null,
+      "title": "病気や高齢を理由に仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "11"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "79510c3cc77878af"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-illness-old-age-rate",
           "kind": "ranking"
         }
       ],
@@ -7707,6 +8064,58 @@
       ]
     },
     {
+      "metricKey": "railway-driving-worker-annual-income",
+      "pageId": null,
+      "title": "鉄道の運転士の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1601"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "0d6af618549f732b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:railway-driving-worker-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "regional-household-final-energy-consumption",
       "pageId": "ranking:regional-household-final-energy-consumption",
       "title": "家庭部門の最終エネルギー消費量",
@@ -8947,6 +9356,45 @@
       "themes": []
     },
     {
+      "metricKey": "seal-certificate-fee",
+      "pageId": null,
+      "title": "印鑑登録証明の手数料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09901",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c1034ae007684d1b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:seal-certificate-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "secondary-activity-avg-time-female-age-55-64",
       "pageId": null,
       "title": "2次活動の平均時間",
@@ -9097,6 +9545,42 @@
       "themes": []
     },
     {
+      "metricKey": "sjogren-syndrome-recipient-count",
+      "pageId": null,
+      "title": "シェーグレン症候群の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "630"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "630",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "0b96a9c9b3defd10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:sjogren-syndrome-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "standardized-mortality-japanese",
       "pageId": "ranking:standardized-mortality-japanese",
       "title": "標準化死亡率〔日本人〕",
@@ -9178,6 +9662,45 @@
         },
         {
           "pageId": "ranking:steel-frame-dwellings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "study-desk-price",
+      "pageId": null,
+      "title": "学習用机の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09061"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09061",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a622d47d8afac798"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:study-desk-price",
           "kind": "ranking"
         }
       ],
@@ -9816,6 +10339,122 @@
       "themes": []
     },
     {
+      "metricKey": "viral-hepatitis-death-count",
+      "pageId": null,
+      "title": "ウイルス性肝炎による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "01400"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "01400",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "df166367479f45cc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:viral-hepatitis-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vitamin-b-preparation-price",
+      "pageId": null,
+      "title": "ビタミン主薬製剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06022"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06022",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b57ee067ee9fb006"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vitamin-b-preparation-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wallpaper-replacement-fee",
+      "pageId": null,
+      "title": "壁紙張替費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03185"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03185",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "dc00a38a90d47981"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wallpaper-replacement-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "wheat-harvest-volume",
       "pageId": "ranking:wheat-harvest-volume",
       "title": "小麦の収穫量",
@@ -9848,6 +10487,84 @@
       "consumers": [
         {
           "pageId": "ranking:wheat-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-salon-cut-fee",
+      "pageId": null,
+      "title": "美容院のカット料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09531"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09531",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b51339cb53d2ee0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-salon-cut-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-winter-coat-price",
+      "pageId": null,
+      "title": "女性用コートの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05182"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05182",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0d74103d00a6d47c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-winter-coat-price",
           "kind": "ranking"
         }
       ],
@@ -10290,6 +11007,77 @@
         "forestry-timber",
         "natural-environment"
       ]
+    },
+    {
+      "metricKey": "worker-income-5m-yen-plus-rate",
+      "pageId": null,
+      "title": "年収500万円以上の人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008481",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat04": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008481",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat04": "00",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a4d4732cf4cd681f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-income-5m-yen-plus-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

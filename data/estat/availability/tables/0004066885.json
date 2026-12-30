@@ -1,0 +1,51 @@
+{
+  "statsDataId": "0004066885",
+  "statName": "衛生行政報告例",
+  "title": "薬事 薬局数，都道府県別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "150",
+        "cdTab": "1430"
+      },
+      "fetchedAt": "2026-12-30T07:43:43.936Z",
+      "years": { "2022": 37 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdTab": "1430",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:43.936Z",
+      "years": { "2022": 47 },
+      "rawRows": 96
+    },
+    {
+      "query": {
+        "cdTab": "1430",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "140"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:43.936Z",
+      "years": { "2022": 47 },
+      "rawRows": 96
+    }
+  ]
+}

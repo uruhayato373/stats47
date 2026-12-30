@@ -608,6 +608,45 @@
       "themes": []
     },
     {
+      "metricKey": "avocado-price",
+      "pageId": null,
+      "title": "アボカドの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01583"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01583",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c2932e12f8e059e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:avocado-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "beef-cattle-count",
       "pageId": "ranking:beef-cattle-count",
       "title": "肉用牛飼養頭数",
@@ -1760,6 +1799,45 @@
       ]
     },
     {
+      "metricKey": "bowling-game-fee",
+      "pageId": null,
+      "title": "ボウリングの料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09361"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09361",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "19cad2c88f4bae7b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bowling-game-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boys-school-uniform-consumption-expenditure",
       "pageId": "ranking:boys-school-uniform-consumption-expenditure",
       "title": "男子用学校制服消費支出額",
@@ -1799,6 +1877,45 @@
         },
         {
           "pageId": "ranking:boys-school-uniform-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "boys-t-shirt-long-sleeve-price",
+      "pageId": null,
+      "title": "子供用Tシャツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05243"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05243",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "07618ccb0abe5c9e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:boys-t-shirt-long-sleeve-price",
           "kind": "ranking"
         }
       ],
@@ -2048,6 +2165,84 @@
       ]
     },
     {
+      "metricKey": "city-gas-fee",
+      "pageId": null,
+      "title": "都市ガス代",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03605"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03605",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6503db537e21930a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:city-gas-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cola-price",
+      "pageId": null,
+      "title": "コーラの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01951"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01951",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6d2eaa11be971760"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cola-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "curtain-consumption-expenditure",
       "pageId": "ranking:curtain-consumption-expenditure",
       "title": "カーテン消費支出額",
@@ -2281,6 +2476,45 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "dashboard-camera-price",
+      "pageId": null,
+      "title": "ドライブレコーダーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07315"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07315",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ae312ad5388da3a0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dashboard-camera-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "dental-preventive-treatment-person-days-other",
@@ -3790,6 +4024,45 @@
       "themes": []
     },
     {
+      "metricKey": "horse-mackerel-price",
+      "pageId": null,
+      "title": "あじの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01102",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "fbff62b185074b10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:horse-mackerel-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-repairs-group-consumption-expenditure",
       "pageId": "ranking:housing-repairs-group-consumption-expenditure",
       "title": "設備修繕・維持消費支出額",
@@ -4063,6 +4336,71 @@
       "themes": [
         "disability-support"
       ]
+    },
+    {
+      "metricKey": "job-leaving-reason-marriage-rate",
+      "pageId": null,
+      "title": "結婚を理由に仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "08"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "744d856edb7670e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-marriage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "judo-therapist-rate",
@@ -5313,6 +5651,45 @@
       "themes": []
     },
     {
+      "metricKey": "mapo-tofu-mix-price",
+      "pageId": null,
+      "title": "麻婆豆腐の素の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01657"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01657",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3d152ff6a2664d79"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mapo-tofu-mix-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "meal-avg-time-female-nonworking",
       "pageId": null,
       "title": "食事の平均時間",
@@ -5345,6 +5722,40 @@
       "themes": []
     },
     {
+      "metricKey": "median-commute-time-owner-households",
+      "pageId": null,
+      "title": "持ち家世帯の通勤時間の中央値",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021694",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021694",
+          "cdCat01": "0",
+          "cdCat02": "1"
+        },
+        "derived": false,
+        "configHash": "b5b8bd3595b0ee86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:median-commute-time-owner-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "medical-care-avg-time-male-nonworking",
       "pageId": null,
       "title": "受診・療養の平均時間",
@@ -5371,6 +5782,45 @@
       "consumers": [
         {
           "pageId": "ranking:medical-care-avg-time-male-nonworking",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-polo-shirt-short-sleeve-price",
+      "pageId": null,
+      "title": "男性用ポロシャツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05212"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05212",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "330e3bc18921e6e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-polo-shirt-short-sleeve-price",
           "kind": "ranking"
         }
       ],
@@ -6060,6 +6510,46 @@
       "themes": []
     },
     {
+      "metricKey": "prefab-rc-housing-starts",
+      "pageId": null,
+      "title": "鉄筋コンクリート造プレハブ住宅の着工戸数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003114543",
+          "filters": {
+            "cdTab": "19",
+            "cdCat01": "11",
+            "cdCat02": "14",
+            "cdCat03": "11"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003114543",
+          "cdCat01": "11",
+          "cdCat02": "14",
+          "cdCat03": "11",
+          "cdTab": "19"
+        },
+        "derived": false,
+        "configHash": "0440f218fdd6cdbb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prefab-rc-housing-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "prefectural-recruitment-online-application-rate",
       "pageId": "ranking:prefectural-recruitment-online-application-rate",
       "title": "職員採用試験申込のオンライン申請率",
@@ -6572,6 +7062,40 @@
       "themes": [
         "labor-wages"
       ]
+    },
+    {
+      "metricKey": "psychiatric-bed-average-length-of-stay",
+      "pageId": null,
+      "title": "精神病床の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004045409",
+          "filters": {
+            "cdTab": "310",
+            "cdCat01": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004045409",
+          "cdCat01": "110",
+          "cdTab": "310"
+        },
+        "derived": false,
+        "configHash": "54f18983fdc866f0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:psychiatric-bed-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "psychiatric-hospital-count-per-100k",
@@ -7552,6 +8076,84 @@
       ]
     },
     {
+      "metricKey": "salted-salmon-price",
+      "pageId": null,
+      "title": "塩さけの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01141"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01141",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "fe701d5ca2577007"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:salted-salmon-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sandwich-price",
+      "pageId": null,
+      "title": "サンドイッチの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01792"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01792",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "cff7e722100bf7f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sandwich-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "scheduled-working-hours-male",
       "pageId": "ranking:scheduled-working-hours-male",
       "title": "所定内実労働時間数",
@@ -8447,6 +9049,45 @@
       "themes": []
     },
     {
+      "metricKey": "washer-dryer-price",
+      "pageId": null,
+      "title": "全自動洗濯乾燥機の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04043"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04043",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b72e777057e308b3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:washer-dryer-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "widowed-population-female-age-55-59",
       "pageId": null,
       "title": "死別人口",
@@ -8505,6 +9146,131 @@
       "consumers": [
         {
           "pageId": "ranking:widowed-population-female-age-80-84",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-suit-fall-winter-mid-grade-price",
+      "pageId": null,
+      "title": "女性用スーツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05162"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05162",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "878c98cf72eb7b3e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-suit-fall-winter-mid-grade-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-mining",
+      "pageId": null,
+      "title": "鉱業・採石業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "C",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "C",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "05076e8b32527b90"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-mining",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-training-self-development-rate",
+      "pageId": null,
+      "title": "仕事の訓練や自己啓発をした人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008534",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008534",
+          "cdCat01": "0",
+          "cdCat03": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "9f8ab38a6bf622bd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-training-self-development-rate",
           "kind": "ranking"
         }
       ],

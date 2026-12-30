@@ -1,0 +1,18 @@
+{
+  "statsDataId": "0004066896",
+  "statName": "衛生行政報告例",
+  "title": "母体保護 不妊手術件数，性・事由・都道府県別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "000",
+        "cdCat02": "100",
+        "cdTab": "1630"
+      },
+      "fetchedAt": "2026-12-30T07:43:46.307Z",
+      "years": { "2022": 47 },
+      "rawRows": 48
+    }
+  ]
+}

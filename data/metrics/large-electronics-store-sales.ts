@@ -53,5 +53,5 @@ export const largeElectronicsStoreSales: MetricConfig = {
     ],
   },
   "groupKey": "large-electronics-store-sales",
-  "isActive": false,
+  "isActive": true,
 };

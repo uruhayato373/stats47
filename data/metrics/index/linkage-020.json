@@ -2,6 +2,44 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "alzheimer-disease-death-count",
+      "pageId": null,
+      "title": "アルツハイマー病による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "06400"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "06400",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "88b6f25267cd216d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:alzheimer-disease-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ambulance-dispatch-count",
       "pageId": "ranking:ambulance-dispatch-count",
       "title": "救急出動件数",
@@ -709,6 +747,84 @@
       ]
     },
     {
+      "metricKey": "boys-spring-summer-shorts-price",
+      "pageId": null,
+      "title": "子供用ズボンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05195"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05195",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d4f67e4599c87404"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:boys-spring-summer-shorts-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cap-price",
+      "pageId": null,
+      "title": "帽子の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05501",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "abfc194854ecd693"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cap-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "car-parts-consumption-expenditure",
       "pageId": "ranking:car-parts-consumption-expenditure",
       "title": "自動車等部品消費支出額",
@@ -1034,6 +1150,56 @@
         },
         {
           "pageId": "ranking:certified-child-center-count-integrated",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chemical-manufacturing-value-added",
+      "pageId": null,
+      "title": "化学工業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "16"
+          }
+        },
+        "derived": true,
+        "configHash": "d71a00b123cc8864"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:chemical-manufacturing-value-added",
           "kind": "ranking"
         }
       ],
@@ -1381,6 +1547,79 @@
       "themes": []
     },
     {
+      "metricKey": "clinic-death-rate",
+      "pageId": null,
+      "title": "診療所で亡くなった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411653",
+          "filters": {
+            "cdTab": "10350",
+            "cdCat01": "001200"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411653",
+          "cdCat01": "001200",
+          "cdTab": "10350"
+        },
+        "derived": false,
+        "configHash": "e3f9d55afe949839"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-death-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "combination-cold-medicine-price",
+      "pageId": null,
+      "title": "総合かぜ薬の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06001",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d5f011308cc444bb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:combination-cold-medicine-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "community-center-meetings-held",
       "pageId": "ranking:community-center-meetings-held",
       "title": "公民館諸集会実施件数",
@@ -1446,6 +1685,45 @@
         },
         {
           "pageId": "ranking:culture-recreation-expenditure-worker-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-pineapple-price",
+      "pageId": null,
+      "title": "カットパイナップルの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01584"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01584",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ad58e49bf6b1afb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-pineapple-price",
           "kind": "ranking"
         }
       ],
@@ -2099,6 +2377,45 @@
       "themes": []
     },
     {
+      "metricKey": "dried-horse-mackerel-price",
+      "pageId": null,
+      "title": "干しあじの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01144"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01144",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ebc6d273e54abf56"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-horse-mackerel-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dual-income-households-without-children",
       "pageId": "ranking:dual-income-households-without-children",
       "title": "共働き世帯数",
@@ -2128,6 +2445,40 @@
       "consumers": [
         {
           "pageId": "ranking:dual-income-households-without-children",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "earth-burial-count",
+      "pageId": null,
+      "title": "土葬された遺体の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066833",
+          "filters": {
+            "cdTab": "0970",
+            "cdCat01": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066833",
+          "cdCat01": "110",
+          "cdTab": "0970"
+        },
+        "derived": false,
+        "configHash": "fb54db63cf1d4242"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:earth-burial-count",
           "kind": "ranking"
         }
       ],
@@ -2723,6 +3074,107 @@
       "consumers": [
         {
           "pageId": "ranking:full-time-workers-aged-65-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "furniture-manufacturing-employee-count",
+      "pageId": null,
+      "title": "家具・装備品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "13",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "a4f1f04df4fa1806"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:furniture-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "furniture-manufacturing-value-added",
+      "pageId": null,
+      "title": "家具・装備品製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "13"
+          }
+        },
+        "derived": true,
+        "configHash": "bb91b8def753c1e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:furniture-manufacturing-value-added",
           "kind": "ranking"
         }
       ],
@@ -3700,6 +4152,44 @@
       ]
     },
     {
+      "metricKey": "hepatitis-c-death-count",
+      "pageId": null,
+      "title": "C型肝炎による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "01402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "01402",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "e4c483155aef2e6e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hepatitis-c-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-count-combined",
       "pageId": "ranking:high-school-count-combined",
       "title": "高等学校数",
@@ -3837,6 +4327,58 @@
       "themes": []
     },
     {
+      "metricKey": "hospital-ct-unit-count",
+      "pageId": null,
+      "title": "病院のCTの台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024873",
+          "filters": {
+            "cdTab": "53",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024873",
+          "cdCat03": "1",
+          "cdTab": "53"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "36",
+              "52",
+              "55",
+              "58",
+              "61"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "5b49a85cc70a2437"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-ct-unit-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housework-avg-time-female-employed",
       "pageId": null,
       "title": "家事の平均時間",
@@ -3863,6 +4405,44 @@
       "consumers": [
         {
           "pageId": "ranking:housework-avg-time-female-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "intestinal-infection-death-count",
+      "pageId": null,
+      "title": "腸の感染症による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "01100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "01100",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "0ff300425e46a649"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:intestinal-infection-death-count",
           "kind": "ranking"
         }
       ],
@@ -4324,6 +4904,44 @@
         },
         {
           "pageId": "ranking:local-allocation-tax-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lodging-floor-area-starts",
+      "pageId": null,
+      "title": "宿泊施設の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003117503",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "57"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003117503",
+          "cdCat01": "11",
+          "cdCat02": "57",
+          "cdTab": "13"
+        },
+        "derived": false,
+        "configHash": "61df211ca1dc31ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:lodging-floor-area-starts",
           "kind": "ranking"
         }
       ],
@@ -6575,6 +7193,45 @@
       "themes": []
     },
     {
+      "metricKey": "orange-juice-price",
+      "pageId": null,
+      "title": "オレンジジュースの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01930"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01930",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0ab7c18cd6bfa6ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:orange-juice-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
       "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-under-30min",
       "title": "家計を主に支える者が雇用者である普通世帯数",
@@ -7492,6 +8149,49 @@
       "themes": []
     },
     {
+      "metricKey": "private-cemetery-rate",
+      "pageId": null,
+      "title": "個人墓地の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066832",
+          "filters": {
+            "cdTab": "0920"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066832",
+          "cdTab": "0920"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "140"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a125c2491f5efa40"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-cemetery-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "private-life-insurance-amount-per-contract",
       "pageId": "ranking:private-life-insurance-amount-per-contract",
       "title": "民間生命保険保険金額",
@@ -7603,6 +8303,42 @@
       "consumers": [
         {
           "pageId": "ranking:public-junior-high-school-wooden-building-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "remarried-husband-first-marriage-wife-count",
+      "pageId": null,
+      "title": "夫が再婚で妻が初婚の結婚件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411855",
+          "filters": {
+            "cdCat01": "00110",
+            "cdCat02": "00120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411855",
+          "cdCat01": "00110",
+          "cdCat02": "00120"
+        },
+        "derived": false,
+        "configHash": "dce3cae8ab04b4fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:remarried-husband-first-marriage-wife-count",
           "kind": "ranking"
         }
       ],
@@ -8217,6 +8953,45 @@
       "consumers": [
         {
           "pageId": "ranking:single-mother-households-age-35-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "soba-eating-out-price",
+      "pageId": null,
+      "title": "外食の日本そばの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02103",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "df10f645c87cf7b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:soba-eating-out-price",
           "kind": "ranking"
         }
       ],
@@ -8982,6 +9757,58 @@
       "themes": []
     },
     {
+      "metricKey": "textile-apparel-worker-annual-income",
+      "pageId": null,
+      "title": "紡織・衣服の製造作業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1505"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1505"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "74bd02fbff2f98ce"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:textile-apparel-worker-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "total-area-including-northern-territories-and-takeshima",
       "pageId": "ranking:total-area-including-northern-territories-and-takeshima",
       "title": "総面積",
@@ -9684,6 +10511,45 @@
       ]
     },
     {
+      "metricKey": "womens-fall-winter-slacks-price",
+      "pageId": null,
+      "title": "女性用スラックス（秋冬物）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05181"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05181",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2d611d4c5d4c8fe7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-fall-winter-slacks-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "womens-stockings-consumption-quantity",
       "pageId": "ranking:womens-stockings-consumption-quantity",
       "title": "婦人用ストッキング購入数量",
@@ -9719,6 +10585,83 @@
         },
         {
           "pageId": "ranking:womens-stockings-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-public-service",
+      "pageId": null,
+      "title": "公務で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "S",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "S",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "611ea2bb0f661340"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-public-service",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yellowtail-price",
+      "pageId": null,
+      "title": "ぶりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01111"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01111",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c65a756d5e3ed39c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yellowtail-price",
           "kind": "ranking"
         }
       ],

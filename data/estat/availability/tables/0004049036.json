@@ -1,0 +1,20 @@
+{
+  "statsDataId": "0004049036",
+  "statName": "国有林野事業統計書",
+  "title": "国有林野の現況等 保安林",
+  "updatedDate": "2026-04-17",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:03.607Z",
+      "years": { "2024": 47 },
+      "rawRows": 55
+    }
+  ]
+}

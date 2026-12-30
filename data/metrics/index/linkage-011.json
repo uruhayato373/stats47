@@ -1273,6 +1273,45 @@
       "themes": []
     },
     {
+      "metricKey": "bathing-facility-admission-fee",
+      "pageId": null,
+      "title": "温浴施設の入浴料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09504"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09504",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6badcc3b77024c56"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bathing-facility-admission-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bean-sprouts-consumption-quantity",
       "pageId": "ranking:bean-sprouts-consumption-quantity",
       "title": "もやし消費量",
@@ -1538,6 +1577,80 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "celery-harvest-volume",
+      "pageId": null,
+      "title": "セロリ（セルリー）の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116343",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116343",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "cbdfc3b3c2ea180c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:celery-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "charnel-house-count",
+      "pageId": null,
+      "title": "納骨堂の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066832",
+          "filters": {
+            "cdTab": "0950",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066832",
+          "cdCat01": "100",
+          "cdTab": "0950"
+        },
+        "derived": false,
+        "configHash": "31d3f44b982137fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:charnel-house-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "chinese-noodles-consumption-quantity",
@@ -2190,6 +2303,44 @@
       ]
     },
     {
+      "metricKey": "cultivated-land-expansion-area",
+      "pageId": null,
+      "title": "新たに増えた耕地の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046157",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046157",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "3469688aa61708e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cultivated-land-expansion-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "daily-steps-male-20to64-age-adjusted",
       "pageId": "ranking:daily-steps-male-20to64-age-adjusted",
       "title": "男性の歩数（20〜64歳・年齢調整値）",
@@ -2416,6 +2567,55 @@
       ]
     },
     {
+      "metricKey": "dental-caries-rate-age-18-months",
+      "pageId": null,
+      "title": "むし歯のある1歳6か月児の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065645",
+          "filters": {
+            "cdTab": "130,920",
+            "cdCat01": "120",
+            "cdCat02": "100",
+            "cdCat03": "240"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065645",
+          "cdCat01": "120",
+          "cdCat02": "100",
+          "cdCat03": "240",
+          "cdTab": "130,920"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat04",
+            "numeratorCodes": [
+              "130"
+            ],
+            "denominatorCodes": [
+              "110"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "57974b625587a5bd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-caries-rate-age-18-months",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dental-clinic-bed-count",
       "pageId": "ranking:dental-clinic-bed-count",
       "title": "歯科診療所病床数",
@@ -2515,6 +2715,46 @@
       "consumers": [
         {
           "pageId": "ranking:dental-preventive-treatment-person-days-pregnant",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorce-by-adjudication-rate",
+      "pageId": null,
+      "title": "審判離婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411876",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411876"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00130"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "c4c116fa277d9eb1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorce-by-adjudication-rate",
           "kind": "ranking"
         }
       ],
@@ -3038,6 +3278,45 @@
       "themes": []
     },
     {
+      "metricKey": "electricity-fee",
+      "pageId": null,
+      "title": "電気代",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03511"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03511",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ee81c877ce5e9e22"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:electricity-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-by-workplace-forestry-upto2005",
       "pageId": "ranking:employed-persons-by-workplace-forestry-upto2005",
       "title": "従業地による就業者数（林業）",
@@ -3226,6 +3505,44 @@
       "themes": []
     },
     {
+      "metricKey": "factory-floor-area-starts",
+      "pageId": null,
+      "title": "工場の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003117503",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "80"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003117503",
+          "cdCat01": "11",
+          "cdCat02": "80",
+          "cdTab": "13"
+        },
+        "derived": false,
+        "configHash": "fe402f5c09ef27e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:factory-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "famous-water-count",
       "pageId": null,
       "title": "名水百選の数",
@@ -3392,6 +3709,45 @@
         },
         {
           "pageId": "ranking:fire-hydrant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fire-insurance-non-fireproof-fee",
+      "pageId": null,
+      "title": "火災保険料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03183"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03183",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "27ac04c08bc2f96b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fire-insurance-non-fireproof-fee",
           "kind": "ranking"
         }
       ],
@@ -3934,6 +4290,45 @@
       "consumers": [
         {
           "pageId": "ranking:general-project-investment-welfare",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "girls-junior-high-uniform-price",
+      "pageId": null,
+      "title": "女子中学生の制服の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05184"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05184",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "febc7b63e1aa5166"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:girls-junior-high-uniform-price",
           "kind": "ranking"
         }
       ],
@@ -4630,6 +5025,44 @@
       "themes": []
     },
     {
+      "metricKey": "japanese-black-cattle-count",
+      "pageId": null,
+      "title": "黒毛和種の飼養頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004047183",
+          "filters": {
+            "cdCat02": "1008"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004047183",
+          "cdCat02": "1008"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "85bfc6179ade6be0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:japanese-black-cattle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "kindergarten-classes-private",
       "pageId": "ranking:kindergarten-classes-private",
       "title": "幼稚園学級数",
@@ -5307,6 +5740,42 @@
       "themes": []
     },
     {
+      "metricKey": "mining-quarrying-sales",
+      "pageId": null,
+      "title": "鉱業・採石業の法人の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068497",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "C"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068497",
+          "cdCat01": "C",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "60d084726bea669d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:mining-quarrying-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-tax-assessed-amount",
       "pageId": "ranking:national-tax-assessed-amount",
       "title": "国税徴収決定済額",
@@ -5955,6 +6424,53 @@
       "themes": []
     },
     {
+      "metricKey": "periodontal-screening-detailed-exam-rate",
+      "pageId": null,
+      "title": "歯周病検診で要精密検査となった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004064884",
+          "filters": {
+            "cdTab": "400",
+            "cdCat02": "000",
+            "cdCat03": "000000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004064884",
+          "cdCat02": "000",
+          "cdCat03": "000000",
+          "cdTab": "400"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "130"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "05cb0b319b0aed24"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:periodontal-screening-detailed-exam-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "physical-disability-rehabilitation-cases",
       "pageId": "ranking:physical-disability-rehabilitation-cases",
       "title": "身体障害者更生援護取扱実人員",
@@ -6539,6 +7055,45 @@
       "themes": []
     },
     {
+      "metricKey": "propane-gas-fee",
+      "pageId": null,
+      "title": "プロパンガス料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03615"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03615",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "213b978e3cf06659"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:propane-gas-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "property-income-prefecture",
       "pageId": "ranking:property-income-prefecture",
       "title": "財産収入",
@@ -6576,6 +7131,44 @@
         },
         {
           "pageId": "ranking:property-income-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prostate-cancer-death-count",
+      "pageId": null,
+      "title": "前立腺がんによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02115"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02115",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "8b0ec0e958e7ba16"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:prostate-cancer-death-count",
           "kind": "ranking"
         }
       ],
@@ -7500,6 +8093,40 @@
       ]
     },
     {
+      "metricKey": "rented-home-rent-12-to-18-tatami",
+      "pageId": null,
+      "title": "居室の合計が12畳以上18畳未満の借家の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021452",
+          "filters": {
+            "cdCat01": "3",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021452",
+          "cdCat01": "3",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "29594e7100b436aa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rented-home-rent-12-to-18-tatami",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "resident-foreigner-korea",
       "pageId": "ranking:resident-foreigner-korea",
       "title": "在留外国人数（韓国）",
@@ -7585,6 +8212,58 @@
       ]
     },
     {
+      "metricKey": "sales-office-clerk-annual-income",
+      "pageId": null,
+      "title": "営業・販売事務員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1281"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1281"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "474c73a4c0acb1af"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sales-office-clerk-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sales-private-wholesale",
       "pageId": "ranking:sales-private-wholesale",
       "title": "売上金額",
@@ -7617,6 +8296,58 @@
         },
         {
           "pageId": "ranking:sales-private-wholesale",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secretary-annual-income",
+      "pageId": null,
+      "title": "秘書の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1255"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1255"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "2b634ecb885d2616"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:secretary-annual-income",
           "kind": "ranking"
         }
       ],
@@ -7724,6 +8455,78 @@
       "consumers": [
         {
           "pageId": "ranking:socializing-avg-time-female-nonworking",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "stray-dog-return-count",
+      "pageId": null,
+      "title": "飼い主に返還された徘徊犬の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066919",
+          "filters": {
+            "cdTab": "1620"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066919",
+          "cdTab": "1620"
+        },
+        "derived": false,
+        "configHash": "797199b92be67a48"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:stray-dog-return-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "subarachnoid-hemorrhage-death-count",
+      "pageId": null,
+      "title": "くも膜下出血による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "09301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "09301",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "cf17dd191a96f022"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:subarachnoid-hemorrhage-death-count",
           "kind": "ranking"
         }
       ],
@@ -9129,6 +9932,44 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "wood-pellet-production",
+      "pageId": null,
+      "title": "木質ペレットの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042794",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042794",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "a0c7a1b30d968514"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wood-pellet-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     }
   ]
 }

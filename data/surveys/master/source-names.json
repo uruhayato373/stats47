@@ -390,7 +390,9 @@
     "後期高齢者医療制度被保険者実態調査": "late-elderly-medical-insured-survey",
     "建築着工統計調査": "housing-starts-statistics",
     "文部科学省「学校給食実施状況等調査」": "school-lunch-survey",
-    "国立社会保障・人口問題研究所「第9回人口移動調査」": "national-migration-survey"
+    "国立社会保障・人口問題研究所「第9回人口移動調査」": "national-migration-survey",
+    "小売物価統計調査（動向編）": "retail-price-trend-survey",
+    "国有林野事業統計書": "national-forest-statistics"
   },
   "statsDataIdToSurveyOverride": {
     "0004008606": {
@@ -800,6 +802,18 @@
     "0004052037": {
       "id": "cpi-annual",
       "name": "消費者物価指数"
+    },
+    "0003420453": {
+      "id": "retail-price-trend-survey",
+      "name": "小売物価統計調査（動向編）"
+    },
+    "0004049030": {
+      "id": "national-forest-statistics",
+      "name": "国有林野事業統計書"
+    },
+    "0004049036": {
+      "id": "national-forest-statistics",
+      "name": "国有林野事業統計書"
     }
   },
   "administrativeSources": {

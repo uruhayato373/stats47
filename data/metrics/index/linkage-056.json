@@ -233,6 +233,122 @@
       ]
     },
     {
+      "metricKey": "asparagus-price",
+      "pageId": null,
+      "title": "アスパラガスの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01410"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01410",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2ddfb0a51cc20f3c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:asparagus-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "beef-holstein-cattle-count",
+      "pageId": null,
+      "title": "肉用に飼うホルスタインなどの牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004047183",
+          "filters": {
+            "cdCat02": "1032"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004047183",
+          "cdCat02": "1032"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "dffb69fce6500d97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-holstein-cattle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "body-soap-refill-price",
+      "pageId": null,
+      "title": "ボディーソープの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09626"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09626",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4dce6c169949333d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:body-soap-refill-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "broccoli-harvest-volume",
       "pageId": "ranking:broccoli-harvest-volume",
       "title": "ブロッコリーの収穫量",
@@ -275,6 +391,84 @@
       "themes": []
     },
     {
+      "metricKey": "cabbage-price",
+      "pageId": null,
+      "title": "キャベツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01401",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "12e8d9d7bde5ed92"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cabbage-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "car-battery-price",
+      "pageId": null,
+      "title": "自動車バッテリーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07312"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07312",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "53c759a8f07deac3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:car-battery-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "child-poor-eyesight-rate-age-11",
       "pageId": "ranking:child-poor-eyesight-rate-age-11",
       "title": "裸眼視力1.0未満の子どもの割合",
@@ -293,6 +487,45 @@
       "consumers": [
         {
           "pageId": "ranking:child-poor-eyesight-rate-age-11",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "childrens-sneakers-price",
+      "pageId": null,
+      "title": "子供靴の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05641"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05641",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "9863fdb50928680c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childrens-sneakers-price",
           "kind": "ranking"
         }
       ],
@@ -1517,6 +1750,47 @@
       "themes": []
     },
     {
+      "metricKey": "fisher-guesthouse-count",
+      "pageId": null,
+      "title": "漁家民宿を営む漁業経営体の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002144777",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002144777",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          }
+        },
+        "derived": true,
+        "configHash": "327f69c0a7b0c1b3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fisher-guesthouse-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fixed-asset-tax-municipal",
       "pageId": "ranking:fixed-asset-tax-municipal",
       "title": "固定資産税",
@@ -1570,6 +1844,56 @@
         },
         {
           "pageId": "ranking:fixed-asset-tax-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "food-manufacturing-value-added",
+      "pageId": null,
+      "title": "食料品製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "09"
+          }
+        },
+        "derived": true,
+        "configHash": "a12caa7d7069d5b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:food-manufacturing-value-added",
           "kind": "ranking"
         }
       ],
@@ -5402,6 +5726,40 @@
       "themes": []
     },
     {
+      "metricKey": "private-rented-home-monthly-rent",
+      "pageId": null,
+      "title": "民間の賃貸住宅の1か月の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021479",
+          "filters": {
+            "cdCat01": "13",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021479",
+          "cdCat01": "13",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "e4903c6d9144d528"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-rented-home-monthly-rent",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "projected-population-2035",
       "pageId": null,
       "title": "将来推計人口",
@@ -5920,6 +6278,40 @@
       "themes": []
     },
     {
+      "metricKey": "rented-home-rent-24-to-30-tatami",
+      "pageId": null,
+      "title": "居室の合計が24畳以上30畳未満の借家の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021452",
+          "filters": {
+            "cdCat01": "5",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021452",
+          "cdCat01": "5",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "7c01aacf31ac9c7c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rented-home-rent-24-to-30-tatami",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "reserve-fund-expense-municipal",
       "pageId": "ranking:reserve-fund-expense-municipal",
       "title": "積立金",
@@ -6001,6 +6393,84 @@
       "consumers": [
         {
           "pageId": "ranking:residential-floor-area-starts-steel",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "salad-chicken-price",
+      "pageId": null,
+      "title": "サラダチキンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01892"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01892",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d943b80b9dceb3ea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:salad-chicken-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "scissors-price",
+      "pageId": null,
+      "title": "はさみの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09129"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09129",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "edbd9aa2e2cc3d81"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:scissors-price",
           "kind": "ranking"
         }
       ],
@@ -6101,6 +6571,45 @@
       "themes": []
     },
     {
+      "metricKey": "shine-muscat-grape-price",
+      "pageId": null,
+      "title": "シャインマスカット（ぶどう）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01533"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01533",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d16e7101475fc64c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shine-muscat-grape-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-father-households-age-25-34",
       "pageId": null,
       "title": "父子世帯数",
@@ -6127,6 +6636,45 @@
       "consumers": [
         {
           "pageId": "ranking:single-father-households-age-25-34",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "slippers-price",
+      "pageId": null,
+      "title": "スリッパの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05652"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05652",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5c2d42d957b96358"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:slippers-price",
           "kind": "ranking"
         }
       ],
@@ -7749,6 +8297,45 @@
       "themes": []
     },
     {
+      "metricKey": "wheat-flour-price",
+      "pageId": null,
+      "title": "小麦粉の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01071"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01071",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e46f40e8b4ae05a3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wheat-flour-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "womens-stockings-consumption-expenditure",
       "pageId": "ranking:womens-stockings-consumption-expenditure",
       "title": "婦人用ストッキング消費支出額",
@@ -7788,6 +8375,44 @@
         },
         {
           "pageId": "ranking:womens-stockings-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-finance-insurance",
+      "pageId": null,
+      "title": "金融業・保険業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "J",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "J",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "00e96a1610e4c155"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-finance-insurance",
           "kind": "ranking"
         }
       ],

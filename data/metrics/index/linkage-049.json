@@ -1096,6 +1096,44 @@
       "themes": []
     },
     {
+      "metricKey": "beef-cattle-holdings",
+      "pageId": null,
+      "title": "肉用牛飼養戸数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004047183",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004047183",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "6ab891ae6d479055"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-cattle-holdings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "census-population-change-rate-5y",
       "pageId": "ranking:census-population-change-rate-5y",
       "title": "5年間の人口増減率",
@@ -2244,6 +2282,40 @@
       ]
     },
     {
+      "metricKey": "delivery-midwifery-home-count",
+      "pageId": null,
+      "title": "お産ができる助産所の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066884",
+          "filters": {
+            "cdTab": "1420"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066884",
+          "cdTab": "1420"
+        },
+        "derived": false,
+        "configHash": "57914ed604ec4f79"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:delivery-midwifery-home-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dental-guidance-person-days-other",
       "pageId": "ranking:dental-guidance-person-days-other",
       "title": "歯科保健指導延人員",
@@ -2351,6 +2423,48 @@
       "themes": []
     },
     {
+      "metricKey": "discharged-patient-average-length-of-stay",
+      "pageId": null,
+      "title": "退院患者の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "1",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "0da85b7ec102379d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:discharged-patient-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "disposable-income-worker-households-national-survey",
       "pageId": "ranking:disposable-income-worker-households-national-survey",
       "title": "可処分所得",
@@ -2451,6 +2565,84 @@
       "consumers": [
         {
           "pageId": "ranking:drugstores",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "duvet-cover-price",
+      "pageId": null,
+      "title": "掛け布団カバーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04271"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04271",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "55e7f7cf1e3fdd36"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:duvet-cover-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elementary-cram-school-fee",
+      "pageId": null,
+      "title": "小学生の学習塾の授業料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08203",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "efbdeb16c4f67999"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-cram-school-fee",
           "kind": "ranking"
         }
       ],
@@ -2668,6 +2860,44 @@
         },
         {
           "pageId": "ranking:entertainment-goods-repair-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fall-death-count",
+      "pageId": null,
+      "title": "転倒・転落事故による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "201022017"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "201022017",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "b4fa77d7e29da350"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fall-death-count",
           "kind": "ranking"
         }
       ],
@@ -3391,6 +3621,51 @@
       ]
     },
     {
+      "metricKey": "freelance-main-job-ratio",
+      "pageId": null,
+      "title": "働く人に占めるフリーランスの割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008480",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008480",
+          "cdCat01": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "S"
+            ],
+            "denominatorCodes": [
+              "0"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "7134fba3ad65c9ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:freelance-main-job-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "full-time-farms-commercial-farms",
       "pageId": "ranking:full-time-farms-commercial-farms",
       "title": "専業農家数",
@@ -3532,6 +3807,82 @@
       "themes": []
     },
     {
+      "metricKey": "green-bean-harvest-volume",
+      "pageId": null,
+      "title": "さやいんげんの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116358",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116358",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "5a8a6bf7dce5812c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:green-bean-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "green-pea-harvest-volume",
+      "pageId": null,
+      "title": "グリーンピースの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116360",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116360",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "fbb6f2acb6bb286f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:green-pea-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-product-manufacturing-h27",
       "pageId": null,
       "title": "県内総生産額",
@@ -3633,6 +3984,42 @@
         },
         {
           "pageId": "ranking:high-school-students-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hypopituitarism-recipient-count",
+      "pageId": null,
+      "title": "下垂体前葉機能低下症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "880"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "880",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "ce37141ce7c6064f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hypopituitarism-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -3888,6 +4275,57 @@
       "themes": [
         "population-dynamics"
       ]
+    },
+    {
+      "metricKey": "iron-steel-manufacturing-employee-count",
+      "pageId": null,
+      "title": "鉄鋼業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "22",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "f83fd4015e3e04ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:iron-steel-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "junior-high-school-returnee-students",
@@ -5241,6 +5679,168 @@
       "themes": []
     },
     {
+      "metricKey": "meal-service-cook-count",
+      "pageId": null,
+      "title": "給食施設の調理師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066817",
+          "filters": {
+            "cdTab": "0100",
+            "cdCat02": "150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066817",
+          "cdCat02": "150",
+          "cdTab": "0100"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "110",
+              "120"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "f2b187e54adc3908"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:meal-service-cook-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-dress-shirt-long-sleeve-price",
+      "pageId": null,
+      "title": "ワイシャツ（長袖）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05202",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "326a850cec2406a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-dress-shirt-long-sleeve-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-slacks-spring-summer-price",
+      "pageId": null,
+      "title": "男性用ズボンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05122"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05122",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e4f1e97b23edd852"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-slacks-spring-summer-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mikan-price",
+      "pageId": null,
+      "title": "みかんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01511"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01511",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f0c90d99a2936b50"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mikan-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "museum-count-per-million",
       "pageId": "ranking:museum-count-per-million",
       "title": "博物館数",
@@ -5665,6 +6265,45 @@
       "themes": [
         "cultural-participation"
       ]
+    },
+    {
+      "metricKey": "necktie-price",
+      "pageId": null,
+      "title": "ネクタイの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05511"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05511",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "81f9006500152274"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:necktie-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "nonregular-continuation-wish-rate",
@@ -6991,6 +7630,56 @@
       "themes": []
     },
     {
+      "metricKey": "plastic-products-manufacturing-value-added",
+      "pageId": null,
+      "title": "プラスチック製品製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "18"
+          }
+        },
+        "derived": true,
+        "configHash": "0d4a805b36545e2a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:plastic-products-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "population-age-35-39",
       "pageId": "ranking:population-age-35-39",
       "title": "35～39歳人口",
@@ -7103,6 +7792,45 @@
         },
         {
           "pageId": "ranking:population-aged-0-3-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "potting-soil-price",
+      "pageId": null,
+      "title": "園芸用の培養土の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09190"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09190",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8b59a26acf247a3d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potting-soil-price",
           "kind": "ranking"
         }
       ],
@@ -8220,6 +8948,45 @@
       "themes": []
     },
     {
+      "metricKey": "running-shoes-price",
+      "pageId": null,
+      "title": "ランニングシューズの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09140"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09140",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "604263e74013a0aa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:running-shoes-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "seamen-insurance-unemployment-benefit-case-count",
       "pageId": "ranking:seamen-insurance-unemployment-benefit-case-count",
       "title": "船員保険失業保険金給付件数",
@@ -9234,6 +10001,45 @@
       ]
     },
     {
+      "metricKey": "tofu-price",
+      "pageId": null,
+      "title": "豆腐の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01471"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01471",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a01e44bc3837508f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tofu-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "transfers-in-municipal",
       "pageId": "ranking:transfers-in-municipal",
       "title": "繰入金",
@@ -9372,6 +10178,42 @@
         },
         {
           "pageId": "ranking:treatment-rate-schizophrenia-inpatient",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "unclaimed-grave-reburial-count",
+      "pageId": null,
+      "title": "無縁墓の改葬件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066833",
+          "filters": {
+            "cdTab": "1000",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066833",
+          "cdCat01": "100",
+          "cdTab": "1000"
+        },
+        "derived": false,
+        "configHash": "1366c4e184349680"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:unclaimed-grave-reburial-count",
           "kind": "ranking"
         }
       ],
@@ -9690,6 +10532,45 @@
       "themes": []
     },
     {
+      "metricKey": "womens-cashmere-scarf-price",
+      "pageId": null,
+      "title": "女性用マフラーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05572"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05572",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ac0f248699044ae1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-cashmere-scarf-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "worry-consult-family-rate-12plus",
       "pageId": "ranking:worry-consult-family-rate-12plus",
       "title": "悩みやストレスを家族に相談している人の割合",
@@ -9735,6 +10616,45 @@
         },
         {
           "pageId": "ranking:worry-consult-family-rate-12plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yakitori-price",
+      "pageId": null,
+      "title": "やきとりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01843"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01843",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6ce9c975526fe044"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yakitori-price",
           "kind": "ranking"
         }
       ],

@@ -1,0 +1,29 @@
+{
+  "statsDataId": "0002144825",
+  "statName": "漁業センサス",
+  "title": "地域等別統計表 個人経営体統計 自家漁業の後継者の有無別経営体数 全国・都道府県・大海区",
+  "updatedDate": "2026-03-11",
+  "queries": [
+    {
+      "query": {
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1002"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:31:18.617Z",
+      "years": { "2023": 39 },
+      "rawRows": 98
+    }
+  ]
+}

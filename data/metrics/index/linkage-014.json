@@ -2,6 +2,44 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "acute-kidney-failure-death-count",
+      "pageId": null,
+      "title": "急性腎不全による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "14201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "14201",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "5d04fc12cdfbd265"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:acute-kidney-failure-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "after-school-club-waiting-children",
       "pageId": "ranking:after-school-club-waiting-children",
       "title": "放課後児童クラブの待機児童数",
@@ -135,6 +173,78 @@
       "themes": []
     },
     {
+      "metricKey": "broiler-shipment-count",
+      "pageId": null,
+      "title": "ブロイラーの出荷羽数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004041881",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004041881",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "004c38d247e12115"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:broiler-shipment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "care-facility-death-rate",
+      "pageId": null,
+      "title": "介護医療院・老健施設で亡くなった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411653",
+          "filters": {
+            "cdTab": "10350",
+            "cdCat01": "001300"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411653",
+          "cdCat01": "001300",
+          "cdTab": "10350"
+        },
+        "derived": false,
+        "configHash": "5fd93147796f0f8a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:care-facility-death-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "care-home-yogo-residents",
       "pageId": "ranking:care-home-yogo-residents",
       "title": "養護老人ホーム在所者数",
@@ -223,6 +333,58 @@
       "consumers": [
         {
           "pageId": "ranking:charcoal-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinical-laboratory-technologist-annual-income",
+      "pageId": null,
+      "title": "臨床検査技師の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1143"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1143"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "49a031f1539be998"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinical-laboratory-technologist-annual-income",
           "kind": "ranking"
         }
       ],
@@ -2364,6 +2526,83 @@
       ]
     },
     {
+      "metricKey": "funeral-service-fee",
+      "pageId": null,
+      "title": "葬儀料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09961"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09961",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0e645b0e3dc3d98d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:funeral-service-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "garland-chrysanthemum-harvest-volume",
+      "pageId": null,
+      "title": "しゅんぎくの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116341",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116341",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "330bddc5660344ca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:garland-chrysanthemum-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-hospital-count-gynecology",
       "pageId": "ranking:general-hospital-count-gynecology",
       "title": "診療科目別一般病院数",
@@ -4483,6 +4722,45 @@
       "themes": []
     },
     {
+      "metricKey": "kerosene-fan-heater-price",
+      "pageId": null,
+      "title": "石油ファンヒーターの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04072"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04072",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "77205018474e7d03"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kerosene-fan-heater-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "layer-hen-count",
       "pageId": "ranking:layer-hen-count",
       "title": "採卵鶏の成鶏めす飼養羽数",
@@ -6065,6 +6343,91 @@
       ]
     },
     {
+      "metricKey": "meal-service-facility-count",
+      "pageId": null,
+      "title": "給食施設の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066817",
+          "filters": {
+            "cdTab": "0790",
+            "cdCat02": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066817",
+          "cdCat02": "100",
+          "cdTab": "0790"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat01",
+            "codes": [
+              "110",
+              "120"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "6d999b6df26b4058"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima",
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:meal-service-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "medicated-patch-price",
+      "pageId": null,
+      "title": "はり薬の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06061"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06061",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c096af1ece436ce1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:medicated-patch-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mens-shoes-consumption-expenditure",
       "pageId": "ranking:mens-shoes-consumption-expenditure",
       "title": "男子靴消費支出額",
@@ -6344,6 +6707,45 @@
       "themes": [
         "aging-society"
       ]
+    },
+    {
+      "metricKey": "notebook-price",
+      "pageId": null,
+      "title": "ノートの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09121",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d9ffabfa2b532409"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:notebook-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "nursery-utilization-rate",
@@ -6752,6 +7154,56 @@
       "themes": []
     },
     {
+      "metricKey": "owner-home-inherited-ratio",
+      "pageId": null,
+      "title": "相続・贈与で得た持ち家の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021464",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021464",
+          "cdCat01": "0",
+          "cdCat02": "00"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "5"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a6fc0af7b0b5672e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:owner-home-inherited-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "patient-survey-inpatients-lifestyle-disease-facility-location",
       "pageId": "ranking:patient-survey-inpatients-lifestyle-disease-facility-location",
       "title": "医療施設推計入院患者数",
@@ -6897,6 +7349,45 @@
       "consumers": [
         {
           "pageId": "ranking:pharmacy-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "platinum-ring-price",
+      "pageId": null,
+      "title": "プラチナの指輪の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09741"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09741",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "323fa37e6b9fe6fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:platinum-ring-price",
           "kind": "ranking"
         }
       ],
@@ -9785,6 +10276,45 @@
       "consumers": [
         {
           "pageId": "ranking:widowed-population-male-age-35-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wireless-earphones-price",
+      "pageId": null,
+      "title": "完全ワイヤレスイヤホンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09062"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09062",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a0393e8cd60eccb7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wireless-earphones-price",
           "kind": "ranking"
         }
       ],

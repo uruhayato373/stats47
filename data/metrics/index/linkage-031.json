@@ -114,6 +114,45 @@
       "themes": []
     },
     {
+      "metricKey": "baby-diaper-price",
+      "pageId": null,
+      "title": "乳幼児用紙おむつの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06141"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06141",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "775eae4f4c58244a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:baby-diaper-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bread-group-consumption-quantity",
       "pageId": "ranking:bread-group-consumption-quantity",
       "title": "パン消費量",
@@ -408,6 +447,45 @@
       "themes": []
     },
     {
+      "metricKey": "carpet-price",
+      "pageId": null,
+      "title": "カーペットの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04121",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "252e2c5700565362"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:carpet-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "chest-consumption-expenditure",
       "pageId": "ranking:chest-consumption-expenditure",
       "title": "たんす消費支出額",
@@ -439,6 +517,42 @@
       "consumers": [
         {
           "pageId": "ranking:chest-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-respiratory-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの慢性呼吸器疾患の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "130",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "4209d5574a0b6bca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-respiratory-disease-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -478,6 +592,45 @@
         },
         {
           "pageId": "ranking:child-welfare-facility-count-basic-excl-nursery",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chilled-hamburg-steak-price",
+      "pageId": null,
+      "title": "チルドハンバーグの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01844"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01844",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "83ee5648ac5d47c3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chilled-hamburg-steak-price",
           "kind": "ranking"
         }
       ],
@@ -1902,6 +2055,45 @@
       "themes": []
     },
     {
+      "metricKey": "dry-dog-food-price",
+      "pageId": null,
+      "title": "ドッグフードの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09193"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09193",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6197fd2ffd31ced6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dry-dog-food-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-built-1970-or-earlier",
       "pageId": "ranking:dwellings-built-1970-or-earlier",
       "title": "建築時期別住宅数",
@@ -2189,6 +2381,97 @@
         },
         {
           "pageId": "ranking:education-expenditure-worker-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "electric-assist-bicycle-price",
+      "pageId": null,
+      "title": "電動アシスト自転車の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07202",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "55e588027ce459f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:electric-assist-bicycle-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "electrical-machinery-assembler-annual-income",
+      "pageId": null,
+      "title": "電気機械器具の組立作業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1512"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1512"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "21a6ea67335bfc5a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:electrical-machinery-assembler-annual-income",
           "kind": "ranking"
         }
       ],
@@ -3417,6 +3700,45 @@
       "themes": []
     },
     {
+      "metricKey": "golf-iron-set-price",
+      "pageId": null,
+      "title": "ゴルフクラブの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09142"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09142",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0c5f3d258bd1350c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:golf-iron-set-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "grape-harvest-volume",
       "pageId": "ranking:grape-harvest-volume",
       "title": "ぶどうの収穫量",
@@ -3453,6 +3775,53 @@
         },
         {
           "pageId": "ranking:grape-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "high-rise-apartment-15-floors-ratio",
+      "pageId": null,
+      "title": "15階建て以上の共同住宅の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021564",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat03": "0",
+            "cdCat04": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021564",
+          "cdCat01": "0",
+          "cdCat03": "0",
+          "cdCat04": "00"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "12"
+            ],
+            "denominatorCodes": [
+              "00"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "9408b15e1a9579d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-rise-apartment-15-floors-ratio",
           "kind": "ranking"
         }
       ],
@@ -3714,6 +4083,50 @@
       "themes": [
         "cultural-participation"
       ]
+    },
+    {
+      "metricKey": "hospital-mammography-unit-count",
+      "pageId": null,
+      "title": "病院のマンモグラフィーの台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024873",
+          "filters": {
+            "cdTab": "53",
+            "cdCat01": "18",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024873",
+          "cdCat01": "18",
+          "cdCat03": "1",
+          "cdTab": "53"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "db78bd83657cca9a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-mammography-unit-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "information-communication-private-net-value-added",
@@ -3986,6 +4399,45 @@
         },
         {
           "pageId": "ranking:large-embankment-population-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "leather-handbag-price",
+      "pageId": null,
+      "title": "ハンドバッグの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09721"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09721",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d65c7d9007261ac3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:leather-handbag-price",
           "kind": "ranking"
         }
       ],
@@ -4316,6 +4768,79 @@
         },
         {
           "pageId": "ranking:mayonnaise-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "median-commute-time",
+      "pageId": null,
+      "title": "通勤時間の中央値",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021694",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021694",
+          "cdCat01": "0",
+          "cdCat02": "0"
+        },
+        "derived": false,
+        "configHash": "4da4c878b9a601bb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:median-commute-time",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-wool-sweater-price",
+      "pageId": null,
+      "title": "男性用セーターの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05221"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05221",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3bbd9407425f0e16"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-wool-sweater-price",
           "kind": "ranking"
         }
       ],
@@ -4792,6 +5317,45 @@
       ]
     },
     {
+      "metricKey": "municipal-public-housing-rent-fee",
+      "pageId": null,
+      "title": "市町村営住宅の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03012"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03012",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ec84e13558306148"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:municipal-public-housing-rent-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-assessment-junior-high-japanese-correct-rate",
       "pageId": "ranking:national-assessment-junior-high-japanese-correct-rate",
       "title": "中学生の国語平均正答率",
@@ -5111,6 +5675,47 @@
       "consumers": [
         {
           "pageId": "ranking:never-married-population-male-age-35-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-fishery-workers",
+      "pageId": null,
+      "title": "新しく漁業に就いた人の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004031143",
+          "filters": {
+            "cdCat02": "1026"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004031143",
+          "cdCat02": "1026"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          }
+        },
+        "derived": true,
+        "configHash": "93c04cf5980005bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:new-fishery-workers",
           "kind": "ranking"
         }
       ],
@@ -5747,6 +6352,45 @@
       "themes": []
     },
     {
+      "metricKey": "plastic-wrap-price",
+      "pageId": null,
+      "title": "ラップの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04401",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "eff87ac6d1d58441"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:plastic-wrap-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "population-age-20-24",
       "pageId": "ranking:population-age-20-24",
       "title": "20～24歳人口",
@@ -6183,6 +6827,45 @@
         },
         {
           "pageId": "ranking:public-athletics-stadium-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pumpkin-price",
+      "pageId": null,
+      "title": "かぼちゃの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01433"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01433",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a3f75bee10a9aff9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pumpkin-price",
           "kind": "ranking"
         }
       ],
@@ -9418,6 +10101,48 @@
       ]
     },
     {
+      "metricKey": "schizophrenia-average-length-of-stay",
+      "pageId": null,
+      "title": "統合失調症の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "17",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "17",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "57039cb3fc9b486e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:schizophrenia-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "seamen-insurance-sickness-benefit-amount-insured",
       "pageId": "ranking:seamen-insurance-sickness-benefit-amount-insured",
       "title": "船員保険給付金額",
@@ -9851,6 +10576,83 @@
       "consumers": [
         {
           "pageId": "ranking:single-father-households-age-55plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "skin-disease-death-count",
+      "pageId": null,
+      "title": "皮膚の病気による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "12000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "12000",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "3dfbe21fb4737e78"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:skin-disease-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sliced-cheese-domestic-price",
+      "pageId": null,
+      "title": "国産チーズの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01331"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01331",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "74a4fa4926f045f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sliced-cheese-domestic-price",
           "kind": "ranking"
         }
       ],

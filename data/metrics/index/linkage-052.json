@@ -153,6 +153,83 @@
       "themes": []
     },
     {
+      "metricKey": "broiler-holdings",
+      "pageId": null,
+      "title": "ブロイラーの飼養戸数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004041880",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004041880",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "c1c0610227747691"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:broiler-holdings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "castella-price",
+      "pageId": null,
+      "title": "カステラの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01711"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01711",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e699e05facc7a3fe"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:castella-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "community-center-lecture-participants",
       "pageId": "ranking:community-center-lecture-participants",
       "title": "公民館講習会・講演会・実習会実施参加者数",
@@ -863,6 +940,46 @@
       "themes": []
     },
     {
+      "metricKey": "farm-guesthouse-sales",
+      "pageId": null,
+      "title": "農家民宿の売上",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004038820",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004038820",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "cc4712c07da028eb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:farm-guesthouse-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "finance-insurance-private-establishments",
       "pageId": "ranking:finance-insurance-private-establishments",
       "title": "事業所数",
@@ -916,6 +1033,47 @@
         },
         {
           "pageId": "ranking:finance-insurance-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fisher-guesthouse-guests",
+      "pageId": null,
+      "title": "漁家民宿の宿泊者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002144777",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002144777",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          }
+        },
+        "derived": true,
+        "configHash": "ddbc6ca1835d6c10"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fisher-guesthouse-guests",
           "kind": "ranking"
         }
       ],
@@ -1556,6 +1714,44 @@
         },
         {
           "pageId": "ranking:fresh-udon-soba-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fukinoto-production",
+      "pageId": null,
+      "title": "ふきのとうの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042785",
+          "filters": {
+            "cdCat02": "1013"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042785",
+          "cdCat02": "1013"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "e6d07ece48957f39"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fukinoto-production",
           "kind": "ranking"
         }
       ],
@@ -2970,6 +3166,71 @@
       "themes": []
     },
     {
+      "metricKey": "job-leaving-reason-nursing-care-rate",
+      "pageId": null,
+      "title": "介護・看護を理由に仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "10"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "5c77202156dd3fa0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-nursing-care-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-high-club-per100-table-tennis",
       "pageId": "ranking:junior-high-club-per100-table-tennis",
       "title": "中学部活動 100人あたり部員数",
@@ -3243,6 +3504,44 @@
         },
         {
           "pageId": "ranking:ketchup-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kidney-bean-harvest-volume",
+      "pageId": null,
+      "title": "いんげん豆の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046421",
+          "filters": {
+            "cdCat02": "1013"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046421",
+          "cdCat02": "1013"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "16eecdcded5a9cb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kidney-bean-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -5110,6 +5409,53 @@
       "themes": []
     },
     {
+      "metricKey": "prefab-steel-housing-ratio",
+      "pageId": null,
+      "title": "プレハブ住宅に占める鉄骨造の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003114543",
+          "filters": {
+            "cdTab": "19",
+            "cdCat01": "11",
+            "cdCat03": "11"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003114543",
+          "cdCat01": "11",
+          "cdCat03": "11",
+          "cdTab": "19"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "15"
+            ],
+            "denominatorCodes": [
+              "11"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "562325911d4906ac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefab-steel-housing-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "primary-activity-avg-time-male-age-25-34",
       "pageId": null,
       "title": "1次活動の平均時間",
@@ -6315,6 +6661,49 @@
       "themes": []
     },
     {
+      "metricKey": "religious-cemetery-rate",
+      "pageId": null,
+      "title": "寺院など宗教法人の墓地の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066832",
+          "filters": {
+            "cdTab": "0920"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066832",
+          "cdTab": "0920"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "130"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "006610cca437632f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:religious-cemetery-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "residential-floor-area-starts-concrete-block",
       "pageId": "ranking:residential-floor-area-starts-concrete-block",
       "title": "コンクリートブロック造の着工居住用建築物床面積",
@@ -6710,6 +7099,45 @@
       ]
     },
     {
+      "metricKey": "seat-cushion-price",
+      "pageId": null,
+      "title": "シートクッションの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04142"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04142",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3bf5910825811bdb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:seat-cushion-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "secondary-education-school-upper-graduates-advancing-to-university",
       "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-university",
       "title": "中等教育学校後期課程卒業者のうち大学進学者数",
@@ -6739,6 +7167,45 @@
       "consumers": [
         {
           "pageId": "ranking:secondary-education-school-upper-graduates-advancing-to-university",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "self-service-cafe-coffee-price",
+      "pageId": null,
+      "title": "セルフサービス店のコーヒーの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02165"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02165",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5f8451a5d53b3ba4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:self-service-cafe-coffee-price",
           "kind": "ranking"
         }
       ],
@@ -7008,6 +7475,45 @@
       "themes": [
         "childcare-services"
       ]
+    },
+    {
+      "metricKey": "somen-noodles-price",
+      "pageId": null,
+      "title": "そうめんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01041"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01041",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "371af6efca434da2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:somen-noodles-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "special-law-criminal-arrest-count",
@@ -7783,6 +8289,44 @@
         },
         {
           "pageId": "ranking:youth-education-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "zenmai-production",
+      "pageId": null,
+      "title": "乾ぜんまいの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042785",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042785",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "42adf892d05d6201"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:zenmai-production",
           "kind": "ranking"
         }
       ],

@@ -2,6 +2,44 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "abandoned-farmland-conversion-area",
+      "pageId": null,
+      "title": "荒廃農地になって減った耕地の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046157",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046157",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "5f4afadc5a218b3f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:abandoned-farmland-conversion-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "actual-income-worker-households",
       "pageId": "ranking:actual-income-worker-households",
       "title": "実収入",
@@ -968,6 +1006,45 @@
       ]
     },
     {
+      "metricKey": "baby-coverall-price",
+      "pageId": null,
+      "title": "乳児服の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05193"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05193",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3293abeb9682fcca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:baby-coverall-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "beauty-services-group-consumption-expenditure",
       "pageId": "ranking:beauty-services-group-consumption-expenditure",
       "title": "理美容サービス消費支出額",
@@ -1015,6 +1092,44 @@
         },
         {
           "pageId": "ranking:beauty-services-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "biliary-tract-cancer-death-count",
+      "pageId": null,
+      "title": "胆のう・胆道がんによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02107",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "5ed49f4c01618907"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:biliary-tract-cancer-death-count",
           "kind": "ranking"
         }
       ],
@@ -1409,6 +1524,45 @@
         },
         {
           "pageId": "ranking:child-welfare-facility-count-per-100k",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "collectible-doll-price",
+      "pageId": null,
+      "title": "人形の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09151"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09151",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c744cba1284fe500"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:collectible-doll-price",
           "kind": "ranking"
         }
       ],
@@ -1828,6 +1982,46 @@
       ]
     },
     {
+      "metricKey": "divorce-by-mediation-rate",
+      "pageId": null,
+      "title": "調停離婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411876",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411876"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00120"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "3c856b7552a65886"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorce-by-mediation-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "divorced-population-female-age-20-24",
       "pageId": null,
       "title": "離別人口",
@@ -2102,6 +2296,54 @@
         },
         {
           "pageId": "ranking:elderly-care-support-center-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elderly-households-child-nearby-ratio",
+      "pageId": null,
+      "title": "子が近くに住む高齢単身・夫婦世帯の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021845",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021845",
+          "cdCat01": "0",
+          "cdCat02": "0"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "11",
+              "12",
+              "13"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "8304883213911535"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-households-child-nearby-ratio",
           "kind": "ranking"
         }
       ],
@@ -2547,6 +2789,56 @@
       ]
     },
     {
+      "metricKey": "electronic-parts-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "電子部品製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "28"
+          }
+        },
+        "derived": true,
+        "configHash": "3beb2c635ab3bba2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:electronic-parts-manufacturing-shipment-amount",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-age-35-39",
       "pageId": null,
       "title": "就業者数",
@@ -2628,6 +2920,45 @@
         },
         {
           "pageId": "ranking:employed-persons-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "eyeglasses-price",
+      "pageId": null,
+      "title": "眼鏡の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06121",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "96ec0e8160747690"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:eyeglasses-price",
           "kind": "ranking"
         }
       ],
@@ -3651,6 +3982,94 @@
       "themes": []
     },
     {
+      "metricKey": "idiopathic-dilated-cardiomyopathy-recipient-count",
+      "pageId": null,
+      "title": "特発性拡張型心筋症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "670"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "670",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "378ebec52317b0d4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:idiopathic-dilated-cardiomyopathy-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "insurance-sales-representative-annual-income",
+      "pageId": null,
+      "title": "保険の営業職の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1347"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1347"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "aaa6520376976c8e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:insurance-sales-representative-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "job-placement-fulfilled-count-general",
       "pageId": "ranking:job-placement-fulfilled-count-general",
       "title": "充足数",
@@ -3793,6 +4212,45 @@
         },
         {
           "pageId": "ranking:juvenile-protection-case-new-received-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "katsuobushi-flakes-price",
+      "pageId": null,
+      "title": "かつお節の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01161"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01161",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d6115fbe43645ced"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:katsuobushi-flakes-price",
           "kind": "ranking"
         }
       ],
@@ -4556,6 +5014,45 @@
       "themes": []
     },
     {
+      "metricKey": "mattress-pad-price",
+      "pageId": null,
+      "title": "敷きパッドの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04272"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04272",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d564398ab622f459"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mattress-pad-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "media-annual-participation-rate-male",
       "pageId": null,
       "title": "テレビ・ラジオ・新聞・雑誌行動者率",
@@ -4761,6 +5258,45 @@
       "themes": []
     },
     {
+      "metricKey": "onion-price",
+      "pageId": null,
+      "title": "たまねぎの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01417"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01417",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a826d5782816b50b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:onion-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ordinary-households",
       "pageId": "ranking:ordinary-households",
       "title": "普通世帯数",
@@ -4907,6 +5443,53 @@
       "consumers": [
         {
           "pageId": "ranking:ordinary-households-with-employee-head-owner-occupied-commute-90min-plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "osteoporosis-screening-detailed-exam-rate",
+      "pageId": null,
+      "title": "女性の骨粗しょう症検診で要精密検査となった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004064885",
+          "filters": {
+            "cdTab": "400",
+            "cdCat02": "020",
+            "cdCat03": "000000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004064885",
+          "cdCat02": "020",
+          "cdCat03": "000000",
+          "cdTab": "400"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "130"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "b8ca5c5620e10a49"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:osteoporosis-screening-detailed-exam-rate",
           "kind": "ranking"
         }
       ],
@@ -7817,6 +8400,56 @@
       ]
     },
     {
+      "metricKey": "transport-equipment-manufacturing-value-added",
+      "pageId": null,
+      "title": "輸送用機械製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "31"
+          }
+        },
+        "derived": true,
+        "configHash": "667fecd6b68d4b8d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:transport-equipment-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "union-health-insurance-benefit-amount-dependents",
       "pageId": "ranking:union-health-insurance-benefit-amount-dependents",
       "title": "組合管掌健康保険給付金額",
@@ -8286,6 +8919,45 @@
         },
         {
           "pageId": "ranking:workers-in-own-municipality-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yokan-price",
+      "pageId": null,
+      "title": "ようかんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01701",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5b56746af413bd71"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yokan-price",
           "kind": "ranking"
         }
       ],

@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004046421",
+  "statName": "作物統計調査",
+  "title": "統計表（令和６年産）（2025年６月27日公表） 豆類・そば 令和６年産豆類（乾燥子実）及びそば（乾燥子実）の収穫量（全国農業地域別・都道府県別) 小豆、いんげん、らっかせい",
+  "updatedDate": "2026-04-17",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:56.747Z",
+      "years": { "2024": 45 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1013",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:56.747Z",
+      "years": { "2024": 25 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1023",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:56.747Z",
+      "years": { "2024": 44 },
+      "rawRows": 62
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "statsDataId": "0004031143",
+  "statName": "漁業センサス",
+  "title": "地域等別統計表 漁業経営体統計 漁業経営体の基本構成 総括 全国・都道府県・大海区-海上作業従事者数・陸上作業従事者数・新規就業者数",
+  "updatedDate": "2026-03-11",
+  "queries": [
+    {
+      "query": {
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1029"
+          ],
+          "denominatorCodes": [
+            "1026"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:32.787Z",
+      "years": { "2023": 39 },
+      "rawRows": 98
+    },
+    {
+      "query": {
+        "cdCat02": "1026",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:32.787Z",
+      "years": { "2023": 39 },
+      "rawRows": 49
+    },
+    {
+      "query": {
+        "cdCat02": "1027",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:32.787Z",
+      "years": { "2023": 39 },
+      "rawRows": 49
+    }
+  ]
+}

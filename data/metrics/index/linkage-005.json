@@ -243,6 +243,44 @@
       ]
     },
     {
+      "metricKey": "adzuki-bean-harvest-volume",
+      "pageId": null,
+      "title": "小豆の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046421",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046421",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "f11bec1ecf7b1bb1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:adzuki-bean-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "amusement-industry-establishments",
       "pageId": "ranking:amusement-industry-establishments",
       "title": "娯楽業の事業所数",
@@ -1079,6 +1117,58 @@
       "themes": []
     },
     {
+      "metricKey": "car-sales-representative-annual-income",
+      "pageId": null,
+      "title": "自動車の営業職の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1344"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1344"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "ea23743c1a4dfce7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:car-sales-representative-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "childrens-underwear-group-consumption-expenditure",
       "pageId": "ranking:childrens-underwear-group-consumption-expenditure",
       "title": "子供用下着類消費支出額",
@@ -1271,6 +1361,44 @@
       "themes": []
     },
     {
+      "metricKey": "congenital-anomaly-death-count",
+      "pageId": null,
+      "title": "先天奇形・染色体異常による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "17000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "17000",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "eec19e8486c6cab7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:congenital-anomaly-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumption-expenditure-worker-households-national-survey",
       "pageId": "ranking:consumption-expenditure-worker-households-national-survey",
       "title": "消費支出",
@@ -1307,6 +1435,45 @@
       "themes": []
     },
     {
+      "metricKey": "contact-lens-solution-price",
+      "pageId": null,
+      "title": "コンタクトレンズ用剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06181"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06181",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4118bec380b57f4e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:contact-lens-solution-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "criminal-recognition-count-of-prostitution-crime-rate",
       "pageId": "ranking:criminal-recognition-count-of-prostitution-crime-rate",
       "title": "刑法犯認知件数に占める風俗犯の割合",
@@ -1337,6 +1504,44 @@
         },
         {
           "pageId": "ranking:criminal-recognition-count-of-prostitution-crime-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cultivated-land-utilization-rate",
+      "pageId": null,
+      "title": "耕地利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046171",
+          "filters": {
+            "cdCat02": "1008"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046171",
+          "cdCat02": "1008"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "df745aef51f6f09c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cultivated-land-utilization-rate",
           "kind": "ranking"
         }
       ],
@@ -1381,6 +1586,45 @@
         },
         {
           "pageId": "ranking:culture-recreation-expenditure-multi-person-households-kakei",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-chrysanthemum-price",
+      "pageId": null,
+      "title": "きく（切り花）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09182"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09182",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "369555d176852d20"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-chrysanthemum-price",
           "kind": "ranking"
         }
       ],
@@ -1745,6 +1989,45 @@
       "themes": [
         "living-housing"
       ]
+    },
+    {
+      "metricKey": "dried-nori-price",
+      "pageId": null,
+      "title": "干しのりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01461"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01461",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c70735498ea8da2c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-nori-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "dried-shiitake-consumption-expenditure",
@@ -3707,6 +3990,53 @@
       ]
     },
     {
+      "metricKey": "hpv-vaccination-third-dose-count",
+      "pageId": null,
+      "title": "HPVワクチンの3回目を接種した女性の人数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065671",
+          "filters": {
+            "cdTab": "360",
+            "cdCat01": "120",
+            "cdCat02": "400"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065671",
+          "cdCat01": "120",
+          "cdCat02": "400",
+          "cdTab": "360"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat03",
+            "codes": [
+              "110",
+              "120"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "57055e17eece1404"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:hpv-vaccination-third-dose-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "hydroelectric-power-plant-count",
       "pageId": null,
       "title": "水力発電所数",
@@ -3729,6 +4059,85 @@
       "consumers": [
         {
           "pageId": "ranking:hydroelectric-power-plant-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "information-services-internet-industry-sales",
+      "pageId": null,
+      "title": "情報サービス・インターネット業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004071753",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "G"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004071753",
+          "cdCat01": "G",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "8ee533b92ed88e14"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:information-services-internet-industry-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "international-marriage-rate",
+      "pageId": null,
+      "title": "国際結婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411851",
+          "filters": {
+            "cdTab": "10270"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411851",
+          "cdTab": "10270"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00120"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "df4095fa981e7445"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:international-marriage-rate",
           "kind": "ranking"
         }
       ],
@@ -5662,6 +6071,61 @@
         },
         {
           "pageId": "ranking:non-labor-force-other",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nonregular-reason-own-schedule-rate",
+      "pageId": null,
+      "title": "都合のよい時間に働きたくて非正規やフリーランスを選ぶ人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008503",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008503",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "01"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "10a2ceb8ec6a3553"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nonregular-reason-own-schedule-rate",
           "kind": "ranking"
         }
       ],
@@ -7638,6 +8102,45 @@
       ]
     },
     {
+      "metricKey": "sake-price",
+      "pageId": null,
+      "title": "清酒の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02003",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6301f38a8d178285"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sake-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sales-amount-private",
       "pageId": "ranking:sales-amount-private",
       "title": "売上金額",
@@ -9316,6 +9819,44 @@
         },
         {
           "pageId": "ranking:womens-pants-consumption-quantity",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-wholesale-retail",
+      "pageId": null,
+      "title": "卸売業・小売業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "I",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "I",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "37b3b49d07558066"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-wholesale-retail",
           "kind": "ranking"
         }
       ],

@@ -52,5 +52,5 @@ export const largeElectronicsStoreCount: MetricConfig = {
     ],
   },
   "groupKey": "large-electronics-store-count",
-  "isActive": false,
+  "isActive": true,
 };

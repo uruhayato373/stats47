@@ -82,7 +82,21 @@
       "statName": "漁業センサス",
       "count": 253,
       "decision": "covered",
-      "reason": "漁業経営体・就業者・漁船・漁港・水産加工の総数は公開済み。残りは漁業の種類や従事日数の細かい内訳"
+      "reason": "漁業経営体・就業者・漁船・漁港・水産加工の総数に、後継者がいる割合、新しく漁業に就いた人、漁家民宿を足した。残りは漁業の種類や従事日数の細かい内訳",
+      "metricKeys": [
+        "cold-storage-plant-count",
+        "fishery-household-sex-age",
+        "fishery-management-orgs",
+        "fishery-workers-coastal-offshore",
+        "fishing-port-count-by-type",
+        "fisher-guesthouse-count",
+        "fisher-guesthouse-guests-per-entity",
+        "fisher-guesthouse-guests",
+        "fishery-households-successor-rate",
+        "new-family-fishery-workers",
+        "new-fishery-workers-employed-rate",
+        "new-fishery-workers"
+      ]
     },
     {
       "statCode": "00500602",
@@ -104,7 +118,26 @@
       "statName": "作物統計調査",
       "count": 119,
       "decision": "covered",
-      "reason": "主要な穀物・野菜・果物の県別の収穫量は、全県がそろう年の表で公開している。残りは季節別・用途別・主産県だけの表"
+      "reason": "主要な穀物・野菜・果物は、全県を調べた年の表で公開している。2026-12-30 に、さやいんげん・しゅんぎく・れんこん・びわ・さくらんぼなどの品目と、耕地の利用率・減った面積を足した。残りは季節別・用途別の表と、主産県だけの年の表",
+      "metricKeys": [
+        "apple-harvest-volume",
+        "asparagus-harvest-volume",
+        "bell-pepper-harvest-volume",
+        "broccoli-harvest-volume",
+        "burdock-harvest-volume",
+        "abandoned-farmland-conversion-area",
+        "bok-choy-harvest-volume",
+        "celery-harvest-volume",
+        "chinese-chive-harvest-volume",
+        "cultivated-land-loss-area",
+        "european-pear-harvest-volume",
+        "ginger-harvest-volume",
+        "green-pea-harvest-volume",
+        "kidney-bean-harvest-volume",
+        "loquat-harvest-volume",
+        "mitsuba-harvest-volume",
+        "paddy-field-utilization-rate"
+      ]
     },
     {
       "statCode": "00500226",
@@ -118,14 +151,49 @@
       "statName": "医療施設調査",
       "count": 196,
       "decision": "covered",
-      "reason": "病院・診療所・病床・主な設備の県別の数は公開している。残りは委託・電子化・診療時間などの細かい設置状況で、足すときは問いごとに選ぶ"
+      "reason": "病院・診療所・病床・主な設備の数に、電子カルテ、検査機器、遠隔診療、在宅の看取りなどを足した。残りは委託や診療時間などの細かい設置状況",
+      "metricKeys": [
+        "home-visit-medical-clinic-count",
+        "icu-bed-count",
+        "mammography-hospital-count",
+        "nicu-bed-count",
+        "clinic-emr-adoption-rate",
+        "clinic-remote-home-care-rate",
+        "clinic-teleradiology-rate",
+        "dementia-ward-bed-count",
+        "home-end-of-life-care-case-count",
+        "home-end-of-life-care-clinic-count",
+        "hospital-colonoscopy-patient-count",
+        "hospital-ct-unit-count",
+        "hospital-emr-adoption-rate",
+        "hospital-mammography-unit-count",
+        "hospital-mri-unit-count",
+        "hospital-pet-unit-count"
+      ]
     },
     {
       "statCode": "00501004",
       "statName": "特用林産物生産統計調査",
       "count": 121,
       "decision": "covered",
-      "reason": "乾しいたけ・生しいたけ・たけのこの生産量を公開した。残りは生産者の区分、用途、産地の少ない品目"
+      "reason": "しいたけ・たけのこに、薪・山菜・わさび・なめこ・まいたけなど値のある県が25以上の品目を足した。残りは生産者の区分と用途、値のある県が25に満たない品目 (えのきたけ・ぶなしめじ・エリンギ・まつたけなど)",
+      "metricKeys": [
+        "dried-shiitake-production",
+        "fresh-shiitake-production",
+        "bamboo-shoot-production",
+        "field-wasabi-shipment",
+        "firewood-production",
+        "fukinoto-production",
+        "hiratake-production",
+        "kikurage-production",
+        "kogomi-production",
+        "koshiabura-production",
+        "maitake-production",
+        "mushroom-production",
+        "nameko-production",
+        "taranome-production",
+        "warabi-production"
+      ]
     },
     {
       "statCode": "00500227",
@@ -140,14 +208,42 @@
       "statName": "畜産物流通調査",
       "count": 53,
       "decision": "covered",
-      "reason": "豚のと畜頭数と鶏卵の生産量を公開している。残りは畜種や性別の月別の内訳"
+      "reason": "豚のと畜頭数と鶏卵に、牛のと畜頭数などを足した。馬は値のある県が23で作らない。残りは畜種や性別の月別の内訳",
+      "metricKeys": [
+        "pig-slaughter-count",
+        "calf-slaughter-count",
+        "cattle-slaughter-count",
+        "crossbred-cattle-slaughter-count",
+        "dairy-breed-slaughter-count",
+        "slaughterhouse-count",
+        "wagyu-slaughter-count"
+      ]
     },
     {
       "statCode": "00200521",
       "statName": "国勢調査",
       "count": 1237,
       "decision": "covered",
-      "reason": "人口・世帯・就業・移動の県別の値は、同じ回の表から公開している。残りは移動の類型や年齢各歳の掛け合わせ"
+      "reason": "人口・世帯・就業・移動の県別の値に、国籍別の人口、大学院を卒業した人の割合、産業別の平均年齢を足した。残りは移動の類型や年齢各歳の掛け合わせ",
+      "metricKeys": [
+        "census-household-change-rate-5y",
+        "census-population-change-5y",
+        "census-population-change-rate-5y",
+        "construction-employed-age30to54",
+        "construction-employed-age55plus",
+        "final-education-graduate-school-ratio",
+        "foreign-population-indonesia",
+        "foreign-population-peru",
+        "foreign-population-uk",
+        "worker-average-age-accommodation-food",
+        "worker-average-age-all",
+        "worker-average-age-construction",
+        "worker-average-age-finance-insurance",
+        "worker-average-age-information-communications",
+        "worker-average-age-manufacturing",
+        "worker-average-age-mining",
+        "worker-average-age-public-service"
+      ]
     },
     {
       "statCode": "00501001",
@@ -168,7 +264,18 @@
       "statName": "畜産統計調査",
       "count": 71,
       "decision": "covered",
-      "reason": "乳用牛・肉用牛・豚・採卵鶏の飼養数は公開している。ブロイラーは値を公表しない県が多く、残りは地方別か規模別の内訳"
+      "reason": "乳用牛・肉用牛・豚・採卵鶏に、和牛の品種別、肉用牛を飼う戸数、ブロイラー (2024年に37県の値) を足した。残りは地方別か規模別の内訳",
+      "metricKeys": [
+        "dairy-cattle-count",
+        "beef-cattle-holdings",
+        "beef-crossbred-cattle-count",
+        "beef-holstein-cattle-count",
+        "broiler-count",
+        "broiler-holdings",
+        "broiler-shipment-count",
+        "japanese-black-cattle-count",
+        "japanese-brown-cattle-count"
+      ]
     },
     {
       "statCode": "00500238",
@@ -225,7 +332,22 @@
       "statName": "建築着工統計調査",
       "count": 40,
       "decision": "covered",
-      "reason": "着工した建築物と住宅の戸数・床面積・工事費は公開している。残りは用途・構造・敷地の月別の掛け合わせ"
+      "reason": "着工した建築物と住宅の戸数・床面積・工事費に、倉庫・店舗・工場・病院などの用途別の床面積とプレハブ・ツーバイフォーの住宅を足した。残りは用途・構造・敷地の月別の掛け合わせ",
+      "metricKeys": [
+        "started-building-floor-area-city",
+        "agriculture-forestry-fishery-building-floor-area-starts",
+        "factory-floor-area-starts",
+        "hospital-clinic-floor-area-starts",
+        "lodging-floor-area-starts",
+        "office-floor-area-starts",
+        "prefab-housing-starts",
+        "prefab-rc-housing-starts",
+        "prefab-steel-housing-ratio",
+        "prefab-wooden-housing-starts",
+        "restaurant-floor-area-starts",
+        "school-building-floor-area-starts",
+        "social-welfare-care-floor-area-starts"
+      ]
     },
     {
       "statCode": "00250006",
@@ -267,14 +389,46 @@
       "statName": "６次産業化総合調査",
       "count": 28,
       "decision": "covered",
-      "reason": "加工・直売を含む年間販売金額・事業体数と、直売所の販売金額で主な値がそろう。残りは規模別と業態別の内訳"
+      "reason": "加工・直売の販売金額と事業体数に、観光農園・農家民宿・農家レストランの売上と数を足した。残りは規模別の内訳",
+      "metricKeys": [
+        "farmers-market-sales-amount",
+        "farm-guesthouse-count",
+        "farm-guesthouse-sales-per-farm",
+        "farm-guesthouse-sales",
+        "farm-processing-sales-per-business",
+        "farm-restaurant-count",
+        "farm-restaurant-sales-per-business",
+        "farm-restaurant-sales",
+        "tourist-farm-count",
+        "tourist-farm-sales-per-farm",
+        "tourist-farm-sales"
+      ]
     },
     {
       "statCode": "00450011",
       "statName": "人口動態調査",
       "count": 166,
       "decision": "covered",
-      "reason": "出生・死亡・婚姻・離婚と主な死因の県別の値は公開している。残りは死因の細かい分類"
+      "reason": "出生・死亡・婚姻・離婚と主な死因に、死亡の場所、死因の細かい分類、国際結婚、再婚、出生時の体重などを足した。残りは値の無い県が多い死因と、年齢などの掛け合わせ",
+      "metricKeys": [
+        "births-first-child",
+        "births-mother-age25to29",
+        "births-mother-age30to34",
+        "births-mother-age35to39",
+        "births-mother-age40plus",
+        "acute-kidney-failure-death-count",
+        "aspiration-pneumonia-death-count",
+        "birth-rate-one-foreign-parent",
+        "central-nervous-system-cancer-death-count",
+        "copd-death-count",
+        "divorce-by-settlement-rate",
+        "fall-death-count",
+        "home-death-rate",
+        "intestinal-obstruction-hernia-death-count",
+        "lung-cancer-death-count",
+        "musculoskeletal-disease-death-count",
+        "parkinson-disease-death-count"
+      ]
     },
     {
       "statCode": "00200555",
@@ -289,7 +443,23 @@
       "statName": "経済構造実態調査",
       "count": 47,
       "decision": "covered",
-      "reason": "県別の製造業・事業所・従業者・売上は、同じ調査と経済センサスから公開している。残りは産業の細分類"
+      "reason": "製造業は産業中分類24業種の出荷額・事業所数・従業者数・付加価値額、サービス業などは産業大分類別の売上高を足した。残りは産業の細分類",
+      "metricKeys": [
+        "manufacturing-gross-value-added",
+        "manufacturing-value-added-ratio",
+        "accommodation-food-service-industry-sales",
+        "business-machinery-manufacturing-shipment-amount",
+        "chemical-manufacturing-shipment-amount",
+        "electronic-parts-manufacturing-establishment-count",
+        "food-manufacturing-value-added",
+        "general-machinery-manufacturing-value-added",
+        "iron-steel-manufacturing-shipment-amount",
+        "lumber-wood-manufacturing-establishment-count",
+        "nonferrous-metal-manufacturing-value-added",
+        "plastic-products-manufacturing-value-added",
+        "production-machinery-manufacturing-value-added",
+        "rubber-products-manufacturing-establishment-count"
+      ]
     },
     {
       "statCode": "00550100",
@@ -303,21 +473,47 @@
       "statName": "国有林野事業統計書",
       "count": 23,
       "decision": "covered",
-      "reason": "森林全体の面積は公開済み。残りは国有林だけの面積・蓄積・保安林"
+      "reason": "森林全体の面積に、国有林の面積と保安林を足した。残りは国有林だけの蓄積などの内訳",
+      "metricKeys": [
+        "national-forest-land-area",
+        "national-forest-protection-forest-area"
+      ]
     },
     {
       "statCode": "00450022",
       "statName": "患者調査",
       "count": 185,
       "decision": "covered",
-      "reason": "入院・外来の受療率と主な病気の受療率は公開している。残りは年齢・病気の小分類・施設の種類の掛け合わせ"
+      "reason": "入院・外来の受療率と主な病気の受療率に、病気ごとの平均在院日数を足した。抽出調査で1県だけ突出した肺がん・肺炎などの平均在院日数は作らない。残りは年齢・病気の小分類・施設の種類の掛け合わせ",
+      "metricKeys": [
+        "inpatient-rate-per-100k",
+        "outpatient-rate-per-100k",
+        "treatment-rate-arthrosis-inpatient",
+        "treatment-rate-arthrosis-outpatient",
+        "treatment-rate-asthma-inpatient",
+        "arthrosis-average-length-of-stay",
+        "asthma-average-length-of-stay",
+        "cancer-average-length-of-stay",
+        "cerebrovascular-disease-average-length-of-stay",
+        "childbirth-average-length-of-stay",
+        "colorectal-cancer-average-length-of-stay",
+        "diabetes-average-length-of-stay",
+        "discharged-patient-average-length-of-stay",
+        "fracture-average-length-of-stay",
+        "heart-disease-average-length-of-stay",
+        "kidney-disease-average-length-of-stay",
+        "liver-disease-average-length-of-stay"
+      ]
     },
     {
       "statCode": "00500225",
       "statName": "牛乳乳製品統計調査",
       "count": 20,
       "decision": "covered",
-      "reason": "生乳の生産量は公開済み。残りは用途や出荷の内訳で、月別か地方別の表が多い"
+      "reason": "生乳の生産量は公開済み。残りは用途や出荷の内訳で、月別か地方別の表が多い",
+      "metricKeys": [
+        "raw-milk-production"
+      ]
     },
     {
       "statCode": "00500607",
@@ -352,14 +548,25 @@
       "statName": "中山間地域等直接支払制度の実施状況",
       "count": 16,
       "decision": "covered",
-      "reason": "交付面積を公開している。残りは協定の内容の内訳"
+      "reason": "交付面積に交付金額を足した。残りは協定の内容の内訳",
+      "metricKeys": [
+        "hilly-area-direct-payment-area",
+        "hilly-area-direct-payment-amount"
+      ]
     },
     {
       "statCode": "00550030",
       "statName": "商業動態統計調査",
       "count": 20,
       "decision": "covered",
-      "reason": "百貨店・スーパー・コンビニの販売額は公開している。家電大型専門店・ドラッグストア・ホームセンターの販売額と店舗数は年計の表 (0004032505・0004032508・0004032511) から6指標を定義し、公開待ち (2026-12-30)。残りは在庫・リンク係数・増減率・月別の表"
+      "reason": "百貨店・スーパー・コンビニ・家電大型専門店・ドラッグストア・ホームセンターの販売額と店舗数を公開している。残りは在庫・リンク係数・増減率・月別の表",
+      "metricKeys": [
+        "drugstore-sales",
+        "drugstore-store-count",
+        "home-center-sales",
+        "home-center-store-count",
+        "large-electronics-store-count"
+      ]
     },
     {
       "statCode": "00550200",
@@ -373,14 +580,25 @@
       "statName": "木材統計調査",
       "count": 13,
       "decision": "covered",
-      "reason": "素材の生産量などは公開済み。残りは製材と素材の需給の内訳"
+      "reason": "素材の生産量などは公開済み。残りは製材と素材の需給の内訳",
+      "metricKeys": [
+        "roundwood-production-volume",
+        "roundwood-sugi-production-volume",
+        "roundwood-hinoki-production-volume",
+        "sawnwood-shipment-volume",
+        "sawmill-count"
+      ]
     },
     {
       "statCode": "00500248",
       "statName": "野生鳥獣資源利用実態調査",
       "count": 11,
       "decision": "covered",
-      "reason": "ジビエの利用量と解体頭数を公開している。残りは施設の規模別の表"
+      "reason": "ジビエの利用量と解体頭数を公開している。残りは施設の規模別の表",
+      "metricKeys": [
+        "deer-processed-count",
+        "game-meat-utilization"
+      ]
     },
     {
       "statCode": "00500600",
@@ -401,7 +619,14 @@
       "statName": "学校保健統計調査",
       "count": 10,
       "decision": "covered",
-      "reason": "同じ値を都道府県表のファイルから、年齢を絞って2021〜2025年度で公開した"
+      "reason": "同じ値を都道府県表のファイルから、年齢を絞って2021〜2025年度で公開した",
+      "metricKeys": [
+        "child-asthma-rate-age-11",
+        "child-atopic-dermatitis-rate-age-11",
+        "child-decayed-teeth-count-age-12",
+        "child-dental-caries-rate-age-11",
+        "child-dental-caries-rate-age-14"
+      ]
     },
     {
       "statCode": "00500201",
@@ -415,21 +640,35 @@
       "statName": "工業統計調査",
       "count": 18,
       "decision": "covered",
-      "reason": "後継の経済構造実態調査と経済センサスの県別の値を公開している。残りは品目別"
+      "reason": "後継の経済構造実態調査と経済センサスの県別の値を公開している。残りは品目別",
+      "metricKeys": [
+        "manufacturing-shipment-amount",
+        "manufacturing-gross-value-added"
+      ]
     },
     {
       "statCode": "00500216",
       "statName": "海面漁業生産統計調査",
       "count": 7,
       "decision": "covered",
-      "reason": "主な魚種の漁獲量を公開している。残りは河川別・海区別と細かい魚種"
+      "reason": "主な魚種の漁獲量を公開している。残りは河川別・海区別と細かい魚種",
+      "metricKeys": [
+        "fishery-species-catch-bonito",
+        "fishery-species-catch-japanese-squid",
+        "fishery-species-catch-kelp",
+        "fishery-species-catch-mackerel",
+        "fishery-species-catch-pacific-saury"
+      ]
     },
     {
       "statCode": "00501008",
       "statName": "木質バイオマスエネルギー利用動向調査",
       "count": 7,
       "decision": "covered",
-      "reason": "燃料に使った木材チップの量を公開している。残りは発電機とボイラーの種類別の数"
+      "reason": "燃料に使った木材チップの量を公開している。残りは発電機とボイラーの種類別の数",
+      "metricKeys": [
+        "woody-biomass-chip-use"
+      ]
     },
     {
       "statCode": "00600330",
@@ -443,21 +682,41 @@
       "statName": "病院報告",
       "count": 32,
       "decision": "covered",
-      "reason": "平均在院日数・病床利用率・在院患者数は県別に公開している。残りは二次医療圏別"
+      "reason": "平均在院日数・病床利用率・在院患者数に、療養病床などの病床の種類別を足した。残りは二次医療圏別",
+      "metricKeys": [
+        "average-length-of-stay",
+        "bed-utilization-rate",
+        "hospital-bed-count",
+        "general-bed-average-length-of-stay",
+        "general-bed-occupancy-rate",
+        "long-term-care-bed-average-length-of-stay",
+        "long-term-care-bed-occupancy-rate",
+        "psychiatric-bed-average-length-of-stay",
+        "psychiatric-bed-occupancy-rate"
+      ]
     },
     {
       "statCode": "00450388",
       "statName": "後期高齢者医療制度被保険者実態調査",
       "count": 5,
       "decision": "covered",
-      "reason": "1人当たり保険料を公開した。残りは所得の階級別の構成"
+      "reason": "1人当たり保険料に、1人当たり所得額と所得なしの人の割合を足した。残りは所得の階級別の構成",
+      "metricKeys": [
+        "late-elderly-insurance-premium-per-person",
+        "late-elderly-income-per-insured",
+        "late-elderly-no-income-rate"
+      ]
     },
     {
       "statCode": "00500211",
       "statName": "農業構造動態調査",
       "count": 6,
       "decision": "covered",
-      "reason": "標本調査で、県の値は千の単位に丸めてある。総数は農林業センサスの値を公開している"
+      "reason": "標本調査で、県の値は千の単位に丸めてある。総数は農林業センサスの値を公開している",
+      "metricKeys": [
+        "agricultural-management-entity-count",
+        "core-farm-worker-aged-65-plus-rate"
+      ]
     },
     {
       "statCode": "00500246",
@@ -478,14 +737,31 @@
       "statName": "小売物価統計調査",
       "count": 5,
       "decision": "covered",
-      "reason": "県の物価の比較は消費者物価地域差指数で公開している。残りは都市ごと・品目ごとの価格と、全国で統一された価格"
+      "reason": "銘柄ごとの店頭価格を、県庁所在市 (東京は特別区部) の値で足した。残りは全国で統一された価格と、値のある県が25に満たない銘柄",
+      "metricKeys": [
+        "aa-alkaline-battery-price",
+        "bottled-coffee-price",
+        "chilled-gyoza-price",
+        "dress-fall-winter-price",
+        "foam-hand-soap-refill-price",
+        "hearing-aid-price",
+        "laundry-detergent-price",
+        "mens-undershirt-price",
+        "pine-laminated-board-price",
+        "rice-bowl-price",
+        "soba-eating-out-price",
+        "university-prep-school-fee"
+      ]
     },
     {
       "statCode": "00450462",
       "statName": "国民年金被保険者実態調査",
       "count": 5,
       "decision": "covered",
-      "reason": "国民年金の納付率と全額免除の割合は公開済み。残りは年齢・就業・所得の掛け合わせ"
+      "reason": "国民年金の納付率と全額免除の割合は公開済み。残りは年齢・就業・所得の掛け合わせ",
+      "metricKeys": [
+        "national-pension-full-exemption-rate"
+      ]
     },
     {
       "statCode": "00500800",
@@ -499,7 +775,26 @@
       "statName": "就業構造基本調査",
       "count": 186,
       "decision": "covered",
-      "reason": "テレワーク・副業・介護をしている人など主な値は公開している。残りは転居と就業の掛け合わせ"
+      "reason": "テレワーク・副業・介護をしている人などに、平均継続就業期間、起業者、就業調整、介護離職、育児休業の利用、所得の分布などを足した。残りは転居と就業の細かい掛け合わせ",
+      "metricKeys": [
+        "employees-weekly-hours-60plus-count",
+        "employees-weekly-hours-60plus-rate",
+        "nonregular-continuation-wish-rate",
+        "nonregular-employees-count",
+        "nonregular-job-change-wish-rate",
+        "caregiver-employee-care-day-off-use-rate",
+        "childcare-employee-child-care-day-off-use-rate",
+        "continuous-employment-years-nonregular",
+        "freelance-main-job-ratio",
+        "job-leaving-reason-business-anxiety-rate",
+        "job-leaving-reason-illness-old-age-rate",
+        "job-leaving-reason-poor-conditions-rate",
+        "married-women-work-hours-adjustment-rate",
+        "move-reason-marriage-rate",
+        "move-reason-school-rate",
+        "nonregular-reason-own-schedule-rate",
+        "part-timer-work-hours-adjustment-rate"
+      ]
     },
     {
       "statCode": "00350200",
@@ -513,14 +808,20 @@
       "statName": "生産農業所得統計",
       "count": 3,
       "decision": "covered",
-      "reason": "農業産出額と生産農業所得は公開している。残りは構成比と特化係数で、同じ値から計算できる"
+      "reason": "農業産出額と生産農業所得は公開している。残りは構成比と特化係数で、同じ値から計算できる",
+      "metricKeys": [
+        "agricultural-output"
+      ]
     },
     {
       "statCode": "00500228",
       "statName": "水産物流通調査",
       "count": 3,
       "decision": "covered",
-      "reason": "漁獲量は公開済み。残りは水産加工品の品目別の生産量と漁港別の出荷量"
+      "reason": "漁獲量は公開済み。残りは水産加工品の品目別の生産量と漁港別の出荷量",
+      "metricKeys": [
+        "fish-catch"
+      ]
     },
     {
       "statCode": "00500510",
@@ -555,7 +856,14 @@
       "statName": "宗教統計調査",
       "count": 2,
       "decision": "covered",
-      "reason": "宗教団体数と信者数は公開している。残りは系統別"
+      "reason": "宗教団体数と信者数に、神道系とキリスト教系の教師数を足した。仏教系と総数の教師数は年で1.3〜4倍動くので作らない。残りは系統別",
+      "metricKeys": [
+        "religious-organization-count",
+        "religious-believers-total",
+        "buddhist-believers-count",
+        "christian-teacher-count",
+        "shinto-teacher-count"
+      ]
     },
     {
       "statCode": "00450012",
@@ -576,21 +884,48 @@
       "statName": "森林病害虫被害量",
       "count": 2,
       "decision": "covered",
-      "reason": "松くい虫とナラ枯れの被害量を公開している。残りは国有林だけの内訳"
+      "reason": "松くい虫とナラ枯れの被害量を公開している。残りは国有林だけの内訳",
+      "metricKeys": [
+        "oak-wilt-damage-volume",
+        "pine-wilt-damage-volume"
+      ]
     },
     {
       "statCode": "00200522",
       "statName": "住宅・土地統計調査",
       "count": 476,
       "decision": "covered",
-      "reason": "主な住宅の値は公開している。残りは住み替え前の住まいとの掛け合わせ"
+      "reason": "主な住宅の値に、借家の家賃、通勤時間の中央値、耐震診断、子との同居・近居、相続した空き家などを足した。残りは住み替え前の住まいとの掛け合わせ",
+      "metricKeys": [
+        "damaged-vacant-housing-ratio",
+        "elderly-day-service-within-500m-household-ratio",
+        "elderly-household-detail",
+        "elementary-school-within-1km-household-ratio",
+        "evacuation-site-within-500m-household-ratio",
+        "company-rented-home-monthly-rent",
+        "elderly-households-child-nearby-ratio",
+        "high-rise-apartment-15-floors-ratio",
+        "median-commute-time-owner-households",
+        "median-commute-time",
+        "owner-home-bought-used-ratio",
+        "owner-home-newly-built-ratio",
+        "private-rented-home-monthly-rent",
+        "rented-home-monthly-rent",
+        "rented-home-rent-18-to-24-tatami",
+        "rented-home-rent-30-plus-tatami",
+        "rented-home-rent-under-6-tatami"
+      ]
     },
     {
       "statCode": "00200524",
       "statName": "人口推計",
       "count": 7,
       "decision": "covered",
-      "reason": "総人口と年齢別人口は国勢調査と人口推計から公開している"
+      "reason": "総人口と年齢別人口は国勢調査と人口推計から公開している",
+      "metricKeys": [
+        "population-aged-65-plus",
+        "elderly-population-ratio"
+      ]
     },
     {
       "statCode": "00200543",
@@ -639,14 +974,28 @@
       "statName": "社会・人口統計体系",
       "count": 14,
       "decision": "covered",
-      "reason": "市区町村の全22表の項目は、別の台帳 (estat.ssds-city-coverage) で項目ごとに採否を決めている"
+      "reason": "市区町村の全22表の項目は、別の台帳 (estat.ssds-city-coverage) で項目ごとに採否を決めている",
+      "metricKeys": [
+        "abandoned-cultivated-land-area"
+      ]
     },
     {
       "statCode": "00200533",
       "statName": "社会生活基本調査",
       "count": 336,
       "decision": "covered",
-      "reason": "行動者率と主な行動の平均時間は公開している。残りは就業・家族・スマートフォンの使用時間との掛け合わせで、県ごとの標本が小さい"
+      "reason": "行動者率と主な行動の平均時間に、起床・就寝・夕食の時刻の分布を足した。残りは就業・家族・スマートフォンの使用時間との掛け合わせで、県ごとの標本が小さい",
+      "metricKeys": [
+        "annual-paid-leave-11-days-or-more-ratio",
+        "broadcast-media-time-all",
+        "community-building-volunteer-participation-rate-10plus",
+        "weekday-bed-23-or-later-ratio",
+        "weekday-bed-before-22-ratio",
+        "weekday-dinner-20-or-later-ratio",
+        "weekday-dinner-before-18-ratio",
+        "weekday-wake-8-or-later-ratio",
+        "weekday-wake-before-6-ratio"
+      ]
     },
     {
       "statCode": "00200541",
@@ -672,42 +1021,109 @@
       "statName": "家計調査",
       "count": 10,
       "decision": "covered",
-      "reason": "品目と用途の年間の支出は、家計調査の台帳 (estat.kakei-ledger) に沿って公開している。残りは世帯の属性別の表"
+      "reason": "品目と用途の年間の支出は、家計調査の台帳 (estat.kakei-ledger) に沿って公開している。残りは世帯の属性別の表",
+      "metricKeys": [
+        "accessories-consumption-expenditure",
+        "accommodation-consumption-expenditure",
+        "admission-game-fees-group-consumption-expenditure",
+        "adult-sandals-consumption-expenditure",
+        "adult-sandals-consumption-quantity"
+      ]
     },
     {
       "statCode": "00450025",
       "statName": "地域保健・健康増進事業報告",
       "count": 275,
       "decision": "covered",
-      "reason": "特定健診・がん検診・保健指導の割合は公開済み。残りは健診・相談・訪問の延べ人数で、実施の体制で大きく変わる"
+      "reason": "特定健診・がん検診・保健指導の割合に、肝炎・歯周疾患・骨粗しょう症の検診や、妊娠の届出、幼児の歯科健診などを足した。高齢者の予防接種は対象者の数が無いので、接種率ではなく受けた人数にした。残りは相談・訪問の延べ人数で、実施の体制で大きく変わる",
+      "metricKeys": [
+        "health-checkup-recipients",
+        "hospital-staff-by-occupation",
+        "adult-pneumococcal-vaccination-count",
+        "dental-caries-rate-age-18-months",
+        "dental-caries-rate-age-3",
+        "early-pregnancy-notification-rate",
+        "elderly-influenza-vaccination-count",
+        "hepatitis-virus-screening-rate",
+        "hpv-vaccination-third-dose-count",
+        "late-pregnancy-notification-rate",
+        "malocclusion-rate-age-3",
+        "measles-rubella-vaccination-phase1-count",
+        "measles-rubella-vaccination-phase2-count",
+        "osteoporosis-screening-detailed-exam-rate"
+      ]
     },
     {
       "statCode": "00450027",
       "statName": "衛生行政報告例",
       "count": 214,
       "decision": "covered",
-      "reason": "薬局・調理師・助産師など主な資格者と施設の数は公開している。残りは立入検査・収去試験などの行政の実施件数と、指定都市の内訳"
+      "reason": "主な資格者と施設の数に、登録販売者、許可を受けた営業施設、火葬と改葬、難病の受給者、認定を受けた薬局などを足した。映画館と改正食品衛生法の施設数は、数え方が県で違う疑いがあり作らない。残りは立入検査などの行政の実施件数と、指定都市の内訳",
+      "metricKeys": [
+        "abortion-rate",
+        "acupuncturist-rate",
+        "cook-licensees-by-prefecture",
+        "dental-hygienist-by-prefecture",
+        "dental-hygienist-rate",
+        "acupuncturist-count",
+        "child-chronic-blood-disease-recipient-count",
+        "child-chronic-digestive-disease-recipient-count",
+        "child-chronic-metabolic-disorder-recipient-count",
+        "crematorium-count",
+        "dog-new-registration-count",
+        "idiopathic-dilated-cardiomyopathy-recipient-count",
+        "meal-service-cook-count",
+        "moxibustionist-count",
+        "ossification-posterior-longitudinal-ligament-recipient-count",
+        "progressive-supranuclear-palsy-recipient-count",
+        "religious-cemetery-rate"
+      ]
     },
     {
       "statCode": "00450073",
       "statName": "雇用動向調査",
       "count": 5,
       "decision": "covered",
-      "reason": "入職者数を公開している。残りは性・企業規模・職歴の内訳"
+      "reason": "入職者数を公開している。残りは性・企業規模・職歴の内訳",
+      "metricKeys": [
+        "new-hire-count"
+      ]
     },
     {
       "statCode": "00450091",
       "statName": "賃金構造基本統計調査",
       "count": 9,
       "decision": "covered",
-      "reason": "男女別の賃金と主な職種の年収は公開している。残りは企業規模・年齢・産業の掛け合わせ"
+      "reason": "男女別の賃金と主な職種の年収に、短時間労働者の時給と、残っていた職種の年収を足した。残りは企業規模・年齢・産業の掛け合わせ",
+      "metricKeys": [
+        "accountant-annual-income",
+        "architect-annual-income",
+        "associate-professor-annual-income",
+        "auto-mechanic-annual-income",
+        "average-job-tenure",
+        "accounting-clerk-annual-income",
+        "building-frame-construction-worker-annual-income",
+        "civil-engineer-annual-income",
+        "crane-winch-operator-annual-income",
+        "food-beverage-server-annual-income",
+        "laundry-worker-annual-income",
+        "metal-machine-tool-operator-annual-income",
+        "non-metal-product-inspector-annual-income",
+        "personal-care-attendant-annual-income",
+        "private-truck-driver-annual-income",
+        "residential-building-manager-annual-income",
+        "telephone-response-clerk-annual-income"
+      ]
     },
     {
       "statCode": "00450100",
       "statName": "労働災害動向調査",
       "count": 1,
       "decision": "covered",
-      "reason": "労働災害度数率を公開している。残りは総合工事業だけの値"
+      "reason": "労働災害度数率を公開している。残りは総合工事業だけの値",
+      "metricKeys": [
+        "occupational-accident-frequency-rate"
+      ]
     },
     {
       "statCode": "00600900",

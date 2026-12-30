@@ -2,6 +2,42 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "acupuncturist-count",
+      "pageId": null,
+      "title": "はり師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068970",
+          "filters": {
+            "cdTab": "0120",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068970",
+          "cdCat01": "100",
+          "cdTab": "0120"
+        },
+        "derived": false,
+        "configHash": "89c75ffd43cff2d8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:acupuncturist-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "administrative-area-population",
       "pageId": "ranking:administrative-area-population",
       "title": "行政区域内人口",
@@ -341,6 +377,45 @@
       ]
     },
     {
+      "metricKey": "birthday-portrait-photo-fee",
+      "pageId": null,
+      "title": "記念写真の撮影料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09381"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09381",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "06b15a3e9d0604f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birthday-portrait-photo-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "block-park-count-per-100km2",
       "pageId": null,
       "title": "街区公園数",
@@ -371,6 +446,84 @@
         },
         {
           "pageId": "ranking:block-park-count-per-100km2",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-neuromuscular-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの神経・筋疾患の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "210",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "2a9b052cc0e9d8a7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-neuromuscular-disease-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "christian-teacher-count",
+      "pageId": null,
+      "title": "キリスト教系の宗教教師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003282941",
+          "filters": {
+            "cdCat02": "130",
+            "cdCat03": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003282941",
+          "cdCat02": "130",
+          "cdCat03": "100"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "a0a3bd1b3f6c6c82"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:christian-teacher-count",
           "kind": "ranking"
         }
       ],
@@ -821,6 +974,44 @@
       "themes": []
     },
     {
+      "metricKey": "dairy-breed-slaughter-count",
+      "pageId": null,
+      "title": "乳牛のと畜頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004037197",
+          "filters": {
+            "cdCat02": "1008"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004037197",
+          "cdCat02": "1008"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "6510b1b7396c28dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-breed-slaughter-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "day-service-office-count",
       "pageId": "ranking:day-service-office-count",
       "title": "通所介護事業所数",
@@ -1000,6 +1191,45 @@
       "consumers": [
         {
           "pageId": "ranking:divorced-population-female-age-25-29",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dress-spring-summer-price",
+      "pageId": null,
+      "title": "ワンピースの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05161"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05161",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0708da8adb940671"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dress-spring-summer-price",
           "kind": "ranking"
         }
       ],
@@ -2468,6 +2698,45 @@
       ]
     },
     {
+      "metricKey": "flat-tire-repair-fee",
+      "pageId": null,
+      "title": "パンク修理の料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07335"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07335",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "359f53bfaa6d5596"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:flat-tire-repair-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "food-retail-store-count-per-1000",
       "pageId": "ranking:food-retail-store-count-per-1000",
       "title": "飲食料品小売店数",
@@ -2498,6 +2767,45 @@
         },
         {
           "pageId": "ranking:food-retail-store-count-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "frozen-gyoza-price",
+      "pageId": null,
+      "title": "冷凍ぎょうざの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01853"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01853",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ca3191142afe1e47"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:frozen-gyoza-price",
           "kind": "ranking"
         }
       ],
@@ -3142,6 +3450,110 @@
       "themes": []
     },
     {
+      "metricKey": "izakaya-bottled-beer-price",
+      "pageId": null,
+      "title": "居酒屋のビールの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02171"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02171",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d70bdfac00b83bf7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:izakaya-bottled-beer-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "job-leaving-reason-family-transfer-rate",
+      "pageId": null,
+      "title": "家族の転勤や事業所の移転で仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "14"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "58a0207d0cbf796c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-family-transfer-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-high-school-students-count-male",
       "pageId": null,
       "title": "中学校生徒数",
@@ -3203,6 +3615,45 @@
       "consumers": [
         {
           "pageId": "ranking:kindergarten-capacity-national",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "kitsune-udon-eating-out-price",
+      "pageId": null,
+      "title": "外食のきつねうどんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02101",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2978418742dc1eb2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kitsune-udon-eating-out-price",
           "kind": "ranking"
         }
       ],
@@ -3303,6 +3754,135 @@
         },
         {
           "pageId": "ranking:mackerel-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "marriage-rate-wife-surname",
+      "pageId": null,
+      "title": "妻の名字を選んだ結婚の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411953",
+          "filters": {
+            "cdCat02": "00100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411953",
+          "cdCat02": "00100"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00120"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "df1895259d7f9996"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marriage-rate-wife-surname",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "measles-rubella-vaccination-phase1-count",
+      "pageId": null,
+      "title": "1歳で受ける麻しん風しん混合ワクチンの接種者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065671",
+          "filters": {
+            "cdTab": "360",
+            "cdCat01": "120",
+            "cdCat02": "510"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065671",
+          "cdCat01": "120",
+          "cdCat02": "510",
+          "cdTab": "360"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat03",
+            "codes": [
+              "110",
+              "120"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "716c5c2d1bb18a9e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:measles-rubella-vaccination-phase1-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "mens-suit-dry-cleaning-fee",
+      "pageId": null,
+      "title": "男性用スーツのクリーニング料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05712"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05712",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5b0a0ee657da0051"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mens-suit-dry-cleaning-fee",
           "kind": "ranking"
         }
       ],
@@ -6942,6 +7522,54 @@
       "consumers": [
         {
           "pageId": "ranking:welfare-pension-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-voluntary-self-development-rate",
+      "pageId": null,
+      "title": "自分から学び直しや自己啓発をした人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008534",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008534",
+          "cdCat01": "0",
+          "cdCat03": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "12"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "0c3d3c5009c248d3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-voluntary-self-development-rate",
           "kind": "ranking"
         }
       ],

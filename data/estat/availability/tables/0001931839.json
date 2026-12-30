@@ -1,0 +1,20 @@
+{
+  "statsDataId": "0001931839",
+  "statName": "作物統計調査",
+  "title": "統計表 令和２年産都道府県別の結果樹面積・10a当たり収量・収穫量・出荷量 びわ",
+  "updatedDate": "2024-07-31",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:30:59.514Z",
+      "years": { "2020": 34 },
+      "rawRows": 62
+    }
+  ]
+}

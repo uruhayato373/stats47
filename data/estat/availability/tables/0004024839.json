@@ -1,0 +1,40 @@
+{
+  "statsDataId": "0004024839",
+  "statName": "医療施設調査",
+  "title": "第４０表　病院数（重複計上）；病床数，病棟等の種類・都道府県－指定都市・特別区・中核市（再掲）別",
+  "updatedDate": "2025-03-13",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "8",
+        "cdTab": "68",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:06.570Z",
+      "years": { "2023": 41 },
+      "rawRows": 131
+    },
+    {
+      "query": {
+        "cdTab": "68",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "4",
+            "6"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:06.570Z",
+      "years": { "2023": 47 },
+      "rawRows": 262
+    }
+  ]
+}

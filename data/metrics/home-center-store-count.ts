@@ -52,5 +52,5 @@ export const homeCenterStoreCount: MetricConfig = {
     ],
   },
   "groupKey": "home-center-store-count",
-  "isActive": false,
+  "isActive": true,
 };

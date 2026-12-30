@@ -301,6 +301,45 @@
       "themes": []
     },
     {
+      "metricKey": "beer-six-pack-price",
+      "pageId": null,
+      "title": "缶ビールの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02021"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02021",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4faebdde1c9cf201"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beer-six-pack-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "blind-children-facility-residents",
       "pageId": "ranking:blind-children-facility-residents",
       "title": "盲児施設在所者数",
@@ -601,6 +640,45 @@
       "themes": [
         "fishery-marine"
       ]
+    },
+    {
+      "metricKey": "calligraphy-lesson-fee",
+      "pageId": null,
+      "title": "書道教室の講習料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09329"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09329",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3a7e542c488876d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:calligraphy-lesson-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "child-asthma-rate-age-11",
@@ -1038,6 +1116,42 @@
       "consumers": [
         {
           "pageId": "ranking:construction-contract-total",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "continuous-employment-years-workers",
+      "pageId": null,
+      "title": "今の勤め先で働いている平均年数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008480",
+          "filters": {
+            "cdTab": "004-2022",
+            "cdCat01": "0",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008480",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdTab": "004-2022"
+        },
+        "derived": false,
+        "configHash": "3810e5b9efd64bbc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:continuous-employment-years-workers",
           "kind": "ranking"
         }
       ],
@@ -2285,6 +2399,45 @@
       ]
     },
     {
+      "metricKey": "domestic-wine-price",
+      "pageId": null,
+      "title": "国産ワインの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02041"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02041",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "c3b37ef0deeb197b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-wine-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "drinking-out-consumption-expenditure",
       "pageId": "ranking:drinking-out-consumption-expenditure",
       "title": "飲酒代消費支出額",
@@ -2522,6 +2675,46 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "elderly-influenza-vaccination-count",
+      "pageId": null,
+      "title": "65歳以上でインフルエンザの予防接種を受けた人数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065671",
+          "filters": {
+            "cdTab": "360",
+            "cdCat01": "120",
+            "cdCat02": "620",
+            "cdCat03": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065671",
+          "cdCat01": "120",
+          "cdCat02": "620",
+          "cdCat03": "100",
+          "cdTab": "360"
+        },
+        "derived": false,
+        "configHash": "f714385498b40e4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-influenza-vaccination-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "electricity-consumption-expenditure",
@@ -3651,6 +3844,78 @@
       "themes": []
     },
     {
+      "metricKey": "general-bed-average-length-of-stay",
+      "pageId": null,
+      "title": "一般病床の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004045409",
+          "filters": {
+            "cdTab": "310",
+            "cdCat01": "150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004045409",
+          "cdCat01": "150",
+          "cdTab": "310"
+        },
+        "derived": false,
+        "configHash": "3ea0946f553608fc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-bed-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ginger-harvest-volume",
+      "pageId": null,
+      "title": "しょうがの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002116363",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002116363",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "6ee9332d283790ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ginger-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gross-prefectural-income-growth-rate-nominal-h17",
       "pageId": "ranking:gross-prefectural-income-growth-rate-nominal-h17",
       "title": "県民総所得対前年増加率",
@@ -3677,6 +3942,45 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-income-growth-rate-nominal-h17",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hair-wax-price",
+      "pageId": null,
+      "title": "整髪料（ヘアワックス）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09631"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09631",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "56bc4552303e4ddd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hair-wax-price",
           "kind": "ranking"
         }
       ],
@@ -3936,6 +4240,56 @@
       "consumers": [
         {
           "pageId": "ranking:learning-pc-per-student-junior-high",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "leather-fur-manufacturing-value-added",
+      "pageId": null,
+      "title": "革製品・毛皮製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "20"
+          }
+        },
+        "derived": true,
+        "configHash": "f02ac6885ed643c3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:leather-fur-manufacturing-value-added",
           "kind": "ranking"
         }
       ],
@@ -4755,6 +5109,46 @@
       ]
     },
     {
+      "metricKey": "national-forest-land-area",
+      "pageId": null,
+      "title": "国有林野の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004049030",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004049030",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "a7908861981caf92"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-area-including-northern-territories-and-takeshima"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:national-forest-land-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-price-regional-difference-index-overall-excl-rent",
       "pageId": "ranking:national-price-regional-difference-index-overall-excl-rent",
       "title": "全国物価地域差指数",
@@ -4943,6 +5337,61 @@
       "consumers": [
         {
           "pageId": "ranking:non-workers-other-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nonregular-reason-use-skills-rate",
+      "pageId": null,
+      "title": "専門技能を生かすため非正規やフリーランスで働く人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008503",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008503",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "05"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "c959f05c4b6a4a17"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nonregular-reason-use-skills-rate",
           "kind": "ranking"
         }
       ],
@@ -5446,6 +5895,84 @@
       "themes": []
     },
     {
+      "metricKey": "pork-belly-domestic-price",
+      "pageId": null,
+      "title": "国産豚バラ肉の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01211",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "fd204cec83b4ef2f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pork-belly-domestic-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pork-loin-imported-price",
+      "pageId": null,
+      "title": "輸入豚ロース肉の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01214"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01214",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ea86118384926eea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pork-loin-imported-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "port-ships-tonnage",
       "pageId": "ranking:port-ships-tonnage",
       "title": "入港船舶総トン数（港湾統計）",
@@ -5498,6 +6025,45 @@
       "themes": [
         "ports"
       ]
+    },
+    {
+      "metricKey": "potato-salad-price",
+      "pageId": null,
+      "title": "ポテトサラダの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01811"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01811",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "83af24be01fd2481"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:potato-salad-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "prefectural-capital-over-50km-population-share",
@@ -5554,6 +6120,57 @@
       "consumers": [
         {
           "pageId": "ranking:primary-activity-avg-time-female-age-35-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "printing-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "印刷業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "15",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "55397be2e4c7e5d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:printing-manufacturing-establishment-count",
           "kind": "ranking"
         }
       ],
@@ -5978,6 +6595,57 @@
         },
         {
           "pageId": "ranking:rooms-per-household-sharing-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rubber-products-manufacturing-employee-count",
+      "pageId": null,
+      "title": "ゴム製品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "19",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "7d9e92c7939a18dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:rubber-products-manufacturing-employee-count",
           "kind": "ranking"
         }
       ],
@@ -7681,6 +8349,46 @@
       ]
     },
     {
+      "metricKey": "two-by-four-housing-starts",
+      "pageId": null,
+      "title": "ツーバイフォー住宅の着工戸数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003114606",
+          "filters": {
+            "cdTab": "19",
+            "cdCat01": "11",
+            "cdCat02": "12",
+            "cdCat03": "11"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003114606",
+          "cdCat01": "11",
+          "cdCat02": "12",
+          "cdCat03": "11",
+          "cdTab": "19"
+        },
+        "derived": false,
+        "configHash": "9d24967093a9321b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:two-by-four-housing-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "union-health-insurance-visit-rate-insured",
       "pageId": "ranking:union-health-insurance-visit-rate-insured",
       "title": "組合管掌健康保険受診率",
@@ -7985,6 +8693,44 @@
       "consumers": [
         {
           "pageId": "ranking:work-suspension-seekers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-professional-technical",
+      "pageId": null,
+      "title": "研究・専門サービス業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "L",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "L",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "9c94eed480defa97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-professional-technical",
           "kind": "ranking"
         }
       ],

@@ -1,0 +1,31 @@
+{
+  "statsDataId": "0004024902",
+  "statName": "医療施設調査",
+  "title": "第１０３表　一般診療所数，診療録電子化（電子カルテ）の状況・都道府県－指定都市・特別区・中核市（再掲）・病床の有無別",
+  "updatedDate": "2025-03-13",
+  "queries": [
+    {
+      "query": {
+        "cdCat03": "1",
+        "cdTab": "7",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110",
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:16.094Z",
+      "years": { "2023": 47 },
+      "rawRows": 393
+    }
+  ]
+}

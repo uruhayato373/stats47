@@ -1158,6 +1158,57 @@
       "themes": []
     },
     {
+      "metricKey": "beverage-tobacco-feed-manufacturing-employee-count",
+      "pageId": null,
+      "title": "飲料・たばこ・飼料製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "10",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "f77dbc6a5fdb7791"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:beverage-tobacco-feed-manufacturing-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "book-magazine-retail-annual-sales",
       "pageId": "ranking:book-magazine-retail-annual-sales",
       "title": "書籍・雑誌小売業年間商品販売額",
@@ -1304,6 +1355,53 @@
         },
         {
           "pageId": "ranking:clerical-workers-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-remote-home-care-rate",
+      "pageId": null,
+      "title": "遠隔で在宅診療や療養支援をする診療所の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024904",
+          "filters": {
+            "cdTab": "8"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024904",
+          "cdTab": "8"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "12"
+            ],
+            "denominatorCodes": [
+              "1"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "b9e59e4384424c6a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-remote-home-care-rate",
           "kind": "ranking"
         }
       ],
@@ -1808,6 +1906,44 @@
       "themes": []
     },
     {
+      "metricKey": "drowning-death-count",
+      "pageId": null,
+      "title": "溺れる事故による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "20103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "20103",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "c666641c6202f5c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:drowning-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-tatami-24-30",
       "pageId": "ranking:dwellings-tatami-24-30",
       "title": "居住室の畳数別住宅数",
@@ -2276,6 +2412,45 @@
       "themes": []
     },
     {
+      "metricKey": "fence-installation-fee",
+      "pageId": null,
+      "title": "塀工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03175"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03175",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "88217f79f1205420"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fence-installation-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fish-tsukudani-type2-consumption-expenditure",
       "pageId": "ranking:fish-tsukudani-type2-consumption-expenditure",
       "title": "魚介のつくだ煮消費支出額",
@@ -2643,6 +2818,45 @@
       "themes": [
         "forestry-timber"
       ]
+    },
+    {
+      "metricKey": "frozen-spaghetti-price",
+      "pageId": null,
+      "title": "冷凍スパゲッティの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01796"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01796",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6c4f417673605fe9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:frozen-spaghetti-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "general-hospital-count-breast-surgery",
@@ -3424,6 +3638,71 @@
       "themes": []
     },
     {
+      "metricKey": "job-leaving-reason-retirement-age-rate",
+      "pageId": null,
+      "title": "定年で仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "04"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "e08333c272076e59"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-retirement-age-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-college-capacity-index",
       "pageId": "ranking:junior-college-capacity-index",
       "title": "短期大学収容力指数",
@@ -3489,6 +3768,45 @@
       "consumers": [
         {
           "pageId": "ranking:junior-high-school-students-single-grade-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "massage-fee",
+      "pageId": null,
+      "title": "マッサージの料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06221"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06221",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "236ad31ccdc748cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:massage-fee",
           "kind": "ranking"
         }
       ],
@@ -3978,6 +4296,100 @@
       ]
     },
     {
+      "metricKey": "non-alcoholic-beer-price",
+      "pageId": null,
+      "title": "ノンアルコールビールの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01952"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01952",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "be6b3830e707127b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-alcoholic-beer-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nonregular-reason-no-regular-job-rate",
+      "pageId": null,
+      "title": "正社員の仕事がなく非正規やフリーランスで働く人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008503",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008503",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "06"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "6975810340f6391c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nonregular-reason-no-regular-job-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "number-of-individual-fishery-management",
       "pageId": "ranking:number-of-individual-fishery-management",
       "title": "個人漁業経営体系数",
@@ -4130,6 +4542,53 @@
         },
         {
           "pageId": "ranking:ordinary-tax-prefectural-tax",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "osteoporosis-screening-no-abnormality-rate",
+      "pageId": null,
+      "title": "女性の骨粗しょう症検診で異常なしだった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004064885",
+          "filters": {
+            "cdTab": "400",
+            "cdCat02": "020",
+            "cdCat03": "000000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004064885",
+          "cdCat02": "020",
+          "cdCat03": "000000",
+          "cdTab": "400"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "150"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a82657746239d577"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:osteoporosis-screening-no-abnormality-rate",
           "kind": "ranking"
         }
       ],
@@ -4769,6 +5228,45 @@
         },
         {
           "pageId": "ranking:population-aged-4-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pork-cutlet-price",
+      "pageId": null,
+      "title": "豚カツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01831"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01831",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ac0de25c09024d4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pork-cutlet-price",
           "kind": "ranking"
         }
       ],
@@ -6217,6 +6715,45 @@
       "themes": []
     },
     {
+      "metricKey": "sesame-dressing-price",
+      "pageId": null,
+      "title": "ごまドレッシングの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01645"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01645",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8181f94d6007e9f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sesame-dressing-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "soba-harvest-volume",
       "pageId": "ranking:soba-harvest-volume",
       "title": "そばの収穫量",
@@ -6249,6 +6786,45 @@
       "consumers": [
         {
           "pageId": "ranking:soba-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sofa-price",
+      "pageId": null,
+      "title": "ソファの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04093"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04093",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6efcf25d5353408c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sofa-price",
           "kind": "ranking"
         }
       ],
@@ -7562,6 +8138,45 @@
         "safety",
         "tsunami-exposure"
       ]
+    },
+    {
+      "metricKey": "tuna-sashimi-price",
+      "pageId": null,
+      "title": "まぐろの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01101",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b9988fd040ffc2cb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tuna-sashimi-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "union-health-insurance-benefit-case-count-dependents",

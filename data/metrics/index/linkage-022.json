@@ -282,6 +282,42 @@
       ]
     },
     {
+      "metricKey": "amyotrophic-lateral-sclerosis-recipient-count",
+      "pageId": null,
+      "title": "ALSの受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "120",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "60d0f2c11546af00"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:amyotrophic-lateral-sclerosis-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "auto-insurance-penetration-bodily-injury-fixed",
       "pageId": "ranking:auto-insurance-penetration-bodily-injury-fixed",
       "title": "自動車保険普及率",
@@ -1047,6 +1083,131 @@
       ]
     },
     {
+      "metricKey": "child-chronic-collagen-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの膠原病の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "160"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "160",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "10688a7aa83776b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-collagen-disease-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chinese-yam-price",
+      "pageId": null,
+      "title": "ながいもの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01420"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01420",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "57f1fdaa877752e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chinese-yam-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-emr-adoption-rate",
+      "pageId": null,
+      "title": "電子カルテを導入した診療所の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024902",
+          "filters": {
+            "cdTab": "7",
+            "cdCat03": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024902",
+          "cdCat03": "1",
+          "cdTab": "7"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "110",
+              "120"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "a72d6099f1ef4ed2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-emr-adoption-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "clothing-footwear-expenditure-all-households",
       "pageId": "ranking:clothing-footwear-expenditure-all-households",
       "title": "被服及び履物費",
@@ -1231,6 +1392,44 @@
       "themes": []
     },
     {
+      "metricKey": "covid19-death-count",
+      "pageId": null,
+      "title": "新型コロナウイルス感染症による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "22201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "22201",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "684c4e43f27c9ec4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:covid19-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cpi-change-rate-education",
       "pageId": "ranking:cpi-change-rate-education",
       "title": "消費者物価指数変化率",
@@ -1261,6 +1460,87 @@
         },
         {
           "pageId": "ranking:cpi-change-rate-education",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "curtain-price",
+      "pageId": null,
+      "title": "カーテンの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04141"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04141",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d94c87c94f9d6a58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:curtain-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dementia-ward-bed-count",
+      "pageId": null,
+      "title": "認知症病棟の病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024839",
+          "filters": {
+            "cdTab": "68",
+            "cdCat01": "8"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024839",
+          "cdCat01": "8",
+          "cdTab": "68"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "4b49958976d58642"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:dementia-ward-bed-count",
           "kind": "ranking"
         }
       ],
@@ -1877,6 +2157,44 @@
       "consumers": [
         {
           "pageId": "ranking:fire-insurance-housing-general-claims-paid-count-1-year",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "firewood-production",
+      "pageId": null,
+      "title": "薪の生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042794",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042794",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "9c271170874c918b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:firewood-production",
           "kind": "ranking"
         }
       ],
@@ -2510,6 +2828,45 @@
       "themes": []
     },
     {
+      "metricKey": "gummy-candy-price",
+      "pageId": null,
+      "title": "グミの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01785"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01785",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4c3360c6068bfd5d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gummy-candy-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "healthy-life-expectancy-female",
       "pageId": "ranking:healthy-life-expectancy-female",
       "title": "健康寿命（女性）",
@@ -2969,6 +3326,45 @@
       "themes": []
     },
     {
+      "metricKey": "highway-bus-fare-fee",
+      "pageId": null,
+      "title": "高速バスの運賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07705"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07705",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d669f39cbc006fd7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:highway-bus-fare-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "home-care-service-benefit-payment",
       "pageId": "ranking:home-care-service-benefit-payment",
       "title": "居宅介護（支援）サービス介護給付",
@@ -3039,6 +3435,42 @@
       "themes": []
     },
     {
+      "metricKey": "idiopathic-interstitial-pneumonia-recipient-count",
+      "pageId": null,
+      "title": "特発性間質性肺炎の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "950"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "950",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "026028a2b91b8fb9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:idiopathic-interstitial-pneumonia-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "japan-health-insurance-society-benefit-count-medical-fee-insured",
       "pageId": "ranking:japan-health-insurance-society-benefit-count-medical-fee-insured",
       "title": "全国健康保険協会管掌健康保険給付件数",
@@ -3072,6 +3504,71 @@
         },
         {
           "pageId": "ranking:japan-health-insurance-society-benefit-count-medical-fee-insured",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "job-leaving-reason-low-income-rate",
+      "pageId": null,
+      "title": "収入の少なさを理由に仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "06"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a6ce1ae89744fbc3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-low-income-rate",
           "kind": "ranking"
         }
       ],
@@ -3377,6 +3874,42 @@
       "themes": []
     },
     {
+      "metricKey": "living-services-amusement-industry-sales",
+      "pageId": null,
+      "title": "生活関連サービス業・娯楽業の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004071753",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "N"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004071753",
+          "cdCat01": "N",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "8b7d5ca636992dfd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:living-services-amusement-industry-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "local-government-final-consumption-expenditure-real-h27",
       "pageId": null,
       "title": "地方政府等最終消費支出",
@@ -3442,6 +3975,44 @@
         },
         {
           "pageId": "ranking:main-households-nearest-elderly-day-service-250-500m",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "maitake-production",
+      "pageId": null,
+      "title": "まいたけの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002017082",
+          "filters": {
+            "cdCat02": "1011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002017082",
+          "cdCat02": "1011"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "3c5f3604c6ddb487"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:maitake-production",
           "kind": "ranking"
         }
       ],
@@ -4740,6 +5311,45 @@
       ]
     },
     {
+      "metricKey": "nursery-school-fee",
+      "pageId": null,
+      "title": "保育所の保育料（2歳児）",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09940"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09940",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b173353f2466a2e2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nursery-school-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ordinary-households-nearest-elderly-day-service-500-1000m",
       "pageId": "ranking:ordinary-households-nearest-elderly-day-service-500-1000m",
       "title": "最寄りの老人デイサービスセンターまでの距離が500～1000m未満の住宅に住んでいる普通世帯数",
@@ -4814,6 +5424,56 @@
         },
         {
           "pageId": "ranking:other-tea-leaves-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "owner-home-rebuilt-ratio",
+      "pageId": null,
+      "title": "建て替えた持ち家の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021464",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021464",
+          "cdCat01": "0",
+          "cdCat02": "00"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "4"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "9a80502a9f8a2029"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:owner-home-rebuilt-ratio",
           "kind": "ranking"
         }
       ],
@@ -5105,6 +5765,44 @@
       "themes": [
         "household-food-spending"
       ]
+    },
+    {
+      "metricKey": "parkinson-disease-death-count",
+      "pageId": null,
+      "title": "パーキンソン病による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "06300"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "06300",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "b4ad8ef57f49f2d6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:parkinson-disease-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "patient-survey-inpatients-total-patient-residence",
@@ -5628,6 +6326,88 @@
       "themes": []
     },
     {
+      "metricKey": "public-pool-fee",
+      "pageId": null,
+      "title": "公営プールの使用料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09359"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09359",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5d339fd7f9f571d6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:public-pool-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "regional-cooperation-pharmacy-rate",
+      "pageId": null,
+      "title": "地域連携薬局の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066885",
+          "filters": {
+            "cdTab": "1430"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066885",
+          "cdTab": "1430"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "140"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "aa6f0894c1bc86ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:regional-cooperation-pharmacy-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "relatives-only-households",
       "pageId": "ranking:relatives-only-households",
       "title": "親族のみの世帯数",
@@ -5760,6 +6540,56 @@
       "consumers": [
         {
           "pageId": "ranking:rice-crop-yield-index",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rubber-products-manufacturing-value-added",
+      "pageId": null,
+      "title": "ゴム製品製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "19"
+          }
+        },
+        "derived": true,
+        "configHash": "50f3e8ec2ada8087"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:rubber-products-manufacturing-value-added",
           "kind": "ranking"
         }
       ],
@@ -6785,6 +7615,45 @@
       ]
     },
     {
+      "metricKey": "sliced-roast-pork-price",
+      "pageId": null,
+      "title": "焼豚の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01814"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01814",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "86d2816d4d7b57b4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sliced-roast-pork-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "special-needs-school-classes-public",
       "pageId": "ranking:special-needs-school-classes-public",
       "title": "特別支援学校学級数",
@@ -6865,6 +7734,45 @@
         },
         {
           "pageId": "ranking:special-needs-school-teachers-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sugar-price",
+      "pageId": null,
+      "title": "砂糖の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01632"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01632",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d17fca1fedb477f2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sugar-price",
           "kind": "ranking"
         }
       ],
@@ -7163,6 +8071,49 @@
       "themes": []
     },
     {
+      "metricKey": "visually-impaired-massage-practitioner-rate",
+      "pageId": null,
+      "title": "目が見えないあん摩マッサージ指圧師の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068970",
+          "filters": {
+            "cdTab": "0110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068970",
+          "cdTab": "0110"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "120"
+            ],
+            "denominatorCodes": [
+              "100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "5e12432dc0cd97ac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:visually-impaired-massage-practitioner-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "widowed-population-male-age-70-74",
       "pageId": null,
       "title": "死別人口",
@@ -7234,6 +8185,44 @@
         },
         {
           "pageId": "ranking:womens-jacket-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "worker-average-age-agriculture-forestry",
+      "pageId": null,
+      "title": "農業・林業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "A",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "A",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "f9fa86055b1d653e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-agriculture-forestry",
           "kind": "ranking"
         }
       ],

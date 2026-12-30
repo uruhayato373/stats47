@@ -52,5 +52,5 @@ export const drugstoreStoreCount: MetricConfig = {
     ],
   },
   "groupKey": "drugstore-store-count",
-  "isActive": false,
+  "isActive": true,
 };

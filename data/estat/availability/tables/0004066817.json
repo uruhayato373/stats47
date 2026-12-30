@@ -1,0 +1,91 @@
+{
+  "statsDataId": "0004066817",
+  "statName": "衛生行政報告例",
+  "title": "栄養 給食施設数・管理栄養士数・栄養士数・調理師数，都道府県－指定都市－中核市（再掲）別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "110",
+        "cdTab": "0790",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "110",
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:35.913Z",
+      "years": { "2022": 47 },
+      "rawRows": 390
+    },
+    {
+      "query": {
+        "cdCat02": "100",
+        "cdTab": "0790",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "110",
+            "120"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:36.713Z",
+      "years": { "2022": 47 },
+      "rawRows": 260
+    },
+    {
+      "query": {
+        "cdCat02": "100",
+        "cdTab": "0800",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "110",
+            "120"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:36.922Z",
+      "years": { "2022": 47 },
+      "rawRows": 260
+    },
+    {
+      "query": {
+        "cdCat02": "100",
+        "cdTab": "0810",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "110",
+            "120"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:35.913Z",
+      "years": { "2022": 47 },
+      "rawRows": 260
+    },
+    {
+      "query": {
+        "cdCat02": "150",
+        "cdTab": "0100",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "110",
+            "120"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:35.913Z",
+      "years": { "2022": 47 },
+      "rawRows": 260
+    }
+  ]
+}

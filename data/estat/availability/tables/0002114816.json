@@ -1,0 +1,20 @@
+{
+  "statsDataId": "0002114816",
+  "statName": "特用林産物生産統計調査",
+  "title": "令和５年品目別資料 しいたけ以外のきのこ なめこ 生産量（合計）、集荷販売実績、生産者数",
+  "updatedDate": "2025-04-08",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:31:03.036Z",
+      "years": { "2023": 40 },
+      "rawRows": 48
+    }
+  ]
+}

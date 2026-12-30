@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004068497",
+  "statName": "経済構造実態調査",
+  "title": "産業（大分類）別事業所数及び売上（収入）金額―全国、都道府県",
+  "updatedDate": "2026-12-23",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "A",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:35.059Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "B",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:35.060Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "C",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:35.665Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "Q",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:35.060Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    }
+  ]
+}

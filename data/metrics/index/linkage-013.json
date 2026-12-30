@@ -366,6 +366,49 @@
       ]
     },
     {
+      "metricKey": "birth-rate-japanese-mother-foreign-father",
+      "pageId": null,
+      "title": "父が外国人の出生の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411622",
+          "filters": {
+            "cdTab": "10040"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411622",
+          "cdTab": "10040"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00250"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "e14e2fd5907048b6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-rate-japanese-mother-foreign-father",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bowling-alley-count-private",
       "pageId": "ranking:bowling-alley-count-private",
       "title": "ボウリング場数",
@@ -395,6 +438,44 @@
       "consumers": [
         {
           "pageId": "ranking:bowling-alley-count-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cardiomyopathy-death-count",
+      "pageId": null,
+      "title": "心筋症による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "09205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "09205",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "546828eca4b0af5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:cardiomyopathy-death-count",
           "kind": "ranking"
         }
       ],
@@ -1149,6 +1230,58 @@
       "consumers": [
         {
           "pageId": "ranking:commuters-within-own-municipality-motorcycle",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "construction-machine-operator-annual-income",
+      "pageId": null,
+      "title": "建設機械・井戸掘削機械の運転手の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1645"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1645"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "1b56e2e0a0b9a9c3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-machine-operator-annual-income",
           "kind": "ranking"
         }
       ],
@@ -3193,6 +3326,44 @@
       ]
     },
     {
+      "metricKey": "foreign-population-peru",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445246",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "112",
+            "cdCat03": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445246",
+          "cdCat01": "0",
+          "cdCat02": "112",
+          "cdCat03": "00"
+        },
+        "derived": false,
+        "configHash": "25d05dc8c1a06bcb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-population-peru",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "frequency-of-occupational-accidents",
       "pageId": "ranking:frequency-of-occupational-accidents",
       "title": "労働災害発生の頻度",
@@ -4110,6 +4281,45 @@
       "themes": []
     },
     {
+      "metricKey": "gyoza-eating-out-price",
+      "pageId": null,
+      "title": "外食のぎょうざの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02134"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02134",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "7b3edf6f94e00a6a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gyoza-eating-out-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "haircut-consumption-expenditure",
       "pageId": "ranking:haircut-consumption-expenditure",
       "title": "カット代消費支出額",
@@ -4969,6 +5179,45 @@
       "themes": []
     },
     {
+      "metricKey": "katsudon-takeout-price",
+      "pageId": null,
+      "title": "持ち帰りカツ丼の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01862"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01862",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8c7e96bcc22d83d7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:katsudon-takeout-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "labor-expense-municipal",
       "pageId": "ranking:labor-expense-municipal",
       "title": "労働費",
@@ -5807,6 +6056,42 @@
       "consumers": [
         {
           "pageId": "ranking:miscellaneous-school-students-industry-related",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "myasthenia-gravis-recipient-count",
+      "pageId": null,
+      "title": "重症筋無力症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "210",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "889ba77769a3b6ee"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:myasthenia-gravis-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -6759,6 +7044,44 @@
       ]
     },
     {
+      "metricKey": "office-floor-area-starts",
+      "pageId": null,
+      "title": "事務所の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003117503",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "78"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003117503",
+          "cdCat01": "11",
+          "cdCat02": "78",
+          "cdTab": "13"
+        },
+        "derived": false,
+        "configHash": "165219cf48cf9b1a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:office-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-admission-game-consumption-expenditure",
       "pageId": "ranking:other-admission-game-consumption-expenditure",
       "title": "他の入場・ゲーム代消費支出額",
@@ -6839,6 +7162,56 @@
         },
         {
           "pageId": "ranking:other-mens-shirt-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "owner-home-bought-used-ratio",
+      "pageId": null,
+      "title": "中古住宅を買った持ち家の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021464",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021464",
+          "cdCat01": "0",
+          "cdCat02": "00"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "2"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "c585df34ee97bc2f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:owner-home-bought-used-ratio",
           "kind": "ranking"
         }
       ],
@@ -8000,6 +8373,45 @@
       "themes": []
     },
     {
+      "metricKey": "pumps-heel-repair-fee",
+      "pageId": null,
+      "title": "靴のかかと修理料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05721"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05721",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "60dc7eb4b51bf26f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pumps-heel-repair-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "restaurant-count",
       "pageId": "ranking:restaurant-count",
       "title": "飲食店数",
@@ -8101,6 +8513,42 @@
         },
         {
           "pageId": "ranking:rice-staple-food-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "sarcoidosis-recipient-count",
+      "pageId": null,
+      "title": "サルコイドーシスの受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "940"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "940",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "05087ac7e3b7f8a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:sarcoidosis-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -8386,6 +8834,42 @@
         },
         {
           "pageId": "ranking:single-mother-households-2-children",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "specialized-cooperation-pharmacy-count",
+      "pageId": null,
+      "title": "専門医療機関連携薬局の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066885",
+          "filters": {
+            "cdTab": "1430",
+            "cdCat01": "150"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066885",
+          "cdCat01": "150",
+          "cdTab": "1430"
+        },
+        "derived": false,
+        "configHash": "25a418dc23a1544f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:specialized-cooperation-pharmacy-count",
           "kind": "ranking"
         }
       ],
@@ -9922,6 +10406,45 @@
       ]
     },
     {
+      "metricKey": "washing-machine-price",
+      "pageId": null,
+      "title": "全自動洗濯機の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04042"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04042",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a0babac30544d052"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:washing-machine-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "wholesale-private-establishments",
       "pageId": "ranking:wholesale-private-establishments",
       "title": "事業所数",
@@ -9971,6 +10494,83 @@
         },
         {
           "pageId": "ranking:wholesale-private-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wild-fuki-production",
+      "pageId": null,
+      "title": "天然のふきの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042785",
+          "filters": {
+            "cdCat02": "1012"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042785",
+          "cdCat02": "1012"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "b55b9ecf72f83ee0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wild-fuki-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-t-shirt-short-sleeve-price",
+      "pageId": null,
+      "title": "女性用Tシャツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05234"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05234",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d141e46926a03434"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-t-shirt-short-sleeve-price",
           "kind": "ranking"
         }
       ],

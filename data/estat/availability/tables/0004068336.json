@@ -1,0 +1,2010 @@
+{
+  "statsDataId": "0004068336",
+  "statName": "経済構造実態調査",
+  "title": "地域編 産業中分類別事業所数、従業者数、事業に従事する者の人件費及び派遣受入者に係る人材派遣会社への支払額、原材料・燃料・電力の使用額等、製造品出荷額等及び付加価値額（全事業所）",
+  "updatedDate": "2026-10-14",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "10",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:03.613Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "11",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:30.875Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "12",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:20.560Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "13",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:14.578Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:28.013Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "15",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:25.362Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "16",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:08.405Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "17",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:23.409Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "18",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:24.331Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "19",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:29.286Z",
+      "years": { "2025": 46 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "20",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:19.688Z",
+      "years": { "2025": 43 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "21",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:07.401Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "22",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:18.022Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "23",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:21.804Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:12.656Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "25",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:16.099Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "26",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:26.961Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:05.421Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:11.697Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "29",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:09.629Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "30",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:17.030Z",
+      "years": { "2025": 44 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "31",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:32.290Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "10",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:03.613Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "11",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:30.448Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "12",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:20.549Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "13",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:13.849Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:28.006Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "15",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:25.193Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "16",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:08.372Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "17",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:22.661Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "18",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:24.239Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "19",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:28.922Z",
+      "years": { "2025": 46 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "20",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:18.892Z",
+      "years": { "2025": 43 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "21",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:06.737Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "22",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:17.850Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "23",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:21.648Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:12.617Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "25",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:15.453Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "26",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:26.148Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:05.400Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:10.856Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "29",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:09.537Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "30",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:16.974Z",
+      "years": { "2025": 44 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010020",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "31",
+          "yearOffset": 1
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:31.905Z",
+      "years": { "2025": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "10"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:03.613Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "11"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:31.043Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "12"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:20.595Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "13"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:15.190Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:28.082Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "15"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:26.065Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "16"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:08.482Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "17"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:23.429Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "18"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:24.385Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "19"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:29.761Z",
+      "years": { "2024": 44 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "20"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:19.700Z",
+      "years": { "2024": 36 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "21"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:07.453Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "22"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:18.702Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "23"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:22.473Z",
+      "years": { "2024": 43 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:12.884Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "25"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:16.119Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "26"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:26.980Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:06.417Z",
+      "years": { "2024": 45 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:11.753Z",
+      "years": { "2024": 45 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "29"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:10.603Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "30"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:17.166Z",
+      "years": { "2024": 39 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "31"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:32.800Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "09"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:13.792Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "10"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:05.170Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "11"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:31.534Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "12"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:21.614Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "13"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:15.196Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:28.914Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "15"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:26.108Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "16"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:09.524Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "17"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:23.441Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "18"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:25.172Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "19"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:29.864Z",
+      "years": { "2024": 44 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "20"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:19.775Z",
+      "years": { "2024": 36 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "21"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:07.615Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "22"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:18.741Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "23"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:22.611Z",
+      "years": { "2024": 43 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:13.570Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "25"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:16.298Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "26"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:27.044Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:06.521Z",
+      "years": { "2024": 45 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:11.790Z",
+      "years": { "2024": 45 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "29"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:10.770Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "30"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:17.825Z",
+      "years": { "2024": 39 },
+      "rawRows": 1790
+    },
+    {
+      "query": {
+        "cdCat01": "000004010060",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "31"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:44:33.302Z",
+      "years": { "2024": 47 },
+      "rawRows": 1790
+    }
+  ]
+}

@@ -345,6 +345,45 @@
       ]
     },
     {
+      "metricKey": "air-purifier-price",
+      "pageId": null,
+      "title": "空気清浄機の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04075"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04075",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "246a8fc555b956a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:air-purifier-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "annual-income-decile-8-9-all-households",
       "pageId": "ranking:annual-income-decile-8-9-all-households",
       "title": "年間収入十分位階級（VIII・IX）",
@@ -569,6 +608,45 @@
         },
         {
           "pageId": "ranking:barbershop-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "bean-sprouts-price",
+      "pageId": null,
+      "title": "もやしの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01407"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01407",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8d57f0e913c6ae88"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:bean-sprouts-price",
           "kind": "ranking"
         }
       ],
@@ -1675,6 +1753,58 @@
       ]
     },
     {
+      "metricKey": "civil-works-track-worker-annual-income",
+      "pageId": null,
+      "title": "土木・線路工事の作業員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1681"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1681"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "40d3ee702c15f003"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:civil-works-track-worker-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "clothing-services-group-consumption-expenditure",
       "pageId": "ranking:clothing-services-group-consumption-expenditure",
       "title": "被服関連サービス消費支出額",
@@ -1819,6 +1949,42 @@
         },
         {
           "pageId": "ranking:convenience-store-sales-yoy",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cooperative-association-sales",
+      "pageId": null,
+      "title": "農協・漁協などの協同組合の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068497",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "Q"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068497",
+          "cdCat01": "Q",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "28e7e0b4360e1687"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:cooperative-association-sales",
           "kind": "ranking"
         }
       ],
@@ -5100,6 +5266,45 @@
       "themes": []
     },
     {
+      "metricKey": "hourly-parking-fee",
+      "pageId": null,
+      "title": "時間貸し駐車場の料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "07343"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "07343",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "7fb6328e3deaa52d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hourly-parking-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "household-survey-transport-communication-expenditure",
       "pageId": "ranking:household-survey-transport-communication-expenditure",
       "title": "交通・通信支出",
@@ -5695,6 +5900,45 @@
         },
         {
           "pageId": "ranking:intellectual-disability-support-facility-residents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "izakaya-yakitori-price",
+      "pageId": null,
+      "title": "居酒屋のやきとりの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02172"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02172",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "24c6ab1d5969b82c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:izakaya-yakitori-price",
           "kind": "ranking"
         }
       ],
@@ -6723,6 +6967,45 @@
       ]
     },
     {
+      "metricKey": "napa-cabbage-price",
+      "pageId": null,
+      "title": "はくさいの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01403"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01403",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "25ea2455c27ad014"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:napa-cabbage-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "never-married-population-male",
       "pageId": "ranking:never-married-population-male",
       "title": "未婚人口",
@@ -7021,6 +7304,56 @@
         },
         {
           "pageId": "ranking:new-hire-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nonferrous-metal-manufacturing-shipment-amount",
+      "pageId": null,
+      "title": "非鉄金属製造業の出荷額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010050"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010050"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "23"
+          }
+        },
+        "derived": true,
+        "configHash": "fe9ff9f6dd8f1735"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nonferrous-metal-manufacturing-shipment-amount",
           "kind": "ranking"
         }
       ],
@@ -8685,6 +9018,84 @@
       "themes": []
     },
     {
+      "metricKey": "shiranui-citrus-price",
+      "pageId": null,
+      "title": "しらぬひの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01517"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01517",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "5c8c8887d476c1c6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shiranui-citrus-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shirasu-boshi-price",
+      "pageId": null,
+      "title": "しらす干しの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01143"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01143",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "d95f286ae5ce5cf9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shirasu-boshi-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "smoking-cessation-outpatient-hospital-count",
       "pageId": "ranking:smoking-cessation-outpatient-hospital-count",
       "title": "禁煙外来がある病院数",
@@ -8979,6 +9390,48 @@
       "consumers": [
         {
           "pageId": "ranking:statistical-discrepancy-nominal-h23",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "telepathology-clinic-count",
+      "pageId": null,
+      "title": "遠隔病理診断をする診療所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004024904",
+          "filters": {
+            "cdTab": "8",
+            "cdCat01": "7"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004024904",
+          "cdCat01": "7",
+          "cdTab": "8"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "ad79540923f472b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:telepathology-clinic-count",
           "kind": "ranking"
         }
       ],
@@ -10058,6 +10511,60 @@
         },
         {
           "pageId": "ranking:womens-shoes-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-hours-adjustment-rate",
+      "pageId": null,
+      "title": "収入を抑えるため就業調整をしている人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008467",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "00",
+            "cdCat04": "0",
+            "cdCat06": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008467",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "00",
+          "cdCat04": "0",
+          "cdCat06": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "4977fd778d9d7678"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-hours-adjustment-rate",
           "kind": "ranking"
         }
       ],

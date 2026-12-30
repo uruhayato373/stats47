@@ -228,6 +228,20 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
+### [METRIC-DATA-FOLLOWUP-01] 指標の取り込みの部品・重複・更新できる年・注記に残る不具合 (e-Stat の漏れの照合で見つけた分)
+タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-30] [領域:データ]
+
+- **起点**: e-Stat の「公開済みで足りる」とした 42 調査を既存の指標と照合したとき (2026-12-30) に見つけた、今回の追加の範囲外の不具合と更新候補。
+- **担当工程** [S] `data-ingester` ③の年を足せる指標から、値と定義を表で確かめて取り込む。
+- **① 取り込みの部品**: `packages/data-configs/src/ingest/estat-fetch.ts` の `sumAxisMembers` は、絞り忘れた軸で同じ県と年の行が複数あっても検出せず、最後の値で上書きする。`ratioPercent` は小数第 1 位に丸め、原表の「-」(計数なし) を 0 でなく欠測にするので、分子が 0 の県が順位から消える。
+- **② 重複と分類**: 同じ題の公開指標が 2 組ある (divorce-rate-per-1000 と divorces-per-total-population、marriage-rate-per-1000 と marriages-per-total-population)。liver-disease-death-count の分野が population、職種別の年収 8 件だけ分野が economy。pig-slaughter-count に surveyId が無い。住宅以外の建築着工の指標が「住宅着工統計」に結び付く。
+- **③ 新しい年がある**: dog-registration-count (0004066919)、designated-difficult-disease (0004066916)、acupuncturist-rate と judo-therapist-rate (0004068970)、sixth-industry-agriculture-sales (0004038814)、manufacturing-gross-value-added と manufacturing-value-added-ratio (0004068343)、food-manufacturing-employees・-establishments・-shipment-amount (0004068336)、小売業と卸売業の年間販売額 (0004068498)、vaccination-recipients の疾病別。
+- **④ 注記と値**: manufacturing-industry-added-value の説明「従業者 4 人以上」が対象年 2024 と合わない。anma-massage-count と judo-therapist-count の 2022 年の神奈川が衛生行政報告例と合わない。pneumonia-death-count・-rate、dementia-death-rate、deaths-hypertensive-diseases に 2017 年の死因分類の変更 (https://www.mhlw.go.jp/toukei/list/dl/icd_2013_eikyo.pdf) の注記が無い。buddhist-believers-count は 2022 年の東京都だけ値が無い理由を書いていない。hilly-area-direct-payment-area は年度の値なのに yearFormat が calendar。
+- **⑤ 突出した値の確認**: シェーグレン症候群の北海道の受給者数と、大腸がんの平均在院日数の上位 2 県が突出する。原表の値のまま載せた。理由は未確認。
+- **⑥ 採否の台帳**: `data/estat/table-decisions/decisions.json` の表の件数は、指標を足した後の区分で数え直していない。`npm run estat:tables -- --work <dir> --fetch` で全件を取り直す。
+- **停止条件**: ② の重複の統合は公開中の URL の転送を伴うので、対象の一覧を出してオーナーの承認を取ってから行う。
+- **完了条件**: ①〜⑥ がそれぞれ直ったか、見送りの理由がこのカードに書かれている。
+
 ### [SNS-MOTION-47-01] 予約した「高校卒業後」47本に県別ページの数字を合わせ、「年代の流れ」47本を作り直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-29] [期日:2027-02-26] [領域:チャネル]
 
@@ -2282,8 +2296,8 @@ updated: 2026-12-15
 4. 本番反映はユーザー承認後にまとめて1回行い、HTTP 200、年、単位、代表値を実測する。
 5. 完了した行は削除する。
 - 都道府県の追加候補は open-data/prefecture-statistics/indicator-candidates.json を参照。
-- **残り (2026-12-30・オーナーの公開の指示待ち)** 家電大型専門店・ドラッグストア・ホームセンターの販売額と店舗数の 6 指標 (`large-electronics-store-*`・`drugstore-{sales,store-count}`・`home-center-*`、2022〜2024 年) を `isActive: false` で定義した。`npm run data:check` は 6 件とも通過。公開するときは有効にし、`build:estat-availability -- --table` で 3 表を年の台帳に載せ、`npm run metrics:regen-derived` を最後まで流す (この日は手元の e-Stat の認証が無く、最後の `products:analysis:build` だけ未実行)。
-- **観測 (2026-12-30)** 同じ台帳の covered の規則 43 本のうち 42 本に、根拠の `metricKeys` が無い。「公開済み」が正しいかを機械で確かめられないので、根拠のキーを書く。
+- **残り (2026-12-30)** e-Stat の「公開済みで足りる」とした 42 調査の漏れを、1,122 指標 (新しい 1,116 件と、先に定義した家電大型専門店・ドラッグストア・ホームセンターの 6 件) にして有効にした。値の取り込みは develop への push で始まる `ingest-new-metrics.yml`。途中で切れたら同じ workflow を起動すると、値の無い指標だけを続ける。残りは、値の投入・公開の一覧・本番反映・公開ページの 200 の実測。どの項目を作り、何を見送ったかは [分析記録](../../data/reviews/analyses/2026-12-30-estat-covered-rules.md)。
+- **済み (2026-12-30)** 採否の台帳の covered の規則すべてに、根拠の `metricKeys` を書いた。
 - 12/18 決定。公開を計測待ちにしない。計測は追加投資判断用（事業戦略 §4.10）。
 - 取り下げ8件は同値1件を除外、准看護師の医療施設・後期高齢者1人当たり医療費を照合して復帰。2016年止まり5件は承認待ち。
 - 拡充監査の残り (12/18 a〜j)。派生再生成の一括化、withdrawn の key 保存、空の categoryTraffic 加点、ranking-publisher と CI の手順重複、旧スキル統合、R2 の公開元、SSDS と workflow 選択肢、メタ調査と取込前確認の分担を順に照合。

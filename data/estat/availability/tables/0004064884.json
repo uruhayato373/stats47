@@ -1,0 +1,76 @@
+{
+  "statsDataId": "0004064884",
+  "statName": "地域保健・健康増進事業報告",
+  "title": "歯周疾患検診・骨粗鬆症検診 歯周疾患検診受診者数，市区町村、性・指導区分、年齢別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "100",
+        "cdCat02": "000",
+        "cdCat03": "000000",
+        "cdTab": "400"
+      },
+      "fetchedAt": "2026-12-30T07:43:08.520Z",
+      "years": { "2022": 47 },
+      "rawRows": 1785
+    },
+    {
+      "query": {
+        "cdCat02": "000",
+        "cdCat03": "000000",
+        "cdTab": "400",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "130"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:06.679Z",
+      "years": { "2022": 47 },
+      "rawRows": 3570
+    },
+    {
+      "query": {
+        "cdCat02": "000",
+        "cdCat03": "000000",
+        "cdTab": "400",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "140"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:06.679Z",
+      "years": { "2022": 47 },
+      "rawRows": 3570
+    },
+    {
+      "query": {
+        "cdCat02": "000",
+        "cdCat03": "000000",
+        "cdTab": "400",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "150"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:06.679Z",
+      "years": { "2022": 47 },
+      "rawRows": 3570
+    }
+  ]
+}

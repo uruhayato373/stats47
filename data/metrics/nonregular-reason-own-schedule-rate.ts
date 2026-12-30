@@ -1,0 +1,60 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const nonregularReasonOwnScheduleRate: MetricConfig = {
+  "key": "nonregular-reason-own-schedule-rate",
+  "title": "都合のよい時間に働きたくて非正規やフリーランスを選ぶ人の割合",
+  "subtitle": "非正規とフリーランスの人に占める割合",
+  "description": "非正規の職員・従業員とフリーランス (本業) のうち、今の就業形態に就いている主な理由が「自分の都合のよい時間に働きたいから」の人の割合。",
+  "note": "2022年10月1日現在の就業構造基本調査 (標本調査) の推計値。非正規の職員・従業員と、本業がフリーランスの人を合わせた割合で、非正規だけの割合ではない。主な理由を1つ答えたもので、理由が不詳の人は分母から除く。",
+  "unit": "％",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008503",
+    "cdTab": "001-2022",
+    "cdCat01": "0",
+    "cdCat02": "00",
+    "cdCat04": "0",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "01"
+      ],
+      "denominatorCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008503"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true,
+};

@@ -765,6 +765,48 @@
       ]
     },
     {
+      "metricKey": "arthrosis-average-length-of-stay",
+      "pageId": null,
+      "title": "関節症の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "44",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "44",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "ea0af07b3f589972"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:arthrosis-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bacon-consumption-expenditure",
       "pageId": "ranking:bacon-consumption-expenditure",
       "title": "ベーコン消費支出額",
@@ -808,6 +850,97 @@
         },
         {
           "pageId": "ranking:bacon-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chilled-meatball-price",
+      "pageId": null,
+      "title": "ミートボールの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01894"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01894",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "7f9fcb652ff1edac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chilled-meatball-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "commercial-small-medium-truck-driver-annual-income",
+      "pageId": null,
+      "title": "営業用中小型トラック運転手の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1615"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1615"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "79df5733b1e74c1e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:commercial-small-medium-truck-driver-annual-income",
           "kind": "ranking"
         }
       ],
@@ -1280,6 +1413,45 @@
       "themes": []
     },
     {
+      "metricKey": "eel-kabayaki-price",
+      "pageId": null,
+      "title": "うなぎのかば焼きの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01801",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "28f71943f5cbb9ae"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:eel-kabayaki-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-medical-visit-rate",
       "pageId": "ranking:elderly-medical-visit-rate",
       "title": "老人医療受診率",
@@ -1580,6 +1752,45 @@
       "themes": []
     },
     {
+      "metricKey": "gardener-daily-wage-fee",
+      "pageId": null,
+      "title": "植木職の手間代",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03174"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03174",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "00d7e6d65939aa11"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gardener-daily-wage-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "general-hospital-count-diabetes-metabolic-medicine",
       "pageId": "ranking:general-hospital-count-diabetes-metabolic-medicine",
       "title": "診療科目別一般病院数",
@@ -1648,6 +1859,45 @@
       "consumers": [
         {
           "pageId": "ranking:general-hospital-count-hematology",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "green-bean-price",
+      "pageId": null,
+      "title": "さやいんげんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01432"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01432",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "50f77a11f5ecfc24"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:green-bean-price",
           "kind": "ranking"
         }
       ],
@@ -2037,6 +2287,40 @@
       "themes": [
         "cultural-participation"
       ]
+    },
+    {
+      "metricKey": "home-death-rate",
+      "pageId": null,
+      "title": "自宅で亡くなった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411653",
+          "filters": {
+            "cdTab": "10350",
+            "cdCat01": "002100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411653",
+          "cdCat01": "002100",
+          "cdTab": "10350"
+        },
+        "derived": false,
+        "configHash": "5201d67cb30654cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:home-death-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "important-intangible-folk-cultural-property-count",
@@ -3218,6 +3502,98 @@
       "themes": []
     },
     {
+      "metricKey": "multiple-birth-delivery-rate",
+      "pageId": null,
+      "title": "双子以上の分娩の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411625",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411625"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00120"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "aa0ae39b03e266bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:multiple-birth-delivery-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "musician-stage-artist-annual-income",
+      "pageId": null,
+      "title": "音楽家・舞台芸術家の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1231"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1231"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "3b7c51adab3abe9c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:musician-stage-artist-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-health-insurance-medical-cost-count-treatment",
       "pageId": "ranking:national-health-insurance-medical-cost-count-treatment",
       "title": "国民健康保険医療費件数",
@@ -3510,6 +3886,45 @@
       ]
     },
     {
+      "metricKey": "natto-price",
+      "pageId": null,
+      "title": "納豆の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01473"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01473",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "385e0dcaef5fca45"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:natto-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "new-owner-occupied-sale-housing-starts-floor-area",
       "pageId": "ranking:new-owner-occupied-sale-housing-starts-floor-area",
       "title": "着工新設持家・分譲住宅床面積",
@@ -3536,6 +3951,56 @@
       "consumers": [
         {
           "pageId": "ranking:new-owner-occupied-sale-housing-starts-floor-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nonferrous-metal-manufacturing-value-added",
+      "pageId": null,
+      "title": "非鉄金属製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "23"
+          }
+        },
+        "derived": true,
+        "configHash": "d6330a391a12ad28"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:nonferrous-metal-manufacturing-value-added",
           "kind": "ranking"
         }
       ],
@@ -3839,6 +4304,94 @@
       "themes": []
     },
     {
+      "metricKey": "owner-home-bought-new-ratio",
+      "pageId": null,
+      "title": "新築住宅を買った持ち家の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021464",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021464",
+          "cdCat01": "0",
+          "cdCat02": "00"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "1"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "94b3821bcdf7bee2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:owner-home-bought-new-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "paddy-field-utilization-rate",
+      "pageId": null,
+      "title": "田の耕地利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046171",
+          "filters": {
+            "cdCat02": "1015"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046171",
+          "cdCat02": "1015"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "d31e1c5520f3ef7a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:paddy-field-utilization-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "patient-receiving-rate-by-disease",
       "pageId": null,
       "title": "受療率（総数・入院総数）（患者調査）",
@@ -3905,6 +4458,57 @@
       "consumers": [
         {
           "pageId": "ranking:patient-survey-inpatients-cerebrovascular-disease-patient-residence",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "plastic-products-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "プラスチック製品製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "18",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "a91df753b052339c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:plastic-products-manufacturing-establishment-count",
           "kind": "ranking"
         }
       ],
@@ -4796,6 +5400,42 @@
       "themes": []
     },
     {
+      "metricKey": "remarriage-couple-count",
+      "pageId": null,
+      "title": "夫婦とも再婚の結婚件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411855",
+          "filters": {
+            "cdCat01": "00120",
+            "cdCat02": "00120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411855",
+          "cdCat01": "00120",
+          "cdCat02": "00120"
+        },
+        "derived": false,
+        "configHash": "ec0188d1af8fe63a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:remarriage-couple-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "residential-official-land-point-count",
       "pageId": "ranking:residential-official-land-point-count",
       "title": "住宅地の公示標準地数（100〜300㎡未満）",
@@ -5503,6 +6143,54 @@
       ]
     },
     {
+      "metricKey": "senior-member-households-child-cohabiting-or-nearby-ratio",
+      "pageId": null,
+      "title": "高齢者のいる世帯で子と同居・近居する割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021845",
+          "filters": {
+            "cdCat01": "S1",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021845",
+          "cdCat01": "S1",
+          "cdCat02": "0"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "11",
+              "12",
+              "13"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "a85f85d0f5f8ba23"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:senior-member-households-child-cohabiting-or-nearby-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "single-father-employment-rate",
       "pageId": "ranking:single-father-employment-rate",
       "title": "父子世帯の父の就業割合",
@@ -5976,6 +6664,44 @@
       "themes": [
         "single-parent-households"
       ]
+    },
+    {
+      "metricKey": "spinal-muscular-atrophy-death-count",
+      "pageId": null,
+      "title": "脊髄性筋萎縮症や関連する病気による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "06200"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "06200",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "085f5f3c05b80347"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:spinal-muscular-atrophy-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "sports-goods-group-consumption-expenditure",
@@ -7532,6 +8258,44 @@
       "consumers": [
         {
           "pageId": "ranking:vehicle-kilometers-traveled",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "warehouse-floor-area-starts",
+      "pageId": null,
+      "title": "倉庫の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003117503",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "81"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003117503",
+          "cdCat01": "11",
+          "cdCat02": "81",
+          "cdTab": "13"
+        },
+        "derived": false,
+        "configHash": "05f83027c01e74ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:warehouse-floor-area-starts",
           "kind": "ranking"
         }
       ],

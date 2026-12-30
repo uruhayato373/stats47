@@ -45,6 +45,44 @@
       "themes": []
     },
     {
+      "metricKey": "agriculture-forestry-fishery-building-floor-area-starts",
+      "pageId": null,
+      "title": "農林水産業の建物の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003117503",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "30"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003117503",
+          "cdCat01": "11",
+          "cdCat02": "30",
+          "cdTab": "13"
+        },
+        "derived": false,
+        "configHash": "40e0d9333e2a8dde"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:agriculture-forestry-fishery-building-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ambulance-vehicle-count",
       "pageId": "ranking:ambulance-vehicle-count",
       "title": "救急自動車数",
@@ -276,6 +314,45 @@
       "themes": [
         "safety"
       ]
+    },
+    {
+      "metricKey": "antiperspirant-spray-price",
+      "pageId": null,
+      "title": "制汗剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09694"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09694",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "260944279d2e6c3e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:antiperspirant-spray-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "bamboo-shoot-production",
@@ -565,6 +642,45 @@
       "themes": [
         "population-dynamics"
       ]
+    },
+    {
+      "metricKey": "blood-pressure-monitor-price",
+      "pageId": null,
+      "title": "血圧計の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06171"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06171",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "aeea42c820985dd3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:blood-pressure-monitor-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "business-opening-base-establishments",
@@ -1947,6 +2063,52 @@
       "themes": []
     },
     {
+      "metricKey": "elderly-households-without-child-ratio",
+      "pageId": null,
+      "title": "子がいない高齢単身・夫婦世帯の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021845",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021845",
+          "cdCat01": "0",
+          "cdCat02": "0"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "2"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "614d60c744e42954"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elderly-households-without-child-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elderly-single-households-not-in-labor-force-male",
       "pageId": "ranking:elderly-single-households-not-in-labor-force-male",
       "title": "65歳以上の単身者世帯（非労働力人口）",
@@ -2598,6 +2760,57 @@
         },
         {
           "pageId": "ranking:establishments-excl-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fabricated-metal-manufacturing-employee-count",
+      "pageId": null,
+      "title": "金属製品製造業の従業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010020"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "24",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "6f3799af3769cd58"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:fabricated-metal-manufacturing-employee-count",
           "kind": "ranking"
         }
       ],
@@ -3349,6 +3562,86 @@
         },
         {
           "pageId": "ranking:health-insurance-association-medical-cost-gap",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "heart-disease-average-length-of-stay",
+      "pageId": null,
+      "title": "心臓病の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "26",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "26",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "f88bcfa782cd522a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:heart-disease-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "hilly-area-direct-payment-amount",
+      "pageId": null,
+      "title": "中山間地域の直接支払の交付金額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004047215",
+          "filters": {
+            "cdCat02": "1080"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004047215",
+          "cdCat02": "1080"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "761da7117ffea2aa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hilly-area-direct-payment-amount",
           "kind": "ranking"
         }
       ],
@@ -4989,6 +5282,56 @@
       "themes": []
     },
     {
+      "metricKey": "lumber-wood-manufacturing-value-added",
+      "pageId": null,
+      "title": "木材・木製品製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "12"
+          }
+        },
+        "derived": true,
+        "configHash": "18376135a7a2e818"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:lumber-wood-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "manufacturing-gross-value-added",
       "pageId": "ranking:manufacturing-gross-value-added",
       "title": "製造業の粗付加価値額",
@@ -5385,6 +5728,44 @@
       ]
     },
     {
+      "metricKey": "mushroom-production",
+      "pageId": null,
+      "title": "きのこの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002017082",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002017082",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "75112a57ffdf99bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:mushroom-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "national-assessment-elementary-school-enjoyment-rate",
       "pageId": "ranking:national-assessment-elementary-school-enjoyment-rate",
       "title": "学校に行くのが楽しいと思う小学生の割合",
@@ -5655,6 +6036,51 @@
       "themes": []
     },
     {
+      "metricKey": "new-fishery-workers-employed-rate",
+      "pageId": null,
+      "title": "新しく漁業に就いた人のうち雇われて就いた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004031143",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004031143"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "1029"
+            ],
+            "denominatorCodes": [
+              "1026"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          }
+        },
+        "derived": true,
+        "configHash": "4d5395507b47183b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-fishery-workers-employed-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "new-graduate-scheduled-salary-university-male",
       "pageId": "ranking:new-graduate-scheduled-salary-university-male",
       "title": "新規学卒者所定内給与額",
@@ -5895,6 +6321,45 @@
       "themes": [
         "labor-wages"
       ]
+    },
+    {
+      "metricKey": "niboshi-price",
+      "pageId": null,
+      "title": "煮干しの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01146"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01146",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "be525d01e551a558"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:niboshi-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "non-labor-force-population-male",
@@ -7040,6 +7505,45 @@
         },
         {
           "pageId": "ranking:private-establishments-size-30-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "private-university-science-tuition-fee",
+      "pageId": null,
+      "title": "私立大学の授業料",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "08064"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "08064",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4b7bcc87a8bac72a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-university-science-tuition-fee",
           "kind": "ranking"
         }
       ],
@@ -8244,6 +8748,45 @@
       "themes": []
     },
     {
+      "metricKey": "scallop-price",
+      "pageId": null,
+      "title": "ほたて貝の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01133"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01133",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "bf4c04755146f0c0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:scallop-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "school-counselor-regular-placement-rate-junior-high",
       "pageId": "ranking:school-counselor-regular-placement-rate-junior-high",
       "title": "スクールカウンセラーを定期配置する学校の割合",
@@ -8802,6 +9345,48 @@
       "themes": []
     },
     {
+      "metricKey": "shinto-teacher-count",
+      "pageId": null,
+      "title": "神道系の宗教教師の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003282941",
+          "filters": {
+            "cdCat02": "110",
+            "cdCat03": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003282941",
+          "cdCat02": "110",
+          "cdCat03": "100"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "ec730a919d3986ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:shinto-teacher-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "shopping-avg-time-female-employed",
       "pageId": null,
       "title": "買い物の平均時間",
@@ -8965,6 +9550,45 @@
         },
         {
           "pageId": "ranking:study-participation-rate-academic",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "takuan-pickle-price",
+      "pageId": null,
+      "title": "たくあん漬の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01483"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01483",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "be7cbf8d98877afc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:takuan-pickle-price",
           "kind": "ranking"
         }
       ],
@@ -9206,6 +9830,85 @@
       ]
     },
     {
+      "metricKey": "toothbrush-price",
+      "pageId": null,
+      "title": "歯ブラシの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09611"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09611",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "f8b80400e39d496b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:toothbrush-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "tourist-farm-sales",
+      "pageId": null,
+      "title": "観光農園の売上",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004038818",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004038818",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "2bfdf21bddaeeb94"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:tourist-farm-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "transport-postal-private-sales",
       "pageId": "ranking:transport-postal-private-sales",
       "title": "売上金額",
@@ -9331,6 +10034,40 @@
       "themes": []
     },
     {
+      "metricKey": "ur-rented-home-monthly-rent",
+      "pageId": null,
+      "title": "UR・公社の賃貸住宅の1か月の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021479",
+          "filters": {
+            "cdCat01": "12",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021479",
+          "cdCat01": "12",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "2e8955bc434da2bf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ur-rented-home-monthly-rent",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "utilities-private-employees",
       "pageId": "ranking:utilities-private-employees",
       "title": "従業者数",
@@ -9376,6 +10113,45 @@
         },
         {
           "pageId": "ranking:utilities-private-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vitamin-health-supplement-medicine-price",
+      "pageId": null,
+      "title": "ビタミン含有保健剤の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06021"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06021",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "66137282f8ac82fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vitamin-health-supplement-medicine-price",
           "kind": "ranking"
         }
       ],
@@ -9452,6 +10228,44 @@
         },
         {
           "pageId": "ranking:voluntary-auto-insurance-contract-vehicles",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wasabi-shipment",
+      "pageId": null,
+      "title": "わさびの出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042784",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042784",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "9c688c4026000833"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wasabi-shipment",
           "kind": "ranking"
         }
       ],
@@ -9798,6 +10612,123 @@
       "consumers": [
         {
           "pageId": "ranking:widowed-population-male-age-25-29",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-swimsuit-price",
+      "pageId": null,
+      "title": "女性用水着の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09149"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09149",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2f22d04c4b5c1387"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-swimsuit-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "womens-t-shirt-long-sleeve-price",
+      "pageId": null,
+      "title": "女性用Tシャツの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05233"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05233",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2ce790e42f0eab57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:womens-t-shirt-long-sleeve-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "yakisoba-noodles-price",
+      "pageId": null,
+      "title": "焼そば用の中華麺の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01052"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01052",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "004584ffcccacd9e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:yakisoba-noodles-price",
           "kind": "ranking"
         }
       ],

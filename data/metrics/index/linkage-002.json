@@ -494,6 +494,44 @@
       ]
     },
     {
+      "metricKey": "bladder-cancer-death-count",
+      "pageId": null,
+      "title": "膀胱がんによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02116"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02116",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "822d49bace3d5ae9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:bladder-cancer-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bonito-consumption-expenditure",
       "pageId": "ranking:bonito-consumption-expenditure",
       "title": "かつお消費支出額",
@@ -573,6 +611,45 @@
         },
         {
           "pageId": "ranking:bonito-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "canola-oil-price",
+      "pageId": null,
+      "title": "食用油（キャノーラ油）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01601",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "ac853125d540a444"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:canola-oil-price",
           "kind": "ranking"
         }
       ],
@@ -667,6 +744,42 @@
         },
         {
           "pageId": "ranking:chikuwa-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-diabetes-recipient-count",
+      "pageId": null,
+      "title": "子どもの糖尿病の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "170"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "170",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "da8981235ff0eb0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-diabetes-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -1668,6 +1781,55 @@
       "themes": []
     },
     {
+      "metricKey": "dental-caries-rate-age-3",
+      "pageId": null,
+      "title": "むし歯のある3歳児の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004065645",
+          "filters": {
+            "cdTab": "130,920",
+            "cdCat01": "120",
+            "cdCat02": "100",
+            "cdCat03": "250"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004065645",
+          "cdCat01": "120",
+          "cdCat02": "100",
+          "cdCat03": "250",
+          "cdTab": "130,920"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat04",
+            "numeratorCodes": [
+              "130"
+            ],
+            "denominatorCodes": [
+              "110"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "eb8d570ba496d714"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dental-caries-rate-age-3",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dental-clinic-sunday-hours-registered-per-100k",
       "pageId": "ranking:dental-clinic-sunday-hours-registered-per-100k",
       "title": "日曜の診療時間を登録した歯科診療所数",
@@ -2240,6 +2402,44 @@
       "themes": []
     },
     {
+      "metricKey": "farm-guesthouse-sales-per-farm",
+      "pageId": null,
+      "title": "農家民宿1経営体当たりの売上",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004038820",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004038820",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "73024bd777ac3ce8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:farm-guesthouse-sales-per-farm",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "food-business-facility-penalties",
       "pageId": "ranking:food-business-facility-penalties",
       "title": "食品営業施設処分件数",
@@ -2756,6 +2956,44 @@
       "consumers": [
         {
           "pageId": "ranking:gross-prefectural-product-private-nonprofit-service-producers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "heart-failure-death-count",
+      "pageId": null,
+      "title": "心不全による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "09207"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "09207",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "e258c69e87155cf5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:heart-failure-death-count",
           "kind": "ranking"
         }
       ],
@@ -4255,6 +4493,81 @@
       "themes": []
     },
     {
+      "metricKey": "iga-nephropathy-recipient-count",
+      "pageId": null,
+      "title": "IgA腎症の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "760"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "760",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "4f2b03f3e9edb4ba"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:iga-nephropathy-recipient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "insulated-bottle-price",
+      "pageId": null,
+      "title": "水筒の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04326"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04326",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6f873a28b73db95b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:insulated-bottle-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "interior-decoration-consumption-expenditure",
       "pageId": "ranking:interior-decoration-consumption-expenditure",
       "title": "室内装飾品消費支出額",
@@ -4553,6 +4866,71 @@
         },
         {
           "pageId": "ranking:japanese-movers-in",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "job-leaving-reason-poor-conditions-rate",
+      "pageId": null,
+      "title": "労働条件の悪さを理由に仕事を辞めた人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008546",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008546",
+          "cdCat01": "0",
+          "cdCat02": "0",
+          "cdCat03": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat05",
+            "numeratorCodes": [
+              "07"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07",
+              "08",
+              "09",
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "9fb98c0dad537640"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leaving-reason-poor-conditions-rate",
           "kind": "ranking"
         }
       ],
@@ -6151,6 +6529,44 @@
       "themes": []
     },
     {
+      "metricKey": "pancreatic-cancer-death-count",
+      "pageId": null,
+      "title": "すい臓がんによる死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02108",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "c9afbcabc4d27a04"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:pancreatic-cancer-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pet-food-consumption-expenditure",
       "pageId": "ranking:pet-food-consumption-expenditure",
       "title": "ペットフード消費支出額",
@@ -6190,6 +6606,58 @@
         },
         {
           "pageId": "ranking:pet-food-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "planning-clerk-annual-income",
+      "pageId": null,
+      "title": "企画事務員の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1253"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1253"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "1fe19709a3da7684"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:planning-clerk-annual-income",
           "kind": "ranking"
         }
       ],
@@ -7143,6 +7611,57 @@
       "consumers": [
         {
           "pageId": "ranking:private-elementary-school-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "production-machinery-manufacturing-establishment-count",
+      "pageId": null,
+      "title": "生産用機械製造業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010010"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "26",
+            "yearOffset": 1
+          }
+        },
+        "derived": true,
+        "configHash": "f9cf7ae46c66c637"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:production-machinery-manufacturing-establishment-count",
           "kind": "ranking"
         }
       ],
@@ -8895,6 +9414,44 @@
       "themes": []
     },
     {
+      "metricKey": "store-floor-area-starts",
+      "pageId": null,
+      "title": "店舗の着工床面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003117503",
+          "filters": {
+            "cdTab": "13",
+            "cdCat01": "11",
+            "cdCat02": "79"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003117503",
+          "cdCat01": "11",
+          "cdCat02": "79",
+          "cdTab": "13"
+        },
+        "derived": false,
+        "configHash": "e6563884435a40e7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:store-floor-area-starts",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "tertiary-activity-avg-time-female-age-45-54",
       "pageId": null,
       "title": "3次活動の平均時間",
@@ -8921,6 +9478,45 @@
       "consumers": [
         {
           "pageId": "ranking:tertiary-activity-avg-time-female-age-45-54",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "toothpaste-price",
+      "pageId": null,
+      "title": "歯磨き粉の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09623"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09623",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "b0686065ffe74628"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:toothpaste-price",
           "kind": "ranking"
         }
       ],

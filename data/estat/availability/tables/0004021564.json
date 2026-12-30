@@ -1,0 +1,27 @@
+{
+  "statsDataId": "0004021564",
+  "statName": "住宅・土地統計調査",
+  "title": "非木造の共同住宅の状況 オートロックの別(2区分)、階数(6区分)、エレベーターの有無等(4区分)、住宅の建築の時期(9区分)別非木造の共同住宅数－全国、都道府県、21大都市",
+  "updatedDate": "2025-03-27",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "cdCat04": "00",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "12"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:49.268Z",
+      "years": { "2023": 44 },
+      "rawRows": 138
+    }
+  ]
+}

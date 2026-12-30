@@ -1,0 +1,123 @@
+{
+  "statsDataId": "0004021464",
+  "statName": "住宅・土地統計調査",
+  "title": "持ち家の購入･新築･建て替え等の状況 住宅の種類(2区分)、建築の時期(14区分)、購入・新築・建て替え等(8区分)別持ち家数－全国、都道府県、21大都市",
+  "updatedDate": "2025-03-27",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "1"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:40.366Z",
+      "years": { "2023": 47 },
+      "rawRows": 483
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "2"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:40.366Z",
+      "years": { "2023": 47 },
+      "rawRows": 483
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:43.324Z",
+      "years": { "2023": 47 },
+      "rawRows": 483
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:43.325Z",
+      "years": { "2023": 47 },
+      "rawRows": 483
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "00",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "5"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:41:40.366Z",
+      "years": { "2023": 47 },
+      "rawRows": 483
+    }
+  ]
+}

@@ -1035,6 +1035,45 @@
       "themes": []
     },
     {
+      "metricKey": "apple-price",
+      "pageId": null,
+      "title": "りんごの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01502",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4aa2cf3da88bf65c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apple-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "aquarium-count",
       "pageId": "ranking:aquarium-count",
       "title": "登録・相当水族館数",
@@ -1571,6 +1610,49 @@
         },
         {
           "pageId": "ranking:beverages-group-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "birth-rate-japanese-father-foreign-mother",
+      "pageId": null,
+      "title": "母が外国人の出生の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411622",
+          "filters": {
+            "cdTab": "10040"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411622",
+          "cdTab": "10040"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "00150"
+            ],
+            "denominatorCodes": [
+              "00100"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "7b9010622f6ad595"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:birth-rate-japanese-father-foreign-mother",
           "kind": "ranking"
         }
       ],
@@ -2335,6 +2417,48 @@
       ]
     },
     {
+      "metricKey": "childbirth-average-length-of-stay",
+      "pageId": null,
+      "title": "妊娠・出産で入院した人の平均在院日数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004026126",
+          "filters": {
+            "cdTab": "42",
+            "cdCat01": "51",
+            "cdCat02": "1"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004026126",
+          "cdCat01": "51",
+          "cdCat02": "1",
+          "cdTab": "42"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "6cb4a349124009dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:childbirth-average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "childrens-hall-count",
       "pageId": "ranking:childrens-hall-count",
       "title": "児童館数",
@@ -2754,6 +2878,44 @@
       "consumers": [
         {
           "pageId": "ranking:compulsory-school-second-stage-students",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cultivated-land-loss-area",
+      "pageId": null,
+      "title": "減った耕地の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004046157",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004046157",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "88c20285f5c86632"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cultivated-land-loss-area",
           "kind": "ranking"
         }
       ],
@@ -3290,6 +3452,45 @@
       "themes": []
     },
     {
+      "metricKey": "dried-hijiki-price",
+      "pageId": null,
+      "title": "ひじきの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01464"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01464",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "95cc4e929d8c2a69"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dried-hijiki-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dwellings-nearest-nursery-200-500m",
       "pageId": "ranking:dwellings-nearest-nursery-200-500m",
       "title": "最寄りの保育所までの距離が200～500ｍ未満の住宅数",
@@ -3733,6 +3934,56 @@
         },
         {
           "pageId": "ranking:facility-equipment-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-graduate-school-ratio",
+      "pageId": null,
+      "title": "大学院を卒業した人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450546",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "00"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450546",
+          "cdCat01": "0",
+          "cdCat02": "00"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "16"
+            ],
+            "denominatorCodes": [
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "94aa52698d61ddf2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-graduate-school-ratio",
           "kind": "ranking"
         }
       ],
@@ -5154,6 +5405,95 @@
       ]
     },
     {
+      "metricKey": "ict-equipment-manufacturing-value-added",
+      "pageId": null,
+      "title": "情報通信機械製造業の付加価値額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068336",
+          "filters": {
+            "cdCat01": "000004010060"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068336",
+          "cdCat01": "000004010060"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "compound-name",
+            "separator": "_",
+            "fields": [
+              "time",
+              "year",
+              "class",
+              "className",
+              "area",
+              "areaName"
+            ],
+            "classCode": "30"
+          }
+        },
+        "derived": true,
+        "configHash": "3d46a84dbea56e14"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:ict-equipment-manufacturing-value-added",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "influenza-vaccination-fee",
+      "pageId": null,
+      "title": "インフルエンザ予防接種の料金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "06223"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "06223",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "0a53872a09e7a575"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:influenza-vaccination-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "institutional-households",
       "pageId": "ranking:institutional-households",
       "title": "施設等の世帯数",
@@ -5224,6 +5564,58 @@
         },
         {
           "pageId": "ranking:institutional-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ironworking-can-making-worker-annual-income",
+      "pageId": null,
+      "title": "鉄工・製缶の作業者の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1495"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1495"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "dd50a259b989abac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ironworking-can-making-worker-annual-income",
           "kind": "ranking"
         }
       ],
@@ -5787,6 +6179,44 @@
       "themes": [
         "local-services"
       ]
+    },
+    {
+      "metricKey": "leukemia-death-count",
+      "pageId": null,
+      "title": "白血病による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "02119"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "02119",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "6b6c7d0d54fc4ed2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:leukemia-death-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "lifelong-learning-corporation-count",
@@ -6385,6 +6815,40 @@
       ]
     },
     {
+      "metricKey": "median-commute-time-renter-households",
+      "pageId": null,
+      "title": "借家世帯の通勤時間の中央値",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004021694",
+          "filters": {
+            "cdCat01": "0",
+            "cdCat02": "2"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004021694",
+          "cdCat01": "0",
+          "cdCat02": "2"
+        },
+        "derived": false,
+        "configHash": "95c2fdde887a08f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:median-commute-time-renter-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mother-child-support-facility-count",
       "pageId": "ranking:mother-child-support-facility-count",
       "title": "母子生活支援施設数",
@@ -6747,6 +7211,61 @@
       "consumers": [
         {
           "pageId": "ranking:non-workers-count-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nonregular-reason-short-commute-rate",
+      "pageId": null,
+      "title": "通勤が短いことを理由に非正規やフリーランスで働く人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008503",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "00",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008503",
+          "cdCat01": "0",
+          "cdCat02": "00",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "04"
+            ],
+            "denominatorCodes": [
+              "01",
+              "02",
+              "03",
+              "04",
+              "05",
+              "06",
+              "07"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "7d13c6c1c8ad470a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nonregular-reason-short-commute-rate",
           "kind": "ranking"
         }
       ],
@@ -7739,6 +8258,84 @@
         },
         {
           "pageId": "ranking:precipitation-annual",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prefectural-public-housing-rent-fee",
+      "pageId": null,
+      "title": "都道府県営住宅の家賃",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "03011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "03011",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "19e57244e20f33f7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prefectural-public-housing-rent-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "prepared-oden-price",
+      "pageId": null,
+      "title": "調理済みおでんの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01893"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01893",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "e1e6cd386f910a0b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:prepared-oden-price",
           "kind": "ranking"
         }
       ],
@@ -9264,6 +9861,45 @@
       "themes": []
     },
     {
+      "metricKey": "soy-sauce-price",
+      "pageId": null,
+      "title": "しょう油の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01621"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01621",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "3216838fee536fa6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:soy-sauce-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "sports-avg-time-male-employed",
       "pageId": null,
       "title": "スポーツの平均時間",
@@ -9290,6 +9926,45 @@
       "consumers": [
         {
           "pageId": "ranking:sports-avg-time-male-employed",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "spring-summer-skirt-price",
+      "pageId": null,
+      "title": "スカートの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "05169"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "05169",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "357317328cc943f9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:spring-summer-skirt-price",
           "kind": "ranking"
         }
       ],
@@ -9877,6 +10552,45 @@
       "themes": []
     },
     {
+      "metricKey": "tomato-price",
+      "pageId": null,
+      "title": "トマトの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01436"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01436",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "2ff0c05dba765258"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tomato-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "transport-communication-expenditure-worker-households-kakei",
       "pageId": "ranking:transport-communication-expenditure-worker-households-kakei",
       "title": "交通・通信費",
@@ -10087,6 +10801,45 @@
       "themes": []
     },
     {
+      "metricKey": "vinegar-price",
+      "pageId": null,
+      "title": "酢の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01633"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01633",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8000590cc928b81f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vinegar-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "volunteer-participation-rate-environment",
       "pageId": null,
       "title": "自然や環境を守るためのボランティア活動行動者率",
@@ -10237,6 +10990,76 @@
         },
         {
           "pageId": "ranking:waste-recycled-after-processing",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "weekday-wake-8-or-later-ratio",
+      "pageId": null,
+      "title": "平日の朝8時以降に起きる人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003457780",
+          "filters": {
+            "cdTab": "202113A12",
+            "cdCat01": "1",
+            "cdCat02": "99000",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003457780",
+          "cdCat01": "1",
+          "cdCat02": "99000",
+          "cdCat03": "0",
+          "cdTab": "202113A12"
+        },
+        "ops": {
+          "axisSum": {
+            "axis": "cat04",
+            "codes": [
+              "18",
+              "19",
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25",
+              "26",
+              "27",
+              "28",
+              "29",
+              "30",
+              "31",
+              "32",
+              "33",
+              "34",
+              "35",
+              "36",
+              "37",
+              "38",
+              "39",
+              "40",
+              "41",
+              "42"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "ba25358e39cd09ed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:weekday-wake-8-or-later-ratio",
           "kind": "ranking"
         }
       ],

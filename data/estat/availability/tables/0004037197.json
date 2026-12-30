@@ -1,0 +1,92 @@
+{
+  "statsDataId": "0004037197",
+  "statName": "畜産物流通調査",
+  "title": "と畜場統計調査 都道府県別と畜頭数及びと畜場数",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:39.590Z",
+      "years": { "2024": 43 },
+      "rawRows": 52
+    },
+    {
+      "query": {
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:39.007Z",
+      "years": { "2024": 46 },
+      "rawRows": 52
+    },
+    {
+      "query": {
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:40.117Z",
+      "years": { "2024": 46 },
+      "rawRows": 52
+    },
+    {
+      "query": {
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:39.563Z",
+      "years": { "2024": 45 },
+      "rawRows": 52
+    },
+    {
+      "query": {
+        "cdCat02": "1012",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:39.007Z",
+      "years": { "2024": 46 },
+      "rawRows": 52
+    },
+    {
+      "query": {
+        "cdCat02": "1020",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:39.007Z",
+      "years": { "2024": 38 },
+      "rawRows": 52
+    },
+    {
+      "query": {
+        "cdCat02": "1022",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:39.985Z",
+      "years": { "2024": 46 },
+      "rawRows": 52
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "statsDataId": "0004008480",
+  "statName": "就業構造基本調査",
+  "title": "男女、従業上の地位・雇用形態・起業の有無別人口、平均継続就業期間（有業者）－全国、都道府県、政令指定都市、県庁所在都市、人口30万以上の市",
+  "updatedDate": "2026-09-11",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "cdTab": "004-2022"
+      },
+      "fetchedAt": "2026-12-30T07:39:37.066Z",
+      "years": { "2022": 47 },
+      "rawRows": 134
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "321",
+        "cdTab": "004-2022"
+      },
+      "fetchedAt": "2026-12-30T07:39:37.066Z",
+      "years": { "2022": 47 },
+      "rawRows": 134
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdCat02": "322",
+        "cdTab": "004-2022"
+      },
+      "fetchedAt": "2026-12-30T07:39:37.066Z",
+      "years": { "2022": 47 },
+      "rawRows": 134
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdTab": "001-2022",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "11",
+            "311"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:39:37.783Z",
+      "years": { "2022": 47 },
+      "rawRows": 402
+    },
+    {
+      "query": {
+        "cdCat01": "0",
+        "cdTab": "001-2022",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "S"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:39:37.791Z",
+      "years": { "2022": 47 },
+      "rawRows": 268
+    }
+  ]
+}

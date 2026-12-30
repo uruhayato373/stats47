@@ -152,6 +152,9 @@
             "cdCat05": {
               "type": "string"
             },
+            "cdCat06": {
+              "type": "string"
+            },
             "cdTab": {
               "type": "string"
             },
@@ -228,7 +231,8 @@
                     "cat02",
                     "cat03",
                     "cat04",
-                    "cat05"
+                    "cat05",
+                    "tab"
                   ]
                 },
                 "numeratorCodes": {
@@ -339,6 +343,9 @@
                     },
                     "classCode": {
                       "type": "string"
+                    },
+                    "yearOffset": {
+                      "type": "number"
                     }
                   },
                   "required": [
@@ -351,6 +358,10 @@
                   "additionalProperties": false
                 }
               ]
+            },
+            "areaRemap": {
+              "type": "string",
+              "const": "capital-city-code"
             },
             "timeScope": {
               "type": "string",
@@ -573,6 +584,9 @@
         "cdCat05": {
           "type": "string"
         },
+        "cdCat06": {
+          "type": "string"
+        },
         "cdTab": {
           "type": "string"
         },
@@ -649,7 +663,8 @@
                 "cat02",
                 "cat03",
                 "cat04",
-                "cat05"
+                "cat05",
+                "tab"
               ]
             },
             "numeratorCodes": {
@@ -760,6 +775,9 @@
                 },
                 "classCode": {
                   "type": "string"
+                },
+                "yearOffset": {
+                  "type": "number"
                 }
               },
               "required": [
@@ -772,6 +790,10 @@
               "additionalProperties": false
             }
           ]
+        },
+        "areaRemap": {
+          "type": "string",
+          "const": "capital-city-code"
         },
         "timeScope": {
           "type": "string",
@@ -829,6 +851,9 @@
                     "type": "string"
                   },
                   "cdCat05": {
+                    "type": "string"
+                  },
+                  "cdCat06": {
                     "type": "string"
                   },
                   "cdTab": {
@@ -922,6 +947,9 @@
                           },
                           "classCode": {
                             "type": "string"
+                          },
+                          "yearOffset": {
+                            "type": "number"
                           }
                         },
                         "required": [
@@ -969,7 +997,8 @@
                           "cat02",
                           "cat03",
                           "cat04",
-                          "cat05"
+                          "cat05",
+                          "tab"
                         ]
                       },
                       "numeratorCodes": {
@@ -1053,8 +1082,8 @@
           },
           "areaRemap": {
             "enum": [
-              "kakei-capital-city",
-              "capital-city-code"
+              "capital-city-code",
+              "kakei-capital-city"
             ]
           }
         },

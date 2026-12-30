@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004046157",
+  "statName": "作物統計調査",
+  "title": "耕地面積及び耕地の拡張・かい廃面積（2024年２月27日公表） 耕地の拡張・かい廃面積",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:54.391Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:54.391Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:54.390Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    }
+  ]
+}

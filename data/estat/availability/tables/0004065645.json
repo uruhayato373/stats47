@@ -1,0 +1,68 @@
+{
+  "statsDataId": "0004065645",
+  "statName": "地域保健・健康増進事業報告",
+  "title": "歯科保健 市区町村が実施した幼児の歯科健診の受診実人員－受診結果別人員・医療機関等へ委託した受診実人員－受診結果別人員，市区町村別",
+  "updatedDate": "2026-12-25",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "120",
+        "cdCat02": "100",
+        "cdCat03": "240",
+        "cdTab": "130,920",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "130"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:21.733Z",
+      "years": { "2022": 47 },
+      "rawRows": 3570
+    },
+    {
+      "query": {
+        "cdCat01": "120",
+        "cdCat02": "100",
+        "cdCat03": "250",
+        "cdTab": "130,920",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "130"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:21.734Z",
+      "years": { "2022": 47 },
+      "rawRows": 3570
+    },
+    {
+      "query": {
+        "cdCat01": "120",
+        "cdCat02": "100",
+        "cdCat03": "250",
+        "cdTab": "130,920",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "210"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:21.734Z",
+      "years": { "2022": 47 },
+      "rawRows": 3570
+    }
+  ]
+}

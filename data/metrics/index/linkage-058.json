@@ -34,6 +34,42 @@
       "themes": []
     },
     {
+      "metricKey": "agriculture-forestry-corporate-sales",
+      "pageId": null,
+      "title": "農業・林業の法人の売上高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004068497",
+          "filters": {
+            "cdTab": "02",
+            "cdCat01": "A"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004068497",
+          "cdCat01": "A",
+          "cdTab": "02"
+        },
+        "derived": false,
+        "configHash": "343d05a4eeaa1f77"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:agriculture-forestry-corporate-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agriculture-forestry-private-employees",
       "pageId": "ranking:agriculture-forestry-private-employees",
       "title": "従業者数",
@@ -87,6 +123,44 @@
         },
         {
           "pageId": "ranking:agriculture-forestry-private-employees",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "arrhythmia-death-count",
+      "pageId": null,
+      "title": "不整脈による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "09206"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "09206",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "c9c97e8f760374e4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:arrhythmia-death-count",
           "kind": "ranking"
         }
       ],
@@ -392,6 +466,45 @@
       ]
     },
     {
+      "metricKey": "beer-flavored-alcoholic-beverage-price",
+      "pageId": null,
+      "title": "ビール風アルコール飲料の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02027"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02027",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4330d25c242071cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beer-flavored-alcoholic-beverage-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "burdock-consumption-expenditure",
       "pageId": "ranking:burdock-consumption-expenditure",
       "title": "ごぼう消費支出額",
@@ -672,6 +785,45 @@
       ]
     },
     {
+      "metricKey": "canned-sweet-corn-price",
+      "pageId": null,
+      "title": "スイートコーン缶詰の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01491"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01491",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "8eac6c3a517459f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:canned-sweet-corn-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "carbonated-drink-consumption-expenditure",
       "pageId": "ranking:carbonated-drink-consumption-expenditure",
       "title": "炭酸飲料消費支出額",
@@ -911,6 +1063,45 @@
       ]
     },
     {
+      "metricKey": "carbonated-water-price",
+      "pageId": null,
+      "title": "炭酸水の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01953"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01953",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "aafe1d8362e5c1e2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:carbonated-water-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cemetery-park-count",
       "pageId": "ranking:cemetery-park-count",
       "title": "墓園数",
@@ -980,6 +1171,42 @@
         },
         {
           "pageId": "ranking:certified-childcare-center-education-cost-per-student",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "child-chronic-kidney-disease-recipient-count",
+      "pageId": null,
+      "title": "子どもの慢性腎疾患の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066917",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066917",
+          "cdCat01": "120",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "255e166efb8d34e1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:child-chronic-kidney-disease-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -1508,6 +1735,45 @@
         },
         {
           "pageId": "ranking:cpi-change-rate-furniture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cut-rose-price",
+      "pageId": null,
+      "title": "バラ（切り花）の価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09183"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09183",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "90307faea0f82cd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cut-rose-price",
           "kind": "ranking"
         }
       ],
@@ -2964,6 +3230,45 @@
       "themes": []
     },
     {
+      "metricKey": "elementary-school-lunch-fee",
+      "pageId": null,
+      "title": "小学校の給食費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "02182"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "02182",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "17e382da9b1b2035"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-lunch-fee",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-people-ratio-primary",
       "pageId": "ranking:employed-people-ratio-primary",
       "title": "第1次産業就業者比率",
@@ -3780,6 +4085,42 @@
         },
         {
           "pageId": "ranking:employee-ratio-10-29-employee-establishments-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "eosinophilic-sinusitis-recipient-count",
+      "pageId": null,
+      "title": "好酸球性副鼻腔炎の受給者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004066916",
+          "filters": {
+            "cdTab": "1480",
+            "cdCat01": "3160"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004066916",
+          "cdCat01": "3160",
+          "cdTab": "1480"
+        },
+        "derived": false,
+        "configHash": "1d01740a5bb941bd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:eosinophilic-sinusitis-recipient-count",
           "kind": "ranking"
         }
       ],
@@ -7139,6 +7480,95 @@
       ]
     },
     {
+      "metricKey": "kitchen-sponge-price",
+      "pageId": null,
+      "title": "スポンジたわしの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "04342"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "04342",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "6276967628df7e11"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kitchen-sponge-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "male-childcare-employee-childcare-leave-use-rate",
+      "pageId": null,
+      "title": "育児をしながら勤める男性の育児休業の利用率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008581",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "1",
+            "cdCat02": "0",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008581",
+          "cdCat01": "1",
+          "cdCat02": "0",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "11"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "abd1a661d576eee6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:male-childcare-employee-childcare-leave-use-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "medical-care-avg-time-female-nonworking",
       "pageId": null,
       "title": "受診・療養の平均時間",
@@ -7200,6 +7630,61 @@
       "consumers": [
         {
           "pageId": "ranking:miscellaneous-income-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "move-reason-nursing-care-rate",
+      "pageId": null,
+      "title": "介護や看護のために引っ越した人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004008568",
+          "filters": {
+            "cdTab": "001-2022",
+            "cdCat01": "0",
+            "cdCat02": "1",
+            "cdCat04": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004008568",
+          "cdCat01": "0",
+          "cdCat02": "1",
+          "cdCat04": "0",
+          "cdTab": "001-2022"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat03",
+            "numeratorCodes": [
+              "6"
+            ],
+            "denominatorCodes": [
+              "1",
+              "2",
+              "3",
+              "4",
+              "5",
+              "6",
+              "7"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "eeff4f9d5086b744"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:move-reason-nursing-care-rate",
           "kind": "ranking"
         }
       ],
@@ -7489,6 +7974,44 @@
         },
         {
           "pageId": "ranking:passport-issuance-count-per-thousand",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "peptic-ulcer-death-count",
+      "pageId": null,
+      "title": "胃潰瘍・十二指腸潰瘍による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411701",
+          "filters": {
+            "cdTab": "10100",
+            "cdCat01": "00100",
+            "cdCat02": "11100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411701",
+          "cdCat01": "00100",
+          "cdCat02": "11100",
+          "cdTab": "10100"
+        },
+        "derived": false,
+        "configHash": "07ce9d8738802e04"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:peptic-ulcer-death-count",
           "kind": "ranking"
         }
       ],
@@ -8972,6 +9495,58 @@
       "themes": []
     },
     {
+      "metricKey": "private-truck-driver-annual-income",
+      "pageId": null,
+      "title": "自家用トラック運転手の平均年収",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003445758",
+          "filters": {
+            "cdCat01": "01",
+            "cdCat02": "1616"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003445758",
+          "cdCat01": "01",
+          "cdCat02": "1616"
+        },
+        "ops": {
+          "tabCombination": [
+            {
+              "cdTab": "08,40",
+              "factor": 12
+            },
+            {
+              "cdTab": "12,44",
+              "factor": 1
+            }
+          ],
+          "valueScale": 0.1,
+          "sampleCount": {
+            "cdTab": "13,45",
+            "factor": 10,
+            "minimum": 10
+          }
+        },
+        "derived": true,
+        "configHash": "9da792ec5927b2af"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:private-truck-driver-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "projected-population-2050",
       "pageId": null,
       "title": "将来推計人口",
@@ -9805,6 +10380,84 @@
       "themes": []
     },
     {
+      "metricKey": "spaghetti-price",
+      "pageId": null,
+      "title": "スパゲッティの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01042"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01042",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "4572b62a12392301"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:spaghetti-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "spinach-price",
+      "pageId": null,
+      "title": "ほうれんそうの価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "01402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "01402",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "45daf6b298134e49"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:spinach-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "station-within-1km-household-ratio",
       "pageId": null,
       "title": "駅まで1km未満の世帯の割合",
@@ -10541,6 +11194,44 @@
       "themes": [
         "water-services"
       ]
+    },
+    {
+      "metricKey": "worker-average-age-utilities",
+      "pageId": null,
+      "title": "電気・ガス・水道業で働く人の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003450617",
+          "filters": {
+            "cdTab": "2020_38",
+            "cdCat01": "0",
+            "cdCat02": "F",
+            "cdCat03": "0"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003450617",
+          "cdCat01": "0",
+          "cdCat02": "F",
+          "cdCat03": "0",
+          "cdTab": "2020_38"
+        },
+        "derived": false,
+        "configHash": "0094375a0be24189"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:worker-average-age-utilities",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "yogurt-consumption-expenditure",

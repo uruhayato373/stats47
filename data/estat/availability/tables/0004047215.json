@@ -1,0 +1,32 @@
+{
+  "statsDataId": "0004047215",
+  "statName": "中山間地域等直接支払制度の実施状況",
+  "title": "令和６年度中山間地域等直接支払制度の実施状況 （参考１）都道府県別の実施状況データ 全統計表",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1030",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:01.049Z",
+      "years": { "2024": 46 },
+      "rawRows": 56
+    },
+    {
+      "query": {
+        "cdCat02": "1080",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:01.049Z",
+      "years": { "2024": 46 },
+      "rawRows": 56
+    }
+  ]
+}

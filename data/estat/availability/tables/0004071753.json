@@ -1,0 +1,62 @@
+{
+  "statsDataId": "0004071753",
+  "statName": "経済構造実態調査",
+  "title": "産業（大分類）別事業所数及び売上（収入）金額（個人経営を含む）―全国、都道府県",
+  "updatedDate": "2026-12-23",
+  "queries": [
+    {
+      "query": {
+        "cdCat01": "G",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:38.328Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "K",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:39.149Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "L",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:39.149Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "M",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:38.328Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "N",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:38.328Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat01": "O",
+        "cdTab": "02"
+      },
+      "fetchedAt": "2026-12-30T07:44:39.148Z",
+      "years": { "2025": 47 },
+      "rawRows": 48
+    }
+  ]
+}

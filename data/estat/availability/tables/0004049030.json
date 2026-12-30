@@ -1,0 +1,20 @@
+{
+  "statsDataId": "0004049030",
+  "statName": "国有林野事業統計書",
+  "title": "国有林野の現況等 国有林野種目別、要存置、不要存置別面積",
+  "updatedDate": "2026-04-17",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:43:02.379Z",
+      "years": { "2024": 47 },
+      "rawRows": 55
+    }
+  ]
+}

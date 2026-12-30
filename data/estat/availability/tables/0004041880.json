@@ -1,0 +1,32 @@
+{
+  "statsDataId": "0004041880",
+  "statName": "畜産統計調査",
+  "title": "ブロイラー（令和６年２月１日現在） 飼養戸数・羽数（全国農業地域・都道府県別）",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:46.095Z",
+      "years": { "2024": 41 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:46.094Z",
+      "years": { "2024": 37 },
+      "rawRows": 62
+    }
+  ]
+}

@@ -202,6 +202,30 @@
       "published": true
     },
     {
+      "id": "ranking:octopus-price",
+      "kind": "ranking",
+      "key": "octopus-price",
+      "title": "たこの価格",
+      "href": "/ranking/octopus-price",
+      "published": false
+    },
+    {
+      "id": "ranking:office-equipment-operator-annual-income",
+      "kind": "ranking",
+      "key": "office-equipment-operator-annual-income",
+      "title": "パソコンなど事務用機器の操作員の平均年収",
+      "href": "/ranking/office-equipment-operator-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:office-floor-area-starts",
+      "kind": "ranking",
+      "key": "office-floor-area-starts",
+      "title": "事務所の着工床面積",
+      "href": "/ranking/office-floor-area-starts",
+      "published": false
+    },
+    {
       "id": "ranking:oils-fats-group-consumption-expenditure",
       "kind": "ranking",
       "key": "oils-fats-group-consumption-expenditure",
@@ -266,6 +290,14 @@
       "published": true
     },
     {
+      "id": "ranking:onion-price",
+      "kind": "ranking",
+      "key": "onion-price",
+      "title": "たまねぎの価格",
+      "href": "/ranking/onion-price",
+      "published": false
+    },
+    {
       "id": "ranking:onsen-annual-overnight-guest-count",
       "kind": "ranking",
       "key": "onsen-annual-overnight-guest-count",
@@ -306,6 +338,14 @@
       "published": true
     },
     {
+      "id": "ranking:oral-pharyngeal-cancer-death-count",
+      "kind": "ranking",
+      "key": "oral-pharyngeal-cancer-death-count",
+      "title": "口腔がん・咽頭がんによる死亡者数",
+      "href": "/ranking/oral-pharyngeal-cancer-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:orange-consumption-expenditure",
       "kind": "ranking",
       "key": "orange-consumption-expenditure",
@@ -320,6 +360,22 @@
       "title": "オレンジ消費量",
       "href": "/ranking/orange-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:orange-juice-price",
+      "kind": "ranking",
+      "key": "orange-juice-price",
+      "title": "オレンジジュースの価格",
+      "href": "/ranking/orange-juice-price",
+      "published": false
+    },
+    {
+      "id": "ranking:orange-price",
+      "kind": "ranking",
+      "key": "orange-price",
+      "title": "オレンジの価格",
+      "href": "/ranking/orange-price",
+      "published": false
     },
     {
       "id": "ranking:ordinary-construction-expenditure-ratio-pref-finance",
@@ -608,6 +664,46 @@
       "title": "普通税",
       "href": "/ranking/ordinary-tax-prefectural-tax",
       "published": true
+    },
+    {
+      "id": "ranking:ossification-posterior-longitudinal-ligament-recipient-count",
+      "kind": "ranking",
+      "key": "ossification-posterior-longitudinal-ligament-recipient-count",
+      "title": "後縦靱帯骨化症の受給者数",
+      "href": "/ranking/ossification-posterior-longitudinal-ligament-recipient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:osteoporosis-screening-detailed-exam-rate",
+      "kind": "ranking",
+      "key": "osteoporosis-screening-detailed-exam-rate",
+      "title": "女性の骨粗しょう症検診で要精密検査となった人の割合",
+      "href": "/ranking/osteoporosis-screening-detailed-exam-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:osteoporosis-screening-guidance-rate",
+      "kind": "ranking",
+      "key": "osteoporosis-screening-guidance-rate",
+      "title": "女性の骨粗しょう症検診で要指導となった人の割合",
+      "href": "/ranking/osteoporosis-screening-guidance-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:osteoporosis-screening-no-abnormality-rate",
+      "kind": "ranking",
+      "key": "osteoporosis-screening-no-abnormality-rate",
+      "title": "女性の骨粗しょう症検診で異常なしだった人の割合",
+      "href": "/ranking/osteoporosis-screening-no-abnormality-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:osteoporosis-screening-participants-count",
+      "kind": "ranking",
+      "key": "osteoporosis-screening-participants-count",
+      "title": "女性の骨粗しょう症検診の受診者数",
+      "href": "/ranking/osteoporosis-screening-participants-count",
+      "published": false
     },
     {
       "id": "ranking:other-admission-game-consumption-expenditure",
@@ -2002,6 +2098,14 @@
       "published": true
     },
     {
+      "id": "ranking:ovarian-cancer-death-count",
+      "kind": "ranking",
+      "key": "ovarian-cancer-death-count",
+      "title": "卵巣がんによる死亡者数",
+      "href": "/ranking/ovarian-cancer-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:overseas-package-tour-consumption-expenditure",
       "kind": "ranking",
       "key": "overseas-package-tour-consumption-expenditure",
@@ -2074,6 +2178,46 @@
       "published": true
     },
     {
+      "id": "ranking:owner-home-bought-new-ratio",
+      "kind": "ranking",
+      "key": "owner-home-bought-new-ratio",
+      "title": "新築住宅を買った持ち家の割合",
+      "href": "/ranking/owner-home-bought-new-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:owner-home-bought-used-ratio",
+      "kind": "ranking",
+      "key": "owner-home-bought-used-ratio",
+      "title": "中古住宅を買った持ち家の割合",
+      "href": "/ranking/owner-home-bought-used-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:owner-home-inherited-ratio",
+      "kind": "ranking",
+      "key": "owner-home-inherited-ratio",
+      "title": "相続・贈与で得た持ち家の割合",
+      "href": "/ranking/owner-home-inherited-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:owner-home-newly-built-ratio",
+      "kind": "ranking",
+      "key": "owner-home-newly-built-ratio",
+      "title": "新たに建てた持ち家の割合",
+      "href": "/ranking/owner-home-newly-built-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:owner-home-rebuilt-ratio",
+      "kind": "ranking",
+      "key": "owner-home-rebuilt-ratio",
+      "title": "建て替えた持ち家の割合",
+      "href": "/ranking/owner-home-rebuilt-ratio",
+      "published": false
+    },
+    {
       "id": "ranking:owner-housing-floor-area-starts",
       "kind": "ranking",
       "key": "owner-housing-floor-area-starts",
@@ -2122,6 +2266,14 @@
       "published": true
     },
     {
+      "id": "ranking:oyster-price",
+      "kind": "ranking",
+      "key": "oyster-price",
+      "title": "かき（貝）の価格",
+      "href": "/ranking/oyster-price",
+      "published": false
+    },
+    {
       "id": "ranking:pachinko-shop-density-per-10k",
       "kind": "ranking",
       "key": "pachinko-shop-density-per-10k",
@@ -2130,12 +2282,44 @@
       "published": true
     },
     {
+      "id": "ranking:pacific-saury-price",
+      "kind": "ranking",
+      "key": "pacific-saury-price",
+      "title": "さんまの価格",
+      "href": "/ranking/pacific-saury-price",
+      "published": false
+    },
+    {
       "id": "ranking:package-tours-group-consumption-expenditure",
       "kind": "ranking",
       "key": "package-tours-group-consumption-expenditure",
       "title": "パック旅行費消費支出額",
       "href": "/ranking/package-tours-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:packaged-cooked-rice-price",
+      "kind": "ranking",
+      "key": "packaged-cooked-rice-price",
+      "title": "パックご飯の価格",
+      "href": "/ranking/packaged-cooked-rice-price",
+      "published": false
+    },
+    {
+      "id": "ranking:packaging-worker-annual-income",
+      "kind": "ranking",
+      "key": "packaging-worker-annual-income",
+      "title": "包装の作業者の平均年収",
+      "href": "/ranking/packaging-worker-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:paddy-field-utilization-rate",
+      "kind": "ranking",
+      "key": "paddy-field-utilization-rate",
+      "title": "田の耕地利用率",
+      "href": "/ranking/paddy-field-utilization-rate",
+      "published": false
     },
     {
       "id": "ranking:paid-nursing-home-capacity",
@@ -2194,6 +2378,14 @@
       "published": true
     },
     {
+      "id": "ranking:pain-reliever-price",
+      "kind": "ranking",
+      "key": "pain-reliever-price",
+      "title": "解熱鎮痛剤の価格",
+      "href": "/ranking/pain-reliever-price",
+      "published": false
+    },
+    {
       "id": "ranking:painless-delivery-hospital-count",
       "kind": "ranking",
       "key": "painless-delivery-hospital-count",
@@ -2202,12 +2394,36 @@
       "published": true
     },
     {
+      "id": "ranking:painter-signboard-maker-annual-income",
+      "kind": "ranking",
+      "key": "painter-signboard-maker-annual-income",
+      "title": "塗装工・看板制作者の平均年収",
+      "href": "/ranking/painter-signboard-maker-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:palliative-care-ward-bed-count",
       "kind": "ranking",
       "key": "palliative-care-ward-bed-count",
       "title": "緩和ケア病棟の病床数",
       "href": "/ranking/palliative-care-ward-bed-count",
       "published": true
+    },
+    {
+      "id": "ranking:pancreatic-cancer-death-count",
+      "kind": "ranking",
+      "key": "pancreatic-cancer-death-count",
+      "title": "すい臓がんによる死亡者数",
+      "href": "/ranking/pancreatic-cancer-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pantyhose-price",
+      "kind": "ranking",
+      "key": "pantyhose-price",
+      "title": "女性用ストッキングの価格",
+      "href": "/ranking/pantyhose-price",
+      "published": false
     },
     {
       "id": "ranking:paper-diapers-consumption-expenditure",
@@ -2223,6 +2439,30 @@
       "key": "park-within-500m-household-ratio",
       "title": "公園まで500m未満の世帯の割合",
       "href": "/ranking/park-within-500m-household-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:parking-lot-paving-fee",
+      "kind": "ranking",
+      "key": "parking-lot-paving-fee",
+      "title": "駐車場工事費",
+      "href": "/ranking/parking-lot-paving-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:parkinson-disease-death-count",
+      "kind": "ranking",
+      "key": "parkinson-disease-death-count",
+      "title": "パーキンソン病による死亡者数",
+      "href": "/ranking/parkinson-disease-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:parkinsons-disease-recipient-count",
+      "kind": "ranking",
+      "key": "parkinsons-disease-recipient-count",
+      "title": "パーキンソン病の受給者数",
+      "href": "/ranking/parkinsons-disease-recipient-count",
       "published": false
     },
     {
@@ -2242,12 +2482,28 @@
       "published": true
     },
     {
+      "id": "ranking:part-time-worker-hourly-wage",
+      "kind": "ranking",
+      "key": "part-time-worker-hourly-wage",
+      "title": "パートタイム労働者の平均時給",
+      "href": "/ranking/part-time-worker-hourly-wage",
+      "published": false
+    },
+    {
       "id": "ranking:part-time-workers",
       "kind": "ranking",
       "key": "part-time-workers",
       "title": "雇用者数",
       "href": "/ranking/part-time-workers",
       "published": true
+    },
+    {
+      "id": "ranking:part-timer-work-hours-adjustment-rate",
+      "kind": "ranking",
+      "key": "part-timer-work-hours-adjustment-rate",
+      "title": "就業調整をしているパートの割合",
+      "href": "/ranking/part-timer-work-hours-adjustment-rate",
+      "published": false
     },
     {
       "id": "ranking:parttime-job-placements-regular",
@@ -2690,6 +2946,22 @@
       "published": true
     },
     {
+      "id": "ranking:peach-price",
+      "kind": "ranking",
+      "key": "peach-price",
+      "title": "桃の価格",
+      "href": "/ranking/peach-price",
+      "published": false
+    },
+    {
+      "id": "ranking:peanut-harvest-volume",
+      "kind": "ranking",
+      "key": "peanut-harvest-volume",
+      "title": "落花生の収穫量",
+      "href": "/ranking/peanut-harvest-volume",
+      "published": false
+    },
+    {
       "id": "ranking:pear-consumption-expenditure",
       "kind": "ranking",
       "key": "pear-consumption-expenditure",
@@ -2744,6 +3016,14 @@
       "title": "厚生年金受給権者年金総額",
       "href": "/ranking/pension-benefit-total",
       "published": true
+    },
+    {
+      "id": "ranking:peptic-ulcer-death-count",
+      "kind": "ranking",
+      "key": "peptic-ulcer-death-count",
+      "title": "胃潰瘍・十二指腸潰瘍による死亡者数",
+      "href": "/ranking/peptic-ulcer-death-count",
+      "published": false
     },
     {
       "id": "ranking:per-capita-child-welfare-expenditure-under17-pref-municipal",
@@ -2986,6 +3266,38 @@
       "published": true
     },
     {
+      "id": "ranking:periodontal-screening-detailed-exam-rate",
+      "kind": "ranking",
+      "key": "periodontal-screening-detailed-exam-rate",
+      "title": "歯周病検診で要精密検査となった人の割合",
+      "href": "/ranking/periodontal-screening-detailed-exam-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:periodontal-screening-guidance-rate",
+      "kind": "ranking",
+      "key": "periodontal-screening-guidance-rate",
+      "title": "歯周病検診で要指導となった人の割合",
+      "href": "/ranking/periodontal-screening-guidance-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:periodontal-screening-no-abnormality-rate",
+      "kind": "ranking",
+      "key": "periodontal-screening-no-abnormality-rate",
+      "title": "歯周病検診で異常なしだった人の割合",
+      "href": "/ranking/periodontal-screening-no-abnormality-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:periodontal-screening-participants-count",
+      "kind": "ranking",
+      "key": "periodontal-screening-participants-count",
+      "title": "歯周病検診の受診者数",
+      "href": "/ranking/periodontal-screening-participants-count",
+      "published": false
+    },
+    {
       "id": "ranking:perm-consumption-expenditure",
       "kind": "ranking",
       "key": "perm-consumption-expenditure",
@@ -3024,6 +3336,22 @@
       "title": "柿の収穫量",
       "href": "/ranking/persimmon-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:persimmon-price",
+      "kind": "ranking",
+      "key": "persimmon-price",
+      "title": "柿の価格",
+      "href": "/ranking/persimmon-price",
+      "published": false
+    },
+    {
+      "id": "ranking:personal-care-attendant-annual-income",
+      "kind": "ranking",
+      "key": "personal-care-attendant-annual-income",
+      "title": "旅館・ホテルなどの接客係の平均年収",
+      "href": "/ranking/personal-care-attendant-annual-income",
+      "published": false
     },
     {
       "id": "ranking:personal-care-avg-time-female",
@@ -3200,6 +3528,38 @@
       "title": "ペット・他のペット用品消費支出額",
       "href": "/ranking/pet-supplies-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-employee-count",
+      "title": "石油・石炭製品製造業の従業者数",
+      "href": "/ranking/petroleum-coal-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-establishment-count",
+      "title": "石油・石炭製品製造業の事業所数",
+      "href": "/ranking/petroleum-coal-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-shipment-amount",
+      "title": "石油・石炭製品製造業の出荷額",
+      "href": "/ranking/petroleum-coal-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-coal-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "petroleum-coal-manufacturing-value-added",
+      "title": "石油・石炭製品製造業の付加価値額",
+      "href": "/ranking/petroleum-coal-manufacturing-value-added",
+      "published": false
     },
     {
       "id": "ranking:pharmaceutical-company-pharmacist-count",
@@ -3594,6 +3954,14 @@
       "published": true
     },
     {
+      "id": "ranking:piano-lesson-fee",
+      "kind": "ranking",
+      "key": "piano-lesson-fee",
+      "title": "ピアノ教室の講習料",
+      "href": "/ranking/piano-lesson-fee",
+      "published": false
+    },
+    {
       "id": "ranking:piano-ownership-multi-person-households-per-1000",
       "kind": "ranking",
       "key": "piano-ownership-multi-person-households-per-1000",
@@ -3682,6 +4050,14 @@
       "published": true
     },
     {
+      "id": "ranking:pine-laminated-board-price",
+      "kind": "ranking",
+      "key": "pine-laminated-board-price",
+      "title": "板材（パイン集成材）の価格",
+      "href": "/ranking/pine-laminated-board-price",
+      "published": false
+    },
+    {
       "id": "ranking:pine-wilt-damage-volume",
       "kind": "ranking",
       "key": "pine-wilt-damage-volume",
@@ -3706,12 +4082,76 @@
       "published": false
     },
     {
+      "id": "ranking:planning-clerk-annual-income",
+      "kind": "ranking",
+      "key": "planning-clerk-annual-income",
+      "title": "企画事務員の平均年収",
+      "href": "/ranking/planning-clerk-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:plastic-bags-wrap-consumption-expenditure",
       "kind": "ranking",
       "key": "plastic-bags-wrap-consumption-expenditure",
       "title": "ポリ袋・ラップ消費支出額",
       "href": "/ranking/plastic-bags-wrap-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-employee-count",
+      "title": "プラスチック製品製造業の従業者数",
+      "href": "/ranking/plastic-products-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-establishment-count",
+      "title": "プラスチック製品製造業の事業所数",
+      "href": "/ranking/plastic-products-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-shipment-amount",
+      "title": "プラスチック製品製造業の出荷額",
+      "href": "/ranking/plastic-products-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-products-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "plastic-products-manufacturing-value-added",
+      "title": "プラスチック製品製造業の付加価値額",
+      "href": "/ranking/plastic-products-manufacturing-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:plastic-wrap-price",
+      "kind": "ranking",
+      "key": "plastic-wrap-price",
+      "title": "ラップの価格",
+      "href": "/ranking/plastic-wrap-price",
+      "published": false
+    },
+    {
+      "id": "ranking:plate-price",
+      "kind": "ranking",
+      "key": "plate-price",
+      "title": "皿の価格",
+      "href": "/ranking/plate-price",
+      "published": false
+    },
+    {
+      "id": "ranking:platinum-ring-price",
+      "kind": "ranking",
+      "key": "platinum-ring-price",
+      "title": "プラチナの指輪の価格",
+      "href": "/ranking/platinum-ring-price",
+      "published": false
     },
     {
       "id": "ranking:plum-harvest-volume",
@@ -3728,6 +4168,14 @@
       "title": "給排水関係工事費消費支出額",
       "href": "/ranking/plumbing-construction-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:plumbing-worker-annual-income",
+      "kind": "ranking",
+      "key": "plumbing-worker-annual-income",
+      "title": "配管工の平均年収",
+      "href": "/ranking/plumbing-worker-annual-income",
+      "published": false
     },
     {
       "id": "ranking:pm25-compliant-general-station-count",
@@ -5242,6 +5690,14 @@
       "published": true
     },
     {
+      "id": "ranking:pork-belly-domestic-price",
+      "kind": "ranking",
+      "key": "pork-belly-domestic-price",
+      "title": "国産豚バラ肉の価格",
+      "href": "/ranking/pork-belly-domestic-price",
+      "published": false
+    },
+    {
       "id": "ranking:pork-consumption-expenditure",
       "kind": "ranking",
       "key": "pork-consumption-expenditure",
@@ -5256,6 +5712,22 @@
       "title": "豚肉消費量",
       "href": "/ranking/pork-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:pork-cutlet-price",
+      "kind": "ranking",
+      "key": "pork-cutlet-price",
+      "title": "豚カツの価格",
+      "href": "/ranking/pork-cutlet-price",
+      "published": false
+    },
+    {
+      "id": "ranking:pork-loin-imported-price",
+      "kind": "ranking",
+      "key": "pork-loin-imported-price",
+      "title": "輸入豚ロース肉の価格",
+      "href": "/ranking/pork-loin-imported-price",
+      "published": false
     },
     {
       "id": "ranking:port-cargo-coastal-in",
@@ -5490,6 +5962,14 @@
       "published": true
     },
     {
+      "id": "ranking:potato-chips-price",
+      "kind": "ranking",
+      "key": "potato-chips-price",
+      "title": "ポテトチップスの価格",
+      "href": "/ranking/potato-chips-price",
+      "published": false
+    },
+    {
       "id": "ranking:potato-consumption-expenditure",
       "kind": "ranking",
       "key": "potato-consumption-expenditure",
@@ -5506,12 +5986,36 @@
       "published": true
     },
     {
+      "id": "ranking:potato-croquette-price",
+      "kind": "ranking",
+      "key": "potato-croquette-price",
+      "title": "コロッケの価格",
+      "href": "/ranking/potato-croquette-price",
+      "published": false
+    },
+    {
       "id": "ranking:potato-harvest-volume",
       "kind": "ranking",
       "key": "potato-harvest-volume",
       "title": "じゃがいもの収穫量",
       "href": "/ranking/potato-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:potato-price",
+      "kind": "ranking",
+      "key": "potato-price",
+      "title": "じゃがいもの価格",
+      "href": "/ranking/potato-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-salad-price",
+      "kind": "ranking",
+      "key": "potato-salad-price",
+      "title": "ポテトサラダの価格",
+      "href": "/ranking/potato-salad-price",
+      "published": false
     },
     {
       "id": "ranking:pots-kettles-consumption-expenditure",
@@ -5530,6 +6034,22 @@
       "published": true
     },
     {
+      "id": "ranking:potted-pothos-price",
+      "kind": "ranking",
+      "key": "potted-pothos-price",
+      "title": "鉢植えの観葉植物（ポトス）の価格",
+      "href": "/ranking/potted-pothos-price",
+      "published": false
+    },
+    {
+      "id": "ranking:potting-soil-price",
+      "kind": "ranking",
+      "key": "potting-soil-price",
+      "title": "園芸用の培養土の価格",
+      "href": "/ranking/potting-soil-price",
+      "published": false
+    },
+    {
       "id": "ranking:poverty-support-new-consultation-cases",
       "kind": "ranking",
       "key": "poverty-support-new-consultation-cases",
@@ -5538,12 +6058,28 @@
       "published": true
     },
     {
+      "id": "ranking:powdered-infant-formula-price",
+      "kind": "ranking",
+      "key": "powdered-infant-formula-price",
+      "title": "粉ミルクの価格",
+      "href": "/ranking/powdered-infant-formula-price",
+      "published": false
+    },
+    {
       "id": "ranking:powdered-milk-consumption-expenditure",
       "kind": "ranking",
       "key": "powdered-milk-consumption-expenditure",
       "title": "粉ミルク消費支出額",
       "href": "/ranking/powdered-milk-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:power-substation-operator-annual-income",
+      "kind": "ranking",
+      "key": "power-substation-operator-annual-income",
+      "title": "発電所・変電所の運転員の平均年収",
+      "href": "/ranking/power-substation-operator-annual-income",
+      "published": false
     },
     {
       "id": "ranking:practical-nurse-annual-income",
@@ -5568,6 +6104,38 @@
       "title": "降水日数",
       "href": "/ranking/precipitation-days-annual",
       "published": true
+    },
+    {
+      "id": "ranking:prefab-housing-starts",
+      "kind": "ranking",
+      "key": "prefab-housing-starts",
+      "title": "プレハブ住宅の着工戸数",
+      "href": "/ranking/prefab-housing-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:prefab-rc-housing-starts",
+      "kind": "ranking",
+      "key": "prefab-rc-housing-starts",
+      "title": "鉄筋コンクリート造プレハブ住宅の着工戸数",
+      "href": "/ranking/prefab-rc-housing-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:prefab-steel-housing-ratio",
+      "kind": "ranking",
+      "key": "prefab-steel-housing-ratio",
+      "title": "プレハブ住宅に占める鉄骨造の割合",
+      "href": "/ranking/prefab-steel-housing-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:prefab-wooden-housing-starts",
+      "kind": "ranking",
+      "key": "prefab-wooden-housing-starts",
+      "title": "木造プレハブ住宅の着工戸数",
+      "href": "/ranking/prefab-wooden-housing-starts",
+      "published": false
     },
     {
       "id": "ranking:prefectural-assembly-female-share",
@@ -5746,6 +6314,14 @@
       "published": true
     },
     {
+      "id": "ranking:prefectural-public-housing-rent-fee",
+      "kind": "ranking",
+      "key": "prefectural-public-housing-rent-fee",
+      "title": "都道府県営住宅の家賃",
+      "href": "/ranking/prefectural-public-housing-rent-fee",
+      "published": false
+    },
+    {
       "id": "ranking:prefectural-recruitment-online-application-rate",
       "kind": "ranking",
       "key": "prefectural-recruitment-online-application-rate",
@@ -5856,6 +6432,14 @@
       "title": "調理食品消費支出額",
       "href": "/ranking/prepared-foods-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:prepared-oden-price",
+      "kind": "ranking",
+      "key": "prepared-oden-price",
+      "title": "調理済みおでんの価格",
+      "href": "/ranking/prepared-oden-price",
+      "published": false
     },
     {
       "id": "ranking:preschool-fee-consumption-expenditure",
@@ -6026,6 +6610,14 @@
       "published": false
     },
     {
+      "id": "ranking:primary-biliary-cholangitis-recipient-count",
+      "kind": "ranking",
+      "key": "primary-biliary-cholangitis-recipient-count",
+      "title": "原発性胆汁性胆管炎の受給者数",
+      "href": "/ranking/primary-biliary-cholangitis-recipient-count",
+      "published": false
+    },
+    {
       "id": "ranking:primary-emergency-pediatric-hospital-count",
       "kind": "ranking",
       "key": "primary-emergency-pediatric-hospital-count",
@@ -6072,6 +6664,14 @@
       "title": "第1次産業就業者数",
       "href": "/ranking/primary-industry-workers",
       "published": true
+    },
+    {
+      "id": "ranking:primary-nephrotic-syndrome-recipient-count",
+      "kind": "ranking",
+      "key": "primary-nephrotic-syndrome-recipient-count",
+      "title": "一次性ネフローゼ症候群の受給者数",
+      "href": "/ranking/primary-nephrotic-syndrome-recipient-count",
+      "published": false
     },
     {
       "id": "ranking:primary-school-commute-time-weekday",
@@ -6178,6 +6778,54 @@
       "published": true
     },
     {
+      "id": "ranking:printer-ink-price",
+      "kind": "ranking",
+      "key": "printer-ink-price",
+      "title": "プリンタ用インクの価格",
+      "href": "/ranking/printer-ink-price",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-bookbinding-worker-annual-income",
+      "kind": "ranking",
+      "key": "printing-bookbinding-worker-annual-income",
+      "title": "印刷・製本の作業者の平均年収",
+      "href": "/ranking/printing-bookbinding-worker-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "printing-manufacturing-employee-count",
+      "title": "印刷業の従業者数",
+      "href": "/ranking/printing-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "printing-manufacturing-establishment-count",
+      "title": "印刷業の事業所数",
+      "href": "/ranking/printing-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "printing-manufacturing-shipment-amount",
+      "title": "印刷業の出荷額",
+      "href": "/ranking/printing-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:printing-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "printing-manufacturing-value-added",
+      "title": "印刷業の付加価値額",
+      "href": "/ranking/printing-manufacturing-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:private-auto-insurance-penetration-rate-object",
       "kind": "ranking",
       "key": "private-auto-insurance-penetration-rate-object",
@@ -6200,6 +6848,14 @@
       "title": "任意自動車保険普及率",
       "href": "/ranking/private-auto-insurance-penetration-rate-vehicle",
       "published": true
+    },
+    {
+      "id": "ranking:private-cemetery-rate",
+      "kind": "ranking",
+      "key": "private-cemetery-rate",
+      "title": "個人墓地の割合",
+      "href": "/ranking/private-cemetery-rate",
+      "published": false
     },
     {
       "id": "ranking:private-elementary-school-consumption-expenditure",
@@ -6426,6 +7082,14 @@
       "published": false
     },
     {
+      "id": "ranking:private-high-school-admission-fee",
+      "kind": "ranking",
+      "key": "private-high-school-admission-fee",
+      "title": "私立高校（普通科）の入学金",
+      "href": "/ranking/private-high-school-admission-fee",
+      "published": false
+    },
+    {
       "id": "ranking:private-high-school-consumption-expenditure",
       "kind": "ranking",
       "key": "private-high-school-consumption-expenditure",
@@ -6434,12 +7098,76 @@
       "published": true
     },
     {
+      "id": "ranking:private-high-school-tuition-fee",
+      "kind": "ranking",
+      "key": "private-high-school-tuition-fee",
+      "title": "私立高校（普通科）の授業料",
+      "href": "/ranking/private-high-school-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-instructor-annual-income",
+      "kind": "ranking",
+      "key": "private-instructor-annual-income",
+      "title": "塾講師・習い事の先生の平均年収",
+      "href": "/ranking/private-instructor-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:private-junior-college-home-economics-admission-fee",
+      "kind": "ranking",
+      "key": "private-junior-college-home-economics-admission-fee",
+      "title": "私立短大の入学金",
+      "href": "/ranking/private-junior-college-home-economics-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-junior-college-home-economics-tuition-fee",
+      "kind": "ranking",
+      "key": "private-junior-college-home-economics-tuition-fee",
+      "title": "私立短大の授業料",
+      "href": "/ranking/private-junior-college-home-economics-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-junior-college-humanities-admission-fee",
+      "kind": "ranking",
+      "key": "private-junior-college-humanities-admission-fee",
+      "title": "私立短大の入学金",
+      "href": "/ranking/private-junior-college-humanities-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-junior-college-humanities-tuition-fee",
+      "kind": "ranking",
+      "key": "private-junior-college-humanities-tuition-fee",
+      "title": "私立短大の授業料",
+      "href": "/ranking/private-junior-college-humanities-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-junior-high-school-admission-fee",
+      "kind": "ranking",
+      "key": "private-junior-high-school-admission-fee",
+      "title": "私立中学校の入学金",
+      "href": "/ranking/private-junior-high-school-admission-fee",
+      "published": false
+    },
+    {
       "id": "ranking:private-junior-high-school-consumption-expenditure",
       "kind": "ranking",
       "key": "private-junior-high-school-consumption-expenditure",
       "title": "私立中学校消費支出額",
       "href": "/ranking/private-junior-high-school-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:private-junior-high-school-tuition-fee",
+      "kind": "ranking",
+      "key": "private-junior-high-school-tuition-fee",
+      "title": "私立中学校の授業料",
+      "href": "/ranking/private-junior-high-school-tuition-fee",
+      "published": false
     },
     {
       "id": "ranking:private-life-insurance-amount-per-contract",
@@ -6514,6 +7242,22 @@
       "published": true
     },
     {
+      "id": "ranking:private-nursing-vocational-school-admission-fee",
+      "kind": "ranking",
+      "key": "private-nursing-vocational-school-admission-fee",
+      "title": "私立看護専門学校の入学金",
+      "href": "/ranking/private-nursing-vocational-school-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-nursing-vocational-school-tuition-fee",
+      "kind": "ranking",
+      "key": "private-nursing-vocational-school-tuition-fee",
+      "title": "私立看護専門学校の授業料",
+      "href": "/ranking/private-nursing-vocational-school-tuition-fee",
+      "published": false
+    },
+    {
       "id": "ranking:private-railway-passenger-transport",
       "kind": "ranking",
       "key": "private-railway-passenger-transport",
@@ -6554,6 +7298,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-rented-home-monthly-rent",
+      "kind": "ranking",
+      "key": "private-rented-home-monthly-rent",
+      "title": "民間の賃貸住宅の1か月の家賃",
+      "href": "/ranking/private-rented-home-monthly-rent",
+      "published": false
+    },
+    {
       "id": "ranking:private-rented-housing-ratio",
       "kind": "ranking",
       "key": "private-rented-housing-ratio",
@@ -6570,12 +7322,52 @@
       "published": true
     },
     {
+      "id": "ranking:private-truck-driver-annual-income",
+      "kind": "ranking",
+      "key": "private-truck-driver-annual-income",
+      "title": "自家用トラック運転手の平均年収",
+      "href": "/ranking/private-truck-driver-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:private-university-consumption-expenditure",
       "kind": "ranking",
       "key": "private-university-consumption-expenditure",
       "title": "私立大学消費支出額",
       "href": "/ranking/private-university-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:private-university-humanities-admission-fee",
+      "kind": "ranking",
+      "key": "private-university-humanities-admission-fee",
+      "title": "私立大学の入学金",
+      "href": "/ranking/private-university-humanities-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-university-humanities-tuition-fee",
+      "kind": "ranking",
+      "key": "private-university-humanities-tuition-fee",
+      "title": "私立大学の授業料",
+      "href": "/ranking/private-university-humanities-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-university-science-admission-fee",
+      "kind": "ranking",
+      "key": "private-university-science-admission-fee",
+      "title": "私立大学の入学金",
+      "href": "/ranking/private-university-science-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-university-science-tuition-fee",
+      "kind": "ranking",
+      "key": "private-university-science-tuition-fee",
+      "title": "私立大学の授業料",
+      "href": "/ranking/private-university-science-tuition-fee",
+      "published": false
     },
     {
       "id": "ranking:private-university-student-ratio",
@@ -6642,6 +7434,46 @@
       "published": false
     },
     {
+      "id": "ranking:production-clerk-annual-income",
+      "kind": "ranking",
+      "key": "production-clerk-annual-income",
+      "title": "生産管理など生産関連の事務員の平均年収",
+      "href": "/ranking/production-clerk-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-employee-count",
+      "title": "生産用機械製造業の従業者数",
+      "href": "/ranking/production-machinery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-establishment-count",
+      "title": "生産用機械製造業の事業所数",
+      "href": "/ranking/production-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-shipment-amount",
+      "title": "生産用機械製造業の出荷額",
+      "href": "/ranking/production-machinery-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:production-machinery-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "production-machinery-manufacturing-value-added",
+      "title": "生産用機械製造業の付加価値額",
+      "href": "/ranking/production-machinery-manufacturing-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:production-process-laborers-upto2005",
       "kind": "ranking",
       "key": "production-process-laborers-upto2005",
@@ -6698,6 +7530,14 @@
       "published": true
     },
     {
+      "id": "ranking:professional-technical-services-sales",
+      "kind": "ranking",
+      "key": "professional-technical-services-sales",
+      "title": "学術研究・専門技術サービス業の売上高",
+      "href": "/ranking/professional-technical-services-sales",
+      "published": false
+    },
+    {
       "id": "ranking:professional-technical-worker-rate",
       "kind": "ranking",
       "key": "professional-technical-worker-rate",
@@ -6720,6 +7560,14 @@
       "title": "専門的・技術的職業従事者数",
       "href": "/ranking/professional-technical-workers-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:progressive-supranuclear-palsy-recipient-count",
+      "kind": "ranking",
+      "key": "progressive-supranuclear-palsy-recipient-count",
+      "title": "進行性核上性麻痺の受給者数",
+      "href": "/ranking/progressive-supranuclear-palsy-recipient-count",
+      "published": false
     },
     {
       "id": "ranking:projected-population-2020",
@@ -6850,6 +7698,14 @@
       "published": true
     },
     {
+      "id": "ranking:propane-gas-fee",
+      "kind": "ranking",
+      "key": "propane-gas-fee",
+      "title": "プロパンガス料金",
+      "href": "/ranking/propane-gas-fee",
+      "published": false
+    },
+    {
       "id": "ranking:property-expenses-prefecture",
       "kind": "ranking",
       "key": "property-expenses-prefecture",
@@ -6880,6 +7736,14 @@
       "title": "財産収入",
       "href": "/ranking/property-income-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:prostate-cancer-death-count",
+      "kind": "ranking",
+      "key": "prostate-cancer-death-count",
+      "title": "前立腺がんによる死亡者数",
+      "href": "/ranking/prostate-cancer-death-count",
+      "published": false
     },
     {
       "id": "ranking:prosthesis-issuance-decision-count",
@@ -6986,6 +7850,14 @@
       "published": true
     },
     {
+      "id": "ranking:psychiatric-bed-average-length-of-stay",
+      "kind": "ranking",
+      "key": "psychiatric-bed-average-length-of-stay",
+      "title": "精神病床の平均在院日数",
+      "href": "/ranking/psychiatric-bed-average-length-of-stay",
+      "published": false
+    },
+    {
       "id": "ranking:psychiatric-bed-count",
       "kind": "ranking",
       "key": "psychiatric-bed-count",
@@ -6999,6 +7871,14 @@
       "key": "psychiatric-bed-count-per-100k",
       "title": "精神病床数",
       "href": "/ranking/psychiatric-bed-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:psychiatric-bed-occupancy-rate",
+      "kind": "ranking",
+      "key": "psychiatric-bed-occupancy-rate",
+      "title": "精神病床の利用率",
+      "href": "/ranking/psychiatric-bed-occupancy-rate",
       "published": false
     },
     {
@@ -7498,6 +8378,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-cemetery-rate",
+      "kind": "ranking",
+      "key": "public-cemetery-rate",
+      "title": "公営墓地の割合",
+      "href": "/ranking/public-cemetery-rate",
+      "published": false
+    },
+    {
       "id": "ranking:public-construction-contract-amount",
       "kind": "ranking",
       "key": "public-construction-contract-amount",
@@ -7890,6 +8778,14 @@
       "published": false
     },
     {
+      "id": "ranking:public-pool-fee",
+      "kind": "ranking",
+      "key": "public-pool-fee",
+      "title": "公営プールの使用料",
+      "href": "/ranking/public-pool-fee",
+      "published": false
+    },
+    {
       "id": "ranking:public-rent-consumption-expenditure",
       "kind": "ranking",
       "key": "public-rent-consumption-expenditure",
@@ -7920,6 +8816,14 @@
       "title": "公営の借家数",
       "href": "/ranking/public-rented-dwellings",
       "published": true
+    },
+    {
+      "id": "ranking:public-rented-home-monthly-rent",
+      "kind": "ranking",
+      "key": "public-rented-home-monthly-rent",
+      "title": "公営住宅の1か月の家賃",
+      "href": "/ranking/public-rented-home-monthly-rent",
+      "published": false
     },
     {
       "id": "ranking:public-school-closures-cumulative",
@@ -8034,6 +8938,38 @@
       "published": true
     },
     {
+      "id": "ranking:pulp-paper-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-employee-count",
+      "title": "紙・パルプ製造業の従業者数",
+      "href": "/ranking/pulp-paper-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-establishment-count",
+      "title": "紙・パルプ製造業の事業所数",
+      "href": "/ranking/pulp-paper-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-shipment-amount",
+      "title": "紙・パルプ製造業の出荷額",
+      "href": "/ranking/pulp-paper-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-paper-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "pulp-paper-manufacturing-value-added",
+      "title": "紙・パルプ製造業の付加価値額",
+      "href": "/ranking/pulp-paper-manufacturing-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:pumpkin-consumption-expenditure",
       "kind": "ranking",
       "key": "pumpkin-consumption-expenditure",
@@ -8056,6 +8992,22 @@
       "title": "かぼちゃの収穫量",
       "href": "/ranking/pumpkin-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:pumpkin-price",
+      "kind": "ranking",
+      "key": "pumpkin-price",
+      "title": "かぼちゃの価格",
+      "href": "/ranking/pumpkin-price",
+      "published": false
+    },
+    {
+      "id": "ranking:pumps-heel-repair-fee",
+      "kind": "ranking",
+      "key": "pumps-heel-repair-fee",
+      "title": "靴のかかと修理料金",
+      "href": "/ranking/pumps-heel-repair-fee",
+      "published": false
     },
     {
       "id": "ranking:quasi-household-members",
@@ -8122,6 +9074,14 @@
       "published": true
     },
     {
+      "id": "ranking:quasi-sales-worker-annual-income",
+      "kind": "ranking",
+      "key": "quasi-sales-worker-annual-income",
+      "title": "不動産仲介・保険代理などの仕事の平均年収",
+      "href": "/ranking/quasi-sales-worker-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:rabies-vaccination-dogs",
       "kind": "ranking",
       "key": "rabies-vaccination-dogs",
@@ -8130,12 +9090,36 @@
       "published": true
     },
     {
+      "id": "ranking:rabies-vaccination-fee",
+      "kind": "ranking",
+      "key": "rabies-vaccination-fee",
+      "title": "狂犬病予防接種の料金",
+      "href": "/ranking/rabies-vaccination-fee",
+      "published": false
+    },
+    {
       "id": "ranking:radiation-therapy-hospital-count",
       "kind": "ranking",
       "key": "radiation-therapy-hospital-count",
       "title": "放射線治療をする病院数",
       "href": "/ranking/radiation-therapy-hospital-count",
       "published": true
+    },
+    {
+      "id": "ranking:radiological-technologist-annual-income",
+      "kind": "ranking",
+      "key": "radiological-technologist-annual-income",
+      "title": "診療放射線技師の平均年収",
+      "href": "/ranking/radiological-technologist-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:railway-driving-worker-annual-income",
+      "kind": "ranking",
+      "key": "railway-driving-worker-annual-income",
+      "title": "鉄道の運転士の平均年収",
+      "href": "/ranking/railway-driving-worker-annual-income",
+      "published": false
     },
     {
       "id": "ranking:railway-passengers",
@@ -8184,6 +9168,30 @@
       "title": "中華そば消費支出額",
       "href": "/ranking/ramen-dining-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:ramen-eating-out-price",
+      "kind": "ranking",
+      "key": "ramen-eating-out-price",
+      "title": "外食のラーメンの価格",
+      "href": "/ranking/ramen-eating-out-price",
+      "published": false
+    },
+    {
+      "id": "ranking:randoseru-school-bag-price",
+      "kind": "ranking",
+      "key": "randoseru-school-bag-price",
+      "title": "ランドセルの価格",
+      "href": "/ranking/randoseru-school-bag-price",
+      "published": false
+    },
+    {
+      "id": "ranking:range-hood-cleaning-fee",
+      "kind": "ranking",
+      "key": "range-hood-cleaning-fee",
+      "title": "換気扇クリーニングの料金",
+      "href": "/ranking/range-hood-cleaning-fee",
+      "published": false
     },
     {
       "id": "ranking:ratio-65-plus",
@@ -8290,6 +9298,14 @@
       "published": true
     },
     {
+      "id": "ranking:real-estate-leasing-industry-sales",
+      "kind": "ranking",
+      "key": "real-estate-leasing-industry-sales",
+      "title": "不動産業・物品賃貸業の売上高",
+      "href": "/ranking/real-estate-leasing-industry-sales",
+      "published": false
+    },
+    {
       "id": "ranking:real-estate-leasing-private-employees",
       "kind": "ranking",
       "key": "real-estate-leasing-private-employees",
@@ -8346,12 +9362,28 @@
       "published": false
     },
     {
+      "id": "ranking:reburial-count",
+      "kind": "ranking",
+      "key": "reburial-count",
+      "title": "お墓の改葬件数",
+      "href": "/ranking/reburial-count",
+      "published": false
+    },
+    {
       "id": "ranking:receipts-other-than-actual-income-worker-households",
       "kind": "ranking",
       "key": "receipts-other-than-actual-income-worker-households",
       "title": "実収入以外の受取",
       "href": "/ranking/receipts-other-than-actual-income-worker-households",
       "published": true
+    },
+    {
+      "id": "ranking:reception-clerk-annual-income",
+      "kind": "ranking",
+      "key": "reception-clerk-annual-income",
+      "title": "受付・案内事務員の平均年収",
+      "href": "/ranking/reception-clerk-annual-income",
+      "published": false
     },
     {
       "id": "ranking:reception-set-ownership",
@@ -8368,6 +9400,14 @@
       "title": "音楽・映像収録済メディア消費支出額",
       "href": "/ranking/recorded-media-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:recovery-rehabilitation-ward-bed-count",
+      "kind": "ranking",
+      "key": "recovery-rehabilitation-ward-bed-count",
+      "title": "回復期リハビリ病棟の病床数",
+      "href": "/ranking/recovery-rehabilitation-ward-bed-count",
+      "published": false
     },
     {
       "id": "ranking:recreation-goods-expenditure-all-households",
@@ -8498,6 +9538,14 @@
       "published": true
     },
     {
+      "id": "ranking:refrigerator-price",
+      "kind": "ranking",
+      "key": "refrigerator-price",
+      "title": "冷蔵庫の価格",
+      "href": "/ranking/refrigerator-price",
+      "published": false
+    },
+    {
       "id": "ranking:regional-business-co2-emissions-estimate",
       "kind": "ranking",
       "key": "regional-business-co2-emissions-estimate",
@@ -8520,6 +9568,14 @@
       "title": "地域のCO₂排出量推計",
       "href": "/ranking/regional-co2-emissions-estimate",
       "published": true
+    },
+    {
+      "id": "ranking:regional-cooperation-pharmacy-rate",
+      "kind": "ranking",
+      "key": "regional-cooperation-pharmacy-rate",
+      "title": "地域連携薬局の割合",
+      "href": "/ranking/regional-cooperation-pharmacy-rate",
+      "published": false
     },
     {
       "id": "ranking:regional-household-car-final-energy-consumption",
@@ -8600,6 +9656,14 @@
       "title": "一般廃棄物焼却のCO₂排出量推計",
       "href": "/ranking/regional-waste-co2-emissions-estimate",
       "published": true
+    },
+    {
+      "id": "ranking:registered-drug-seller-count",
+      "kind": "ranking",
+      "key": "registered-drug-seller-count",
+      "title": "登録販売者の数",
+      "href": "/ranking/registered-drug-seller-count",
+      "published": false
     },
     {
       "id": "ranking:registered-foreign-population-asia",
@@ -8770,6 +9834,14 @@
       "published": true
     },
     {
+      "id": "ranking:regular-gasoline-price",
+      "kind": "ranking",
+      "key": "regular-gasoline-price",
+      "title": "レギュラーガソリンの価格",
+      "href": "/ranking/regular-gasoline-price",
+      "published": false
+    },
+    {
       "id": "ranking:regular-income-worker-households",
       "kind": "ranking",
       "key": "regular-income-worker-households",
@@ -8874,6 +9946,14 @@
       "published": true
     },
     {
+      "id": "ranking:religious-cemetery-rate",
+      "kind": "ranking",
+      "key": "religious-cemetery-rate",
+      "title": "寺院など宗教法人の墓地の割合",
+      "href": "/ranking/religious-cemetery-rate",
+      "published": false
+    },
+    {
       "id": "ranking:religious-expense-consumption-expenditure",
       "kind": "ranking",
       "key": "religious-expense-consumption-expenditure",
@@ -8888,6 +9968,30 @@
       "title": "宗教団体数",
       "href": "/ranking/religious-organization-count",
       "published": true
+    },
+    {
+      "id": "ranking:remarriage-couple-count",
+      "kind": "ranking",
+      "key": "remarriage-couple-count",
+      "title": "夫婦とも再婚の結婚件数",
+      "href": "/ranking/remarriage-couple-count",
+      "published": false
+    },
+    {
+      "id": "ranking:remarried-husband-first-marriage-wife-count",
+      "kind": "ranking",
+      "key": "remarried-husband-first-marriage-wife-count",
+      "title": "夫が再婚で妻が初婚の結婚件数",
+      "href": "/ranking/remarried-husband-first-marriage-wife-count",
+      "published": false
+    },
+    {
+      "id": "ranking:remarried-wife-first-marriage-husband-count",
+      "kind": "ranking",
+      "key": "remarried-wife-first-marriage-husband-count",
+      "title": "妻が再婚で夫が初婚の結婚件数",
+      "href": "/ranking/remarried-wife-first-marriage-husband-count",
+      "published": false
     },
     {
       "id": "ranking:remittances-group-consumption-expenditure",
@@ -9040,6 +10144,62 @@
       "title": "借家数",
       "href": "/ranking/rented-dwellings",
       "published": true
+    },
+    {
+      "id": "ranking:rented-home-monthly-rent",
+      "kind": "ranking",
+      "key": "rented-home-monthly-rent",
+      "title": "借家の1か月の家賃",
+      "href": "/ranking/rented-home-monthly-rent",
+      "published": false
+    },
+    {
+      "id": "ranking:rented-home-rent-12-to-18-tatami",
+      "kind": "ranking",
+      "key": "rented-home-rent-12-to-18-tatami",
+      "title": "居室の合計が12畳以上18畳未満の借家の家賃",
+      "href": "/ranking/rented-home-rent-12-to-18-tatami",
+      "published": false
+    },
+    {
+      "id": "ranking:rented-home-rent-18-to-24-tatami",
+      "kind": "ranking",
+      "key": "rented-home-rent-18-to-24-tatami",
+      "title": "居室の合計が18畳以上24畳未満の借家の家賃",
+      "href": "/ranking/rented-home-rent-18-to-24-tatami",
+      "published": false
+    },
+    {
+      "id": "ranking:rented-home-rent-24-to-30-tatami",
+      "kind": "ranking",
+      "key": "rented-home-rent-24-to-30-tatami",
+      "title": "居室の合計が24畳以上30畳未満の借家の家賃",
+      "href": "/ranking/rented-home-rent-24-to-30-tatami",
+      "published": false
+    },
+    {
+      "id": "ranking:rented-home-rent-30-plus-tatami",
+      "kind": "ranking",
+      "key": "rented-home-rent-30-plus-tatami",
+      "title": "居室の合計が30畳以上の借家の家賃",
+      "href": "/ranking/rented-home-rent-30-plus-tatami",
+      "published": false
+    },
+    {
+      "id": "ranking:rented-home-rent-6-to-12-tatami",
+      "kind": "ranking",
+      "key": "rented-home-rent-6-to-12-tatami",
+      "title": "居室の合計が6畳以上12畳未満の借家の家賃",
+      "href": "/ranking/rented-home-rent-6-to-12-tatami",
+      "published": false
+    },
+    {
+      "id": "ranking:rented-home-rent-under-6-tatami",
+      "kind": "ranking",
+      "key": "rented-home-rent-under-6-tatami",
+      "title": "居室の合計が6畳未満の借家の家賃",
+      "href": "/ranking/rented-home-rent-under-6-tatami",
+      "published": false
     },
     {
       "id": "ranking:rented-housing-ratio",
@@ -9242,6 +10402,14 @@
       "published": true
     },
     {
+      "id": "ranking:residential-building-manager-annual-income",
+      "kind": "ranking",
+      "key": "residential-building-manager-annual-income",
+      "title": "マンション・ビルの管理人の平均年収",
+      "href": "/ranking/residential-building-manager-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:residential-building-starts",
       "kind": "ranking",
       "key": "residential-building-starts",
@@ -9434,6 +10602,14 @@
       "published": false
     },
     {
+      "id": "ranking:restaurant-floor-area-starts",
+      "kind": "ranking",
+      "key": "restaurant-floor-area-starts",
+      "title": "飲食業の建物の着工床面積",
+      "href": "/ranking/restaurant-floor-area-starts",
+      "published": false
+    },
+    {
       "id": "ranking:restaurants-establishment-census",
       "kind": "ranking",
       "key": "restaurants-establishment-census",
@@ -9570,12 +10746,52 @@
       "published": false
     },
     {
+      "id": "ranking:retinitis-pigmentosa-recipient-count",
+      "kind": "ranking",
+      "key": "retinitis-pigmentosa-recipient-count",
+      "title": "網膜色素変性症の受給者数",
+      "href": "/ranking/retinitis-pigmentosa-recipient-count",
+      "published": false
+    },
+    {
       "id": "ranking:retirement-allowance-admin-prefecture",
       "kind": "ranking",
       "key": "retirement-allowance-admin-prefecture",
       "title": "一般行政職 定年退職者 平均退職手当",
       "href": "/ranking/retirement-allowance-admin-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:retort-curry-price",
+      "kind": "ranking",
+      "key": "retort-curry-price",
+      "title": "レトルトカレーの価格",
+      "href": "/ranking/retort-curry-price",
+      "published": false
+    },
+    {
+      "id": "ranking:rheumatic-heart-disease-death-count",
+      "kind": "ranking",
+      "key": "rheumatic-heart-disease-death-count",
+      "title": "リウマチ性の心臓病による死亡者数",
+      "href": "/ranking/rheumatic-heart-disease-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rhinitis-medicine-price",
+      "kind": "ranking",
+      "key": "rhinitis-medicine-price",
+      "title": "鼻炎薬の価格",
+      "href": "/ranking/rhinitis-medicine-price",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-bowl-price",
+      "kind": "ranking",
+      "key": "rice-bowl-price",
+      "title": "茶わんの価格",
+      "href": "/ranking/rice-bowl-price",
+      "published": false
     },
     {
       "id": "ranking:rice-consumption-expenditure",
@@ -9592,6 +10808,14 @@
       "title": "米消費量",
       "href": "/ranking/rice-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:rice-cooker-price",
+      "kind": "ranking",
+      "key": "rice-cooker-price",
+      "title": "電気炊飯器の価格",
+      "href": "/ranking/rice-cooker-price",
+      "published": false
     },
     {
       "id": "ranking:rice-cracker-consumption-expenditure",
@@ -9624,6 +10848,22 @@
       "title": "水稲収穫量",
       "href": "/ranking/rice-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:rice-koshihikari-price",
+      "kind": "ranking",
+      "key": "rice-koshihikari-price",
+      "title": "コシヒカリの価格",
+      "href": "/ranking/rice-koshihikari-price",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-other-varieties-price",
+      "kind": "ranking",
+      "key": "rice-other-varieties-price",
+      "title": "コシヒカリ以外の米の価格",
+      "href": "/ranking/rice-other-varieties-price",
+      "published": false
     },
     {
       "id": "ranking:rice-staple-food-planted-area",
@@ -9842,12 +11082,36 @@
       "published": true
     },
     {
+      "id": "ranking:roll-cake-price",
+      "kind": "ranking",
+      "key": "roll-cake-price",
+      "title": "ロールケーキの価格",
+      "href": "/ranking/roll-cake-price",
+      "published": false
+    },
+    {
+      "id": "ranking:roof-repair-fee",
+      "kind": "ranking",
+      "key": "roof-repair-fee",
+      "title": "屋根修理費",
+      "href": "/ranking/roof-repair-fee",
+      "published": false
+    },
+    {
       "id": "ranking:room-air-conditioner-ownership-two-or-more-person-households",
       "kind": "ranking",
       "key": "room-air-conditioner-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
       "href": "/ranking/room-air-conditioner-ownership-two-or-more-person-households",
       "published": true
+    },
+    {
+      "id": "ranking:room-air-conditioner-price",
+      "kind": "ranking",
+      "key": "room-air-conditioner-price",
+      "title": "ルームエアコンの価格",
+      "href": "/ranking/room-air-conditioner-price",
+      "published": false
     },
     {
       "id": "ranking:room-aircon-ownership-multi-person-households-per-1000",
@@ -10034,6 +11298,54 @@
       "published": true
     },
     {
+      "id": "ranking:rubber-plastic-product-worker-annual-income",
+      "kind": "ranking",
+      "key": "rubber-plastic-product-worker-annual-income",
+      "title": "ゴム・プラスチック製品の製造作業者の平均年収",
+      "href": "/ranking/rubber-plastic-product-worker-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-employee-count",
+      "title": "ゴム製品製造業の従業者数",
+      "href": "/ranking/rubber-products-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-establishment-count",
+      "title": "ゴム製品製造業の事業所数",
+      "href": "/ranking/rubber-products-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-shipment-amount",
+      "title": "ゴム製品製造業の出荷額",
+      "href": "/ranking/rubber-products-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:rubber-products-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "rubber-products-manufacturing-value-added",
+      "title": "ゴム製品製造業の付加価値額",
+      "href": "/ranking/rubber-products-manufacturing-value-added",
+      "published": false
+    },
+    {
+      "id": "ranking:running-shoes-price",
+      "kind": "ranking",
+      "key": "running-shoes-price",
+      "title": "ランニングシューズの価格",
+      "href": "/ranking/running-shoes-price",
+      "published": false
+    },
+    {
       "id": "ranking:rural-settlement-hospital-transit-30min-share",
       "kind": "ranking",
       "key": "rural-settlement-hospital-transit-30min-share",
@@ -10066,6 +11378,22 @@
       "published": false
     },
     {
+      "id": "ranking:sake-price",
+      "kind": "ranking",
+      "key": "sake-price",
+      "title": "清酒の価格",
+      "href": "/ranking/sake-price",
+      "published": false
+    },
+    {
+      "id": "ranking:salad-chicken-price",
+      "kind": "ranking",
+      "key": "salad-chicken-price",
+      "title": "サラダチキンの価格",
+      "href": "/ranking/salad-chicken-price",
+      "published": false
+    },
+    {
       "id": "ranking:salad-consumption-expenditure",
       "kind": "ranking",
       "key": "salad-consumption-expenditure",
@@ -10088,6 +11416,14 @@
       "title": "販売店員の平均年収",
       "href": "/ranking/sales-clerk-annual-income",
       "published": true
+    },
+    {
+      "id": "ranking:sales-office-clerk-annual-income",
+      "kind": "ranking",
+      "key": "sales-office-clerk-annual-income",
+      "title": "営業・販売事務員の平均年収",
+      "href": "/ranking/sales-office-clerk-annual-income",
+      "published": false
     },
     {
       "id": "ranking:sales-private-electricity-gas-heat-water",
@@ -10146,6 +11482,22 @@
       "published": true
     },
     {
+      "id": "ranking:salmon-onigiri-price",
+      "kind": "ranking",
+      "key": "salmon-onigiri-price",
+      "title": "鮭おにぎりの価格",
+      "href": "/ranking/salmon-onigiri-price",
+      "published": false
+    },
+    {
+      "id": "ranking:salmon-sashimi-price",
+      "kind": "ranking",
+      "key": "salmon-sashimi-price",
+      "title": "刺身用のさけの価格",
+      "href": "/ranking/salmon-sashimi-price",
+      "published": false
+    },
+    {
       "id": "ranking:salt-intake-female-age-adjusted",
       "kind": "ranking",
       "key": "salt-intake-female-age-adjusted",
@@ -10178,6 +11530,14 @@
       "published": true
     },
     {
+      "id": "ranking:salted-mackerel-price",
+      "kind": "ranking",
+      "key": "salted-mackerel-price",
+      "title": "塩さばの価格",
+      "href": "/ranking/salted-mackerel-price",
+      "published": false
+    },
+    {
       "id": "ranking:salted-salmon-consumption-expenditure",
       "kind": "ranking",
       "key": "salted-salmon-consumption-expenditure",
@@ -10192,6 +11552,30 @@
       "title": "塩さけ消費量",
       "href": "/ranking/salted-salmon-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:salted-salmon-price",
+      "kind": "ranking",
+      "key": "salted-salmon-price",
+      "title": "塩さけの価格",
+      "href": "/ranking/salted-salmon-price",
+      "published": false
+    },
+    {
+      "id": "ranking:sandwich-price",
+      "kind": "ranking",
+      "key": "sandwich-price",
+      "title": "サンドイッチの価格",
+      "href": "/ranking/sandwich-price",
+      "published": false
+    },
+    {
+      "id": "ranking:sanitary-napkin-price",
+      "kind": "ranking",
+      "key": "sanitary-napkin-price",
+      "title": "生理用ナプキンの価格",
+      "href": "/ranking/sanitary-napkin-price",
+      "published": false
     },
     {
       "id": "ranking:sanitation-expenditure-ratio-pref-finance",
@@ -10226,6 +11610,14 @@
       "published": true
     },
     {
+      "id": "ranking:sarcoidosis-recipient-count",
+      "kind": "ranking",
+      "key": "sarcoidosis-recipient-count",
+      "title": "サルコイドーシスの受給者数",
+      "href": "/ranking/sarcoidosis-recipient-count",
+      "published": false
+    },
+    {
       "id": "ranking:sardine-consumption-expenditure",
       "kind": "ranking",
       "key": "sardine-consumption-expenditure",
@@ -10240,6 +11632,14 @@
       "title": "いわし消費量",
       "href": "/ranking/sardine-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:sardine-price",
+      "kind": "ranking",
+      "key": "sardine-price",
+      "title": "いわしの価格",
+      "href": "/ranking/sardine-price",
+      "published": false
     },
     {
       "id": "ranking:sashimi-platter-consumption-expenditure",
@@ -10266,6 +11666,14 @@
       "published": true
     },
     {
+      "id": "ranking:satsuma-age-price",
+      "kind": "ranking",
+      "key": "satsuma-age-price",
+      "title": "揚げかまぼこの価格",
+      "href": "/ranking/satsuma-age-price",
+      "published": false
+    },
+    {
       "id": "ranking:sauce-consumption-expenditure",
       "kind": "ranking",
       "key": "sauce-consumption-expenditure",
@@ -10280,6 +11688,14 @@
       "title": "ソース消費量",
       "href": "/ranking/sauce-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:saucepan-price",
+      "kind": "ranking",
+      "key": "saucepan-price",
+      "title": "鍋の価格",
+      "href": "/ranking/saucepan-price",
+      "published": false
     },
     {
       "id": "ranking:saury-consumption-expenditure",
@@ -10394,6 +11810,14 @@
       "published": true
     },
     {
+      "id": "ranking:scallop-price",
+      "kind": "ranking",
+      "key": "scallop-price",
+      "title": "ほたて貝の価格",
+      "href": "/ranking/scallop-price",
+      "published": false
+    },
+    {
       "id": "ranking:scarf-consumption-expenditure",
       "kind": "ranking",
       "key": "scarf-consumption-expenditure",
@@ -10442,6 +11866,14 @@
       "published": true
     },
     {
+      "id": "ranking:schizophrenia-average-length-of-stay",
+      "kind": "ranking",
+      "key": "schizophrenia-average-length-of-stay",
+      "title": "統合失調症の平均在院日数",
+      "href": "/ranking/schizophrenia-average-length-of-stay",
+      "published": false
+    },
+    {
       "id": "ranking:school-bag-consumption-expenditure",
       "kind": "ranking",
       "key": "school-bag-consumption-expenditure",
@@ -10456,6 +11888,14 @@
       "title": "通学用かばん購入数量",
       "href": "/ranking/school-bag-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:school-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "school-building-floor-area-starts",
+      "title": "学校の校舎の着工床面積",
+      "href": "/ranking/school-building-floor-area-starts",
+      "published": false
     },
     {
       "id": "ranking:school-counselor-regular-placement-rate-elementary",
@@ -10586,6 +12026,14 @@
       "published": true
     },
     {
+      "id": "ranking:scissors-price",
+      "kind": "ranking",
+      "key": "scissors-price",
+      "title": "はさみの価格",
+      "href": "/ranking/scissors-price",
+      "published": false
+    },
+    {
       "id": "ranking:sea-bream-consumption-expenditure",
       "kind": "ranking",
       "key": "sea-bream-consumption-expenditure",
@@ -10600,6 +12048,14 @@
       "title": "たい消費量",
       "href": "/ranking/sea-bream-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:sea-bream-price",
+      "kind": "ranking",
+      "key": "sea-bream-price",
+      "title": "たいの価格",
+      "href": "/ranking/sea-bream-price",
+      "published": false
     },
     {
       "id": "ranking:seafood-consumption-expenditure",
@@ -10624,6 +12080,14 @@
       "title": "水産加工場で働く人の数",
       "href": "/ranking/seafood-processing-workers",
       "published": true
+    },
+    {
+      "id": "ranking:seal-certificate-fee",
+      "kind": "ranking",
+      "key": "seal-certificate-fee",
+      "title": "印鑑登録証明の手数料",
+      "href": "/ranking/seal-certificate-fee",
+      "published": false
     },
     {
       "id": "ranking:seamen-insurance-sickness-benefit-amount",
@@ -10778,12 +12242,28 @@
       "published": true
     },
     {
+      "id": "ranking:seasoned-pork-price",
+      "kind": "ranking",
+      "key": "seasoned-pork-price",
+      "title": "味付け肉の価格",
+      "href": "/ranking/seasoned-pork-price",
+      "published": false
+    },
+    {
       "id": "ranking:seasonings-group-consumption-expenditure",
       "kind": "ranking",
       "key": "seasonings-group-consumption-expenditure",
       "title": "調味料消費支出額",
       "href": "/ranking/seasonings-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:seat-cushion-price",
+      "kind": "ranking",
+      "key": "seat-cushion-price",
+      "title": "シートクッションの価格",
+      "href": "/ranking/seat-cushion-price",
+      "published": false
     },
     {
       "id": "ranking:secondary-activity-avg-time-employed-female",
@@ -11114,6 +12594,14 @@
       "published": true
     },
     {
+      "id": "ranking:secretary-annual-income",
+      "kind": "ranking",
+      "key": "secretary-annual-income",
+      "title": "秘書の平均年収",
+      "href": "/ranking/secretary-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:securities-balance",
       "kind": "ranking",
       "key": "securities-balance",
@@ -11162,6 +12650,14 @@
       "published": true
     },
     {
+      "id": "ranking:seismic-diagnosis-owner-home-rate",
+      "kind": "ranking",
+      "key": "seismic-diagnosis-owner-home-rate",
+      "title": "耐震診断をした持ち家の割合",
+      "href": "/ranking/seismic-diagnosis-owner-home-rate",
+      "published": false
+    },
+    {
       "id": "ranking:seismic-retrofit-owner-houses-since-2014",
       "kind": "ranking",
       "key": "seismic-retrofit-owner-houses-since-2014",
@@ -11208,6 +12704,14 @@
       "title": "自主財源の割合",
       "href": "/ranking/self-financing-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:self-service-cafe-coffee-price",
+      "kind": "ranking",
+      "key": "self-service-cafe-coffee-price",
+      "title": "セルフサービス店のコーヒーの価格",
+      "href": "/ranking/self-service-cafe-coffee-price",
+      "published": false
     },
     {
       "id": "ranking:self-service-store-count",
@@ -11290,6 +12794,22 @@
       "published": false
     },
     {
+      "id": "ranking:senbei-price",
+      "kind": "ranking",
+      "key": "senbei-price",
+      "title": "せんべいの価格",
+      "href": "/ranking/senbei-price",
+      "published": false
+    },
+    {
+      "id": "ranking:sencha-green-tea-leaf-price",
+      "kind": "ranking",
+      "key": "sencha-green-tea-leaf-price",
+      "title": "緑茶（煎茶）の価格",
+      "href": "/ranking/sencha-green-tea-leaf-price",
+      "published": false
+    },
+    {
       "id": "ranking:senility-death-count",
       "kind": "ranking",
       "key": "senility-death-count",
@@ -11320,6 +12840,22 @@
       "title": "老人クラブ会員数",
       "href": "/ranking/senior-club-members",
       "published": true
+    },
+    {
+      "id": "ranking:senior-member-households-child-cohabiting-or-nearby-ratio",
+      "kind": "ranking",
+      "key": "senior-member-households-child-cohabiting-or-nearby-ratio",
+      "title": "高齢者のいる世帯で子と同居・近居する割合",
+      "href": "/ranking/senior-member-households-child-cohabiting-or-nearby-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:senior-member-households-child-cohabiting-ratio",
+      "kind": "ranking",
+      "key": "senior-member-households-child-cohabiting-ratio",
+      "title": "高齢者のいる世帯で子と同居する割合",
+      "href": "/ranking/senior-member-households-child-cohabiting-ratio",
+      "published": false
     },
     {
       "id": "ranking:senior-recreation-home-count-per-100k-65plus",
@@ -11360,6 +12896,22 @@
       "title": "老人福祉センター従事者数",
       "href": "/ranking/senior-welfare-center-staff-per-100k-65plus",
       "published": true
+    },
+    {
+      "id": "ranking:sepsis-death-count",
+      "kind": "ranking",
+      "key": "sepsis-death-count",
+      "title": "敗血症による死亡者数",
+      "href": "/ranking/sepsis-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:septic-tank-cleaning-fee",
+      "kind": "ranking",
+      "key": "septic-tank-cleaning-fee",
+      "title": "浄化槽清掃代",
+      "href": "/ranking/septic-tank-cleaning-fee",
+      "published": false
     },
     {
       "id": "ranking:septic-tank-flush-rate",
@@ -11482,6 +13034,14 @@
       "published": true
     },
     {
+      "id": "ranking:sesame-dressing-price",
+      "kind": "ranking",
+      "key": "sesame-dressing-price",
+      "title": "ごまドレッシングの価格",
+      "href": "/ranking/sesame-dressing-price",
+      "published": false
+    },
+    {
       "id": "ranking:severely-disabled-children-facility-capacity",
       "kind": "ranking",
       "key": "severely-disabled-children-facility-capacity",
@@ -11528,6 +13088,14 @@
       "title": "下水道排水区域人口",
       "href": "/ranking/sewerage-drainage-population",
       "published": true
+    },
+    {
+      "id": "ranking:sewerage-fee",
+      "kind": "ranking",
+      "key": "sewerage-fee",
+      "title": "下水道料金",
+      "href": "/ranking/sewerage-fee",
+      "published": false
     },
     {
       "id": "ranking:sewerage-penetration-rate-2012on",
@@ -11618,6 +13186,14 @@
       "published": true
     },
     {
+      "id": "ranking:shampoo-refill-price",
+      "kind": "ranking",
+      "key": "shampoo-refill-price",
+      "title": "シャンプーの価格",
+      "href": "/ranking/shampoo-refill-price",
+      "published": false
+    },
+    {
       "id": "ranking:share-of-national-population",
       "kind": "ranking",
       "key": "share-of-national-population",
@@ -11648,6 +13224,14 @@
       "title": "同居世帯数",
       "href": "/ranking/sharing-households",
       "published": true
+    },
+    {
+      "id": "ranking:sheet-metal-worker-annual-income",
+      "kind": "ranking",
+      "key": "sheet-metal-worker-annual-income",
+      "title": "板金の作業者の平均年収",
+      "href": "/ranking/sheet-metal-worker-annual-income",
+      "published": false
     },
     {
       "id": "ranking:sheets-consumption-expenditure",
@@ -11714,6 +13298,22 @@
       "published": true
     },
     {
+      "id": "ranking:shimeji-mushroom-price",
+      "kind": "ranking",
+      "key": "shimeji-mushroom-price",
+      "title": "しめじの価格",
+      "href": "/ranking/shimeji-mushroom-price",
+      "published": false
+    },
+    {
+      "id": "ranking:shine-muscat-grape-price",
+      "kind": "ranking",
+      "key": "shine-muscat-grape-price",
+      "title": "シャインマスカット（ぶどう）の価格",
+      "href": "/ranking/shine-muscat-grape-price",
+      "published": false
+    },
+    {
       "id": "ranking:shinkansen-station-over-30km-population-share",
       "kind": "ranking",
       "key": "shinkansen-station-over-30km-population-share",
@@ -11730,12 +13330,44 @@
       "published": true
     },
     {
+      "id": "ranking:shinto-teacher-count",
+      "kind": "ranking",
+      "key": "shinto-teacher-count",
+      "title": "神道系の宗教教師の数",
+      "href": "/ranking/shinto-teacher-count",
+      "published": false
+    },
+    {
+      "id": "ranking:shiranui-citrus-price",
+      "kind": "ranking",
+      "key": "shiranui-citrus-price",
+      "title": "しらぬひの価格",
+      "href": "/ranking/shiranui-citrus-price",
+      "published": false
+    },
+    {
+      "id": "ranking:shirasu-boshi-price",
+      "kind": "ranking",
+      "key": "shirasu-boshi-price",
+      "title": "しらす干しの価格",
+      "href": "/ranking/shirasu-boshi-price",
+      "published": false
+    },
+    {
       "id": "ranking:shirts-sweaters-group-consumption-expenditure",
       "kind": "ranking",
       "key": "shirts-sweaters-group-consumption-expenditure",
       "title": "シャツ・セーター類消費支出額",
       "href": "/ranking/shirts-sweaters-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:shishamo-price",
+      "kind": "ranking",
+      "key": "shishamo-price",
+      "title": "ししゃもの価格",
+      "href": "/ranking/shishamo-price",
+      "published": false
     },
     {
       "id": "ranking:shochu-consumption-expenditure",
@@ -11759,6 +13391,14 @@
       "key": "shochu-license-count",
       "title": "単式蒸留焼酎の製造免許場の数",
       "href": "/ranking/shochu-license-count",
+      "published": false
+    },
+    {
+      "id": "ranking:shochu-price",
+      "kind": "ranking",
+      "key": "shochu-price",
+      "title": "焼酎の価格",
+      "href": "/ranking/shochu-price",
       "published": false
     },
     {
@@ -11928,6 +13568,14 @@
       "title": "兼業従事者数",
       "href": "/ranking/side-job-workers-mainly-self-employed-commercial-farms",
       "published": true
+    },
+    {
+      "id": "ranking:simmered-kintoki-beans-price",
+      "kind": "ranking",
+      "key": "simmered-kintoki-beans-price",
+      "title": "金時豆の煮豆の価格",
+      "href": "/ranking/simmered-kintoki-beans-price",
+      "published": false
     },
     {
       "id": "ranking:simple-life-insurance-contract-amount-per-contract",
@@ -12426,6 +14074,30 @@
       "published": true
     },
     {
+      "id": "ranking:sjogren-syndrome-recipient-count",
+      "kind": "ranking",
+      "key": "sjogren-syndrome-recipient-count",
+      "title": "シェーグレン症候群の受給者数",
+      "href": "/ranking/sjogren-syndrome-recipient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:skin-cancer-death-count",
+      "kind": "ranking",
+      "key": "skin-cancer-death-count",
+      "title": "皮膚がんによる死亡者数",
+      "href": "/ranking/skin-cancer-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:skin-disease-death-count",
+      "kind": "ranking",
+      "key": "skin-disease-death-count",
+      "title": "皮膚の病気による死亡者数",
+      "href": "/ranking/skin-disease-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:skin-lotion-consumption-expenditure",
       "kind": "ranking",
       "key": "skin-lotion-consumption-expenditure",
@@ -12440,6 +14112,14 @@
       "title": "外傷・皮膚病薬消費支出額",
       "href": "/ranking/skin-medicine-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:skin-medicine-price",
+      "kind": "ranking",
+      "key": "skin-medicine-price",
+      "title": "皮膚病薬の価格",
+      "href": "/ranking/skin-medicine-price",
+      "published": false
     },
     {
       "id": "ranking:skin-milk-consumption-expenditure",
@@ -12464,6 +14144,14 @@
       "title": "スカート購入数量",
       "href": "/ranking/skirt-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:slaughterhouse-count",
+      "kind": "ranking",
+      "key": "slaughterhouse-count",
+      "title": "と畜場の数",
+      "href": "/ranking/slaughterhouse-count",
+      "published": false
     },
     {
       "id": "ranking:sleep-avg-time-female",
@@ -12520,6 +14208,30 @@
       "title": "睡眠が6時間未満の人の割合",
       "href": "/ranking/sleep-under-6hours-rate-12plus",
       "published": true
+    },
+    {
+      "id": "ranking:sliced-cheese-domestic-price",
+      "kind": "ranking",
+      "key": "sliced-cheese-domestic-price",
+      "title": "国産チーズの価格",
+      "href": "/ranking/sliced-cheese-domestic-price",
+      "published": false
+    },
+    {
+      "id": "ranking:sliced-roast-pork-price",
+      "kind": "ranking",
+      "key": "sliced-roast-pork-price",
+      "title": "焼豚の価格",
+      "href": "/ranking/sliced-roast-pork-price",
+      "published": false
+    },
+    {
+      "id": "ranking:slippers-price",
+      "kind": "ranking",
+      "key": "slippers-price",
+      "title": "スリッパの価格",
+      "href": "/ranking/slippers-price",
+      "published": false
     },
     {
       "id": "ranking:sloping-land-population-share",
@@ -12666,6 +14378,14 @@
       "published": true
     },
     {
+      "id": "ranking:soba-eating-out-price",
+      "kind": "ranking",
+      "key": "soba-eating-out-price",
+      "title": "外食の日本そばの価格",
+      "href": "/ranking/soba-eating-out-price",
+      "published": false
+    },
+    {
       "id": "ranking:soba-harvest-volume",
       "kind": "ranking",
       "key": "soba-harvest-volume",
@@ -12680,6 +14400,14 @@
       "title": "日本そば・うどん消費支出額",
       "href": "/ranking/soba-udon-dining-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:social-dance-lesson-fee",
+      "kind": "ranking",
+      "key": "social-dance-lesson-fee",
+      "title": "社交ダンス教室の講習料",
+      "href": "/ranking/social-dance-lesson-fee",
+      "published": false
     },
     {
       "id": "ranking:social-education-expense-municipal",
@@ -12786,6 +14514,14 @@
       "published": true
     },
     {
+      "id": "ranking:social-welfare-care-floor-area-starts",
+      "kind": "ranking",
+      "key": "social-welfare-care-floor-area-starts",
+      "title": "福祉・介護施設の着工床面積",
+      "href": "/ranking/social-welfare-care-floor-area-starts",
+      "published": false
+    },
+    {
       "id": "ranking:social-welfare-expenditure-ratio-pref-finance",
       "kind": "ranking",
       "key": "social-welfare-expenditure-ratio-pref-finance",
@@ -12871,6 +14607,14 @@
       "key": "socializing-avg-time-male-nonworking",
       "title": "交際・付き合いの平均時間",
       "href": "/ranking/socializing-avg-time-male-nonworking",
+      "published": false
+    },
+    {
+      "id": "ranking:sofa-price",
+      "kind": "ranking",
+      "key": "sofa-price",
+      "title": "ソファの価格",
+      "href": "/ranking/sofa-price",
       "published": false
     },
     {
@@ -12962,6 +14706,22 @@
       "published": true
     },
     {
+      "id": "ranking:somen-noodles-price",
+      "kind": "ranking",
+      "key": "somen-noodles-price",
+      "title": "そうめんの価格",
+      "href": "/ranking/somen-noodles-price",
+      "published": false
+    },
+    {
+      "id": "ranking:soy-milk-price",
+      "kind": "ranking",
+      "key": "soy-milk-price",
+      "title": "豆乳の価格",
+      "href": "/ranking/soy-milk-price",
+      "published": false
+    },
+    {
       "id": "ranking:soy-products-group-consumption-expenditure",
       "kind": "ranking",
       "key": "soy-products-group-consumption-expenditure",
@@ -12986,12 +14746,28 @@
       "published": true
     },
     {
+      "id": "ranking:soy-sauce-price",
+      "kind": "ranking",
+      "key": "soy-sauce-price",
+      "title": "しょう油の価格",
+      "href": "/ranking/soy-sauce-price",
+      "published": false
+    },
+    {
       "id": "ranking:soybean-harvest-volume",
       "kind": "ranking",
       "key": "soybean-harvest-volume",
       "title": "大豆の収穫量",
       "href": "/ranking/soybean-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:spaghetti-price",
+      "kind": "ranking",
+      "key": "spaghetti-price",
+      "title": "スパゲッティの価格",
+      "href": "/ranking/spaghetti-price",
+      "published": false
     },
     {
       "id": "ranking:special-income-worker-households",
@@ -13218,6 +14994,14 @@
       "published": true
     },
     {
+      "id": "ranking:specialized-cooperation-pharmacy-count",
+      "kind": "ranking",
+      "key": "specialized-cooperation-pharmacy-count",
+      "title": "専門医療機関連携薬局の数",
+      "href": "/ranking/specialized-cooperation-pharmacy-count",
+      "published": false
+    },
+    {
       "id": "ranking:specialized-school-count",
       "kind": "ranking",
       "key": "specialized-school-count",
@@ -13306,6 +15090,30 @@
       "published": true
     },
     {
+      "id": "ranking:spinach-price",
+      "kind": "ranking",
+      "key": "spinach-price",
+      "title": "ほうれんそうの価格",
+      "href": "/ranking/spinach-price",
+      "published": false
+    },
+    {
+      "id": "ranking:spinal-muscular-atrophy-death-count",
+      "kind": "ranking",
+      "key": "spinal-muscular-atrophy-death-count",
+      "title": "脊髄性筋萎縮症や関連する病気による死亡者数",
+      "href": "/ranking/spinal-muscular-atrophy-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:spinocerebellar-degeneration-recipient-count",
+      "kind": "ranking",
+      "key": "spinocerebellar-degeneration-recipient-count",
+      "title": "脊髄小脳変性症の受給者数",
+      "href": "/ranking/spinocerebellar-degeneration-recipient-count",
+      "published": false
+    },
+    {
       "id": "ranking:sports-annual-participation-rate-10plus",
       "kind": "ranking",
       "key": "sports-annual-participation-rate-10plus",
@@ -13376,6 +15184,14 @@
       "title": "スポーツドリンク消費支出額",
       "href": "/ranking/sports-drink-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:sports-drink-price",
+      "kind": "ranking",
+      "key": "sports-drink-price",
+      "title": "スポーツドリンクの価格",
+      "href": "/ranking/sports-drink-price",
+      "published": false
     },
     {
       "id": "ranking:sports-facility-count",
@@ -13650,6 +15466,14 @@
       "published": true
     },
     {
+      "id": "ranking:spring-summer-skirt-price",
+      "kind": "ranking",
+      "key": "spring-summer-skirt-price",
+      "title": "スカートの価格",
+      "href": "/ranking/spring-summer-skirt-price",
+      "published": false
+    },
+    {
       "id": "ranking:squid-consumption-expenditure",
       "kind": "ranking",
       "key": "squid-consumption-expenditure",
@@ -13664,6 +15488,14 @@
       "title": "いか消費量",
       "href": "/ranking/squid-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:squid-price",
+      "kind": "ranking",
+      "key": "squid-price",
+      "title": "いかの価格",
+      "href": "/ranking/squid-price",
+      "published": false
     },
     {
       "id": "ranking:ss-pollution-load",
@@ -13938,6 +15770,14 @@
       "published": true
     },
     {
+      "id": "ranking:sterilization-surgery-count",
+      "kind": "ranking",
+      "key": "sterilization-surgery-count",
+      "title": "不妊手術の件数",
+      "href": "/ranking/sterilization-surgery-count",
+      "published": false
+    },
+    {
       "id": "ranking:stillbirth-rate",
       "kind": "ranking",
       "key": "stillbirth-rate",
@@ -13970,6 +15810,22 @@
       "published": true
     },
     {
+      "id": "ranking:stomach-cancer-average-length-of-stay",
+      "kind": "ranking",
+      "key": "stomach-cancer-average-length-of-stay",
+      "title": "胃がんの平均在院日数",
+      "href": "/ranking/stomach-cancer-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:stomach-cancer-death-count",
+      "kind": "ranking",
+      "key": "stomach-cancer-death-count",
+      "title": "胃がんによる死亡者数",
+      "href": "/ranking/stomach-cancer-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:stomach-cancer-screening-rate-40plus",
       "kind": "ranking",
       "key": "stomach-cancer-screening-rate-40plus",
@@ -13994,6 +15850,22 @@
       "published": true
     },
     {
+      "id": "ranking:storage-case-price",
+      "kind": "ranking",
+      "key": "storage-case-price",
+      "title": "収納ケースの価格",
+      "href": "/ranking/storage-case-price",
+      "published": false
+    },
+    {
+      "id": "ranking:store-floor-area-starts",
+      "kind": "ranking",
+      "key": "store-floor-area-starts",
+      "title": "店舗の着工床面積",
+      "href": "/ranking/store-floor-area-starts",
+      "published": false
+    },
+    {
       "id": "ranking:strawberry-consumption-expenditure",
       "kind": "ranking",
       "key": "strawberry-consumption-expenditure",
@@ -14016,6 +15888,46 @@
       "title": "いちごの収穫量",
       "href": "/ranking/strawberry-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:strawberry-jam-price",
+      "kind": "ranking",
+      "key": "strawberry-jam-price",
+      "title": "いちごジャムの価格",
+      "href": "/ranking/strawberry-jam-price",
+      "published": false
+    },
+    {
+      "id": "ranking:strawberry-price",
+      "kind": "ranking",
+      "key": "strawberry-price",
+      "title": "いちごの価格",
+      "href": "/ranking/strawberry-price",
+      "published": false
+    },
+    {
+      "id": "ranking:strawberry-shortcake-price",
+      "kind": "ranking",
+      "key": "strawberry-shortcake-price",
+      "title": "いちごショートケーキの価格",
+      "href": "/ranking/strawberry-shortcake-price",
+      "published": false
+    },
+    {
+      "id": "ranking:stray-dog-impoundment-count",
+      "kind": "ranking",
+      "key": "stray-dog-impoundment-count",
+      "title": "抑留された徘徊犬の数",
+      "href": "/ranking/stray-dog-impoundment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:stray-dog-return-count",
+      "kind": "ranking",
+      "key": "stray-dog-return-count",
+      "title": "飼い主に返還された徘徊犬の数",
+      "href": "/ranking/stray-dog-return-count",
+      "published": false
     },
     {
       "id": "ranking:stress-or-worry-rate-12plus",
@@ -14064,6 +15976,14 @@
       "title": "書斎・学習用机・椅子消費支出額",
       "href": "/ranking/study-desk-chair-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:study-desk-price",
+      "kind": "ranking",
+      "key": "study-desk-price",
+      "title": "学習用机の価格",
+      "href": "/ranking/study-desk-price",
+      "published": false
     },
     {
       "id": "ranking:study-materials-consumption-expenditure",
@@ -14154,6 +16074,14 @@
       "published": true
     },
     {
+      "id": "ranking:subarachnoid-hemorrhage-death-count",
+      "kind": "ranking",
+      "key": "subarachnoid-hemorrhage-death-count",
+      "title": "くも膜下出血による死亡者数",
+      "href": "/ranking/subarachnoid-hemorrhage-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:subcontractor-completed-construction",
       "kind": "ranking",
       "key": "subcontractor-completed-construction",
@@ -14210,6 +16138,14 @@
       "published": true
     },
     {
+      "id": "ranking:suffocation-death-count",
+      "kind": "ranking",
+      "key": "suffocation-death-count",
+      "title": "窒息事故による死亡者数",
+      "href": "/ranking/suffocation-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:sugar-consumption-expenditure",
       "kind": "ranking",
       "key": "sugar-consumption-expenditure",
@@ -14224,6 +16160,14 @@
       "title": "砂糖消費量",
       "href": "/ranking/sugar-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:sugar-price",
+      "kind": "ranking",
+      "key": "sugar-price",
+      "title": "砂糖の価格",
+      "href": "/ranking/sugar-price",
+      "published": false
     },
     {
       "id": "ranking:suicide-count",
@@ -14258,6 +16202,14 @@
       "published": false
     },
     {
+      "id": "ranking:suitcase-price",
+      "kind": "ranking",
+      "key": "suitcase-price",
+      "title": "スーツケースの価格",
+      "href": "/ranking/suitcase-price",
+      "published": false
+    },
+    {
       "id": "ranking:sunshine-hours-annual",
       "kind": "ranking",
       "key": "sunshine-hours-annual",
@@ -14280,6 +16232,14 @@
       "title": "補習教育消費支出額",
       "href": "/ranking/supplementary-education-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:survey-engineer-annual-income",
+      "kind": "ranking",
+      "key": "survey-engineer-annual-income",
+      "title": "測量技術者の平均年収",
+      "href": "/ranking/survey-engineer-annual-income",
+      "published": false
     },
     {
       "id": "ranking:sushi-dining-consumption-expenditure",
@@ -14330,6 +16290,14 @@
       "published": true
     },
     {
+      "id": "ranking:sweet-potato-price",
+      "kind": "ranking",
+      "key": "sweet-potato-price",
+      "title": "さつまいもの価格",
+      "href": "/ranking/sweet-potato-price",
+      "published": false
+    },
+    {
       "id": "ranking:swimming-pool-count-private",
       "kind": "ranking",
       "key": "swimming-pool-count-private",
@@ -14354,6 +16322,30 @@
       "published": true
     },
     {
+      "id": "ranking:system-kitchen-price",
+      "kind": "ranking",
+      "key": "system-kitchen-price",
+      "title": "システムキッチンの価格",
+      "href": "/ranking/system-kitchen-price",
+      "published": false
+    },
+    {
+      "id": "ranking:systemic-lupus-erythematosus-recipient-count",
+      "kind": "ranking",
+      "key": "systemic-lupus-erythematosus-recipient-count",
+      "title": "全身性エリテマトーデスの受給者数",
+      "href": "/ranking/systemic-lupus-erythematosus-recipient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:systemic-sclerosis-recipient-count",
+      "kind": "ranking",
+      "key": "systemic-sclerosis-recipient-count",
+      "title": "全身性強皮症の受給者数",
+      "href": "/ranking/systemic-sclerosis-recipient-count",
+      "published": false
+    },
+    {
       "id": "ranking:table-salt-consumption-expenditure",
       "kind": "ranking",
       "key": "table-salt-consumption-expenditure",
@@ -14368,6 +16360,14 @@
       "title": "食塩消費量",
       "href": "/ranking/table-salt-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:table-salt-price",
+      "kind": "ranking",
+      "key": "table-salt-price",
+      "title": "食塩の価格",
+      "href": "/ranking/table-salt-price",
+      "published": false
     },
     {
       "id": "ranking:table-sofa-consumption-expenditure",
@@ -14410,6 +16410,30 @@
       "published": true
     },
     {
+      "id": "ranking:takuan-pickle-price",
+      "kind": "ranking",
+      "key": "takuan-pickle-price",
+      "title": "たくあん漬の価格",
+      "href": "/ranking/takuan-pickle-price",
+      "published": false
+    },
+    {
+      "id": "ranking:tarako-price",
+      "kind": "ranking",
+      "key": "tarako-price",
+      "title": "たらこの価格",
+      "href": "/ranking/tarako-price",
+      "published": false
+    },
+    {
+      "id": "ranking:taranome-production",
+      "kind": "ranking",
+      "key": "taranome-production",
+      "title": "たらの芽の生産量",
+      "href": "/ranking/taranome-production",
+      "published": false
+    },
+    {
       "id": "ranking:taro-consumption-expenditure",
       "kind": "ranking",
       "key": "taro-consumption-expenditure",
@@ -14432,6 +16456,14 @@
       "title": "さといもの収穫量",
       "href": "/ranking/taro-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:taro-price",
+      "kind": "ranking",
+      "key": "taro-price",
+      "title": "さといもの価格",
+      "href": "/ranking/taro-price",
+      "published": false
     },
     {
       "id": "ranking:tatami-per-dwelling",
@@ -14594,6 +16626,14 @@
       "published": true
     },
     {
+      "id": "ranking:tatami-resurfacing-fee",
+      "kind": "ranking",
+      "key": "tatami-resurfacing-fee",
+      "title": "畳の表替え代",
+      "href": "/ranking/tatami-resurfacing-fee",
+      "published": false
+    },
+    {
       "id": "ranking:taxable-income-total",
       "kind": "ranking",
       "key": "taxable-income-total",
@@ -14616,6 +16656,14 @@
       "title": "タクシー代消費支出額",
       "href": "/ranking/taxi-fare-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:taxi-fare-fee",
+      "kind": "ranking",
+      "key": "taxi-fare-fee",
+      "title": "タクシーの料金",
+      "href": "/ranking/taxi-fare-fee",
+      "published": false
     },
     {
       "id": "ranking:taxpayer-count-equal",
@@ -14656,6 +16704,22 @@
       "title": "茶類消費支出額",
       "href": "/ranking/tea-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:telepathology-clinic-count",
+      "kind": "ranking",
+      "key": "telepathology-clinic-count",
+      "title": "遠隔病理診断をする診療所数",
+      "href": "/ranking/telepathology-clinic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:telephone-response-clerk-annual-income",
+      "kind": "ranking",
+      "key": "telephone-response-clerk-annual-income",
+      "title": "電話オペレーターの平均年収",
+      "href": "/ranking/telephone-response-clerk-annual-income",
+      "published": false
     },
     {
       "id": "ranking:telephone-subscription-count",
@@ -14722,6 +16786,14 @@
       "published": true
     },
     {
+      "id": "ranking:tendon-eating-out-price",
+      "kind": "ranking",
+      "key": "tendon-eating-out-price",
+      "title": "外食の天丼の価格",
+      "href": "/ranking/tendon-eating-out-price",
+      "published": false
+    },
+    {
       "id": "ranking:tennis-court-count-private",
       "kind": "ranking",
       "key": "tennis-court-count-private",
@@ -14736,6 +16808,14 @@
       "title": "テニスコート数（公共）",
       "href": "/ranking/tennis-court-public",
       "published": true
+    },
+    {
+      "id": "ranking:tennis-racket-price",
+      "kind": "ranking",
+      "key": "tennis-racket-price",
+      "title": "テニスラケットの価格",
+      "href": "/ranking/tennis-racket-price",
+      "published": false
     },
     {
       "id": "ranking:tertiary-activity-avg-time-employed-female",
@@ -14992,6 +17072,46 @@
       "title": "教科書消費支出額",
       "href": "/ranking/textbooks-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:textile-apparel-worker-annual-income",
+      "kind": "ranking",
+      "key": "textile-apparel-worker-annual-income",
+      "title": "紡織・衣服の製造作業者の平均年収",
+      "href": "/ranking/textile-apparel-worker-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:textile-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "textile-manufacturing-employee-count",
+      "title": "繊維工業の従業者数",
+      "href": "/ranking/textile-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:textile-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "textile-manufacturing-establishment-count",
+      "title": "繊維工業の事業所数",
+      "href": "/ranking/textile-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:textile-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "textile-manufacturing-shipment-amount",
+      "title": "繊維工業の出荷額",
+      "href": "/ranking/textile-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:textile-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "textile-manufacturing-value-added",
+      "title": "繊維工業の付加価値額",
+      "href": "/ranking/textile-manufacturing-value-added",
+      "published": false
     },
     {
       "id": "ranking:theater-music-hall",
@@ -15362,6 +17482,14 @@
       "published": false
     },
     {
+      "id": "ranking:thick-worcestershire-sauce-price",
+      "kind": "ranking",
+      "key": "thick-worcestershire-sauce-price",
+      "title": "濃厚ソースの価格",
+      "href": "/ranking/thick-worcestershire-sauce-price",
+      "published": false
+    },
+    {
       "id": "ranking:three-generation-household-members",
       "kind": "ranking",
       "key": "three-generation-household-members",
@@ -15376,6 +17504,14 @@
       "title": "軽自動車台数",
       "href": "/ranking/three-wheeled-light-vehicle-count",
       "published": true
+    },
+    {
+      "id": "ranking:throat-lozenge-candy-price",
+      "kind": "ranking",
+      "key": "throat-lozenge-candy-price",
+      "title": "のど飴の価格",
+      "href": "/ranking/throat-lozenge-candy-price",
+      "published": false
     },
     {
       "id": "ranking:tissue-paper-consumption-expenditure",
@@ -15418,12 +17554,36 @@
       "published": true
     },
     {
+      "id": "ranking:tofu-price",
+      "kind": "ranking",
+      "key": "tofu-price",
+      "title": "豆腐の価格",
+      "href": "/ranking/tofu-price",
+      "published": false
+    },
+    {
       "id": "ranking:toilet-paper-consumption-expenditure",
       "kind": "ranking",
       "key": "toilet-paper-consumption-expenditure",
       "title": "トイレットペーパー消費支出額",
       "href": "/ranking/toilet-paper-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:toilet-paper-price",
+      "kind": "ranking",
+      "key": "toilet-paper-price",
+      "title": "トイレットペーパーの価格",
+      "href": "/ranking/toilet-paper-price",
+      "published": false
+    },
+    {
+      "id": "ranking:toilet-plumbing-repair-fee",
+      "kind": "ranking",
+      "key": "toilet-plumbing-repair-fee",
+      "title": "水道工事費",
+      "href": "/ranking/toilet-plumbing-repair-fee",
+      "published": false
     },
     {
       "id": "ranking:toll-road-fee-consumption-expenditure",
@@ -15458,6 +17618,22 @@
       "published": true
     },
     {
+      "id": "ranking:tomato-price",
+      "kind": "ranking",
+      "key": "tomato-price",
+      "title": "トマトの価格",
+      "href": "/ranking/tomato-price",
+      "published": false
+    },
+    {
+      "id": "ranking:tonkatsu-set-eating-out-price",
+      "kind": "ranking",
+      "key": "tonkatsu-set-eating-out-price",
+      "title": "外食の豚カツ定食の価格",
+      "href": "/ranking/tonkatsu-set-eating-out-price",
+      "published": false
+    },
+    {
       "id": "ranking:toothbrush-consumption-expenditure",
       "kind": "ranking",
       "key": "toothbrush-consumption-expenditure",
@@ -15466,12 +17642,28 @@
       "published": true
     },
     {
+      "id": "ranking:toothbrush-price",
+      "kind": "ranking",
+      "key": "toothbrush-price",
+      "title": "歯ブラシの価格",
+      "href": "/ranking/toothbrush-price",
+      "published": false
+    },
+    {
       "id": "ranking:toothpaste-consumption-expenditure",
       "kind": "ranking",
       "key": "toothpaste-consumption-expenditure",
       "title": "歯磨き消費支出額",
       "href": "/ranking/toothpaste-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:toothpaste-price",
+      "kind": "ranking",
+      "key": "toothpaste-price",
+      "title": "歯磨き粉の価格",
+      "href": "/ranking/toothpaste-price",
+      "published": false
     },
     {
       "id": "ranking:total-administrative-investment",
@@ -15786,6 +17978,30 @@
       "published": false
     },
     {
+      "id": "ranking:tourist-farm-count",
+      "kind": "ranking",
+      "key": "tourist-farm-count",
+      "title": "観光農園の数",
+      "href": "/ranking/tourist-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:tourist-farm-sales",
+      "kind": "ranking",
+      "key": "tourist-farm-sales",
+      "title": "観光農園の売上",
+      "href": "/ranking/tourist-farm-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:tourist-farm-sales-per-farm",
+      "kind": "ranking",
+      "key": "tourist-farm-sales-per-farm",
+      "title": "観光農園1経営体当たりの売上",
+      "href": "/ranking/tourist-farm-sales-per-farm",
+      "published": false
+    },
+    {
       "id": "ranking:towel-consumption-expenditure",
       "kind": "ranking",
       "key": "towel-consumption-expenditure",
@@ -15794,12 +18010,28 @@
       "published": true
     },
     {
+      "id": "ranking:towel-price",
+      "kind": "ranking",
+      "key": "towel-price",
+      "title": "タオルの価格",
+      "href": "/ranking/towel-price",
+      "published": false
+    },
+    {
       "id": "ranking:town-and-village-count",
       "kind": "ranking",
       "key": "town-and-village-count",
       "title": "町村数",
       "href": "/ranking/town-and-village-count",
       "published": true
+    },
+    {
+      "id": "ranking:toy-car-price",
+      "kind": "ranking",
+      "key": "toy-car-price",
+      "title": "ミニカーの価格",
+      "href": "/ranking/toy-car-price",
+      "published": false
     },
     {
       "id": "ranking:toys-group-consumption-expenditure",
@@ -16042,6 +18274,14 @@
       "published": true
     },
     {
+      "id": "ranking:training-pants-price",
+      "kind": "ranking",
+      "key": "training-pants-price",
+      "title": "トレーニングパンツの価格",
+      "href": "/ranking/training-pants-price",
+      "published": false
+    },
+    {
       "id": "ranking:transfers-in-municipal",
       "kind": "ranking",
       "key": "transfers-in-municipal",
@@ -16138,12 +18378,60 @@
       "published": true
     },
     {
+      "id": "ranking:transport-equipment-engineer-annual-income",
+      "kind": "ranking",
+      "key": "transport-equipment-engineer-annual-income",
+      "title": "輸送用機器技術者の平均年収",
+      "href": "/ranking/transport-equipment-engineer-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:transport-equipment-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "transport-equipment-manufacturing-employee-count",
+      "title": "輸送用機械製造業の従業者数",
+      "href": "/ranking/transport-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:transport-equipment-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "transport-equipment-manufacturing-establishment-count",
+      "title": "輸送用機械製造業の事業所数",
+      "href": "/ranking/transport-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:transport-equipment-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "transport-equipment-manufacturing-shipment-amount",
+      "title": "輸送用機械製造業の出荷額",
+      "href": "/ranking/transport-equipment-manufacturing-shipment-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:transport-equipment-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "transport-equipment-manufacturing-value-added",
+      "title": "輸送用機械製造業の付加価値額",
+      "href": "/ranking/transport-equipment-manufacturing-value-added",
+      "published": false
+    },
+    {
       "id": "ranking:transport-machine-operation-workers-from2010",
       "kind": "ranking",
       "key": "transport-machine-operation-workers-from2010",
       "title": "輸送・機械運転従事者数",
       "href": "/ranking/transport-machine-operation-workers-from2010",
       "published": true
+    },
+    {
+      "id": "ranking:transport-postal-clerk-annual-income",
+      "kind": "ranking",
+      "key": "transport-postal-clerk-annual-income",
+      "title": "運輸・郵便事務員の平均年収",
+      "href": "/ranking/transport-postal-clerk-annual-income",
+      "published": false
     },
     {
       "id": "ranking:transport-postal-private-employees",
@@ -16666,6 +18954,14 @@
       "published": true
     },
     {
+      "id": "ranking:tuna-sashimi-price",
+      "kind": "ranking",
+      "key": "tuna-sashimi-price",
+      "title": "まぐろの価格",
+      "href": "/ranking/tuna-sashimi-price",
+      "published": false
+    },
+    {
       "id": "ranking:turnip-harvest-volume",
       "kind": "ranking",
       "key": "turnip-harvest-volume",
@@ -16682,6 +18978,14 @@
       "published": true
     },
     {
+      "id": "ranking:two-by-four-housing-starts",
+      "kind": "ranking",
+      "key": "two-by-four-housing-starts",
+      "title": "ツーバイフォー住宅の着工戸数",
+      "href": "/ranking/two-by-four-housing-starts",
+      "published": false
+    },
+    {
       "id": "ranking:two-wheeled-light-vehicle-count",
       "kind": "ranking",
       "key": "two-wheeled-light-vehicle-count",
@@ -16696,6 +19000,14 @@
       "title": "Uターン率",
       "href": "/ranking/u-turn-rate-by-birth-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:ulcerative-colitis-recipient-count",
+      "kind": "ranking",
+      "key": "ulcerative-colitis-recipient-count",
+      "title": "潰瘍性大腸炎の受給者数",
+      "href": "/ranking/ulcerative-colitis-recipient-count",
+      "published": false
     },
     {
       "id": "ranking:umbrella-consumption-expenditure",
@@ -16720,6 +19032,22 @@
       "title": "梅の収穫量",
       "href": "/ranking/ume-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:umeboshi-price",
+      "kind": "ranking",
+      "key": "umeboshi-price",
+      "title": "梅干しの価格",
+      "href": "/ranking/umeboshi-price",
+      "published": false
+    },
+    {
+      "id": "ranking:unclaimed-grave-reburial-count",
+      "kind": "ranking",
+      "key": "unclaimed-grave-reburial-count",
+      "title": "無縁墓の改葬件数",
+      "href": "/ranking/unclaimed-grave-reburial-count",
+      "published": false
     },
     {
       "id": "ranking:unclassifiable-occupation-workers-from2010",
@@ -16978,6 +19306,14 @@
       "published": true
     },
     {
+      "id": "ranking:unit-bath-price",
+      "kind": "ranking",
+      "key": "unit-bath-price",
+      "title": "システムバスの価格",
+      "href": "/ranking/unit-bath-price",
+      "published": false
+    },
+    {
       "id": "ranking:university-capacity-index",
       "kind": "ranking",
       "key": "university-capacity-index",
@@ -17082,6 +19418,14 @@
       "published": true
     },
     {
+      "id": "ranking:university-lecturer-assistant-professor-annual-income",
+      "kind": "ranking",
+      "key": "university-lecturer-assistant-professor-annual-income",
+      "title": "大学講師・助教の平均年収",
+      "href": "/ranking/university-lecturer-assistant-professor-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:university-new-graduates-unemployment-rate",
       "kind": "ranking",
       "key": "university-new-graduates-unemployment-rate",
@@ -17096,6 +19440,14 @@
       "title": "主な従事先が大学である薬剤師数",
       "href": "/ranking/university-pharmacist-count",
       "published": true
+    },
+    {
+      "id": "ranking:university-prep-school-fee",
+      "kind": "ranking",
+      "key": "university-prep-school-fee",
+      "title": "予備校の授業料",
+      "href": "/ranking/university-prep-school-fee",
+      "published": false
     },
     {
       "id": "ranking:university-professor-annual-income",
@@ -17290,11 +19642,27 @@
       "published": true
     },
     {
+      "id": "ranking:upland-field-utilization-rate",
+      "kind": "ranking",
+      "key": "upland-field-utilization-rate",
+      "title": "畑の耕地利用率",
+      "href": "/ranking/upland-field-utilization-rate",
+      "published": false
+    },
+    {
       "id": "ranking:ur-corporation-rented-dwellings",
       "kind": "ranking",
       "key": "ur-corporation-rented-dwellings",
       "title": "UR・公社の借家数",
       "href": "/ranking/ur-corporation-rented-dwellings",
+      "published": false
+    },
+    {
+      "id": "ranking:ur-rented-home-monthly-rent",
+      "kind": "ranking",
+      "key": "ur-rented-home-monthly-rent",
+      "title": "UR・公社の賃貸住宅の1か月の家賃",
+      "href": "/ranking/ur-rented-home-monthly-rent",
       "published": false
     },
     {
@@ -17448,6 +19816,14 @@
       "title": "有業者数・仕事は従な者",
       "href": "/ranking/usual-workers-secondary-work",
       "published": true
+    },
+    {
+      "id": "ranking:uterine-cancer-death-count",
+      "kind": "ranking",
+      "key": "uterine-cancer-death-count",
+      "title": "子宮がんによる死亡者数",
+      "href": "/ranking/uterine-cancer-death-count",
+      "published": false
     },
     {
       "id": "ranking:utilities-budget-share-kakei",
@@ -17642,6 +20018,30 @@
       "published": true
     },
     {
+      "id": "ranking:vacuum-cleaner-price",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-price",
+      "title": "掃除機の価格",
+      "href": "/ranking/vacuum-cleaner-price",
+      "published": false
+    },
+    {
+      "id": "ranking:valvular-heart-disease-death-count",
+      "kind": "ranking",
+      "key": "valvular-heart-disease-death-count",
+      "title": "心臓弁膜症による死亡者数",
+      "href": "/ranking/valvular-heart-disease-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vanilla-ice-cream-price",
+      "kind": "ranking",
+      "key": "vanilla-ice-cream-price",
+      "title": "バニラアイスクリームの価格",
+      "href": "/ranking/vanilla-ice-cream-price",
+      "published": false
+    },
+    {
       "id": "ranking:vcr-ownership-all-households",
       "kind": "ranking",
       "key": "vcr-ownership-all-households",
@@ -17672,6 +20072,14 @@
       "title": "男性の野菜摂取量（年齢調整値）",
       "href": "/ranking/vegetable-intake-male-age-adjusted",
       "published": true
+    },
+    {
+      "id": "ranking:vegetable-juice-price",
+      "kind": "ranking",
+      "key": "vegetable-juice-price",
+      "title": "野菜ジュースの価格",
+      "href": "/ranking/vegetable-juice-price",
+      "published": false
     },
     {
       "id": "ranking:vegetable-seaweed-tsukudani-consumption-expenditure",
@@ -17714,6 +20122,14 @@
       "published": true
     },
     {
+      "id": "ranking:video-game-software-price",
+      "kind": "ranking",
+      "key": "video-game-software-price",
+      "title": "ゲームソフトの価格",
+      "href": "/ranking/video-game-software-price",
+      "published": false
+    },
+    {
       "id": "ranking:video-recorder-consumption-expenditure",
       "kind": "ranking",
       "key": "video-recorder-consumption-expenditure",
@@ -17754,6 +20170,14 @@
       "published": true
     },
     {
+      "id": "ranking:vinegar-price",
+      "kind": "ranking",
+      "key": "vinegar-price",
+      "title": "酢の価格",
+      "href": "/ranking/vinegar-price",
+      "published": false
+    },
+    {
       "id": "ranking:violence-incidents",
       "kind": "ranking",
       "key": "violence-incidents",
@@ -17786,12 +20210,44 @@
       "published": true
     },
     {
+      "id": "ranking:viral-hepatitis-death-count",
+      "kind": "ranking",
+      "key": "viral-hepatitis-death-count",
+      "title": "ウイルス性肝炎による死亡者数",
+      "href": "/ranking/viral-hepatitis-death-count",
+      "published": false
+    },
+    {
       "id": "ranking:visual-impairment-teachers-public",
       "kind": "ranking",
       "key": "visual-impairment-teachers-public",
       "title": "視覚障害担当教員数",
       "href": "/ranking/visual-impairment-teachers-public",
       "published": true
+    },
+    {
+      "id": "ranking:visually-impaired-massage-practitioner-rate",
+      "kind": "ranking",
+      "key": "visually-impaired-massage-practitioner-rate",
+      "title": "目が見えないあん摩マッサージ指圧師の割合",
+      "href": "/ranking/visually-impaired-massage-practitioner-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:vitamin-b-preparation-price",
+      "kind": "ranking",
+      "key": "vitamin-b-preparation-price",
+      "title": "ビタミン主薬製剤の価格",
+      "href": "/ranking/vitamin-b-preparation-price",
+      "published": false
+    },
+    {
+      "id": "ranking:vitamin-health-supplement-medicine-price",
+      "kind": "ranking",
+      "key": "vitamin-health-supplement-medicine-price",
+      "title": "ビタミン含有保健剤の価格",
+      "href": "/ranking/vitamin-health-supplement-medicine-price",
+      "published": false
     },
     {
       "id": "ranking:vocational-school-consumption-expenditure",
@@ -18202,6 +20658,14 @@
       "published": false
     },
     {
+      "id": "ranking:wagyu-slaughter-count",
+      "kind": "ranking",
+      "key": "wagyu-slaughter-count",
+      "title": "和牛のと畜頭数",
+      "href": "/ranking/wagyu-slaughter-count",
+      "published": false
+    },
+    {
       "id": "ranking:wakame-consumption-expenditure",
       "kind": "ranking",
       "key": "wakame-consumption-expenditure",
@@ -18218,6 +20682,62 @@
       "published": true
     },
     {
+      "id": "ranking:wakame-seaweed-price",
+      "kind": "ranking",
+      "key": "wakame-seaweed-price",
+      "title": "わかめの価格",
+      "href": "/ranking/wakame-seaweed-price",
+      "published": false
+    },
+    {
+      "id": "ranking:wallpaper-replacement-fee",
+      "kind": "ranking",
+      "key": "wallpaper-replacement-fee",
+      "title": "壁紙張替費",
+      "href": "/ranking/wallpaper-replacement-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:warabi-production",
+      "kind": "ranking",
+      "key": "warabi-production",
+      "title": "わらびの生産量",
+      "href": "/ranking/warabi-production",
+      "published": false
+    },
+    {
+      "id": "ranking:warehouse-floor-area-starts",
+      "kind": "ranking",
+      "key": "warehouse-floor-area-starts",
+      "title": "倉庫の着工床面積",
+      "href": "/ranking/warehouse-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:wasabi-paste-price",
+      "kind": "ranking",
+      "key": "wasabi-paste-price",
+      "title": "わさびの価格",
+      "href": "/ranking/wasabi-paste-price",
+      "published": false
+    },
+    {
+      "id": "ranking:wasabi-shipment",
+      "kind": "ranking",
+      "key": "wasabi-shipment",
+      "title": "わさびの出荷量",
+      "href": "/ranking/wasabi-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:washer-dryer-price",
+      "kind": "ranking",
+      "key": "washer-dryer-price",
+      "title": "全自動洗濯乾燥機の価格",
+      "href": "/ranking/washer-dryer-price",
+      "published": false
+    },
+    {
       "id": "ranking:washing-machine-consumption-expenditure",
       "kind": "ranking",
       "key": "washing-machine-consumption-expenditure",
@@ -18232,6 +20752,14 @@
       "title": "電気洗濯機購入数量",
       "href": "/ranking/washing-machine-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:washing-machine-price",
+      "kind": "ranking",
+      "key": "washing-machine-price",
+      "title": "全自動洗濯機の価格",
+      "href": "/ranking/washing-machine-price",
+      "published": false
     },
     {
       "id": "ranking:waste-direct-recycling",
@@ -18354,6 +20882,14 @@
       "published": true
     },
     {
+      "id": "ranking:water-supply-fee",
+      "kind": "ranking",
+      "key": "water-supply-fee",
+      "title": "水道料金",
+      "href": "/ranking/water-supply-fee",
+      "published": false
+    },
+    {
       "id": "ranking:water-supply-population",
       "kind": "ranking",
       "key": "water-supply-population",
@@ -18376,6 +20912,14 @@
       "title": "上水道給水人口比率",
       "href": "/ranking/water-supply-population-ratio-pre2011",
       "published": true
+    },
+    {
+      "id": "ranking:water-wasabi-shipment",
+      "kind": "ranking",
+      "key": "water-wasabi-shipment",
+      "title": "水わさびの出荷量",
+      "href": "/ranking/water-wasabi-shipment",
+      "published": false
     },
     {
       "id": "ranking:watermelon-consumption-expenditure",
@@ -18402,12 +20946,76 @@
       "published": true
     },
     {
+      "id": "ranking:watermelon-price",
+      "kind": "ranking",
+      "key": "watermelon-price",
+      "title": "すいかの価格",
+      "href": "/ranking/watermelon-price",
+      "published": false
+    },
+    {
       "id": "ranking:wedding-expense-consumption-expenditure",
       "kind": "ranking",
       "key": "wedding-expense-consumption-expenditure",
       "title": "婚礼関係費消費支出額",
       "href": "/ranking/wedding-expense-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:weekday-bed-23-or-later-ratio",
+      "kind": "ranking",
+      "key": "weekday-bed-23-or-later-ratio",
+      "title": "平日の夜11時以降に寝る人の割合",
+      "href": "/ranking/weekday-bed-23-or-later-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:weekday-bed-before-22-ratio",
+      "kind": "ranking",
+      "key": "weekday-bed-before-22-ratio",
+      "title": "平日の夜10時より前に寝る人の割合",
+      "href": "/ranking/weekday-bed-before-22-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:weekday-dinner-20-or-later-ratio",
+      "kind": "ranking",
+      "key": "weekday-dinner-20-or-later-ratio",
+      "title": "平日の夜8時以降に夕食を食べ始める人の割合",
+      "href": "/ranking/weekday-dinner-20-or-later-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:weekday-dinner-before-18-ratio",
+      "kind": "ranking",
+      "key": "weekday-dinner-before-18-ratio",
+      "title": "平日の夕方6時より前に夕食を食べ始める人の割合",
+      "href": "/ranking/weekday-dinner-before-18-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:weekday-wake-8-or-later-ratio",
+      "kind": "ranking",
+      "key": "weekday-wake-8-or-later-ratio",
+      "title": "平日の朝8時以降に起きる人の割合",
+      "href": "/ranking/weekday-wake-8-or-later-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:weekday-wake-before-6-ratio",
+      "kind": "ranking",
+      "key": "weekday-wake-before-6-ratio",
+      "title": "平日の朝6時前に起きる人の割合",
+      "href": "/ranking/weekday-wake-before-6-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:welder-annual-income",
+      "kind": "ranking",
+      "key": "welder-annual-income",
+      "title": "溶接工の平均年収",
+      "href": "/ranking/welder-annual-income",
+      "published": false
     },
     {
       "id": "ranking:welfare-commissioner-consultation-count",
@@ -18554,6 +21162,14 @@
       "published": true
     },
     {
+      "id": "ranking:wet-cat-food-price",
+      "kind": "ranking",
+      "key": "wet-cat-food-price",
+      "title": "キャットフードの価格",
+      "href": "/ranking/wet-cat-food-price",
+      "published": false
+    },
+    {
       "id": "ranking:wheat-flour-consumption-expenditure",
       "kind": "ranking",
       "key": "wheat-flour-consumption-expenditure",
@@ -18570,12 +21186,28 @@
       "published": true
     },
     {
+      "id": "ranking:wheat-flour-price",
+      "kind": "ranking",
+      "key": "wheat-flour-price",
+      "title": "小麦粉の価格",
+      "href": "/ranking/wheat-flour-price",
+      "published": false
+    },
+    {
       "id": "ranking:wheat-harvest-volume",
       "kind": "ranking",
       "key": "wheat-harvest-volume",
       "title": "小麦の収穫量",
       "href": "/ranking/wheat-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:whey-protein-powder-price",
+      "kind": "ranking",
+      "key": "whey-protein-powder-price",
+      "title": "プロテインパウダーの価格",
+      "href": "/ranking/whey-protein-powder-price",
+      "published": false
     },
     {
       "id": "ranking:whisky-consumption-expenditure",
@@ -18602,6 +21234,14 @@
       "published": false
     },
     {
+      "id": "ranking:whisky-price",
+      "kind": "ranking",
+      "key": "whisky-price",
+      "title": "ウイスキーの価格",
+      "href": "/ranking/whisky-price",
+      "published": false
+    },
+    {
       "id": "ranking:white-bread-consumption-expenditure",
       "kind": "ranking",
       "key": "white-bread-consumption-expenditure",
@@ -18616,6 +21256,14 @@
       "title": "食パン消費量",
       "href": "/ranking/white-bread-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:white-bread-price",
+      "kind": "ranking",
+      "key": "white-bread-price",
+      "title": "食パンの価格",
+      "href": "/ranking/white-bread-price",
+      "published": false
     },
     {
       "id": "ranking:whitebait-consumption-expenditure",
@@ -18970,6 +21618,22 @@
       "published": true
     },
     {
+      "id": "ranking:wiener-sausage-price",
+      "kind": "ranking",
+      "key": "wiener-sausage-price",
+      "title": "ソーセージの価格",
+      "href": "/ranking/wiener-sausage-price",
+      "published": false
+    },
+    {
+      "id": "ranking:wild-fuki-production",
+      "kind": "ranking",
+      "key": "wild-fuki-production",
+      "title": "天然のふきの生産量",
+      "href": "/ranking/wild-fuki-production",
+      "published": false
+    },
+    {
       "id": "ranking:wind-power-capacity",
       "kind": "ranking",
       "key": "wind-power-capacity",
@@ -19018,6 +21682,14 @@
       "published": false
     },
     {
+      "id": "ranking:wireless-earphones-price",
+      "kind": "ranking",
+      "key": "wireless-earphones-price",
+      "title": "完全ワイヤレスイヤホンの価格",
+      "href": "/ranking/wireless-earphones-price",
+      "published": false
+    },
+    {
       "id": "ranking:within-prefecture-job-placements-general-annual-total",
       "kind": "ranking",
       "key": "within-prefecture-job-placements-general-annual-total",
@@ -19048,6 +21720,54 @@
       "title": "婦人保護施設数",
       "href": "/ranking/women-protection-facility-count-basic",
       "published": true
+    },
+    {
+      "id": "ranking:womens-blazer-price",
+      "kind": "ranking",
+      "key": "womens-blazer-price",
+      "title": "女性用ブレザーの価格",
+      "href": "/ranking/womens-blazer-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-blue-jeans-price",
+      "kind": "ranking",
+      "key": "womens-blue-jeans-price",
+      "title": "女性用ブルージーンズの価格",
+      "href": "/ranking/womens-blue-jeans-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-bra-top-price",
+      "kind": "ranking",
+      "key": "womens-bra-top-price",
+      "title": "ランジェリー（カップ付きインナー）の価格",
+      "href": "/ranking/womens-bra-top-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-briefs-price",
+      "kind": "ranking",
+      "key": "womens-briefs-price",
+      "title": "女性用ショーツの価格",
+      "href": "/ranking/womens-briefs-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-cardigan-price",
+      "kind": "ranking",
+      "key": "womens-cardigan-price",
+      "title": "女性用カーディガン（長袖・七分袖）の価格",
+      "href": "/ranking/womens-cardigan-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-cashmere-scarf-price",
+      "kind": "ranking",
+      "key": "womens-cashmere-scarf-price",
+      "title": "女性用マフラーの価格",
+      "href": "/ranking/womens-cashmere-scarf-price",
+      "published": false
     },
     {
       "id": "ranking:womens-clothing-consumption-expenditure",
@@ -19090,6 +21810,14 @@
       "published": true
     },
     {
+      "id": "ranking:womens-fall-winter-slacks-price",
+      "kind": "ranking",
+      "key": "womens-fall-winter-slacks-price",
+      "title": "女性用スラックス（秋冬物）の価格",
+      "href": "/ranking/womens-fall-winter-slacks-price",
+      "published": false
+    },
+    {
       "id": "ranking:womens-foundation-garment-consumption-expenditure",
       "kind": "ranking",
       "key": "womens-foundation-garment-consumption-expenditure",
@@ -19114,6 +21842,22 @@
       "published": true
     },
     {
+      "id": "ranking:womens-kimono-price",
+      "kind": "ranking",
+      "key": "womens-kimono-price",
+      "title": "振袖の価格",
+      "href": "/ranking/womens-kimono-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-obi-price",
+      "kind": "ranking",
+      "key": "womens-obi-price",
+      "title": "女性用帯の価格",
+      "href": "/ranking/womens-obi-price",
+      "published": false
+    },
+    {
       "id": "ranking:womens-pants-consumption-expenditure",
       "kind": "ranking",
       "key": "womens-pants-consumption-expenditure",
@@ -19128,6 +21872,38 @@
       "title": "婦人用スラックス購入数量",
       "href": "/ranking/womens-pants-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:womens-perm-fee",
+      "kind": "ranking",
+      "key": "womens-perm-fee",
+      "title": "パーマネント代",
+      "href": "/ranking/womens-perm-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-pumps-price",
+      "kind": "ranking",
+      "key": "womens-pumps-price",
+      "title": "女性用パンプスの価格",
+      "href": "/ranking/womens-pumps-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-salon-cut-fee",
+      "kind": "ranking",
+      "key": "womens-salon-cut-fee",
+      "title": "美容院のカット料金",
+      "href": "/ranking/womens-salon-cut-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-sandals-price",
+      "kind": "ranking",
+      "key": "womens-sandals-price",
+      "title": "大人用サンダル（女性用）の価格",
+      "href": "/ranking/womens-sandals-price",
+      "published": false
     },
     {
       "id": "ranking:womens-shirts-sweaters-group-consumption-expenditure",
@@ -19178,6 +21954,14 @@
       "published": true
     },
     {
+      "id": "ranking:womens-socks-price",
+      "kind": "ranking",
+      "key": "womens-socks-price",
+      "title": "女性用靴下の価格",
+      "href": "/ranking/womens-socks-price",
+      "published": false
+    },
+    {
       "id": "ranking:womens-stockings-consumption-expenditure",
       "kind": "ranking",
       "key": "womens-stockings-consumption-expenditure",
@@ -19192,6 +21976,38 @@
       "title": "婦人用ストッキング購入数量",
       "href": "/ranking/womens-stockings-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:womens-suit-fall-winter-mid-grade-price",
+      "kind": "ranking",
+      "key": "womens-suit-fall-winter-mid-grade-price",
+      "title": "女性用スーツの価格",
+      "href": "/ranking/womens-suit-fall-winter-mid-grade-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-suit-fall-winter-standard-price",
+      "kind": "ranking",
+      "key": "womens-suit-fall-winter-standard-price",
+      "title": "女性用スーツの価格",
+      "href": "/ranking/womens-suit-fall-winter-standard-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-suit-spring-summer-mid-grade-price",
+      "kind": "ranking",
+      "key": "womens-suit-spring-summer-mid-grade-price",
+      "title": "女性用スーツの価格",
+      "href": "/ranking/womens-suit-spring-summer-mid-grade-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-suit-spring-summer-standard-price",
+      "kind": "ranking",
+      "key": "womens-suit-spring-summer-standard-price",
+      "title": "女性用スーツの価格",
+      "href": "/ranking/womens-suit-spring-summer-standard-price",
+      "published": false
     },
     {
       "id": "ranking:womens-sweater-consumption-expenditure",
@@ -19210,12 +22026,68 @@
       "published": true
     },
     {
+      "id": "ranking:womens-sweater-short-sleeve-price",
+      "kind": "ranking",
+      "key": "womens-sweater-short-sleeve-price",
+      "title": "女性用セーター（半袖）の価格",
+      "href": "/ranking/womens-sweater-short-sleeve-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-swimsuit-price",
+      "kind": "ranking",
+      "key": "womens-swimsuit-price",
+      "title": "女性用水着の価格",
+      "href": "/ranking/womens-swimsuit-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-t-shirt-long-sleeve-price",
+      "kind": "ranking",
+      "key": "womens-t-shirt-long-sleeve-price",
+      "title": "女性用Tシャツの価格",
+      "href": "/ranking/womens-t-shirt-long-sleeve-price",
+      "published": false
+    },
+    {
+      "id": "ranking:womens-t-shirt-short-sleeve-price",
+      "kind": "ranking",
+      "key": "womens-t-shirt-short-sleeve-price",
+      "title": "女性用Tシャツの価格",
+      "href": "/ranking/womens-t-shirt-short-sleeve-price",
+      "published": false
+    },
+    {
       "id": "ranking:womens-underwear-group-consumption-expenditure",
       "kind": "ranking",
       "key": "womens-underwear-group-consumption-expenditure",
       "title": "女性用下着類消費支出額",
       "href": "/ranking/womens-underwear-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:womens-winter-coat-price",
+      "kind": "ranking",
+      "key": "womens-winter-coat-price",
+      "title": "女性用コートの価格",
+      "href": "/ranking/womens-winter-coat-price",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-paper-product-worker-annual-income",
+      "kind": "ranking",
+      "key": "wood-paper-product-worker-annual-income",
+      "title": "木・紙製品の製造作業者の平均年収",
+      "href": "/ranking/wood-paper-product-worker-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:wood-pellet-production",
+      "kind": "ranking",
+      "key": "wood-pellet-production",
+      "title": "木質ペレットの生産量",
+      "href": "/ranking/wood-pellet-production",
+      "published": false
     },
     {
       "id": "ranking:wooden-dwellings",
@@ -19314,6 +22186,14 @@
       "published": false
     },
     {
+      "id": "ranking:work-hours-adjustment-rate",
+      "kind": "ranking",
+      "key": "work-hours-adjustment-rate",
+      "title": "収入を抑えるため就業調整をしている人の割合",
+      "href": "/ranking/work-hours-adjustment-rate",
+      "published": false
+    },
+    {
       "id": "ranking:work-seekers",
       "kind": "ranking",
       "key": "work-seekers",
@@ -19330,12 +22210,212 @@
       "published": true
     },
     {
+      "id": "ranking:worker-average-age-accommodation-food",
+      "kind": "ranking",
+      "key": "worker-average-age-accommodation-food",
+      "title": "宿泊業・飲食業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-accommodation-food",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-agriculture-forestry",
+      "kind": "ranking",
+      "key": "worker-average-age-agriculture-forestry",
+      "title": "農業・林業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-agriculture-forestry",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-all",
+      "kind": "ranking",
+      "key": "worker-average-age-all",
+      "title": "働く人の平均年齢",
+      "href": "/ranking/worker-average-age-all",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-compound-services",
+      "kind": "ranking",
+      "key": "worker-average-age-compound-services",
+      "title": "郵便局・協同組合で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-compound-services",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-construction",
+      "kind": "ranking",
+      "key": "worker-average-age-construction",
+      "title": "建設業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-education",
+      "kind": "ranking",
+      "key": "worker-average-age-education",
+      "title": "教育・学習支援業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-education",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-finance-insurance",
+      "kind": "ranking",
+      "key": "worker-average-age-finance-insurance",
+      "title": "金融業・保険業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-finance-insurance",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-fishery",
+      "kind": "ranking",
+      "key": "worker-average-age-fishery",
+      "title": "漁業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-fishery",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-information-communications",
+      "kind": "ranking",
+      "key": "worker-average-age-information-communications",
+      "title": "情報通信業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-information-communications",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-living-amusement",
+      "kind": "ranking",
+      "key": "worker-average-age-living-amusement",
+      "title": "生活サービス・娯楽業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-living-amusement",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-manufacturing",
+      "kind": "ranking",
+      "key": "worker-average-age-manufacturing",
+      "title": "製造業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-manufacturing",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-medical-welfare",
+      "kind": "ranking",
+      "key": "worker-average-age-medical-welfare",
+      "title": "医療・福祉で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-medical-welfare",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-mining",
+      "kind": "ranking",
+      "key": "worker-average-age-mining",
+      "title": "鉱業・採石業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-mining",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-professional-technical",
+      "kind": "ranking",
+      "key": "worker-average-age-professional-technical",
+      "title": "研究・専門サービス業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-professional-technical",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-public-service",
+      "kind": "ranking",
+      "key": "worker-average-age-public-service",
+      "title": "公務で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-public-service",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-real-estate",
+      "kind": "ranking",
+      "key": "worker-average-age-real-estate",
+      "title": "不動産業・物品賃貸業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-real-estate",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-transport-postal",
+      "kind": "ranking",
+      "key": "worker-average-age-transport-postal",
+      "title": "運輸業・郵便業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-transport-postal",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-utilities",
+      "kind": "ranking",
+      "key": "worker-average-age-utilities",
+      "title": "電気・ガス・水道業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-utilities",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-average-age-wholesale-retail",
+      "kind": "ranking",
+      "key": "worker-average-age-wholesale-retail",
+      "title": "卸売業・小売業で働く人の平均年齢",
+      "href": "/ranking/worker-average-age-wholesale-retail",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-employer-training-rate",
+      "kind": "ranking",
+      "key": "worker-employer-training-rate",
+      "title": "勤め先の研修や訓練を受けた人の割合",
+      "href": "/ranking/worker-employer-training-rate",
+      "published": false
+    },
+    {
       "id": "ranking:worker-health-checkup-findings-rate",
       "kind": "ranking",
       "key": "worker-health-checkup-findings-rate",
       "title": "職場の健康診断の有所見率",
       "href": "/ranking/worker-health-checkup-findings-rate",
       "published": true
+    },
+    {
+      "id": "ranking:worker-income-10m-yen-plus-rate",
+      "kind": "ranking",
+      "key": "worker-income-10m-yen-plus-rate",
+      "title": "年収1,000万円以上の人の割合",
+      "href": "/ranking/worker-income-10m-yen-plus-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-income-5m-yen-plus-rate",
+      "kind": "ranking",
+      "key": "worker-income-5m-yen-plus-rate",
+      "title": "年収500万円以上の人の割合",
+      "href": "/ranking/worker-income-5m-yen-plus-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-income-under-2m-yen-rate",
+      "kind": "ranking",
+      "key": "worker-income-under-2m-yen-rate",
+      "title": "年収200万円未満の人の割合",
+      "href": "/ranking/worker-income-under-2m-yen-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-training-self-development-rate",
+      "kind": "ranking",
+      "key": "worker-training-self-development-rate",
+      "title": "仕事の訓練や自己啓発をした人の割合",
+      "href": "/ranking/worker-training-self-development-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:worker-voluntary-self-development-rate",
+      "kind": "ranking",
+      "key": "worker-voluntary-self-development-rate",
+      "title": "自分から学び直しや自己啓発をした人の割合",
+      "href": "/ranking/worker-voluntary-self-development-rate",
+      "published": false
     },
     {
       "id": "ranking:workers-agriculture-forestry-fishery",
@@ -19506,6 +22586,14 @@
       "published": true
     },
     {
+      "id": "ranking:writer-journalist-editor-annual-income",
+      "kind": "ranking",
+      "key": "writer-journalist-editor-annual-income",
+      "title": "著述家・記者・編集者の平均年収",
+      "href": "/ranking/writer-journalist-editor-annual-income",
+      "published": false
+    },
+    {
       "id": "ranking:writing-drawing-tools-consumption-expenditure",
       "kind": "ranking",
       "key": "writing-drawing-tools-consumption-expenditure",
@@ -19522,12 +22610,44 @@
       "published": true
     },
     {
+      "id": "ranking:yakiniku-kalbi-eating-out-price",
+      "kind": "ranking",
+      "key": "yakiniku-kalbi-eating-out-price",
+      "title": "外食の焼肉の価格",
+      "href": "/ranking/yakiniku-kalbi-eating-out-price",
+      "published": false
+    },
+    {
+      "id": "ranking:yakiniku-sauce-price",
+      "kind": "ranking",
+      "key": "yakiniku-sauce-price",
+      "title": "焼肉のたれの価格",
+      "href": "/ranking/yakiniku-sauce-price",
+      "published": false
+    },
+    {
+      "id": "ranking:yakisoba-noodles-price",
+      "kind": "ranking",
+      "key": "yakisoba-noodles-price",
+      "title": "焼そば用の中華麺の価格",
+      "href": "/ranking/yakisoba-noodles-price",
+      "published": false
+    },
+    {
       "id": "ranking:yakitori-consumption-expenditure",
       "kind": "ranking",
       "key": "yakitori-consumption-expenditure",
       "title": "やきとり消費支出額",
       "href": "/ranking/yakitori-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:yakitori-price",
+      "kind": "ranking",
+      "key": "yakitori-price",
+      "title": "やきとりの価格",
+      "href": "/ranking/yakitori-price",
+      "published": false
     },
     {
       "id": "ranking:yam-harvest-volume",
@@ -19554,6 +22674,14 @@
       "published": true
     },
     {
+      "id": "ranking:yellowtail-price",
+      "kind": "ranking",
+      "key": "yellowtail-price",
+      "title": "ぶりの価格",
+      "href": "/ranking/yellowtail-price",
+      "published": false
+    },
+    {
       "id": "ranking:yogurt-consumption-expenditure",
       "kind": "ranking",
       "key": "yogurt-consumption-expenditure",
@@ -19562,12 +22690,28 @@
       "published": true
     },
     {
+      "id": "ranking:yogurt-price",
+      "kind": "ranking",
+      "key": "yogurt-price",
+      "title": "ヨーグルトの価格",
+      "href": "/ranking/yogurt-price",
+      "published": false
+    },
+    {
       "id": "ranking:yokan-consumption-expenditure",
       "kind": "ranking",
       "key": "yokan-consumption-expenditure",
       "title": "ようかん消費支出額",
       "href": "/ranking/yokan-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:yokan-price",
+      "kind": "ranking",
+      "key": "yokan-price",
+      "title": "ようかんの価格",
+      "href": "/ranking/yokan-price",
+      "published": false
     },
     {
       "id": "ranking:young-population-index",
@@ -19632,6 +22776,22 @@
       "title": "青少年教育施設数",
       "href": "/ranking/youth-education-facility-count-per-million",
       "published": true
+    },
+    {
+      "id": "ranking:zenmai-production",
+      "kind": "ranking",
+      "key": "zenmai-production",
+      "title": "乾ぜんまいの生産量",
+      "href": "/ranking/zenmai-production",
+      "published": false
+    },
+    {
+      "id": "ranking:zoo-aquarium-admission-fee",
+      "kind": "ranking",
+      "key": "zoo-aquarium-admission-fee",
+      "title": "動物園・水族館の入場料",
+      "href": "/ranking/zoo-aquarium-admission-fee",
+      "published": false
     },
     {
       "id": "ranking:zoo-botanical-park-count",

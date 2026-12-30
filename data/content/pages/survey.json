@@ -850,6 +850,14 @@
       "published": true
     },
     {
+      "id": "survey:national-forest-statistics",
+      "kind": "survey",
+      "key": "national-forest-statistics",
+      "title": "国有林野事業統計書",
+      "href": "/survey/national-forest-statistics",
+      "published": false
+    },
+    {
       "id": "survey:national-health-insurance-annual-report",
       "kind": "survey",
       "key": "national-health-insurance-annual-report",
@@ -1144,6 +1152,14 @@
       "title": "小売物価統計調査（構造編）",
       "href": "/survey/retail-price-survey",
       "published": true
+    },
+    {
+      "id": "survey:retail-price-trend-survey",
+      "kind": "survey",
+      "key": "retail-price-trend-survey",
+      "title": "小売物価統計調査（動向編）",
+      "href": "/survey/retail-price-trend-survey",
+      "published": false
     },
     {
       "id": "survey:road-statistics",

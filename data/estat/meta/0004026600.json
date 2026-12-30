@@ -1,0 +1,893 @@
+{
+ "statsDataId": "0004026600",
+ "title": "第１０７表　一般診療所数（重複計上）；実施件数，在宅医療サービス・都道府県－指定都市・特別区・中核市（再掲）・病床の有無・療養病床を有する一般診療所（再掲）別",
+ "statName": "医療施設調査",
+ "govOrg": "厚生労働省",
+ "surveyDate": "202301-202312",
+ "overallTotalNumber": 14148,
+ "dimensions": [
+  {
+   "id": "tab",
+   "name": "表章項目",
+   "valueCount": 1,
+   "sampleValues": [
+    {
+     "code": "10",
+     "name": "一般診療所数（重複計上）；実施件数",
+     "unit": null
+    }
+   ],
+   "hasTotal": false
+  },
+  {
+   "id": "cat01",
+   "name": "在宅医療サービス_001_2",
+   "valueCount": 3,
+   "sampleValues": [
+    {
+     "code": "1",
+     "name": "総数",
+     "unit": null
+    },
+    {
+     "code": "28",
+     "name": "医療保険等による在宅医療サービス",
+     "unit": null
+    },
+    {
+     "code": "29",
+     "name": "介護保険による在宅医療サービス",
+     "unit": null
+    }
+   ],
+   "hasTotal": true
+  },
+  {
+   "id": "cat02",
+   "name": "都道府県－指定都市・特別区・中核市（再掲）２",
+   "valueCount": 131,
+   "sampleValues": [
+    {
+     "code": "00100",
+     "name": "全国",
+     "unit": null
+    },
+    {
+     "code": "00110",
+     "name": "北海道",
+     "unit": null
+    },
+    {
+     "code": "00120",
+     "name": "青森",
+     "unit": null
+    },
+    {
+     "code": "00130",
+     "name": "岩手",
+     "unit": null
+    },
+    {
+     "code": "00140",
+     "name": "宮城",
+     "unit": null
+    },
+    {
+     "code": "00150",
+     "name": "秋田",
+     "unit": null
+    },
+    {
+     "code": "00160",
+     "name": "山形",
+     "unit": null
+    },
+    {
+     "code": "00170",
+     "name": "福島",
+     "unit": null
+    },
+    {
+     "code": "00180",
+     "name": "茨城",
+     "unit": null
+    },
+    {
+     "code": "00190",
+     "name": "栃木",
+     "unit": null
+    },
+    {
+     "code": "00200",
+     "name": "群馬",
+     "unit": null
+    },
+    {
+     "code": "00210",
+     "name": "埼玉",
+     "unit": null
+    },
+    {
+     "code": "00220",
+     "name": "千葉",
+     "unit": null
+    },
+    {
+     "code": "00230",
+     "name": "東京",
+     "unit": null
+    },
+    {
+     "code": "00240",
+     "name": "神奈川",
+     "unit": null
+    },
+    {
+     "code": "00250",
+     "name": "新潟",
+     "unit": null
+    },
+    {
+     "code": "00260",
+     "name": "富山",
+     "unit": null
+    },
+    {
+     "code": "00270",
+     "name": "石川",
+     "unit": null
+    },
+    {
+     "code": "00280",
+     "name": "福井",
+     "unit": null
+    },
+    {
+     "code": "00290",
+     "name": "山梨",
+     "unit": null
+    },
+    {
+     "code": "00300",
+     "name": "長野",
+     "unit": null
+    },
+    {
+     "code": "00310",
+     "name": "岐阜",
+     "unit": null
+    },
+    {
+     "code": "00320",
+     "name": "静岡",
+     "unit": null
+    },
+    {
+     "code": "00330",
+     "name": "愛知",
+     "unit": null
+    },
+    {
+     "code": "00340",
+     "name": "三重",
+     "unit": null
+    },
+    {
+     "code": "00350",
+     "name": "滋賀",
+     "unit": null
+    },
+    {
+     "code": "00360",
+     "name": "京都",
+     "unit": null
+    },
+    {
+     "code": "00370",
+     "name": "大阪",
+     "unit": null
+    },
+    {
+     "code": "00380",
+     "name": "兵庫",
+     "unit": null
+    },
+    {
+     "code": "00390",
+     "name": "奈良",
+     "unit": null
+    },
+    {
+     "code": "00400",
+     "name": "和歌山",
+     "unit": null
+    },
+    {
+     "code": "00410",
+     "name": "鳥取",
+     "unit": null
+    },
+    {
+     "code": "00420",
+     "name": "島根",
+     "unit": null
+    },
+    {
+     "code": "00430",
+     "name": "岡山",
+     "unit": null
+    },
+    {
+     "code": "00440",
+     "name": "広島",
+     "unit": null
+    },
+    {
+     "code": "00450",
+     "name": "山口",
+     "unit": null
+    },
+    {
+     "code": "00460",
+     "name": "徳島",
+     "unit": null
+    },
+    {
+     "code": "00470",
+     "name": "香川",
+     "unit": null
+    },
+    {
+     "code": "00480",
+     "name": "愛媛",
+     "unit": null
+    },
+    {
+     "code": "00490",
+     "name": "高知",
+     "unit": null
+    },
+    {
+     "code": "00500",
+     "name": "福岡",
+     "unit": null
+    },
+    {
+     "code": "00510",
+     "name": "佐賀",
+     "unit": null
+    },
+    {
+     "code": "00520",
+     "name": "長崎",
+     "unit": null
+    },
+    {
+     "code": "00530",
+     "name": "熊本",
+     "unit": null
+    },
+    {
+     "code": "00540",
+     "name": "大分",
+     "unit": null
+    },
+    {
+     "code": "00550",
+     "name": "宮崎",
+     "unit": null
+    },
+    {
+     "code": "00560",
+     "name": "鹿児島",
+     "unit": null
+    },
+    {
+     "code": "00570",
+     "name": "沖縄",
+     "unit": null
+    },
+    {
+     "code": "00580",
+     "name": "（再掲）指定都市・特別区（東京都の区部）",
+     "unit": null
+    },
+    {
+     "code": "00590",
+     "name": "（再掲）指定都市・特別区（札幌市）",
+     "unit": null
+    },
+    {
+     "code": "00600",
+     "name": "（再掲）指定都市・特別区（仙台市）",
+     "unit": null
+    },
+    {
+     "code": "00610",
+     "name": "（再掲）指定都市・特別区（さいたま市）",
+     "unit": null
+    },
+    {
+     "code": "00620",
+     "name": "（再掲）指定都市・特別区（千葉市）",
+     "unit": null
+    },
+    {
+     "code": "00630",
+     "name": "（再掲）指定都市・特別区（横浜市）",
+     "unit": null
+    },
+    {
+     "code": "00640",
+     "name": "（再掲）指定都市・特別区（川崎市）",
+     "unit": null
+    },
+    {
+     "code": "00650",
+     "name": "（再掲）指定都市・特別区（相模原市）",
+     "unit": null
+    },
+    {
+     "code": "00660",
+     "name": "（再掲）指定都市・特別区（新潟市）",
+     "unit": null
+    },
+    {
+     "code": "00670",
+     "name": "（再掲）指定都市・特別区（静岡市）",
+     "unit": null
+    },
+    {
+     "code": "00680",
+     "name": "（再掲）指定都市・特別区（浜松市）",
+     "unit": null
+    },
+    {
+     "code": "00690",
+     "name": "（再掲）指定都市・特別区（名古屋市）",
+     "unit": null
+    },
+    {
+     "code": "00700",
+     "name": "（再掲）指定都市・特別区（京都市）",
+     "unit": null
+    },
+    {
+     "code": "00710",
+     "name": "（再掲）指定都市・特別区（大阪市）",
+     "unit": null
+    },
+    {
+     "code": "00720",
+     "name": "（再掲）指定都市・特別区（堺市）",
+     "unit": null
+    },
+    {
+     "code": "00730",
+     "name": "（再掲）指定都市・特別区（神戸市）",
+     "unit": null
+    },
+    {
+     "code": "00740",
+     "name": "（再掲）指定都市・特別区（岡山市）",
+     "unit": null
+    },
+    {
+     "code": "00750",
+     "name": "（再掲）指定都市・特別区（広島市）",
+     "unit": null
+    },
+    {
+     "code": "00760",
+     "name": "（再掲）指定都市・特別区（北九州市）",
+     "unit": null
+    },
+    {
+     "code": "00770",
+     "name": "（再掲）指定都市・特別区（福岡市）",
+     "unit": null
+    },
+    {
+     "code": "00780",
+     "name": "（再掲）指定都市・特別区（熊本市）",
+     "unit": null
+    },
+    {
+     "code": "00790",
+     "name": "（再掲）中核市（旭川市）",
+     "unit": null
+    },
+    {
+     "code": "00800",
+     "name": "（再掲）中核市（函館市）",
+     "unit": null
+    },
+    {
+     "code": "00810",
+     "name": "（再掲）中核市（青森市）",
+     "unit": null
+    },
+    {
+     "code": "00820",
+     "name": "（再掲）中核市（八戸市）",
+     "unit": null
+    },
+    {
+     "code": "00830",
+     "name": "（再掲）中核市（盛岡市）",
+     "unit": null
+    },
+    {
+     "code": "00840",
+     "name": "（再掲）中核市（秋田市）",
+     "unit": null
+    },
+    {
+     "code": "01360",
+     "name": "（再掲）中核市（山形市）",
+     "unit": null
+    },
+    {
+     "code": "00850",
+     "name": "（再掲）中核市（郡山市）",
+     "unit": null
+    },
+    {
+     "code": "00860",
+     "name": "（再掲）中核市（いわき市）",
+     "unit": null
+    },
+    {
+     "code": "01370",
+     "name": "（再掲）中核市（福島市）",
+     "unit": null
+    },
+    {
+     "code": "01380",
+     "name": "（再掲）中核市（水戸市）",
+     "unit": null
+    },
+    {
+     "code": "00870",
+     "name": "（再掲）中核市（宇都宮市）",
+     "unit": null
+    },
+    {
+     "code": "00880",
+     "name": "（再掲）中核市（前橋市）",
+     "unit": null
+    },
+    {
+     "code": "00890",
+     "name": "（再掲）中核市（高崎市）",
+     "unit": null
+    },
+    {
+     "code": "00900",
+     "name": "（再掲）中核市（川越市）",
+     "unit": null
+    },
+    {
+     "code": "00910",
+     "name": "（再掲）中核市（越谷市）",
+     "unit": null
+    },
+    {
+     "code": "01270",
+     "name": "（再掲）中核市（川口市）",
+     "unit": null
+    },
+    {
+     "code": "00920",
+     "name": "（再掲）中核市（船橋市）",
+     "unit": null
+    },
+    {
+     "code": "00930",
+     "name": "（再掲）中核市（柏市）",
+     "unit": null
+    },
+    {
+     "code": "00940",
+     "name": "（再掲）中核市（八王子市）",
+     "unit": null
+    },
+    {
+     "code": "00950",
+     "name": "（再掲）中核市（横須賀市）",
+     "unit": null
+    },
+    {
+     "code": "00960",
+     "name": "（再掲）中核市（富山市）",
+     "unit": null
+    },
+    {
+     "code": "00970",
+     "name": "（再掲）中核市（金沢市）",
+     "unit": null
+    },
+    {
+     "code": "01280",
+     "name": "（再掲）中核市（福井市）",
+     "unit": null
+    },
+    {
+     "code": "01290",
+     "name": "（再掲）中核市（甲府市）",
+     "unit": null
+    },
+    {
+     "code": "00980",
+     "name": "（再掲）中核市（長野市）",
+     "unit": null
+    },
+    {
+     "code": "00985",
+     "name": "（再掲）中核市（松本市）",
+     "unit": null
+    },
+    {
+     "code": "00990",
+     "name": "（再掲）中核市（岐阜市）",
+     "unit": null
+    },
+    {
+     "code": "01000",
+     "name": "（再掲）中核市（豊橋市）",
+     "unit": null
+    },
+    {
+     "code": "01010",
+     "name": "（再掲）中核市（豊田市）",
+     "unit": null
+    },
+    {
+     "code": "01020",
+     "name": "（再掲）中核市（岡崎市）",
+     "unit": null
+    },
+    {
+     "code": "01025",
+     "name": "（再掲）中核市（一宮市）",
+     "unit": null
+    },
+    {
+     "code": "01030",
+     "name": "（再掲）中核市（大津市）",
+     "unit": null
+    },
+    {
+     "code": "01040",
+     "name": "（再掲）中核市（高槻市）",
+     "unit": null
+    },
+    {
+     "code": "01050",
+     "name": "（再掲）中核市（東大阪市）",
+     "unit": null
+    },
+    {
+     "code": "01060",
+     "name": "（再掲）中核市（豊中市）",
+     "unit": null
+    },
+    {
+     "code": "01070",
+     "name": "（再掲）中核市（枚方市）",
+     "unit": null
+    },
+    {
+     "code": "01300",
+     "name": "（再掲）中核市（八尾市）",
+     "unit": null
+    },
+    {
+     "code": "01310",
+     "name": "（再掲）中核市（寝屋川市）",
+     "unit": null
+    },
+    {
+     "code": "01320",
+     "name": "（再掲）中核市（吹田市）",
+     "unit": null
+    },
+    {
+     "code": "01080",
+     "name": "（再掲）中核市（姫路市）",
+     "unit": null
+    },
+    {
+     "code": "01090",
+     "name": "（再掲）中核市（西宮市）",
+     "unit": null
+    },
+    {
+     "code": "01100",
+     "name": "（再掲）中核市（尼崎市）",
+     "unit": null
+    },
+    {
+     "code": "01330",
+     "name": "（再掲）中核市（明石市）",
+     "unit": null
+    },
+    {
+     "code": "01110",
+     "name": "（再掲）中核市（奈良市）",
+     "unit": null
+    },
+    {
+     "code": "01120",
+     "name": "（再掲）中核市（和歌山市）",
+     "unit": null
+    },
+    {
+     "code": "01340",
+     "name": "（再掲）中核市（鳥取市）",
+     "unit": null
+    },
+    {
+     "code": "01350",
+     "name": "（再掲）中核市（松江市）",
+     "unit": null
+    },
+    {
+     "code": "01130",
+     "name": "（再掲）中核市（倉敷市）",
+     "unit": null
+    },
+    {
+     "code": "01140",
+     "name": "（再掲）中核市（福山市）",
+     "unit": null
+    },
+    {
+     "code": "01150",
+     "name": "（再掲）中核市（呉市）",
+     "unit": null
+    },
+    {
+     "code": "01160",
+     "name": "（再掲）中核市（下関市）",
+     "unit": null
+    },
+    {
+     "code": "01170",
+     "name": "（再掲）中核市（高松市）",
+     "unit": null
+    },
+    {
+     "code": "01180",
+     "name": "（再掲）中核市（松山市）",
+     "unit": null
+    },
+    {
+     "code": "01190",
+     "name": "（再掲）中核市（高知市）",
+     "unit": null
+    },
+    {
+     "code": "01200",
+     "name": "（再掲）中核市（久留米市）",
+     "unit": null
+    },
+    {
+     "code": "01210",
+     "name": "（再掲）中核市（長崎市）",
+     "unit": null
+    },
+    {
+     "code": "01220",
+     "name": "（再掲）中核市（佐世保市）",
+     "unit": null
+    },
+    {
+     "code": "01230",
+     "name": "（再掲）中核市（大分市）",
+     "unit": null
+    },
+    {
+     "code": "01240",
+     "name": "（再掲）中核市（宮崎市）",
+     "unit": null
+    },
+    {
+     "code": "01250",
+     "name": "（再掲）中核市（鹿児島市）",
+     "unit": null
+    },
+    {
+     "code": "01260",
+     "name": "（再掲）中核市（那覇市）",
+     "unit": null
+    }
+   ],
+   "hasTotal": false
+  },
+  {
+   "id": "cat03",
+   "name": "病床の有無_005",
+   "valueCount": 4,
+   "sampleValues": [
+    {
+     "code": "1",
+     "name": "総数",
+     "unit": null
+    },
+    {
+     "code": "2",
+     "name": "有床",
+     "unit": null
+    },
+    {
+     "code": "3",
+     "name": "療養病床を有する一般診療所（再掲）",
+     "unit": null
+    },
+    {
+     "code": "4",
+     "name": "無床",
+     "unit": null
+    }
+   ],
+   "hasTotal": true
+  },
+  {
+   "id": "cat04",
+   "name": "在宅医療サービス_001",
+   "valueCount": 27,
+   "sampleValues": [
+    {
+     "code": "1",
+     "name": "総数",
+     "unit": null
+    },
+    {
+     "code": "56",
+     "name": "総数（施設数）",
+     "unit": null
+    },
+    {
+     "code": "31",
+     "name": "往診（施設数）",
+     "unit": null
+    },
+    {
+     "code": "32",
+     "name": "往診（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "33",
+     "name": "在宅患者訪問診療（施設数）",
+     "unit": null
+    },
+    {
+     "code": "34",
+     "name": "在宅患者訪問診療（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "35",
+     "name": "歯科訪問診療（施設数）",
+     "unit": null
+    },
+    {
+     "code": "36",
+     "name": "歯科訪問診療（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "37",
+     "name": "救急搬送診療（施設数）",
+     "unit": null
+    },
+    {
+     "code": "38",
+     "name": "救急搬送診療（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "39",
+     "name": "在宅患者訪問看護・指導（施設数）",
+     "unit": null
+    },
+    {
+     "code": "40",
+     "name": "在宅患者訪問看護・指導（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "41",
+     "name": "精神科在宅患者訪問看護・指導（施設数）",
+     "unit": null
+    },
+    {
+     "code": "42",
+     "name": "精神科在宅患者訪問看護・指導（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "43",
+     "name": "在宅患者訪問リハビリテーション指導管理（施設数）",
+     "unit": null
+    },
+    {
+     "code": "44",
+     "name": "在宅患者訪問リハビリテーション指導管理（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "45",
+     "name": "訪問看護ステーションへの指示書の交付（施設数）",
+     "unit": null
+    },
+    {
+     "code": "46",
+     "name": "訪問看護ステーションへの指示書の交付（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "47",
+     "name": "在宅看取り（施設数）",
+     "unit": null
+    },
+    {
+     "code": "48",
+     "name": "在宅看取り（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "49",
+     "name": "総数（施設数）",
+     "unit": null
+    },
+    {
+     "code": "50",
+     "name": "居宅療養管理指導（介護予防サービスを含む）（施設数）",
+     "unit": null
+    },
+    {
+     "code": "51",
+     "name": "居宅療養管理指導（介護予防サービスを含む）（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "52",
+     "name": "訪問看護（介護予防サービスを含む）（施設数）",
+     "unit": null
+    },
+    {
+     "code": "53",
+     "name": "訪問看護（介護予防サービスを含む）（実施件数）",
+     "unit": null
+    },
+    {
+     "code": "54",
+     "name": "訪問リハビリテーション（介護予防サービスを含む）（施設数）",
+     "unit": null
+    },
+    {
+     "code": "55",
+     "name": "訪問リハビリテーション（介護予防サービスを含む）（実施件数）",
+     "unit": null
+    }
+   ],
+   "hasTotal": true
+  },
+  {
+   "id": "time",
+   "name": "調査年9",
+   "valueCount": 1,
+   "sampleValues": [
+    {
+     "code": "2023000000",
+     "name": "令和5年(2023年)",
+     "unit": null
+    }
+   ],
+   "hasTotal": false
+  }
+ ]
+}

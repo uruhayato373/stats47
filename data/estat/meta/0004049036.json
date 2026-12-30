@@ -1,0 +1,756 @@
+{
+ "statsDataId": "0004049036",
+ "title": "国有林野の現況等 保安林",
+ "statName": "国有林野事業統計書",
+ "govOrg": "林野庁",
+ "surveyDate": "202401-202412",
+ "overallTotalNumber": 3740,
+ "dimensions": [
+  {
+   "id": "cat01",
+   "name": "(U002-r06-2-003)年次・地域・兼種保安林",
+   "valueCount": 110,
+   "sampleValues": [
+    {
+     "code": "1001",
+     "name": "2024年4月1日_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1002",
+     "name": "2024年4月1日",
+     "unit": null
+    },
+    {
+     "code": "1003",
+     "name": "北海道_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1004",
+     "name": "北海道",
+     "unit": null
+    },
+    {
+     "code": "1005",
+     "name": "東北_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1006",
+     "name": "東北",
+     "unit": null
+    },
+    {
+     "code": "1007",
+     "name": "関東_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1008",
+     "name": "関東",
+     "unit": null
+    },
+    {
+     "code": "1009",
+     "name": "中部_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1010",
+     "name": "中部",
+     "unit": null
+    },
+    {
+     "code": "1011",
+     "name": "近畿中国_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1012",
+     "name": "近畿中国",
+     "unit": null
+    },
+    {
+     "code": "1013",
+     "name": "四国_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1014",
+     "name": "四国",
+     "unit": null
+    },
+    {
+     "code": "1015",
+     "name": "九州_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1016",
+     "name": "九州",
+     "unit": null
+    },
+    {
+     "code": "1017",
+     "name": "１北海道_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1018",
+     "name": "１北海道",
+     "unit": null
+    },
+    {
+     "code": "1019",
+     "name": "２青森_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1020",
+     "name": "２青森",
+     "unit": null
+    },
+    {
+     "code": "1021",
+     "name": "３岩手_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1022",
+     "name": "３岩手",
+     "unit": null
+    },
+    {
+     "code": "1023",
+     "name": "４宮城_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1024",
+     "name": "４宮城",
+     "unit": null
+    },
+    {
+     "code": "1025",
+     "name": "５秋田_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1026",
+     "name": "５秋田",
+     "unit": null
+    },
+    {
+     "code": "1027",
+     "name": "６山形_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1028",
+     "name": "６山形",
+     "unit": null
+    },
+    {
+     "code": "1029",
+     "name": "７福島_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1030",
+     "name": "７福島",
+     "unit": null
+    },
+    {
+     "code": "1031",
+     "name": "８茨城_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1032",
+     "name": "８茨城",
+     "unit": null
+    },
+    {
+     "code": "1033",
+     "name": "９栃木_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1034",
+     "name": "９栃木",
+     "unit": null
+    },
+    {
+     "code": "1035",
+     "name": "10群馬_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1036",
+     "name": "10群馬",
+     "unit": null
+    },
+    {
+     "code": "1037",
+     "name": "11埼玉_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1038",
+     "name": "11埼玉",
+     "unit": null
+    },
+    {
+     "code": "1039",
+     "name": "12千葉_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1040",
+     "name": "12千葉",
+     "unit": null
+    },
+    {
+     "code": "1041",
+     "name": "13東京_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1042",
+     "name": "13東京",
+     "unit": null
+    },
+    {
+     "code": "1043",
+     "name": "14神奈川_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1044",
+     "name": "14神奈川",
+     "unit": null
+    },
+    {
+     "code": "1045",
+     "name": "15新潟_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1046",
+     "name": "15新潟",
+     "unit": null
+    },
+    {
+     "code": "1047",
+     "name": "16富山_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1048",
+     "name": "16富山",
+     "unit": null
+    },
+    {
+     "code": "1049",
+     "name": "17石川_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1050",
+     "name": "17石川",
+     "unit": null
+    },
+    {
+     "code": "1051",
+     "name": "18福井_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1052",
+     "name": "18福井",
+     "unit": null
+    },
+    {
+     "code": "1053",
+     "name": "19山梨_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1054",
+     "name": "19山梨",
+     "unit": null
+    },
+    {
+     "code": "1055",
+     "name": "20長野_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1056",
+     "name": "20長野",
+     "unit": null
+    },
+    {
+     "code": "1057",
+     "name": "21岐阜_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1058",
+     "name": "21岐阜",
+     "unit": null
+    },
+    {
+     "code": "1059",
+     "name": "22静岡_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1060",
+     "name": "22静岡",
+     "unit": null
+    },
+    {
+     "code": "1061",
+     "name": "23愛知_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1062",
+     "name": "23愛知",
+     "unit": null
+    },
+    {
+     "code": "1063",
+     "name": "24三重_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1064",
+     "name": "24三重",
+     "unit": null
+    },
+    {
+     "code": "1065",
+     "name": "25滋賀_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1066",
+     "name": "25滋賀",
+     "unit": null
+    },
+    {
+     "code": "1067",
+     "name": "26京都_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1068",
+     "name": "26京都",
+     "unit": null
+    },
+    {
+     "code": "1069",
+     "name": "27大阪_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1070",
+     "name": "27大阪",
+     "unit": null
+    },
+    {
+     "code": "1071",
+     "name": "28兵庫_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1072",
+     "name": "28兵庫",
+     "unit": null
+    },
+    {
+     "code": "1073",
+     "name": "29奈良_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1074",
+     "name": "29奈良",
+     "unit": null
+    },
+    {
+     "code": "1075",
+     "name": "30和歌山_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1076",
+     "name": "30和歌山",
+     "unit": null
+    },
+    {
+     "code": "1077",
+     "name": "31鳥取_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1078",
+     "name": "31鳥取",
+     "unit": null
+    },
+    {
+     "code": "1079",
+     "name": "32島根_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1080",
+     "name": "32島根",
+     "unit": null
+    },
+    {
+     "code": "1081",
+     "name": "33岡山_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1082",
+     "name": "33岡山",
+     "unit": null
+    },
+    {
+     "code": "1083",
+     "name": "34広島_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1084",
+     "name": "34広島",
+     "unit": null
+    },
+    {
+     "code": "1085",
+     "name": "35山口_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1086",
+     "name": "35山口",
+     "unit": null
+    },
+    {
+     "code": "1087",
+     "name": "36徳島_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1088",
+     "name": "36徳島",
+     "unit": null
+    },
+    {
+     "code": "1089",
+     "name": "37香川_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1090",
+     "name": "37香川",
+     "unit": null
+    },
+    {
+     "code": "1091",
+     "name": "38愛媛_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1092",
+     "name": "38愛媛",
+     "unit": null
+    },
+    {
+     "code": "1093",
+     "name": "39高知_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1094",
+     "name": "39高知",
+     "unit": null
+    },
+    {
+     "code": "1095",
+     "name": "40福岡_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1096",
+     "name": "40福岡",
+     "unit": null
+    },
+    {
+     "code": "1097",
+     "name": "41佐賀_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1098",
+     "name": "41佐賀",
+     "unit": null
+    },
+    {
+     "code": "1099",
+     "name": "42長崎_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1100",
+     "name": "42長崎",
+     "unit": null
+    },
+    {
+     "code": "1101",
+     "name": "43熊本_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1102",
+     "name": "43熊本",
+     "unit": null
+    },
+    {
+     "code": "1103",
+     "name": "44大分_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1104",
+     "name": "44大分",
+     "unit": null
+    },
+    {
+     "code": "1105",
+     "name": "45宮崎_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1106",
+     "name": "45宮崎",
+     "unit": null
+    },
+    {
+     "code": "1107",
+     "name": "46鹿児島_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1108",
+     "name": "46鹿児島",
+     "unit": null
+    },
+    {
+     "code": "1109",
+     "name": "47沖縄_兼種保安林",
+     "unit": null
+    },
+    {
+     "code": "1110",
+     "name": "47沖縄",
+     "unit": null
+    }
+   ],
+   "hasTotal": false
+  },
+  {
+   "id": "cat02",
+   "name": "(U002-k03-1-008)保安林",
+   "valueCount": 36,
+   "sampleValues": [
+    {
+     "code": "1001",
+     "name": "総数_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1002",
+     "name": "総数_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1003",
+     "name": "水源かん養_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1004",
+     "name": "水源かん養_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1005",
+     "name": "土砂流出防備_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1006",
+     "name": "土砂流出防備_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1007",
+     "name": "土砂崩壊防備_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1008",
+     "name": "土砂崩壊防備_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1009",
+     "name": "飛砂防備_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1010",
+     "name": "飛砂防備_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1011",
+     "name": "防風_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1012",
+     "name": "防風_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1013",
+     "name": "水害防備_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1014",
+     "name": "水害防備_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1015",
+     "name": "潮害防備_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1016",
+     "name": "潮害防備_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1017",
+     "name": "干害防備_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1018",
+     "name": "干害防備_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1019",
+     "name": "防雪_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1020",
+     "name": "防雪_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1021",
+     "name": "防霧_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1022",
+     "name": "防霧_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1023",
+     "name": "なだれ防止_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1024",
+     "name": "なだれ防止_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1025",
+     "name": "落石防止_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1026",
+     "name": "落石防止_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1027",
+     "name": "防火_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1028",
+     "name": "防火_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1029",
+     "name": "魚つき_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1030",
+     "name": "魚つき_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1031",
+     "name": "航行目標_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1032",
+     "name": "航行目標_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1033",
+     "name": "保健_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1034",
+     "name": "保健_面積",
+     "unit": "ha"
+    },
+    {
+     "code": "1035",
+     "name": "風致_箇所",
+     "unit": "箇所"
+    },
+    {
+     "code": "1036",
+     "name": "風致_面積",
+     "unit": "ha"
+    }
+   ],
+   "hasTotal": true
+  }
+ ]
+}

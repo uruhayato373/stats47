@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004042784",
+  "statName": "特用林産物生産統計調査",
+  "title": "令和６年品目別資料 たけのこ・山菜 わさびの出荷量・出荷量のうち加工用",
+  "updatedDate": "2026-04-17",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:48.291Z",
+      "years": { "2024": 41 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:48.291Z",
+      "years": { "2024": 35 },
+      "rawRows": 48
+    },
+    {
+      "query": {
+        "cdCat02": "1013",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:48.291Z",
+      "years": { "2024": 30 },
+      "rawRows": 48
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004046171",
+  "statName": "作物統計調査",
+  "title": "耕地の利用状況（2025年１月31日公表） 農作物作付（栽培）延べ面積及び耕地利用率 田畑計、田、畑",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:55.829Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:55.829Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1022",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:55.829Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    }
+  ]
+}

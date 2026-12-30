@@ -1,0 +1,44 @@
+{
+  "statsDataId": "0004038822",
+  "statName": "６次産業化総合調査",
+  "title": "農家レストラン（農業経営体・農業協同組合等） 全国農業地域・都道府県別 年間売上金額及び年間売上金額規模別事業体数割合～年間利用者数規模別事業体数割合",
+  "updatedDate": "2026-04-16",
+  "queries": [
+    {
+      "query": {
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:44.868Z",
+      "years": { "2023": 45 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:44.868Z",
+      "years": { "2023": 45 },
+      "rawRows": 62
+    },
+    {
+      "query": {
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        }
+      },
+      "fetchedAt": "2026-12-30T07:42:44.868Z",
+      "years": { "2023": 47 },
+      "rawRows": 62
+    }
+  ]
+}
