@@ -1,22 +1,21 @@
 {
-  "generatedAt": "2026-12-30T23:23:25.521Z",
+  "generatedAt": "2026-12-30T23:30:28.613Z",
   "gscSnapshot": "2026-W51",
   "scopeKind": "all",
   "scope": "R2 の active ranking 全件 (量産フェーズ用・GSC流入なしは impressions 0)",
   "doneCriteria": "R2 の ai-content が auditRow を通り (blocker 0)、解説の年が values.json の最新年と同じ",
   "summary": {
     "total": 7005,
-    "done": 5990,
-    "needsRegen": 1015,
+    "done": 6030,
+    "needsRegen": 975,
     "needsByReason": {
-      "stale-year": 3,
-      "missing": 1012
+      "missing": 975
     },
     "notEligible": 0,
     "notEligibleByCode": {},
     "doneButUnhealthy": 0,
-    "doneImpressions": 252943,
-    "needsImpressions": 228,
+    "doneImpressions": 253171,
+    "needsImpressions": 0,
     "manualEscalationTier": 30
   },
   "entries": [
@@ -3317,17 +3316,14 @@
       "impressions": 181,
       "clicks": 1,
       "position": 9.64,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [
         "length-short"
       ],
-      "lastModified": "Thu, 24 Dec 2026 13:31:18 GMT",
-      "updatedAt": "2026-12-24T13:27:20.833Z",
-      "contentYear": "2019",
-      "dataYear": "2024",
-      "reviewTier": "manual-escalation"
+      "lastModified": "Wed, 30 Dec 2026 23:27:10 GMT",
+      "updatedAt": "2026-12-30T09:27:00.063Z"
     },
     {
       "rankingKey": "health-checkup-fast-walking-rate",
@@ -12614,10 +12610,12 @@
       "impressions": 32,
       "clicks": 1,
       "position": 8.63,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:09.820Z"
     },
     {
       "rankingKey": "senility-death-count",
@@ -19070,18 +19068,12 @@
       "impressions": 13,
       "clicks": 0,
       "position": 8.15,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "warns": [
-        "causal-insights",
-        "length-short"
-      ],
-      "lastModified": "Thu, 24 Dec 2026 14:14:54 GMT",
-      "updatedAt": "2026-12-24T14:09:54.299Z",
-      "contentYear": "2019",
-      "dataYear": "2024",
-      "reviewTier": "manual-escalation"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:09 GMT",
+      "updatedAt": "2026-12-30T09:27:22.993Z"
     },
     {
       "rankingKey": "heater-consumption-quantity",
@@ -31667,18 +31659,14 @@
       "impressions": 2,
       "clicks": 0,
       "position": 9.5,
-      "status": "needs-regen",
-      "reason": "stale-year",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
       "warns": [
-        "causal-insights",
         "length-short"
       ],
-      "lastModified": "Thu, 24 Dec 2026 15:20:48 GMT",
-      "updatedAt": "2026-12-24T15:16:27.617Z",
-      "contentYear": "2019",
-      "dataYear": "2024",
-      "reviewTier": "manual-escalation"
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:27:58.940Z"
     },
     {
       "rankingKey": "industrial-land-price-change-rate",
@@ -41568,10 +41556,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "manual-escalation"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T09:26:00.975Z"
     },
     {
       "rankingKey": "childbirth-average-length-of-stay",
@@ -41645,7 +41637,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "childcare-employee-childcare-leave-use-rate",
@@ -41655,7 +41647,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "childcare-employee-leave-system-use-rate",
@@ -41665,7 +41657,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "childcare-employee-short-hours-use-rate",
@@ -41675,7 +41667,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "children-gym-class-fee",
@@ -41685,7 +41677,7 @@
       "status": "needs-regen",
       "reason": "missing",
       "blockers": [],
-      "reviewTier": "batch"
+      "reviewTier": "manual-escalation"
     },
     {
       "rankingKey": "children-self-reliance-support-facility-count",
@@ -44340,20 +44332,28 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T09:26:37.261Z"
     },
     {
       "rankingKey": "crime-prevention-volunteer-member-count",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T09:26:38.906Z"
     },
     {
       "rankingKey": "criminal-recognition-count-of-prostitution-crime-rate",
@@ -44406,20 +44406,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:09 GMT",
+      "updatedAt": "2026-12-30T10:17:44.689Z"
     },
     {
       "rankingKey": "crude-death-rate-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T10:17:27.578Z"
     },
     {
       "rankingKey": "crude-death-rate",
@@ -55007,10 +55016,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T09:26:59.492Z"
     },
     {
       "rankingKey": "floor-area-per-household-company-housing",
@@ -56054,30 +56067,41 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T10:18:04.084Z"
     },
     {
       "rankingKey": "full-time-workers-aged-55-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:08 GMT",
+      "updatedAt": "2026-12-30T10:18:04.948Z"
     },
     {
       "rankingKey": "full-time-workers-aged-65-plus",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:09 GMT",
+      "updatedAt": "2026-12-30T09:26:58.798Z"
     },
     {
       "rankingKey": "fulltime-physicians-general-hospital-per-100beds",
@@ -60060,20 +60084,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:10 GMT",
+      "updatedAt": "2026-12-30T10:18:05.825Z"
     },
     {
       "rankingKey": "handball-throw-junior-high2-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:09 GMT",
+      "updatedAt": "2026-12-30T09:33:07.668Z"
     },
     {
       "rankingKey": "happoshu-price",
@@ -60402,10 +60432,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:10 GMT",
+      "updatedAt": "2026-12-30T09:27:23.519Z"
     },
     {
       "rankingKey": "health-physical-education-expense-municipal",
@@ -60646,10 +60680,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:09 GMT",
+      "updatedAt": "2026-12-30T09:27:23.231Z"
     },
     {
       "rankingKey": "high-rise-apartment-15-floors-ratio",
@@ -61132,10 +61170,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:10 GMT",
+      "updatedAt": "2026-12-30T09:27:57.857Z"
     },
     {
       "rankingKey": "high-school-part-time-course-education-cost-per-student",
@@ -63198,10 +63238,14 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:28:09.998Z"
     },
     {
       "rankingKey": "industrial-and-semi-industrial-area-ratio",
@@ -65164,10 +65208,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:27:58.783Z"
     },
     {
       "rankingKey": "junior-high-school-advancement-rate-female",
@@ -66798,10 +66847,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:28:44.177Z"
     },
     {
       "rankingKey": "large-hospital-over-10km-population-share",
@@ -71827,10 +71881,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:29:11.128Z"
     },
     {
       "rankingKey": "necktie-price",
@@ -73603,10 +73659,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:29:09.122Z"
     },
     {
       "rankingKey": "nursery-children-per-nursery-teacher",
@@ -79048,10 +79109,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:29:36.410Z"
     },
     {
       "rankingKey": "pork-belly-domestic-price",
@@ -79359,10 +79422,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:11 GMT",
+      "updatedAt": "2026-12-30T09:29:49.166Z"
     },
     {
       "rankingKey": "prefectural-inhabitant-tax",
@@ -82062,10 +82127,16 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights",
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T10:18:04.417Z"
     },
     {
       "rankingKey": "public-nursery-ratio",
@@ -82086,10 +82157,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T10:18:45.692Z"
     },
     {
       "rankingKey": "public-pool-fee",
@@ -82381,30 +82457,36 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:29:32.771Z"
     },
     {
       "rankingKey": "railway-station-over-5km-population-share",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:29:32.908Z"
     },
     {
       "rankingKey": "railway-station-population-halving-share",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:11.473Z"
     },
     {
       "rankingKey": "ramen-eating-out-price",
@@ -83802,10 +83884,15 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:21.844Z"
     },
     {
       "rankingKey": "residential-telephone-subscriptions",
@@ -83969,10 +84056,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:10.515Z"
     },
     {
       "rankingKey": "road-bridge-expenses-prefecture",
@@ -84691,20 +84780,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:43.971Z"
     },
     {
       "rankingKey": "school-lunch-monthly-fee-junior-high",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:42.516Z"
     },
     {
       "rankingKey": "schoolwork-avg-time-female-employed",
@@ -86394,10 +86489,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:30:44.029Z"
     },
     {
       "rankingKey": "shinto-believers-count",
@@ -87761,20 +87858,29 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "causal-insights"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T10:18:29.963Z"
     },
     {
       "rankingKey": "softball-throw-elementary5-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short",
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:31:07.490Z"
     },
     {
       "rankingKey": "solar-power-system-ownership-multi-person-households",
@@ -88078,10 +88184,12 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:13 GMT",
+      "updatedAt": "2026-12-30T09:31:09.194Z"
     },
     {
       "rankingKey": "special-needs-school-students-elementary-division-public",
@@ -88550,20 +88658,26 @@
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T10:18:29.345Z"
     },
     {
       "rankingKey": "standing-long-jump-elementary5-male",
       "impressions": 0,
       "clicks": 0,
       "position": 0,
-      "status": "needs-regen",
-      "reason": "missing",
+      "status": "done",
+      "reason": "ok",
       "blockers": [],
-      "reviewTier": "batch"
+      "warns": [
+        "length-short"
+      ],
+      "lastModified": "Wed, 30 Dec 2026 23:27:12 GMT",
+      "updatedAt": "2026-12-30T09:31:07.970Z"
     },
     {
       "rankingKey": "standing-long-jump-junior-high2-female",
