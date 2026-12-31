@@ -612,7 +612,7 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
       const text = JSON.stringify(scopedState(source, await context.storageState({ indexedDB: true })));
       writeFileSync(statePath, text, { mode: 0o600 });
       if (['a8', 'moshimo'].includes(source) && resolve(root) === join(homedir(), 'stats47')) {
-        const shared = join(homedir(), '.local/share/asp-sessions');
+        const shared = join(homedir(), '.local', 'share', 'asp-sessions');
         mkdirSync(shared, { recursive: true, mode: 0o700 });
         const dest = join(shared, source + '-state.json');
         if (realpathSync(statePath) !== dest) writeFileSync(dest, text, { mode: 0o600 });
