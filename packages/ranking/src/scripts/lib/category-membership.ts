@@ -9,6 +9,7 @@
  * それでは 1,013 件のうち 9 件が欠けても気づけない (2026-11-11 に economy の `*-budget-share-kakei` で発生)。
  * ここでは「入っているはずのキーが一覧に無い」ことを直接数える。
  */
+import { execFileSync } from "node:child_process";
 
 export interface CategoryMemberSource {
   rankingKey: string;
@@ -60,4 +61,33 @@ export function findMissingCategoryMembers(
   return missing.sort(
     (a, b) => a.categoryKey.localeCompare(b.categoryKey) || a.rankingKey.localeCompare(b.rankingKey),
   );
+}
+
+/** main の公開キーの一覧 (known-ranking-keys.ts) の本文からキーを取り出す。 */
+export function parseKnownRankingKeys(source: string): Set<string> {
+  return new Set([...source.matchAll(/^\s*"([a-z0-9-]+)",?\s*$/gm)].map((m) => m[1]!));
+}
+
+/** 本番に出した (main にある) 公開キー。読めないときは null を返し、呼び出し側は絞り込まない。 */
+export function readReleasedRankingKeys(): Set<string> | null {
+  try {
+    const source = execFileSync("git", ["show", "origin/main:packages/ranking/src/config/known-ranking-keys.ts"], {
+      encoding: "utf8",
+      maxBuffer: 16 * 1024 * 1024,
+      stdio: ["ignore", "pipe", "ignore"],
+    });
+    const keys = parseKnownRankingKeys(source);
+    return keys.size > 0 ? keys : null;
+  } catch {
+    return null;
+  }
+}
+
+/** 本番反映の前の指標を除く。`released` が null (main を読めない) なら全件を残し、検査を緩めない。 */
+export function keepReleasedItems<T extends { rankingKey: string }>(
+  items: readonly T[],
+  released: ReadonlySet<string> | null,
+): { items: T[]; unreleased: number } {
+  const kept = released ? items.filter((item) => released.has(item.rankingKey)) : [...items];
+  return { items: kept, unreleased: items.length - kept.length };
 }

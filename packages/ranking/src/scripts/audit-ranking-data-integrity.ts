@@ -83,7 +83,7 @@ import { HOME_FEATURED_PROMINENCE } from "@stats47/data-configs/ranking-prominen
 import surveysMaster from "../../../../data/surveys/master/surveys.json";
 
 import { expectedCalculatedYears } from "./lib/calculated-stats-core";
-import { findMissingCategoryMembers } from "./lib/category-membership";
+import { findMissingCategoryMembers, keepReleasedItems, readReleasedRankingKeys } from "./lib/category-membership";
 import { GONE_RANKING_KEYS } from "../config/gone-ranking-keys";
 import { REDIRECTED_RANKING_KEYS } from "../config/redirected-ranking-keys";
 import { checkFixtureGates, type FixtureViolation } from "./lib/normalized-fixtures";
@@ -873,10 +873,13 @@ async function main() {
 
   // 生成側 (listRankingItemsWithTagsFromR2) は退役・転送済みのキーを一覧に載せない。同じ除外にしないと、
   // 親ページへ統合した見方違いのページ (2026-11-25 の 118 件) が所属漏れに数えられる
-  const categoryMissing = findMissingCategoryMembers(
+  // 新しい指標の値はリリース前に develop から R2 へ入る (ingest-new-metrics.yml) が、カテゴリ一覧は
+  // 本番反映 (deploy-workers.yml) が作る。まだ main に無い指標は載っていないのが正常なので数えない
+  const released = keepReleasedItems(
     r2Active.filter((i) => !GONE_RANKING_KEYS.has(i.rankingKey) && !REDIRECTED_RANKING_KEYS.has(i.rankingKey)),
-    categoryActualKeys,
+    readReleasedRankingKeys(),
   );
+  const categoryMissing = findMissingCategoryMembers(released.items, categoryActualKeys);
 
   const countChecksOk =
     categoryMissing.length === 0 &&
@@ -968,6 +971,7 @@ async function main() {
     console.log(`  category/${key}: count=${c.count}${prevStr} ${c.ok && c.driftOk ? "✓" : "✗"}`);
   }
   console.log(`  所属漏れ (all.json で有効なのに category の items.json に無い): ${categoryMissing.length} 件 ${categoryMissing.length === 0 ? "✓" : "✗"}`);
+  if (released.unreleased > 0) console.log(`  本番反映の前なので数えなかった指標: ${released.unreleased} 件`);
   for (const m of categoryMissing.slice(0, 20)) console.log(`      category/${m.categoryKey}: ${m.rankingKey}`);
   if (categoryMissing.length > 20) console.log(`      … 他 ${categoryMissing.length - 20} 件`);
   if (categoryMissing.length > 0) {
