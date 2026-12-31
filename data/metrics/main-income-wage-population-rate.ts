@@ -1,0 +1,63 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const mainIncomeWagePopulationRate: MetricConfig = {
+  "key": "main-income-wage-population-rate",
+  "title": "給料が主な収入の人の割合",
+  "description": "15歳以上の人のうち、主な収入の種類が賃金・給料の人の割合。",
+  "note": "就業構造基本調査(標本調査)の推計値。各年10月1日現在。高齢者や学生も含む15歳以上の全員が対象。収入の種類が不詳の人は分母から除く。",
+  "unit": "％",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008427",
+    "cdTab": "001-2022",
+    "cdCat01": "0",
+    "cdCat02": "0",
+    "cdCat04": "0",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "1"
+      ],
+      "denominatorCodes": [
+        "1",
+        "2",
+        "3",
+        "41",
+        "42",
+        "43",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008427"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

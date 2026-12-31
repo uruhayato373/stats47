@@ -1,0 +1,58 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const workingCaregiverSixDaysRate: MetricConfig = {
+  "key": "working-caregiver-six-days-rate",
+  "title": "週6日以上介護しながら働く人の割合",
+  "description": "介護をしながら働く人のうち、週に6日以上介護をしている人の割合。",
+  "note": "就業構造基本調査(標本調査)の推計値。各年10月1日現在。「介護をしている」は、家族の入浴や食事などの手助けをしていること。介護保険の認定の有無は問わない。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008559",
+    "cdTab": "001-2022",
+    "cdCat01": "0",
+    "cdCat02": "0",
+    "cdCat04": "0",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "6"
+      ],
+      "denominatorCodes": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008559"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

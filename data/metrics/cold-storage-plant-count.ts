@@ -6,7 +6,7 @@ export const coldStoragePlantCount: MetricConfig = {
   "title": "冷凍・冷蔵工場の数",
   "subtitle": "水産物を扱う工場の合計",
   "description": "水産物を凍結または冷蔵する工場の数。",
-  "note": "2023年11月1日現在。",
+  "note": "調査年の11月1日現在。",
   "unit": "工場",
   "category": "agriculture",
   "source": {
@@ -20,12 +20,78 @@ export const coldStoragePlantCount: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0002146448"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001844613",
+        "cdCat01": "001",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001844613"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119033",
+        "cdTab": "320",
+        "cdCat01": "11",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119033"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119160",
+        "cdTab": "320",
+        "cdCat01": "11",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119160"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003262448",
+        "cdTab": "320",
+        "cdCat01": "100",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003262448"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2003,
+      2008,
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   visualization: {

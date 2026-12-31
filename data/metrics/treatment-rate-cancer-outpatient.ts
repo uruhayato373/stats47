@@ -5,7 +5,7 @@ export const treatmentRateCancerOutpatient: MetricConfig = {
   "key": "treatment-rate-cancer-outpatient",
   "title": "がん（悪性新生物）の受療率（外来）",
   "subtitle": "外来患者の受療率",
-  "description": "厚生労働省「患者調査」（2023年）の傷病分類別受療率（人口10万対）。がん（悪性新生物）の受療率（外来）のデータ。",
+  "description": "厚生労働省「患者調査」の傷病分類別受療率（人口10万対）。がん（悪性新生物）の受療率（外来）のデータ。",
   "unit": "人（人口10万対）",
   "category": "socialsecurity",
   "source": {
@@ -20,6 +20,44 @@ export const treatmentRateCancerOutpatient: MetricConfig = {
     "displayName": "患者調査 第37表 傷病分類別受療率（がん（悪性新生物）・外来）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004026105",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002837",
+        "cdCat01": "8",
+        "cdCat03": "4",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002837"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313537",
+        "cdCat01": "8",
+        "cdCat03": "4",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313537"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
@@ -29,8 +67,11 @@ export const treatmentRateCancerOutpatient: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "years": [
+      2017,
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "calculation": {

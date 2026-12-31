@@ -1,0 +1,79 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const professionalWorkerAverageAge: MetricConfig = {
+  "key": "professional-worker-average-age",
+  "title": "専門・技術職の人の平均年齢",
+  "description": "職業が「専門的・技術的職業従事者」の就業者の平均年齢。",
+  "note": "住んでいる県で数える。年齢が不詳の人は除いて計算している。",
+  "unit": "歳",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003450713",
+    "cdCat01": "0",
+    "cdCat02": "B",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003450713"
+  },
+  "denominator": "none",
+  "surveyId": "census",
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003176500",
+        "cdCat01": "0100",
+        "cdCat02": "0000",
+        "cdCat03": "1500",
+        "cdCat04": "0000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003176500"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003067221",
+        "cdCat01": "000",
+        "cdCat02": "800",
+        "cdCat03": "000",
+        "cdCat04": "010",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003067221"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2010,
+      2015,
+      2020
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

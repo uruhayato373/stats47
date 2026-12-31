@@ -1,3 +1,4 @@
+import { ESTAT_OLD_TABLE_POLARITY } from "./polarity-estat-old-tables";
 import { ESTAT_SURVEY_GAP_POLARITY } from "./polarity-estat-survey-gaps";
 
 /**
@@ -42,6 +43,7 @@ export interface PolarityEntry {
 /** 明示的に極性が確定した metric のみ。未収載 = 未割当 (推測しない)。 */
 export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   // e-Stat の公開済み調査の漏れを補った指標 (2026-12-30)。1 ファイルを 1MiB 以下に保つため別のファイルに置く
+  ...ESTAT_OLD_TABLE_POLARITY,
   ...ESTAT_SURVEY_GAP_POLARITY,
   // 2026-12-26 震度観測の回数。
   "day-count-max-temperature-40c-plus": { polarity: "neutral", evidence: "気候の特徴で、良し悪しではない。" },

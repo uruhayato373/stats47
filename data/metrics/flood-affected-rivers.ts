@@ -47,6 +47,23 @@ export const floodAffectedRivers: MetricConfig = {
       },
       "reason": "2014年以前は e-Stat データベース（statsDataId 0003155647）の値をそのまま公開している。2015年以降は国土交通省の公表 Excel（表-2）から取り込む (2026-12-14)",
     },
+    {
+      "years": [
+        2007,
+        2009,
+        2010,
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003155647",
+        "cdTab": "0010",
+        "cdCat01": "800",
+        "displayName": "水害統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003155647"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
   ],
   "surveyId": "flood-statistics",
   "note": "2014年以前は e-Stat データベース、2015年以降は国土交通省の公表 Excel（表-2）の値。2014年以前は該当する値のない県が値なし（空欄）、2015年以降は 0 と公表されている。年は暦年。",
@@ -54,22 +71,8 @@ export const floodAffectedRivers: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "years": [
-      2006,
-      2008,
-      2011,
-      2012,
-      2014,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-    ],
+    "from": 2006,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

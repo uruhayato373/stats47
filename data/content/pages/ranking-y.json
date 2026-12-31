@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:yakiniku-consumption-expenditure",
+      "kind": "ranking",
+      "key": "yakiniku-consumption-expenditure",
+      "title": "焼肉消費支出額",
+      "href": "/ranking/yakiniku-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:yakiniku-domestic-price",
+      "kind": "ranking",
+      "key": "yakiniku-domestic-price",
+      "title": "国産牛の焼肉（外食）の価格",
+      "href": "/ranking/yakiniku-domestic-price",
+      "published": false
+    },
+    {
+      "id": "ranking:yakiniku-imported-price",
+      "kind": "ranking",
+      "key": "yakiniku-imported-price",
+      "title": "輸入牛の焼肉（外食）の価格",
+      "href": "/ranking/yakiniku-imported-price",
+      "published": false
+    },
+    {
+      "id": "ranking:yakiniku-kalbi-eating-out-price",
+      "kind": "ranking",
+      "key": "yakiniku-kalbi-eating-out-price",
+      "title": "外食の焼肉の価格",
+      "href": "/ranking/yakiniku-kalbi-eating-out-price",
+      "published": true
+    },
+    {
+      "id": "ranking:yakiniku-restaurant-establishments-census",
+      "kind": "ranking",
+      "key": "yakiniku-restaurant-establishments-census",
+      "title": "焼肉店の数",
+      "href": "/ranking/yakiniku-restaurant-establishments-census",
+      "published": false
+    },
+    {
+      "id": "ranking:yakiniku-restaurant-sales",
+      "kind": "ranking",
+      "key": "yakiniku-restaurant-sales",
+      "title": "焼肉店の年間売上高",
+      "href": "/ranking/yakiniku-restaurant-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:yakiniku-restaurant-workers",
+      "kind": "ranking",
+      "key": "yakiniku-restaurant-workers",
+      "title": "焼肉店で働く人の数",
+      "href": "/ranking/yakiniku-restaurant-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:yakiniku-sauce-price",
+      "kind": "ranking",
+      "key": "yakiniku-sauce-price",
+      "title": "焼肉のたれの価格",
+      "href": "/ranking/yakiniku-sauce-price",
+      "published": true
+    },
+    {
+      "id": "ranking:yakinori-price",
+      "kind": "ranking",
+      "key": "yakinori-price",
+      "title": "焼きのりの価格",
+      "href": "/ranking/yakinori-price",
+      "published": false
+    },
+    {
+      "id": "ranking:yakinori-processing-plant-count",
+      "kind": "ranking",
+      "key": "yakinori-processing-plant-count",
+      "title": "焼きのり・味付けのりをつくる加工場の数",
+      "href": "/ranking/yakinori-processing-plant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:yakisoba-noodles-price",
+      "kind": "ranking",
+      "key": "yakisoba-noodles-price",
+      "title": "焼そば用の中華麺の価格",
+      "href": "/ranking/yakisoba-noodles-price",
+      "published": true
+    },
+    {
+      "id": "ranking:yakitori-consumption-expenditure",
+      "kind": "ranking",
+      "key": "yakitori-consumption-expenditure",
+      "title": "やきとり消費支出額",
+      "href": "/ranking/yakitori-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:yakitori-price",
+      "kind": "ranking",
+      "key": "yakitori-price",
+      "title": "やきとりの価格",
+      "href": "/ranking/yakitori-price",
+      "published": true
+    },
+    {
+      "id": "ranking:yam-growing-farm-entity-count",
+      "kind": "ranking",
+      "key": "yam-growing-farm-entity-count",
+      "title": "やまのいもを作る農業経営体の数",
+      "href": "/ranking/yam-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:yam-harvest-volume",
+      "kind": "ranking",
+      "key": "yam-harvest-volume",
+      "title": "やまのいも（長いも・自然薯など）の収穫量",
+      "href": "/ranking/yam-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:yam-planted-area",
+      "kind": "ranking",
+      "key": "yam-planted-area",
+      "title": "やまのいもの作付面積",
+      "href": "/ranking/yam-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:yam-shipment-volume",
+      "kind": "ranking",
+      "key": "yam-shipment-volume",
+      "title": "やまのいもの出荷量",
+      "href": "/ranking/yam-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:yam-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "yam-wholesale-market-shipment-volume",
+      "title": "やまいもの市場出荷量",
+      "href": "/ranking/yam-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:yam-yield-per-10a",
+      "kind": "ranking",
+      "key": "yam-yield-per-10a",
+      "title": "やまのいもの10a当たり収量",
+      "href": "/ranking/yam-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:yamame-stocking-count",
+      "kind": "ranking",
+      "key": "yamame-stocking-count",
+      "title": "川や湖に放流するやまめの数",
+      "href": "/ranking/yamame-stocking-count",
+      "published": false
+    },
+    {
+      "id": "ranking:yamanari-dried-shiitake-production",
+      "kind": "ranking",
+      "key": "yamanari-dried-shiitake-production",
+      "title": "山成(選別前の乾しいたけ)の生産量",
+      "href": "/ranking/yamanari-dried-shiitake-production",
+      "published": false
+    },
+    {
+      "id": "ranking:yarn-chemical-fiber-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "yarn-chemical-fiber-manufacturing-employee-count",
+      "title": "糸・化学繊維の製造業の従業者数",
+      "href": "/ranking/yarn-chemical-fiber-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:yarn-chemical-fiber-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "yarn-chemical-fiber-manufacturing-establishment-count",
+      "title": "糸・化学繊維の製造業の事業所数",
+      "href": "/ranking/yarn-chemical-fiber-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:yarn-semi-finished-seaborne-cargo",
+      "kind": "ranking",
+      "key": "yarn-semi-finished-seaborne-cargo",
+      "title": "糸・紡績半製品の海上出入貨物量",
+      "href": "/ranking/yarn-semi-finished-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:yarn-wholesale-establishments",
+      "kind": "ranking",
+      "key": "yarn-wholesale-establishments",
+      "title": "糸の卸売事業所の数",
+      "href": "/ranking/yarn-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:yarn-wholesale-workers",
+      "kind": "ranking",
+      "key": "yarn-wholesale-workers",
+      "title": "糸の卸売事業所で働く人の数",
+      "href": "/ranking/yarn-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:year-round-game-processing-facility-count",
+      "kind": "ranking",
+      "key": "year-round-game-processing-facility-count",
+      "title": "一年中稼働するジビエ処理施設の数",
+      "href": "/ranking/year-round-game-processing-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:yellowfin-tuna-fishery-output-value",
+      "kind": "ranking",
+      "key": "yellowfin-tuna-fishery-output-value",
+      "title": "きはだまぐろの漁業産出額",
+      "href": "/ranking/yellowfin-tuna-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:yellowtail-consumption-expenditure",
+      "kind": "ranking",
+      "key": "yellowtail-consumption-expenditure",
+      "title": "ぶり消費支出額",
+      "href": "/ranking/yellowtail-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:yellowtail-consumption-quantity",
+      "kind": "ranking",
+      "key": "yellowtail-consumption-quantity",
+      "title": "ぶり消費量",
+      "href": "/ranking/yellowtail-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:yellowtail-fishery-output-value",
+      "kind": "ranking",
+      "key": "yellowtail-fishery-output-value",
+      "title": "ぶり類の漁業産出額",
+      "href": "/ranking/yellowtail-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:yellowtail-price",
+      "kind": "ranking",
+      "key": "yellowtail-price",
+      "title": "ぶりの価格",
+      "href": "/ranking/yellowtail-price",
+      "published": true
+    },
+    {
+      "id": "ranking:yogurt-consumption-expenditure",
+      "kind": "ranking",
+      "key": "yogurt-consumption-expenditure",
+      "title": "ヨーグルト消費支出額",
+      "href": "/ranking/yogurt-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:yogurt-price",
+      "kind": "ranking",
+      "key": "yogurt-price",
+      "title": "ヨーグルトの価格",
+      "href": "/ranking/yogurt-price",
+      "published": true
+    },
+    {
+      "id": "ranking:yogurt-special-sale-price",
+      "kind": "ranking",
+      "key": "yogurt-special-sale-price",
+      "title": "ヨーグルトの特売価格",
+      "href": "/ranking/yogurt-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:yokan-consumption-expenditure",
+      "kind": "ranking",
+      "key": "yokan-consumption-expenditure",
+      "title": "ようかん消費支出額",
+      "href": "/ranking/yokan-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:yokan-price",
+      "kind": "ranking",
+      "key": "yokan-price",
+      "title": "ようかんの価格",
+      "href": "/ranking/yokan-price",
+      "published": true
+    },
+    {
+      "id": "ranking:young-agri-researcher-share",
+      "kind": "ranking",
+      "key": "young-agri-researcher-share",
+      "title": "公設試験場の若手研究者の割合(34歳以下)",
+      "href": "/ranking/young-agri-researcher-share",
+      "published": false
+    },
+    {
+      "id": "ranking:young-certified-farmer-count",
+      "kind": "ranking",
+      "key": "young-certified-farmer-count",
+      "title": "39歳以下の認定農業者の数",
+      "href": "/ranking/young-certified-farmer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:young-certified-farmer-share",
+      "kind": "ranking",
+      "key": "young-certified-farmer-share",
+      "title": "認定農業者のうち39歳以下の割合",
+      "href": "/ranking/young-certified-farmer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:young-population-index",
+      "kind": "ranking",
+      "key": "young-population-index",
+      "title": "年少人口指数",
+      "href": "/ranking/young-population-index",
+      "published": true
+    },
+    {
+      "id": "ranking:young-population-ratio",
+      "kind": "ranking",
+      "key": "young-population-ratio",
+      "title": "15歳未満人口割合",
+      "href": "/ranking/young-population-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:young-population-ratio-female",
+      "kind": "ranking",
+      "key": "young-population-ratio-female",
+      "title": "15歳未満人口割合",
+      "href": "/ranking/young-population-ratio-female",
+      "published": false
+    },
+    {
+      "id": "ranking:young-population-ratio-male",
+      "kind": "ranking",
+      "key": "young-population-ratio-male",
+      "title": "15歳未満人口割合",
+      "href": "/ranking/young-population-ratio-male",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-class-lecture-count",
+      "kind": "ranking",
+      "key": "youth-class-lecture-count",
+      "title": "青少年学級・講座数",
+      "href": "/ranking/youth-class-lecture-count",
+      "published": true
+    },
+    {
+      "id": "ranking:youth-class-lecture-count-per-million",
+      "kind": "ranking",
+      "key": "youth-class-lecture-count-per-million",
+      "title": "青少年学級・講座数",
+      "href": "/ranking/youth-class-lecture-count-per-million",
+      "published": true
+    },
+    {
+      "id": "ranking:youth-education-campground-facility-count",
+      "kind": "ranking",
+      "key": "youth-education-campground-facility-count",
+      "title": "キャンプ場がある青少年教育施設の数",
+      "href": "/ranking/youth-education-campground-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-class-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-class-count",
+      "title": "青少年教育施設の学級・講座の件数",
+      "href": "/ranking/youth-education-facility-class-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-class-participants",
+      "kind": "ranking",
+      "key": "youth-education-facility-class-participants",
+      "title": "青少年教育施設の学級・講座の参加者数",
+      "href": "/ranking/youth-education-facility-class-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-count",
+      "title": "青少年教育施設数",
+      "href": "/ranking/youth-education-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:youth-education-facility-count-per-million",
+      "kind": "ranking",
+      "key": "youth-education-facility-count-per-million",
+      "title": "青少年教育施設数",
+      "href": "/ranking/youth-education-facility-count-per-million",
+      "published": true
+    },
+    {
+      "id": "ranking:youth-education-facility-expenditure-per-capita",
+      "kind": "ranking",
+      "key": "youth-education-facility-expenditure-per-capita",
+      "title": "人口1人当たりの青少年教育施設費",
+      "href": "/ranking/youth-education-facility-expenditure-per-capita",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-group-users",
+      "kind": "ranking",
+      "key": "youth-education-facility-group-users",
+      "title": "青少年教育施設の団体利用者数",
+      "href": "/ranking/youth-education-facility-group-users",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-individual-users",
+      "kind": "ranking",
+      "key": "youth-education-facility-individual-users",
+      "title": "青少年教育施設の個人利用者数",
+      "href": "/ranking/youth-education-facility-individual-users",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-instructor-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-instructor-count",
+      "title": "青少年教育施設の指導系職員数",
+      "href": "/ranking/youth-education-facility-instructor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-leader-training-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-leader-training-count",
+      "title": "青少年教育施設の指導者研修の件数",
+      "href": "/ranking/youth-education-facility-leader-training-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-leader-training-participants",
+      "kind": "ranking",
+      "key": "youth-education-facility-leader-training-participants",
+      "title": "青少年教育施設の指導者研修の参加者数",
+      "href": "/ranking/youth-education-facility-leader-training-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-lecture-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-lecture-count",
+      "title": "青少年教育施設の講演会や実習会の件数",
+      "href": "/ranking/youth-education-facility-lecture-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-lecture-participants",
+      "kind": "ranking",
+      "key": "youth-education-facility-lecture-participants",
+      "title": "青少年教育施設の講演会や実習会の参加者数",
+      "href": "/ranking/youth-education-facility-lecture-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-school-users",
+      "kind": "ranking",
+      "key": "youth-education-facility-school-users",
+      "title": "青少年教育施設を利用した学校の延べ人数",
+      "href": "/ranking/youth-education-facility-school-users",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-social-group-users",
+      "kind": "ranking",
+      "key": "youth-education-facility-social-group-users",
+      "title": "青少年教育施設を利用した社会教育関係団体の延べ人数",
+      "href": "/ranking/youth-education-facility-social-group-users",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-sports-event-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-sports-event-count",
+      "title": "青少年教育施設の体育・レクリエーション行事の件数",
+      "href": "/ranking/youth-education-facility-sports-event-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-sports-event-participants",
+      "kind": "ranking",
+      "key": "youth-education-facility-sports-event-participants",
+      "title": "青少年教育施設の体育・レクリエーション行事の参加者数",
+      "href": "/ranking/youth-education-facility-sports-event-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-staff",
+      "kind": "ranking",
+      "key": "youth-education-facility-staff",
+      "title": "青少年教育施設の職員数",
+      "href": "/ranking/youth-education-facility-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-user-groups",
+      "kind": "ranking",
+      "key": "youth-education-facility-user-groups",
+      "title": "青少年教育施設を利用した団体の延べ数",
+      "href": "/ranking/youth-education-facility-user-groups",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-users",
+      "kind": "ranking",
+      "key": "youth-education-facility-users",
+      "title": "青少年教育施設の利用者数",
+      "href": "/ranking/youth-education-facility-users",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-volunteers",
+      "kind": "ranking",
+      "key": "youth-education-facility-volunteers",
+      "title": "青少年教育施設の登録ボランティア数",
+      "href": "/ranking/youth-education-facility-volunteers",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-youth-group-training-count",
+      "kind": "ranking",
+      "key": "youth-education-facility-youth-group-training-count",
+      "title": "青少年教育施設の青少年団体の研修の件数",
+      "href": "/ranking/youth-education-facility-youth-group-training-count",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-youth-group-training-participants",
+      "kind": "ranking",
+      "key": "youth-education-facility-youth-group-training-participants",
+      "title": "青少年教育施設の青少年団体の研修の参加者数",
+      "href": "/ranking/youth-education-facility-youth-group-training-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-facility-youth-group-users",
+      "kind": "ranking",
+      "key": "youth-education-facility-youth-group-users",
+      "title": "青少年教育施設を利用した青少年団体の延べ人数",
+      "href": "/ranking/youth-education-facility-youth-group-users",
+      "published": false
+    },
+    {
+      "id": "ranking:youth-education-lodging-facility-count",
+      "kind": "ranking",
+      "key": "youth-education-lodging-facility-count",
+      "title": "宿泊できる青少年教育施設の数",
+      "href": "/ranking/youth-education-lodging-facility-count",
+      "published": false
+    }
+  ]
+}

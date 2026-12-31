@@ -18,12 +18,87 @@ export const homeCenterSales: MetricConfig = {
     "displayName": "商業動態統計調査",
     "url": "https://www.meti.go.jp/statistics/tyo/syoudou/",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003344033",
+        "cdCat01": "100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003344033"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019,
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004013865",
+        "cdCat01": "0101300",
+        "cdCat02": "01040110",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004013865"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017,
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004009973",
+        "cdCat01": "0101300",
+        "cdCat02": "01040110",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004009973"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004026208",
+        "cdCat01": "0101300",
+        "cdCat02": "01040110",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026208"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2022,
-    "to": 2024,
+    "years": [
+      2014,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

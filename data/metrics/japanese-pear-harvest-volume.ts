@@ -4,9 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const japanesePearHarvestVolume: MetricConfig = {
   "key": "japanese-pear-harvest-volume",
   "title": "梨（日本なし）の収穫量",
-  "subtitle": "2020年産",
   "description": "1年間に収穫された日本なしの重さ。",
-  "note": "農林水産省「作物統計調査」の果樹の値。西洋なしは含まない。翌年以降の統計は主な産地だけの調査なので、全県を調べた2020年産を使う。収穫がない沖縄は、順位に含まない。",
+  "note": "農林水産省「作物統計調査」の果樹の値。西洋なしは含まない。主な産地だけを調べた年は除き、全県を調べた年だけを載せる。2020年産では、収穫がない沖縄は、順位に含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -20,12 +19,43 @@ export const japanesePearHarvestVolume: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001931836"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124918",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124918"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003048627",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003048627"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2009,
+      2014,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

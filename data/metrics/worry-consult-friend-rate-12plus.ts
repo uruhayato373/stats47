@@ -1,0 +1,53 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const worryConsultFriendRate12plus: MetricConfig = {
+  "key": "worry-consult-friend-rate-12plus",
+  "title": "悩みを友人や知人に相談している人の割合",
+  "subtitle": "12歳以上の悩みがある人",
+  "description": "12歳以上の悩みやストレスがある人のうち、「友人・知人に相談している」と答えた人の割合。",
+  "note": "2022年の大規模調査の値。入院している人は含まない。抽出調査で、人数は千人単位の推計値。複数回答。調査の年ごとに県の順位が大きく入れ替わる項目で、小さな差に意味は無い。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0002041082",
+    "cdTab": "3140",
+    "cdCat03": "110",
+    "cdCat04": "1",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "140"
+      ],
+      "denominatorCodes": [
+        "110"
+      ]
+    },
+    "displayName": "国民生活基礎調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002041082"
+  },
+  "denominator": "none",
+  "surveyId": "comprehensive-living-conditions-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

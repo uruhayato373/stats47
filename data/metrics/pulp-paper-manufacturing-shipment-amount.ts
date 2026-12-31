@@ -5,7 +5,7 @@ export const pulpPaperManufacturingShipmentAmount: MetricConfig = {
   "key": "pulp-paper-manufacturing-shipment-amount",
   "title": "紙・パルプ製造業の出荷額",
   "description": "経済構造実態調査の製造業事業所調査で、産業中分類「パルプ・紙・紙加工品製造業」に当たる事業所 (パルプ、紙、紙製品、紙製容器など) の1年間の製造品出荷額等 (製品の出荷額に加工賃収入などを加えた金額) を都道府県ごとに合計した値。",
-  "note": "2024年の1年間の実績。個人経営の事業所は含まない。",
+  "note": "各年の1年間の実績。個人経営の事業所は含まない。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -29,13 +29,96 @@ export const pulpPaperManufacturingShipmentAmount: MetricConfig = {
     "displayName": "経済構造実態調査（製造業事業所調査）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004068336"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048581",
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028801",
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028801"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004035171",
+        "cdCat01": "000004010050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "14"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004035171"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
+    "from": 2021,
     "to": 2024
   },
   "yearFormat": "calendar",

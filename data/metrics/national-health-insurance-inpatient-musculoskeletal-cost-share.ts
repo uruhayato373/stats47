@@ -1,0 +1,60 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const nationalHealthInsuranceInpatientMusculoskeletalCostShare: MetricConfig = {
+  "key": "national-health-insurance-inpatient-musculoskeletal-cost-share",
+  "title": "国保の入院医療費のうち骨や関節などの病気の割合",
+  "description": "市町村の国民健康保険の入院の医療費のうち、骨や関節などの病気にかかった分の割合。",
+  "note": "市町村国保の加入者だけの値で、会社の健康保険などは含まない。病気の分け方は主な傷病による。入院は食事などの費用を含む。岐阜県は病気ごとの割合がどの分類でも他県と離れていて、病名の付け方や集計の違いが影響している可能性がある。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003234856",
+    "cdCat02": "100",
+    "cdCat03": "160",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "1160"
+      ],
+      "denominatorCodes": [
+        "100"
+      ]
+    },
+    "displayName": "医療給付実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003234856"
+  },
+  "denominator": "none",
+  "surveyId": "medical-benefit-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2014,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

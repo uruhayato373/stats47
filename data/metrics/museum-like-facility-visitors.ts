@@ -6,7 +6,7 @@ export const museumLikeFacilityVisitors: MetricConfig = {
   title: '博物館類似施設の入館者数',
   subtitle: '登録博物館・指定施設以外',
   description: '博物館類似施設の入館者数を所在地の都道府県別に比較する。',
-  note: '2024年度社会教育調査の確定値による2023年度間の入館者数。施設所在地の都道府県別で、美術博物館のほか総合・科学・歴史博物館や動植物園・水族館等を含む。実人数や住民の利用率ではなく、特別展は内数。登録博物館・指定施設・博物館類似施設を区別し、美術館だけの入館者数とは呼ばない。既存の施設数とは対象年・法的区分を揃えるまで1施設当たり値を作らない。',
+  note: "社会教育調査の確定値による1年度間の入館者数。施設所在地の都道府県別で、美術博物館のほか総合・科学・歴史博物館や動植物園・水族館等を含む。実人数や住民の利用率ではなく、特別展は内数。登録博物館・指定施設・博物館類似施設を区別し、美術館だけの入館者数とは呼ばない。既存の施設数とは対象年・法的区分を揃えるまで1施設当たり値を作らない。",
   unit: '人',
   category: 'educationsports',
   source: {
@@ -51,6 +51,21 @@ export const museumLikeFacilityVisitors: MetricConfig = {
       },
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003348839",
+        "cdCat01": "035",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003348839"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -58,8 +73,10 @@ export const museumLikeFacilityVisitors: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2023,
-    to: 2023,
+    "years": [
+      2014,
+      2023
+    ]
   },
   yearFormat: 'fiscal',
   display: {

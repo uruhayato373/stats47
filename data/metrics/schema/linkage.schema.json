@@ -102,6 +102,18 @@
                   "cdCat06": {
                     "type": "string"
                   },
+                  "cdCat07": {
+                    "type": "string"
+                  },
+                  "cdCat08": {
+                    "type": "string"
+                  },
+                  "cdCat09": {
+                    "type": "string"
+                  },
+                  "cdArea": {
+                    "type": "string"
+                  },
                   "cdTab": {
                     "type": "string"
                   }
@@ -143,7 +155,12 @@
                           "cat03",
                           "cat04",
                           "cat05",
-                          "tab"
+                          "cat06",
+                          "cat07",
+                          "cat08",
+                          "cat09",
+                          "tab",
+                          "area"
                         ]
                       },
                       "codes": {
@@ -169,7 +186,12 @@
                           "cat03",
                           "cat04",
                           "cat05",
-                          "tab"
+                          "cat06",
+                          "cat07",
+                          "cat08",
+                          "cat09",
+                          "tab",
+                          "area"
                         ]
                       },
                       "numeratorCodes": {
@@ -231,7 +253,11 @@
                               "cat03",
                               "cat04",
                               "cat05",
-                              "tab"
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09",
+                              "area"
                             ]
                           },
                           "scheme": {
@@ -261,7 +287,10 @@
                               "cat03",
                               "cat04",
                               "cat05",
-                              "tab"
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
                             ]
                           },
                           "scheme": {
@@ -285,7 +314,38 @@
                               "cat03",
                               "cat04",
                               "cat05",
-                              "tab"
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09",
+                              "area"
+                            ]
+                          },
+                          "scheme": {
+                            "type": "string",
+                            "const": "bureau"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05",
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
                             ]
                           },
                           "scheme": {
@@ -299,9 +359,9 @@
                             "type": "array",
                             "items": {
                               "enum": [
+                                "area",
                                 "time",
                                 "year",
-                                "area",
                                 "areaName",
                                 "class",
                                 "className"
@@ -329,7 +389,9 @@
                   "areaRemap": {
                     "enum": [
                       "kakei-capital-city",
-                      "capital-city-code"
+                      "capital-city-code",
+                      "single-prefecture-region",
+                      "prefecture-code-offset-2"
                     ]
                   },
                   "supplements": {
@@ -367,6 +429,18 @@
                             "cdCat06": {
                               "type": "string"
                             },
+                            "cdCat07": {
+                              "type": "string"
+                            },
+                            "cdCat08": {
+                              "type": "string"
+                            },
+                            "cdCat09": {
+                              "type": "string"
+                            },
+                            "cdArea": {
+                              "type": "string"
+                            },
                             "cdTab": {
                               "type": "string"
                             }
@@ -388,7 +462,11 @@
                                     "cat03",
                                     "cat04",
                                     "cat05",
-                                    "tab"
+                                    "cat06",
+                                    "cat07",
+                                    "cat08",
+                                    "cat09",
+                                    "area"
                                   ]
                                 },
                                 "scheme": {
@@ -418,7 +496,10 @@
                                     "cat03",
                                     "cat04",
                                     "cat05",
-                                    "tab"
+                                    "cat06",
+                                    "cat07",
+                                    "cat08",
+                                    "cat09"
                                   ]
                                 },
                                 "scheme": {
@@ -442,7 +523,38 @@
                                     "cat03",
                                     "cat04",
                                     "cat05",
-                                    "tab"
+                                    "cat06",
+                                    "cat07",
+                                    "cat08",
+                                    "cat09",
+                                    "area"
+                                  ]
+                                },
+                                "scheme": {
+                                  "type": "string",
+                                  "const": "bureau"
+                                }
+                              },
+                              "required": [
+                                "axis",
+                                "scheme"
+                              ],
+                              "additionalProperties": false
+                            },
+                            {
+                              "type": "object",
+                              "properties": {
+                                "axis": {
+                                  "enum": [
+                                    "cat01",
+                                    "cat02",
+                                    "cat03",
+                                    "cat04",
+                                    "cat05",
+                                    "cat06",
+                                    "cat07",
+                                    "cat08",
+                                    "cat09"
                                   ]
                                 },
                                 "scheme": {
@@ -456,9 +568,9 @@
                                   "type": "array",
                                   "items": {
                                     "enum": [
+                                      "area",
                                       "time",
                                       "year",
-                                      "area",
                                       "areaName",
                                       "class",
                                       "className"
@@ -493,7 +605,12 @@
                                 "cat03",
                                 "cat04",
                                 "cat05",
-                                "tab"
+                                "cat06",
+                                "cat07",
+                                "cat08",
+                                "cat09",
+                                "tab",
+                                "area"
                               ]
                             },
                             "codes": {
@@ -519,7 +636,12 @@
                                 "cat03",
                                 "cat04",
                                 "cat05",
-                                "tab"
+                                "cat06",
+                                "cat07",
+                                "cat08",
+                                "cat09",
+                                "tab",
+                                "area"
                               ]
                             },
                             "numeratorCodes": {
@@ -549,7 +671,9 @@
                         "areaRemap": {
                           "enum": [
                             "kakei-capital-city",
-                            "capital-city-code"
+                            "capital-city-code",
+                            "single-prefecture-region",
+                            "prefecture-code-offset-2"
                           ]
                         },
                         "valueScale": {

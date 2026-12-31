@@ -1,0 +1,86 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const teaCoffeeManufacturerEstablishments: MetricConfig = {
+  "key": "tea-coffee-manufacturer-establishments",
+  "title": "製茶・コーヒー焙煎の製造所の数",
+  "description": "経済センサス‐活動調査で、主な事業が「茶・コーヒー製造業(清涼飲料を除く)」の民営事業所の数。",
+  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。",
+  "unit": "事業所",
+  "category": "miningindustry",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004005689",
+    "cdTab": "102-2021",
+    "cdCat01": "103",
+    "cdCat02": "1",
+    "displayName": "経済センサス-活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
+  },
+  "denominator": "none",
+  "surveyId": "economic-census-activity",
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218540",
+        "cdTab": "004",
+        "cdCat01": "02150",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218540"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085572",
+        "cdTab": "004",
+        "cdCat01": "2530",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085572"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2012,
+      2016,
+      2021
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "事業所/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

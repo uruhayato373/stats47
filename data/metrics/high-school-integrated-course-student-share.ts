@@ -1,0 +1,133 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const highSchoolIntegratedCourseStudentShare: MetricConfig = {
+  "key": "high-school-integrated-course-student-share",
+  "title": "総合学科で学ぶ高校生の割合",
+  "description": "高等学校の本科の生徒のうち、普通教育と専門教育の科目から選んで学ぶ総合学科に在籍する生徒の割合。",
+  "note": "全日制と定時制の本科の生徒が対象（国公私立）。通信制は含まない。",
+  "unit": "％",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003209542",
+    "cdCat01": "0000010",
+    "cdCat03": "010",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "0000120"
+      ],
+      "denominatorCodes": [
+        "0000010"
+      ]
+    },
+    "displayName": "学校基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003209542"
+  },
+  "denominator": "none",
+  "surveyId": "school-basic-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003104446",
+        "cdCat01": "010",
+        "cdTab": "0000000030",
+        "cdCat03": "0000010",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "00000250"
+          ],
+          "denominatorCodes": [
+            "0000010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003104446"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003046824",
+        "cdCat01": "010",
+        "cdTab": "0000000030",
+        "cdCat03": "0000010",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "00000250"
+          ],
+          "denominatorCodes": [
+            "0000010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003046824"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003060063",
+        "cdCat01": "010",
+        "cdTab": "0000000030",
+        "cdCat03": "0000010",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "00000250"
+          ],
+          "denominatorCodes": [
+            "0000010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003060063"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2006,
+      2007,
+      2014,
+      2016
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

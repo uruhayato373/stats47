@@ -1,0 +1,74 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const advertisingAgencyEmployees: MetricConfig = {
+  "key": "advertising-agency-employees",
+  "title": "広告代理業の従業者数",
+  "description": "サービス業基本調査で調べた、広告代理業を営む民営の事業所の従業者数。",
+  "note": "民営の事業所だけを数えた値で、国や自治体が営むものは含まない。従業者30人未満の事業所は抽出して調べた推計値。1999年と2004年の調査の値。",
+  "unit": "人",
+  "category": "commercial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0000120290",
+    "cdCat01": "165",
+    "cdCat02": "003",
+    "displayName": "サービス業基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0000120290"
+  },
+  "denominator": "none",
+  "surveyId": "service-industry-basic-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "080",
+        "cdCat02": "004",
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2004,
+    "reason": "サービス業基本調査は2004年の第4回調査を最後に廃止され、経済センサスに引き継がれた"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      1999,
+      2004
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "人/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

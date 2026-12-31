@@ -1,0 +1,89 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const museumResearchMeetingCount: MetricConfig = {
+  "key": "museum-research-meeting-count",
+  "title": "博物館の研究会の開催件数",
+  "description": "登録博物館と博物館相当施設が開いた研究会の件数。",
+  "note": "登録博物館と博物館相当施設（博物館類似施設は含まない）が対象。調査の前年度1年間の実績。",
+  "unit": "件",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003348803",
+    "cdCat01": "360",
+    "cdCat02": "182",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003348803"
+  },
+  "denominator": "none",
+  "surveyId": "social-education-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079896",
+        "cdCat02": "360",
+        "cdCat01": "182",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079896"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021767",
+        "cdCat02": "360",
+        "cdCat01": "010",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021767"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2014,
+    "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2010,
+      2014
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "件/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

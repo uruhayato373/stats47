@@ -7,7 +7,7 @@ export const nonregularContinuationWishRate: MetricConfig = {
   subtitle: '追加就業希望を含まない',
   description:
     '非正規の職員・従業員総数に占める、現在の仕事の継続だけを希望する人の割合。',
-  note: '2022年10月1日就業構造基本調査。居住地別の15歳以上、男女計、非正規の職員・従業員が対象。会社などの役員を含まない。継続・追加・転職・休止の希望は別区分で、継続希望は現在の仕事を続けながら他の仕事も希望する追加就業希望者を含まない。希望意識であって、その後の転職実績や雇用継続の保証ではない。標本調査の推計値で、総数と希望4区分の差は不詳と丸めを含む残差として保持する。 割合は継続就業希望者÷非正規の職員・従業員総数×100。分母には希望不詳を含む。',
+  note: "調査年の10月1日現在の就業構造基本調査。居住地別の15歳以上、男女計、非正規の職員・従業員が対象。会社などの役員を含まない。継続・追加・転職・休止の希望は別区分で、継続希望は現在の仕事を続けながら他の仕事も希望する追加就業希望者を含まない。希望意識であって、その後の転職実績や雇用継続の保証ではない。標本調査の推計値で、総数と希望4区分の差は不詳と丸めを含む残差として保持する。 割合は継続就業希望者÷非正規の職員・従業員総数×100。分母には希望不詳を含む。",
   unit: '％',
   category: 'laborwage',
   source: {
@@ -25,6 +25,33 @@ export const nonregularContinuationWishRate: MetricConfig = {
       denominatorCodes: ['0'],
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222830",
+        "cdTab": "001-2017",
+        "cdCat04": "12",
+        "cdCat01": "0",
+        "cdCat03": "00",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222830"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -32,8 +59,10 @@ export const nonregularContinuationWishRate: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2022,
-    to: 2022,
+    "years": [
+      2017,
+      2022
+    ]
   },
   yearFormat: 'calendar',
   display: {

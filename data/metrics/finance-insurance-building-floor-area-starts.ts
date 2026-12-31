@@ -1,0 +1,77 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const financeInsuranceBuildingFloorAreaStarts: MetricConfig = {
+  "key": "finance-insurance-building-floor-area-starts",
+  "title": "金融業・保険業用の建築物の着工床面積",
+  "description": "銀行や保険会社などの事業で使う建物の、着工した床面積の合計。",
+  "note": "建築基準法の建築工事届をもとに数えた着工ベースの値。建物がある都道府県で数える。",
+  "unit": "m²",
+  "category": "construction",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003117503",
+    "cdTab": "13",
+    "cdCat01": "11",
+    "cdCat02": "52",
+    "displayName": "建築着工統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003117503"
+  },
+  "denominator": "none",
+  "surveyId": "housing-starts-statistics",
+  "supplementalSources": [
+    {
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119730",
+        "cdTab": "13",
+        "cdCat01": "11",
+        "cdCat02": "52",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119730"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2003,
+    "to": 2023
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "m²/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

@@ -1,0 +1,218 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const woodChipFromLogsVolume: MetricConfig = {
+  "key": "wood-chip-from-logs-volume",
+  "title": "丸太からつくる木材チップの量",
+  "description": "素材（原木）を原料にして生産した木材チップの量。",
+  "note": "木材チップ工場（製材工場などとの兼営を含む）が対象。",
+  "unit": "千t",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0002017634",
+    "cdCat02": "1002",
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "木材統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002017634"
+  },
+  "denominator": "none",
+  "surveyId": "wood-supply-demand-report",
+  "supplementalSources": [
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001935410",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001935410"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003217501",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003217501"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003415804",
+        "cdCat01": "110",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003415804"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003172509",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003172509"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001705301",
+        "cdCat03": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001705301"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122041",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122041"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097636",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097636"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094246",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094246"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003093821",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003093821"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094381",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094381"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055430",
+        "cdCat02": "001",
+        "cdCat01": "002",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055430"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

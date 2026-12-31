@@ -1,0 +1,84 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const femaleFirstJobNonRegularRate: MetricConfig = {
+  "key": "female-first-job-non-regular-rate",
+  "title": "初めての仕事が非正規だった女性の割合",
+  "description": "女性で、初めて就いた仕事が雇用者(役員を除く)だった人のうち、非正規だった人の割合。",
+  "note": "就業構造基本調査(標本調査)の推計値。各年10月1日現在。調査の時点から数えておおむね30年以内に、初めて仕事に就いた人が対象。",
+  "unit": "％",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008526",
+    "cdTab": "001-2022",
+    "cdCat01": "2",
+    "cdCat02": "0",
+    "cdCat03": "00",
+    "axisRatio": {
+      "axis": "cat04",
+      "numeratorCodes": [
+        "322"
+      ],
+      "denominatorCodes": [
+        "321",
+        "322"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008526"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222842",
+        "cdTab": "001-2017",
+        "cdCat01": "2",
+        "cdCat02": "00",
+        "cdCat03": "0",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "322"
+          ],
+          "denominatorCodes": [
+            "321",
+            "322"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222842"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2017,
+      2022
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

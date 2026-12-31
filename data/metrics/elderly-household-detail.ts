@@ -13,12 +13,30 @@ export const elderlyHouseholdDetail: MetricConfig = {
     "displayName": "65歳以上世帯員のいる主世帯数（家族類型総数, 2018年）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003355281",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004021810",
+        "cdTab": "13-2023",
+        "cdCat01": "0",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004021810"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2018,
-    "to": 2018,
+    "years": [
+      2018,
+      2023
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

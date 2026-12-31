@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-30T08:30:00.662Z",
-  "masterSurveyCount": 183,
+  "masterSurveyCount": 243,
   "ranking": {
-    "metrics": 7174,
-    "activeMetrics": 7005,
-    "applicableMetrics": 6895,
-    "activeApplicableMetrics": 6742,
+    "metrics": 18798,
+    "activeMetrics": 18629,
+    "applicableMetrics": 18519,
+    "activeApplicableMetrics": 18366,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 6895,
+    "resolved": 18519,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 6742,
+    "activeResolved": 18366,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -283,181 +283,241 @@
     "activeUnresolvedKeys": [],
     "perSurveyActive": {
       "academic-achievement-survey": 21,
-      "accommodation-survey": 16,
+      "accommodation-survey": 38,
       "administrative-investment-report": 13,
       "after-school-club-status-report": 3,
       "age-adjusted-mortality-statistics": 1,
-      "agricultural-income-statistics": 3,
-      "agriculture-forestry-census": 32,
-      "agriculture-management-survey": 10,
-      "air-pollution-control-law-status": 2,
+      "agricultural-cooperative-count-statistics": 14,
+      "agricultural-cooperative-survey": 104,
+      "agricultural-income-statistics": 79,
+      "agricultural-price-statistics": 15,
+      "agricultural-research-institute-survey": 78,
+      "agricultural-structure-survey": 6,
+      "agriculture-forestry-census": 451,
+      "agriculture-management-survey": 23,
+      "air-pollutant-emission-survey": 108,
+      "air-pollution-control-law-status": 56,
       "area-survey": 6,
       "boj-statistics": 6,
       "broadcast-reception-contract-statistics": 2,
       "building-demolition-statistics": 3,
       "buried-cultural-property-statistics": 1,
       "care-service-facility-survey": 46,
-      "census": 796,
+      "census": 1243,
+      "certified-farmer-status": 35,
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
       "commercial-dynamics-survey": 13,
-      "commercial-statistics": 11,
-      "comprehensive-living-conditions-survey": 29,
-      "construction-orders-statistics": 2,
+      "commercial-statistics": 246,
+      "communications-usage-trend-survey": 286,
+      "community-farming-survey": 60,
+      "comprehensive-living-conditions-survey": 211,
+      "construction-orders-statistics": 101,
       "construction-work-statistics": 17,
+      "corporate-land-building-survey": 111,
       "cpi-annual": 38,
-      "crop-statistics": 83,
+      "crop-mutual-aid-statistics": 22,
+      "crop-statistics": 684,
+      "deposit-statistics": 1,
       "doctorless-district-survey": 1,
       "dv-consultation-report": 1,
-      "economic-census-activity": 194,
-      "economic-census-basic": 72,
+      "economic-census-activity": 1425,
+      "economic-census-basic": 634,
       "economic-structure-survey": 116,
       "electricity-business-statistics": 3,
       "emergency-rescue-status": 12,
-      "employment-insurance-annual-report": 14,
-      "employment-structure-survey": 107,
-      "employment-trends-survey": 1,
+      "employment-insurance-annual-report": 15,
+      "employment-structure-survey": 349,
+      "employment-trends-survey": 34,
       "establishment-enterprise-census": 42,
-      "factory-location-survey": 3,
+      "establishment-enterprise-census-survey": 7,
+      "factory-location-survey": 18,
+      "family-register-statistics": 29,
+      "farm-road-survey": 13,
       "farmland-transfer-conversion-report": 1,
+      "farmland-transfer-survey": 93,
+      "field-crop-mutual-aid-statistics": 10,
       "financial-literacy-survey": 1,
       "fire-annual-report": 25,
-      "fishery-aquaculture-production": 21,
-      "fishery-census": 22,
+      "fishery-aquaculture-production": 86,
+      "fishery-census": 265,
+      "fishery-cooperative-annual-report": 3,
+      "fishery-cooperative-staff-survey": 48,
+      "fishery-output-statistics": 58,
       "fixed-asset-tax-land-statistics": 12,
-      "flood-statistics": 9,
-      "food-poisoning-statistics": 1,
-      "foreign-residents-statistics": 23,
+      "flood-statistics": 44,
+      "flower-tree-production-survey": 13,
+      "food-poisoning-statistics": 16,
+      "foreign-residents-statistics": 51,
+      "forest-owners-cooperative-survey": 74,
       "forest-pest-damage": 2,
+      "forest-resources-status": 24,
       "forestry-output-statistics": 3,
       "forestry-statistics-handbook": 2,
       "freight-regional-flow-survey": 3,
+      "fruit-tree-mutual-aid-statistics": 19,
+      "fruit-vegetable-wholesale-market-survey": 46,
+      "gas-business-production-survey": 3,
       "gas-business-statistics": 5,
+      "greenhouse-mutual-aid-statistics": 38,
       "health-admin-report": 125,
       "health-insurance-annual-report": 2,
       "health-insurance-society-annual-report": 22,
-      "high-school-graduate-employment-survey": 1,
+      "high-school-graduate-employment-survey": 7,
       "hilly-area-direct-payment-report": 2,
       "hospital-report": 22,
+      "household-land-statistics": 38,
       "household-survey": 85,
       "housing-finance-user-survey": 1,
-      "housing-land-survey": 307,
-      "housing-starts-statistics": 51,
-      "inbound-consumption-survey": 4,
-      "industrial-statistics": 3,
+      "housing-land-survey": 539,
+      "housing-starts-statistics": 135,
+      "human-rights-violation-statistics": 25,
+      "immigration-control-statistics": 19,
+      "inbound-consumption-survey": 27,
+      "industrial-production-statistics": 9,
+      "industrial-statistics": 792,
+      "industrial-waste-survey": 27,
+      "information-communications-industry-survey": 9,
       "insurance-rate-org-statistics": 39,
       "japan-post-statistics": 10,
-      "japanese-language-instruction-survey": 1,
+      "japanese-language-instruction-survey": 15,
       "job-placement-statistics": 22,
       "junior-high-athletics-membership-survey": 10,
       "kakei-chousa": 853,
       "labor-dispute-statistics": 3,
-      "labor-market-annual": 26,
+      "labor-market-annual": 32,
       "labor-union-basic-survey": 2,
       "late-elderly-medical-annual-report": 4,
       "late-elderly-medical-insured-survey": 3,
       "life-insurance-business-statistics": 9,
       "life-tables": 12,
-      "livestock-distribution-survey": 8,
-      "livestock-statistics": 13,
+      "livestock-distribution-survey": 18,
+      "livestock-mutual-aid-statistics": 27,
+      "livestock-statistics": 55,
       "local-consumer-administration-status-survey": 1,
       "local-cultural-administration-survey": 1,
-      "local-education-expense-survey": 16,
+      "local-education-expense-survey": 76,
       "local-election-results": 4,
       "local-election-statistics": 2,
-      "local-finance": 207,
+      "local-finance": 520,
       "local-gov-staffing-survey": 8,
       "local-government-code": 2,
       "local-government-gender-equality-policy-status": 2,
-      "local-public-employee-salary": 10,
+      "local-public-employee-salary": 67,
       "local-public-enterprise-accounts-survey": 5,
       "local-tax": 16,
       "long-term-care-insurance-annual-report": 11,
-      "medical-facility-survey": 245,
-      "milk-dairy-statistics": 1,
+      "marine-products-distribution-survey": 27,
+      "meat-inspection-survey": 7,
+      "medical-benefit-survey": 31,
+      "medical-expenditure-trend": 16,
+      "medical-facility-survey": 449,
+      "milk-dairy-statistics": 21,
       "minimum-wage": 1,
       "mlit-ksj": 4,
-      "monthly-labour-survey": 3,
+      "monthly-labour-survey": 23,
+      "motor-vehicle-fuel-consumption-survey": 9,
       "motor-vehicle-transport-statistics": 4,
       "motor-vehicle-transport-survey": 2,
       "municipal-settlement-survey": 98,
+      "national-accounts": 8,
       "national-cancer-registry": 1,
       "national-child-fitness-survey": 12,
       "national-election-results": 4,
-      "national-forest-statistics": 2,
+      "national-forest-statistics": 15,
       "national-health-insurance-annual-report": 11,
-      "national-health-nutrition-survey": 9,
-      "national-household-survey": 169,
+      "national-health-insurance-survey": 20,
+      "national-health-nutrition-survey": 13,
+      "national-household-survey": 426,
+      "national-innovation-survey": 2,
       "national-medical-expenditure": 7,
       "national-migration-survey": 1,
-      "national-price-statistics-survey": 13,
+      "national-price-statistics-survey": 273,
       "natural-conservation-area-data": 1,
       "natural-park-area": 6,
       "nature-park-visitor-survey": 1,
       "nta-annual-statistics": 10,
+      "nursing-school-enrolment-survey": 38,
       "passenger-regional-flow-survey": 4,
+      "passport-statistics": 9,
       "patent-administration-annual-report": 8,
-      "patient-survey": 75,
+      "patient-survey": 289,
       "pension-insurance-annual-report": 18,
+      "periodic-health-checkup-report": 3,
+      "petroleum-equipment-survey": 8,
       "petroleum-sales-statistics": 1,
+      "pharmaceutical-production-statistics": 8,
       "physician-survey": 20,
-      "police-statistics": 49,
-      "population-estimates": 76,
+      "police-statistics": 101,
+      "pollution-complaint-survey": 93,
+      "population-estimates": 81,
       "population-projection": 2,
       "population-research": 2,
-      "port-statistics": 9,
+      "port-statistics": 105,
       "poverty-self-reliance-support-status-survey": 1,
       "prefectural-accounts": 94,
       "prefectural-energy-consumption-statistics": 6,
       "prefectural-food-self-sufficiency": 2,
       "prefectural-land-price-survey": 7,
       "prefectural-settlement-survey": 127,
+      "producer-rice-stock-survey": 12,
+      "prosecution-statistics": 64,
       "public-assistance-survey": 41,
       "public-facilities-status-survey": 18,
+      "public-pension-enrollment-survey": 4,
+      "public-works-disaster-statistics": 33,
       "regional-child-welfare-business-survey": 2,
       "regional-health-promotion-report": 86,
+      "regional-vegetable-production-survey": 33,
+      "registration-statistics": 60,
       "religious-yearbook": 8,
-      "resident-registry-migration-report": 30,
+      "resident-registry-migration-report": 42,
       "resident-registry-population-survey": 6,
       "retail-price-survey": 16,
-      "retail-price-trend-survey": 526,
+      "retail-price-trend-survey": 750,
       "road-statistics": 25,
-      "school-basic-survey": 272,
-      "school-health-survey": 23,
-      "school-ict-environment-survey": 18,
-      "school-lunch-survey": 3,
+      "school-basic-survey": 451,
+      "school-health-survey": 211,
+      "school-ict-environment-survey": 101,
+      "school-lunch-survey": 18,
+      "school-teachers-survey": 158,
+      "science-technology-research-survey": 14,
+      "service-industry-basic-survey": 97,
       "service-industry-dynamics-survey": 9,
       "sewerage-statistics": 6,
-      "sixth-industry-survey": 15,
-      "social-education-survey": 105,
-      "social-life-basic-survey": 280,
+      "sixth-industry-survey": 114,
+      "social-education-survey": 486,
+      "social-life-basic-survey": 426,
       "social-welfare-facility-survey": 141,
       "sole-proprietor-survey": 4,
-      "special-forest-products-statistics": 22,
+      "special-forest-products-statistics": 57,
+      "special-fruit-production-survey": 25,
+      "specified-industry-petroleum-consumption": 3,
+      "specified-service-industries-survey": 239,
       "sports-facilities-survey": 3,
-      "student-guidance-issues-survey": 15,
+      "student-guidance-issues-survey": 53,
       "telecommunications-contract-share-quarterly": 2,
       "telecommunications-service-contract-report": 6,
-      "traffic-accident-statistics": 19,
-      "travel-tourism-consumption-survey": 2,
+      "traffic-accident-statistics": 23,
+      "travel-tourism-consumption-survey": 7,
       "truck-operator-statistics": 1,
       "urban-park-survey": 28,
       "vehicle-registration-statistics": 1,
-      "vital-statistics": 166,
+      "vital-statistics": 210,
       "voter-registration-statistics": 1,
-      "wage-structure-survey": 166,
+      "wage-structure-survey": 329,
       "waste-management-survey": 21,
       "wastewater-treatment-coverage-report": 2,
       "water-pollution-control-law-status": 1,
-      "water-pollution-survey": 3,
+      "water-pollution-survey": 6,
       "waterworks-statistics": 7,
       "weather-statistics": 19,
-      "welfare-admin-report": 37,
-      "wildlife-resource-use-survey": 2,
+      "welfare-admin-report": 38,
+      "wildlife-resource-use-survey": 57,
       "wind-power-deployment-statistics": 2,
-      "wood-supply-demand-report": 6,
-      "woody-biomass-energy-survey": 1,
+      "wood-supply-demand-report": 42,
+      "woody-biomass-energy-survey": 23,
       "workers-compensation-annual-report": 6,
       "workplace-accident-survey": 4
     }
@@ -8294,7 +8354,7 @@
     },
     {
       "surveyId": "accommodation-survey",
-      "rankingCount": 16,
+      "rankingCount": 38,
       "themeKeys": [
         "foreign-residents",
         "tourism"
@@ -8380,8 +8440,20 @@
       ]
     },
     {
+      "surveyId": "agricultural-cooperative-count-statistics",
+      "rankingCount": 14,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "agricultural-cooperative-survey",
+      "rankingCount": 104,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "agricultural-income-statistics",
-      "rankingCount": 3,
+      "rankingCount": 79,
       "themeKeys": [
         "agriculture-production",
         "local-economy"
@@ -8414,8 +8486,26 @@
       ]
     },
     {
+      "surveyId": "agricultural-price-statistics",
+      "rankingCount": 15,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "agricultural-research-institute-survey",
+      "rankingCount": 78,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "agricultural-structure-survey",
+      "rankingCount": 6,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "agriculture-forestry-census",
-      "rankingCount": 32,
+      "rankingCount": 451,
       "themeKeys": [
         "agriculture-production",
         "forestry-timber",
@@ -8472,15 +8562,21 @@
     },
     {
       "surveyId": "agriculture-management-survey",
-      "rankingCount": 10,
+      "rankingCount": 23,
       "themeKeys": [],
       "blogSlugs": [
         "sixth-industry-direct-sales"
       ]
     },
     {
+      "surveyId": "air-pollutant-emission-survey",
+      "rankingCount": 108,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "air-pollution-control-law-status",
-      "rankingCount": 2,
+      "rankingCount": 56,
       "themeKeys": [
         "environmental-quality"
       ],
@@ -8636,7 +8732,7 @@
     },
     {
       "surveyId": "census",
-      "rankingCount": 796,
+      "rankingCount": 1243,
       "themeKeys": [
         "aging-society",
         "construction-industry",
@@ -9401,6 +9497,12 @@
       ]
     },
     {
+      "surveyId": "certified-farmer-status",
+      "rankingCount": 35,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "childcare-related-status-report",
       "rankingCount": 2,
       "themeKeys": [
@@ -9467,13 +9569,25 @@
     },
     {
       "surveyId": "commercial-statistics",
-      "rankingCount": 11,
+      "rankingCount": 246,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "communications-usage-trend-survey",
+      "rankingCount": 286,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "community-farming-survey",
+      "rankingCount": 60,
       "themeKeys": [],
       "blogSlugs": []
     },
     {
       "surveyId": "comprehensive-living-conditions-survey",
-      "rankingCount": 29,
+      "rankingCount": 211,
       "themeKeys": [
         "health-checkups",
         "healthcare"
@@ -9504,7 +9618,7 @@
     },
     {
       "surveyId": "construction-orders-statistics",
-      "rankingCount": 2,
+      "rankingCount": 101,
       "themeKeys": [
         "construction-industry"
       ],
@@ -9527,6 +9641,12 @@
         "public-construction-contract-amount-rank-shift-prefecture-gap",
         "subcontractor-completed-construction-difference-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "corporate-land-building-survey",
+      "rankingCount": 111,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "cpi-annual",
@@ -9558,8 +9678,14 @@
       ]
     },
     {
+      "surveyId": "crop-mutual-aid-statistics",
+      "rankingCount": 22,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "crop-statistics",
-      "rankingCount": 83,
+      "rankingCount": 684,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -9605,6 +9731,12 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "deposit-statistics",
+      "rankingCount": 1,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "doctorless-district-survey",
       "rankingCount": 1,
       "themeKeys": [],
@@ -9622,7 +9754,7 @@
     },
     {
       "surveyId": "economic-census-activity",
-      "rankingCount": 194,
+      "rankingCount": 1425,
       "themeKeys": [
         "business-demography",
         "construction-industry",
@@ -9935,7 +10067,7 @@
     },
     {
       "surveyId": "economic-census-basic",
-      "rankingCount": 72,
+      "rankingCount": 634,
       "themeKeys": [
         "local-economy"
       ],
@@ -10093,7 +10225,7 @@
     },
     {
       "surveyId": "employment-insurance-annual-report",
-      "rankingCount": 14,
+      "rankingCount": 15,
       "themeKeys": [],
       "blogSlugs": [
         "employment-insurance-basic-allowance-amount-turnaround-year-prefecture-gap",
@@ -10107,7 +10239,7 @@
     },
     {
       "surveyId": "employment-structure-survey",
-      "rankingCount": 107,
+      "rankingCount": 349,
       "themeKeys": [
         "childcare-services",
         "daily-time-use",
@@ -10155,7 +10287,7 @@
     },
     {
       "surveyId": "employment-trends-survey",
-      "rankingCount": 1,
+      "rankingCount": 34,
       "themeKeys": [],
       "blogSlugs": [
         "new-hire-count-change-direction-prefecture-gap",
@@ -10177,8 +10309,14 @@
       ]
     },
     {
+      "surveyId": "establishment-enterprise-census-survey",
+      "rankingCount": 7,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "factory-location-survey",
-      "rankingCount": 3,
+      "rankingCount": 18,
       "themeKeys": [
         "manufacturing"
       ],
@@ -10186,6 +10324,18 @@
         "factory-establishment-count-five-year-change-prefecture-gap",
         "factory-location-area-annual-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "family-register-statistics",
+      "rankingCount": 29,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "farm-road-survey",
+      "rankingCount": 13,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "farmland-transfer-conversion-report",
@@ -10196,6 +10346,18 @@
       "blogSlugs": [
         "agricultural-land-conversion-area-five-year-change-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "farmland-transfer-survey",
+      "rankingCount": 93,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "field-crop-mutual-aid-statistics",
+      "rankingCount": 10,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "financial-literacy-survey",
@@ -10250,7 +10412,7 @@
     },
     {
       "surveyId": "fishery-aquaculture-production",
-      "rankingCount": 21,
+      "rankingCount": 86,
       "themeKeys": [
         "fishery-marine"
       ],
@@ -10274,7 +10436,7 @@
     },
     {
       "surveyId": "fishery-census",
-      "rankingCount": 22,
+      "rankingCount": 265,
       "themeKeys": [
         "fishery-marine"
       ],
@@ -10283,6 +10445,24 @@
         "fishery-workers-peak-year-prefecture-gap",
         "fishery-workers-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "fishery-cooperative-annual-report",
+      "rankingCount": 3,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "fishery-cooperative-staff-survey",
+      "rankingCount": 48,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "fishery-output-statistics",
+      "rankingCount": 58,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "fixed-asset-tax-land-statistics",
@@ -10299,7 +10479,7 @@
     },
     {
       "surveyId": "flood-statistics",
-      "rankingCount": 9,
+      "rankingCount": 44,
       "themeKeys": [
         "safety"
       ],
@@ -10314,14 +10494,20 @@
       ]
     },
     {
+      "surveyId": "flower-tree-production-survey",
+      "rankingCount": 13,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "food-poisoning-statistics",
-      "rankingCount": 1,
+      "rankingCount": 16,
       "themeKeys": [],
       "blogSlugs": []
     },
     {
       "surveyId": "foreign-residents-statistics",
-      "rankingCount": 23,
+      "rankingCount": 51,
       "themeKeys": [
         "foreign-residents"
       ],
@@ -10338,11 +10524,23 @@
       ]
     },
     {
+      "surveyId": "forest-owners-cooperative-survey",
+      "rankingCount": 74,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "forest-pest-damage",
       "rankingCount": 2,
       "themeKeys": [
         "forestry-timber"
       ],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "forest-resources-status",
+      "rankingCount": 24,
+      "themeKeys": [],
       "blogSlugs": []
     },
     {
@@ -10383,6 +10581,24 @@
       ]
     },
     {
+      "surveyId": "fruit-tree-mutual-aid-statistics",
+      "rankingCount": 19,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "fruit-vegetable-wholesale-market-survey",
+      "rankingCount": 46,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "gas-business-production-survey",
+      "rankingCount": 3,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "gas-business-statistics",
       "rankingCount": 5,
       "themeKeys": [],
@@ -10391,6 +10607,12 @@
         "gas-expenditure-ranking",
         "gasoline-car-society-map"
       ]
+    },
+    {
+      "surveyId": "greenhouse-mutual-aid-statistics",
+      "rankingCount": 38,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "health-admin-report",
@@ -10471,7 +10693,7 @@
     },
     {
       "surveyId": "high-school-graduate-employment-survey",
-      "rankingCount": 1,
+      "rankingCount": 7,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -10493,6 +10715,12 @@
         "general-bed-utilization-pressure-map",
         "hospital-bed-count-rank-shift-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "household-land-statistics",
+      "rankingCount": 38,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "household-survey",
@@ -10588,7 +10816,7 @@
     },
     {
       "surveyId": "housing-land-survey",
-      "rankingCount": 307,
+      "rankingCount": 539,
       "themeKeys": [
         "earthquake-exposure",
         "geographic-access",
@@ -10902,7 +11130,7 @@
     },
     {
       "surveyId": "housing-starts-statistics",
-      "rankingCount": 51,
+      "rankingCount": 135,
       "themeKeys": [
         "construction-industry",
         "living-housing"
@@ -10949,8 +11177,20 @@
       ]
     },
     {
+      "surveyId": "human-rights-violation-statistics",
+      "rankingCount": 25,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "immigration-control-statistics",
+      "rankingCount": 19,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "inbound-consumption-survey",
-      "rankingCount": 4,
+      "rankingCount": 27,
       "themeKeys": [
         "tourism"
       ],
@@ -10964,8 +11204,14 @@
       ]
     },
     {
+      "surveyId": "industrial-production-statistics",
+      "rankingCount": 9,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "industrial-statistics",
-      "rankingCount": 3,
+      "rankingCount": 792,
       "themeKeys": [
         "manufacturing"
       ],
@@ -10973,6 +11219,18 @@
         "industrial-water-manufacturing-nexus",
         "semiconductor-electronics-regional-map"
       ]
+    },
+    {
+      "surveyId": "industrial-waste-survey",
+      "rankingCount": 27,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "information-communications-industry-survey",
+      "rankingCount": 9,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "insurance-rate-org-statistics",
@@ -11023,7 +11281,7 @@
     },
     {
       "surveyId": "japanese-language-instruction-survey",
-      "rankingCount": 1,
+      "rankingCount": 15,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -12178,7 +12436,7 @@
     },
     {
       "surveyId": "labor-market-annual",
-      "rankingCount": 26,
+      "rankingCount": 32,
       "themeKeys": [
         "labor-mobility",
         "labor-wages",
@@ -12315,15 +12573,21 @@
     },
     {
       "surveyId": "livestock-distribution-survey",
-      "rankingCount": 8,
+      "rankingCount": 18,
       "themeKeys": [
         "agriculture-production"
       ],
       "blogSlugs": []
     },
     {
+      "surveyId": "livestock-mutual-aid-statistics",
+      "rankingCount": 27,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "livestock-statistics",
-      "rankingCount": 13,
+      "rankingCount": 55,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -12358,7 +12622,7 @@
     },
     {
       "surveyId": "local-education-expense-survey",
-      "rankingCount": 16,
+      "rankingCount": 76,
       "themeKeys": [
         "education-culture"
       ],
@@ -12404,7 +12668,7 @@
     },
     {
       "surveyId": "local-finance",
-      "rankingCount": 207,
+      "rankingCount": 520,
       "themeKeys": [
         "land-property-market",
         "local-finance",
@@ -12833,7 +13097,7 @@
     },
     {
       "surveyId": "local-public-employee-salary",
-      "rankingCount": 10,
+      "rankingCount": 67,
       "themeKeys": [
         "local-finance"
       ],
@@ -12954,8 +13218,32 @@
       ]
     },
     {
+      "surveyId": "marine-products-distribution-survey",
+      "rankingCount": 27,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "meat-inspection-survey",
+      "rankingCount": 7,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "medical-benefit-survey",
+      "rankingCount": 31,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "medical-expenditure-trend",
+      "rankingCount": 16,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "medical-facility-survey",
-      "rankingCount": 245,
+      "rankingCount": 449,
       "themeKeys": [
         "health-checkups",
         "healthcare"
@@ -13125,7 +13413,7 @@
     },
     {
       "surveyId": "milk-dairy-statistics",
-      "rankingCount": 1,
+      "rankingCount": 21,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -13185,7 +13473,13 @@
     },
     {
       "surveyId": "monthly-labour-survey",
-      "rankingCount": 3,
+      "rankingCount": 23,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "motor-vehicle-fuel-consumption-survey",
+      "rankingCount": 9,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -13428,6 +13722,12 @@
       ]
     },
     {
+      "surveyId": "national-accounts",
+      "rankingCount": 8,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "national-cancer-registry",
       "rankingCount": 1,
       "themeKeys": [
@@ -13463,7 +13763,7 @@
     },
     {
       "surveyId": "national-forest-statistics",
-      "rankingCount": 2,
+      "rankingCount": 15,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -13501,8 +13801,14 @@
       ]
     },
     {
+      "surveyId": "national-health-insurance-survey",
+      "rankingCount": 20,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "national-health-nutrition-survey",
-      "rankingCount": 9,
+      "rankingCount": 13,
       "themeKeys": [
         "health-checkups",
         "sports-participation"
@@ -13518,7 +13824,7 @@
     },
     {
       "surveyId": "national-household-survey",
-      "rankingCount": 169,
+      "rankingCount": 426,
       "themeKeys": [
         "communication-access",
         "consumer-prices",
@@ -13617,6 +13923,12 @@
       ]
     },
     {
+      "surveyId": "national-innovation-survey",
+      "rankingCount": 2,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "national-medical-expenditure",
       "rankingCount": 7,
       "themeKeys": [
@@ -13645,7 +13957,7 @@
     },
     {
       "surveyId": "national-price-statistics-survey",
-      "rankingCount": 13,
+      "rankingCount": 273,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -13705,6 +14017,12 @@
       ]
     },
     {
+      "surveyId": "nursing-school-enrolment-survey",
+      "rankingCount": 38,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "onsen-usage-status",
       "rankingCount": 0,
       "themeKeys": [],
@@ -13726,6 +14044,12 @@
       ]
     },
     {
+      "surveyId": "passport-statistics",
+      "rankingCount": 9,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "patent-administration-annual-report",
       "rankingCount": 8,
       "themeKeys": [
@@ -13745,7 +14069,7 @@
     },
     {
       "surveyId": "patient-survey",
-      "rankingCount": 75,
+      "rankingCount": 289,
       "themeKeys": [
         "disability-support",
         "healthcare"
@@ -13827,6 +14151,18 @@
       ]
     },
     {
+      "surveyId": "periodic-health-checkup-report",
+      "rankingCount": 3,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "petroleum-equipment-survey",
+      "rankingCount": 8,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "petroleum-sales-statistics",
       "rankingCount": 1,
       "themeKeys": [
@@ -13839,6 +14175,12 @@
         "gasoline-car-society-map",
         "gasoline-sales-volume-peak-year-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "pharmaceutical-production-statistics",
+      "rankingCount": 8,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "physician-survey",
@@ -13883,7 +14225,7 @@
     },
     {
       "surveyId": "police-statistics",
-      "rankingCount": 49,
+      "rankingCount": 101,
       "themeKeys": [
         "safety"
       ],
@@ -13941,8 +14283,14 @@
       ]
     },
     {
+      "surveyId": "pollution-complaint-survey",
+      "rankingCount": 93,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "population-estimates",
-      "rankingCount": 76,
+      "rankingCount": 81,
       "themeKeys": [
         "aging-society",
         "living-housing",
@@ -14214,7 +14562,7 @@
     },
     {
       "surveyId": "port-statistics",
-      "rankingCount": 9,
+      "rankingCount": 105,
       "themeKeys": [
         "freight-logistics",
         "ports"
@@ -14487,6 +14835,18 @@
       ]
     },
     {
+      "surveyId": "producer-rice-stock-survey",
+      "rankingCount": 12,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "prosecution-statistics",
+      "rankingCount": 64,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "public-assistance-survey",
       "rankingCount": 41,
       "themeKeys": [
@@ -14544,6 +14904,18 @@
       "blogSlugs": []
     },
     {
+      "surveyId": "public-pension-enrollment-survey",
+      "rankingCount": 4,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "public-works-disaster-statistics",
+      "rankingCount": 33,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "regional-child-welfare-business-survey",
       "rankingCount": 2,
       "themeKeys": [
@@ -14586,6 +14958,18 @@
       ]
     },
     {
+      "surveyId": "regional-vegetable-production-survey",
+      "rankingCount": 33,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "registration-statistics",
+      "rankingCount": 60,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
       "surveyId": "religious-yearbook",
       "rankingCount": 8,
       "themeKeys": [],
@@ -14597,7 +14981,7 @@
     },
     {
       "surveyId": "resident-registry-migration-report",
-      "rankingCount": 30,
+      "rankingCount": 42,
       "themeKeys": [
         "foreign-residents",
         "population-dynamics"
@@ -15426,7 +15810,7 @@
     },
     {
       "surveyId": "retail-price-trend-survey",
-      "rankingCount": 526,
+      "rankingCount": 750,
       "themeKeys": [],
       "blogSlugs": []
     },
@@ -15474,7 +15858,7 @@
     },
     {
       "surveyId": "school-basic-survey",
-      "rankingCount": 272,
+      "rankingCount": 451,
       "themeKeys": [
         "childcare-services",
         "education-culture",
@@ -15682,7 +16066,7 @@
     },
     {
       "surveyId": "school-health-survey",
-      "rankingCount": 23,
+      "rankingCount": 211,
       "themeKeys": [],
       "blogSlugs": [
         "average-height-primary-school-fifth-grade-male-vs-avg",
@@ -15706,7 +16090,7 @@
     },
     {
       "surveyId": "school-ict-environment-survey",
-      "rankingCount": 18,
+      "rankingCount": 101,
       "themeKeys": [],
       "blogSlugs": [
         "digital-textbook-deployment-rate-elementary-change-direction-prefecture-gap",
@@ -15719,11 +16103,29 @@
     },
     {
       "surveyId": "school-lunch-survey",
-      "rankingCount": 3,
+      "rankingCount": 18,
       "themeKeys": [],
       "blogSlugs": [
         "school-lunch-monthly-fee-elementary-difference-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "school-teachers-survey",
+      "rankingCount": 158,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "science-technology-research-survey",
+      "rankingCount": 14,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "service-industry-basic-survey",
+      "rankingCount": 97,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "service-industry-dynamics-survey",
@@ -15753,7 +16155,7 @@
     },
     {
       "surveyId": "sixth-industry-survey",
-      "rankingCount": 15,
+      "rankingCount": 114,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -15766,7 +16168,7 @@
     },
     {
       "surveyId": "social-education-survey",
-      "rankingCount": 105,
+      "rankingCount": 486,
       "themeKeys": [
         "community-participation",
         "cultural-participation",
@@ -15856,7 +16258,7 @@
     },
     {
       "surveyId": "social-life-basic-survey",
-      "rankingCount": 280,
+      "rankingCount": 426,
       "themeKeys": [
         "communication-access",
         "community-participation",
@@ -16107,11 +16509,29 @@
     },
     {
       "surveyId": "special-forest-products-statistics",
-      "rankingCount": 22,
+      "rankingCount": 57,
       "themeKeys": [],
       "blogSlugs": [
         "fresh-shiitake-production-rank-shift-prefecture-gap"
       ]
+    },
+    {
+      "surveyId": "special-fruit-production-survey",
+      "rankingCount": 25,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "specified-industry-petroleum-consumption",
+      "rankingCount": 3,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "specified-service-industries-survey",
+      "rankingCount": 239,
+      "themeKeys": [],
+      "blogSlugs": []
     },
     {
       "surveyId": "sports-facilities-survey",
@@ -16125,7 +16545,7 @@
     },
     {
       "surveyId": "student-guidance-issues-survey",
-      "rankingCount": 15,
+      "rankingCount": 53,
       "themeKeys": [
         "education-culture"
       ],
@@ -16182,7 +16602,7 @@
     },
     {
       "surveyId": "traffic-accident-statistics",
-      "rankingCount": 19,
+      "rankingCount": 23,
       "themeKeys": [
         "roads",
         "safety"
@@ -16208,7 +16628,7 @@
     },
     {
       "surveyId": "travel-tourism-consumption-survey",
-      "rankingCount": 2,
+      "rankingCount": 7,
       "themeKeys": [
         "tourism"
       ],
@@ -16265,7 +16685,7 @@
     },
     {
       "surveyId": "vital-statistics",
-      "rankingCount": 166,
+      "rankingCount": 210,
       "themeKeys": [
         "aging-society",
         "healthcare",
@@ -16417,7 +16837,7 @@
     },
     {
       "surveyId": "wage-structure-survey",
-      "rankingCount": 166,
+      "rankingCount": 329,
       "themeKeys": [
         "childcare-services",
         "construction-industry",
@@ -16635,7 +17055,7 @@
     },
     {
       "surveyId": "water-pollution-survey",
-      "rankingCount": 3,
+      "rankingCount": 6,
       "themeKeys": [
         "environmental-quality"
       ],
@@ -16723,7 +17143,7 @@
     },
     {
       "surveyId": "welfare-admin-report",
-      "rankingCount": 37,
+      "rankingCount": 38,
       "themeKeys": [
         "community-participation",
         "disability-support",
@@ -16754,7 +17174,7 @@
     },
     {
       "surveyId": "wildlife-resource-use-survey",
-      "rankingCount": 2,
+      "rankingCount": 57,
       "themeKeys": [
         "agriculture-production"
       ],
@@ -16773,7 +17193,7 @@
     },
     {
       "surveyId": "wood-supply-demand-report",
-      "rankingCount": 6,
+      "rankingCount": 42,
       "themeKeys": [
         "forestry-timber"
       ],
@@ -16787,7 +17207,7 @@
     },
     {
       "surveyId": "woody-biomass-energy-survey",
-      "rankingCount": 1,
+      "rankingCount": 23,
       "themeKeys": [
         "forestry-timber"
       ],

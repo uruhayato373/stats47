@@ -1,0 +1,46 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const peachKawanakajimaShipmentVolume: MetricConfig = {
+  "key": "peach-kawanakajima-shipment-volume",
+  "title": "川中島白桃の出荷量",
+  "description": "作物統計調査で調べた川中島白桃の出荷量。",
+  "note": "自家消費した分などは含まない。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "unit": "t",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003313861",
+    "cdCat01": "170",
+    "cdCat02": "0730",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003313861"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "seriesEnd": {
+    "lastYear": 2004,
+    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2004,
+    "to": 2004
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

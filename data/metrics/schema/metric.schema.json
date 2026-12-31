@@ -155,6 +155,18 @@
             "cdCat06": {
               "type": "string"
             },
+            "cdCat07": {
+              "type": "string"
+            },
+            "cdCat08": {
+              "type": "string"
+            },
+            "cdCat09": {
+              "type": "string"
+            },
+            "cdArea": {
+              "type": "string"
+            },
             "cdTab": {
               "type": "string"
             },
@@ -206,7 +218,11 @@
                     "cat02",
                     "cat03",
                     "cat04",
-                    "cat05"
+                    "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09"
                   ]
                 },
                 "codes": {
@@ -227,11 +243,16 @@
               "properties": {
                 "axis": {
                   "enum": [
+                    "area",
                     "cat01",
                     "cat02",
                     "cat03",
                     "cat04",
                     "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09",
                     "tab"
                   ]
                 },
@@ -262,11 +283,16 @@
                   "properties": {
                     "axis": {
                       "enum": [
+                        "area",
                         "cat01",
                         "cat02",
                         "cat03",
                         "cat04",
-                        "cat05"
+                        "cat05",
+                        "cat06",
+                        "cat07",
+                        "cat08",
+                        "cat09"
                       ]
                     },
                     "scheme": {
@@ -295,7 +321,11 @@
                         "cat02",
                         "cat03",
                         "cat04",
-                        "cat05"
+                        "cat05",
+                        "cat06",
+                        "cat07",
+                        "cat08",
+                        "cat09"
                       ]
                     },
                     "scheme": {
@@ -314,11 +344,43 @@
                   "properties": {
                     "axis": {
                       "enum": [
+                        "area",
                         "cat01",
                         "cat02",
                         "cat03",
                         "cat04",
-                        "cat05"
+                        "cat05",
+                        "cat06",
+                        "cat07",
+                        "cat08",
+                        "cat09"
+                      ]
+                    },
+                    "scheme": {
+                      "type": "string",
+                      "const": "bureau"
+                    }
+                  },
+                  "required": [
+                    "axis",
+                    "scheme"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "object",
+                  "properties": {
+                    "axis": {
+                      "enum": [
+                        "cat01",
+                        "cat02",
+                        "cat03",
+                        "cat04",
+                        "cat05",
+                        "cat06",
+                        "cat07",
+                        "cat08",
+                        "cat09"
                       ]
                     },
                     "scheme": {
@@ -360,8 +422,11 @@
               ]
             },
             "areaRemap": {
-              "type": "string",
-              "const": "capital-city-code"
+              "enum": [
+                "capital-city-code",
+                "single-prefecture-region",
+                "prefecture-code-offset-2"
+              ]
             },
             "timeScope": {
               "type": "string",
@@ -587,6 +652,18 @@
         "cdCat06": {
           "type": "string"
         },
+        "cdCat07": {
+          "type": "string"
+        },
+        "cdCat08": {
+          "type": "string"
+        },
+        "cdCat09": {
+          "type": "string"
+        },
+        "cdArea": {
+          "type": "string"
+        },
         "cdTab": {
           "type": "string"
         },
@@ -638,7 +715,11 @@
                 "cat02",
                 "cat03",
                 "cat04",
-                "cat05"
+                "cat05",
+                "cat06",
+                "cat07",
+                "cat08",
+                "cat09"
               ]
             },
             "codes": {
@@ -659,11 +740,16 @@
           "properties": {
             "axis": {
               "enum": [
+                "area",
                 "cat01",
                 "cat02",
                 "cat03",
                 "cat04",
                 "cat05",
+                "cat06",
+                "cat07",
+                "cat08",
+                "cat09",
                 "tab"
               ]
             },
@@ -694,11 +780,16 @@
               "properties": {
                 "axis": {
                   "enum": [
+                    "area",
                     "cat01",
                     "cat02",
                     "cat03",
                     "cat04",
-                    "cat05"
+                    "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09"
                   ]
                 },
                 "scheme": {
@@ -727,7 +818,11 @@
                     "cat02",
                     "cat03",
                     "cat04",
-                    "cat05"
+                    "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09"
                   ]
                 },
                 "scheme": {
@@ -746,11 +841,43 @@
               "properties": {
                 "axis": {
                   "enum": [
+                    "area",
                     "cat01",
                     "cat02",
                     "cat03",
                     "cat04",
-                    "cat05"
+                    "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09"
+                  ]
+                },
+                "scheme": {
+                  "type": "string",
+                  "const": "bureau"
+                }
+              },
+              "required": [
+                "axis",
+                "scheme"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "object",
+              "properties": {
+                "axis": {
+                  "enum": [
+                    "cat01",
+                    "cat02",
+                    "cat03",
+                    "cat04",
+                    "cat05",
+                    "cat06",
+                    "cat07",
+                    "cat08",
+                    "cat09"
                   ]
                 },
                 "scheme": {
@@ -792,8 +919,11 @@
           ]
         },
         "areaRemap": {
-          "type": "string",
-          "const": "capital-city-code"
+          "enum": [
+            "capital-city-code",
+            "single-prefecture-region",
+            "prefecture-code-offset-2"
+          ]
         },
         "timeScope": {
           "type": "string",
@@ -856,6 +986,18 @@
                   "cdCat06": {
                     "type": "string"
                   },
+                  "cdCat07": {
+                    "type": "string"
+                  },
+                  "cdCat08": {
+                    "type": "string"
+                  },
+                  "cdCat09": {
+                    "type": "string"
+                  },
+                  "cdArea": {
+                    "type": "string"
+                  },
                   "cdTab": {
                     "type": "string"
                   },
@@ -866,11 +1008,16 @@
                         "properties": {
                           "axis": {
                             "enum": [
+                              "area",
                               "cat01",
                               "cat02",
                               "cat03",
                               "cat04",
-                              "cat05"
+                              "cat05",
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
                             ]
                           },
                           "scheme": {
@@ -899,7 +1046,11 @@
                               "cat02",
                               "cat03",
                               "cat04",
-                              "cat05"
+                              "cat05",
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
                             ]
                           },
                           "scheme": {
@@ -918,11 +1069,43 @@
                         "properties": {
                           "axis": {
                             "enum": [
+                              "area",
                               "cat01",
                               "cat02",
                               "cat03",
                               "cat04",
-                              "cat05"
+                              "cat05",
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
+                            ]
+                          },
+                          "scheme": {
+                            "type": "string",
+                            "const": "bureau"
+                          }
+                        },
+                        "required": [
+                          "axis",
+                          "scheme"
+                        ],
+                        "additionalProperties": false
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "axis": {
+                            "enum": [
+                              "cat01",
+                              "cat02",
+                              "cat03",
+                              "cat04",
+                              "cat05",
+                              "cat06",
+                              "cat07",
+                              "cat08",
+                              "cat09"
                             ]
                           },
                           "scheme": {
@@ -972,7 +1155,11 @@
                           "cat02",
                           "cat03",
                           "cat04",
-                          "cat05"
+                          "cat05",
+                          "cat06",
+                          "cat07",
+                          "cat08",
+                          "cat09"
                         ]
                       },
                       "codes": {
@@ -993,11 +1180,16 @@
                     "properties": {
                       "axis": {
                         "enum": [
+                          "area",
                           "cat01",
                           "cat02",
                           "cat03",
                           "cat04",
                           "cat05",
+                          "cat06",
+                          "cat07",
+                          "cat08",
+                          "cat09",
                           "tab"
                         ]
                       },
@@ -1082,8 +1274,10 @@
           },
           "areaRemap": {
             "enum": [
+              "kakei-capital-city",
               "capital-city-code",
-              "kakei-capital-city"
+              "single-prefecture-region",
+              "prefecture-code-offset-2"
             ]
           }
         },

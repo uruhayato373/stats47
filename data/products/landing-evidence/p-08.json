@@ -108,7 +108,7 @@
         "years": [
           2020
         ],
-        "retrievedAt": "2026-12-15T22:49:42.430Z",
+        "retrievedAt": "2026-12-30T07:52:02.478Z",
         "tableTitle": "Ｃ　経済基盤 / Ａ　人口・世帯",
         "rows": 3482,
         "areas": 1741,
@@ -126,7 +126,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "fa002a6ee8927e25373a2321679b6ce9662fe5b050dcd87f79453ccecb098306"
+        "inputSha256": "ef9fe47fb88fccfd9c5f4accce7a2fadaff3c96ef79b8ab74619227878b5de16"
       }
     ],
     "results": 1787,
@@ -143,12 +143,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "a512e7fb88d8b0f1f78433c367df40171af0f5137600834dcf9ca3a4879a8231",
+        "sha256": "dc7dafd2621310e3bcacdae67b29f88e0ef7473fd355fb2b602154f76478a94e",
         "bytes": 208161
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "d27daf2541f8fa1e1ea5c94aa33cd17170f2595414f3795cb65a54cbd35caa8f",
+        "sha256": "3097e4ddd580f01a73011a6250b78a2b7ed43da65d740777d0e5bdf6402cc32f",
         "bytes": 1393
       },
       {
@@ -198,7 +198,7 @@
       },
       {
         "file": "inputs/municipal-commerce.json",
-        "sha256": "fa002a6ee8927e25373a2321679b6ce9662fe5b050dcd87f79453ccecb098306",
+        "sha256": "ef9fe47fb88fccfd9c5f4accce7a2fadaff3c96ef79b8ab74619227878b5de16",
         "bytes": 14391044
       },
       {
@@ -208,8 +208,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "b392d723e8eaaf0b051ba60661bac8a9b890dd207176b521569816cd9c9350e1",
-        "bytes": 1285020
+        "sha256": "774d32518746204794d75f9347a4901771ee1a8f252b90f2daeaf29030b7c1b7",
+        "bytes": 1285016
       }
     ]
   },

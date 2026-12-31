@@ -7,7 +7,7 @@ export const communityBuildingVolunteerParticipationRate10plus: MetricConfig = {
   subtitle: '10歳以上・ボランティア活動',
   description:
     '過去1年間にまちづくりのためのボランティア活動を行った10歳以上の人の割合。',
-  note: '2021年社会生活基本調査の調査票A。居住地別、10歳以上、男女計、人口集中地区・以外を合わせた全域、活動形態の総数。2020年10月20日〜2021年10月19日の1年間に「まちづくりのための活動」を行った人の、同じ属性の推定人口に対する割合。道路・公園の清掃、地域団体のリーダーとしての活動、村おこし・地域おこしなど、報酬を目的とせず主に他人や社会のために行う活動を含む。催しへの単なる参加や政治活動は含めない。他種類の活動との重複があり、各種類の割合を足して全体とはしない。標本調査であり、自治会加入率や孤独感の指標ではない。',
+  note: "社会生活基本調査の調査票A。居住地別、10歳以上、男女計、人口集中地区・以外を合わせた全域、活動形態の総数。過去1年間に「まちづくりのための活動」を行った人の、同じ属性の推定人口に対する割合。道路・公園の清掃、地域団体のリーダーとしての活動、村おこし・地域おこしなど、報酬を目的とせず主に他人や社会のために行う活動を含む。催しへの単なる参加や政治活動は含めない。他種類の活動との重複があり、各種類の割合を足して全体とはしない。標本調査であり、自治会加入率や孤独感の指標ではない。",
   unit: '％',
   category: 'educationsports',
   source: {
@@ -21,6 +21,29 @@ export const communityBuildingVolunteerParticipationRate10plus: MetricConfig = {
     displayName: '社会生活基本調査',
     url: 'https://www.e-stat.go.jp/dbview?sid=0003455937',
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003188616",
+        "cdTab": "2016A9",
+        "cdCat05": "H0906",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "cdCat04": "0",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003188616"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -28,8 +51,10 @@ export const communityBuildingVolunteerParticipationRate10plus: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2021,
-    to: 2021,
+    "years": [
+      2016,
+      2021
+    ]
   },
   yearFormat: 'calendar',
   display: {

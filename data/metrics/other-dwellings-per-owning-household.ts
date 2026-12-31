@@ -1,0 +1,42 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const otherDwellingsPerOwningHousehold: MetricConfig = {
+  "key": "other-dwellings-per-owning-household",
+  "title": "自宅以外に住宅を持つ世帯の平均所有戸数",
+  "description": "住宅・土地統計調査の現住居以外の住宅を所有する主世帯が持つ、1世帯当たりの住宅の戸数。",
+  "note": "標本調査の推計値。自宅は数えない。貸家や空き家を含む。世帯が住んでいる都道府県で集計する。",
+  "unit": "戸",
+  "category": "construction",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004021553",
+    "cdCat01": "0",
+    "cdCat02": "00",
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004021553"
+  },
+  "denominator": "none",
+  "surveyId": "housing-land-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2023,
+    "to": 2023
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

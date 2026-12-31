@@ -6,7 +6,7 @@ export const outpatientsTreatedOutsidePrefectureRate: MetricConfig = {
   "title": "県外の病院や診療所に通っている患者の割合",
   "subtitle": "住んでいる県でみた値",
   "description": "その県に住む外来患者のうち、県外の医療施設で診療を受けた人の割合。",
-  "note": "2023年10月の調査日1日の推計患者数から計算。人数は千人単位で丸めた値なので、患者の少ない県ほど割合の丸めの誤差が大きい。県境に近い地域や、大きな病院のある県の隣で高くなりやすい。",
+  "note": "調査年の10月の調査日1日の推計患者数から計算。人数は千人単位で丸めた値なので、患者の少ない県ほど割合の丸めの誤差が大きい。県境に近い地域や、大きな病院のある県の隣で高くなりやすい。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -31,13 +31,103 @@ export const outpatientsTreatedOutsidePrefectureRate: MetricConfig = {
     "displayName": "患者調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004025792"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002835",
+        "cdTab": "18",
+        "cdCat04": "2",
+        "cdCat01": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002835"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003315915",
+        "cdTab": "18",
+        "cdCat04": "2",
+        "cdCat01": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003315915"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128837",
+        "cdTab": "18",
+        "cdCat04": "2",
+        "cdCat01": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128837"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2014,
+      2017,
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   visualization: {

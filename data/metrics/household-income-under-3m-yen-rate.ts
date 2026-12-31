@@ -5,7 +5,7 @@ export const householdIncomeUnder3mYenRate: MetricConfig = {
   "key": "household-income-under-3m-yen-rate",
   "title": "世帯所得300万円未満の世帯の割合",
   "description": "世帯主と親族の世帯員が過去1年間に得た税込み収入の合計が300万円未満の世帯の割合。年金などの定期的な収入を含み、退職金や財産の売却などの臨時の収入は含まない。",
-  "note": "2022年10月1日現在の就業構造基本調査 (標本調査) の推計値。単身世帯を含む全世帯が対象。世帯所得の階級が不詳の世帯は分母から除く。",
+  "note": "調査年の10月1日現在の就業構造基本調査 (標本調査) の推計値。単身世帯を含む全世帯が対象。世帯所得の階級が不詳の世帯は分母から除く。",
   "unit": "％",
   "category": "economy",
   "source": {
@@ -41,14 +41,135 @@ export const householdIncomeUnder3mYenRate: MetricConfig = {
     "displayName": "就業構造基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004008601"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003223042",
+        "cdTab": "003-2017",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "01",
+            "02",
+            "03"
+          ],
+          "denominatorCodes": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003223042"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086527",
+        "cdTab": "006",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "003"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012",
+            "013",
+            "014"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086527"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005047",
+        "cdTab": "006",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "003"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012",
+            "013",
+            "014"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005047"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "employment-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2007,
+      2012,
+      2017,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

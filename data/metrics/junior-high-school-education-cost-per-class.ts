@@ -1,0 +1,73 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const juniorHighSchoolEducationCostPerClass: MetricConfig = {
+  "key": "junior-high-school-education-cost-per-class",
+  "title": "公立中学校の1学級当たりの教育費",
+  "description": "公立中学校の学校教育費を学級数で割った額。",
+  "note": "金額は調査の前の会計年度の支出。学級の小さい学校が多い県や、建設工事があった年は高くなる。",
+  "unit": "円",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003363435",
+    "cdCat02": "00000500",
+    "displayName": "地方教育費調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003363435"
+  },
+  "denominator": "none",
+  "surveyId": "local-education-expense-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363447",
+        "cdCat02": "00000500",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363447"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363459",
+        "cdCat02": "00000500",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363459"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2014,
+    "to": 2016
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

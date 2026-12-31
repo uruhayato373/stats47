@@ -26,14 +26,71 @@ export const highRiseApartment15FloorsRatio: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004021564"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356553",
+        "cdTab": "10-2018",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "cdCat04": "00",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "12"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356553"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105196",
+        "cdTab": "39",
+        "cdCat01": "00005",
+        "cdCat03": "00000",
+        "cdCat05": "00000",
+        "cdCat07": "00001",
+        "cdCat08": "00000",
+        "axisRatio": {
+          "axis": "cat06",
+          "numeratorCodes": [
+            "00019"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105196"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

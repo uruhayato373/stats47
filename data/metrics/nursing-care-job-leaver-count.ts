@@ -6,7 +6,7 @@ export const nursingCareJobLeaverCount: MetricConfig = {
   "title": "介護・看護を理由に仕事を辞めた人数",
   "subtitle": "過去5年の合計",
   "description": "調査前の約5年間に前の仕事を辞めた人 (転職して働いている人と、今は働いていない人)のうち、離職理由が「介護・看護のため」の人の数。",
-  "note": "2022年10月1日現在の就業構造基本調査 (標本調査) の推計値。2017年10月以降の離職の合計で、1年間の人数ではない。辞めた当時ではなく、今住んでいる都道府県で数える。",
+  "note": "調査年の10月1日現在の就業構造基本調査 (標本調査) の推計値。調査年の5年前の10月以降の離職の合計で、1年間の人数ではない。辞めた当時ではなく、今住んでいる都道府県で数える。",
   "unit": "人",
   "category": "laborwage",
   "source": {
@@ -21,13 +21,52 @@ export const nursingCareJobLeaverCount: MetricConfig = {
     "displayName": "就業構造基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004008546"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222969",
+        "cdTab": "001-2017",
+        "cdCat03": "10",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "cdCat04": "0",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222969"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086578",
+        "cdTab": "001",
+        "cdCat01": "010",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086578"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "employment-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2012,
+      2017,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

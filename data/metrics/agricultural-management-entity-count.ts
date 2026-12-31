@@ -6,7 +6,7 @@ export const agriculturalManagementEntityCount: MetricConfig = {
   "title": "農業経営体数",
   "subtitle": "個人経営体と団体経営体の合計",
   "description": "農産物の生産や農作業の受託を一定の規模以上で行う経営体の数。経営耕地が30a以上の世帯や法人などを数える。",
-  "note": "2020年と2025年の2月1日現在。",
+  "note": "調査年の2月1日現在。",
   "unit": "経営体",
   "category": "agriculture",
   "source": {
@@ -34,12 +34,58 @@ export const agriculturalManagementEntityCount: MetricConfig = {
     "displayName": "農林水産省「2025年農林業センサス」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003156101",
+        "cdCat01": "001",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003156101"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055027",
+        "cdCat01": "001",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055027"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003278785",
+        "cdCat01": "100",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003278785"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2025
+    "years": [
+      2005,
+      2010,
+      2015,
+      2020,
+      2025
+    ]
   },
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,

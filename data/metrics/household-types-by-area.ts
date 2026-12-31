@@ -16,12 +16,111 @@ export const householdTypesByArea: MetricConfig = {
     "displayName": "家族類型別普通世帯数（総数, 2018年）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003355518",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003108580",
+        "cdTab": "03",
+        "cdCat01": "00010",
+        "cdCat02": "00000",
+        "cdCat03": "00045",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003108580"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009959",
+        "cdTab": "13",
+        "cdCat01": "00",
+        "cdCat02": "00",
+        "cdCat03": "00",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009959"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083586",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083586"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081786",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081786"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080762",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080762"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080284",
+        "cdCat01": "000",
+        "cdCat02": "001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080284"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2018,
-    "to": 2018,
+    "years": [
+      1988,
+      1993,
+      1998,
+      2003,
+      2008,
+      2013,
+      2018
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

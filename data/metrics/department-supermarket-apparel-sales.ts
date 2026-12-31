@@ -19,11 +19,61 @@ export const departmentSupermarketApparelSales: MetricConfig = {
     "displayName": "商業動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004037386"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004026321",
+        "cdCat01": "0101300",
+        "cdCat02": "03021000",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026321"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004017021",
+        "cdCat01": "0101300",
+        "cdCat02": "03021000",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004017021"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003458039",
+        "cdCat01": "0101300",
+        "cdCat02": "03021000",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003458039"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
+    "from": 2019,
     "to": 2024
   },
   "yearFormat": "calendar",

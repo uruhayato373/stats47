@@ -5,7 +5,7 @@ export const japaneseBlackCattleCount: MetricConfig = {
   "key": "japanese-black-cattle-count",
   "title": "黒毛和種の飼養頭数",
   "description": "肉用牛のうち、黒毛和種の飼養頭数。",
-  "note": "2025年2月1日現在。丸めにより全国値と47県合計は一致しない場合がある。",
+  "note": "調査年の2月1日現在。丸めにより全国値と47県合計は一致しない場合がある。",
   "unit": "頭",
   "category": "agriculture",
   "source": {
@@ -19,13 +19,49 @@ export const japaneseBlackCattleCount: MetricConfig = {
     "displayName": "畜産統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004047183"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004041846",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004041846"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002115655",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002115655"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "livestock-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2025,
+    "from": 2023,
     "to": 2025
   },
   "yearFormat": "calendar",

@@ -1,0 +1,81 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const corporateLandLocalHeadquartersShare: MetricConfig = {
+  "key": "corporate-land-local-headquarters-share",
+  "title": "法人所有地のうち県内に本社がある法人の土地の割合",
+  "description": "法人が所有する土地の面積のうち、本社が同じ都道府県にある法人が持つ分の割合。",
+  "note": "土地がある都道府県ごとの値。割合が低いほど、県外に本社がある法人の持つ土地が多い。標本調査にもとづく推計値。",
+  "unit": "％",
+  "category": "economy",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003185165",
+    "cdCat01": "100",
+    "cdCat02": "000",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "110"
+      ],
+      "denominatorCodes": [
+        "100"
+      ]
+    },
+    "displayName": "法人土地・建物基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003185165"
+  },
+  "denominator": "none",
+  "surveyId": "corporate-land-building-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013296",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013296"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2013,
+    "reason": "e-Stat のデータベースに、法人土地・建物基本調査の2013年より後の都道府県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2003,
+      2008,
+      2013
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

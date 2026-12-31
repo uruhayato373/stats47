@@ -1,0 +1,89 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const publicHallCivicClassParticipants: MetricConfig = {
+  "key": "public-hall-civic-class-participants",
+  "title": "公民館が開いた市民意識や社会のつながりの講座の受講者数",
+  "description": "公民館の学級・講座のうち、学習内容が「市民意識・社会連帯意識」のものを受けた人の数。",
+  "note": "公民館（公民館類似施設は含まない）が対象。調査の前年度1年間の実績。",
+  "unit": "人",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003228561",
+    "cdCat01": "010",
+    "cdCat02": "1620",
+    "displayName": "社会教育調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003228561"
+  },
+  "denominator": "none",
+  "surveyId": "social-education-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021581",
+        "cdCat01": "020",
+        "cdCat02": "170",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079809",
+        "cdCat01": "010",
+        "cdCat02": "1620",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079809"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2014,
+    "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2010,
+      2014
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "人/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

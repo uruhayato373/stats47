@@ -1,0 +1,77 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const elderlyWithUnmarriedChildOnlyHouseholdRatio: MetricConfig = {
+  "key": "elderly-with-unmarried-child-only-household-ratio",
+  "title": "高齢者と独身の子の世帯の割合",
+  "subtitle": "3人以上の同居・65歳以上がいる世帯のうち",
+  "description": "65歳以上の人がいる世帯のうち、65歳未満の家族が配偶者のいない子だけである世帯の割合。",
+  "note": "数えるのは3人以上の世帯だけで、親子2人の世帯は含まない。子が未婚の場合のほか、離別や死別の場合も含む。",
+  "unit": "％",
+  "category": "population",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004065973",
+    "cdTab": "2025_16",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "2223"
+      ],
+      "denominatorCodes": [
+        "2"
+      ]
+    },
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004065973"
+  },
+  "denominator": "none",
+  "surveyId": "census",
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003445173",
+        "cdTab": "2020_16",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "2223"
+          ],
+          "denominatorCodes": [
+            "2"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445173"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2020,
+      2025
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

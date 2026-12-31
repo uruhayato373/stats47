@@ -1,0 +1,82 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const seafoodProcessingForeignWorkerShare: MetricConfig = {
+  "key": "seafood-processing-foreign-worker-share",
+  "title": "水産加工場で働く人に占める外国人の割合",
+  "description": "水産加工場の従業者のうち外国人が占める割合。",
+  "note": "水産物を加工する工場（水産加工場）を対象とする。",
+  "unit": "％",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0002146486",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1002"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "漁業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002146486"
+  },
+  "denominator": "none",
+  "surveyId": "fishery-census",
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001844602",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001844602"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2018,
+      2023
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

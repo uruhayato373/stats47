@@ -18,6 +18,58 @@ export const nonRegularEmploymentRate: MetricConfig = {
       "denominatorCodes": ["321", "322"],
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222919",
+        "cdTab": "001-2017",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "322"
+          ],
+          "denominatorCodes": [
+            "321",
+            "322"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222919"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090150",
+        "cdTab": "021",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "015"
+          ],
+          "denominatorCodes": [
+            "014",
+            "015"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090150"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
@@ -27,8 +79,11 @@ export const nonRegularEmploymentRate: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2022,
-    "to": 2022,
+    "years": [
+      2012,
+      2017,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "calculation": {

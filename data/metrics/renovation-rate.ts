@@ -4,7 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const renovationRate: MetricConfig = {
   "key": "renovation-rate",
   "title": "リフォーム工事実施率",
-  "subtitle": "2019年以降にリフォーム工事を行った持ち家の割合",
+  "subtitle": "調査前の約5年間にリフォーム工事を行った持ち家の割合",
   "unit": "％",
   "category": "construction",
   "source": {
@@ -21,12 +21,39 @@ export const renovationRate: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.stat.go.jp/data/jyutaku/2023/index.html",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003407780",
+        "cdTab": "07-2018",
+        "cdCat01": "00",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003407780"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "years": [
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -5,7 +5,7 @@ export const sawmillCount: MetricConfig = {
   "key": "sawmill-count",
   "title": "製材工場数",
   "description": "製材工場数を都道府県別に比較する。",
-  "note": "2024年確報。製材用動力7.5kW以上の製材工場。工場数は12月31日現在に操業又は3か月未満休業中の工場、出荷量は1年間に出荷のあった工場の合計。工場所在地別。出荷量は国産材・輸入材の両方を含み、素材生産量の県帰属と異なる。表示単位未満四捨五入。数値0は単位未満を含む。",
+  "note": "確報。製材用動力7.5kW以上の製材工場。工場数は12月31日現在に操業又は3か月未満休業中の工場、出荷量は1年間に出荷のあった工場の合計。工場所在地別。出荷量は国産材・輸入材の両方を含み、素材生産量の県帰属と異なる。表示単位未満四捨五入。数値0は単位未満を含む。",
   "unit": "工場",
   "category": "agriculture",
   "source": {
@@ -40,6 +40,125 @@ export const sawmillCount: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003217426",
+        "cdCat01": "001",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003217426"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218382",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218382"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218358",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218358"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003121963",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003121963"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097573",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097573"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094137",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094137"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003071203",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003071203"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003070050",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003070050"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055366",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055366"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -49,8 +168,18 @@ export const sawmillCount: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "display": {

@@ -1,0 +1,46 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const primulaPottedArea: MetricConfig = {
+  "key": "primula-potted-area",
+  "title": "鉢植えのプリムラ類の収穫面積",
+  "description": "作物統計調査の花きの調査で調べた鉢植えのプリムラ類の収穫面積。",
+  "note": "鉢ものは、出荷した鉢を育てた面積。ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "unit": "a",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003313732",
+    "cdCat01": "120",
+    "cdCat02": "460",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003313732"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "seriesEnd": {
+    "lastYear": 2004,
+    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2002,
+    "to": 2004
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

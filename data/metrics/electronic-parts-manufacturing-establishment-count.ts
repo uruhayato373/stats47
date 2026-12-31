@@ -5,7 +5,7 @@ export const electronicPartsManufacturingEstablishmentCount: MetricConfig = {
   "key": "electronic-parts-manufacturing-establishment-count",
   "title": "電子部品製造業の事業所数",
   "description": "経済構造実態調査の製造業事業所調査で、産業中分類「電子部品・デバイス・電子回路製造業」に当たる事業所 (電子デバイス、電子部品、記録メディア、電子回路など) の数。",
-  "note": "2025年6月1日現在の値。個人経営の事業所は含まない。",
+  "note": "各年6月1日現在の値。個人経営の事業所は含まない。",
   "unit": "事業所",
   "category": "miningindustry",
   "source": {
@@ -30,13 +30,99 @@ export const electronicPartsManufacturingEstablishmentCount: MetricConfig = {
     "displayName": "経済構造実態調査（製造業事業所調査）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004068336"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048581",
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028801",
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028801"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004035171",
+        "cdCat01": "000004010010",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "28",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004035171"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2025,
+    "from": 2022,
     "to": 2025
   },
   "yearFormat": "calendar",

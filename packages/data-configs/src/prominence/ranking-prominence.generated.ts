@@ -120,7 +120,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "rankingKey": "births-third-child-plus",
         "title": "第3子以降の出生数",
         "readerLabel": "第3子以降の出生数",
-        "subtitle": "2024年・子の住所地別・確定数",
+        "subtitle": "子の住所地別・確定数",
         "hook": "第3子以降の出生数が最も多い県は？"
       },
       {
@@ -214,10 +214,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "食料自給率（カロリーベース）が最も高い県は？"
       },
       {
-        "rankingKey": "agricultural-output",
-        "title": "農業産出額",
-        "readerLabel": "農業産出額",
-        "hook": "農業産出額が最も多い県は？"
+        "rankingKey": "roundwood-sugi-production-volume",
+        "title": "すぎの素材生産量",
+        "readerLabel": "すぎの素材生産量",
+        "hook": "すぎの素材生産量が最も多い県は？"
       }
     ]
   },
@@ -385,6 +385,12 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "着工新設持家数が最も多い県は？"
       },
       {
+        "rankingKey": "factory-location-area-annual",
+        "title": "工場立地敷地面積（都道府県別・年次）",
+        "readerLabel": "工場立地敷地面積（都道府県別・年次）",
+        "hook": "工場立地敷地面積（都道府県別・年次）が最も広い県は？"
+      },
+      {
         "rankingKey": "floor-area-per-dwelling-owner",
         "title": "持ち家住宅の延べ面積",
         "readerLabel": "持ち家住宅の延べ面積",
@@ -396,13 +402,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "title": "持ち家比率",
         "readerLabel": "持ち家比率",
         "hook": "持ち家比率が最も高い県は？"
-      },
-      {
-        "rankingKey": "apartment-dwellings",
-        "title": "共同住宅数",
-        "readerLabel": "共同住宅数",
-        "subtitle": "総数",
-        "hook": "共同住宅数が最も多い県は？"
       }
     ]
   },
@@ -665,6 +664,13 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "精神病床数が最も多い県は？"
       },
       {
+        "rankingKey": "treatment-rate-mood-disorder-outpatient",
+        "title": "気分障害（うつ病を含む）の受療率（外来）",
+        "readerLabel": "気分障害（うつ病を含む）の受療率（外来）",
+        "subtitle": "外来患者の受療率",
+        "hook": "気分障害（うつ病を含む）の受療率（外来）が最も高い県は？"
+      },
+      {
         "rankingKey": "general-hospital-count",
         "title": "一般病院数",
         "readerLabel": "一般病院数",
@@ -677,12 +683,6 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "国民健康保険被保険者数",
         "subtitle": "総数",
         "hook": "国民健康保険被保険者数が最も多い県は？"
-      },
-      {
-        "rankingKey": "nursery-waiting-children-count",
-        "title": "保育所等利用待機児童数",
-        "readerLabel": "保育所等利用待機児童数",
-        "hook": "保育所等利用待機児童数が最も多い県は？"
       }
     ]
   },
@@ -899,7 +899,7 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "fishery-species-catch-snow-crab",
   "fishery-species-catch-tuna",
   "food-self-sufficiency-rate-calorie",
-  "agricultural-output",
+  "roundwood-sugi-production-volume",
   "manufacturing-shipment-amount",
   "manufacturing-employees",
   "manufacturing-industry-added-value",
@@ -921,9 +921,9 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "new-condo-starts",
   "new-housing-starts",
   "new-owner-occupied-starts",
+  "factory-location-area-annual",
   "floor-area-per-dwelling-owner",
   "owner-occupied-housing-ratio",
-  "apartment-dwellings",
   "final-disposal-site-remaining-capacity",
   "gasoline-sales-volume",
   "electricity-demand",
@@ -957,9 +957,9 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "death-count",
   "households-on-public-assistance",
   "psychiatric-bed-count",
+  "treatment-rate-mood-disorder-outpatient",
   "general-hospital-count",
   "nhi-insured-persons",
-  "nursery-waiting-children-count",
   "resident-foreigner-china",
   "road-expressway-length",
   "main-road-paving-rate",
@@ -986,7 +986,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "active-job-opening-ratio": 0.7,
   "agricultural-output": 0.8313,
   "ambulance-hospital-arrival-time": 0.6313,
-  "annual-income-per-household": 0.4438,
+  "annual-income-per-household": 0.565,
   "annual-precipitation": 0.775,
   "annual-sunshine-duration": 0.8313,
   "average-age-of-first-marriage-husband": 0.6287,
@@ -1013,7 +1013,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "cultivated-land-area-ratio": 0.55,
   "culture-recreation-expenditure-ratio-multi-person-households": 0.775,
   "current-savings-balance-multi-person-households": 0.3251,
-  "dairy-cattle-count": 0.6313,
+  "dairy-cattle-count": 0.7046,
   "education-expenditure-ratio-multi-person-households": 0.7188,
   "elderly-couple-only-household-ratio": 0.5529,
   "employee-ratio-10-29-employee-establishments-private": 0.4762,

@@ -6,7 +6,7 @@ export const inpatientsFromOutsidePrefectureRate: MetricConfig = {
   "title": "県外から入院している患者の割合",
   "subtitle": "医療施設のある県でみた値",
   "description": "その県の医療施設に入院している患者のうち、県外に住む人の割合。",
-  "note": "2023年10月の調査日1日の推計患者数から計算。人数は千人単位で丸めた値なので、患者の少ない県ほど割合の丸めの誤差が大きい。県境に近い地域や、大きな病院のある県の隣で高くなりやすい。",
+  "note": "調査年の10月の調査日1日の推計患者数から計算。人数は千人単位で丸めた値なので、患者の少ない県ほど割合の丸めの誤差が大きい。県境に近い地域や、大きな病院のある県の隣で高くなりやすい。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -30,13 +30,161 @@ export const inpatientsFromOutsidePrefectureRate: MetricConfig = {
     "displayName": "患者調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004025791"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002834",
+        "cdCat04": "1",
+        "cdTab": "19",
+        "cdCat01": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002834"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003315914",
+        "cdCat04": "1",
+        "cdTab": "19",
+        "cdCat01": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003315914"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128856",
+        "cdCat02": "1",
+        "cdTab": "47",
+        "cdCat04": "01",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128856"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003072787",
+        "cdCat04": "1",
+        "cdTab": "47",
+        "cdCat02": "01",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003072787"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027981",
+        "cdCat01": "1",
+        "cdTab": "19",
+        "cdCat04": "1",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027981"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2008,
+      2011,
+      2014,
+      2017,
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   visualization: {

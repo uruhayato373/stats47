@@ -20,14 +20,94 @@ export const farmGuesthouseCount: MetricConfig = {
     "displayName": "６次産業化総合調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004038820"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001879417",
+        "cdCat02": "003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001879417"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001786029",
+        "cdCat02": "003",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001786029"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003282472",
+        "cdCat01": "003",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003282472"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003295154",
+        "cdTab": "100",
+        "cdCat01": "140",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003295154"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216407",
+        "cdCat01": "003",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216407"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "sixth-industry-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

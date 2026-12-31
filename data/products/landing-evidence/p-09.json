@@ -86,7 +86,7 @@
           2022,
           2023
         ],
-        "retrievedAt": "2026-12-15T22:49:46.030Z",
+        "retrievedAt": "2026-12-30T07:52:07.680Z",
         "tableTitle": "Ｃ　経済基盤",
         "rows": 94,
         "areas": 47,
@@ -115,7 +115,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "514a6296ddbb46a2cedaa303e2a473fba1bf8334e7b562f75ad360834d140f8a"
+        "inputSha256": "418ca4765cc50f7925640b831eff927c2fbf552f0fb902c4045fe669b8a125af"
       }
     ],
     "results": 51,
@@ -132,12 +132,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "08206e7348c7dce8353c1bd3f438f31157dd689175c6b54e5c68f7f18904167e",
+        "sha256": "422b974233567281f49da551a3233799e50dfc6e47da5bf7cdf57ec89b097f90",
         "bytes": 13071
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "ef03b1a66d5ca12c90fe736862737a573f636ec9352d9d3ef901e501f2b0fdec",
+        "sha256": "ba902c754bd0a2b9ee51e912b168ba5bb0c36da5ccf331a95d9d17f08c6256fb",
         "bytes": 848
       },
       {
@@ -182,7 +182,7 @@
       },
       {
         "file": "inputs/prefecture-manufacturing.json",
-        "sha256": "514a6296ddbb46a2cedaa303e2a473fba1bf8334e7b562f75ad360834d140f8a",
+        "sha256": "418ca4765cc50f7925640b831eff927c2fbf552f0fb902c4045fe669b8a125af",
         "bytes": 894083
       },
       {
@@ -192,8 +192,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "26a26ec6614495f69beca80376a5adc5e3cbbedf6aa4f5e7f4d83751bce0ff89",
-        "bytes": 377893
+        "sha256": "b541a83b735b6fd9f174f2affe6928b0af73a987ae97c4c3dccb58fbb8fdb3ea",
+        "bytes": 377892
       }
     ]
   },

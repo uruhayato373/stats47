@@ -1,0 +1,46 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const retirementAllowancePolicePrefecture: MetricConfig = {
+  "key": "retirement-allowance-police-prefecture",
+  "title": "警察職 定年退職者の平均退職手当",
+  "description": "都道府県の警察職員のうち60歳で定年退職した人の退職手当の1人当たり平均額。",
+  "note": "各年4月1日時点の調査。",
+  "unit": "千円",
+  "category": "administrativefinancial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003131759",
+    "cdTab": "840",
+    "cdCat01": "50",
+    "displayName": "地方公務員給与実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003131759"
+  },
+  "denominator": "none",
+  "surveyId": "local-public-employee-salary",
+  "seriesEnd": {
+    "lastYear": 2008,
+    "reason": "2013年の表は値が0の県があり、47都道府県がそろうのは2008年の調査まで"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2008,
+    "to": 2008
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

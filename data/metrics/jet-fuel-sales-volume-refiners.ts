@@ -1,0 +1,60 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const jetFuelSalesVolumeRefiners: MetricConfig = {
+  "key": "jet-fuel-sales-volume-refiners",
+  "title": "ジェット燃料の販売量",
+  "subtitle": "石油元売りの販売分",
+  "description": "石油製品を作る会社と輸入する会社 (16社) が、都道府県ごとに販売したジェット燃料油の量。",
+  "note": "石油製品を作る会社と輸入する会社の16社が販売した分だけで、県内で売られた全部の量ではない。空港や工場が多い県に偏ることがある。2007年の1年間の値。北海道は元の表に都道府県としての値が載っていないため、順位に含まれない。",
+  "unit": "kl",
+  "category": "energy",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003015511",
+    "cdCat02": "020013000",
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "経済産業省生産動態統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003015511"
+  },
+  "denominator": "none",
+  "surveyId": "industrial-production-statistics",
+  "seriesEnd": {
+    "lastYear": 2007,
+    "reason": "e-Stat のデータベースに、2007年より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2007,
+    "to": 2007
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateOranges",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "kl/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

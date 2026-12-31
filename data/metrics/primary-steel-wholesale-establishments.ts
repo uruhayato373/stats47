@@ -1,0 +1,74 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const primarySteelWholesaleEstablishments: MetricConfig = {
+  "key": "primary-steel-wholesale-establishments",
+  "title": "鋼材の卸売事業所の数",
+  "description": "経済センサス‐活動調査で、主な事業が「鉄鋼一次製品卸売業」の民営事業所の数。",
+  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。",
+  "unit": "事業所",
+  "category": "commercial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003403634",
+    "cdCat01": "100",
+    "cdCat02": "11320",
+    "displayName": "経済センサス-活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003403634"
+  },
+  "denominator": "none",
+  "surveyId": "economic-census-activity",
+  "supplementalSources": [
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389829",
+        "cdCat01": "100",
+        "cdCat02": "13170",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389829"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "経済センサス‐活動調査の2021年の卸売・小売の表は細分類の値が一部の事業所にとどまり（全国計が小分類と大きく食い違う）、県どうしを比べられない"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2012,
+      2016
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "事業所/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

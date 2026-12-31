@@ -1,0 +1,46 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const periwinkleBeddingPlantArea: MetricConfig = {
+  "key": "periwinkle-bedding-plant-area",
+  "title": "にちにちそうの花壇用苗の作付面積",
+  "description": "作物統計調査の花きの調査で調べたにちにちそうの花壇用苗の作付面積。",
+  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "unit": "a",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003313733",
+    "cdCat01": "110",
+    "cdCat02": "640",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003313733"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "seriesEnd": {
+    "lastYear": 2004,
+    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2004,
+    "to": 2004
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

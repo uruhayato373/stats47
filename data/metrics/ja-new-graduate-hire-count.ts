@@ -1,0 +1,150 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const jaNewGraduateHireCount: MetricConfig = {
+  "key": "ja-new-graduate-hire-count",
+  "title": "農協の新卒採用者数",
+  "description": "総合農協がその年度に採用した高校・短大・大学の新卒者の数。",
+  "note": "農業協同組合の一斉調査で調べた総合農協の集計。信用事業を行わない専門農協は含まない。",
+  "unit": "人",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004038742",
+    "axisSum": {
+      "axis": "cat02",
+      "codes": [
+        "1009",
+        "1013"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "農業協同組合及び同連合会一斉調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004038742"
+  },
+  "denominator": "none",
+  "surveyId": "agricultural-cooperative-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002110898",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "1009",
+            "1013"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002110898"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001998622",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "1009",
+            "1013"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001998622"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411037",
+        "cdCat01": "110",
+        "cdCat03": "110",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "130",
+            "140"
+          ]
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411037"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2020,
+      2022,
+      2023
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

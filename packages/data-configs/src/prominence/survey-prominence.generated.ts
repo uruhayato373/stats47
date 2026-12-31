@@ -2004,14 +2004,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "national-forest-land-area",
-        "title": "国有林野の面積",
-        "readerLabel": "国有林野の面積"
-      },
-      {
         "rankingKey": "national-forest-protection-forest-area",
         "title": "国有林にある保安林の面積",
         "readerLabel": "国有林にある保安林の面積"
+      },
+      {
+        "rankingKey": "national-forest-land-area",
+        "title": "国有林野の面積",
+        "readerLabel": "国有林野の面積"
       }
     ]
   },
@@ -3024,8 +3024,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "dried-shiitake-production",
         "title": "乾しいたけの生産量",
-        "readerLabel": "乾しいたけの生産量",
-        "subtitle": "2024年"
+        "readerLabel": "乾しいたけの生産量"
       }
     ]
   },

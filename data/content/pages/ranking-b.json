@@ -1,0 +1,4973 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:baby-coverall-price",
+      "kind": "ranking",
+      "key": "baby-coverall-price",
+      "title": "乳児服の価格",
+      "href": "/ranking/baby-coverall-price",
+      "published": true
+    },
+    {
+      "id": "ranking:baby-diaper-price",
+      "kind": "ranking",
+      "key": "baby-diaper-price",
+      "title": "乳幼児用紙おむつの価格",
+      "href": "/ranking/baby-diaper-price",
+      "published": true
+    },
+    {
+      "id": "ranking:baby-diaper-special-sale-price",
+      "kind": "ranking",
+      "key": "baby-diaper-special-sale-price",
+      "title": "乳幼児用紙おむつの特売価格",
+      "href": "/ranking/baby-diaper-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bacon-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bacon-consumption-expenditure",
+      "title": "ベーコン消費支出額",
+      "href": "/ranking/bacon-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bacon-consumption-quantity",
+      "kind": "ranking",
+      "key": "bacon-consumption-quantity",
+      "title": "ベーコン消費量",
+      "href": "/ranking/bacon-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bacon-price",
+      "kind": "ranking",
+      "key": "bacon-price",
+      "title": "ベーコンの価格",
+      "href": "/ranking/bacon-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bacteriological-test-count",
+      "kind": "ranking",
+      "key": "bacteriological-test-count",
+      "title": "細菌学的検査件数",
+      "href": "/ranking/bacteriological-test-count",
+      "published": true
+    },
+    {
+      "id": "ranking:bag-maker-establishments",
+      "kind": "ranking",
+      "key": "bag-maker-establishments",
+      "title": "かばんの製造所の数",
+      "href": "/ranking/bag-maker-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-maker-workers",
+      "kind": "ranking",
+      "key": "bag-maker-workers",
+      "title": "かばんの製造所で働く人の数",
+      "href": "/ranking/bag-maker-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bag-pouch-manufacturing-industry-employee-count",
+      "title": "袋物製造業の従業者数",
+      "href": "/ranking/bag-pouch-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-pouch-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "bag-pouch-retail-goods-seller-count",
+      "title": "かばん・袋物を売る店の数",
+      "href": "/ranking/bag-pouch-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-snatching-arrestee-count",
+      "kind": "ranking",
+      "key": "bag-snatching-arrestee-count",
+      "title": "ひったくりの検挙人員",
+      "href": "/ranking/bag-snatching-arrestee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-snatching-clearance-count",
+      "kind": "ranking",
+      "key": "bag-snatching-clearance-count",
+      "title": "ひったくりの検挙件数",
+      "href": "/ranking/bag-snatching-clearance-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-snatching-recognized-count",
+      "kind": "ranking",
+      "key": "bag-snatching-recognized-count",
+      "title": "ひったくりの認知件数",
+      "href": "/ranking/bag-snatching-recognized-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-store-establishments",
+      "kind": "ranking",
+      "key": "bag-store-establishments",
+      "title": "かばん・バッグの店の数",
+      "href": "/ranking/bag-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-store-floor-area",
+      "kind": "ranking",
+      "key": "bag-store-floor-area",
+      "title": "かばん・バッグの店の売場面積",
+      "href": "/ranking/bag-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-store-sales",
+      "kind": "ranking",
+      "key": "bag-store-sales",
+      "title": "かばん・バッグの店の年間販売額",
+      "href": "/ranking/bag-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-store-workers",
+      "kind": "ranking",
+      "key": "bag-store-workers",
+      "title": "かばん・バッグの店で働く人の数",
+      "href": "/ranking/bag-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-wholesale-establishments",
+      "kind": "ranking",
+      "key": "bag-wholesale-establishments",
+      "title": "かばん・袋物の卸売事業所の数",
+      "href": "/ranking/bag-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-wholesale-sales",
+      "kind": "ranking",
+      "key": "bag-wholesale-sales",
+      "title": "かばん・袋物の卸売の年間販売額",
+      "href": "/ranking/bag-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bag-wholesale-workers",
+      "kind": "ranking",
+      "key": "bag-wholesale-workers",
+      "title": "かばん・袋物の卸売事業所で働く人の数",
+      "href": "/ranking/bag-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bags-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bags-group-consumption-expenditure",
+      "title": "かばん類消費支出額",
+      "href": "/ranking/bags-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bags-retail-item-sales",
+      "kind": "ranking",
+      "key": "bags-retail-item-sales",
+      "title": "かばん・袋物の小売販売額",
+      "href": "/ranking/bags-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:baked-fried-seafood-snack-production",
+      "kind": "ranking",
+      "key": "baked-fried-seafood-snack-production",
+      "title": "水産物の焼き・揚げ加工品の生産量",
+      "href": "/ranking/baked-fried-seafood-snack-production",
+      "published": false
+    },
+    {
+      "id": "ranking:bakery-baking-store-establishments",
+      "kind": "ranking",
+      "key": "bakery-baking-store-establishments",
+      "title": "店で焼いて売るパン屋の数",
+      "href": "/ranking/bakery-baking-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bakery-baking-store-floor-area",
+      "kind": "ranking",
+      "key": "bakery-baking-store-floor-area",
+      "title": "店で焼いて売るパン屋の売場面積",
+      "href": "/ranking/bakery-baking-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bakery-baking-store-sales",
+      "kind": "ranking",
+      "key": "bakery-baking-store-sales",
+      "title": "店で焼いて売るパン屋の年間販売額",
+      "href": "/ranking/bakery-baking-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bakery-baking-store-workers",
+      "kind": "ranking",
+      "key": "bakery-baking-store-workers",
+      "title": "店で焼いて売るパン屋で働く人の数",
+      "href": "/ranking/bakery-baking-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:balanced-diet-rate-20plus",
+      "kind": "ranking",
+      "key": "balanced-diet-rate-20plus",
+      "title": "バランスのとれた食事をしている人の割合",
+      "href": "/ranking/balanced-diet-rate-20plus",
+      "published": true
+    },
+    {
+      "id": "ranking:ball-roller-bearing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "ball-roller-bearing-manufacturing-industry-employee-count",
+      "title": "玉軸受・ころ軸受製造業の従業者数",
+      "href": "/ranking/ball-roller-bearing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ballpoint-pen-price",
+      "kind": "ranking",
+      "key": "ballpoint-pen-price",
+      "title": "ボールペンの価格",
+      "href": "/ranking/ballpoint-pen-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bamboo-production",
+      "kind": "ranking",
+      "key": "bamboo-production",
+      "title": "竹材生産量",
+      "href": "/ranking/bamboo-production",
+      "published": true
+    },
+    {
+      "id": "ranking:bamboo-shoot-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bamboo-shoot-consumption-expenditure",
+      "title": "たけのこ消費支出額",
+      "href": "/ranking/bamboo-shoot-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bamboo-shoot-consumption-quantity",
+      "kind": "ranking",
+      "key": "bamboo-shoot-consumption-quantity",
+      "title": "たけのこ消費量",
+      "href": "/ranking/bamboo-shoot-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bamboo-shoot-processing-shipment",
+      "kind": "ranking",
+      "key": "bamboo-shoot-processing-shipment",
+      "title": "加工用に出荷されたたけのこの量",
+      "href": "/ranking/bamboo-shoot-processing-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-shoot-production",
+      "kind": "ranking",
+      "key": "bamboo-shoot-production",
+      "title": "たけのこの生産量",
+      "href": "/ranking/bamboo-shoot-production",
+      "published": true
+    },
+    {
+      "id": "ranking:bamboo-shoot-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "bamboo-shoot-wholesale-market-shipment-volume",
+      "title": "たけのこの市場出荷量",
+      "href": "/ranking/bamboo-shoot-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:banana-consumption-expenditure",
+      "kind": "ranking",
+      "key": "banana-consumption-expenditure",
+      "title": "バナナ消費支出額",
+      "href": "/ranking/banana-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:banana-consumption-quantity",
+      "kind": "ranking",
+      "key": "banana-consumption-quantity",
+      "title": "バナナ消費量",
+      "href": "/ranking/banana-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:banana-price",
+      "kind": "ranking",
+      "key": "banana-price",
+      "title": "バナナの価格",
+      "href": "/ranking/banana-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bancha-crude-tea-production-volume",
+      "kind": "ranking",
+      "key": "bancha-crude-tea-production-volume",
+      "title": "番茶の荒茶の生産量",
+      "href": "/ranking/bancha-crude-tea-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:bancha-tea-leaf-price",
+      "kind": "ranking",
+      "key": "bancha-tea-leaf-price",
+      "title": "番茶の価格",
+      "href": "/ranking/bancha-tea-leaf-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bank-deposit-balance-per-person",
+      "kind": "ranking",
+      "key": "bank-deposit-balance-per-person",
+      "title": "国内銀行預金残高",
+      "href": "/ranking/bank-deposit-balance-per-person",
+      "published": false
+    },
+    {
+      "id": "ranking:bank-loan-balance",
+      "kind": "ranking",
+      "key": "bank-loan-balance",
+      "title": "国内銀行貸出残高",
+      "href": "/ranking/bank-loan-balance",
+      "published": true
+    },
+    {
+      "id": "ranking:bank-personal-deposit",
+      "kind": "ranking",
+      "key": "bank-personal-deposit",
+      "title": "国内銀行個人預金残高",
+      "href": "/ranking/bank-personal-deposit",
+      "published": true
+    },
+    {
+      "id": "ranking:bank-transfer-online-shopper-rate",
+      "kind": "ranking",
+      "key": "bank-transfer-online-shopper-rate",
+      "title": "ネット購入を窓口やATMの振込で払う人の割合",
+      "href": "/ranking/bank-transfer-online-shopper-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:banking-employee-count",
+      "kind": "ranking",
+      "key": "banking-employee-count",
+      "title": "銀行業の従業者数",
+      "href": "/ranking/banking-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:banking-establishment-count",
+      "kind": "ranking",
+      "key": "banking-establishment-count",
+      "title": "銀行業の事業所数",
+      "href": "/ranking/banking-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bar-nightclub-sales",
+      "kind": "ranking",
+      "key": "bar-nightclub-sales",
+      "title": "バー・スナック・ナイトクラブの年間売上高",
+      "href": "/ranking/bar-nightclub-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bar-snack-nightclub-establishments",
+      "kind": "ranking",
+      "key": "bar-snack-nightclub-establishments",
+      "title": "バー・スナック・キャバレーの数",
+      "href": "/ranking/bar-snack-nightclub-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bar-snack-nightclub-workers",
+      "kind": "ranking",
+      "key": "bar-snack-nightclub-workers",
+      "title": "バー・スナック・キャバレーで働く人の数",
+      "href": "/ranking/bar-snack-nightclub-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bar-soap-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "bar-soap-wholesale-goods-sales",
+      "title": "石けんの卸売販売額",
+      "href": "/ranking/bar-soap-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bar-soap-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "bar-soap-wholesale-goods-seller-count",
+      "title": "石けんを扱う卸売事業所の数",
+      "href": "/ranking/bar-soap-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:barber-beautician-annual-income",
+      "kind": "ranking",
+      "key": "barber-beautician-annual-income",
+      "title": "理容・美容師の平均年収",
+      "href": "/ranking/barber-beautician-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:barber-beauty-salon-count",
+      "kind": "ranking",
+      "key": "barber-beauty-salon-count",
+      "title": "理容・美容所数",
+      "href": "/ranking/barber-beauty-salon-count",
+      "published": true
+    },
+    {
+      "id": "ranking:barber-beauty-salon-count-per-100k",
+      "kind": "ranking",
+      "key": "barber-beauty-salon-count-per-100k",
+      "title": "理容・美容所数",
+      "href": "/ranking/barber-beauty-salon-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:barber-business-sales",
+      "kind": "ranking",
+      "key": "barber-business-sales",
+      "title": "理容業の年間売上高",
+      "href": "/ranking/barber-business-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:barber-shop-count",
+      "kind": "ranking",
+      "key": "barber-shop-count",
+      "title": "理容所数",
+      "href": "/ranking/barber-shop-count",
+      "published": true
+    },
+    {
+      "id": "ranking:barber-shop-workers",
+      "kind": "ranking",
+      "key": "barber-shop-workers",
+      "title": "理容店で働く人の数",
+      "href": "/ranking/barber-shop-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:barber-worker-count",
+      "kind": "ranking",
+      "key": "barber-worker-count",
+      "title": "理容師の人数",
+      "href": "/ranking/barber-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:barbershop-consumption-expenditure",
+      "kind": "ranking",
+      "key": "barbershop-consumption-expenditure",
+      "title": "理髪料消費支出額",
+      "href": "/ranking/barbershop-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:barbershop-consumption-quantity",
+      "kind": "ranking",
+      "key": "barbershop-consumption-quantity",
+      "title": "理髪料消費量",
+      "href": "/ranking/barbershop-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:barley-and-naked-barley-planted-area",
+      "kind": "ranking",
+      "key": "barley-and-naked-barley-planted-area",
+      "title": "大麦・はだか麦の作付面積",
+      "href": "/ranking/barley-and-naked-barley-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:barley-and-wheat-harvest-volume",
+      "kind": "ranking",
+      "key": "barley-and-wheat-harvest-volume",
+      "title": "麦類(4麦)の収穫量",
+      "href": "/ranking/barley-and-wheat-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:barley-and-wheat-planted-area",
+      "kind": "ranking",
+      "key": "barley-and-wheat-planted-area",
+      "title": "麦類(4麦)の作付面積",
+      "href": "/ranking/barley-and-wheat-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:barrier-free-housing-rate",
+      "kind": "ranking",
+      "key": "barrier-free-housing-rate",
+      "title": "バリアフリー化住宅率",
+      "href": "/ranking/barrier-free-housing-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:baseball-field-public",
+      "kind": "ranking",
+      "key": "baseball-field-public",
+      "title": "野球場・ソフトボール場数",
+      "href": "/ranking/baseball-field-public",
+      "published": true
+    },
+    {
+      "id": "ranking:baseball-glove-price",
+      "kind": "ranking",
+      "key": "baseball-glove-price",
+      "title": "野球用グローブの価格",
+      "href": "/ranking/baseball-glove-price",
+      "published": true
+    },
+    {
+      "id": "ranking:baseball-softball-field-count-private",
+      "kind": "ranking",
+      "key": "baseball-softball-field-count-private",
+      "title": "野球場・ソフトボール場数",
+      "href": "/ranking/baseball-softball-field-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:basement-equipped-dwelling-count",
+      "kind": "ranking",
+      "key": "basement-equipped-dwelling-count",
+      "title": "地下室のある住宅の数",
+      "href": "/ranking/basement-equipped-dwelling-count",
+      "published": false
+    },
+    {
+      "id": "ranking:basement-floor-area-starts",
+      "kind": "ranking",
+      "key": "basement-floor-area-starts",
+      "title": "地下の着工床面積",
+      "href": "/ranking/basement-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:basic-machine-design-sales",
+      "kind": "ranking",
+      "key": "basic-machine-design-sales",
+      "title": "機械の基本設計の年間売上高",
+      "href": "/ranking/basic-machine-design-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:basic-materials-machinery-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "basic-materials-machinery-manufacturing-employee-count",
+      "title": "鋳造・化学・プラスチック加工用の機械製造業の従業者数",
+      "href": "/ranking/basic-materials-machinery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:basic-materials-machinery-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "basic-materials-machinery-manufacturing-establishment-count",
+      "title": "鋳造・化学・プラスチック加工用の機械製造業の事業所数",
+      "href": "/ranking/basic-materials-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:basin-terrain-rural-settlement-share",
+      "kind": "ranking",
+      "key": "basin-terrain-rural-settlement-share",
+      "title": "盆地にある農業集落の割合",
+      "href": "/ranking/basin-terrain-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bath-additive-price",
+      "kind": "ranking",
+      "key": "bath-additive-price",
+      "title": "入浴剤の価格",
+      "href": "/ranking/bath-additive-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bath-mat-price",
+      "kind": "ranking",
+      "key": "bath-mat-price",
+      "title": "バスマットの価格",
+      "href": "/ranking/bath-mat-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bath-soap-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bath-soap-consumption-expenditure",
+      "title": "浴用・洗顔石けん消費支出額",
+      "href": "/ranking/bath-soap-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bathhouse-attendant-count",
+      "kind": "ranking",
+      "key": "bathhouse-attendant-count",
+      "title": "浴場の仕事をする人の人数",
+      "href": "/ranking/bathhouse-attendant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bathhouse-nitrogen-oxide-emissions",
+      "kind": "ranking",
+      "key": "bathhouse-nitrogen-oxide-emissions",
+      "title": "浴場業から出る窒素酸化物の量",
+      "href": "/ranking/bathhouse-nitrogen-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:bathhouse-smoke-facility-count",
+      "kind": "ranking",
+      "key": "bathhouse-smoke-facility-count",
+      "title": "浴場業のばい煙発生施設の数",
+      "href": "/ranking/bathhouse-smoke-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bathhouse-soot-dust-emissions",
+      "kind": "ranking",
+      "key": "bathhouse-soot-dust-emissions",
+      "title": "浴場業から出るばいじんの量",
+      "href": "/ranking/bathhouse-soot-dust-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:bathhouse-sulfur-oxide-emissions",
+      "kind": "ranking",
+      "key": "bathhouse-sulfur-oxide-emissions",
+      "title": "浴場業から出る硫黄酸化物の量",
+      "href": "/ranking/bathhouse-sulfur-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:bathing-beach-count",
+      "kind": "ranking",
+      "key": "bathing-beach-count",
+      "title": "水浴場の数",
+      "href": "/ranking/bathing-beach-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bathing-facility-admission-fee",
+      "kind": "ranking",
+      "key": "bathing-facility-admission-fee",
+      "title": "温浴施設の入浴料",
+      "href": "/ranking/bathing-facility-admission-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:bathroom-handrail-dwelling-rate",
+      "kind": "ranking",
+      "key": "bathroom-handrail-dwelling-rate",
+      "title": "浴室に手すりのある住宅の割合",
+      "href": "/ranking/bathroom-handrail-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bathroom-heater-dryer-dwelling-rate",
+      "kind": "ranking",
+      "key": "bathroom-heater-dryer-dwelling-rate",
+      "title": "浴室暖房乾燥機のある住宅の割合",
+      "href": "/ranking/bathroom-heater-dryer-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bathroom-housing-ratio",
+      "kind": "ranking",
+      "key": "bathroom-housing-ratio",
+      "title": "浴室のある住宅比率",
+      "href": "/ranking/bathroom-housing-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:bathroom-scale-body-fat-price",
+      "kind": "ranking",
+      "key": "bathroom-scale-body-fat-price",
+      "title": "体脂肪計付きヘルスメーターの価格",
+      "href": "/ranking/bathroom-scale-body-fat-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bathroom-scale-price",
+      "kind": "ranking",
+      "key": "bathroom-scale-price",
+      "title": "体重計の価格",
+      "href": "/ranking/bathroom-scale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bathtub-price",
+      "kind": "ranking",
+      "key": "bathtub-price",
+      "title": "浴槽の価格",
+      "href": "/ranking/bathtub-price",
+      "published": false
+    },
+    {
+      "id": "ranking:batteries-consumption-expenditure",
+      "kind": "ranking",
+      "key": "batteries-consumption-expenditure",
+      "title": "電池消費支出額",
+      "href": "/ranking/batteries-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:battery-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "battery-manufacturing-employee-count",
+      "title": "電池製造業の従業者数",
+      "href": "/ranking/battery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:battery-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "battery-manufacturing-establishment-count",
+      "title": "電池製造業の事業所数",
+      "href": "/ranking/battery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:batting-center-establishments",
+      "kind": "ranking",
+      "key": "batting-center-establishments",
+      "title": "バッティングセンター・テニス練習場の数",
+      "href": "/ranking/batting-center-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:batting-center-sales",
+      "kind": "ranking",
+      "key": "batting-center-sales",
+      "title": "バッティングセンター・テニス練習場の年間売上高",
+      "href": "/ranking/batting-center-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:batting-center-users",
+      "kind": "ranking",
+      "key": "batting-center-users",
+      "title": "バッティングセンター・テニス練習場の利用者数",
+      "href": "/ranking/batting-center-users",
+      "published": false
+    },
+    {
+      "id": "ranking:batting-center-workers",
+      "kind": "ranking",
+      "key": "batting-center-workers",
+      "title": "バッティングセンター・テニス練習場で働く人の数",
+      "href": "/ranking/batting-center-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bean-paste-manufacturing-industry-employee-count",
+      "title": "あんこ（あん類）製造業の従業者数",
+      "href": "/ranking/bean-paste-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-producer-establishment-count",
+      "kind": "ranking",
+      "key": "bean-paste-producer-establishment-count",
+      "title": "あんこ（あん類）の生産事業所数",
+      "href": "/ranking/bean-paste-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-paste-shipment-value",
+      "kind": "ranking",
+      "key": "bean-paste-shipment-value",
+      "title": "あんこ（あん類）の出荷額",
+      "href": "/ranking/bean-paste-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bean-sprouts-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bean-sprouts-consumption-expenditure",
+      "title": "もやし消費支出額",
+      "href": "/ranking/bean-sprouts-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bean-sprouts-consumption-quantity",
+      "kind": "ranking",
+      "key": "bean-sprouts-consumption-quantity",
+      "title": "もやし消費量",
+      "href": "/ranking/bean-sprouts-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bean-sprouts-price",
+      "kind": "ranking",
+      "key": "bean-sprouts-price",
+      "title": "もやしの価格",
+      "href": "/ranking/bean-sprouts-price",
+      "published": true
+    },
+    {
+      "id": "ranking:beans-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beans-consumption-expenditure",
+      "title": "豆類消費支出額",
+      "href": "/ranking/beans-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beans-seaborne-cargo",
+      "kind": "ranking",
+      "key": "beans-seaborne-cargo",
+      "title": "豆類の海上出入貨物量",
+      "href": "/ranking/beans-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:beautician-worker-count",
+      "kind": "ranking",
+      "key": "beautician-worker-count",
+      "title": "美容師の人数",
+      "href": "/ranking/beautician-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beauty-appliance-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beauty-appliance-consumption-expenditure",
+      "title": "理美容用電気器具消費支出額",
+      "href": "/ranking/beauty-appliance-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beauty-business-sales",
+      "kind": "ranking",
+      "key": "beauty-business-sales",
+      "title": "美容業の年間売上高",
+      "href": "/ranking/beauty-business-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:beauty-products-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beauty-products-group-consumption-expenditure",
+      "title": "理美容用品消費支出額",
+      "href": "/ranking/beauty-products-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beauty-salon-count",
+      "kind": "ranking",
+      "key": "beauty-salon-count",
+      "title": "美容所数",
+      "href": "/ranking/beauty-salon-count",
+      "published": true
+    },
+    {
+      "id": "ranking:beauty-salon-workers",
+      "kind": "ranking",
+      "key": "beauty-salon-workers",
+      "title": "美容室で働く人の数",
+      "href": "/ranking/beauty-salon-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:beauty-service-bath-worker-annual-income",
+      "kind": "ranking",
+      "key": "beauty-service-bath-worker-annual-income",
+      "title": "エステ・ネイル・浴場の従業者の平均年収",
+      "href": "/ranking/beauty-service-bath-worker-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:beauty-services-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beauty-services-group-consumption-expenditure",
+      "title": "理美容サービス消費支出額",
+      "href": "/ranking/beauty-services-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beauty-therapist-worker-count",
+      "kind": "ranking",
+      "key": "beauty-therapist-worker-count",
+      "title": "エステやネイルなどの美容サービスの仕事をする人の人数",
+      "href": "/ranking/beauty-therapist-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bed-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bed-consumption-expenditure",
+      "title": "ベッド消費支出額",
+      "href": "/ranking/bed-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bed-consumption-quantity",
+      "kind": "ranking",
+      "key": "bed-consumption-quantity",
+      "title": "ベッド購入数量",
+      "href": "/ranking/bed-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bed-household-ownership-rate",
+      "kind": "ranking",
+      "key": "bed-household-ownership-rate",
+      "title": "ベッドを使う世帯の割合（ベッド普及率）",
+      "href": "/ranking/bed-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bed-price",
+      "kind": "ranking",
+      "key": "bed-price",
+      "title": "ベッドの価格",
+      "href": "/ranking/bed-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bed-rest-days-rate",
+      "kind": "ranking",
+      "key": "bed-rest-days-rate",
+      "title": "病気やけがで寝込んだ日があった人の割合",
+      "href": "/ranking/bed-rest-days-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bed-sheet-price",
+      "kind": "ranking",
+      "key": "bed-sheet-price",
+      "title": "シーツの価格",
+      "href": "/ranking/bed-sheet-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bed-utilization-rate",
+      "kind": "ranking",
+      "key": "bed-utilization-rate",
+      "title": "病床利用率",
+      "href": "/ranking/bed-utilization-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:bedding-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bedding-group-consumption-expenditure",
+      "title": "寝具類消費支出額",
+      "href": "/ranking/bedding-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bedding-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bedding-manufacturing-industry-employee-count",
+      "title": "寝具製造業の従業者数",
+      "href": "/ranking/bedding-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-area",
+      "kind": "ranking",
+      "key": "bedding-plant-area",
+      "title": "花壇用の苗ものの作付面積",
+      "href": "/ranking/bedding-plant-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-farm-entity-count",
+      "kind": "ranking",
+      "key": "bedding-plant-farm-entity-count",
+      "title": "花壇用の苗を作る農業経営体の数",
+      "href": "/ranking/bedding-plant-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-grower-count",
+      "kind": "ranking",
+      "key": "bedding-plant-grower-count",
+      "title": "花壇用の苗ものを栽培する農家の数",
+      "href": "/ranking/bedding-plant-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-plant-total-shipment",
+      "kind": "ranking",
+      "key": "bedding-plant-total-shipment",
+      "title": "花壇用の苗ものの出荷量",
+      "href": "/ranking/bedding-plant-total-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "bedding-retail-goods-seller-count",
+      "title": "寝具を売る店の数",
+      "href": "/ranking/bedding-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-retail-item-sales",
+      "kind": "ranking",
+      "key": "bedding-retail-item-sales",
+      "title": "寝具の小売販売額",
+      "href": "/ranking/bedding-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-store-establishments",
+      "kind": "ranking",
+      "key": "bedding-store-establishments",
+      "title": "寝具店（ふとん店）の数",
+      "href": "/ranking/bedding-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-store-floor-area",
+      "kind": "ranking",
+      "key": "bedding-store-floor-area",
+      "title": "寝具店（ふとん店）の売場面積",
+      "href": "/ranking/bedding-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-store-sales",
+      "kind": "ranking",
+      "key": "bedding-store-sales",
+      "title": "寝具店（ふとん店）の年間販売額",
+      "href": "/ranking/bedding-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-store-workers",
+      "kind": "ranking",
+      "key": "bedding-store-workers",
+      "title": "寝具店（ふとん店）で働く人の数",
+      "href": "/ranking/bedding-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-wholesale-establishments",
+      "kind": "ranking",
+      "key": "bedding-wholesale-establishments",
+      "title": "寝具の卸売事業所の数",
+      "href": "/ranking/bedding-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-wholesale-sales",
+      "kind": "ranking",
+      "key": "bedding-wholesale-sales",
+      "title": "寝具の卸売の年間販売額",
+      "href": "/ranking/bedding-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bedding-wholesale-workers",
+      "kind": "ranking",
+      "key": "bedding-wholesale-workers",
+      "title": "寝具の卸売事業所で働く人の数",
+      "href": "/ranking/bedding-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bedridden-person-count",
+      "kind": "ranking",
+      "key": "bedridden-person-count",
+      "title": "寝たきりの人の数（自宅で暮らす人）",
+      "href": "/ranking/bedridden-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beech-natural-forest-timber-stock",
+      "kind": "ranking",
+      "key": "beech-natural-forest-timber-stock",
+      "title": "ブナの天然林の蓄積量",
+      "href": "/ranking/beech-natural-forest-timber-stock",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-breeding-cow-count",
+      "kind": "ranking",
+      "key": "beef-breeding-cow-count",
+      "title": "子取り用の肉用めす牛の頭数",
+      "href": "/ranking/beef-breeding-cow-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-breeding-farm-count",
+      "kind": "ranking",
+      "key": "beef-breeding-farm-count",
+      "title": "子取り用の肉用牛を飼う戸数",
+      "href": "/ranking/beef-breeding-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-agricultural-output-value",
+      "kind": "ranking",
+      "key": "beef-cattle-agricultural-output-value",
+      "title": "肉用牛の農業産出額",
+      "href": "/ranking/beef-cattle-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-carcass-weight",
+      "kind": "ranking",
+      "key": "beef-cattle-carcass-weight",
+      "title": "肉用牛の死体の量",
+      "href": "/ranking/beef-cattle-carcass-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-cooperative-corporation-count",
+      "kind": "ranking",
+      "key": "beef-cattle-cooperative-corporation-count",
+      "title": "肉用牛の農事組合法人の数",
+      "href": "/ranking/beef-cattle-cooperative-corporation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-count",
+      "kind": "ranking",
+      "key": "beef-cattle-count",
+      "title": "肉用牛飼養頭数",
+      "href": "/ranking/beef-cattle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-cattle-holdings",
+      "kind": "ranking",
+      "key": "beef-cattle-holdings",
+      "title": "肉用牛飼養戸数",
+      "href": "/ranking/beef-cattle-holdings",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-cattle-main-farm-entity-count",
+      "kind": "ranking",
+      "key": "beef-cattle-main-farm-entity-count",
+      "title": "肉用牛の飼育が稼ぎ頭の農業経営体の数",
+      "href": "/ranking/beef-cattle-main-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-manure-output",
+      "kind": "ranking",
+      "key": "beef-cattle-manure-output",
+      "title": "肉用牛のふん尿の排出量",
+      "href": "/ranking/beef-cattle-manure-output",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-mortality-rate",
+      "kind": "ranking",
+      "key": "beef-cattle-mortality-rate",
+      "title": "肉用牛の死亡率",
+      "href": "/ranking/beef-cattle-mortality-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-per-holding",
+      "kind": "ranking",
+      "key": "beef-cattle-per-holding",
+      "title": "肉用牛1戸当たりの飼養頭数",
+      "href": "/ranking/beef-cattle-per-holding",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-share-of-agricultural-output",
+      "kind": "ranking",
+      "key": "beef-cattle-share-of-agricultural-output",
+      "title": "農業産出額に占める肉用牛の割合",
+      "href": "/ranking/beef-cattle-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beef-consumption-expenditure",
+      "title": "牛肉消費支出額",
+      "href": "/ranking/beef-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-consumption-quantity",
+      "kind": "ranking",
+      "key": "beef-consumption-quantity",
+      "title": "牛肉消費量",
+      "href": "/ranking/beef-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-crossbred-cattle-count",
+      "kind": "ranking",
+      "key": "beef-crossbred-cattle-count",
+      "title": "交雑種の肉用牛の飼養頭数",
+      "href": "/ranking/beef-crossbred-cattle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-dairy-breed-share",
+      "kind": "ranking",
+      "key": "beef-dairy-breed-share",
+      "title": "肉用牛に占める乳用種の割合",
+      "href": "/ranking/beef-dairy-breed-share",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-domestic-price",
+      "kind": "ranking",
+      "key": "beef-domestic-price",
+      "title": "国産牛肉の価格",
+      "href": "/ranking/beef-domestic-price",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-farm-forage-crop-area",
+      "kind": "ranking",
+      "key": "beef-farm-forage-crop-area",
+      "title": "肉用牛農家の飼料作物の作付面積",
+      "href": "/ranking/beef-farm-forage-crop-area",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-farm-forage-crop-share",
+      "kind": "ranking",
+      "key": "beef-farm-forage-crop-share",
+      "title": "飼料作物を作る肉用牛農家の割合",
+      "href": "/ranking/beef-farm-forage-crop-share",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-farm-roughage-self-sufficient-share",
+      "kind": "ranking",
+      "key": "beef-farm-roughage-self-sufficient-share",
+      "title": "牧草などのえさの9割以上を自給する肉用牛農家の割合",
+      "href": "/ranking/beef-farm-roughage-self-sufficient-share",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-fattening-cattle-count",
+      "kind": "ranking",
+      "key": "beef-fattening-cattle-count",
+      "title": "肥育中の肉用種の牛の頭数",
+      "href": "/ranking/beef-fattening-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-fattening-farm-count",
+      "kind": "ranking",
+      "key": "beef-fattening-farm-count",
+      "title": "肥育用の肉用牛を飼う戸数",
+      "href": "/ranking/beef-fattening-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-grazing-area",
+      "kind": "ranking",
+      "key": "beef-grazing-area",
+      "title": "肉用牛を放牧する土地の面積",
+      "href": "/ranking/beef-grazing-area",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-grazing-cattle-count",
+      "kind": "ranking",
+      "key": "beef-grazing-cattle-count",
+      "title": "放牧されている肉用牛の頭数",
+      "href": "/ranking/beef-grazing-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-grazing-farm-count",
+      "kind": "ranking",
+      "key": "beef-grazing-farm-count",
+      "title": "放牧をしている肉用牛農家の戸数",
+      "href": "/ranking/beef-grazing-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-grazing-farm-share",
+      "kind": "ranking",
+      "key": "beef-grazing-farm-share",
+      "title": "放牧をしている肉用牛農家の割合",
+      "href": "/ranking/beef-grazing-farm-share",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-growing-cattle-count",
+      "kind": "ranking",
+      "key": "beef-growing-cattle-count",
+      "title": "育成中の肉用種の牛の頭数",
+      "href": "/ranking/beef-growing-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-holstein-cattle-count",
+      "kind": "ranking",
+      "key": "beef-holstein-cattle-count",
+      "title": "肉用に飼うホルスタインなどの牛の頭数",
+      "href": "/ranking/beef-holstein-cattle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-imported-price",
+      "kind": "ranking",
+      "key": "beef-imported-price",
+      "title": "輸入牛肉の価格",
+      "href": "/ranking/beef-imported-price",
+      "published": true
+    },
+    {
+      "id": "ranking:beef-japanese-breeds-cattle-count",
+      "kind": "ranking",
+      "key": "beef-japanese-breeds-cattle-count",
+      "title": "肉用種の肉用牛の飼養頭数",
+      "href": "/ranking/beef-japanese-breeds-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-japanese-calf-births",
+      "kind": "ranking",
+      "key": "beef-japanese-calf-births",
+      "title": "肉用種の子牛の出生頭数",
+      "href": "/ranking/beef-japanese-calf-births",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-shoulder-price",
+      "kind": "ranking",
+      "key": "beef-shoulder-price",
+      "title": "牛肩肉の価格",
+      "href": "/ranking/beef-shoulder-price",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-case-special-sale-price",
+      "kind": "ranking",
+      "key": "beer-case-special-sale-price",
+      "title": "ビール（24缶）の特売価格",
+      "href": "/ranking/beer-case-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beer-consumption-expenditure",
+      "title": "ビール消費支出額",
+      "href": "/ranking/beer-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beer-consumption-quantity",
+      "kind": "ranking",
+      "key": "beer-consumption-quantity",
+      "title": "ビール消費量",
+      "href": "/ranking/beer-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:beer-flavored-alcoholic-beverage-price",
+      "kind": "ranking",
+      "key": "beer-flavored-alcoholic-beverage-price",
+      "title": "ビール風アルコール飲料の価格",
+      "href": "/ranking/beer-flavored-alcoholic-beverage-price",
+      "published": true
+    },
+    {
+      "id": "ranking:beer-license-count",
+      "kind": "ranking",
+      "key": "beer-license-count",
+      "title": "ビールの製造免許場の数",
+      "href": "/ranking/beer-license-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "beer-manufacturing-industry-employee-count",
+      "title": "ビール類製造業の従業者数",
+      "href": "/ranking/beer-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beer-six-pack-price",
+      "kind": "ranking",
+      "key": "beer-six-pack-price",
+      "title": "缶ビールの価格",
+      "href": "/ranking/beer-six-pack-price",
+      "published": true
+    },
+    {
+      "id": "ranking:begonia-potted-area",
+      "kind": "ranking",
+      "key": "begonia-potted-area",
+      "title": "鉢植えのベゴニア類の収穫面積",
+      "href": "/ranking/begonia-potted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:begonia-potted-grower-count",
+      "kind": "ranking",
+      "key": "begonia-potted-grower-count",
+      "title": "鉢植えのベゴニア類を栽培する農家の数",
+      "href": "/ranking/begonia-potted-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:begonia-potted-shipment",
+      "kind": "ranking",
+      "key": "begonia-potted-shipment",
+      "title": "鉢植えのベゴニア類の出荷量",
+      "href": "/ranking/begonia-potted-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:behcet-disease-recipient-count",
+      "kind": "ranking",
+      "key": "behcet-disease-recipient-count",
+      "title": "ベーチェット病の受給者数",
+      "href": "/ranking/behcet-disease-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:bell-pepper-harvest-volume",
+      "kind": "ranking",
+      "key": "bell-pepper-harvest-volume",
+      "title": "ピーマンの収穫量",
+      "href": "/ranking/bell-pepper-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:bell-pepper-planted-area",
+      "kind": "ranking",
+      "key": "bell-pepper-planted-area",
+      "title": "ピーマンの作付面積",
+      "href": "/ranking/bell-pepper-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bell-pepper-shipment-volume",
+      "kind": "ranking",
+      "key": "bell-pepper-shipment-volume",
+      "title": "ピーマンの出荷量",
+      "href": "/ranking/bell-pepper-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:bell-pepper-yield-per-10a",
+      "kind": "ranking",
+      "key": "bell-pepper-yield-per-10a",
+      "title": "ピーマンの10a当たり収量",
+      "href": "/ranking/bell-pepper-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-1-person",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-1-person",
+      "title": "一人暮らし世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-1-person",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-2-person",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-2-person",
+      "title": "二人暮らし世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-2-person",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-3-person",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-3-person",
+      "title": "三人暮らし世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-3-person",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-4-person",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-4-person",
+      "title": "四人暮らし世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-4-person",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-5-person",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-5-person",
+      "title": "五人暮らし世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-5-person",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-child-10-17",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-child-10-17",
+      "title": "10〜17歳の子がいる夫婦世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-child-10-17",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-child-6-9",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-child-6-9",
+      "title": "6〜9歳の子がいる夫婦世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-child-6-9",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-child-under-3",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-child-under-3",
+      "title": "3歳未満の子がいる夫婦世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-child-under-3",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-private-rented",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-private-rented",
+      "title": "民間賃貸で最低限の広さに満たない住まいの世帯の割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-private-rented",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-public-rented",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-public-rented",
+      "title": "公営住宅で最低限の広さに満たない住まいの世帯の割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-public-rented",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-rented",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-rented",
+      "title": "借家で最低限の広さに満たない住まいの世帯の割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-rented",
+      "published": false
+    },
+    {
+      "id": "ranking:below-minimum-floor-area-standard-ratio-senior-member",
+      "kind": "ranking",
+      "key": "below-minimum-floor-area-standard-ratio-senior-member",
+      "title": "高齢者のいる世帯で住まいが狭い割合",
+      "href": "/ranking/below-minimum-floor-area-standard-ratio-senior-member",
+      "published": false
+    },
+    {
+      "id": "ranking:benign-tumor-patient-count",
+      "kind": "ranking",
+      "key": "benign-tumor-patient-count",
+      "title": "良性腫瘍などの患者数",
+      "href": "/ranking/benign-tumor-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bento-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bento-consumption-expenditure",
+      "title": "弁当消費支出額",
+      "href": "/ranking/bento-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:beverage-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "beverage-retail-goods-seller-count",
+      "title": "飲料（牛乳を除く）を売る店の数",
+      "href": "/ranking/beverage-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-seaborne-cargo",
+      "kind": "ranking",
+      "key": "beverage-seaborne-cargo",
+      "title": "飲料の海上出入貨物量",
+      "href": "/ranking/beverage-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-store-establishments",
+      "kind": "ranking",
+      "key": "beverage-store-establishments",
+      "title": "飲料の専門店の数",
+      "href": "/ranking/beverage-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-store-floor-area",
+      "kind": "ranking",
+      "key": "beverage-store-floor-area",
+      "title": "飲料の専門店の売場面積",
+      "href": "/ranking/beverage-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-store-sales",
+      "kind": "ranking",
+      "key": "beverage-store-sales",
+      "title": "飲料の専門店の年間販売額",
+      "href": "/ranking/beverage-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-store-workers",
+      "kind": "ranking",
+      "key": "beverage-store-workers",
+      "title": "飲料の専門店で働く人の数",
+      "href": "/ranking/beverage-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-capital-investment",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-capital-investment",
+      "title": "飲料・たばこ・飼料製造業の設備投資額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-cash-wages",
+      "title": "飲料・たばこ・飼料製造業の現金給与総額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-employee-count",
+      "title": "飲料・たばこ・飼料製造業の従業者数",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-employee-count",
+      "published": true
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-establishment-count",
+      "title": "飲料・たばこ・飼料製造業の事業所数",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-raw-material-cost",
+      "title": "飲料・たばこ・飼料製造業の原材料使用額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-shipment-amount",
+      "title": "飲料・たばこ・飼料製造業の出荷額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-shipment-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:beverage-tobacco-feed-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "beverage-tobacco-feed-manufacturing-value-added",
+      "title": "飲料・たばこ・飼料製造業の付加価値額",
+      "href": "/ranking/beverage-tobacco-feed-manufacturing-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:beverage-tobacco-worker-count",
+      "kind": "ranking",
+      "key": "beverage-tobacco-worker-count",
+      "title": "飲料・たばこをつくる仕事の人の人数",
+      "href": "/ranking/beverage-tobacco-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-wholesale-establishments",
+      "kind": "ranking",
+      "key": "beverage-wholesale-establishments",
+      "title": "飲料の卸売事業所の数",
+      "href": "/ranking/beverage-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-wholesale-sales",
+      "kind": "ranking",
+      "key": "beverage-wholesale-sales",
+      "title": "飲料の卸売の年間販売額",
+      "href": "/ranking/beverage-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:beverage-wholesale-workers",
+      "kind": "ranking",
+      "key": "beverage-wholesale-workers",
+      "title": "飲料の卸売事業所で働く人の数",
+      "href": "/ranking/beverage-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:beverages-excluding-milk-retail-item-sales",
+      "kind": "ranking",
+      "key": "beverages-excluding-milk-retail-item-sales",
+      "title": "飲料（牛乳を除く）の小売販売額",
+      "href": "/ranking/beverages-excluding-milk-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:beverages-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "beverages-group-consumption-expenditure",
+      "title": "飲料消費支出額",
+      "href": "/ranking/beverages-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bicycle-helmet-price",
+      "kind": "ranking",
+      "key": "bicycle-helmet-price",
+      "title": "自転車用ヘルメットの価格",
+      "href": "/ranking/bicycle-helmet-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bicycle-household-ownership-rate",
+      "kind": "ranking",
+      "key": "bicycle-household-ownership-rate",
+      "title": "自転車を持つ世帯の割合",
+      "href": "/ranking/bicycle-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-involved-traffic-accident-share",
+      "kind": "ranking",
+      "key": "bicycle-involved-traffic-accident-share",
+      "title": "自転車が関係する交通事故の割合",
+      "href": "/ranking/bicycle-involved-traffic-accident-share",
+      "published": true
+    },
+    {
+      "id": "ranking:bicycle-parts-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bicycle-parts-manufacturing-industry-employee-count",
+      "title": "自転車と部品の製造業の従業者数",
+      "href": "/ranking/bicycle-parts-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-purchases-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bicycle-purchases-group-consumption-expenditure",
+      "title": "自転車購入消費支出額",
+      "href": "/ranking/bicycle-purchases-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bicycle-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "bicycle-retail-goods-seller-count",
+      "title": "自転車を売る店の数",
+      "href": "/ranking/bicycle-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-retail-item-sales",
+      "kind": "ranking",
+      "key": "bicycle-retail-item-sales",
+      "title": "自転車の小売販売額",
+      "href": "/ranking/bicycle-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-store-establishments",
+      "kind": "ranking",
+      "key": "bicycle-store-establishments",
+      "title": "自転車店の数",
+      "href": "/ranking/bicycle-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-store-floor-area",
+      "kind": "ranking",
+      "key": "bicycle-store-floor-area",
+      "title": "自転車店の売場面積",
+      "href": "/ranking/bicycle-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-store-sales",
+      "kind": "ranking",
+      "key": "bicycle-store-sales",
+      "title": "自転車店の年間販売額",
+      "href": "/ranking/bicycle-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-store-workers",
+      "kind": "ranking",
+      "key": "bicycle-store-workers",
+      "title": "自転車店で働く人の数",
+      "href": "/ranking/bicycle-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "bicycle-wholesale-goods-sales",
+      "title": "自転車の卸売販売額",
+      "href": "/ranking/bicycle-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bicycle-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "bicycle-wholesale-goods-seller-count",
+      "title": "自転車を扱う卸売事業所の数",
+      "href": "/ranking/bicycle-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bidet-toilet-seat-ownership-multi-person-households",
+      "kind": "ranking",
+      "key": "bidet-toilet-seat-ownership-multi-person-households",
+      "title": "温水洗浄便座所有数量",
+      "href": "/ranking/bidet-toilet-seat-ownership-multi-person-households",
+      "published": true
+    },
+    {
+      "id": "ranking:bidet-toilet-seat-price",
+      "kind": "ranking",
+      "key": "bidet-toilet-seat-price",
+      "title": "温水洗浄便座の価格",
+      "href": "/ranking/bidet-toilet-seat-price",
+      "published": true
+    },
+    {
+      "id": "ranking:biliary-tract-cancer-death-count",
+      "kind": "ranking",
+      "key": "biliary-tract-cancer-death-count",
+      "title": "胆のう・胆道がんによる死亡者数",
+      "href": "/ranking/biliary-tract-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:bill-collector-count",
+      "kind": "ranking",
+      "key": "bill-collector-count",
+      "title": "集金人の人数",
+      "href": "/ranking/bill-collector-count",
+      "published": false
+    },
+    {
+      "id": "ranking:billfish-fishery-output-value",
+      "kind": "ranking",
+      "key": "billfish-fishery-output-value",
+      "title": "かじき類の漁業産出額",
+      "href": "/ranking/billfish-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:billiard-hall-establishments",
+      "kind": "ranking",
+      "key": "billiard-hall-establishments",
+      "title": "ビリヤード場の数",
+      "href": "/ranking/billiard-hall-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:billiard-hall-sales",
+      "kind": "ranking",
+      "key": "billiard-hall-sales",
+      "title": "ビリヤード場の年間売上高",
+      "href": "/ranking/billiard-hall-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:billiard-hall-workers",
+      "kind": "ranking",
+      "key": "billiard-hall-workers",
+      "title": "ビリヤード場で働く人の数",
+      "href": "/ranking/billiard-hall-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:biomass-power-station-count",
+      "kind": "ranking",
+      "key": "biomass-power-station-count",
+      "title": "バイオマス発電施設数",
+      "href": "/ranking/biomass-power-station-count",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-center-birth-rate",
+      "kind": "ranking",
+      "key": "birth-center-birth-rate",
+      "title": "助産所で生まれた子の割合",
+      "href": "/ranking/birth-center-birth-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-rate-japanese-father-foreign-mother",
+      "kind": "ranking",
+      "key": "birth-rate-japanese-father-foreign-mother",
+      "title": "母が外国人の出生の割合",
+      "href": "/ranking/birth-rate-japanese-father-foreign-mother",
+      "published": true
+    },
+    {
+      "id": "ranking:birth-rate-japanese-mother-foreign-father",
+      "kind": "ranking",
+      "key": "birth-rate-japanese-mother-foreign-father",
+      "title": "父が外国人の出生の割合",
+      "href": "/ranking/birth-rate-japanese-mother-foreign-father",
+      "published": true
+    },
+    {
+      "id": "ranking:birth-rate-mother-age-35-or-older",
+      "kind": "ranking",
+      "key": "birth-rate-mother-age-35-or-older",
+      "title": "35歳以上の母から生まれた子の割合",
+      "href": "/ranking/birth-rate-mother-age-35-or-older",
+      "published": false
+    },
+    {
+      "id": "ranking:birth-rate-one-foreign-parent",
+      "kind": "ranking",
+      "key": "birth-rate-one-foreign-parent",
+      "title": "父母の一方が外国人の出生の割合",
+      "href": "/ranking/birth-rate-one-foreign-parent",
+      "published": true
+    },
+    {
+      "id": "ranking:birthday-portrait-photo-fee",
+      "kind": "ranking",
+      "key": "birthday-portrait-photo-fee",
+      "title": "記念写真の撮影料金",
+      "href": "/ranking/birthday-portrait-photo-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:births",
+      "kind": "ranking",
+      "key": "births",
+      "title": "出生数",
+      "href": "/ranking/births",
+      "published": true
+    },
+    {
+      "id": "ranking:births-female",
+      "kind": "ranking",
+      "key": "births-female",
+      "title": "出生数",
+      "href": "/ranking/births-female",
+      "published": false
+    },
+    {
+      "id": "ranking:births-first-child",
+      "kind": "ranking",
+      "key": "births-first-child",
+      "title": "第1子の出生数",
+      "href": "/ranking/births-first-child",
+      "published": true
+    },
+    {
+      "id": "ranking:births-male",
+      "kind": "ranking",
+      "key": "births-male",
+      "title": "出生数",
+      "href": "/ranking/births-male",
+      "published": false
+    },
+    {
+      "id": "ranking:births-mother-age25to29",
+      "kind": "ranking",
+      "key": "births-mother-age25to29",
+      "title": "母が25〜29歳の出生数",
+      "href": "/ranking/births-mother-age25to29",
+      "published": true
+    },
+    {
+      "id": "ranking:births-mother-age30to34",
+      "kind": "ranking",
+      "key": "births-mother-age30to34",
+      "title": "母が30〜34歳の出生数",
+      "href": "/ranking/births-mother-age30to34",
+      "published": true
+    },
+    {
+      "id": "ranking:births-mother-age35to39",
+      "kind": "ranking",
+      "key": "births-mother-age35to39",
+      "title": "母が35〜39歳の出生数",
+      "href": "/ranking/births-mother-age35to39",
+      "published": true
+    },
+    {
+      "id": "ranking:births-mother-age40plus",
+      "kind": "ranking",
+      "key": "births-mother-age40plus",
+      "title": "母が40歳以上の出生数",
+      "href": "/ranking/births-mother-age40plus",
+      "published": true
+    },
+    {
+      "id": "ranking:births-mother-under25",
+      "kind": "ranking",
+      "key": "births-mother-under25",
+      "title": "母が25歳未満の出生数",
+      "href": "/ranking/births-mother-under25",
+      "published": true
+    },
+    {
+      "id": "ranking:births-second-child",
+      "kind": "ranking",
+      "key": "births-second-child",
+      "title": "第2子の出生数",
+      "href": "/ranking/births-second-child",
+      "published": true
+    },
+    {
+      "id": "ranking:births-third-child-plus",
+      "kind": "ranking",
+      "key": "births-third-child-plus",
+      "title": "第3子以降の出生数",
+      "href": "/ranking/births-third-child-plus",
+      "published": true
+    },
+    {
+      "id": "ranking:biscuit-consumption-expenditure",
+      "kind": "ranking",
+      "key": "biscuit-consumption-expenditure",
+      "title": "ビスケット消費支出額",
+      "href": "/ranking/biscuit-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-manufacturing-industry-employee-count",
+      "title": "ビスケット類・干菓子製造業の従業者数",
+      "href": "/ranking/biscuit-dry-confectionery-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-producer-establishment-count",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-producer-establishment-count",
+      "title": "ビスケット類・干菓子の生産事業所数",
+      "href": "/ranking/biscuit-dry-confectionery-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-dry-confectionery-shipment-value",
+      "kind": "ranking",
+      "key": "biscuit-dry-confectionery-shipment-value",
+      "title": "ビスケット類・干菓子の出荷額",
+      "href": "/ranking/biscuit-dry-confectionery-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:biscuit-price",
+      "kind": "ranking",
+      "key": "biscuit-price",
+      "title": "ビスケットの価格",
+      "href": "/ranking/biscuit-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bitter-gourd-harvest-volume",
+      "kind": "ranking",
+      "key": "bitter-gourd-harvest-volume",
+      "title": "にがうり（ゴーヤー）の収穫量",
+      "href": "/ranking/bitter-gourd-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:bitter-gourd-planted-area",
+      "kind": "ranking",
+      "key": "bitter-gourd-planted-area",
+      "title": "にがうり（ゴーヤー）の作付面積",
+      "href": "/ranking/bitter-gourd-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bitter-melon-price",
+      "kind": "ranking",
+      "key": "bitter-melon-price",
+      "title": "ゴーヤーの価格",
+      "href": "/ranking/bitter-melon-price",
+      "published": false
+    },
+    {
+      "id": "ranking:black-sea-bream-fishery-output-value",
+      "kind": "ranking",
+      "key": "black-sea-bream-fishery-output-value",
+      "title": "くろだい・へだいの漁業産出額",
+      "href": "/ranking/black-sea-bream-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:black-soybean-harvest-volume",
+      "kind": "ranking",
+      "key": "black-soybean-harvest-volume",
+      "title": "黒大豆の収穫量",
+      "href": "/ranking/black-soybean-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:black-soybean-planted-area",
+      "kind": "ranking",
+      "key": "black-soybean-planted-area",
+      "title": "黒大豆の作付面積",
+      "href": "/ranking/black-soybean-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:black-soybean-yield-per-10a",
+      "kind": "ranking",
+      "key": "black-soybean-yield-per-10a",
+      "title": "黒大豆の10a当たり収量",
+      "href": "/ranking/black-soybean-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:black-tea-bag-price",
+      "kind": "ranking",
+      "key": "black-tea-bag-price",
+      "title": "紅茶ティーバッグの価格",
+      "href": "/ranking/black-tea-bag-price",
+      "published": true
+    },
+    {
+      "id": "ranking:black-tea-consumption-expenditure",
+      "kind": "ranking",
+      "key": "black-tea-consumption-expenditure",
+      "title": "紅茶消費支出額",
+      "href": "/ranking/black-tea-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:black-tea-consumption-quantity",
+      "kind": "ranking",
+      "key": "black-tea-consumption-quantity",
+      "title": "紅茶消費量",
+      "href": "/ranking/black-tea-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bladder-cancer-death-count",
+      "kind": "ranking",
+      "key": "bladder-cancer-death-count",
+      "title": "膀胱がんによる死亡者数",
+      "href": "/ranking/bladder-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:blade-maker-establishments",
+      "kind": "ranking",
+      "key": "blade-maker-establishments",
+      "title": "機械用の刃物の製造所の数",
+      "href": "/ranking/blade-maker-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:blank-media-consumption-expenditure",
+      "kind": "ranking",
+      "key": "blank-media-consumption-expenditure",
+      "title": "音楽・映像用未使用メディア消費支出額",
+      "href": "/ranking/blank-media-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:blanket-consumption-expenditure",
+      "kind": "ranking",
+      "key": "blanket-consumption-expenditure",
+      "title": "毛布消費支出額",
+      "href": "/ranking/blanket-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:blanket-price",
+      "kind": "ranking",
+      "key": "blanket-price",
+      "title": "毛布の価格",
+      "href": "/ranking/blanket-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bleach-price",
+      "kind": "ranking",
+      "key": "bleach-price",
+      "title": "衣料用漂白剤の価格",
+      "href": "/ranking/bleach-price",
+      "published": true
+    },
+    {
+      "id": "ranking:blended-rice-price",
+      "kind": "ranking",
+      "key": "blended-rice-price",
+      "title": "ブレンド米の価格",
+      "href": "/ranking/blended-rice-price",
+      "published": false
+    },
+    {
+      "id": "ranking:blind-children-facility-count",
+      "kind": "ranking",
+      "key": "blind-children-facility-count",
+      "title": "盲児施設数",
+      "href": "/ranking/blind-children-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:blind-children-facility-residents",
+      "kind": "ranking",
+      "key": "blind-children-facility-residents",
+      "title": "盲児施設在所者数",
+      "href": "/ranking/blind-children-facility-residents",
+      "published": true
+    },
+    {
+      "id": "ranking:block-park-area",
+      "kind": "ranking",
+      "key": "block-park-area",
+      "title": "街区公園面積",
+      "href": "/ranking/block-park-area",
+      "published": true
+    },
+    {
+      "id": "ranking:block-park-count",
+      "kind": "ranking",
+      "key": "block-park-count",
+      "title": "街区公園数",
+      "href": "/ranking/block-park-count",
+      "published": true
+    },
+    {
+      "id": "ranking:block-park-count-per-100km2",
+      "kind": "ranking",
+      "key": "block-park-count-per-100km2",
+      "title": "街区公園数",
+      "href": "/ranking/block-park-count-per-100km2",
+      "published": false
+    },
+    {
+      "id": "ranking:block-tile-layer-count",
+      "kind": "ranking",
+      "key": "block-tile-layer-count",
+      "title": "ブロック積み・タイル張りの職人の人数",
+      "href": "/ranking/block-tile-layer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:blood-donation-donors-count",
+      "kind": "ranking",
+      "key": "blood-donation-donors-count",
+      "title": "献血者数",
+      "href": "/ranking/blood-donation-donors-count",
+      "published": true
+    },
+    {
+      "id": "ranking:blood-immune-disease-average-length-of-stay",
+      "kind": "ranking",
+      "key": "blood-immune-disease-average-length-of-stay",
+      "title": "血液や免疫の病気の平均在院日数",
+      "href": "/ranking/blood-immune-disease-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:blood-immune-disease-death-count",
+      "kind": "ranking",
+      "key": "blood-immune-disease-death-count",
+      "title": "血液や免疫の病気による死亡者数",
+      "href": "/ranking/blood-immune-disease-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:blood-pressure-monitor-price",
+      "kind": "ranking",
+      "key": "blood-pressure-monitor-price",
+      "title": "血圧計の価格",
+      "href": "/ranking/blood-pressure-monitor-price",
+      "published": true
+    },
+    {
+      "id": "ranking:blouse-consumption-expenditure",
+      "kind": "ranking",
+      "key": "blouse-consumption-expenditure",
+      "title": "ブラウス消費支出額",
+      "href": "/ranking/blouse-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:blouse-consumption-quantity",
+      "kind": "ranking",
+      "key": "blouse-consumption-quantity",
+      "title": "ブラウス購入数量",
+      "href": "/ranking/blouse-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:blouse-long-sleeve-price",
+      "kind": "ranking",
+      "key": "blouse-long-sleeve-price",
+      "title": "ブラウスの価格",
+      "href": "/ranking/blouse-long-sleeve-price",
+      "published": true
+    },
+    {
+      "id": "ranking:blouse-short-sleeve-price",
+      "kind": "ranking",
+      "key": "blouse-short-sleeve-price",
+      "title": "ブラウスの価格",
+      "href": "/ranking/blouse-short-sleeve-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bluefin-tuna-fishery-output-value",
+      "kind": "ranking",
+      "key": "bluefin-tuna-fishery-output-value",
+      "title": "くろまぐろの漁業産出額",
+      "href": "/ranking/bluefin-tuna-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:blurred-vision-symptom-person-count",
+      "kind": "ranking",
+      "key": "blurred-vision-symptom-person-count",
+      "title": "目のかすみの自覚症状がある人の数",
+      "href": "/ranking/blurred-vision-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bmi-female-40to69-age-adjusted",
+      "kind": "ranking",
+      "key": "bmi-female-40to69-age-adjusted",
+      "title": "女性のBMI（40〜69歳・年齢調整値）",
+      "href": "/ranking/bmi-female-40to69-age-adjusted",
+      "published": true
+    },
+    {
+      "id": "ranking:bmi-male-20to69-age-adjusted",
+      "kind": "ranking",
+      "key": "bmi-male-20to69-age-adjusted",
+      "title": "男性のBMI（20〜69歳・年齢調整値）",
+      "href": "/ranking/bmi-male-20to69-age-adjusted",
+      "published": true
+    },
+    {
+      "id": "ranking:board-social-education-activities-expenditure-per-capita",
+      "kind": "ranking",
+      "key": "board-social-education-activities-expenditure-per-capita",
+      "title": "人口1人当たりの教育委員会の社会教育活動費",
+      "href": "/ranking/board-social-education-activities-expenditure-per-capita",
+      "published": false
+    },
+    {
+      "id": "ranking:boarding-house-business-establishments",
+      "kind": "ranking",
+      "key": "boarding-house-business-establishments",
+      "title": "下宿の事業所の数",
+      "href": "/ranking/boarding-house-business-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:boarding-house-business-workers",
+      "kind": "ranking",
+      "key": "boarding-house-business-workers",
+      "title": "下宿の事業所で働く人の数",
+      "href": "/ranking/boarding-house-business-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:boarding-house-revenue",
+      "kind": "ranking",
+      "key": "boarding-house-revenue",
+      "title": "下宿業の収入額",
+      "href": "/ranking/boarding-house-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-building-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "boat-building-manufacturing-industry-employee-count",
+      "title": "ボートなど舟艇の製造・修理業の従業者数",
+      "href": "/ranking/boat-building-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:boat-seine-fishery-output-value",
+      "kind": "ranking",
+      "key": "boat-seine-fishery-output-value",
+      "title": "船びき網(ひき回し網)の漁業産出額",
+      "href": "/ranking/boat-seine-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bod-pollution-load",
+      "kind": "ranking",
+      "key": "bod-pollution-load",
+      "title": "BOD汚濁負荷量",
+      "href": "/ranking/bod-pollution-load",
+      "published": true
+    },
+    {
+      "id": "ranking:body-soap-refill-price",
+      "kind": "ranking",
+      "key": "body-soap-refill-price",
+      "title": "ボディーソープの価格",
+      "href": "/ranking/body-soap-refill-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bodywork-clinic-establishments",
+      "kind": "ranking",
+      "key": "bodywork-clinic-establishments",
+      "title": "鍼灸・整骨・整体などの施術所の数",
+      "href": "/ranking/bodywork-clinic-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bodywork-clinic-workers",
+      "kind": "ranking",
+      "key": "bodywork-clinic-workers",
+      "title": "鍼灸・整骨・整体などの施術所で働く人の数",
+      "href": "/ranking/bodywork-clinic-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:boiled-dried-seafood-production",
+      "kind": "ranking",
+      "key": "boiled-dried-seafood-production",
+      "title": "煮干し品の生産量",
+      "href": "/ranking/boiled-dried-seafood-production",
+      "published": false
+    },
+    {
+      "id": "ranking:boiled-udon-price",
+      "kind": "ranking",
+      "key": "boiled-udon-price",
+      "title": "ゆでうどんの価格",
+      "href": "/ranking/boiled-udon-price",
+      "published": true
+    },
+    {
+      "id": "ranking:boiler-engine-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "boiler-engine-manufacturing-employee-count",
+      "title": "ボイラ・原動機製造業の従業者数",
+      "href": "/ranking/boiler-engine-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-engine-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "boiler-engine-manufacturing-establishment-count",
+      "title": "ボイラ・原動機製造業の事業所数",
+      "href": "/ranking/boiler-engine-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "boiler-manufacturing-industry-employee-count",
+      "title": "ボイラ製造業の従業者数",
+      "href": "/ranking/boiler-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-nitrogen-oxide-emissions",
+      "kind": "ranking",
+      "key": "boiler-nitrogen-oxide-emissions",
+      "title": "ボイラーから出る窒素酸化物の量",
+      "href": "/ranking/boiler-nitrogen-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-operator-count",
+      "kind": "ranking",
+      "key": "boiler-operator-count",
+      "title": "ボイラー・オペレーターの人数",
+      "href": "/ranking/boiler-operator-count",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-soot-dust-emissions",
+      "kind": "ranking",
+      "key": "boiler-soot-dust-emissions",
+      "title": "ボイラーから出るばいじんの量",
+      "href": "/ranking/boiler-soot-dust-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:boiler-sulfur-oxide-emissions",
+      "kind": "ranking",
+      "key": "boiler-sulfur-oxide-emissions",
+      "title": "ボイラーから出る硫黄酸化物の量",
+      "href": "/ranking/boiler-sulfur-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:bok-choy-harvest-volume",
+      "kind": "ranking",
+      "key": "bok-choy-harvest-volume",
+      "title": "ちんげんさいの収穫量",
+      "href": "/ranking/bok-choy-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:bok-choy-planted-area",
+      "kind": "ranking",
+      "key": "bok-choy-planted-area",
+      "title": "ちんげんさいの作付面積",
+      "href": "/ranking/bok-choy-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bok-choy-shipment-volume",
+      "kind": "ranking",
+      "key": "bok-choy-shipment-volume",
+      "title": "ちんげんさいの出荷量",
+      "href": "/ranking/bok-choy-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:bok-choy-yield-per-10a",
+      "kind": "ranking",
+      "key": "bok-choy-yield-per-10a",
+      "title": "ちんげんさいの10a当たり収量",
+      "href": "/ranking/bok-choy-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-and-nut-producer-establishment-count",
+      "kind": "ranking",
+      "key": "bolt-and-nut-producer-establishment-count",
+      "title": "ボルト・ナットの生産事業所数",
+      "href": "/ranking/bolt-and-nut-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bolt-and-nut-shipment-value",
+      "kind": "ranking",
+      "key": "bolt-and-nut-shipment-value",
+      "title": "ボルト・ナットの出荷額",
+      "href": "/ranking/bolt-and-nut-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bond-holdings-per-household",
+      "kind": "ranking",
+      "key": "bond-holdings-per-household",
+      "title": "1世帯当たりの債券の保有額",
+      "href": "/ranking/bond-holdings-per-household",
+      "published": false
+    },
+    {
+      "id": "ranking:bone-density-disorder-average-length-of-stay",
+      "kind": "ranking",
+      "key": "bone-density-disorder-average-length-of-stay",
+      "title": "骨粗しょう症など骨の病気の平均在院日数",
+      "href": "/ranking/bone-density-disorder-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:bonito-and-frigate-mackerel-fishery-output-value",
+      "kind": "ranking",
+      "key": "bonito-and-frigate-mackerel-fishery-output-value",
+      "title": "かつお類の漁業産出額",
+      "href": "/ranking/bonito-and-frigate-mackerel-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:bonito-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bonito-consumption-expenditure",
+      "title": "かつお消費支出額",
+      "href": "/ranking/bonito-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bonito-consumption-quantity",
+      "kind": "ranking",
+      "key": "bonito-consumption-quantity",
+      "title": "かつお消費量",
+      "href": "/ranking/bonito-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bonito-dashi-seasoning-price",
+      "kind": "ranking",
+      "key": "bonito-dashi-seasoning-price",
+      "title": "かつお風味調味料の価格",
+      "href": "/ranking/bonito-dashi-seasoning-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bonito-flakes-production",
+      "kind": "ranking",
+      "key": "bonito-flakes-production",
+      "title": "かつおのけずり節の生産量",
+      "href": "/ranking/bonito-flakes-production",
+      "published": false
+    },
+    {
+      "id": "ranking:bonito-tataki-price",
+      "kind": "ranking",
+      "key": "bonito-tataki-price",
+      "title": "かつおのたたきの価格",
+      "href": "/ranking/bonito-tataki-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bonus-admin-prefecture",
+      "kind": "ranking",
+      "key": "bonus-admin-prefecture",
+      "title": "一般行政職 期末・勤勉手当（ボーナス）",
+      "href": "/ranking/bonus-admin-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:bonus-all-prefecture",
+      "kind": "ranking",
+      "key": "bonus-all-prefecture",
+      "title": "都道府県職員（全職種） 期末・勤勉手当（ボーナス）",
+      "href": "/ranking/bonus-all-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:bonus-education-prefecture",
+      "kind": "ranking",
+      "key": "bonus-education-prefecture",
+      "title": "教育公務員（教員など） 期末・勤勉手当（ボーナス）",
+      "href": "/ranking/bonus-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:bonus-police-prefecture",
+      "kind": "ranking",
+      "key": "bonus-police-prefecture",
+      "title": "警察職 期末・勤勉手当（ボーナス）",
+      "href": "/ranking/bonus-police-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:bonus-skilled-labor-prefecture",
+      "kind": "ranking",
+      "key": "bonus-skilled-labor-prefecture",
+      "title": "技能労務職員（用務員・運転手など） 期末・勤勉手当（ボーナス）",
+      "href": "/ranking/bonus-skilled-labor-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-publishing-employee-count",
+      "kind": "ranking",
+      "key": "book-magazine-publishing-employee-count",
+      "title": "出版業の従業者数",
+      "href": "/ranking/book-magazine-publishing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-publishing-establishment-count",
+      "kind": "ranking",
+      "key": "book-magazine-publishing-establishment-count",
+      "title": "出版業の事業所数",
+      "href": "/ranking/book-magazine-publishing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-retail-annual-sales",
+      "kind": "ranking",
+      "key": "book-magazine-retail-annual-sales",
+      "title": "書籍・雑誌小売業年間商品販売額",
+      "href": "/ranking/book-magazine-retail-annual-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:book-magazine-retail-annual-sales-per-capita",
+      "kind": "ranking",
+      "key": "book-magazine-retail-annual-sales-per-capita",
+      "title": "書籍・雑誌小売業年間商品販売額",
+      "href": "/ranking/book-magazine-retail-annual-sales-per-capita",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-retail-establishments",
+      "kind": "ranking",
+      "key": "book-magazine-retail-establishments",
+      "title": "書籍・雑誌小売業事業所数",
+      "href": "/ranking/book-magazine-retail-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:book-magazine-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "book-magazine-retail-goods-seller-count",
+      "title": "新刊の書籍・雑誌を売る店の数",
+      "href": "/ranking/book-magazine-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-wholesale-establishments",
+      "kind": "ranking",
+      "key": "book-magazine-wholesale-establishments",
+      "title": "書籍・雑誌の卸売事業所の数",
+      "href": "/ranking/book-magazine-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-wholesale-sales",
+      "kind": "ranking",
+      "key": "book-magazine-wholesale-sales",
+      "title": "書籍・雑誌の卸売の年間販売額",
+      "href": "/ranking/book-magazine-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:book-magazine-wholesale-workers",
+      "kind": "ranking",
+      "key": "book-magazine-wholesale-workers",
+      "title": "書籍・雑誌の卸売事業所で働く人の数",
+      "href": "/ranking/book-magazine-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:book-stationery-store-floor-area",
+      "kind": "ranking",
+      "key": "book-stationery-store-floor-area",
+      "title": "書店・文房具店の売場面積",
+      "href": "/ranking/book-stationery-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:book-stationery-store-workers",
+      "kind": "ranking",
+      "key": "book-stationery-store-workers",
+      "title": "書店・文房具店で働く人の数",
+      "href": "/ranking/book-stationery-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-employee-count",
+      "kind": "ranking",
+      "key": "bookbinding-employee-count",
+      "title": "製本業・印刷物加工業の従業者数",
+      "href": "/ranking/bookbinding-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-establishment-count",
+      "kind": "ranking",
+      "key": "bookbinding-establishment-count",
+      "title": "製本業・印刷物加工業の事業所数",
+      "href": "/ranking/bookbinding-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bookbinding-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bookbinding-manufacturing-industry-employee-count",
+      "title": "製本業の従業者数",
+      "href": "/ranking/bookbinding-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:books-consumption-expenditure",
+      "kind": "ranking",
+      "key": "books-consumption-expenditure",
+      "title": "書籍消費支出額",
+      "href": "/ranking/books-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:books-printed-matter-expenditure-all-households",
+      "kind": "ranking",
+      "key": "books-printed-matter-expenditure-all-households",
+      "title": "書籍・他の印刷物費",
+      "href": "/ranking/books-printed-matter-expenditure-all-households",
+      "published": true
+    },
+    {
+      "id": "ranking:books-printed-matter-expenditure-worker-households-kakei",
+      "kind": "ranking",
+      "key": "books-printed-matter-expenditure-worker-households-kakei",
+      "title": "書籍・他の印刷物費",
+      "href": "/ranking/books-printed-matter-expenditure-worker-households-kakei",
+      "published": true
+    },
+    {
+      "id": "ranking:books-printed-matter-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "books-printed-matter-group-consumption-expenditure",
+      "title": "書籍・他の印刷物消費支出額",
+      "href": "/ranking/books-printed-matter-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:books-printed-matter-multi-person-households-kakei",
+      "kind": "ranking",
+      "key": "books-printed-matter-multi-person-households-kakei",
+      "title": "書籍・他の印刷物",
+      "href": "/ranking/books-printed-matter-multi-person-households-kakei",
+      "published": true
+    },
+    {
+      "id": "ranking:bookshelf-household-ownership-rate",
+      "kind": "ranking",
+      "key": "bookshelf-household-ownership-rate",
+      "title": "書棚を持つ世帯の割合",
+      "href": "/ranking/bookshelf-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bookstore-floor-area",
+      "kind": "ranking",
+      "key": "bookstore-floor-area",
+      "title": "書店（新刊の本屋）の売場面積",
+      "href": "/ranking/bookstore-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bookstore-stationery-retail-annual-sales",
+      "kind": "ranking",
+      "key": "bookstore-stationery-retail-annual-sales",
+      "title": "書籍・文房具小売業年間商品販売額",
+      "href": "/ranking/bookstore-stationery-retail-annual-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:bookstore-stationery-retail-establishments",
+      "kind": "ranking",
+      "key": "bookstore-stationery-retail-establishments",
+      "title": "書籍・文房具小売業事業所数",
+      "href": "/ranking/bookstore-stationery-retail-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:bookstore-workers",
+      "kind": "ranking",
+      "key": "bookstore-workers",
+      "title": "書店（新刊の本屋）で働く人の数",
+      "href": "/ranking/bookstore-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-cultivated-land-area",
+      "kind": "ranking",
+      "key": "borrowed-cultivated-land-area",
+      "title": "借りて耕している耕地の面積",
+      "href": "/ranking/borrowed-cultivated-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-cultivated-land-share",
+      "kind": "ranking",
+      "key": "borrowed-cultivated-land-share",
+      "title": "耕地のうち借りている割合",
+      "href": "/ranking/borrowed-cultivated-land-share",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-orchard-area",
+      "kind": "ranking",
+      "key": "borrowed-orchard-area",
+      "title": "借りて耕している樹園地の面積",
+      "href": "/ranking/borrowed-orchard-area",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-orchard-share-of-farm-entity-land",
+      "kind": "ranking",
+      "key": "borrowed-orchard-share-of-farm-entity-land",
+      "title": "樹園地のうち借りている割合",
+      "href": "/ranking/borrowed-orchard-share-of-farm-entity-land",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-paddy-area",
+      "kind": "ranking",
+      "key": "borrowed-paddy-area",
+      "title": "借りて耕している田の面積",
+      "href": "/ranking/borrowed-paddy-area",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-paddy-share-of-farm-entity-land",
+      "kind": "ranking",
+      "key": "borrowed-paddy-share-of-farm-entity-land",
+      "title": "田のうち借りている割合",
+      "href": "/ranking/borrowed-paddy-share-of-farm-entity-land",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-upland-area",
+      "kind": "ranking",
+      "key": "borrowed-upland-area",
+      "title": "借りて耕している畑の面積",
+      "href": "/ranking/borrowed-upland-area",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowed-upland-share-of-farm-entity-land",
+      "kind": "ranking",
+      "key": "borrowed-upland-share-of-farm-entity-land",
+      "title": "畑のうち借りている割合",
+      "href": "/ranking/borrowed-upland-share-of-farm-entity-land",
+      "published": false
+    },
+    {
+      "id": "ranking:borrowing-farm-entity-count",
+      "kind": "ranking",
+      "key": "borrowing-farm-entity-count",
+      "title": "耕地を借りている農業経営体の数",
+      "href": "/ranking/borrowing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:botanical-garden-count",
+      "kind": "ranking",
+      "key": "botanical-garden-count",
+      "title": "登録・相当植物園数",
+      "href": "/ranking/botanical-garden-count",
+      "published": true
+    },
+    {
+      "id": "ranking:both-parents-working-households-with-children-rate",
+      "kind": "ranking",
+      "key": "both-parents-working-households-with-children-rate",
+      "title": "子どものいる世帯のうち父母ともに仕事がある割合",
+      "href": "/ranking/both-parents-working-households-with-children-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bottled-coffee-price",
+      "kind": "ranking",
+      "key": "bottled-coffee-price",
+      "title": "ペットボトルコーヒーの価格",
+      "href": "/ranking/bottled-coffee-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bottled-green-tea-price",
+      "kind": "ranking",
+      "key": "bottled-green-tea-price",
+      "title": "緑茶飲料の価格",
+      "href": "/ranking/bottled-green-tea-price",
+      "published": true
+    },
+    {
+      "id": "ranking:bottled-milk-share",
+      "kind": "ranking",
+      "key": "bottled-milk-share",
+      "title": "牛乳のうちびん入りで作る割合",
+      "href": "/ranking/bottled-milk-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bottled-tea-500ml-price",
+      "kind": "ranking",
+      "key": "bottled-tea-500ml-price",
+      "title": "茶飲料の価格",
+      "href": "/ranking/bottled-tea-500ml-price",
+      "published": false
+    },
+    {
+      "id": "ranking:boundary-determination-application-count",
+      "kind": "ranking",
+      "key": "boundary-determination-application-count",
+      "title": "筆界特定の申請件数",
+      "href": "/ranking/boundary-determination-application-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bourbon-whiskey-price",
+      "kind": "ranking",
+      "key": "bourbon-whiskey-price",
+      "title": "バーボンウイスキーの価格",
+      "href": "/ranking/bourbon-whiskey-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bowling-alley-business-sales",
+      "kind": "ranking",
+      "key": "bowling-alley-business-sales",
+      "title": "ボウリング場の年間売上高",
+      "href": "/ranking/bowling-alley-business-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bowling-alley-business-workers",
+      "kind": "ranking",
+      "key": "bowling-alley-business-workers",
+      "title": "ボウリング場で働く人の数",
+      "href": "/ranking/bowling-alley-business-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bowling-alley-count-private",
+      "kind": "ranking",
+      "key": "bowling-alley-count-private",
+      "title": "ボウリング場数",
+      "href": "/ranking/bowling-alley-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:bowling-alley-public",
+      "kind": "ranking",
+      "key": "bowling-alley-public",
+      "title": "ボウリング場数",
+      "href": "/ranking/bowling-alley-public",
+      "published": false
+    },
+    {
+      "id": "ranking:bowling-alley-users",
+      "kind": "ranking",
+      "key": "bowling-alley-users",
+      "title": "ボウリング場の利用者数",
+      "href": "/ranking/bowling-alley-users",
+      "published": false
+    },
+    {
+      "id": "ranking:bowling-game-fee",
+      "kind": "ranking",
+      "key": "bowling-game-fee",
+      "title": "ボウリングの料金",
+      "href": "/ranking/bowling-game-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-fall-winter-trousers-price",
+      "kind": "ranking",
+      "key": "boys-fall-winter-trousers-price",
+      "title": "子供用ズボンの価格",
+      "href": "/ranking/boys-fall-winter-trousers-price",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-junior-high-uniform-price",
+      "kind": "ranking",
+      "key": "boys-junior-high-uniform-price",
+      "title": "男子中学生の制服の価格",
+      "href": "/ranking/boys-junior-high-uniform-price",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-school-uniform-consumption-expenditure",
+      "kind": "ranking",
+      "key": "boys-school-uniform-consumption-expenditure",
+      "title": "男子用学校制服消費支出額",
+      "href": "/ranking/boys-school-uniform-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-school-uniform-consumption-quantity",
+      "kind": "ranking",
+      "key": "boys-school-uniform-consumption-quantity",
+      "title": "男子用学校制服購入数量",
+      "href": "/ranking/boys-school-uniform-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-spring-summer-shorts-price",
+      "kind": "ranking",
+      "key": "boys-spring-summer-shorts-price",
+      "title": "子供用ズボンの価格",
+      "href": "/ranking/boys-spring-summer-shorts-price",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-sweater-price",
+      "kind": "ranking",
+      "key": "boys-sweater-price",
+      "title": "男の子用セーターの価格",
+      "href": "/ranking/boys-sweater-price",
+      "published": false
+    },
+    {
+      "id": "ranking:boys-t-shirt-long-sleeve-price",
+      "kind": "ranking",
+      "key": "boys-t-shirt-long-sleeve-price",
+      "title": "子供用Tシャツの価格",
+      "href": "/ranking/boys-t-shirt-long-sleeve-price",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-t-shirt-short-sleeve-price",
+      "kind": "ranking",
+      "key": "boys-t-shirt-short-sleeve-price",
+      "title": "子供用Tシャツの価格",
+      "href": "/ranking/boys-t-shirt-short-sleeve-price",
+      "published": true
+    },
+    {
+      "id": "ranking:boys-trousers-price",
+      "kind": "ranking",
+      "key": "boys-trousers-price",
+      "title": "男の子用ズボンの価格",
+      "href": "/ranking/boys-trousers-price",
+      "published": false
+    },
+    {
+      "id": "ranking:boys-underwear-price",
+      "kind": "ranking",
+      "key": "boys-underwear-price",
+      "title": "子供用下着（男児用半袖シャツ）の価格",
+      "href": "/ranking/boys-underwear-price",
+      "published": true
+    },
+    {
+      "id": "ranking:branch-establishment-share",
+      "kind": "ranking",
+      "key": "branch-establishment-share",
+      "title": "支所・支店の事業所の割合",
+      "href": "/ranking/branch-establishment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:branch-establishment-share-accommodation-food",
+      "kind": "ranking",
+      "key": "branch-establishment-share-accommodation-food",
+      "title": "宿泊業・飲食サービス業の事業所に占める支店・支所の割合",
+      "href": "/ranking/branch-establishment-share-accommodation-food",
+      "published": false
+    },
+    {
+      "id": "ranking:branch-establishment-share-construction",
+      "kind": "ranking",
+      "key": "branch-establishment-share-construction",
+      "title": "建設業の事業所に占める支店・支所の割合",
+      "href": "/ranking/branch-establishment-share-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:branch-establishment-share-living-amusement",
+      "kind": "ranking",
+      "key": "branch-establishment-share-living-amusement",
+      "title": "生活関連サービス業・娯楽業の事業所に占める支店・支所の割合",
+      "href": "/ranking/branch-establishment-share-living-amusement",
+      "published": false
+    },
+    {
+      "id": "ranking:branch-establishment-share-manufacturing",
+      "kind": "ranking",
+      "key": "branch-establishment-share-manufacturing",
+      "title": "製造業の事業所に占める支店・支所の割合",
+      "href": "/ranking/branch-establishment-share-manufacturing",
+      "published": false
+    },
+    {
+      "id": "ranking:branch-establishment-share-medical-welfare",
+      "kind": "ranking",
+      "key": "branch-establishment-share-medical-welfare",
+      "title": "医療・福祉の事業所に占める支店・支所の割合",
+      "href": "/ranking/branch-establishment-share-medical-welfare",
+      "published": false
+    },
+    {
+      "id": "ranking:branch-establishment-share-wholesale-retail",
+      "kind": "ranking",
+      "key": "branch-establishment-share-wholesale-retail",
+      "title": "卸売業・小売業の事業所に占める支店・支所の割合",
+      "href": "/ranking/branch-establishment-share-wholesale-retail",
+      "published": false
+    },
+    {
+      "id": "ranking:brassiere-price",
+      "kind": "ranking",
+      "key": "brassiere-price",
+      "title": "ブラジャーの価格",
+      "href": "/ranking/brassiere-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-baked-in-store-retail-item-sales",
+      "kind": "ranking",
+      "key": "bread-baked-in-store-retail-item-sales",
+      "title": "店で焼いたパンの小売販売額",
+      "href": "/ranking/bread-baked-in-store-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-bought-in-retail-item-sales",
+      "kind": "ranking",
+      "key": "bread-bought-in-retail-item-sales",
+      "title": "仕入れたパンの小売販売額",
+      "href": "/ranking/bread-bought-in-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-confectionery-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "bread-confectionery-manufacturing-employee-count",
+      "title": "パン・菓子製造業の従業者数",
+      "href": "/ranking/bread-confectionery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-confectionery-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "bread-confectionery-manufacturing-establishment-count",
+      "title": "パン・菓子製造業の事業所数",
+      "href": "/ranking/bread-confectionery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bread-consumption-expenditure",
+      "title": "パン消費支出額",
+      "href": "/ranking/bread-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bread-consumption-quantity",
+      "kind": "ranking",
+      "key": "bread-consumption-quantity",
+      "title": "パン消費量",
+      "href": "/ranking/bread-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bread-factory-establishments",
+      "kind": "ranking",
+      "key": "bread-factory-establishments",
+      "title": "パンの製造所の数",
+      "href": "/ranking/bread-factory-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-group-consumption-quantity",
+      "kind": "ranking",
+      "key": "bread-group-consumption-quantity",
+      "title": "パン消費量",
+      "href": "/ranking/bread-group-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:bread-loaf-special-sale-price",
+      "kind": "ranking",
+      "key": "bread-loaf-special-sale-price",
+      "title": "食パンの特売価格",
+      "href": "/ranking/bread-loaf-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "bread-manufacturing-industry-employee-count",
+      "title": "パン製造業の従業者数",
+      "href": "/ranking/bread-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-retail-store-establishments",
+      "kind": "ranking",
+      "key": "bread-retail-store-establishments",
+      "title": "仕入れて売るパン屋の数",
+      "href": "/ranking/bread-retail-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-retail-store-floor-area",
+      "kind": "ranking",
+      "key": "bread-retail-store-floor-area",
+      "title": "仕入れて売るパン屋の売場面積",
+      "href": "/ranking/bread-retail-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-retail-store-sales",
+      "kind": "ranking",
+      "key": "bread-retail-store-sales",
+      "title": "仕入れて売るパン屋の年間販売額",
+      "href": "/ranking/bread-retail-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-retail-store-workers",
+      "kind": "ranking",
+      "key": "bread-retail-store-workers",
+      "title": "仕入れて売るパン屋で働く人の数",
+      "href": "/ranking/bread-retail-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-shop-annual-sales",
+      "kind": "ranking",
+      "key": "bread-shop-annual-sales",
+      "title": "パン屋の年間商品販売額",
+      "href": "/ranking/bread-shop-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-shop-employee-count",
+      "kind": "ranking",
+      "key": "bread-shop-employee-count",
+      "title": "パン屋の従業者数",
+      "href": "/ranking/bread-shop-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-shop-establishment-count",
+      "kind": "ranking",
+      "key": "bread-shop-establishment-count",
+      "title": "パン屋の数",
+      "href": "/ranking/bread-shop-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bread-shop-sales-floor-area",
+      "kind": "ranking",
+      "key": "bread-shop-sales-floor-area",
+      "title": "パン屋の売場面積",
+      "href": "/ranking/bread-shop-sales-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:breast-cancer-asr75-mortality-female",
+      "kind": "ranking",
+      "key": "breast-cancer-asr75-mortality-female",
+      "title": "乳がん 75歳未満年齢調整死亡率",
+      "href": "/ranking/breast-cancer-asr75-mortality-female",
+      "published": true
+    },
+    {
+      "id": "ranking:breast-cancer-death-count",
+      "kind": "ranking",
+      "key": "breast-cancer-death-count",
+      "title": "乳がんによる死亡者数",
+      "href": "/ranking/breast-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:breast-cancer-patient-count",
+      "kind": "ranking",
+      "key": "breast-cancer-patient-count",
+      "title": "乳がんの患者数",
+      "href": "/ranking/breast-cancer-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:breast-cancer-screening-rate-40plus-female",
+      "kind": "ranking",
+      "key": "breast-cancer-screening-rate-40plus-female",
+      "title": "乳がん検診を受けた人の割合",
+      "href": "/ranking/breast-cancer-screening-rate-40plus-female",
+      "published": true
+    },
+    {
+      "id": "ranking:breast-cancer-screening-recipients-workplace",
+      "kind": "ranking",
+      "key": "breast-cancer-screening-recipients-workplace",
+      "title": "乳がん検診受診者数",
+      "href": "/ranking/breast-cancer-screening-recipients-workplace",
+      "published": true
+    },
+    {
+      "id": "ranking:breast-female-genital-disease-average-length-of-stay",
+      "kind": "ranking",
+      "key": "breast-female-genital-disease-average-length-of-stay",
+      "title": "乳房や女性生殖器の病気の平均在院日数",
+      "href": "/ranking/breast-female-genital-disease-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:breast-screening-municipal-share",
+      "kind": "ranking",
+      "key": "breast-screening-municipal-share",
+      "title": "乳がん検診を市区町村の検診で受けた人の割合",
+      "href": "/ranking/breast-screening-municipal-share",
+      "published": false
+    },
+    {
+      "id": "ranking:breast-screening-workplace-share",
+      "kind": "ranking",
+      "key": "breast-screening-workplace-share",
+      "title": "乳がん検診を勤め先の健診で受けた人の割合",
+      "href": "/ranking/breast-screening-workplace-share",
+      "published": false
+    },
+    {
+      "id": "ranking:breeding-boar-count",
+      "kind": "ranking",
+      "key": "breeding-boar-count",
+      "title": "種おす豚の頭数",
+      "href": "/ranking/breeding-boar-count",
+      "published": false
+    },
+    {
+      "id": "ranking:breeding-researcher-count",
+      "kind": "ranking",
+      "key": "breeding-researcher-count",
+      "title": "農業の育種(品種改良)を専門とする研究者数",
+      "href": "/ranking/breeding-researcher-count",
+      "published": false
+    },
+    {
+      "id": "ranking:breeding-sow-count",
+      "kind": "ranking",
+      "key": "breeding-sow-count",
+      "title": "子取り用めす豚の頭数",
+      "href": "/ranking/breeding-sow-count",
+      "published": false
+    },
+    {
+      "id": "ranking:brewery-industry-workers",
+      "kind": "ranking",
+      "key": "brewery-industry-workers",
+      "title": "ビールの醸造所で働く人の数",
+      "href": "/ranking/brewery-industry-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:british-guest-nights",
+      "kind": "ranking",
+      "key": "british-guest-nights",
+      "title": "イギリスからの延べ宿泊者数",
+      "href": "/ranking/british-guest-nights",
+      "published": false
+    },
+    {
+      "id": "ranking:broad-bean-harvest-volume",
+      "kind": "ranking",
+      "key": "broad-bean-harvest-volume",
+      "title": "そらまめの収穫量",
+      "href": "/ranking/broad-bean-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:broad-bean-planted-area",
+      "kind": "ranking",
+      "key": "broad-bean-planted-area",
+      "title": "そらまめの作付面積",
+      "href": "/ranking/broad-bean-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:broad-bean-shipment-volume",
+      "kind": "ranking",
+      "key": "broad-bean-shipment-volume",
+      "title": "そらまめの出荷量",
+      "href": "/ranking/broad-bean-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:broad-bean-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "broad-bean-wholesale-market-shipment-volume",
+      "title": "そらまめの市場出荷量",
+      "href": "/ranking/broad-bean-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:broad-bean-yield-per-10a",
+      "kind": "ranking",
+      "key": "broad-bean-yield-per-10a",
+      "title": "そらまめの10a当たり収量",
+      "href": "/ranking/broad-bean-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:broadband-contract-count-excluding-39-4g",
+      "kind": "ranking",
+      "key": "broadband-contract-count-excluding-39-4g",
+      "title": "ブロードバンドサービス契約数",
+      "href": "/ranking/broadband-contract-count-excluding-39-4g",
+      "published": true
+    },
+    {
+      "id": "ranking:broadband-home-line-household-rate",
+      "kind": "ranking",
+      "key": "broadband-home-line-household-rate",
+      "title": "自宅のネット回線にブロードバンドを使う世帯の割合",
+      "href": "/ranking/broadband-home-line-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:broadband-service-contract-count",
+      "kind": "ranking",
+      "key": "broadband-service-contract-count",
+      "title": "ブロードバンドサービス契約数",
+      "href": "/ranking/broadband-service-contract-count",
+      "published": true
+    },
+    {
+      "id": "ranking:broadcast-media-time-all",
+      "kind": "ranking",
+      "key": "broadcast-media-time-all",
+      "title": "テレビ・ラジオ・新聞・雑誌の総平均時間",
+      "href": "/ranking/broadcast-media-time-all",
+      "published": true
+    },
+    {
+      "id": "ranking:broadcast-reception-contracts",
+      "kind": "ranking",
+      "key": "broadcast-reception-contracts",
+      "title": "テレビ放送受信契約数",
+      "href": "/ranking/broadcast-reception-contracts",
+      "published": true
+    },
+    {
+      "id": "ranking:broadcasting-employee-count",
+      "kind": "ranking",
+      "key": "broadcasting-employee-count",
+      "title": "放送業の従業者数",
+      "href": "/ranking/broadcasting-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:broadcasting-establishment-count",
+      "kind": "ranking",
+      "key": "broadcasting-establishment-count",
+      "title": "放送業の事業所数",
+      "href": "/ranking/broadcasting-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:broadcasting-fees-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "broadcasting-fees-group-consumption-expenditure",
+      "title": "放送受信料消費支出額",
+      "href": "/ranking/broadcasting-fees-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:broccoli-agricultural-output-value",
+      "kind": "ranking",
+      "key": "broccoli-agricultural-output-value",
+      "title": "ブロッコリーの農業産出額",
+      "href": "/ranking/broccoli-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:broccoli-consumption-expenditure",
+      "kind": "ranking",
+      "key": "broccoli-consumption-expenditure",
+      "title": "ブロッコリー消費支出額",
+      "href": "/ranking/broccoli-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:broccoli-consumption-quantity",
+      "kind": "ranking",
+      "key": "broccoli-consumption-quantity",
+      "title": "ブロッコリー消費量",
+      "href": "/ranking/broccoli-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:broccoli-growing-farm-entity-count",
+      "kind": "ranking",
+      "key": "broccoli-growing-farm-entity-count",
+      "title": "ブロッコリーを作る農業経営体の数",
+      "href": "/ranking/broccoli-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:broccoli-harvest-volume",
+      "kind": "ranking",
+      "key": "broccoli-harvest-volume",
+      "title": "ブロッコリーの収穫量",
+      "href": "/ranking/broccoli-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:broccoli-planted-area",
+      "kind": "ranking",
+      "key": "broccoli-planted-area",
+      "title": "ブロッコリーの作付面積",
+      "href": "/ranking/broccoli-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:broccoli-price",
+      "kind": "ranking",
+      "key": "broccoli-price",
+      "title": "ブロッコリーの価格",
+      "href": "/ranking/broccoli-price",
+      "published": true
+    },
+    {
+      "id": "ranking:broccoli-shipment-volume",
+      "kind": "ranking",
+      "key": "broccoli-shipment-volume",
+      "title": "ブロッコリーの出荷量",
+      "href": "/ranking/broccoli-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:broccoli-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "broccoli-wholesale-market-shipment-volume",
+      "title": "ブロッコリーの市場出荷量",
+      "href": "/ranking/broccoli-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:broccoli-yield-per-10a",
+      "kind": "ranking",
+      "key": "broccoli-yield-per-10a",
+      "title": "ブロッコリーの10a当たり収量",
+      "href": "/ranking/broccoli-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-agricultural-output-value",
+      "kind": "ranking",
+      "key": "broiler-agricultural-output-value",
+      "title": "ブロイラーの農業産出額",
+      "href": "/ranking/broiler-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-count",
+      "kind": "ranking",
+      "key": "broiler-count",
+      "title": "ブロイラーの飼養羽数",
+      "href": "/ranking/broiler-count",
+      "published": true
+    },
+    {
+      "id": "ranking:broiler-holdings",
+      "kind": "ranking",
+      "key": "broiler-holdings",
+      "title": "ブロイラーの飼養戸数",
+      "href": "/ranking/broiler-holdings",
+      "published": true
+    },
+    {
+      "id": "ranking:broiler-inspection-bird-count",
+      "kind": "ranking",
+      "key": "broiler-inspection-bird-count",
+      "title": "食鳥検査を受けた若鶏（ブロイラー）の羽数",
+      "href": "/ranking/broiler-inspection-bird-count",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-manure-output",
+      "kind": "ranking",
+      "key": "broiler-manure-output",
+      "title": "ブロイラーのふん尿の排出量",
+      "href": "/ranking/broiler-manure-output",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-processed-count",
+      "kind": "ranking",
+      "key": "broiler-processed-count",
+      "title": "ブロイラーの処理羽数",
+      "href": "/ranking/broiler-processed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-share-of-agricultural-output",
+      "kind": "ranking",
+      "key": "broiler-share-of-agricultural-output",
+      "title": "農業産出額に占めるブロイラーの割合",
+      "href": "/ranking/broiler-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-shipment-count",
+      "kind": "ranking",
+      "key": "broiler-shipment-count",
+      "title": "ブロイラーの出荷羽数",
+      "href": "/ranking/broiler-shipment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:broilers-per-farm",
+      "kind": "ranking",
+      "key": "broilers-per-farm",
+      "title": "ブロイラー1戸当たりの飼養羽数",
+      "href": "/ranking/broilers-per-farm",
+      "published": false
+    },
+    {
+      "id": "ranking:bronchitis-copd-average-length-of-stay",
+      "kind": "ranking",
+      "key": "bronchitis-copd-average-length-of-stay",
+      "title": "気管支炎・COPDの平均在院日数",
+      "href": "/ranking/bronchitis-copd-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:broom-brush-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "broom-brush-manufacturing-industry-employee-count",
+      "title": "ほうき・ブラシ製造業の従業者数",
+      "href": "/ranking/broom-brush-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:brown-rice-farm-gate-price",
+      "kind": "ranking",
+      "key": "brown-rice-farm-gate-price",
+      "title": "うるち玄米の農家の販売価格",
+      "href": "/ranking/brown-rice-farm-gate-price",
+      "published": false
+    },
+    {
+      "id": "ranking:buckwheat-farm-entity-count",
+      "kind": "ranking",
+      "key": "buckwheat-farm-entity-count",
+      "title": "そばを作る農業経営体の数",
+      "href": "/ranking/buckwheat-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:buddhist-believers-count",
+      "kind": "ranking",
+      "key": "buddhist-believers-count",
+      "title": "仏教系信者数",
+      "href": "/ranking/buddhist-believers-count",
+      "published": true
+    },
+    {
+      "id": "ranking:buddhist-organization-employee-count",
+      "kind": "ranking",
+      "key": "buddhist-organization-employee-count",
+      "title": "寺などの仏教系の宗教団体で働く人の数",
+      "href": "/ranking/buddhist-organization-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:buddhist-religion-revenue",
+      "kind": "ranking",
+      "key": "buddhist-religion-revenue",
+      "title": "寺などの仏教系の宗教団体の収入額",
+      "href": "/ranking/buddhist-religion-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:budget-lodging-room-occupancy-rate",
+      "kind": "ranking",
+      "key": "budget-lodging-room-occupancy-rate",
+      "title": "簡易宿所の客室稼働率",
+      "href": "/ranking/budget-lodging-room-occupancy-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:budget-lodging-workers",
+      "kind": "ranking",
+      "key": "budget-lodging-workers",
+      "title": "簡易宿所で働く人の数",
+      "href": "/ranking/budget-lodging-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:buffer-green-space-area",
+      "kind": "ranking",
+      "key": "buffer-green-space-area",
+      "title": "緩衝緑地面積",
+      "href": "/ranking/buffer-green-space-area",
+      "published": true
+    },
+    {
+      "id": "ranking:building-aluminum-sash-producer-establishment-count",
+      "kind": "ranking",
+      "key": "building-aluminum-sash-producer-establishment-count",
+      "title": "ビル用アルミサッシの生産事業所数",
+      "href": "/ranking/building-aluminum-sash-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-aluminum-sash-shipment-value",
+      "kind": "ranking",
+      "key": "building-aluminum-sash-shipment-value",
+      "title": "ビル用アルミサッシの出荷額",
+      "href": "/ranking/building-aluminum-sash-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:building-blocks-toy-price",
+      "kind": "ranking",
+      "key": "building-blocks-toy-price",
+      "title": "組立玩具（ブロック）の価格",
+      "href": "/ranking/building-blocks-toy-price",
+      "published": true
+    },
+    {
+      "id": "ranking:building-cleaner-annual-income",
+      "kind": "ranking",
+      "key": "building-cleaner-annual-income",
+      "title": "ビル・建物の清掃員の平均年収",
+      "href": "/ranking/building-cleaner-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:building-cleaner-count",
+      "kind": "ranking",
+      "key": "building-cleaner-count",
+      "title": "ビル・建物の清掃員の人数",
+      "href": "/ranking/building-cleaner-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-demolition-registration-count",
+      "kind": "ranking",
+      "key": "building-demolition-registration-count",
+      "title": "建物の滅失登記の件数",
+      "href": "/ranking/building-demolition-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-disposition-restriction-registration-count",
+      "kind": "ranking",
+      "key": "building-disposition-restriction-registration-count",
+      "title": "建物の差押えなど処分の制限の登記の件数",
+      "href": "/ranking/building-disposition-restriction-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-environment-measurement-sales",
+      "kind": "ranking",
+      "key": "building-environment-measurement-sales",
+      "title": "建物内の空気・飲料水の測定の年間売上高",
+      "href": "/ranking/building-environment-measurement-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-fire-burned-floor-area",
+      "kind": "ranking",
+      "key": "building-fire-burned-floor-area",
+      "title": "建物焼損床面積",
+      "href": "/ranking/building-fire-burned-floor-area",
+      "published": true
+    },
+    {
+      "id": "ranking:building-fire-count",
+      "kind": "ranking",
+      "key": "building-fire-count",
+      "title": "建物火災出火件数",
+      "href": "/ranking/building-fire-count",
+      "published": true
+    },
+    {
+      "id": "ranking:building-fire-count-per-100-thousand-people",
+      "kind": "ranking",
+      "key": "building-fire-count-per-100-thousand-people",
+      "title": "火災出火件数",
+      "href": "/ranking/building-fire-count-per-100-thousand-people",
+      "published": true
+    },
+    {
+      "id": "ranking:building-fire-count-per-100k",
+      "kind": "ranking",
+      "key": "building-fire-count-per-100k",
+      "title": "建物火災出火件数",
+      "href": "/ranking/building-fire-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:building-fire-damage-amount",
+      "kind": "ranking",
+      "key": "building-fire-damage-amount",
+      "title": "建物火災損害額",
+      "href": "/ranking/building-fire-damage-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:building-fire-damage-amount-per-building-fire",
+      "kind": "ranking",
+      "key": "building-fire-damage-amount-per-building-fire",
+      "title": "建物火災損害額",
+      "href": "/ranking/building-fire-damage-amount-per-building-fire",
+      "published": true
+    },
+    {
+      "id": "ranking:building-fire-damage-amount-per-person",
+      "kind": "ranking",
+      "key": "building-fire-damage-amount-per-person",
+      "title": "建物火災損害額",
+      "href": "/ranking/building-fire-damage-amount-per-person",
+      "published": false
+    },
+    {
+      "id": "ranking:building-frame-construction-worker-annual-income",
+      "kind": "ranking",
+      "key": "building-frame-construction-worker-annual-income",
+      "title": "型枠大工・とび・鉄筋工の平均年収",
+      "href": "/ranking/building-frame-construction-worker-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:building-gift-transfer-registration-count",
+      "kind": "ranking",
+      "key": "building-gift-transfer-registration-count",
+      "title": "建物の贈与・遺贈による所有権移転登記の件数",
+      "href": "/ranking/building-gift-transfer-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-hardware-producer-establishment-count",
+      "kind": "ranking",
+      "key": "building-hardware-producer-establishment-count",
+      "title": "建築用金物の生産事業所数",
+      "href": "/ranking/building-hardware-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-hardware-shipment-value",
+      "kind": "ranking",
+      "key": "building-hardware-shipment-value",
+      "title": "建築用金物の出荷額",
+      "href": "/ranking/building-hardware-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:building-heating-nitrogen-oxide-emissions",
+      "kind": "ranking",
+      "key": "building-heating-nitrogen-oxide-emissions",
+      "title": "ビル暖房などから出る窒素酸化物の量",
+      "href": "/ranking/building-heating-nitrogen-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:building-heating-smoke-facility-count",
+      "kind": "ranking",
+      "key": "building-heating-smoke-facility-count",
+      "title": "ビル暖房などのばい煙発生施設の数",
+      "href": "/ranking/building-heating-smoke-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-heating-soot-dust-emissions",
+      "kind": "ranking",
+      "key": "building-heating-soot-dust-emissions",
+      "title": "ビル暖房などから出るばいじんの量",
+      "href": "/ranking/building-heating-soot-dust-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:building-heating-sulfur-oxide-emissions",
+      "kind": "ranking",
+      "key": "building-heating-sulfur-oxide-emissions",
+      "title": "ビル暖房などから出る硫黄酸化物の量",
+      "href": "/ranking/building-heating-sulfur-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:building-inheritance-transfer-registration-count",
+      "kind": "ranking",
+      "key": "building-inheritance-transfer-registration-count",
+      "title": "建物の相続などによる所有権移転登記の件数",
+      "href": "/ranking/building-inheritance-transfer-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-maintenance-employee-count",
+      "kind": "ranking",
+      "key": "building-maintenance-employee-count",
+      "title": "建物の清掃・設備管理の請負業の従業者数",
+      "href": "/ranking/building-maintenance-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-maintenance-establishment-count",
+      "kind": "ranking",
+      "key": "building-maintenance-establishment-count",
+      "title": "建物の清掃・設備管理の請負業の事業所数",
+      "href": "/ranking/building-maintenance-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-maintenance-establishments",
+      "kind": "ranking",
+      "key": "building-maintenance-establishments",
+      "title": "ビルメンテナンス会社の数",
+      "href": "/ranking/building-maintenance-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:building-maintenance-sales",
+      "kind": "ranking",
+      "key": "building-maintenance-sales",
+      "title": "ビルメンテナンス会社の年間売上高",
+      "href": "/ranking/building-maintenance-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-maintenance-workers",
+      "kind": "ranking",
+      "key": "building-maintenance-workers",
+      "title": "ビルメンテナンス会社で働く人の数",
+      "href": "/ranking/building-maintenance-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:building-manager-count",
+      "kind": "ranking",
+      "key": "building-manager-count",
+      "title": "ビル管理人の人数",
+      "href": "/ranking/building-manager-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-mineral-metal-wholesale-establishments",
+      "kind": "ranking",
+      "key": "building-material-mineral-metal-wholesale-establishments",
+      "title": "建築材料・鉱物・金属の卸売事業所の数",
+      "href": "/ranking/building-material-mineral-metal-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-mineral-metal-wholesale-sales",
+      "kind": "ranking",
+      "key": "building-material-mineral-metal-wholesale-sales",
+      "title": "建築材料・鉱物・金属の卸売の年間販売額",
+      "href": "/ranking/building-material-mineral-metal-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-mineral-metal-wholesale-workers",
+      "kind": "ranking",
+      "key": "building-material-mineral-metal-wholesale-workers",
+      "title": "建築材料・鉱物・金属の卸売事業所で働く人の数",
+      "href": "/ranking/building-material-mineral-metal-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "building-material-retail-goods-seller-count",
+      "title": "建築材料を売る店の数",
+      "href": "/ranking/building-material-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-store-establishments",
+      "kind": "ranking",
+      "key": "building-material-store-establishments",
+      "title": "建築材料の小売店の数",
+      "href": "/ranking/building-material-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-store-floor-area",
+      "kind": "ranking",
+      "key": "building-material-store-floor-area",
+      "title": "建築材料の小売店の売場面積",
+      "href": "/ranking/building-material-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-store-sales",
+      "kind": "ranking",
+      "key": "building-material-store-sales",
+      "title": "建築材料の小売店の年間販売額",
+      "href": "/ranking/building-material-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-store-workers",
+      "kind": "ranking",
+      "key": "building-material-store-workers",
+      "title": "建築材料の小売店で働く人の数",
+      "href": "/ranking/building-material-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-wholesale-establishments",
+      "kind": "ranking",
+      "key": "building-material-wholesale-establishments",
+      "title": "建築材料の卸売事業所の数",
+      "href": "/ranking/building-material-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-wholesale-sales",
+      "kind": "ranking",
+      "key": "building-material-wholesale-sales",
+      "title": "建築材料の卸売の年間販売額",
+      "href": "/ranking/building-material-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-material-wholesale-workers",
+      "kind": "ranking",
+      "key": "building-material-wholesale-workers",
+      "title": "建築材料の卸売事業所で働く人の数",
+      "href": "/ranking/building-material-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:building-materials-retail-item-sales",
+      "kind": "ranking",
+      "key": "building-materials-retail-item-sales",
+      "title": "建築材料の小売販売額",
+      "href": "/ranking/building-materials-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-metal-product-wholesale-establishments",
+      "kind": "ranking",
+      "key": "building-metal-product-wholesale-establishments",
+      "title": "建築用金属製品の卸売事業所の数",
+      "href": "/ranking/building-metal-product-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:building-metal-product-wholesale-sales",
+      "kind": "ranking",
+      "key": "building-metal-product-wholesale-sales",
+      "title": "建築用金属製品の卸売の年間販売額",
+      "href": "/ranking/building-metal-product-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:building-metal-product-wholesale-workers",
+      "kind": "ranking",
+      "key": "building-metal-product-wholesale-workers",
+      "title": "建築用金属製品の卸売事業所で働く人の数",
+      "href": "/ranking/building-metal-product-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:building-mortgage-registration-count",
+      "kind": "ranking",
+      "key": "building-mortgage-registration-count",
+      "title": "建物の抵当権の設定登記の件数",
+      "href": "/ranking/building-mortgage-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-ownership-preservation-registration-count",
+      "kind": "ranking",
+      "key": "building-ownership-preservation-registration-count",
+      "title": "建物の所有権保存登記の件数",
+      "href": "/ranking/building-ownership-preservation-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-renovation-employee-count",
+      "kind": "ranking",
+      "key": "building-renovation-employee-count",
+      "title": "建築リフォーム工事業の従業者数",
+      "href": "/ranking/building-renovation-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-renovation-establishment-count",
+      "kind": "ranking",
+      "key": "building-renovation-establishment-count",
+      "title": "建築リフォーム工事業の事業所数",
+      "href": "/ranking/building-renovation-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-residence-manager-count",
+      "kind": "ranking",
+      "key": "building-residence-manager-count",
+      "title": "マンション・ビル・駐車場の管理人の人数",
+      "href": "/ranking/building-residence-manager-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-revolving-mortgage-registration-count",
+      "kind": "ranking",
+      "key": "building-revolving-mortgage-registration-count",
+      "title": "建物の根抵当権の設定登記の件数",
+      "href": "/ranking/building-revolving-mortgage-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-sale-transfer-registration-count",
+      "kind": "ranking",
+      "key": "building-sale-transfer-registration-count",
+      "title": "建物の売買による所有権移転登記の件数",
+      "href": "/ranking/building-sale-transfer-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-trust-registration-count",
+      "kind": "ranking",
+      "key": "building-trust-registration-count",
+      "title": "建物の信託の登記の件数",
+      "href": "/ranking/building-trust-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-works-contractor-completed-construction",
+      "kind": "ranking",
+      "key": "building-works-contractor-completed-construction",
+      "title": "建築工事業の完成工事高",
+      "href": "/ranking/building-works-contractor-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:building-works-contractor-count",
+      "kind": "ranking",
+      "key": "building-works-contractor-count",
+      "title": "建築工事業の建設業者数",
+      "href": "/ranking/building-works-contractor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:building-works-contractor-worker-count",
+      "kind": "ranking",
+      "key": "building-works-contractor-worker-count",
+      "title": "建築工事業の業者で働く人の数",
+      "href": "/ranking/building-works-contractor-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:built-for-sale-condominium-housing-starts",
+      "kind": "ranking",
+      "key": "built-for-sale-condominium-housing-starts",
+      "title": "分譲マンションなどの着工戸数",
+      "href": "/ranking/built-for-sale-condominium-housing-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:built-for-sale-detached-housing-starts",
+      "kind": "ranking",
+      "key": "built-for-sale-detached-housing-starts",
+      "title": "分譲一戸建て住宅の着工戸数",
+      "href": "/ranking/built-for-sale-detached-housing-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:built-since-2011-dwelling-rate",
+      "kind": "ranking",
+      "key": "built-since-2011-dwelling-rate",
+      "title": "築年数の浅い住宅の割合",
+      "href": "/ranking/built-since-2011-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bulb-cut-flower-area",
+      "kind": "ranking",
+      "key": "bulb-cut-flower-area",
+      "title": "球根から育てる切り花の作付面積",
+      "href": "/ranking/bulb-cut-flower-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bulb-cut-flower-shipment",
+      "kind": "ranking",
+      "key": "bulb-cut-flower-shipment",
+      "title": "球根から育てる切り花の出荷量",
+      "href": "/ranking/bulb-cut-flower-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:bulky-waste-fee",
+      "kind": "ranking",
+      "key": "bulky-waste-fee",
+      "title": "粗大ごみ処理手数料",
+      "href": "/ranking/bulky-waste-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:bulletin-board-viewing-user-rate",
+      "kind": "ranking",
+      "key": "bulletin-board-viewing-user-rate",
+      "title": "ネット掲示板やチャットを見る人の割合",
+      "href": "/ranking/bulletin-board-viewing-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-detected-by-guardian-report-share",
+      "kind": "ranking",
+      "key": "bullying-detected-by-guardian-report-share",
+      "title": "保護者の訴えでいじめが分かった割合",
+      "href": "/ranking/bullying-detected-by-guardian-report-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-detected-by-homeroom-teacher-share",
+      "kind": "ranking",
+      "key": "bullying-detected-by-homeroom-teacher-share",
+      "title": "学級担任がいじめを見つけた割合",
+      "href": "/ranking/bullying-detected-by-homeroom-teacher-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-detected-by-peer-report-share",
+      "kind": "ranking",
+      "key": "bullying-detected-by-peer-report-share",
+      "title": "ほかの児童生徒からの情報でいじめが分かった割合",
+      "href": "/ranking/bullying-detected-by-peer-report-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-detected-by-school-questionnaire-share",
+      "kind": "ranking",
+      "key": "bullying-detected-by-school-questionnaire-share",
+      "title": "アンケートでいじめが見つかった割合",
+      "href": "/ranking/bullying-detected-by-school-questionnaire-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-detected-by-school-staff-share",
+      "kind": "ranking",
+      "key": "bullying-detected-by-school-staff-share",
+      "title": "教職員がいじめを見つけた割合",
+      "href": "/ranking/bullying-detected-by-school-staff-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-detected-by-self-report-share",
+      "kind": "ranking",
+      "key": "bullying-detected-by-self-report-share",
+      "title": "本人の訴えでいじめが分かった割合",
+      "href": "/ranking/bullying-detected-by-self-report-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-harassment-worry-person-count",
+      "kind": "ranking",
+      "key": "bullying-harassment-worry-person-count",
+      "title": "いじめやハラスメントの悩みやストレスがある人の数",
+      "href": "/ranking/bullying-harassment-worry-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-in-progress-share",
+      "kind": "ranking",
+      "key": "bullying-in-progress-share",
+      "title": "解消に向けて取り組んでいるいじめの割合",
+      "href": "/ranking/bullying-in-progress-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-partly-resolved-share",
+      "kind": "ranking",
+      "key": "bullying-partly-resolved-share",
+      "title": "解消に向けた支援が続いているいじめの割合",
+      "href": "/ranking/bullying-partly-resolved-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-recognized-cases",
+      "kind": "ranking",
+      "key": "bullying-recognized-cases",
+      "title": "都道府県別いじめ認知件数等",
+      "href": "/ranking/bullying-recognized-cases",
+      "published": true
+    },
+    {
+      "id": "ranking:bullying-recognized-cases-elementary",
+      "kind": "ranking",
+      "key": "bullying-recognized-cases-elementary",
+      "title": "小学校のいじめの認知件数",
+      "href": "/ranking/bullying-recognized-cases-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-recognized-cases-high-school",
+      "kind": "ranking",
+      "key": "bullying-recognized-cases-high-school",
+      "title": "高校のいじめの認知件数",
+      "href": "/ranking/bullying-recognized-cases-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-recognized-cases-junior-high",
+      "kind": "ranking",
+      "key": "bullying-recognized-cases-junior-high",
+      "title": "中学校のいじめの認知件数",
+      "href": "/ranking/bullying-recognized-cases-junior-high",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-recognized-cases-special-needs",
+      "kind": "ranking",
+      "key": "bullying-recognized-cases-special-needs",
+      "title": "特別支援学校のいじめの認知件数",
+      "href": "/ranking/bullying-recognized-cases-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-recognized-rate-per-1000",
+      "kind": "ranking",
+      "key": "bullying-recognized-rate-per-1000",
+      "title": "児童生徒1,000人当たりのいじめの認知件数",
+      "href": "/ranking/bullying-recognized-rate-per-1000",
+      "published": false
+    },
+    {
+      "id": "ranking:bullying-resolved-cases",
+      "kind": "ranking",
+      "key": "bullying-resolved-cases",
+      "title": "都道府県別いじめの現在の状況",
+      "href": "/ranking/bullying-resolved-cases",
+      "published": true
+    },
+    {
+      "id": "ranking:bullying-resolved-share",
+      "kind": "ranking",
+      "key": "bullying-resolved-share",
+      "title": "いじめの解消率",
+      "href": "/ranking/bullying-resolved-share",
+      "published": false
+    },
+    {
+      "id": "ranking:bungo-ume-harvest-volume",
+      "kind": "ranking",
+      "key": "bungo-ume-harvest-volume",
+      "title": "豊後(梅)の収穫量",
+      "href": "/ranking/bungo-ume-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:bungo-ume-pickling-use-volume",
+      "kind": "ranking",
+      "key": "bungo-ume-pickling-use-volume",
+      "title": "梅干し用の豊後梅の量",
+      "href": "/ranking/bungo-ume-pickling-use-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:burden-and-donation-prefecture",
+      "kind": "ranking",
+      "key": "burden-and-donation-prefecture",
+      "title": "負担金・寄附金の支出額",
+      "href": "/ranking/burden-and-donation-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:burdock-agricultural-output-value",
+      "kind": "ranking",
+      "key": "burdock-agricultural-output-value",
+      "title": "ごぼうの農業産出額",
+      "href": "/ranking/burdock-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:burdock-consumption-expenditure",
+      "kind": "ranking",
+      "key": "burdock-consumption-expenditure",
+      "title": "ごぼう消費支出額",
+      "href": "/ranking/burdock-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:burdock-consumption-quantity",
+      "kind": "ranking",
+      "key": "burdock-consumption-quantity",
+      "title": "ごぼう消費量",
+      "href": "/ranking/burdock-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:burdock-harvest-volume",
+      "kind": "ranking",
+      "key": "burdock-harvest-volume",
+      "title": "ごぼうの収穫量",
+      "href": "/ranking/burdock-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:burdock-planted-area",
+      "kind": "ranking",
+      "key": "burdock-planted-area",
+      "title": "ごぼうの作付面積",
+      "href": "/ranking/burdock-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:burdock-root-price",
+      "kind": "ranking",
+      "key": "burdock-root-price",
+      "title": "ごぼうの価格",
+      "href": "/ranking/burdock-root-price",
+      "published": true
+    },
+    {
+      "id": "ranking:burdock-shipment-volume",
+      "kind": "ranking",
+      "key": "burdock-shipment-volume",
+      "title": "ごぼうの出荷量",
+      "href": "/ranking/burdock-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:burdock-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "burdock-wholesale-market-shipment-volume",
+      "title": "ごぼうの市場出荷量",
+      "href": "/ranking/burdock-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:burdock-yield-per-10a",
+      "kind": "ranking",
+      "key": "burdock-yield-per-10a",
+      "title": "ごぼうの10a当たり収量",
+      "href": "/ranking/burdock-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-robbery-arrestee-count",
+      "kind": "ranking",
+      "key": "burglary-robbery-arrestee-count",
+      "title": "侵入強盗の検挙人員",
+      "href": "/ranking/burglary-robbery-arrestee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-robbery-clearance-count",
+      "kind": "ranking",
+      "key": "burglary-robbery-clearance-count",
+      "title": "侵入強盗の検挙件数",
+      "href": "/ranking/burglary-robbery-clearance-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-robbery-recognized-count",
+      "kind": "ranking",
+      "key": "burglary-robbery-recognized-count",
+      "title": "侵入強盗の認知件数",
+      "href": "/ranking/burglary-robbery-recognized-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-theft-arrestee-count",
+      "kind": "ranking",
+      "key": "burglary-theft-arrestee-count",
+      "title": "侵入盗の検挙人員",
+      "href": "/ranking/burglary-theft-arrestee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-theft-clearance-count",
+      "kind": "ranking",
+      "key": "burglary-theft-clearance-count",
+      "title": "侵入盗の検挙件数",
+      "href": "/ranking/burglary-theft-clearance-count",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-theft-clearance-rate",
+      "kind": "ranking",
+      "key": "burglary-theft-clearance-rate",
+      "title": "侵入盗の検挙率",
+      "href": "/ranking/burglary-theft-clearance-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:burglary-theft-recognized-count",
+      "kind": "ranking",
+      "key": "burglary-theft-recognized-count",
+      "title": "侵入盗の認知件数",
+      "href": "/ranking/burglary-theft-recognized-count",
+      "published": false
+    },
+    {
+      "id": "ranking:buried-cultural-property-specialist-count",
+      "kind": "ranking",
+      "key": "buried-cultural-property-specialist-count",
+      "title": "埋蔵文化財専門職員数",
+      "href": "/ranking/buried-cultural-property-specialist-count",
+      "published": true
+    },
+    {
+      "id": "ranking:bus-commuter-pass-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bus-commuter-pass-consumption-expenditure",
+      "title": "バス通勤定期代消費支出額",
+      "href": "/ranking/bus-commuter-pass-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bus-driver-annual-income",
+      "kind": "ranking",
+      "key": "bus-driver-annual-income",
+      "title": "バス運転者の平均年収",
+      "href": "/ranking/bus-driver-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:bus-fare-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bus-fare-consumption-expenditure",
+      "title": "バス代消費支出額",
+      "href": "/ranking/bus-fare-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bus-first-section-fare-fee",
+      "kind": "ranking",
+      "key": "bus-first-section-fare-fee",
+      "title": "バスの初乗り運賃",
+      "href": "/ranking/bus-first-section-fare-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:bus-operators",
+      "kind": "ranking",
+      "key": "bus-operators",
+      "title": "バス事業者",
+      "href": "/ranking/bus-operators",
+      "published": true
+    },
+    {
+      "id": "ranking:bus-passenger-transport-persons-commercial",
+      "kind": "ranking",
+      "key": "bus-passenger-transport-persons-commercial",
+      "title": "旅客輸送人員",
+      "href": "/ranking/bus-passenger-transport-persons-commercial",
+      "published": true
+    },
+    {
+      "id": "ranking:bus-student-pass-consumption-expenditure",
+      "kind": "ranking",
+      "key": "bus-student-pass-consumption-expenditure",
+      "title": "バス通学定期代消費支出額",
+      "href": "/ranking/bus-student-pass-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:bushi-processing-plant-count",
+      "kind": "ranking",
+      "key": "bushi-processing-plant-count",
+      "title": "かつお節などの節製品をつくる加工場の数",
+      "href": "/ranking/bushi-processing-plant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bushi-production-volume",
+      "kind": "ranking",
+      "key": "bushi-production-volume",
+      "title": "かつお節などの節製品の生産量",
+      "href": "/ranking/bushi-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:business-closure-establishments",
+      "kind": "ranking",
+      "key": "business-closure-establishments",
+      "title": "保険関係消滅事業所数",
+      "href": "/ranking/business-closure-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:business-closure-rate",
+      "kind": "ranking",
+      "key": "business-closure-rate",
+      "title": "廃業率",
+      "href": "/ranking/business-closure-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:business-cooperative-dissolution-registration-count",
+      "kind": "ranking",
+      "key": "business-cooperative-dissolution-registration-count",
+      "title": "中小企業の協同組合の解散登記の件数",
+      "href": "/ranking/business-cooperative-dissolution-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-cooperative-employee-count",
+      "kind": "ranking",
+      "key": "business-cooperative-employee-count",
+      "title": "事業協同組合の従業者数",
+      "href": "/ranking/business-cooperative-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-cooperative-establishment-count",
+      "kind": "ranking",
+      "key": "business-cooperative-establishment-count",
+      "title": "事業協同組合の事業所数",
+      "href": "/ranking/business-cooperative-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-cooperative-establishment-registration-count",
+      "kind": "ranking",
+      "key": "business-cooperative-establishment-registration-count",
+      "title": "中小企業の協同組合の設立登記の件数",
+      "href": "/ranking/business-cooperative-establishment-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-cooperative-revenue",
+      "kind": "ranking",
+      "key": "business-cooperative-revenue",
+      "title": "事業協同組合の収入額",
+      "href": "/ranking/business-cooperative-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:business-finance-professional-count",
+      "kind": "ranking",
+      "key": "business-finance-professional-count",
+      "title": "経営・金融・保険の専門職の人数",
+      "href": "/ranking/business-finance-professional-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-hotel-room-occupancy-rate",
+      "kind": "ranking",
+      "key": "business-hotel-room-occupancy-rate",
+      "title": "ビジネスホテルの客室稼働率",
+      "href": "/ranking/business-hotel-room-occupancy-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-capital-investment",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-capital-investment",
+      "title": "業務用機械製造業の設備投資額",
+      "href": "/ranking/business-machinery-manufacturing-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-cash-wages",
+      "title": "業務用機械製造業の現金給与総額",
+      "href": "/ranking/business-machinery-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-employee-count",
+      "title": "業務用機械製造業の従業者数",
+      "href": "/ranking/business-machinery-manufacturing-employee-count",
+      "published": true
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-establishment-count",
+      "title": "業務用機械製造業の事業所数",
+      "href": "/ranking/business-machinery-manufacturing-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-raw-material-cost",
+      "title": "業務用機械製造業の原材料使用額",
+      "href": "/ranking/business-machinery-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-shipment-amount",
+      "title": "業務用機械製造業の出荷額",
+      "href": "/ranking/business-machinery-manufacturing-shipment-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:business-machinery-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "business-machinery-manufacturing-value-added",
+      "title": "業務用機械製造業の付加価値額",
+      "href": "/ranking/business-machinery-manufacturing-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:business-obstruction-suspect-received-count",
+      "kind": "ranking",
+      "key": "business-obstruction-suspect-received-count",
+      "title": "業務妨害などで検察が受理した人員",
+      "href": "/ranking/business-obstruction-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-opening-base-establishments",
+      "kind": "ranking",
+      "key": "business-opening-base-establishments",
+      "title": "開廃業率の基準事業所数",
+      "href": "/ranking/business-opening-base-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:business-opening-establishments",
+      "kind": "ranking",
+      "key": "business-opening-establishments",
+      "title": "保険関係新規成立事業所数",
+      "href": "/ranking/business-opening-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:business-opening-rate",
+      "kind": "ranking",
+      "key": "business-opening-rate",
+      "title": "開業率",
+      "href": "/ranking/business-opening-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:business-package-software-sales",
+      "kind": "ranking",
+      "key": "business-package-software-sales",
+      "title": "業務用パッケージソフトの年間売上高",
+      "href": "/ranking/business-package-software-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:business-sales-representative-count",
+      "kind": "ranking",
+      "key": "business-sales-representative-count",
+      "title": "営業職の人数",
+      "href": "/ranking/business-sales-representative-count",
+      "published": false
+    },
+    {
+      "id": "ranking:business-sideline-income-annual-income",
+      "kind": "ranking",
+      "key": "business-sideline-income-annual-income",
+      "title": "事業・内職収入",
+      "href": "/ranking/business-sideline-income-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:business-sideline-income-excl-agri-worker-households",
+      "kind": "ranking",
+      "key": "business-sideline-income-excl-agri-worker-households",
+      "title": "事業・内職収入",
+      "href": "/ranking/business-sideline-income-excl-agri-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:business-sideline-income-incl-agri-worker-households",
+      "kind": "ranking",
+      "key": "business-sideline-income-incl-agri-worker-households",
+      "title": "事業・内職収入",
+      "href": "/ranking/business-sideline-income-incl-agri-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:business-sideline-income-worker-households",
+      "kind": "ranking",
+      "key": "business-sideline-income-worker-households",
+      "title": "事業・内職収入",
+      "href": "/ranking/business-sideline-income-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:business-tax",
+      "kind": "ranking",
+      "key": "business-tax",
+      "title": "事業税",
+      "href": "/ranking/business-tax",
+      "published": true
+    },
+    {
+      "id": "ranking:butane-gas-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "butane-gas-retail-goods-seller-count",
+      "title": "ブタンガスを売る店の数",
+      "href": "/ranking/butane-gas-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:butane-gas-retail-item-sales",
+      "kind": "ranking",
+      "key": "butane-gas-retail-item-sales",
+      "title": "ブタンガスの小売販売額",
+      "href": "/ranking/butane-gas-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:butcher-establishments",
+      "kind": "ranking",
+      "key": "butcher-establishments",
+      "title": "精肉店の数",
+      "href": "/ranking/butcher-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:butcher-floor-area",
+      "kind": "ranking",
+      "key": "butcher-floor-area",
+      "title": "精肉店の売場面積",
+      "href": "/ranking/butcher-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:butcher-sales",
+      "kind": "ranking",
+      "key": "butcher-sales",
+      "title": "精肉店の年間販売額",
+      "href": "/ranking/butcher-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:butcher-workers",
+      "kind": "ranking",
+      "key": "butcher-workers",
+      "title": "精肉店で働く人の数",
+      "href": "/ranking/butcher-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:butter-consumption-expenditure",
+      "kind": "ranking",
+      "key": "butter-consumption-expenditure",
+      "title": "バター消費支出額",
+      "href": "/ranking/butter-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:butter-consumption-quantity",
+      "kind": "ranking",
+      "key": "butter-consumption-quantity",
+      "title": "バター消費量",
+      "href": "/ranking/butter-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:butter-peanuts-price",
+      "kind": "ranking",
+      "key": "butter-peanuts-price",
+      "title": "バターピーナッツの価格",
+      "href": "/ranking/butter-peanuts-price",
+      "published": true
+    },
+    {
+      "id": "ranking:butter-price",
+      "kind": "ranking",
+      "key": "butter-price",
+      "title": "バターの価格",
+      "href": "/ranking/butter-price",
+      "published": true
+    },
+    {
+      "id": "ranking:butterbur-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "butterbur-wholesale-market-shipment-volume",
+      "title": "ふきの市場出荷量",
+      "href": "/ranking/butterbur-wholesale-market-shipment-volume",
+      "published": false
+    }
+  ]
+}

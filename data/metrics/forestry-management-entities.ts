@@ -5,7 +5,7 @@ export const forestryManagementEntities: MetricConfig = {
   key: 'forestry-management-entities',
   title: '林業経営体数',
   description: '林業経営体数を都道府県別に比較する。',
-  note: '2025年2月1日現在の林業経営体調査・確報。原表の都道府県別経営体集計で、作業場所や労働者の居住県別ではない。保有山林3ha以上で森林経営計画又は過去5年間の継続施業等を満たす者、又は育林・素材生産の受託等（素材生産は過去1年間200m³以上）が対象。すべての森林所有者ではない。',
+  note: "調査年の2月1日現在の林業経営体調査・確報。原表の都道府県別経営体集計で、作業場所や労働者の居住県別ではない。保有山林3ha以上で森林経営計画又は過去5年間の継続施業等を満たす者、又は育林・素材生産の受託等（素材生産は過去1年間200m³以上）が対象。すべての森林所有者ではない。",
   unit: '経営体',
   category: 'agriculture',
   source: {
@@ -42,6 +42,53 @@ export const forestryManagementEntities: MetricConfig = {
       },
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003278814",
+        "cdTab": "0010",
+        "cdCat01": "180",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003278814"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003168836",
+        "cdCat01": "001",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003168836"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001926083",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001926083"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -49,8 +96,13 @@ export const forestryManagementEntities: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2025,
-    to: 2025,
+    "years": [
+      2005,
+      2010,
+      2015,
+      2020,
+      2025
+    ]
   },
   yearFormat: 'calendar',
   display: {

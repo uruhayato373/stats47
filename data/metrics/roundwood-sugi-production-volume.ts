@@ -5,7 +5,7 @@ export const roundwoodSugiProductionVolume: MetricConfig = {
   "key": "roundwood-sugi-production-volume",
   "title": "すぎの素材生産量",
   "description": "すぎの素材生産量を都道府県別に比較する。",
-  "note": "2024年木材需給報告書の確報。素材生産量は山元の直接実測ではなく、製材・合単板・木材チップ工場への国産材入荷量を入荷元の県へ集計した量。薪炭材・しいたけ原木を含まない。表示単位未満四捨五入。原表の「-」は事実なしで0、数値0は単位未満を含む。すぎ・ひのきは合計の内数で、2樹種だけでは全量にならない。2007年までのSSDS素材生産量とは系列を接続しない。",
+  "note": "木材需給報告書の確報。素材生産量は山元の直接実測ではなく、製材・合単板・木材チップ工場への国産材入荷量を入荷元の県へ集計した量。薪炭材・しいたけ原木を含まない。表示単位未満四捨五入。原表の「-」は事実なしで0、数値0は単位未満を含む。すぎ・ひのきは合計の内数で、2樹種だけでは全量にならない。2007年までのSSDS素材生産量とは系列を接続しない。",
   "unit": "千ｍ3",
   "category": "agriculture",
   "source": {
@@ -40,6 +40,126 @@ export const roundwoodSugiProductionVolume: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003217422",
+        "cdCat01": "004",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003217422"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003415785",
+        "cdTab": "130",
+        "cdCat01": "130",
+        "cdCat02": "100",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003415785"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001935380",
+        "cdCat02": "004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001935380"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017608",
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017608"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003172410",
+        "cdCat01": "004",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003172410"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001705256",
+        "cdCat03": "004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001705256"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097572",
+        "cdCat01": "004",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097572"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094136",
+        "cdCat01": "004",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094136"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -49,8 +169,17 @@ export const roundwoodSugiProductionVolume: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2011,
+      2012,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "display": {

@@ -1,0 +1,67 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const banchaCrudeTeaProductionVolume: MetricConfig = {
+  "key": "bancha-crude-tea-production-volume",
+  "title": "番茶の荒茶の生産量",
+  "description": "作物統計調査で調べた荒茶の生産量のうち、番茶の量(年間)。",
+  "note": "茶の調査は主な産地を中心に行う年があり、全国をそろえた年の値を使う。値が無い県は、該当が無いか公表されていない。",
+  "unit": "t",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003050358",
+    "cdCat01": "005",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003050358"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "supplementalSources": [
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003318231",
+        "cdCat01": "170",
+        "cdCat03": "110",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003318231"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2009,
+    "reason": "e-Stat のデータベースに2009年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2004,
+      2009
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

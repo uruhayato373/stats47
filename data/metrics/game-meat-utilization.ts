@@ -6,7 +6,7 @@ export const gameMeatUtilization: MetricConfig = {
   "title": "ジビエの利用量",
   "subtitle": "食肉処理施設",
   "description": "捕獲した野生の鳥獣のうち、食肉やペットフードなどに使った量。",
-  "note": "2024年度。施設が少なく公表されない県と、実績のない県は値を載せていない。",
+  "note": "施設が少なく公表されない県と、実績のない県は値を載せていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -20,12 +20,47 @@ export const gameMeatUtilization: MetricConfig = {
     "displayName": "野生鳥獣資源利用実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004046286"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119983",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119983"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003324397",
+        "cdCat01": "001",
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003324397"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2017,
+      2023,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   visualization: {

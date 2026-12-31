@@ -7,7 +7,7 @@ export const studentsRequiringJapaneseInstruction: MetricConfig = {
   subtitle: "外国籍・日本国籍の合計（公立学校）",
   description:
     "公立学校に在籍し、日本語で日常会話が十分にできない、または学年相当の学習言語能力が不足して学習活動への参加に支障がある児童生徒の人数。",
-  note: "2025年5月1日現在。外国籍と日本国籍の公表値を都道府県ごとに合算。",
+  note: "調査年の5月1日現在。外国籍と日本国籍の公表値を都道府県ごとに合算。",
   unit: "人",
   category: "educationsports",
   source: {
@@ -40,8 +40,40 @@ export const studentsRequiringJapaneseInstruction: MetricConfig = {
     displayName: "文部科学省",
     url: "https://www.mext.go.jp/b_menu/houdou/31/09/1421569_00007.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2012,
+        2014,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003328490",
+        "cdTab": "010",
+        "cdCat01": "010",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "010",
+            "020"
+          ]
+        },
+        "displayName": "日本語指導が必要な児童生徒の受入状況等に関する調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003328490"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ["prefecture"],
-  years: { from: 2025, to: 2025 },
+  years: {
+    "years": [
+      2012,
+      2014,
+      2016,
+      2025
+    ]
+  },
   yearFormat: "fiscal",
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,

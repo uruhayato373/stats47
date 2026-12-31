@@ -110,7 +110,7 @@
           2018,
           2023
         ],
-        "retrievedAt": "2026-12-15T22:49:36.110Z",
+        "retrievedAt": "2026-12-30T07:51:54.640Z",
         "tableTitle": "Ｈ　居住",
         "rows": 10446,
         "areas": 1741,
@@ -150,7 +150,7 @@
             "status": "warn"
           }
         ],
-        "inputSha256": "ff26a3edeb935e18dfb74300485739902c6048c8bfc8f3622a05557bd41b0855"
+        "inputSha256": "7a00f7387c42e6d6cf86e4d8d74801ec725b8db52e0c116c02c1f45504e25977"
       }
     ],
     "results": 8,
@@ -167,12 +167,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "b7d8f7abf7618c49efc7b850363db45ee7a65c5c3df0d3f1df3e0506d6ab521f",
+        "sha256": "e96b5c24622e9932f9f5c010663c6b185d2ea3fc7d8cce76c028832ba10cae8d",
         "bytes": 335441
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "a288434fc3ce8e62afeec725aa3c14f592befe3aa8c7ed8f3e003ae75a234232",
+        "sha256": "cb6801fce62c28ed5243b8602f6543c53233b7fb10acaea7b2620d4c9194f6fb",
         "bytes": 1459
       },
       {
@@ -217,7 +217,7 @@
       },
       {
         "file": "inputs/municipal-housing-stock.json",
-        "sha256": "ff26a3edeb935e18dfb74300485739902c6048c8bfc8f3622a05557bd41b0855",
+        "sha256": "7a00f7387c42e6d6cf86e4d8d74801ec725b8db52e0c116c02c1f45504e25977",
         "bytes": 8403248
       },
       {
@@ -227,8 +227,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "3fec89a1a1b9c67c220ab3da47226ab00e19a3e10704e779aa5cab1065283155",
-        "bytes": 849024
+        "sha256": "c902d20c02dd40f9ce6f8a3fe78b32309f57ad034b70be96af2d139359b82cb7",
+        "bytes": 849027
       }
     ]
   },

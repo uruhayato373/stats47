@@ -1,0 +1,1733 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:u-turn-rate-by-birth-prefecture",
+      "kind": "ranking",
+      "key": "u-turn-rate-by-birth-prefecture",
+      "title": "Uターン率",
+      "href": "/ranking/u-turn-rate-by-birth-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:udo-harvest-volume",
+      "kind": "ranking",
+      "key": "udo-harvest-volume",
+      "title": "うどの収穫量",
+      "href": "/ranking/udo-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:udo-planted-area",
+      "kind": "ranking",
+      "key": "udo-planted-area",
+      "title": "うどの作付面積",
+      "href": "/ranking/udo-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:udon-dish-price",
+      "kind": "ranking",
+      "key": "udon-dish-price",
+      "title": "うどん（外食）の価格",
+      "href": "/ranking/udon-dish-price",
+      "published": false
+    },
+    {
+      "id": "ranking:ulcerative-colitis-recipient-count",
+      "kind": "ranking",
+      "key": "ulcerative-colitis-recipient-count",
+      "title": "潰瘍性大腸炎の受給者数",
+      "href": "/ranking/ulcerative-colitis-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:umami-seasoning-price",
+      "kind": "ranking",
+      "key": "umami-seasoning-price",
+      "title": "うま味調味料の価格",
+      "href": "/ranking/umami-seasoning-price",
+      "published": false
+    },
+    {
+      "id": "ranking:umbrella-consumption-expenditure",
+      "kind": "ranking",
+      "key": "umbrella-consumption-expenditure",
+      "title": "傘消費支出額",
+      "href": "/ranking/umbrella-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:umbrella-consumption-quantity",
+      "kind": "ranking",
+      "key": "umbrella-consumption-quantity",
+      "title": "傘購入数量",
+      "href": "/ranking/umbrella-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:ume-bearing-tree-area",
+      "kind": "ranking",
+      "key": "ume-bearing-tree-area",
+      "title": "梅の結果樹面積",
+      "href": "/ranking/ume-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-green-fruit-use-volume",
+      "kind": "ranking",
+      "key": "ume-green-fruit-use-volume",
+      "title": "青梅として出荷される梅の量",
+      "href": "/ranking/ume-green-fruit-use-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-harvest-volume",
+      "kind": "ranking",
+      "key": "ume-harvest-volume",
+      "title": "梅の収穫量",
+      "href": "/ranking/ume-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:ume-liqueur-use-volume",
+      "kind": "ranking",
+      "key": "ume-liqueur-use-volume",
+      "title": "梅酒など飲料用の梅の量",
+      "href": "/ranking/ume-liqueur-use-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-nanko-bearing-tree-area",
+      "kind": "ranking",
+      "key": "ume-nanko-bearing-tree-area",
+      "title": "南高梅の結果樹面積",
+      "href": "/ranking/ume-nanko-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-nanko-shipment-volume",
+      "kind": "ranking",
+      "key": "ume-nanko-shipment-volume",
+      "title": "南高梅の出荷量",
+      "href": "/ranking/ume-nanko-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-nanko-yield-per-10a",
+      "kind": "ranking",
+      "key": "ume-nanko-yield-per-10a",
+      "title": "南高梅の10a当たり収量",
+      "href": "/ranking/ume-nanko-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-pickling-use-volume",
+      "kind": "ranking",
+      "key": "ume-pickling-use-volume",
+      "title": "梅干し用の梅の量",
+      "href": "/ranking/ume-pickling-use-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-shipment-volume",
+      "kind": "ranking",
+      "key": "ume-shipment-volume",
+      "title": "梅の出荷量",
+      "href": "/ranking/ume-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-shirakaga-bearing-tree-area",
+      "kind": "ranking",
+      "key": "ume-shirakaga-bearing-tree-area",
+      "title": "白加賀(梅)の結果樹面積",
+      "href": "/ranking/ume-shirakaga-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-shirakaga-shipment-volume",
+      "kind": "ranking",
+      "key": "ume-shirakaga-shipment-volume",
+      "title": "白加賀(梅)の出荷量",
+      "href": "/ranking/ume-shirakaga-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-shirakaga-yield-per-10a",
+      "kind": "ranking",
+      "key": "ume-shirakaga-yield-per-10a",
+      "title": "白加賀(梅)の10a当たり収量",
+      "href": "/ranking/ume-shirakaga-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:ume-yield-per-10a",
+      "kind": "ranking",
+      "key": "ume-yield-per-10a",
+      "title": "梅の10a当たり収量",
+      "href": "/ranking/ume-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:umeboshi-price",
+      "kind": "ranking",
+      "key": "umeboshi-price",
+      "title": "梅干しの価格",
+      "href": "/ranking/umeboshi-price",
+      "published": true
+    },
+    {
+      "id": "ranking:unaccompanied-duty-allowance-admin-prefecture",
+      "kind": "ranking",
+      "key": "unaccompanied-duty-allowance-admin-prefecture",
+      "title": "一般行政職 単身赴任手当",
+      "href": "/ranking/unaccompanied-duty-allowance-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:unclaimed-grave-reburial-count",
+      "kind": "ranking",
+      "key": "unclaimed-grave-reburial-count",
+      "title": "無縁墓の改葬件数",
+      "href": "/ranking/unclaimed-grave-reburial-count",
+      "published": true
+    },
+    {
+      "id": "ranking:unclassifiable-occupation-workers-from2010",
+      "kind": "ranking",
+      "key": "unclassifiable-occupation-workers-from2010",
+      "title": "分類不能の職業従事者数",
+      "href": "/ranking/unclassifiable-occupation-workers-from2010",
+      "published": true
+    },
+    {
+      "id": "ranking:unclassifiable-occupation-workers-upto2005",
+      "kind": "ranking",
+      "key": "unclassifiable-occupation-workers-upto2005",
+      "title": "分類不能の職業従事者数",
+      "href": "/ranking/unclassifiable-occupation-workers-upto2005",
+      "published": true
+    },
+    {
+      "id": "ranking:unclassified-symptoms-average-length-of-stay",
+      "kind": "ranking",
+      "key": "unclassified-symptoms-average-length-of-stay",
+      "title": "診断名が定まらない症状の平均在院日数",
+      "href": "/ranking/unclassified-symptoms-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:undergraduate-female-student-share",
+      "kind": "ranking",
+      "key": "undergraduate-female-student-share",
+      "title": "大学の学部生に占める女性の割合",
+      "href": "/ranking/undergraduate-female-student-share",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "underwear-group-consumption-expenditure",
+      "title": "下着類消費支出額",
+      "href": "/ranking/underwear-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:underwear-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "underwear-manufacturing-employee-count",
+      "title": "下着類製造業の従業者数",
+      "href": "/ranking/underwear-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "underwear-manufacturing-establishment-count",
+      "title": "下着類製造業の事業所数",
+      "href": "/ranking/underwear-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "underwear-retail-goods-seller-count",
+      "title": "下着を売る店の数",
+      "href": "/ranking/underwear-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-retail-item-sales",
+      "kind": "ranking",
+      "key": "underwear-retail-item-sales",
+      "title": "下着の小売販売額",
+      "href": "/ranking/underwear-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-store-establishments",
+      "kind": "ranking",
+      "key": "underwear-store-establishments",
+      "title": "下着の店の数",
+      "href": "/ranking/underwear-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-store-floor-area",
+      "kind": "ranking",
+      "key": "underwear-store-floor-area",
+      "title": "下着の店の売場面積",
+      "href": "/ranking/underwear-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-store-sales",
+      "kind": "ranking",
+      "key": "underwear-store-sales",
+      "title": "下着の店の年間販売額",
+      "href": "/ranking/underwear-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-store-workers",
+      "kind": "ranking",
+      "key": "underwear-store-workers",
+      "title": "下着の店で働く人の数",
+      "href": "/ranking/underwear-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-wholesale-establishments",
+      "kind": "ranking",
+      "key": "underwear-wholesale-establishments",
+      "title": "下着の卸売事業所の数",
+      "href": "/ranking/underwear-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-wholesale-sales",
+      "kind": "ranking",
+      "key": "underwear-wholesale-sales",
+      "title": "下着の卸売の年間販売額",
+      "href": "/ranking/underwear-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:underwear-wholesale-workers",
+      "kind": "ranking",
+      "key": "underwear-wholesale-workers",
+      "title": "下着の卸売事業所で働く人の数",
+      "href": "/ranking/underwear-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployed-persons",
+      "kind": "ranking",
+      "key": "unemployed-persons",
+      "title": "完全失業者数",
+      "href": "/ranking/unemployed-persons",
+      "published": true
+    },
+    {
+      "id": "ranking:unemployed-persons-female",
+      "kind": "ranking",
+      "key": "unemployed-persons-female",
+      "title": "完全失業者数",
+      "href": "/ranking/unemployed-persons-female",
+      "published": true
+    },
+    {
+      "id": "ranking:unemployed-persons-male",
+      "kind": "ranking",
+      "key": "unemployed-persons-male",
+      "title": "完全失業者数",
+      "href": "/ranking/unemployed-persons-male",
+      "published": true
+    },
+    {
+      "id": "ranking:unemployment-benefit-first-recipients-aged-45-plus",
+      "kind": "ranking",
+      "key": "unemployment-benefit-first-recipients-aged-45-plus",
+      "title": "失業手当を受け始めた45歳以上の人数",
+      "href": "/ranking/unemployment-benefit-first-recipients-aged-45-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-measures-expense-municipal",
+      "kind": "ranking",
+      "key": "unemployment-measures-expense-municipal",
+      "title": "失業対策費",
+      "href": "/ranking/unemployment-measures-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:unemployment-measures-expenses-prefecture",
+      "kind": "ranking",
+      "key": "unemployment-measures-expenses-prefecture",
+      "title": "失業対策費",
+      "href": "/ranking/unemployment-measures-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:unemployment-measures-project-expenses-prefecture",
+      "kind": "ranking",
+      "key": "unemployment-measures-project-expenses-prefecture",
+      "title": "失業対策事業費",
+      "href": "/ranking/unemployment-measures-project-expenses-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-rate",
+      "kind": "ranking",
+      "key": "unemployment-rate",
+      "title": "完全失業率",
+      "href": "/ranking/unemployment-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:unemployment-rate-man",
+      "kind": "ranking",
+      "key": "unemployment-rate-man",
+      "title": "完全失業率",
+      "href": "/ranking/unemployment-rate-man",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-rate-woman",
+      "kind": "ranking",
+      "key": "unemployment-rate-woman",
+      "title": "完全失業率",
+      "href": "/ranking/unemployment-rate-woman",
+      "published": false
+    },
+    {
+      "id": "ranking:unemployment-relief-expenditure-municipal-finance",
+      "kind": "ranking",
+      "key": "unemployment-relief-expenditure-municipal-finance",
+      "title": "失業対策事業費",
+      "href": "/ranking/unemployment-relief-expenditure-municipal-finance",
+      "published": true
+    },
+    {
+      "id": "ranking:uniform-workwear-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "uniform-workwear-manufacturing-industry-employee-count",
+      "title": "制服・作業服・スポーツ服の製造業の従業者数",
+      "href": "/ranking/uniform-workwear-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:uninhabited-land-share",
+      "kind": "ranking",
+      "key": "uninhabited-land-share",
+      "title": "人が住んでいない土地の割合",
+      "href": "/ranking/uninhabited-land-share",
+      "published": true
+    },
+    {
+      "id": "ranking:uninsured-treatment-revenue-share-dental-clinic",
+      "kind": "ranking",
+      "key": "uninsured-treatment-revenue-share-dental-clinic",
+      "title": "歯科診療所の医業収入に占める自由診療の割合",
+      "href": "/ranking/uninsured-treatment-revenue-share-dental-clinic",
+      "published": false
+    },
+    {
+      "id": "ranking:uninsured-treatment-revenue-share-general-clinic",
+      "kind": "ranking",
+      "key": "uninsured-treatment-revenue-share-general-clinic",
+      "title": "一般診療所の医業収入に占める自由診療の割合",
+      "href": "/ranking/uninsured-treatment-revenue-share-general-clinic",
+      "published": false
+    },
+    {
+      "id": "ranking:union-health-insurance-association-count",
+      "kind": "ranking",
+      "key": "union-health-insurance-association-count",
+      "title": "組合管掌健康保険組合数",
+      "href": "/ranking/union-health-insurance-association-count",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-amount",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-amount",
+      "title": "組合管掌健康保険給付金額",
+      "href": "/ranking/union-health-insurance-benefit-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-amount-dependents",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-amount-dependents",
+      "title": "組合管掌健康保険給付金額",
+      "href": "/ranking/union-health-insurance-benefit-amount-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-amount-insured",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-amount-insured",
+      "title": "組合管掌健康保険給付金額",
+      "href": "/ranking/union-health-insurance-benefit-amount-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-amount-treatment",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-amount-treatment",
+      "title": "組合管掌健康保険給付金額",
+      "href": "/ranking/union-health-insurance-benefit-amount-treatment",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-amount-treatment-dependents",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-amount-treatment-dependents",
+      "title": "組合管掌健康保険給付金額",
+      "href": "/ranking/union-health-insurance-benefit-amount-treatment-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-amount-treatment-insured",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-amount-treatment-insured",
+      "title": "組合管掌健康保険給付金額",
+      "href": "/ranking/union-health-insurance-benefit-amount-treatment-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-case-count",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-case-count",
+      "title": "組合管掌健康保険給付件数",
+      "href": "/ranking/union-health-insurance-benefit-case-count",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-case-count-dependents",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-case-count-dependents",
+      "title": "組合管掌健康保険給付件数",
+      "href": "/ranking/union-health-insurance-benefit-case-count-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-case-count-insured",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-case-count-insured",
+      "title": "組合管掌健康保険給付件数",
+      "href": "/ranking/union-health-insurance-benefit-case-count-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-case-count-treatment",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-case-count-treatment",
+      "title": "組合管掌健康保険給付件数",
+      "href": "/ranking/union-health-insurance-benefit-case-count-treatment",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-case-count-treatment-dependents",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-case-count-treatment-dependents",
+      "title": "組合管掌健康保険給付件数",
+      "href": "/ranking/union-health-insurance-benefit-case-count-treatment-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-benefit-case-count-treatment-insured",
+      "kind": "ranking",
+      "key": "union-health-insurance-benefit-case-count-treatment-insured",
+      "title": "組合管掌健康保険給付件数",
+      "href": "/ranking/union-health-insurance-benefit-case-count-treatment-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-dependents-count",
+      "kind": "ranking",
+      "key": "union-health-insurance-dependents-count",
+      "title": "組合管掌健康保険被扶養者数",
+      "href": "/ranking/union-health-insurance-dependents-count",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-insured-count",
+      "kind": "ranking",
+      "key": "union-health-insurance-insured-count",
+      "title": "組合管掌健康保険被保険者数",
+      "href": "/ranking/union-health-insurance-insured-count",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-visit-amount-per-insured",
+      "kind": "ranking",
+      "key": "union-health-insurance-visit-amount-per-insured",
+      "title": "組合管掌健康保険1人当たり受診金額",
+      "href": "/ranking/union-health-insurance-visit-amount-per-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-visit-rate-dependents",
+      "kind": "ranking",
+      "key": "union-health-insurance-visit-rate-dependents",
+      "title": "組合管掌健康保険受診率",
+      "href": "/ranking/union-health-insurance-visit-rate-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:union-health-insurance-visit-rate-insured",
+      "kind": "ranking",
+      "key": "union-health-insurance-visit-rate-insured",
+      "title": "組合管掌健康保険受診率",
+      "href": "/ranking/union-health-insurance-visit-rate-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:unit-bath-price",
+      "kind": "ranking",
+      "key": "unit-bath-price",
+      "title": "システムバスの価格",
+      "href": "/ranking/unit-bath-price",
+      "published": true
+    },
+    {
+      "id": "ranking:unit-furniture-household-ownership-rate",
+      "kind": "ranking",
+      "key": "unit-furniture-household-ownership-rate",
+      "title": "ユニット家具を持つ世帯の割合",
+      "href": "/ranking/unit-furniture-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:university-applicants-past-graduates-share",
+      "kind": "ranking",
+      "key": "university-applicants-past-graduates-share",
+      "title": "大学・短大の志願者に占める浪人の割合",
+      "href": "/ranking/university-applicants-past-graduates-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-capacity-index",
+      "kind": "ranking",
+      "key": "university-capacity-index",
+      "title": "大学収容力指数",
+      "href": "/ranking/university-capacity-index",
+      "published": true
+    },
+    {
+      "id": "ranking:university-count",
+      "kind": "ranking",
+      "key": "university-count",
+      "title": "大学数",
+      "href": "/ranking/university-count",
+      "published": true
+    },
+    {
+      "id": "ranking:university-count-national",
+      "kind": "ranking",
+      "key": "university-count-national",
+      "title": "大学数",
+      "href": "/ranking/university-count-national",
+      "published": true
+    },
+    {
+      "id": "ranking:university-count-per-100k",
+      "kind": "ranking",
+      "key": "university-count-per-100k",
+      "title": "大学数",
+      "href": "/ranking/university-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:university-count-private",
+      "kind": "ranking",
+      "key": "university-count-private",
+      "title": "大学数",
+      "href": "/ranking/university-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:university-count-public",
+      "kind": "ranking",
+      "key": "university-count-public",
+      "title": "大学数",
+      "href": "/ranking/university-count-public",
+      "published": true
+    },
+    {
+      "id": "ranking:university-entrants",
+      "kind": "ranking",
+      "key": "university-entrants",
+      "title": "大学入学者数",
+      "href": "/ranking/university-entrants",
+      "published": true
+    },
+    {
+      "id": "ranking:university-entrants-from-in-prefecture-high-school",
+      "kind": "ranking",
+      "key": "university-entrants-from-in-prefecture-high-school",
+      "title": "当該県の高校出身者である大学入学者数",
+      "href": "/ranking/university-entrants-from-in-prefecture-high-school",
+      "published": true
+    },
+    {
+      "id": "ranking:university-entrants-going-to-aichi-share",
+      "kind": "ranking",
+      "key": "university-entrants-going-to-aichi-share",
+      "title": "大学進学者のうち愛知県の大学に入る割合",
+      "href": "/ranking/university-entrants-going-to-aichi-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-entrants-going-to-fukuoka-share",
+      "kind": "ranking",
+      "key": "university-entrants-going-to-fukuoka-share",
+      "title": "大学進学者のうち福岡県の大学に入る割合",
+      "href": "/ranking/university-entrants-going-to-fukuoka-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-entrants-going-to-keihanshin-share",
+      "kind": "ranking",
+      "key": "university-entrants-going-to-keihanshin-share",
+      "title": "大学進学者のうち京都・大阪・兵庫の大学に入る割合",
+      "href": "/ranking/university-entrants-going-to-keihanshin-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-entrants-going-to-tokyo-area-share",
+      "kind": "ranking",
+      "key": "university-entrants-going-to-tokyo-area-share",
+      "title": "大学進学者のうち東京圏（1都3県）の大学に入る割合",
+      "href": "/ranking/university-entrants-going-to-tokyo-area-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-expense-prefecture",
+      "kind": "ranking",
+      "key": "university-expense-prefecture",
+      "title": "大学費",
+      "href": "/ranking/university-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:university-female-faculty-share",
+      "kind": "ranking",
+      "key": "university-female-faculty-share",
+      "title": "大学教員に占める女性の割合",
+      "href": "/ranking/university-female-faculty-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-graduate-count",
+      "kind": "ranking",
+      "key": "university-graduate-count",
+      "title": "大学卒業者数",
+      "href": "/ranking/university-graduate-count",
+      "published": true
+    },
+    {
+      "id": "ranking:university-graduate-share-age-25-29",
+      "kind": "ranking",
+      "key": "university-graduate-share-age-25-29",
+      "title": "20代後半の大学・大学院卒の割合",
+      "href": "/ranking/university-graduate-share-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:university-graduate-share-female",
+      "kind": "ranking",
+      "key": "university-graduate-share-female",
+      "title": "大学・大学院を卒業した女性の割合",
+      "href": "/ranking/university-graduate-share-female",
+      "published": false
+    },
+    {
+      "id": "ranking:university-graduate-share-male",
+      "kind": "ranking",
+      "key": "university-graduate-share-male",
+      "title": "大学・大学院を卒業した男性の割合",
+      "href": "/ranking/university-graduate-share-male",
+      "published": false
+    },
+    {
+      "id": "ranking:university-graduates-advancing",
+      "kind": "ranking",
+      "key": "university-graduates-advancing",
+      "title": "大学卒業者のうち進学者数",
+      "href": "/ranking/university-graduates-advancing",
+      "published": true
+    },
+    {
+      "id": "ranking:university-graduates-employed",
+      "kind": "ranking",
+      "key": "university-graduates-employed",
+      "title": "大学卒業者のうち就職者数",
+      "href": "/ranking/university-graduates-employed",
+      "published": true
+    },
+    {
+      "id": "ranking:university-graduates-further-study-rate",
+      "kind": "ranking",
+      "key": "university-graduates-further-study-rate",
+      "title": "大学卒業者の大学院などへの進学率",
+      "href": "/ranking/university-graduates-further-study-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:university-graduates-homemaker-or-undecided",
+      "kind": "ranking",
+      "key": "university-graduates-homemaker-or-undecided",
+      "title": "大学卒業者のうち家事手伝い・進路未定者数",
+      "href": "/ranking/university-graduates-homemaker-or-undecided",
+      "published": true
+    },
+    {
+      "id": "ranking:university-graduates-job-ratio",
+      "kind": "ranking",
+      "key": "university-graduates-job-ratio",
+      "title": "大学卒業者に占める就職者の割合",
+      "href": "/ranking/university-graduates-job-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:university-graduates-non-regular-employment-share",
+      "kind": "ranking",
+      "key": "university-graduates-non-regular-employment-share",
+      "title": "大学卒業後に正社員でない形で就職する人の割合",
+      "href": "/ranking/university-graduates-non-regular-employment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-graduates-temporary-work-share",
+      "kind": "ranking",
+      "key": "university-graduates-temporary-work-share",
+      "title": "大学卒業後に一時的な仕事に就く人の割合",
+      "href": "/ranking/university-graduates-temporary-work-share",
+      "published": false
+    },
+    {
+      "id": "ranking:university-lecturer-assistant-professor-annual-income",
+      "kind": "ranking",
+      "key": "university-lecturer-assistant-professor-annual-income",
+      "title": "大学講師・助教の平均年収",
+      "href": "/ranking/university-lecturer-assistant-professor-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:university-new-graduates-unemployment-rate",
+      "kind": "ranking",
+      "key": "university-new-graduates-unemployment-rate",
+      "title": "大学新規卒業者の無業者率",
+      "href": "/ranking/university-new-graduates-unemployment-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:university-non-teaching-staff",
+      "kind": "ranking",
+      "key": "university-non-teaching-staff",
+      "title": "大学の職員の数",
+      "href": "/ranking/university-non-teaching-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:university-pharmacist-count",
+      "kind": "ranking",
+      "key": "university-pharmacist-count",
+      "title": "主な従事先が大学である薬剤師数",
+      "href": "/ranking/university-pharmacist-count",
+      "published": true
+    },
+    {
+      "id": "ranking:university-prep-school-fee",
+      "kind": "ranking",
+      "key": "university-prep-school-fee",
+      "title": "予備校の授業料",
+      "href": "/ranking/university-prep-school-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:university-professor-annual-income",
+      "kind": "ranking",
+      "key": "university-professor-annual-income",
+      "title": "大学教授の平均年収",
+      "href": "/ranking/university-professor-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:university-students",
+      "kind": "ranking",
+      "key": "university-students",
+      "title": "大学学生数",
+      "href": "/ranking/university-students",
+      "published": true
+    },
+    {
+      "id": "ranking:university-students-female",
+      "kind": "ranking",
+      "key": "university-students-female",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-female",
+      "published": false
+    },
+    {
+      "id": "ranking:university-students-male",
+      "kind": "ranking",
+      "key": "university-students-male",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-male",
+      "published": false
+    },
+    {
+      "id": "ranking:university-students-national",
+      "kind": "ranking",
+      "key": "university-students-national",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-national",
+      "published": true
+    },
+    {
+      "id": "ranking:university-students-private",
+      "kind": "ranking",
+      "key": "university-students-private",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-private",
+      "published": true
+    },
+    {
+      "id": "ranking:university-students-public",
+      "kind": "ranking",
+      "key": "university-students-public",
+      "title": "大学学生数",
+      "href": "/ranking/university-students-public",
+      "published": true
+    },
+    {
+      "id": "ranking:university-teachers",
+      "kind": "ranking",
+      "key": "university-teachers",
+      "title": "大学教員数",
+      "href": "/ranking/university-teachers",
+      "published": true
+    },
+    {
+      "id": "ranking:university-teachers-national",
+      "kind": "ranking",
+      "key": "university-teachers-national",
+      "title": "大学教員数",
+      "href": "/ranking/university-teachers-national",
+      "published": true
+    },
+    {
+      "id": "ranking:university-teachers-private",
+      "kind": "ranking",
+      "key": "university-teachers-private",
+      "title": "大学教員数",
+      "href": "/ranking/university-teachers-private",
+      "published": true
+    },
+    {
+      "id": "ranking:university-teachers-public",
+      "kind": "ranking",
+      "key": "university-teachers-public",
+      "title": "大学教員数",
+      "href": "/ranking/university-teachers-public",
+      "published": true
+    },
+    {
+      "id": "ranking:unknown-wifi-avoidance-user-rate",
+      "kind": "ranking",
+      "key": "unknown-wifi-avoidance-user-rate",
+      "title": "提供元が不明な無線LANにつながない人の割合",
+      "href": "/ranking/unknown-wifi-avoidance-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:unlicensed-nursery-children-count",
+      "kind": "ranking",
+      "key": "unlicensed-nursery-children-count",
+      "title": "認可外保育施設利用児童数",
+      "href": "/ranking/unlicensed-nursery-children-count",
+      "published": true
+    },
+    {
+      "id": "ranking:unlicensed-nursery-facility-count",
+      "kind": "ranking",
+      "key": "unlicensed-nursery-facility-count",
+      "title": "認可外保育施設数",
+      "href": "/ranking/unlicensed-nursery-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-female-employment-rate",
+      "kind": "ranking",
+      "key": "unmarried-female-employment-rate",
+      "title": "未婚女性のうち働いている人の割合",
+      "href": "/ranking/unmarried-female-employment-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:unmarried-ratio-female-25-29",
+      "kind": "ranking",
+      "key": "unmarried-ratio-female-25-29",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-female-25-29",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-female-30-34",
+      "kind": "ranking",
+      "key": "unmarried-ratio-female-30-34",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-female-30-34",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-female-35-39",
+      "kind": "ranking",
+      "key": "unmarried-ratio-female-35-39",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-female-35-39",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-female-40-44",
+      "kind": "ranking",
+      "key": "unmarried-ratio-female-40-44",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-female-40-44",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-female-45-49",
+      "kind": "ranking",
+      "key": "unmarried-ratio-female-45-49",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-female-45-49",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-male-25-29",
+      "kind": "ranking",
+      "key": "unmarried-ratio-male-25-29",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-male-25-29",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-male-30-34",
+      "kind": "ranking",
+      "key": "unmarried-ratio-male-30-34",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-male-30-34",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-male-35-39",
+      "kind": "ranking",
+      "key": "unmarried-ratio-male-35-39",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-male-35-39",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-male-40-44",
+      "kind": "ranking",
+      "key": "unmarried-ratio-male-40-44",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-male-40-44",
+      "published": true
+    },
+    {
+      "id": "ranking:unmarried-ratio-male-45-49",
+      "kind": "ranking",
+      "key": "unmarried-ratio-male-45-49",
+      "title": "未婚者割合",
+      "href": "/ranking/unmarried-ratio-male-45-49",
+      "published": true
+    },
+    {
+      "id": "ranking:unoccupied-dwellings",
+      "kind": "ranking",
+      "key": "unoccupied-dwellings",
+      "title": "居住世帯なし住宅数",
+      "href": "/ranking/unoccupied-dwellings",
+      "published": true
+    },
+    {
+      "id": "ranking:untried-road-traffic-violation-suspect-count",
+      "kind": "ranking",
+      "key": "untried-road-traffic-violation-suspect-count",
+      "title": "道路交通法違反などの事件の未処理の人員",
+      "href": "/ranking/untried-road-traffic-violation-suspect-count",
+      "published": false
+    },
+    {
+      "id": "ranking:untrusted-network-avoidance-household-rate",
+      "kind": "ranking",
+      "key": "untrusted-network-avoidance-household-rate",
+      "title": "不確かなネット回線に接続しない世帯の割合",
+      "href": "/ranking/untrusted-network-avoidance-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:unused-vacant-home-owning-household-ratio",
+      "kind": "ranking",
+      "key": "unused-vacant-home-owning-household-ratio",
+      "title": "使い道の決まらない空き家を持つ世帯の割合",
+      "href": "/ranking/unused-vacant-home-owning-household-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:upland-crop-planted-total-area",
+      "kind": "ranking",
+      "key": "upland-crop-planted-total-area",
+      "title": "畑の作付延べ面積",
+      "href": "/ranking/upland-crop-planted-total-area",
+      "published": false
+    },
+    {
+      "id": "ranking:upland-field-abandoned-conversion-area",
+      "kind": "ranking",
+      "key": "upland-field-abandoned-conversion-area",
+      "title": "荒廃農地になって減った畑の面積",
+      "href": "/ranking/upland-field-abandoned-conversion-area",
+      "published": false
+    },
+    {
+      "id": "ranking:upland-field-area-per-farm-entity",
+      "kind": "ranking",
+      "key": "upland-field-area-per-farm-entity",
+      "title": "1経営体当たりの畑の面積",
+      "href": "/ranking/upland-field-area-per-farm-entity",
+      "published": false
+    },
+    {
+      "id": "ranking:upland-field-expansion-area",
+      "kind": "ranking",
+      "key": "upland-field-expansion-area",
+      "title": "新たに増えた畑の面積",
+      "href": "/ranking/upland-field-expansion-area",
+      "published": false
+    },
+    {
+      "id": "ranking:upland-field-loss-area",
+      "kind": "ranking",
+      "key": "upland-field-loss-area",
+      "title": "減った畑の面積",
+      "href": "/ranking/upland-field-loss-area",
+      "published": false
+    },
+    {
+      "id": "ranking:upland-field-utilization-rate",
+      "kind": "ranking",
+      "key": "upland-field-utilization-rate",
+      "title": "畑の耕地利用率",
+      "href": "/ranking/upland-field-utilization-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:upland-rural-settlement-share",
+      "kind": "ranking",
+      "key": "upland-rural-settlement-share",
+      "title": "畑が中心の農業集落の割合",
+      "href": "/ranking/upland-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "ranking:upper-secondary-specialized-school-count",
+      "kind": "ranking",
+      "key": "upper-secondary-specialized-school-count",
+      "title": "高等専修学校の数",
+      "href": "/ranking/upper-secondary-specialized-school-count",
+      "published": false
+    },
+    {
+      "id": "ranking:upstream-downstream-cooperation-forest-area",
+      "kind": "ranking",
+      "key": "upstream-downstream-cooperation-forest-area",
+      "title": "川の上流と下流が協力して整えた森林の面積",
+      "href": "/ranking/upstream-downstream-cooperation-forest-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ur-corporation-rented-dwellings",
+      "kind": "ranking",
+      "key": "ur-corporation-rented-dwellings",
+      "title": "UR・公社の借家数",
+      "href": "/ranking/ur-corporation-rented-dwellings",
+      "published": false
+    },
+    {
+      "id": "ranking:ur-corporation-rented-housing-ratio",
+      "kind": "ranking",
+      "key": "ur-corporation-rented-housing-ratio",
+      "title": "UR・公社の賃貸住宅の割合",
+      "href": "/ranking/ur-corporation-rented-housing-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:ur-rented-home-monthly-rent",
+      "kind": "ranking",
+      "key": "ur-rented-home-monthly-rent",
+      "title": "UR・公社の賃貸住宅の1か月の家賃",
+      "href": "/ranking/ur-rented-home-monthly-rent",
+      "published": true
+    },
+    {
+      "id": "ranking:urban-green-space-area",
+      "kind": "ranking",
+      "key": "urban-green-space-area",
+      "title": "都市緑地面積",
+      "href": "/ranking/urban-green-space-area",
+      "published": true
+    },
+    {
+      "id": "ranking:urban-park-area-per-person",
+      "kind": "ranking",
+      "key": "urban-park-area-per-person",
+      "title": "都市公園面積",
+      "href": "/ranking/urban-park-area-per-person",
+      "published": false
+    },
+    {
+      "id": "ranking:urban-park-count-per-100km2",
+      "kind": "ranking",
+      "key": "urban-park-count-per-100km2",
+      "title": "都市公園数",
+      "href": "/ranking/urban-park-count-per-100km2",
+      "published": false
+    },
+    {
+      "id": "ranking:urban-parks",
+      "kind": "ranking",
+      "key": "urban-parks",
+      "title": "都市公園数",
+      "href": "/ranking/urban-parks",
+      "published": true
+    },
+    {
+      "id": "ranking:urban-parks-area",
+      "kind": "ranking",
+      "key": "urban-parks-area",
+      "title": "都市公園面積",
+      "href": "/ranking/urban-parks-area",
+      "published": true
+    },
+    {
+      "id": "ranking:urban-planning-area",
+      "kind": "ranking",
+      "key": "urban-planning-area",
+      "title": "都市計画区域指定面積",
+      "href": "/ranking/urban-planning-area",
+      "published": true
+    },
+    {
+      "id": "ranking:urban-planning-expenses-prefecture",
+      "kind": "ranking",
+      "key": "urban-planning-expenses-prefecture",
+      "title": "都市計画費",
+      "href": "/ranking/urban-planning-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:urbanization-area",
+      "kind": "ranking",
+      "key": "urbanization-area",
+      "title": "市街化区域面積",
+      "href": "/ranking/urbanization-area",
+      "published": true
+    },
+    {
+      "id": "ranking:urbanization-control-area-city",
+      "kind": "ranking",
+      "key": "urbanization-control-area-city",
+      "title": "市街化調整区域面積",
+      "href": "/ranking/urbanization-control-area-city",
+      "published": true
+    },
+    {
+      "id": "ranking:urbanization-control-area-housing-starts-share",
+      "kind": "ranking",
+      "key": "urbanization-control-area-housing-starts-share",
+      "title": "市街化調整区域に建つ新築住宅の割合",
+      "href": "/ranking/urbanization-control-area-housing-starts-share",
+      "published": false
+    },
+    {
+      "id": "ranking:urbanization-control-area-ratio",
+      "kind": "ranking",
+      "key": "urbanization-control-area-ratio",
+      "title": "市街化調整区域面積比率",
+      "href": "/ranking/urbanization-control-area-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:urbanization-promotion-area-dwelling-rate",
+      "kind": "ranking",
+      "key": "urbanization-promotion-area-dwelling-rate",
+      "title": "市街化区域にある住宅の割合",
+      "href": "/ranking/urbanization-promotion-area-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:urbanization-promotion-area-population-ratio",
+      "kind": "ranking",
+      "key": "urbanization-promotion-area-population-ratio",
+      "title": "市街化区域に住む人の割合",
+      "href": "/ranking/urbanization-promotion-area-population-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:urbanization-promotion-area-rural-settlement-share",
+      "kind": "ranking",
+      "key": "urbanization-promotion-area-rural-settlement-share",
+      "title": "市街化区域にある農業集落の割合",
+      "href": "/ranking/urbanization-promotion-area-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "ranking:urinary-incontinence-symptom-person-count",
+      "kind": "ranking",
+      "key": "urinary-incontinence-symptom-person-count",
+      "title": "尿もれの自覚症状がある人の数",
+      "href": "/ranking/urinary-incontinence-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:urination-difficulty-symptom-person-count",
+      "kind": "ranking",
+      "key": "urination-difficulty-symptom-person-count",
+      "title": "尿の出にくさや排尿時の痛みの自覚症状がある人の数",
+      "href": "/ranking/urination-difficulty-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:urticaria-patient-count",
+      "kind": "ranking",
+      "key": "urticaria-patient-count",
+      "title": "じんましんの患者数",
+      "href": "/ranking/urticaria-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:us-forces-exclusive-facility-area",
+      "kind": "ranking",
+      "key": "us-forces-exclusive-facility-area",
+      "title": "在日米軍専用施設の面積",
+      "href": "/ranking/us-forces-exclusive-facility-area",
+      "published": true
+    },
+    {
+      "id": "ranking:us-roundwood-volume",
+      "kind": "ranking",
+      "key": "us-roundwood-volume",
+      "title": "工場に入る米材（北米産丸太）の量",
+      "href": "/ranking/us-roundwood-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:usage-fees-municipal",
+      "kind": "ranking",
+      "key": "usage-fees-municipal",
+      "title": "使用料",
+      "href": "/ranking/usage-fees-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:usage-fees-prefecture",
+      "kind": "ranking",
+      "key": "usage-fees-prefecture",
+      "title": "使用料",
+      "href": "/ranking/usage-fees-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:use-district-area",
+      "kind": "ranking",
+      "key": "use-district-area",
+      "title": "用途地域面積",
+      "href": "/ranking/use-district-area",
+      "published": true
+    },
+    {
+      "id": "ranking:used-auto-parts-wholesale-establishments",
+      "kind": "ranking",
+      "key": "used-auto-parts-wholesale-establishments",
+      "title": "中古の自動車部品の卸売事業所の数",
+      "href": "/ranking/used-auto-parts-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:used-auto-parts-wholesale-sales",
+      "kind": "ranking",
+      "key": "used-auto-parts-wholesale-sales",
+      "title": "中古の自動車部品の卸売の年間販売額",
+      "href": "/ranking/used-auto-parts-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-auto-parts-wholesale-workers",
+      "kind": "ranking",
+      "key": "used-auto-parts-wholesale-workers",
+      "title": "中古の自動車部品の卸売事業所で働く人の数",
+      "href": "/ranking/used-auto-parts-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:used-book-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "used-book-retail-goods-seller-count",
+      "title": "古本を売る店の数",
+      "href": "/ranking/used-book-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:used-books-retail-item-sales",
+      "kind": "ranking",
+      "key": "used-books-retail-item-sales",
+      "title": "古本の小売販売額",
+      "href": "/ranking/used-books-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-bookstore-establishments",
+      "kind": "ranking",
+      "key": "used-bookstore-establishments",
+      "title": "古本屋の数",
+      "href": "/ranking/used-bookstore-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:used-bookstore-floor-area",
+      "kind": "ranking",
+      "key": "used-bookstore-floor-area",
+      "title": "古本屋の売場面積",
+      "href": "/ranking/used-bookstore-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:used-bookstore-sales",
+      "kind": "ranking",
+      "key": "used-bookstore-sales",
+      "title": "古本屋の年間販売額",
+      "href": "/ranking/used-bookstore-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-bookstore-workers",
+      "kind": "ranking",
+      "key": "used-bookstore-workers",
+      "title": "古本屋で働く人の数",
+      "href": "/ranking/used-bookstore-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:used-car-dealer-establishments",
+      "kind": "ranking",
+      "key": "used-car-dealer-establishments",
+      "title": "中古車販売店の数",
+      "href": "/ranking/used-car-dealer-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:used-car-dealer-sales",
+      "kind": "ranking",
+      "key": "used-car-dealer-sales",
+      "title": "中古車販売店の年間販売額",
+      "href": "/ranking/used-car-dealer-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-car-dealer-workers",
+      "kind": "ranking",
+      "key": "used-car-dealer-workers",
+      "title": "中古車販売店で働く人の数",
+      "href": "/ranking/used-car-dealer-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:used-container-wholesale-establishments",
+      "kind": "ranking",
+      "key": "used-container-wholesale-establishments",
+      "title": "空き瓶・空き缶などの回収卸の事業所の数",
+      "href": "/ranking/used-container-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:used-container-wholesale-sales",
+      "kind": "ranking",
+      "key": "used-container-wholesale-sales",
+      "title": "空き瓶・空き缶などの回収卸の年間販売額",
+      "href": "/ranking/used-container-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-container-wholesale-workers",
+      "kind": "ranking",
+      "key": "used-container-wholesale-workers",
+      "title": "空き瓶・空き缶などの回収卸の事業所で働く人の数",
+      "href": "/ranking/used-container-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:used-domestic-car-household-ownership-rate",
+      "kind": "ranking",
+      "key": "used-domestic-car-household-ownership-rate",
+      "title": "中古で買った国産車を持つ世帯の割合",
+      "href": "/ranking/used-domestic-car-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:used-electric-appliance-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "used-electric-appliance-retail-goods-seller-count",
+      "title": "中古の電気製品を売る店の数",
+      "href": "/ranking/used-electric-appliance-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:used-electronics-retail-item-sales",
+      "kind": "ranking",
+      "key": "used-electronics-retail-item-sales",
+      "title": "中古の電気製品の小売販売額",
+      "href": "/ranking/used-electronics-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-electronics-store-establishments",
+      "kind": "ranking",
+      "key": "used-electronics-store-establishments",
+      "title": "中古家電の店の数",
+      "href": "/ranking/used-electronics-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:used-electronics-store-floor-area",
+      "kind": "ranking",
+      "key": "used-electronics-store-floor-area",
+      "title": "中古家電の店の売場面積",
+      "href": "/ranking/used-electronics-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:used-electronics-store-sales",
+      "kind": "ranking",
+      "key": "used-electronics-store-sales",
+      "title": "中古家電の店の年間販売額",
+      "href": "/ranking/used-electronics-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-electronics-store-workers",
+      "kind": "ranking",
+      "key": "used-electronics-store-workers",
+      "title": "中古家電の店で働く人の数",
+      "href": "/ranking/used-electronics-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:used-passenger-car-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "used-passenger-car-retail-goods-seller-count",
+      "title": "中古の乗用車を売る店の数",
+      "href": "/ranking/used-passenger-car-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:used-passenger-car-retail-item-sales",
+      "kind": "ranking",
+      "key": "used-passenger-car-retail-item-sales",
+      "title": "中古の乗用車の小売販売額",
+      "href": "/ranking/used-passenger-car-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:used-truck-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "used-truck-retail-goods-seller-count",
+      "title": "中古のトラックを売る店の数",
+      "href": "/ranking/used-truck-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:used-truck-retail-item-sales",
+      "kind": "ranking",
+      "key": "used-truck-retail-item-sales",
+      "title": "中古のトラックの小売販売額",
+      "href": "/ranking/used-truck-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:usual-workers-count",
+      "kind": "ranking",
+      "key": "usual-workers-count",
+      "title": "有業者数",
+      "href": "/ranking/usual-workers-count",
+      "published": true
+    },
+    {
+      "id": "ranking:usual-workers-count-female",
+      "kind": "ranking",
+      "key": "usual-workers-count-female",
+      "title": "有業者数",
+      "href": "/ranking/usual-workers-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:usual-workers-count-male",
+      "kind": "ranking",
+      "key": "usual-workers-count-male",
+      "title": "有業者数",
+      "href": "/ranking/usual-workers-count-male",
+      "published": false
+    },
+    {
+      "id": "ranking:usual-workers-mainly-working",
+      "kind": "ranking",
+      "key": "usual-workers-mainly-working",
+      "title": "有業者数・仕事が主な者",
+      "href": "/ranking/usual-workers-mainly-working",
+      "published": true
+    },
+    {
+      "id": "ranking:usual-workers-secondary-work",
+      "kind": "ranking",
+      "key": "usual-workers-secondary-work",
+      "title": "有業者数・仕事は従な者",
+      "href": "/ranking/usual-workers-secondary-work",
+      "published": true
+    },
+    {
+      "id": "ranking:uterine-cancer-death-count",
+      "kind": "ranking",
+      "key": "uterine-cancer-death-count",
+      "title": "子宮がんによる死亡者数",
+      "href": "/ranking/uterine-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:uterine-fibroid-patient-count",
+      "kind": "ranking",
+      "key": "uterine-fibroid-patient-count",
+      "title": "子宮筋腫の患者数",
+      "href": "/ranking/uterine-fibroid-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:utilities-budget-share-kakei",
+      "kind": "ranking",
+      "key": "utilities-budget-share-kakei",
+      "title": "消費支出に占める光熱・水道の割合",
+      "href": "/ranking/utilities-budget-share-kakei",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-all-households",
+      "kind": "ranking",
+      "key": "utilities-expenditure-all-households",
+      "title": "光熱・水道費",
+      "href": "/ranking/utilities-expenditure-all-households",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-multi-person-households-kakei",
+      "kind": "ranking",
+      "key": "utilities-expenditure-multi-person-households-kakei",
+      "title": "光熱・水道費",
+      "href": "/ranking/utilities-expenditure-multi-person-households-kakei",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-multi-person-households-national-survey",
+      "kind": "ranking",
+      "key": "utilities-expenditure-multi-person-households-national-survey",
+      "title": "光熱・水道費",
+      "href": "/ranking/utilities-expenditure-multi-person-households-national-survey",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-ratio-multi-person-households",
+      "kind": "ranking",
+      "key": "utilities-expenditure-ratio-multi-person-households",
+      "title": "光熱・水道費割合",
+      "href": "/ranking/utilities-expenditure-ratio-multi-person-households",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-total",
+      "kind": "ranking",
+      "key": "utilities-expenditure-total",
+      "title": "光熱・水道費",
+      "href": "/ranking/utilities-expenditure-total",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-worker-households-kakei",
+      "kind": "ranking",
+      "key": "utilities-expenditure-worker-households-kakei",
+      "title": "光熱・水道費",
+      "href": "/ranking/utilities-expenditure-worker-households-kakei",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-expenditure-worker-households-national-survey",
+      "kind": "ranking",
+      "key": "utilities-expenditure-worker-households-national-survey",
+      "title": "光熱・水道費",
+      "href": "/ranking/utilities-expenditure-worker-households-national-survey",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-private-employees",
+      "kind": "ranking",
+      "key": "utilities-private-employees",
+      "title": "従業者数",
+      "href": "/ranking/utilities-private-employees",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-private-establishments",
+      "kind": "ranking",
+      "key": "utilities-private-establishments",
+      "title": "事業所数",
+      "href": "/ranking/utilities-private-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-private-net-value-added",
+      "kind": "ranking",
+      "key": "utilities-private-net-value-added",
+      "title": "業種別の純付加価値額",
+      "href": "/ranking/utilities-private-net-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:utilities-worker-households",
+      "kind": "ranking",
+      "key": "utilities-worker-households",
+      "title": "光熱・水道",
+      "href": "/ranking/utilities-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:utility-corporation-land-area",
+      "kind": "ranking",
+      "key": "utility-corporation-land-area",
+      "title": "電気・ガス・水道業の法人が所有する土地の面積",
+      "href": "/ranking/utility-corporation-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:utility-industry-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "utility-industry-building-floor-area-starts",
+      "title": "電気・ガス・熱供給・水道業用の建築物の着工床面積",
+      "href": "/ranking/utility-industry-building-floor-area-starts",
+      "published": false
+    }
+  ]
+}

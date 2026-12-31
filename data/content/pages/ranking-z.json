@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:zenmai-production",
+      "kind": "ranking",
+      "key": "zenmai-production",
+      "title": "乾ぜんまいの生産量",
+      "href": "/ranking/zenmai-production",
+      "published": true
+    },
+    {
+      "id": "ranking:zoo-aquarium-admission-fee",
+      "kind": "ranking",
+      "key": "zoo-aquarium-admission-fee",
+      "title": "動物園・水族館の入場料",
+      "href": "/ranking/zoo-aquarium-admission-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:zoo-botanical-aquarium-employees",
+      "kind": "ranking",
+      "key": "zoo-botanical-aquarium-employees",
+      "title": "動物園・植物園・水族館の従業者数",
+      "href": "/ranking/zoo-botanical-aquarium-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:zoo-botanical-park-count",
+      "kind": "ranking",
+      "key": "zoo-botanical-park-count",
+      "title": "動植物公園数",
+      "href": "/ranking/zoo-botanical-park-count",
+      "published": true
+    },
+    {
+      "id": "ranking:zoo-count",
+      "kind": "ranking",
+      "key": "zoo-count",
+      "title": "登録・相当動物園数",
+      "href": "/ranking/zoo-count",
+      "published": true
+    },
+    {
+      "id": "ranking:zucchini-harvest-volume",
+      "kind": "ranking",
+      "key": "zucchini-harvest-volume",
+      "title": "ズッキーニの収穫量",
+      "href": "/ranking/zucchini-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:zucchini-planted-area",
+      "kind": "ranking",
+      "key": "zucchini-planted-area",
+      "title": "ズッキーニの作付面積",
+      "href": "/ranking/zucchini-planted-area",
+      "published": false
+    }
+  ]
+}
