@@ -19831,7 +19831,7 @@
     },
     {
       "metricKey": "production-clerk-count",
-      "pageId": null,
+      "pageId": "ranking:production-clerk-count",
       "title": "生産関連の事務員の人数",
       "sources": [
         {
@@ -19942,7 +19942,7 @@
     },
     {
       "metricKey": "professional-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:professional-worker-average-age",
       "title": "専門・技術職の人の平均年齢",
       "sources": [
         {

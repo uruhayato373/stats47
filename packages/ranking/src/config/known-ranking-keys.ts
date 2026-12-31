@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2026-12-31
- * 件数: 15666
+ * 件数: 15690
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "aa-alkaline-battery-price",
@@ -14029,13 +14029,32 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "production-age-population-ratio",
   "production-agricultural-income-national-share",
   "production-clerk-annual-income",
+  "production-clerk-count",
+  "production-forestry-cooperative-count",
+  "production-forestry-cooperative-forest-area",
+  "production-forestry-cooperative-member-count",
+  "production-forestry-cooperative-planted-forest-share",
+  "production-forestry-cooperative-tending-area",
+  "production-forestry-cooperative-thinning-volume",
+  "production-forestry-cooperative-worker-count",
+  "production-machinery-manufacturing-capital-investment",
+  "production-machinery-manufacturing-cash-wages",
   "production-machinery-manufacturing-employee-count",
   "production-machinery-manufacturing-establishment-count",
+  "production-machinery-manufacturing-raw-material-cost",
   "production-machinery-manufacturing-shipment-amount",
   "production-machinery-manufacturing-value-added",
   "production-process-laborers-upto2005",
+  "production-process-laborers-upto2005-female",
+  "production-process-laborers-upto2005-male",
   "production-process-worker-rate",
   "production-process-workers-from2010",
+  "production-worker-average-age",
+  "production-worker-continuous-employment-years",
+  "professional-athlete-count",
+  "professional-service-employee-count",
+  "professional-service-establishment-count",
+  "professional-services-corporation-land-area",
   "professional-services-private-employees",
   "professional-services-private-establishments",
   "professional-services-private-net-value-added",
@@ -14044,6 +14063,11 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "professional-technical-worker-rate",
   "professional-technical-workers-from2010",
   "professional-technical-workers-upto2005",
+  "professional-technical-workers-upto2005-female",
+  "professional-technical-workers-upto2005-male",
+  "professional-telework-rate",
+  "professional-worker-average-age",
+  "professional-worker-continuous-employment-years",
   "progressive-supranuclear-palsy-recipient-count",
   "propane-gas-consumption-expenditure",
   "propane-gas-consumption-quantity",
