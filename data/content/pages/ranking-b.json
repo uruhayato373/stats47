@@ -522,6 +522,30 @@
       "published": true
     },
     {
+      "id": "ranking:barley-harvest-volume",
+      "kind": "ranking",
+      "key": "barley-harvest-volume",
+      "title": "大麦の収穫量",
+      "href": "/ranking/barley-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:barley-planted-area",
+      "kind": "ranking",
+      "key": "barley-planted-area",
+      "title": "大麦の作付面積",
+      "href": "/ranking/barley-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:barley-yield-per-10a",
+      "kind": "ranking",
+      "key": "barley-yield-per-10a",
+      "title": "大麦の10a当たり収量",
+      "href": "/ranking/barley-yield-per-10a",
+      "published": false
+    },
+    {
       "id": "ranking:barrier-free-housing-rate",
       "kind": "ranking",
       "key": "barrier-free-housing-rate",
@@ -1130,6 +1154,14 @@
       "published": true
     },
     {
+      "id": "ranking:beef-carcass-production",
+      "kind": "ranking",
+      "key": "beef-carcass-production",
+      "title": "牛肉(枝肉)の生産量",
+      "href": "/ranking/beef-carcass-production",
+      "published": false
+    },
+    {
       "id": "ranking:beef-cattle-agricultural-output-value",
       "kind": "ranking",
       "key": "beef-cattle-agricultural-output-value",
@@ -1232,6 +1264,22 @@
       "title": "交雑種の肉用牛の飼養頭数",
       "href": "/ranking/beef-crossbred-cattle-count",
       "published": true
+    },
+    {
+      "id": "ranking:beef-dairy-breed-cattle-count",
+      "kind": "ranking",
+      "key": "beef-dairy-breed-cattle-count",
+      "title": "肉用に飼う乳用種の牛の頭数",
+      "href": "/ranking/beef-dairy-breed-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-dairy-breed-farm-count",
+      "kind": "ranking",
+      "key": "beef-dairy-breed-farm-count",
+      "title": "乳用種の牛を肉用に飼う農家の数",
+      "href": "/ranking/beef-dairy-breed-farm-count",
+      "published": false
     },
     {
       "id": "ranking:beef-dairy-breed-share",
@@ -1354,12 +1402,28 @@
       "published": true
     },
     {
+      "id": "ranking:beef-japanese-bull-steer-count",
+      "kind": "ranking",
+      "key": "beef-japanese-bull-steer-count",
+      "title": "肉用種のおす牛の頭数",
+      "href": "/ranking/beef-japanese-bull-steer-count",
+      "published": false
+    },
+    {
       "id": "ranking:beef-japanese-calf-births",
       "kind": "ranking",
       "key": "beef-japanese-calf-births",
       "title": "肉用種の子牛の出生頭数",
       "href": "/ranking/beef-japanese-calf-births",
       "published": true
+    },
+    {
+      "id": "ranking:beef-japanese-cow-count",
+      "kind": "ranking",
+      "key": "beef-japanese-cow-count",
+      "title": "肉用種のめす牛の頭数",
+      "href": "/ranking/beef-japanese-cow-count",
+      "published": false
     },
     {
       "id": "ranking:beef-shoulder-price",
@@ -3714,6 +3778,22 @@
       "published": true
     },
     {
+      "id": "ranking:broiler-count-distribution-survey",
+      "kind": "ranking",
+      "key": "broiler-count-distribution-survey",
+      "title": "ブロイラーの飼養羽数",
+      "href": "/ranking/broiler-count-distribution-survey",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-farm-count-distribution-survey",
+      "kind": "ranking",
+      "key": "broiler-farm-count-distribution-survey",
+      "title": "ブロイラーの飼養戸数",
+      "href": "/ranking/broiler-farm-count-distribution-survey",
+      "published": false
+    },
+    {
       "id": "ranking:broiler-holdings",
       "kind": "ranking",
       "key": "broiler-holdings",
@@ -3738,12 +3818,28 @@
       "published": true
     },
     {
+      "id": "ranking:broiler-meat-production",
+      "kind": "ranking",
+      "key": "broiler-meat-production",
+      "title": "ブロイラーの鶏肉の生産量",
+      "href": "/ranking/broiler-meat-production",
+      "published": false
+    },
+    {
       "id": "ranking:broiler-processed-count",
       "kind": "ranking",
       "key": "broiler-processed-count",
       "title": "ブロイラーの処理羽数",
       "href": "/ranking/broiler-processed-count",
       "published": true
+    },
+    {
+      "id": "ranking:broiler-processed-weight",
+      "kind": "ranking",
+      "key": "broiler-processed-weight",
+      "title": "ブロイラーの処理量",
+      "href": "/ranking/broiler-processed-weight",
+      "published": false
     },
     {
       "id": "ranking:broiler-share-of-agricultural-output",
@@ -3760,6 +3856,14 @@
       "title": "ブロイラーの出荷羽数",
       "href": "/ranking/broiler-shipment-count",
       "published": true
+    },
+    {
+      "id": "ranking:broiler-shipment-weight",
+      "kind": "ranking",
+      "key": "broiler-shipment-weight",
+      "title": "ブロイラーの出荷量",
+      "href": "/ranking/broiler-shipment-weight",
+      "published": false
     },
     {
       "id": "ranking:broilers-per-farm",

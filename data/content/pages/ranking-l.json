@@ -226,6 +226,14 @@
       "published": false
     },
     {
+      "id": "ranking:lactic-acid-bacteria-beverage-production",
+      "kind": "ranking",
+      "key": "lactic-acid-bacteria-beverage-production",
+      "title": "乳酸菌飲料の生産量",
+      "href": "/ranking/lactic-acid-bacteria-beverage-production",
+      "published": false
+    },
+    {
       "id": "ranking:lactic-acid-drink-price",
       "kind": "ranking",
       "key": "lactic-acid-drink-price",
@@ -730,6 +738,22 @@
       "published": false
     },
     {
+      "id": "ranking:large-beef-farm-cattle-count",
+      "kind": "ranking",
+      "key": "large-beef-farm-cattle-count",
+      "title": "肉用牛を200頭以上飼う農家の牛の頭数",
+      "href": "/ranking/large-beef-farm-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-beef-farm-count",
+      "kind": "ranking",
+      "key": "large-beef-farm-count",
+      "title": "肉用牛を200頭以上飼う農家の数",
+      "href": "/ranking/large-beef-farm-count",
+      "published": false
+    },
+    {
       "id": "ranking:large-bottle-beer-dining-price",
       "kind": "ranking",
       "key": "large-bottle-beer-dining-price",
@@ -751,6 +775,22 @@
       "key": "large-company-share-of-new-hires",
       "title": "就職・転職した人のうち大企業に入った人の割合",
       "href": "/ranking/large-company-share-of-new-hires",
+      "published": false
+    },
+    {
+      "id": "ranking:large-dairy-farm-cattle-count",
+      "kind": "ranking",
+      "key": "large-dairy-farm-cattle-count",
+      "title": "乳牛を100頭以上飼う酪農家の乳牛の頭数",
+      "href": "/ranking/large-dairy-farm-cattle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-dairy-farm-count",
+      "kind": "ranking",
+      "key": "large-dairy-farm-count",
+      "title": "乳牛を100頭以上飼う酪農家の数",
+      "href": "/ranking/large-dairy-farm-count",
       "published": false
     },
     {
@@ -842,6 +882,22 @@
       "published": true
     },
     {
+      "id": "ranking:large-layer-farm-count",
+      "kind": "ranking",
+      "key": "large-layer-farm-count",
+      "title": "10万羽以上を飼う採卵鶏の農家の数",
+      "href": "/ranking/large-layer-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-layer-farm-hen-count",
+      "kind": "ranking",
+      "key": "large-layer-farm-hen-count",
+      "title": "10万羽以上を飼う採卵鶏の農家の鶏の羽数",
+      "href": "/ranking/large-layer-farm-hen-count",
+      "published": false
+    },
+    {
       "id": "ranking:large-lot-new-dwelling-share",
       "kind": "ranking",
       "key": "large-lot-new-dwelling-share",
@@ -855,6 +911,22 @@
       "key": "large-new-dwelling-share",
       "title": "床面積100㎡を超える新築住宅の割合",
       "href": "/ranking/large-new-dwelling-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-pig-farm-count",
+      "kind": "ranking",
+      "key": "large-pig-farm-count",
+      "title": "肥育豚を2,000頭以上飼う農家の数",
+      "href": "/ranking/large-pig-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-pig-farm-pig-count",
+      "kind": "ranking",
+      "key": "large-pig-farm-pig-count",
+      "title": "肥育豚を2,000頭以上飼う農家の豚の頭数",
+      "href": "/ranking/large-pig-farm-pig-count",
       "published": false
     },
     {
@@ -1394,6 +1466,14 @@
       "published": false
     },
     {
+      "id": "ranking:layer-breeder-hen-count",
+      "kind": "ranking",
+      "key": "layer-breeder-hen-count",
+      "title": "卵用の種鶏の羽数",
+      "href": "/ranking/layer-breeder-hen-count",
+      "published": false
+    },
+    {
       "id": "ranking:layer-chick-introduction-count",
       "kind": "ranking",
       "key": "layer-chick-introduction-count",
@@ -1439,6 +1519,22 @@
       "key": "layer-pullet-count",
       "title": "採卵用のひなの飼養羽数",
       "href": "/ranking/layer-pullet-count",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-pullet-only-farm-count",
+      "kind": "ranking",
+      "key": "layer-pullet-only-farm-count",
+      "title": "採卵用のひなだけを育てる農家の数",
+      "href": "/ranking/layer-pullet-only-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-total-hen-and-pullet-count",
+      "kind": "ranking",
+      "key": "layer-total-hen-and-pullet-count",
+      "title": "採卵鶏の飼養羽数(ひなを含む)",
+      "href": "/ranking/layer-total-hen-and-pullet-count",
       "published": false
     },
     {
@@ -2911,6 +3007,22 @@
       "key": "lily-agricultural-output-value",
       "title": "切り花のゆりの農業産出額",
       "href": "/ranking/lily-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-bulb-grower-count",
+      "kind": "ranking",
+      "key": "lily-bulb-grower-count",
+      "title": "ゆりの球根を栽培する農家の数",
+      "href": "/ranking/lily-bulb-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-bulb-shipment",
+      "kind": "ranking",
+      "key": "lily-bulb-shipment",
+      "title": "ゆりの球根の出荷量",
+      "href": "/ranking/lily-bulb-shipment",
       "published": false
     },
     {
@@ -4416,6 +4528,14 @@
       "title": "びわの収穫量",
       "href": "/ranking/loquat-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:loquat-orchard-area",
+      "kind": "ranking",
+      "key": "loquat-orchard-area",
+      "title": "びわの栽培面積",
+      "href": "/ranking/loquat-orchard-area",
+      "published": false
     },
     {
       "id": "ranking:loquat-shipment-volume",

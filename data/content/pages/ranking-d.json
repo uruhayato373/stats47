@@ -194,6 +194,14 @@
       "published": false
     },
     {
+      "id": "ranking:dairy-breed-carcass-production",
+      "kind": "ranking",
+      "key": "dairy-breed-carcass-production",
+      "title": "乳牛(枝肉)の生産量",
+      "href": "/ranking/dairy-breed-carcass-production",
+      "published": false
+    },
+    {
       "id": "ranking:dairy-breed-shipment-count",
       "kind": "ranking",
       "key": "dairy-breed-shipment-count",
@@ -215,6 +223,30 @@
       "key": "dairy-bull-calf-births",
       "title": "乳用種のおす子牛の出生頭数",
       "href": "/ranking/dairy-bull-calf-births",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-calf-only-farm-count",
+      "kind": "ranking",
+      "key": "dairy-calf-only-farm-count",
+      "title": "育成中の乳牛だけを飼う農家の数",
+      "href": "/ranking/dairy-calf-only-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-calf-slaughter-count",
+      "kind": "ranking",
+      "key": "dairy-calf-slaughter-count",
+      "title": "乳用種の子牛のと畜頭数",
+      "href": "/ranking/dairy-calf-slaughter-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-calved-cow-count",
+      "kind": "ranking",
+      "key": "dairy-calved-cow-count",
+      "title": "子を産んだことのある乳牛の頭数",
+      "href": "/ranking/dairy-calved-cow-count",
       "published": false
     },
     {
@@ -282,6 +314,14 @@
       "published": false
     },
     {
+      "id": "ranking:dairy-cattle-two-years-and-over-count",
+      "kind": "ranking",
+      "key": "dairy-cattle-two-years-and-over-count",
+      "title": "2歳以上の乳牛の頭数",
+      "href": "/ranking/dairy-cattle-two-years-and-over-count",
+      "published": false
+    },
+    {
       "id": "ranking:dairy-cooperative-corporation-count",
       "kind": "ranking",
       "key": "dairy-cooperative-corporation-count",
@@ -303,6 +343,14 @@
       "key": "dairy-cow-crossbred-calf-births",
       "title": "乳牛から生まれる交雑種の子牛の頭数",
       "href": "/ranking/dairy-cow-crossbred-calf-births",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-cow-shipment-count",
+      "kind": "ranking",
+      "key": "dairy-cow-shipment-count",
+      "title": "乳用めす牛の出荷頭数",
+      "href": "/ranking/dairy-cow-shipment-count",
       "published": false
     },
     {
@@ -450,6 +498,22 @@
       "published": false
     },
     {
+      "id": "ranking:dairy-steer-shipment-count",
+      "kind": "ranking",
+      "key": "dairy-steer-shipment-count",
+      "title": "乳用おす牛の出荷頭数",
+      "href": "/ranking/dairy-steer-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-uncalved-heifer-count",
+      "kind": "ranking",
+      "key": "dairy-uncalved-heifer-count",
+      "title": "2歳以上で子を産んでいない乳牛の頭数",
+      "href": "/ranking/dairy-uncalved-heifer-count",
+      "published": false
+    },
+    {
       "id": "ranking:dairy-wholesale-establishments",
       "kind": "ranking",
       "key": "dairy-wholesale-establishments",
@@ -479,6 +543,22 @@
       "key": "dairy-young-stock-count",
       "title": "育成中の乳牛の頭数",
       "href": "/ranking/dairy-young-stock-count",
+      "published": false
+    },
+    {
+      "id": "ranking:daisy-bedding-plant-area",
+      "kind": "ranking",
+      "key": "daisy-bedding-plant-area",
+      "title": "デージー(花壇用の苗)の作付面積",
+      "href": "/ranking/daisy-bedding-plant-area",
+      "published": false
+    },
+    {
+      "id": "ranking:daisy-bedding-plant-shipment",
+      "kind": "ranking",
+      "key": "daisy-bedding-plant-shipment",
+      "title": "デージー(花壇用の苗)の出荷量",
+      "href": "/ranking/daisy-bedding-plant-shipment",
       "published": false
     },
     {
@@ -1922,6 +2002,14 @@
       "published": false
     },
     {
+      "id": "ranking:dedicated-tea-field-area",
+      "kind": "ranking",
+      "key": "dedicated-tea-field-area",
+      "title": "茶だけを植えた畑の面積",
+      "href": "/ranking/dedicated-tea-field-area",
+      "published": false
+    },
+    {
       "id": "ranking:deep-fried-fish-cake-consumption-expenditure",
       "kind": "ranking",
       "key": "deep-fried-fish-cake-consumption-expenditure",
@@ -2194,11 +2282,27 @@
       "published": false
     },
     {
+      "id": "ranking:dendrobium-potted-area",
+      "kind": "ranking",
+      "key": "dendrobium-potted-area",
+      "title": "デンドロビウム(鉢植え)の収穫面積",
+      "href": "/ranking/dendrobium-potted-area",
+      "published": false
+    },
+    {
       "id": "ranking:dendrobium-potted-grower-count",
       "kind": "ranking",
       "key": "dendrobium-potted-grower-count",
       "title": "鉢植えのデンドロビウムを栽培する農家の数",
       "href": "/ranking/dendrobium-potted-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dendrobium-potted-shipment",
+      "kind": "ranking",
+      "key": "dendrobium-potted-shipment",
+      "title": "デンドロビウム(鉢植え)の出荷量",
+      "href": "/ranking/dendrobium-potted-shipment",
       "published": false
     },
     {
@@ -6074,6 +6178,14 @@
       "published": false
     },
     {
+      "id": "ranking:drinking-milk-total-production",
+      "kind": "ranking",
+      "key": "drinking-milk-total-production",
+      "title": "飲用牛乳等の生産量",
+      "href": "/ranking/drinking-milk-total-production",
+      "published": false
+    },
+    {
       "id": "ranking:drinking-out-consumption-expenditure",
       "kind": "ranking",
       "key": "drinking-out-consumption-expenditure",
@@ -6359,6 +6471,14 @@
       "key": "drum-type-washer-dryer-household-ownership-rate",
       "title": "乾燥機一体型の洗濯機（ドラム式など）の普及率",
       "href": "/ranking/drum-type-washer-dryer-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:dry-cow-count",
+      "kind": "ranking",
+      "key": "dry-cow-count",
+      "title": "乳を休ませている牛の頭数",
+      "href": "/ranking/dry-cow-count",
       "published": false
     },
     {

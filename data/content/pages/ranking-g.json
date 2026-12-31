@@ -3290,6 +3290,22 @@
       "published": false
     },
     {
+      "id": "ranking:gladiolus-bulb-grower-count",
+      "kind": "ranking",
+      "key": "gladiolus-bulb-grower-count",
+      "title": "グラジオラスの球根を栽培する農家の数",
+      "href": "/ranking/gladiolus-bulb-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gladiolus-bulb-shipment",
+      "kind": "ranking",
+      "key": "gladiolus-bulb-shipment",
+      "title": "グラジオラスの球根の出荷量",
+      "href": "/ranking/gladiolus-bulb-shipment",
+      "published": false
+    },
+    {
       "id": "ranking:glass-fiber-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "glass-fiber-manufacturing-industry-employee-count",
@@ -3383,6 +3399,22 @@
       "key": "go-shogi-salon-workers",
       "title": "囲碁・将棋の道場で働く人の数",
       "href": "/ranking/go-shogi-salon-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:goat-shipment-count",
+      "kind": "ranking",
+      "key": "goat-shipment-count",
+      "title": "やぎの出荷頭数",
+      "href": "/ranking/goat-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:goat-slaughter-count",
+      "kind": "ranking",
+      "key": "goat-slaughter-count",
+      "title": "やぎのと畜頭数",
+      "href": "/ranking/goat-slaughter-count",
       "published": false
     },
     {
@@ -4210,6 +4242,14 @@
       "published": false
     },
     {
+      "id": "ranking:grape-orchard-area",
+      "kind": "ranking",
+      "key": "grape-orchard-area",
+      "title": "ぶどうの栽培面積",
+      "href": "/ranking/grape-orchard-area",
+      "published": false
+    },
+    {
       "id": "ranking:grape-pione-bearing-tree-area",
       "kind": "ranking",
       "key": "grape-pione-bearing-tree-area",
@@ -4384,6 +4424,14 @@
       "title": "さやまめ消費量",
       "href": "/ranking/green-beans-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:green-manure-oat-planted-area",
+      "kind": "ranking",
+      "key": "green-manure-oat-planted-area",
+      "title": "緑肥用えん麦の作付面積",
+      "href": "/ranking/green-manure-oat-planted-area",
+      "published": false
     },
     {
       "id": "ranking:green-onion-farm-gate-price",

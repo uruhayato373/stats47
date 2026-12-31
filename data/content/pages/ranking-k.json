@@ -1130,6 +1130,14 @@
       "published": true
     },
     {
+      "id": "ranking:kiwifruit-orchard-area",
+      "kind": "ranking",
+      "key": "kiwifruit-orchard-area",
+      "title": "キウイフルーツの栽培面積",
+      "href": "/ranking/kiwifruit-orchard-area",
+      "published": false
+    },
+    {
       "id": "ranking:kiwifruit-shipment-volume",
       "kind": "ranking",
       "key": "kiwifruit-shipment-volume",
@@ -1360,6 +1368,14 @@
       "title": "こんにゃくいもの収穫量",
       "href": "/ranking/konjac-potato-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:konjac-potato-harvested-area",
+      "kind": "ranking",
+      "key": "konjac-potato-harvested-area",
+      "title": "こんにゃくいもの収穫面積",
+      "href": "/ranking/konjac-potato-harvested-area",
+      "published": false
     },
     {
       "id": "ranking:konjac-potato-yield-per-10a",

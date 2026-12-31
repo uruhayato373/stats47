@@ -170,12 +170,28 @@
       "published": true
     },
     {
+      "id": "ranking:cactus-succulent-potted-area",
+      "kind": "ranking",
+      "key": "cactus-succulent-potted-area",
+      "title": "サボテン・多肉植物の収穫面積",
+      "href": "/ranking/cactus-succulent-potted-area",
+      "published": false
+    },
+    {
       "id": "ranking:cactus-succulent-potted-grower-count",
       "kind": "ranking",
       "key": "cactus-succulent-potted-grower-count",
       "title": "鉢植えのサボテン・多肉植物を栽培する農家の数",
       "href": "/ranking/cactus-succulent-potted-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:cactus-succulent-potted-shipment",
+      "kind": "ranking",
+      "key": "cactus-succulent-potted-shipment",
+      "title": "サボテン・多肉植物の出荷量",
+      "href": "/ranking/cactus-succulent-potted-shipment",
+      "published": false
     },
     {
       "id": "ranking:cafe-establishments",
@@ -208,6 +224,22 @@
       "title": "ケーキ消費支出額",
       "href": "/ranking/cake-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:calendula-bedding-plant-area",
+      "kind": "ranking",
+      "key": "calendula-bedding-plant-area",
+      "title": "きんせんか(花壇用の苗)の作付面積",
+      "href": "/ranking/calendula-bedding-plant-area",
+      "published": false
+    },
+    {
+      "id": "ranking:calendula-bedding-plant-shipment",
+      "kind": "ranking",
+      "key": "calendula-bedding-plant-shipment",
+      "title": "きんせんか(花壇用の苗)の出荷量",
+      "href": "/ranking/calendula-bedding-plant-shipment",
+      "published": false
     },
     {
       "id": "ranking:calf-slaughter-count",
@@ -3050,6 +3082,14 @@
       "published": true
     },
     {
+      "id": "ranking:cherry-orchard-area",
+      "kind": "ranking",
+      "key": "cherry-orchard-area",
+      "title": "さくらんぼの栽培面積",
+      "href": "/ranking/cherry-orchard-area",
+      "published": false
+    },
+    {
       "id": "ranking:cherry-price",
       "kind": "ranking",
       "key": "cherry-price",
@@ -3176,6 +3216,14 @@
       "title": "栗の収穫量",
       "href": "/ranking/chestnut-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:chestnut-orchard-area",
+      "kind": "ranking",
+      "key": "chestnut-orchard-area",
+      "title": "栗の栽培面積",
+      "href": "/ranking/chestnut-orchard-area",
+      "published": false
     },
     {
       "id": "ranking:chestnut-shipment-volume",
@@ -5370,6 +5418,14 @@
       "published": false
     },
     {
+      "id": "ranking:chrysanthemum-cut-flower-grower-count",
+      "kind": "ranking",
+      "key": "chrysanthemum-cut-flower-grower-count",
+      "title": "きく(切り花)を栽培する農家の数",
+      "href": "/ranking/chrysanthemum-cut-flower-grower-count",
+      "published": false
+    },
+    {
       "id": "ranking:chrysanthemum-cut-flower-output-value",
       "kind": "ranking",
       "key": "chrysanthemum-cut-flower-output-value",
@@ -5391,6 +5447,30 @@
       "key": "chrysanthemum-farm-gate-price",
       "title": "きく（切り花）の農家の販売価格",
       "href": "/ranking/chrysanthemum-farm-gate-price",
+      "published": false
+    },
+    {
+      "id": "ranking:chrysanthemum-potted-area",
+      "kind": "ranking",
+      "key": "chrysanthemum-potted-area",
+      "title": "鉢植えのきくの収穫面積",
+      "href": "/ranking/chrysanthemum-potted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:chrysanthemum-potted-grower-count",
+      "kind": "ranking",
+      "key": "chrysanthemum-potted-grower-count",
+      "title": "鉢植えのきくを栽培する農家の数",
+      "href": "/ranking/chrysanthemum-potted-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:chrysanthemum-potted-shipment",
+      "kind": "ranking",
+      "key": "chrysanthemum-potted-shipment",
+      "title": "鉢植えのきくの出荷量",
+      "href": "/ranking/chrysanthemum-potted-shipment",
       "published": false
     },
     {
@@ -5519,6 +5599,22 @@
       "key": "cinema-seat-count",
       "title": "映画館の座席数",
       "href": "/ranking/cinema-seat-count",
+      "published": false
+    },
+    {
+      "id": "ranking:cineraria-potted-area",
+      "kind": "ranking",
+      "key": "cineraria-potted-area",
+      "title": "シネラリア(鉢植え)の収穫面積",
+      "href": "/ranking/cineraria-potted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:cineraria-potted-shipment",
+      "kind": "ranking",
+      "key": "cineraria-potted-shipment",
+      "title": "シネラリア(鉢植え)の出荷量",
+      "href": "/ranking/cineraria-potted-shipment",
       "published": false
     },
     {
@@ -13386,6 +13482,14 @@
       "published": true
     },
     {
+      "id": "ranking:crossbred-cattle-carcass-production",
+      "kind": "ranking",
+      "key": "crossbred-cattle-carcass-production",
+      "title": "交雑牛(枝肉)の生産量",
+      "href": "/ranking/crossbred-cattle-carcass-production",
+      "published": false
+    },
+    {
       "id": "ranking:crossbred-cattle-shipment-count",
       "kind": "ranking",
       "key": "crossbred-cattle-shipment-count",
@@ -13736,6 +13840,14 @@
       "title": "新たに増えた耕地の面積",
       "href": "/ranking/cultivated-land-expansion-area",
       "published": true
+    },
+    {
+      "id": "ranking:cultivated-land-levee-area",
+      "kind": "ranking",
+      "key": "cultivated-land-levee-area",
+      "title": "田畑のけい畔の面積",
+      "href": "/ranking/cultivated-land-levee-area",
+      "published": false
     },
     {
       "id": "ranking:cultivated-land-loss-area",

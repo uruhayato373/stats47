@@ -3106,6 +3106,14 @@
       "published": false
     },
     {
+      "id": "ranking:fattening-pig-count",
+      "kind": "ranking",
+      "key": "fattening-pig-count",
+      "title": "肥育豚の頭数",
+      "href": "/ranking/fattening-pig-count",
+      "published": false
+    },
+    {
       "id": "ranking:fattening-pig-farm-count",
       "kind": "ranking",
       "key": "fattening-pig-farm-count",
@@ -10767,6 +10775,30 @@
       "key": "forage-corn-yield-per-10a",
       "title": "飼料用の青刈りとうもろこしの10a当たり収量",
       "href": "/ranking/forage-corn-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:forage-oat-harvest-volume",
+      "kind": "ranking",
+      "key": "forage-oat-harvest-volume",
+      "title": "青刈りえん麦の収穫量",
+      "href": "/ranking/forage-oat-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:forage-oat-planted-area",
+      "kind": "ranking",
+      "key": "forage-oat-planted-area",
+      "title": "青刈りえん麦の作付面積",
+      "href": "/ranking/forage-oat-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:forage-oat-yield-per-10a",
+      "kind": "ranking",
+      "key": "forage-oat-yield-per-10a",
+      "title": "青刈りえん麦の10a当たり収量",
+      "href": "/ranking/forage-oat-yield-per-10a",
       "published": false
     },
     {

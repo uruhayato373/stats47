@@ -1490,6 +1490,14 @@
       "published": true
     },
     {
+      "id": "ranking:mandarin-orange-orchard-area",
+      "kind": "ranking",
+      "key": "mandarin-orange-orchard-area",
+      "title": "みかんの栽培面積",
+      "href": "/ranking/mandarin-orange-orchard-area",
+      "published": false
+    },
+    {
       "id": "ranking:mandarin-orange-shipment-volume",
       "kind": "ranking",
       "key": "mandarin-orange-shipment-volume",
@@ -5663,6 +5671,22 @@
       "key": "milk-store-workers",
       "title": "牛乳販売店で働く人の数",
       "href": "/ranking/milk-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:milk-vetch-planted-area",
+      "kind": "ranking",
+      "key": "milk-vetch-planted-area",
+      "title": "れんげの作付面積",
+      "href": "/ranking/milk-vetch-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:milking-cow-count",
+      "kind": "ranking",
+      "key": "milking-cow-count",
+      "title": "乳を搾っている牛の頭数",
+      "href": "/ranking/milking-cow-count",
       "published": false
     },
     {

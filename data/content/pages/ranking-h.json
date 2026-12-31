@@ -402,6 +402,14 @@
       "published": false
     },
     {
+      "id": "ranking:hassaku-orchard-area",
+      "kind": "ranking",
+      "key": "hassaku-orchard-area",
+      "title": "はっさくの栽培面積",
+      "href": "/ranking/hassaku-orchard-area",
+      "published": false
+    },
+    {
       "id": "ranking:hassaku-shipment-volume",
       "kind": "ranking",
       "key": "hassaku-shipment-volume",
@@ -1360,6 +1368,14 @@
       "title": "鶏卵の生産量",
       "href": "/ranking/hen-egg-production",
       "published": true
+    },
+    {
+      "id": "ranking:hen-egg-shipment-volume",
+      "kind": "ranking",
+      "key": "hen-egg-shipment-volume",
+      "title": "鶏卵の出荷量",
+      "href": "/ranking/hen-egg-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:hen-eggs-pack-special-sale-price",
@@ -4410,6 +4426,14 @@
       "published": false
     },
     {
+      "id": "ranking:horse-carcass-production",
+      "kind": "ranking",
+      "key": "horse-carcass-production",
+      "title": "馬肉(枝肉)の生産量",
+      "href": "/ranking/horse-carcass-production",
+      "published": false
+    },
+    {
       "id": "ranking:horse-mackerel-and-scad-fishery-output-value",
       "kind": "ranking",
       "key": "horse-mackerel-and-scad-fishery-output-value",
@@ -4455,6 +4479,14 @@
       "key": "horse-shipment-count",
       "title": "食肉用の馬の出荷頭数",
       "href": "/ranking/horse-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:horse-slaughter-count",
+      "kind": "ranking",
+      "key": "horse-slaughter-count",
+      "title": "馬のと畜頭数",
+      "href": "/ranking/horse-slaughter-count",
       "published": false
     },
     {

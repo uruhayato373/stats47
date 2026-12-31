@@ -4586,6 +4586,22 @@
       "published": false
     },
     {
+      "id": "ranking:sheep-shipment-count",
+      "kind": "ranking",
+      "key": "sheep-shipment-count",
+      "title": "めん羊の出荷頭数",
+      "href": "/ranking/sheep-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sheep-slaughter-count",
+      "kind": "ranking",
+      "key": "sheep-slaughter-count",
+      "title": "めん羊のと畜頭数",
+      "href": "/ranking/sheep-slaughter-count",
+      "published": false
+    },
+    {
       "id": "ranking:sheet-glass-wholesale-establishments",
       "kind": "ranking",
       "key": "sheet-glass-wholesale-establishments",
@@ -6520,6 +6536,14 @@
       "title": "1住宅当たり敷地面積",
       "href": "/ranking/site-area-per-dwelling-row-house-owner-occupied",
       "published": true
+    },
+    {
+      "id": "ranking:six-row-barley-crop-situation-index",
+      "kind": "ranking",
+      "key": "six-row-barley-crop-situation-index",
+      "title": "六条大麦の作況指数",
+      "href": "/ranking/six-row-barley-crop-situation-index",
+      "published": false
     },
     {
       "id": "ranking:six-row-barley-harvest-volume",
@@ -8770,6 +8794,14 @@
       "published": false
     },
     {
+      "id": "ranking:sow-keeping-pig-farm-count",
+      "kind": "ranking",
+      "key": "sow-keeping-pig-farm-count",
+      "title": "母豚を飼う養豚農家の数",
+      "href": "/ranking/sow-keeping-pig-farm-count",
+      "published": false
+    },
+    {
       "id": "ranking:soy-milk-price",
       "kind": "ranking",
       "key": "soy-milk-price",
@@ -8863,6 +8895,14 @@
       "key": "soybean-contract-work-entity-count",
       "title": "大豆づくりの作業を請け負う農業経営体の数",
       "href": "/ranking/soybean-contract-work-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:soybean-crop-situation-index",
+      "kind": "ranking",
+      "key": "soybean-crop-situation-index",
+      "title": "大豆の作況指数",
+      "href": "/ranking/soybean-crop-situation-index",
       "published": false
     },
     {
@@ -9471,6 +9511,14 @@
       "key": "special-nursing-home-workers",
       "title": "特別養護老人ホームで働く人の数",
       "href": "/ranking/special-nursing-home-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:special-paddy-field-area",
+      "kind": "ranking",
+      "key": "special-paddy-field-area",
+      "title": "特殊田の面積",
+      "href": "/ranking/special-paddy-field-area",
       "published": false
     },
     {
@@ -12295,6 +12343,30 @@
       "key": "stock-company-liquidation-completion-registration-count",
       "title": "株式会社の清算結了の登記の件数",
       "href": "/ranking/stock-company-liquidation-completion-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:stock-cut-flower-area",
+      "kind": "ranking",
+      "key": "stock-cut-flower-area",
+      "title": "ストック(切り花)の作付面積",
+      "href": "/ranking/stock-cut-flower-area",
+      "published": false
+    },
+    {
+      "id": "ranking:stock-cut-flower-grower-count",
+      "kind": "ranking",
+      "key": "stock-cut-flower-grower-count",
+      "title": "ストック(切り花)を栽培する農家の数",
+      "href": "/ranking/stock-cut-flower-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:stock-cut-flower-shipment",
+      "kind": "ranking",
+      "key": "stock-cut-flower-shipment",
+      "title": "ストック(切り花)の出荷量",
+      "href": "/ranking/stock-cut-flower-shipment",
       "published": false
     },
     {
