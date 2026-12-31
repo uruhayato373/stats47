@@ -32,6 +32,14 @@
         {
           "question": "高校卒業者の就職率が高い都道府県は？",
           "rankingKey": "high-school-graduate-job-placement-rate"
+        },
+        {
+          "question": "高校生の12月末の就職内定率が高い都道府県は？",
+          "rankingKey": "high-school-job-offer-rate-december"
+        },
+        {
+          "question": "卒業後に就職を希望する高校生の割合が高い都道府県は？",
+          "rankingKey": "high-school-job-seeker-rate"
         }
       ],
       "caveats": [
@@ -3024,6 +3032,14 @@
         {
           "question": "日本語指導が必要な児童生徒が多い都道府県は？",
           "rankingKey": "students-requiring-japanese-instruction"
+        },
+        {
+          "question": "日本語指導が必要な小学生が多い都道府県は？",
+          "rankingKey": "japanese-instruction-students-elementary"
+        },
+        {
+          "question": "ポルトガル語を母語とし、日本語指導が必要な児童生徒が多い都道府県は？",
+          "rankingKey": "japanese-instruction-students-portuguese-speaking"
         }
       ],
       "caveats": [
@@ -4106,6 +4122,14 @@
         {
           "question": "入職者数が多い都道府県は？",
           "rankingKey": "new-hire-count"
+        },
+        {
+          "question": "1年間に離職した人が多い都道府県は？",
+          "rankingKey": "job-separation-count"
+        },
+        {
+          "question": "就職・転職した人のうち大企業に入った人の割合が高い都道府県は？",
+          "rankingKey": "large-company-share-of-new-hires"
         }
       ],
       "caveats": [
@@ -4219,10 +4243,18 @@
         {
           "question": "食中毒の患者数が多い都道府県は？",
           "rankingKey": "food-poisoning-patients-annual"
+        },
+        {
+          "question": "食中毒の発生件数が多い都道府県は？",
+          "rankingKey": "food-poisoning-incident-count"
+        },
+        {
+          "question": "ノロウイルスによる食中毒の患者数が多い都道府県は？",
+          "rankingKey": "food-poisoning-norovirus-patient-count"
         }
       ],
       "caveats": [
-        "患者数であり、事件の件数ではありません。",
+        "患者数と事件の件数は別の指標です。どちらを見ているかを確かめて比べてください。",
         "1件の大きな事件で患者数が大きく増えることがあるため、複数の年を見て比べてください。"
       ]
     },
