@@ -26,10 +26,10 @@ import { fileURLToPath } from 'node:url';
 import { LOCK_ENV, acquireAuthLock } from './auth-lock.mjs';
 import { resumeRecovered } from './auth-cli.mjs';
 import { runPreflight } from './session-preflight.mjs';
-import { STATE_LABELS } from './session-states.mjs';
+import { DAILY_RELOGIN, STATE_LABELS } from './session-states.mjs';
 
 /** 朝に入り直してよい取得元 (事前確認の取得元の ID = refresh-session.mjs の LOGIN のキー) */
-export const RELOGIN_SOURCES = ['a8', 'kdp', 'rakuten', 'x', 'moshimo', 'note'];
+export const RELOGIN_SOURCES = DAILY_RELOGIN;
 /** 入り直しを試す状態 */
 export const RELOGIN_STATES = new Set(['expired']);
 const REFRESH_SCRIPT = 'packages/ops/src/measurement/refresh-session.mjs';
