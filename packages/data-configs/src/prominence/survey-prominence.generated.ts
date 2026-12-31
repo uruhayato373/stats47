@@ -243,9 +243,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "農業専従者の平均年齢"
       },
       {
-        "rankingKey": "agricultural-regular-employee-average-age",
-        "title": "農業で常に雇われている人の平均年齢",
-        "readerLabel": "農業で常に雇われている人の平均年齢"
+        "rankingKey": "orchard-area-per-farm-entity",
+        "title": "1経営体当たりの樹園地の面積",
+        "readerLabel": "1経営体当たりの樹園地の面積"
       }
     ]
   },
@@ -965,15 +965,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "入職者数"
       },
       {
-        "rankingKey": "large-company-share-of-new-hires",
-        "title": "就職・転職した人のうち大企業に入った人の割合",
-        "readerLabel": "就職・転職した人のうち大企業に入った人の割合"
+        "rankingKey": "new-hire-count-female",
+        "title": "1年間に就職・転職した人の数",
+        "readerLabel": "1年間に就職・転職した人の数",
+        "subtitle": "女性"
       },
       {
-        "rankingKey": "job-separation-count",
-        "title": "1年間に離職した人の数",
-        "readerLabel": "1年間に離職した人の数",
-        "subtitle": "男女計"
+        "rankingKey": "new-hire-count-information",
+        "title": "情報通信業に就職・転職した人の数",
+        "readerLabel": "情報通信業に就職・転職した人の数"
       }
     ]
   },
@@ -1007,6 +1007,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "factory-type-establishment-share",
         "title": "工場・作業所にあたる事業所の割合",
         "readerLabel": "工場・作業所にあたる事業所の割合"
+      },
+      {
+        "rankingKey": "office-type-establishment-share",
+        "title": "事務所・営業所にあたる事業所の割合",
+        "readerLabel": "事務所・営業所にあたる事業所の割合"
       },
       {
         "rankingKey": "home-like-establishment-share",
@@ -2544,9 +2549,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "後期高齢者医療の入院医療費の総額"
       },
       {
-        "rankingKey": "late-stage-elderly-inpatient-mental-cost-share",
-        "title": "後期高齢者の入院医療費のうち精神と行動の病気の割合",
-        "readerLabel": "後期高齢者の入院医療費のうち精神と行動の病気の割合"
+        "rankingKey": "national-health-insurance-total-medical-cost",
+        "title": "市町村の国民健康保険の医療費の総額",
+        "readerLabel": "市町村の国民健康保険の医療費の総額"
       }
     ]
   },
@@ -2799,9 +2804,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "国有林にある保安林の面積"
       },
       {
-        "rankingKey": "national-forest-land-area",
-        "title": "国有林野の面積",
-        "readerLabel": "国有林野の面積"
+        "rankingKey": "national-forest-road-length",
+        "title": "国有林の林道の長さ",
+        "readerLabel": "国有林の林道の長さ"
+      },
+      {
+        "rankingKey": "national-forest-annual-growth",
+        "title": "国有林の木の年間成長量",
+        "readerLabel": "国有林の木の年間成長量"
       }
     ]
   },
@@ -2825,6 +2835,28 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "国民健康保険被保険者数",
         "readerLabel": "国民健康保険被保険者数",
         "subtitle": "人口千人当たり"
+      }
+    ]
+  },
+  "national-health-insurance-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "national-health-insurance-premium-per-household",
+        "title": "1世帯当たりの国民健康保険料",
+        "readerLabel": "1世帯当たりの国民健康保険料",
+        "subtitle": "医療分と後期高齢者支援金分"
+      },
+      {
+        "rankingKey": "national-health-insurance-premium-per-insured",
+        "title": "加入者1人当たりの国民健康保険料",
+        "readerLabel": "加入者1人当たりの国民健康保険料",
+        "subtitle": "医療分と後期高齢者支援金分"
+      },
+      {
+        "rankingKey": "national-health-insurance-income-per-insured",
+        "title": "国民健康保険の加入者1人当たりの所得",
+        "readerLabel": "国民健康保険の加入者1人当たりの所得"
       }
     ]
   },
@@ -3170,6 +3202,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "medical-device-factory-count",
         "title": "医療機器の製造所数",
         "readerLabel": "医療機器の製造所数"
+      },
+      {
+        "rankingKey": "otc-drug-production-value",
+        "title": "一般用医薬品の生産金額",
+        "readerLabel": "一般用医薬品の生産金額"
       }
     ]
   },

@@ -17830,7 +17830,7 @@
     },
     {
       "metricKey": "nameko-individual-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:nameko-individual-shipment-volume",
       "title": "生産者が個人で出荷したなめこの量",
       "sources": [
         {
@@ -18481,7 +18481,7 @@
     },
     {
       "metricKey": "non-paper-printed-matter-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:non-paper-printed-matter-shipment-value",
       "title": "紙以外への印刷物の出荷額",
       "sources": [
         {
@@ -18708,7 +18708,7 @@
     },
     {
       "metricKey": "non-regular-income-under-1m-yen-rate",
-      "pageId": null,
+      "pageId": "ranking:non-regular-income-under-1m-yen-rate",
       "title": "年収100万円未満の非正規の割合",
       "sources": [
         {
@@ -18871,7 +18871,7 @@
     },
     {
       "metricKey": "non-workers-other-count-female",
-      "pageId": null,
+      "pageId": "ranking:non-workers-other-count-female",
       "title": "女性の無業者数・その他",
       "sources": [
         {
@@ -18903,7 +18903,7 @@
     },
     {
       "metricKey": "nonferrous-metal-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-metal-wholesale-workers",
       "title": "非鉄金属の卸売事業所で働く人の数",
       "sources": [
         {
@@ -18987,7 +18987,7 @@
     },
     {
       "metricKey": "nonferrous-scrap-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-scrap-shipment-value",
       "title": "非鉄金属くずの出荷額",
       "sources": [
         {
@@ -19531,7 +19531,7 @@
     },
     {
       "metricKey": "occupation-farm-forestry-fishery-employees-male",
-      "pageId": null,
+      "pageId": "ranking:occupation-farm-forestry-fishery-employees-male",
       "title": "農林漁業雇用者",
       "sources": [
         {
@@ -19563,7 +19563,7 @@
     },
     {
       "metricKey": "occupation-laborers-male",
-      "pageId": null,
+      "pageId": "ranking:occupation-laborers-male",
       "title": "労務作業者",
       "sources": [
         {
@@ -19595,7 +19595,7 @@
     },
     {
       "metricKey": "online-shopping-reason-anytime-rate",
-      "pageId": null,
+      "pageId": "ranking:online-shopping-reason-anytime-rate",
       "title": "営業時間を気にせず買えるからネットで買う人の割合",
       "sources": [
         {
@@ -19635,7 +19635,7 @@
     },
     {
       "metricKey": "other-skin-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:other-skin-under-treatment-person-count",
       "title": "アトピー性皮膚炎以外の皮膚の病気で通院している人の数",
       "sources": [
         {
@@ -19723,7 +19723,7 @@
     },
     {
       "metricKey": "paper-goods-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:paper-goods-wholesale-establishments",
       "title": "紙製品の卸売事業所の数",
       "sources": [
         {
