@@ -1,0 +1,49 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const wasteIncineratorSulfurOxideEmissions: MetricConfig = {
+  "key": "waste-incinerator-sulfur-oxide-emissions",
+  "title": "廃棄物の焼却炉から出る硫黄酸化物の量",
+  "description": "工場や事業場の廃棄物の焼却炉から1年度に排出された硫黄酸化物の量。",
+  "note": "ばい煙を出す施設がある工場・事業場を対象にした調査の集計で、自動車などの排出は含まない。",
+  "unit": "千m3N",
+  "category": "safetyenvironment",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003350911",
+    "cdTab": "120",
+    "cdCat01": "240",
+    "displayName": "大気汚染物質排出量総合調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003350911"
+  },
+  "denominator": "none",
+  "surveyId": "air-pollutant-emission-survey",
+  "seriesEnd": {
+    "lastYear": 2014,
+    "reason": "e-Stat のデータベースに2014年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2011,
+      2014
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

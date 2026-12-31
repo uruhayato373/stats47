@@ -1,0 +1,58 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const clinicHomeNursingProviderCount: MetricConfig = {
+  "key": "clinic-home-nursing-provider-count",
+  "title": "訪問看護をする診療所数",
+  "description": "医療保険で患者の自宅への訪問看護・指導を行った一般診療所の数。",
+  "note": "一般診療所の所在地で数える。2023年9月の1か月間の実績。",
+  "unit": "施設",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004026600",
+    "cdTab": "10",
+    "cdCat01": "28",
+    "cdCat03": "1",
+    "cdCat04": "39",
+    "areaAxis": {
+      "axis": "cat02",
+      "scheme": "name"
+    },
+    "displayName": "医療施設調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004026600"
+  },
+  "denominator": "none",
+  "surveyId": "medical-facility-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2023,
+    "to": 2023
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "施設/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

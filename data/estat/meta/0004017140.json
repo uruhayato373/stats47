@@ -1,0 +1,533 @@
+{
+  "statsDataId": "0004017140",
+  "title": "（遡及集計）業種別、施工都道府県別－元請完成工事高",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "380",
+          "name": "完成工事高",
+          "unit": "百万円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "工事種類1",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "土木",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "建築",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "機械",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "元・下請別完成工事高",
+      "valueCount": 3,
+      "sampleValues": [
+        {
+          "code": "110",
+          "name": "元請",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "民間",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "公共",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "業種1",
+      "valueCount": 36,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "１．総合工事業",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "[1]一般土木建築工事業",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "[2]土木工事業",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "[3]造園工事業",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "[4]水道施設工事業",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "[5]舗装工事業",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "[6]しゅんせつ工事業",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "[7]建築工事業",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "[8]木造建築工事業",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "２．職別工事業",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "[1]大工工事業",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "[2]とび・土工・コンクリート工事業",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "[3]鉄骨工事業",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "[4]鉄筋工事業",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "[5]石工工事業",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "[6]煉瓦・タイル・ブロック工事業",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "[7]左官工事業",
+          "unit": null
+        },
+        {
+          "code": "280",
+          "name": "[8]屋根工事業",
+          "unit": null
+        },
+        {
+          "code": "290",
+          "name": "[9]金属製屋根工事業",
+          "unit": null
+        },
+        {
+          "code": "300",
+          "name": "[10]板金工事業",
+          "unit": null
+        },
+        {
+          "code": "310",
+          "name": "[11]塗装工事業",
+          "unit": null
+        },
+        {
+          "code": "320",
+          "name": "[12]ガラス工事業",
+          "unit": null
+        },
+        {
+          "code": "330",
+          "name": "[13]建具工事業",
+          "unit": null
+        },
+        {
+          "code": "340",
+          "name": "[14]防水工事業",
+          "unit": null
+        },
+        {
+          "code": "350",
+          "name": "[15]内装工事業",
+          "unit": null
+        },
+        {
+          "code": "360",
+          "name": "[16]はつり・解体工事業",
+          "unit": null
+        },
+        {
+          "code": "370",
+          "name": "３．設備工事業",
+          "unit": null
+        },
+        {
+          "code": "380",
+          "name": "[1]電気工事業",
+          "unit": null
+        },
+        {
+          "code": "390",
+          "name": "[2]電気通信工事業",
+          "unit": null
+        },
+        {
+          "code": "400",
+          "name": "[3]管工事業",
+          "unit": null
+        },
+        {
+          "code": "410",
+          "name": "[4]さく井工事業",
+          "unit": null
+        },
+        {
+          "code": "420",
+          "name": "[5]熱絶縁工事業",
+          "unit": null
+        },
+        {
+          "code": "430",
+          "name": "[6]機械器具設置工事業",
+          "unit": null
+        },
+        {
+          "code": "440",
+          "name": "[7]消防施設工事業",
+          "unit": null
+        },
+        {
+          "code": "450",
+          "name": "[8]その他の設備工事業",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "業者所在都道府県・ブロック",
+      "valueCount": 48,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "年度次",
+      "valueCount": 5,
+      "sampleValues": [
+        {
+          "code": "2024100000",
+          "name": "2024年度",
+          "unit": null
+        },
+        {
+          "code": "2023100000",
+          "name": "2023年度",
+          "unit": null
+        },
+        {
+          "code": "2022100000",
+          "name": "2022年度",
+          "unit": null
+        },
+        {
+          "code": "2021100000",
+          "name": "2021年度",
+          "unit": null
+        },
+        {
+          "code": "2020100000",
+          "name": "2020年度",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

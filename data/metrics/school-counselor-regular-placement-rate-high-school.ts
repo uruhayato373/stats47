@@ -1,0 +1,180 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const schoolCounselorRegularPlacementRateHighSchool: MetricConfig = {
+  "key": "school-counselor-regular-placement-rate-high-school",
+  "title": "スクールカウンセラーを定期配置する学校の割合",
+  "subtitle": "高等学校",
+  "description": "高等学校のうち、スクールカウンセラーを定期的に配置している学校の割合（週4時間未満の配置を含む）。",
+  "note": "抽出した学校の調査による標本の値で、不定期の配置は含まない。",
+  "unit": "％",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003146561",
+    "cdCat01": "20",
+    "cdCat03": "0000030",
+    "axisSum": {
+      "axis": "cat02",
+      "codes": [
+        "10",
+        "20"
+      ]
+    },
+    "displayName": "学校保健統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003146561"
+  },
+  "denominator": "none",
+  "surveyId": "school-health-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107295",
+        "cdCat01": "20",
+        "cdCat03": "0000030",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107295"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061942",
+        "cdCat01": "20",
+        "cdCat03": "0000030",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061942"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039581",
+        "cdCat01": "20",
+        "cdCat02": "0000030",
+        "cdTab": "0000040",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037790",
+        "cdCat01": "20",
+        "cdCat02": "0000030",
+        "cdTab": "0000040",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037790"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037929",
+        "cdCat01": "20",
+        "cdCat02": "0000030",
+        "cdTab": "0000040",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037929"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2019,
+    "reason": "e-Stat のデータベースに2019年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2006,
+      2007,
+      2008,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

@@ -1,0 +1,80 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const childObesityRateAge8Male: MetricConfig = {
+  "key": "child-obesity-rate-age-8-male",
+  "title": "肥満傾向の子どもの割合",
+  "subtitle": "8歳（小学3年生）・男子",
+  "description": "肥満傾向とされた8歳の男子の割合。性別・年齢・身長から求めた標準体重より20%以上重い場合を肥満傾向とする。",
+  "note": "抽出した学校の健康診断から求めた標本調査の値で、県ごとの小さな差は誤差のことがある。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003146560",
+    "cdCat01": "50",
+    "cdCat02": "40",
+    "displayName": "学校保健統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003146560"
+  },
+  "denominator": "none",
+  "surveyId": "school-health-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107259",
+        "cdCat01": "50",
+        "cdCat02": "40",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107259"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061938",
+        "cdCat01": "50",
+        "cdCat02": "40",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061938"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2019,
+    "reason": "e-Stat のデータベースに2019年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2010,
+    "to": 2019
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 2
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

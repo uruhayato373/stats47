@@ -817,6 +817,14 @@ describe('parseRecipe — 壊れた ops を部分採用しない', () => {
     expect(parseOpsOf({ areaAxis: { ...ok, fields: ['time', 'unknown-field'] } })).toBeUndefined();
   });
 
+  it('area 軸を県名か管区で読む指定を落とさない (落ちると、標準の 5 桁でないコードの表が 0 県になる)', () => {
+    for (const scheme of ['name', 'bureau']) {
+      expect(parseOpsOf({ areaAxis: { axis: 'area', scheme } })?.areaAxis).toEqual({ axis: 'area', scheme });
+      expect(parseOpsOf({ areaAxis: { axis: 'tab', scheme } })).toBeUndefined();
+    }
+    expect(parseOpsOf({ areaAxis: { axis: 'area', scheme: 'seq-municipality' } })).toBeUndefined();
+  });
+
   it('areaAxis は未知の scheme を捨てる (地域軸の取り違えは全県の値がずれる)', () => {
     expect(
       parseOpsOf({ areaAxis: { axis: 'cat03', scheme: 'unknown-scheme' } })

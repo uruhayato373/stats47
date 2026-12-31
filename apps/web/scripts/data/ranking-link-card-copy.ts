@@ -40,6 +40,10 @@ export const RANKING_LINK_CARD_COPY: Readonly<Record<string, { sourceTitle: stri
     sourceTitle: '最寄りの老人デイサービスセンターまでの距離が250m未満の住宅に住んでいる普通世帯数',
     title: '老人デイサービスセンターまで250m未満の普通世帯数',
   },
+  'fixed-term-temporary-worker-share-other-services': {
+    sourceTitle: '廃棄物処理・警備・人材派遣などのサービス業で働く人に占める有期雇用・臨時雇用の割合',
+    title: '廃棄物処理・警備・派遣などで働く人の有期・臨時雇用の割合',
+  },
 };
 
 export function resolveRankingLinkCardTitle(key: string, title: string): string {

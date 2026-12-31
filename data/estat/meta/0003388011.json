@@ -1,0 +1,508 @@
+{
+  "statsDataId": "0003388011",
+  "title": "補助災害_都道府県別分類表 国庫負担金交付決定額分類表(都道府県)",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "110",
+          "name": "金額",
+          "unit": "千円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "内部部局",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "水管理局所管分",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "都市局所管分",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "港湾局所管分",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "国庫負担金の内訳_1",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "都道府県工事",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "市町村工事",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "監督事務費",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "年災",
+      "valueCount": 5,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "合計（前々年度災～当年度災）",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "合計（前々年度災～前年度災）",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "前々年度災",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "前年度災",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "当年度災",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat04",
+      "name": "都道府県・指定都市・管理組合等",
+      "valueCount": 75,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "280",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "290",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "300",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "310",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "320",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "330",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "340",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "350",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "360",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "370",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "380",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "390",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "400",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "410",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "420",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "430",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "440",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "450",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "460",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "470",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "480",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "490",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "500",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "510",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "520",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "530",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "540",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "550",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "560",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "570",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "580",
+          "name": "沖縄県",
+          "unit": null
+        },
+        {
+          "code": "590",
+          "name": "札幌市",
+          "unit": null
+        },
+        {
+          "code": "600",
+          "name": "仙台市",
+          "unit": null
+        },
+        {
+          "code": "610",
+          "name": "さいたま市",
+          "unit": null
+        },
+        {
+          "code": "620",
+          "name": "千葉市",
+          "unit": null
+        },
+        {
+          "code": "630",
+          "name": "川崎市",
+          "unit": null
+        },
+        {
+          "code": "640",
+          "name": "横浜市",
+          "unit": null
+        },
+        {
+          "code": "650",
+          "name": "相模原市",
+          "unit": null
+        },
+        {
+          "code": "660",
+          "name": "新潟市",
+          "unit": null
+        },
+        {
+          "code": "670",
+          "name": "静岡市",
+          "unit": null
+        },
+        {
+          "code": "680",
+          "name": "浜松市",
+          "unit": null
+        },
+        {
+          "code": "690",
+          "name": "名古屋市",
+          "unit": null
+        },
+        {
+          "code": "700",
+          "name": "京都市",
+          "unit": null
+        },
+        {
+          "code": "710",
+          "name": "大阪市",
+          "unit": null
+        },
+        {
+          "code": "720",
+          "name": "堺市",
+          "unit": null
+        },
+        {
+          "code": "730",
+          "name": "神戸市",
+          "unit": null
+        },
+        {
+          "code": "740",
+          "name": "岡山市",
+          "unit": null
+        },
+        {
+          "code": "750",
+          "name": "広島市",
+          "unit": null
+        },
+        {
+          "code": "760",
+          "name": "北九州市",
+          "unit": null
+        },
+        {
+          "code": "770",
+          "name": "福岡市",
+          "unit": null
+        },
+        {
+          "code": "780",
+          "name": "熊本市",
+          "unit": null
+        },
+        {
+          "code": "800",
+          "name": "石狩湾新港管理組合",
+          "unit": null
+        },
+        {
+          "code": "810",
+          "name": "苫小牧港管理組合",
+          "unit": null
+        },
+        {
+          "code": "820",
+          "name": "名古屋港管理組合",
+          "unit": null
+        },
+        {
+          "code": "830",
+          "name": "四日市港管理組合",
+          "unit": null
+        },
+        {
+          "code": "840",
+          "name": "境港管理組合",
+          "unit": null
+        },
+        {
+          "code": "850",
+          "name": "新居浜港務局",
+          "unit": null
+        },
+        {
+          "code": "860",
+          "name": "那覇港管理組合",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年度次)",
+      "valueCount": 3,
+      "sampleValues": [
+        {
+          "code": "2016100000",
+          "name": "2016年度",
+          "unit": null
+        },
+        {
+          "code": "2015100000",
+          "name": "2015年度",
+          "unit": null
+        },
+        {
+          "code": "2014100000",
+          "name": "2014年度",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

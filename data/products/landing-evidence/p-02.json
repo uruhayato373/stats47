@@ -87,7 +87,7 @@
           2015,
           2020
         ],
-        "retrievedAt": "2026-12-15T22:46:35.776Z",
+        "retrievedAt": "2026-12-30T07:48:20.336Z",
         "tableTitle": "Ｆ　労働",
         "rows": 5223,
         "areas": 1741,
@@ -127,7 +127,7 @@
             "status": "ok"
           }
         ],
-        "inputSha256": "667bc21a86d8bc50c10c6834b9b6d3fd108f5033264ba96b39693689322d1041"
+        "inputSha256": "449d693a15d3c53ff33f4be4dfffca7f76043d78b513abec7feb1e8667ead0f4"
       }
     ],
     "results": 1747,
@@ -144,12 +144,12 @@
       },
       {
         "file": "analysis.xlsx",
-        "sha256": "98bce8dedbf97a387665e43e3c5a1a7d3cadfe300da255981ea809852c676509",
-        "bytes": 255196
+        "sha256": "fa2f19013deba07cb54e10897680790d797de3312b66e6c80b1aca4e2a4e7f98",
+        "bytes": 255195
       },
       {
         "file": "SOURCES.csv",
-        "sha256": "089d505cae22b962617cff282792ed7bfa8061f1d1c161b2d32d13f834b1ead6",
+        "sha256": "a26681e23db7ee9e963eb6607013d77f0a9601d34dcced835d0ebc3b1a69f49e",
         "bytes": 721
       },
       {
@@ -194,7 +194,7 @@
       },
       {
         "file": "inputs/municipal-commuters.json",
-        "sha256": "667bc21a86d8bc50c10c6834b9b6d3fd108f5033264ba96b39693689322d1041",
+        "sha256": "449d693a15d3c53ff33f4be4dfffca7f76043d78b513abec7feb1e8667ead0f4",
         "bytes": 6560164
       },
       {
@@ -204,8 +204,8 @@
       },
       {
         "file": "analysis-pack.zip",
-        "sha256": "6d5318cb8c634e72f5a3ee7d95206550b6930cad3ff76cdf82a7370db0996d36",
-        "bytes": 855176
+        "sha256": "05dcd18a9fa52d1e7c89fec555769ddeca34abd1a33da0cda946806527dca778",
+        "bytes": 855169
       }
     ]
   },

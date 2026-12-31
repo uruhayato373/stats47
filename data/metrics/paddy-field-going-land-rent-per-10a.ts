@@ -1,0 +1,62 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const paddyFieldGoingLandRentPer10a: MetricConfig = {
+  "key": "paddy-field-going-land-rent-per-10a",
+  "title": "稲作の田の地代の相場",
+  "description": "水稲を作る田10a当たりの、その地域で実際に取り引きされている地代。",
+  "note": "米を販売する個別経営の農家を抽出した標本調査の平均で、調査対象が少ない県ほど値がぶれやすい。対象がほとんど無い県は値が無い。",
+  "unit": "円",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003423293",
+    "cdCat01": "043",
+    "displayName": "農業経営統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003423293"
+  },
+  "denominator": "none",
+  "surveyId": "agriculture-management-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290193",
+        "cdCat01": "1140",
+        "displayName": "農業経営統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290193"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2018,
+    "reason": "e-Statのデータベースに2018年より後の同じ形の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2016,
+      2018
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

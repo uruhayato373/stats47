@@ -1,0 +1,209 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const breadManufacturingIndustryEmployeeCount: MetricConfig = {
+  "key": "bread-manufacturing-industry-employee-count",
+  "title": "パン製造業の従業者数",
+  "description": "工業統計調査の産業分類「パン製造業」の事業所で働く人の数。",
+  "note": "従業者4人以上の事業所が対象。事業所は主に作っている品で1つの業種に分けている。値が伏せられた都道府県は順位に含まれない。",
+  "unit": "人",
+  "category": "miningindustry",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003448124",
+    "cdCat01": "18000000",
+    "cdCat02": "0971",
+    "areaRemap": "prefecture-code-offset-2",
+    "displayName": "工業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003448124"
+  },
+  "denominator": "none",
+  "surveyId": "industrial-statistics",
+  "supplementalSources": [
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003432912",
+        "cdCat01": "18000000",
+        "cdCat02": "0971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003432912"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "areaRemap": "prefecture-code-offset-2"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389997",
+        "cdCat01": "18000000",
+        "cdCat02": "0971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389997"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "areaRemap": "prefecture-code-offset-2"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003325926",
+        "cdCat01": "18000000",
+        "cdCat02": "0971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003325926"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "areaRemap": "prefecture-code-offset-2"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144200",
+        "cdCat01": "020000000",
+        "cdCat02": "0971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144200"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003135454",
+        "cdCat01": "020000000",
+        "cdCat02": "0971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003135454"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097984",
+        "cdCat01": "020000000",
+        "cdCat02": "971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097984"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094973",
+        "cdCat01": "020000000",
+        "cdCat02": "971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094973"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086637",
+        "cdCat01": "020000000",
+        "cdCat02": "971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086637"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031621",
+        "cdCat01": "020000000",
+        "cdCat02": "971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031621"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014166",
+        "cdCat01": "020000000",
+        "cdCat02": "971",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014166"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2007,
+      2008,
+      2009,
+      2010,
+      2012,
+      2013,
+      2014,
+      2017,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "人/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

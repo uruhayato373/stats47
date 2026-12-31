@@ -18,13 +18,33 @@ export const foreignPopulationVietnam: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003445246"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004066065",
+        "cdCat02": "106",
+        "cdTab": "2025_01",
+        "cdCat01": "0",
+        "cdCat03": "00",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004066065"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "census",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2020,
+      2025
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

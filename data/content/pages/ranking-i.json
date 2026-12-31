@@ -1,0 +1,5021 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:ice-cream-price",
+      "kind": "ranking",
+      "key": "ice-cream-price",
+      "title": "アイスクリームの価格",
+      "href": "/ranking/ice-cream-price",
+      "published": false
+    },
+    {
+      "id": "ranking:ice-cream-producer-establishment-count",
+      "kind": "ranking",
+      "key": "ice-cream-producer-establishment-count",
+      "title": "アイスクリームの生産事業所数",
+      "href": "/ranking/ice-cream-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ice-cream-shipment-value",
+      "kind": "ranking",
+      "key": "ice-cream-shipment-value",
+      "title": "アイスクリームの出荷額",
+      "href": "/ranking/ice-cream-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ice-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "ice-manufacturing-employee-count",
+      "title": "製氷業の従業者数",
+      "href": "/ranking/ice-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ice-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "ice-manufacturing-establishment-count",
+      "title": "製氷業の事業所数",
+      "href": "/ranking/ice-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:icecream-consumption-expenditure",
+      "kind": "ranking",
+      "key": "icecream-consumption-expenditure",
+      "title": "アイスクリーム・シャーベット消費支出額",
+      "href": "/ranking/icecream-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-capital-investment",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-capital-investment",
+      "title": "情報通信機械製造業の設備投資額",
+      "href": "/ranking/ict-equipment-manufacturing-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-cash-wages",
+      "title": "情報通信機械製造業の現金給与総額",
+      "href": "/ranking/ict-equipment-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-employee-count",
+      "title": "情報通信機械製造業の従業者数",
+      "href": "/ranking/ict-equipment-manufacturing-employee-count",
+      "published": true
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-establishment-count",
+      "title": "情報通信機械製造業の事業所数",
+      "href": "/ranking/ict-equipment-manufacturing-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-raw-material-cost",
+      "title": "情報通信機械製造業の原材料使用額",
+      "href": "/ranking/ict-equipment-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-shipment-amount",
+      "title": "情報通信機械製造業の出荷額",
+      "href": "/ranking/ict-equipment-manufacturing-shipment-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:ict-equipment-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "ict-equipment-manufacturing-value-added",
+      "title": "情報通信機械製造業の付加価値額",
+      "href": "/ranking/ict-equipment-manufacturing-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:ict-equipment-repair-sales",
+      "kind": "ranking",
+      "key": "ict-equipment-repair-sales",
+      "title": "情報通信機器の修理の年間売上高",
+      "href": "/ranking/ict-equipment-repair-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:icu-bed-count",
+      "kind": "ranking",
+      "key": "icu-bed-count",
+      "title": "ICUの病床数",
+      "href": "/ranking/icu-bed-count",
+      "published": true
+    },
+    {
+      "id": "ranking:idiopathic-dilated-cardiomyopathy-recipient-count",
+      "kind": "ranking",
+      "key": "idiopathic-dilated-cardiomyopathy-recipient-count",
+      "title": "特発性拡張型心筋症の受給者数",
+      "href": "/ranking/idiopathic-dilated-cardiomyopathy-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:idiopathic-femoral-head-necrosis-recipient-count",
+      "kind": "ranking",
+      "key": "idiopathic-femoral-head-necrosis-recipient-count",
+      "title": "特発性大腿骨頭壊死症の受給者数",
+      "href": "/ranking/idiopathic-femoral-head-necrosis-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:idiopathic-interstitial-pneumonia-recipient-count",
+      "kind": "ranking",
+      "key": "idiopathic-interstitial-pneumonia-recipient-count",
+      "title": "特発性間質性肺炎の受給者数",
+      "href": "/ranking/idiopathic-interstitial-pneumonia-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:iga-nephropathy-recipient-count",
+      "kind": "ranking",
+      "key": "iga-nephropathy-recipient-count",
+      "title": "IgA腎症の受給者数",
+      "href": "/ranking/iga-nephropathy-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:ih-cooking-heater-household-ownership-rate",
+      "kind": "ranking",
+      "key": "ih-cooking-heater-household-ownership-rate",
+      "title": "IHクッキングヒーターの普及率",
+      "href": "/ranking/ih-cooking-heater-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:ikebana-tea-school-establishments",
+      "kind": "ranking",
+      "key": "ikebana-tea-school-establishments",
+      "title": "生け花・茶道の教室の数",
+      "href": "/ranking/ikebana-tea-school-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:ikebana-tea-school-sales",
+      "kind": "ranking",
+      "key": "ikebana-tea-school-sales",
+      "title": "生け花・茶道の教室の年間売上高",
+      "href": "/ranking/ikebana-tea-school-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:ikebana-tea-school-workers",
+      "kind": "ranking",
+      "key": "ikebana-tea-school-workers",
+      "title": "生け花・茶道の教室で働く人の数",
+      "href": "/ranking/ikebana-tea-school-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:ikura-price",
+      "kind": "ranking",
+      "key": "ikura-price",
+      "title": "いくらの価格",
+      "href": "/ranking/ikura-price",
+      "published": true
+    },
+    {
+      "id": "ranking:illegal-dumping-complaints-bulky-waste-count",
+      "kind": "ranking",
+      "key": "illegal-dumping-complaints-bulky-waste-count",
+      "title": "粗大ごみの不法投棄の苦情件数",
+      "href": "/ranking/illegal-dumping-complaints-bulky-waste-count",
+      "published": false
+    },
+    {
+      "id": "ranking:illegal-dumping-complaints-kitchen-garbage-count",
+      "kind": "ranking",
+      "key": "illegal-dumping-complaints-kitchen-garbage-count",
+      "title": "家庭の生ごみの不法投棄の苦情件数",
+      "href": "/ranking/illegal-dumping-complaints-kitchen-garbage-count",
+      "published": false
+    },
+    {
+      "id": "ranking:illegal-dumping-complaints-scrap-metal-count",
+      "kind": "ranking",
+      "key": "illegal-dumping-complaints-scrap-metal-count",
+      "title": "金属くずの不法投棄の苦情件数",
+      "href": "/ranking/illegal-dumping-complaints-scrap-metal-count",
+      "published": false
+    },
+    {
+      "id": "ranking:illegal-dumping-complaints-unburnable-waste-count",
+      "kind": "ranking",
+      "key": "illegal-dumping-complaints-unburnable-waste-count",
+      "title": "焼却に向かないごみの不法投棄の苦情件数",
+      "href": "/ranking/illegal-dumping-complaints-unburnable-waste-count",
+      "published": false
+    },
+    {
+      "id": "ranking:illegal-dumping-complaints-waste-oil-acid-count",
+      "kind": "ranking",
+      "key": "illegal-dumping-complaints-waste-oil-acid-count",
+      "title": "廃油・廃酸の不法投棄の苦情件数",
+      "href": "/ranking/illegal-dumping-complaints-waste-oil-acid-count",
+      "published": false
+    },
+    {
+      "id": "ranking:immigration-control-act-referral-count",
+      "kind": "ranking",
+      "key": "immigration-control-act-referral-count",
+      "title": "出入国管理及び難民認定法の送致件数",
+      "href": "/ranking/immigration-control-act-referral-count",
+      "published": true
+    },
+    {
+      "id": "ranking:immigration-control-act-referral-persons",
+      "kind": "ranking",
+      "key": "immigration-control-act-referral-persons",
+      "title": "出入国管理及び難民認定法の送致人員",
+      "href": "/ranking/immigration-control-act-referral-persons",
+      "published": true
+    },
+    {
+      "id": "ranking:immune-thrombocytopenia-recipient-count",
+      "kind": "ranking",
+      "key": "immune-thrombocytopenia-recipient-count",
+      "title": "特発性血小板減少性紫斑病の受給者数",
+      "href": "/ranking/immune-thrombocytopenia-recipient-count",
+      "published": true
+    },
+    {
+      "id": "ranking:import-container-throughput",
+      "kind": "ranking",
+      "key": "import-container-throughput",
+      "title": "輸入コンテナの取扱個数",
+      "href": "/ranking/import-container-throughput",
+      "published": false
+    },
+    {
+      "id": "ranking:important-crime-arrestee-count",
+      "kind": "ranking",
+      "key": "important-crime-arrestee-count",
+      "title": "重要犯罪（殺人・強盗・放火など）の検挙人員",
+      "href": "/ranking/important-crime-arrestee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:important-crime-clearance-count",
+      "kind": "ranking",
+      "key": "important-crime-clearance-count",
+      "title": "重要犯罪（殺人・強盗・放火など）の検挙件数",
+      "href": "/ranking/important-crime-clearance-count",
+      "published": false
+    },
+    {
+      "id": "ranking:important-crime-clearance-rate",
+      "kind": "ranking",
+      "key": "important-crime-clearance-rate",
+      "title": "重要犯罪（殺人・強盗・放火など）の検挙率",
+      "href": "/ranking/important-crime-clearance-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:important-crime-recognized-count",
+      "kind": "ranking",
+      "key": "important-crime-recognized-count",
+      "title": "重要犯罪（殺人・強盗・放火など）の認知件数",
+      "href": "/ranking/important-crime-recognized-count",
+      "published": false
+    },
+    {
+      "id": "ranking:important-cultural-property-count",
+      "kind": "ranking",
+      "key": "important-cultural-property-count",
+      "title": "重要文化財の件数",
+      "href": "/ranking/important-cultural-property-count",
+      "published": true
+    },
+    {
+      "id": "ranking:important-intangible-folk-cultural-property-count",
+      "kind": "ranking",
+      "key": "important-intangible-folk-cultural-property-count",
+      "title": "重要無形民俗文化財の件数",
+      "href": "/ranking/important-intangible-folk-cultural-property-count",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-beef-loin-100g-price",
+      "kind": "ranking",
+      "key": "imported-beef-loin-100g-price",
+      "title": "輸入牛ロース肉の価格",
+      "href": "/ranking/imported-beef-loin-100g-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-beer-price",
+      "kind": "ranking",
+      "key": "imported-beer-price",
+      "title": "輸入ビールの価格",
+      "href": "/ranking/imported-beer-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-broccoli-1kg-price",
+      "kind": "ranking",
+      "key": "imported-broccoli-1kg-price",
+      "title": "輸入ブロッコリーの価格",
+      "href": "/ranking/imported-broccoli-1kg-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-car-household-ownership-rate",
+      "kind": "ranking",
+      "key": "imported-car-household-ownership-rate",
+      "title": "輸入車を持つ世帯の割合",
+      "href": "/ranking/imported-car-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-chicken-thigh-price",
+      "kind": "ranking",
+      "key": "imported-chicken-thigh-price",
+      "title": "輸入鶏もも肉の価格",
+      "href": "/ranking/imported-chicken-thigh-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-cooking-pot-price",
+      "kind": "ranking",
+      "key": "imported-cooking-pot-price",
+      "title": "輸入鍋の価格",
+      "href": "/ranking/imported-cooking-pot-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-electric-shaver-price",
+      "kind": "ranking",
+      "key": "imported-electric-shaver-price",
+      "title": "輸入電気かみそりの価格",
+      "href": "/ranking/imported-electric-shaver-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-golf-club-price",
+      "kind": "ranking",
+      "key": "imported-golf-club-price",
+      "title": "輸入ゴルフクラブの価格",
+      "href": "/ranking/imported-golf-club-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-necktie-price",
+      "kind": "ranking",
+      "key": "imported-necktie-price",
+      "title": "輸入ネクタイの価格",
+      "href": "/ranking/imported-necktie-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-roundwood-volume",
+      "kind": "ranking",
+      "key": "imported-roundwood-volume",
+      "title": "工場に入る輸入丸太の量",
+      "href": "/ranking/imported-roundwood-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-shiitake-100g-price",
+      "kind": "ranking",
+      "key": "imported-shiitake-100g-price",
+      "title": "輸入生しいたけの価格",
+      "href": "/ranking/imported-shiitake-100g-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-spaghetti-price",
+      "kind": "ranking",
+      "key": "imported-spaghetti-price",
+      "title": "輸入スパゲッティの価格",
+      "href": "/ranking/imported-spaghetti-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-tennis-racket-price",
+      "kind": "ranking",
+      "key": "imported-tennis-racket-price",
+      "title": "輸入テニスラケットの価格",
+      "href": "/ranking/imported-tennis-racket-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-tv-14-price",
+      "kind": "ranking",
+      "key": "imported-tv-14-price",
+      "title": "輸入品の14型テレビの価格",
+      "href": "/ranking/imported-tv-14-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-whisky-price",
+      "kind": "ranking",
+      "key": "imported-whisky-price",
+      "title": "輸入ウイスキーの価格",
+      "href": "/ranking/imported-whisky-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-wine-price",
+      "kind": "ranking",
+      "key": "imported-wine-price",
+      "title": "輸入ワインの価格",
+      "href": "/ranking/imported-wine-price",
+      "published": true
+    },
+    {
+      "id": "ranking:imported-wood-pellet-energy-use",
+      "kind": "ranking",
+      "key": "imported-wood-pellet-energy-use",
+      "title": "燃料に使う輸入の木質ペレットの量",
+      "href": "/ranking/imported-wood-pellet-energy-use",
+      "published": false
+    },
+    {
+      "id": "ranking:imported-wristwatch-price",
+      "kind": "ranking",
+      "key": "imported-wristwatch-price",
+      "title": "輸入腕時計の価格",
+      "href": "/ranking/imported-wristwatch-price",
+      "published": false
+    },
+    {
+      "id": "ranking:imprisonment-suspended-sentence-rate",
+      "kind": "ranking",
+      "key": "imprisonment-suspended-sentence-rate",
+      "title": "懲役刑に執行猶予が付いた割合",
+      "href": "/ranking/imprisonment-suspended-sentence-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:in-hospital-midwifery-rate-hospital",
+      "kind": "ranking",
+      "key": "in-hospital-midwifery-rate-hospital",
+      "title": "分娩を扱う病院のうち院内助産がある割合",
+      "href": "/ranking/in-hospital-midwifery-rate-hospital",
+      "published": false
+    },
+    {
+      "id": "ranking:in-law-relationship-termination-notification-count",
+      "kind": "ranking",
+      "key": "in-law-relationship-termination-notification-count",
+      "title": "姻族関係終了の届出件数",
+      "href": "/ranking/in-law-relationship-termination-notification-count",
+      "published": false
+    },
+    {
+      "id": "ranking:in-pref-university-entrance-ratio-by-highschool-origin",
+      "kind": "ranking",
+      "key": "in-pref-university-entrance-ratio-by-highschool-origin",
+      "title": "県内大学入学者割合",
+      "href": "/ranking/in-pref-university-entrance-ratio-by-highschool-origin",
+      "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-building-prime-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-building-prime-completed-construction",
+      "title": "県内で施工された建築工事の元請完成工事高",
+      "href": "/ranking/in-prefecture-building-prime-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-civil-engineering-prime-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-civil-engineering-prime-completed-construction",
+      "title": "県内で施工された土木工事の元請完成工事高",
+      "href": "/ranking/in-prefecture-civil-engineering-prime-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-employed-people-ratio",
+      "kind": "ranking",
+      "key": "in-prefecture-employed-people-ratio",
+      "title": "県内就業者比率",
+      "href": "/ranking/in-prefecture-employed-people-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-graduates-entering-in-prefecture-junior-college",
+      "kind": "ranking",
+      "key": "in-prefecture-graduates-entering-in-prefecture-junior-college",
+      "title": "当該県の高校出身者で当該県の短期大学入学者数",
+      "href": "/ranking/in-prefecture-graduates-entering-in-prefecture-junior-college",
+      "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-graduates-entering-in-prefecture-university",
+      "kind": "ranking",
+      "key": "in-prefecture-graduates-entering-in-prefecture-university",
+      "title": "当該県の高校出身者で当該県の大学入学者数",
+      "href": "/ranking/in-prefecture-graduates-entering-in-prefecture-university",
+      "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-graduates-entering-other-prefecture-junior-college",
+      "kind": "ranking",
+      "key": "in-prefecture-graduates-entering-other-prefecture-junior-college",
+      "title": "当該県の高校出身者で他県の短期大学入学者数",
+      "href": "/ranking/in-prefecture-graduates-entering-other-prefecture-junior-college",
+      "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-graduates-entering-other-prefecture-university",
+      "kind": "ranking",
+      "key": "in-prefecture-graduates-entering-other-prefecture-university",
+      "title": "当該県の高校出身者で他県の大学入学者数",
+      "href": "/ranking/in-prefecture-graduates-entering-other-prefecture-university",
+      "published": true
+    },
+    {
+      "id": "ranking:in-prefecture-machinery-installation-prime-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-machinery-installation-prime-completed-construction",
+      "title": "県内で施工された機械装置などの工事の元請完成工事高",
+      "href": "/ranking/in-prefecture-machinery-installation-prime-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-prime-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-prime-completed-construction",
+      "title": "県内で施工された元請完成工事高",
+      "href": "/ranking/in-prefecture-prime-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-private-client-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-private-client-completed-construction",
+      "title": "県内で施工された民間発注の元請工事高",
+      "href": "/ranking/in-prefecture-private-client-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-public-civil-engineering-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-public-civil-engineering-completed-construction",
+      "title": "県内で施工された公共の土木工事の元請完成工事高",
+      "href": "/ranking/in-prefecture-public-civil-engineering-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-public-client-completed-construction",
+      "kind": "ranking",
+      "key": "in-prefecture-public-client-completed-construction",
+      "title": "県内で施工された公共発注の元請工事高",
+      "href": "/ranking/in-prefecture-public-client-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-public-construction-share",
+      "kind": "ranking",
+      "key": "in-prefecture-public-construction-share",
+      "title": "県内の元請工事に占める公共工事の割合",
+      "href": "/ranking/in-prefecture-public-construction-share",
+      "published": false
+    },
+    {
+      "id": "ranking:in-prefecture-working-contractor-count",
+      "kind": "ranking",
+      "key": "in-prefecture-working-contractor-count",
+      "title": "県内で工事を施工した建設業者の数",
+      "href": "/ranking/in-prefecture-working-contractor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:in-school-rice-cooking-rate",
+      "kind": "ranking",
+      "key": "in-school-rice-cooking-rate",
+      "title": "ご飯を自校で炊く学校の割合",
+      "href": "/ranking/in-school-rice-cooking-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:inari-sushi-price",
+      "kind": "ranking",
+      "key": "inari-sushi-price",
+      "title": "いなりずしの価格",
+      "href": "/ranking/inari-sushi-price",
+      "published": true
+    },
+    {
+      "id": "ranking:inbound-travel-consumption-by-destination",
+      "kind": "ranking",
+      "key": "inbound-travel-consumption-by-destination",
+      "title": "訪日外国人旅行者の県内消費額",
+      "href": "/ranking/inbound-travel-consumption-by-destination",
+      "published": true
+    },
+    {
+      "id": "ranking:inbound-travel-spending-per-visitor-by-destination",
+      "kind": "ranking",
+      "key": "inbound-travel-spending-per-visitor-by-destination",
+      "title": "訪日外国人1人の県内消費額",
+      "href": "/ranking/inbound-travel-spending-per-visitor-by-destination",
+      "published": true
+    },
+    {
+      "id": "ranking:inbound-visit-sample-by-destination",
+      "kind": "ranking",
+      "key": "inbound-visit-sample-by-destination",
+      "title": "訪日外国人の県別訪問回答数",
+      "href": "/ranking/inbound-visit-sample-by-destination",
+      "published": true
+    },
+    {
+      "id": "ranking:inbound-visitors-by-destination",
+      "kind": "ranking",
+      "key": "inbound-visitors-by-destination",
+      "title": "訪日外国人の都道府県別訪問者数",
+      "href": "/ranking/inbound-visitors-by-destination",
+      "published": true
+    },
+    {
+      "id": "ranking:income-from-outside-prefecture-nominal-h17",
+      "kind": "ranking",
+      "key": "income-from-outside-prefecture-nominal-h17",
+      "title": "県外からの所得",
+      "href": "/ranking/income-from-outside-prefecture-nominal-h17",
+      "published": true
+    },
+    {
+      "id": "ranking:income-from-outside-prefecture-nominal-h23",
+      "kind": "ranking",
+      "key": "income-from-outside-prefecture-nominal-h23",
+      "title": "県外からの所得",
+      "href": "/ranking/income-from-outside-prefecture-nominal-h23",
+      "published": true
+    },
+    {
+      "id": "ranking:income-from-outside-prefecture-real",
+      "kind": "ranking",
+      "key": "income-from-outside-prefecture-real",
+      "title": "県外からの所得",
+      "href": "/ranking/income-from-outside-prefecture-real",
+      "published": true
+    },
+    {
+      "id": "ranking:indecent-assault-arrestee-count",
+      "kind": "ranking",
+      "key": "indecent-assault-arrestee-count",
+      "title": "強制わいせつの検挙人員",
+      "href": "/ranking/indecent-assault-arrestee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:indecent-assault-clearance-count",
+      "kind": "ranking",
+      "key": "indecent-assault-clearance-count",
+      "title": "強制わいせつの検挙件数",
+      "href": "/ranking/indecent-assault-clearance-count",
+      "published": false
+    },
+    {
+      "id": "ranking:indecent-assault-clearance-rate",
+      "kind": "ranking",
+      "key": "indecent-assault-clearance-rate",
+      "title": "強制わいせつの検挙率",
+      "href": "/ranking/indecent-assault-clearance-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:indecent-assault-recognized-count",
+      "kind": "ranking",
+      "key": "indecent-assault-recognized-count",
+      "title": "強制わいせつの認知件数",
+      "href": "/ranking/indecent-assault-recognized-count",
+      "published": false
+    },
+    {
+      "id": "ranking:indecent-assault-suspect-received-count",
+      "kind": "ranking",
+      "key": "indecent-assault-suspect-received-count",
+      "title": "不同意わいせつ事件で検察が受理した人員",
+      "href": "/ranking/indecent-assault-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-assistance-cost-prefecture",
+      "kind": "ranking",
+      "key": "independent-assistance-cost-prefecture",
+      "title": "県独自の扶助費",
+      "href": "/ranking/independent-assistance-cost-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-construction-expense-prefecture",
+      "kind": "ranking",
+      "key": "independent-construction-expense-prefecture",
+      "title": "国の補助を受けない建設事業費",
+      "href": "/ranking/independent-construction-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-disaster-recovery-site-count",
+      "kind": "ranking",
+      "key": "independent-disaster-recovery-site-count",
+      "title": "国の補助を受けずに行う災害復旧の箇所数",
+      "href": "/ranking/independent-disaster-recovery-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-disaster-recovery-spending",
+      "kind": "ranking",
+      "key": "independent-disaster-recovery-spending",
+      "title": "国の補助を受けずに行う災害復旧の支出額",
+      "href": "/ranking/independent-disaster-recovery-spending",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-agriculture",
+      "kind": "ranking",
+      "key": "independent-grant-agriculture",
+      "title": "県独自の農林水産業関係の補助金",
+      "href": "/ranking/independent-grant-agriculture",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-civil-works",
+      "kind": "ranking",
+      "key": "independent-grant-civil-works",
+      "title": "県独自の土木関係の補助金",
+      "href": "/ranking/independent-grant-civil-works",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-commerce-industry",
+      "kind": "ranking",
+      "key": "independent-grant-commerce-industry",
+      "title": "県独自の商工関係の補助金",
+      "href": "/ranking/independent-grant-commerce-industry",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-education",
+      "kind": "ranking",
+      "key": "independent-grant-education",
+      "title": "県独自の教育関係の補助金",
+      "href": "/ranking/independent-grant-education",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-general-affairs",
+      "kind": "ranking",
+      "key": "independent-grant-general-affairs",
+      "title": "県独自の総務関係の補助金",
+      "href": "/ranking/independent-grant-general-affairs",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-health",
+      "kind": "ranking",
+      "key": "independent-grant-health",
+      "title": "県独自の衛生関係の補助金",
+      "href": "/ranking/independent-grant-health",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-total-prefecture",
+      "kind": "ranking",
+      "key": "independent-grant-total-prefecture",
+      "title": "県独自の補助金",
+      "href": "/ranking/independent-grant-total-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-grant-welfare",
+      "kind": "ranking",
+      "key": "independent-grant-welfare",
+      "title": "県独自の福祉関係の補助金",
+      "href": "/ranking/independent-grant-welfare",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-medical-assistance-cost-prefecture",
+      "kind": "ranking",
+      "key": "independent-medical-assistance-cost-prefecture",
+      "title": "県独自の医療費助成の額",
+      "href": "/ranking/independent-medical-assistance-cost-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-project-bond-balance-prefecture",
+      "kind": "ranking",
+      "key": "independent-project-bond-balance-prefecture",
+      "title": "県独自の事業のために借りた地方債の残高",
+      "href": "/ranking/independent-project-bond-balance-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-retailer-share-of-consumption",
+      "kind": "ranking",
+      "key": "independent-retailer-share-of-consumption",
+      "title": "個人商店などの一般小売店で買う割合",
+      "href": "/ranking/independent-retailer-share-of-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:independent-revenue-prefecture",
+      "kind": "ranking",
+      "key": "independent-revenue-prefecture",
+      "title": "自主財源額",
+      "href": "/ranking/independent-revenue-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:indian-guest-nights",
+      "kind": "ranking",
+      "key": "indian-guest-nights",
+      "title": "インドからの延べ宿泊者数",
+      "href": "/ranking/indian-guest-nights",
+      "published": false
+    },
+    {
+      "id": "ranking:individual-car-lease-contract-vehicle-count",
+      "kind": "ranking",
+      "key": "individual-car-lease-contract-vehicle-count",
+      "title": "個人向けカーリースの年間契約台数",
+      "href": "/ranking/individual-car-lease-contract-vehicle-count",
+      "published": false
+    },
+    {
+      "id": "ranking:individual-car-lease-share",
+      "kind": "ranking",
+      "key": "individual-car-lease-share",
+      "title": "カーリースの契約台数に占める個人向けの割合",
+      "href": "/ranking/individual-car-lease-share",
+      "published": false
+    },
+    {
+      "id": "ranking:individual-client-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "individual-client-building-floor-area-starts",
+      "title": "個人が建築主の建物の着工床面積",
+      "href": "/ranking/individual-client-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:individual-enterprise-tax-revenue",
+      "kind": "ranking",
+      "key": "individual-enterprise-tax-revenue",
+      "title": "個人事業税の収入額",
+      "href": "/ranking/individual-enterprise-tax-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:individual-evacuation-plan-coverage-rate",
+      "kind": "ranking",
+      "key": "individual-evacuation-plan-coverage-rate",
+      "title": "個別避難計画の作成率",
+      "href": "/ranking/individual-evacuation-plan-coverage-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:individual-evacuation-plan-covered-persons",
+      "kind": "ranking",
+      "key": "individual-evacuation-plan-covered-persons",
+      "title": "個別避難計画が作成された人数",
+      "href": "/ranking/individual-evacuation-plan-covered-persons",
+      "published": true
+    },
+    {
+      "id": "ranking:individual-evacuation-plan-listed-persons",
+      "kind": "ranking",
+      "key": "individual-evacuation-plan-listed-persons",
+      "title": "避難行動要支援者名簿の掲載人数",
+      "href": "/ranking/individual-evacuation-plan-listed-persons",
+      "published": true
+    },
+    {
+      "id": "ranking:indonesian-guest-nights",
+      "kind": "ranking",
+      "key": "indonesian-guest-nights",
+      "title": "インドネシアからの延べ宿泊者数",
+      "href": "/ranking/indonesian-guest-nights",
+      "published": false
+    },
+    {
+      "id": "ranking:indoor-clock-price",
+      "kind": "ranking",
+      "key": "indoor-clock-price",
+      "title": "室内用の時計の価格",
+      "href": "/ranking/indoor-clock-price",
+      "published": false
+    },
+    {
+      "id": "ranking:induced-housing-standard-households",
+      "kind": "ranking",
+      "key": "induced-housing-standard-households",
+      "title": "誘導居住面積水準以上の主世帯数",
+      "href": "/ranking/induced-housing-standard-households",
+      "published": true
+    },
+    {
+      "id": "ranking:induced-stillbirth-rate",
+      "kind": "ranking",
+      "key": "induced-stillbirth-rate",
+      "title": "人工死産率",
+      "href": "/ranking/induced-stillbirth-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:induction-cooker-price",
+      "kind": "ranking",
+      "key": "induction-cooker-price",
+      "title": "電磁調理器の価格",
+      "href": "/ranking/induction-cooker-price",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-and-quasi-industrial-area",
+      "kind": "ranking",
+      "key": "industrial-and-quasi-industrial-area",
+      "title": "工業・準工業地域面積",
+      "href": "/ranking/industrial-and-quasi-industrial-area",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-and-semi-industrial-area-ratio",
+      "kind": "ranking",
+      "key": "industrial-and-semi-industrial-area-ratio",
+      "title": "工業・準工業地域面積比率",
+      "href": "/ranking/industrial-and-semi-industrial-area-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-building-planned-construction-cost",
+      "kind": "ranking",
+      "key": "industrial-building-planned-construction-cost",
+      "title": "産業用建築物の工事費予定額",
+      "href": "/ranking/industrial-building-planned-construction-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-building-wooden-floor-area-share",
+      "kind": "ranking",
+      "key": "industrial-building-wooden-floor-area-share",
+      "title": "住宅以外の産業用建築物の木造の割合",
+      "href": "/ranking/industrial-building-wooden-floor-area-share",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-chemicals-seaborne-cargo",
+      "kind": "ranking",
+      "key": "industrial-chemicals-seaborne-cargo",
+      "title": "化学薬品の海上出入貨物量",
+      "href": "/ranking/industrial-chemicals-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-crop-cooperative-corporation-count",
+      "kind": "ranking",
+      "key": "industrial-crop-cooperative-corporation-count",
+      "title": "茶やこんにゃくなどの工芸作物の農事組合法人の数",
+      "href": "/ranking/industrial-crop-cooperative-corporation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-crop-main-farm-entity-count",
+      "kind": "ranking",
+      "key": "industrial-crop-main-farm-entity-count",
+      "title": "茶やさとうきびなどの工芸作物が稼ぎ頭の農業経営体の数",
+      "href": "/ranking/industrial-crop-main-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-crop-output-national-share",
+      "kind": "ranking",
+      "key": "industrial-crop-output-national-share",
+      "title": "工芸農作物の産出額の全国シェア",
+      "href": "/ranking/industrial-crop-output-national-share",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-crop-share-of-agricultural-output",
+      "kind": "ranking",
+      "key": "industrial-crop-share-of-agricultural-output",
+      "title": "農業産出額に占める工芸農作物の割合",
+      "href": "/ranking/industrial-crop-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-design-sales",
+      "kind": "ranking",
+      "key": "industrial-design-sales",
+      "title": "工業デザインの年間売上高",
+      "href": "/ranking/industrial-design-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-district-area",
+      "kind": "ranking",
+      "key": "industrial-district-area",
+      "title": "工業地域面積",
+      "href": "/ranking/industrial-district-area",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-district-retail-sales-share",
+      "kind": "ranking",
+      "key": "industrial-district-retail-sales-share",
+      "title": "小売の販売額に占める工業地区の店の割合",
+      "href": "/ranking/industrial-district-retail-sales-share",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-education-allowance-education-prefecture",
+      "kind": "ranking",
+      "key": "industrial-education-allowance-education-prefecture",
+      "title": "教育公務員（教員など） 産業教育手当",
+      "href": "/ranking/industrial-education-allowance-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-electrical-equipment-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "industrial-electrical-equipment-manufacturing-employee-count",
+      "title": "電気溶接機・エンジン電装品などの製造業の従業者数",
+      "href": "/ranking/industrial-electrical-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-electrical-equipment-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-electrical-equipment-manufacturing-establishment-count",
+      "title": "電気溶接機・エンジン電装品などの製造業の事業所数",
+      "href": "/ranking/industrial-electrical-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-electrical-wholesale-establishments",
+      "kind": "ranking",
+      "key": "industrial-electrical-wholesale-establishments",
+      "title": "産業用の電気機器の卸売事業所の数",
+      "href": "/ranking/industrial-electrical-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-electrical-wholesale-sales",
+      "kind": "ranking",
+      "key": "industrial-electrical-wholesale-sales",
+      "title": "産業用の電気機器の卸売の年間販売額",
+      "href": "/ranking/industrial-electrical-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-electrical-wholesale-workers",
+      "kind": "ranking",
+      "key": "industrial-electrical-wholesale-workers",
+      "title": "産業用の電気機器の卸売事業所で働く人の数",
+      "href": "/ranking/industrial-electrical-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-equipment-rental-sales",
+      "kind": "ranking",
+      "key": "industrial-equipment-rental-sales",
+      "title": "建設機械など産業用機械のレンタル・リース業の年間売上高",
+      "href": "/ranking/industrial-equipment-rental-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-exclusive-area-ratio",
+      "kind": "ranking",
+      "key": "industrial-exclusive-area-ratio",
+      "title": "工業専用地域面積比率",
+      "href": "/ranking/industrial-exclusive-area-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-instrument-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "industrial-instrument-manufacturing-industry-employee-count",
+      "title": "工業計器製造業の従業者数",
+      "href": "/ranking/industrial-instrument-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-instrument-part-producer-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-instrument-part-producer-establishment-count",
+      "title": "工業計器の部分品の生産事業所数",
+      "href": "/ranking/industrial-instrument-part-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-land-price",
+      "kind": "ranking",
+      "key": "industrial-land-price",
+      "title": "標準価格",
+      "href": "/ranking/industrial-land-price",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-land-price-change-rate",
+      "kind": "ranking",
+      "key": "industrial-land-price-change-rate",
+      "title": "標準価格変動率（工業地）",
+      "href": "/ranking/industrial-land-price-change-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-machinery-assembler-annual-income",
+      "kind": "ranking",
+      "key": "industrial-machinery-assembler-annual-income",
+      "title": "はん用・生産用・業務用機械の組立作業者の平均年収",
+      "href": "/ranking/industrial-machinery-assembler-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-machinery-inspector-count",
+      "kind": "ranking",
+      "key": "industrial-machinery-inspector-count",
+      "title": "産業機械などの検査の仕事をする人の人数",
+      "href": "/ranking/industrial-machinery-inspector-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-lease-contract-amount",
+      "kind": "ranking",
+      "key": "industrial-machinery-lease-contract-amount",
+      "title": "産業用機械・設備全体のリース契約高",
+      "href": "/ranking/industrial-machinery-lease-contract-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-employee-count",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-employee-count",
+      "title": "産業用機械のリース・レンタル業の従業者数",
+      "href": "/ranking/industrial-machinery-leasing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-establishment-count",
+      "title": "産業用機械のリース・レンタル業の事業所数",
+      "href": "/ranking/industrial-machinery-leasing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-industry-female-worker-rate",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-industry-female-worker-rate",
+      "title": "産業用機械のリース・レンタル業で働く人のうち女性の割合",
+      "href": "/ranking/industrial-machinery-leasing-industry-female-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-industry-operating-expenses",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-industry-operating-expenses",
+      "title": "産業用機械のリース・レンタル業の年間営業費用",
+      "href": "/ranking/industrial-machinery-leasing-industry-operating-expenses",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-industry-part-time-worker-rate",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-industry-part-time-worker-rate",
+      "title": "産業用機械のリース・レンタル業で働く人のうちパート・アルバイトの割合",
+      "href": "/ranking/industrial-machinery-leasing-industry-part-time-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-industry-sales-per-establishment",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-industry-sales-per-establishment",
+      "title": "産業用機械のリース・レンタル業の1事業所当たりの年間売上高",
+      "href": "/ranking/industrial-machinery-leasing-industry-sales-per-establishment",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-leasing-industry-sales-per-worker",
+      "kind": "ranking",
+      "key": "industrial-machinery-leasing-industry-sales-per-worker",
+      "title": "産業用機械のリース・レンタル業の従業者1人当たりの年間売上高",
+      "href": "/ranking/industrial-machinery-leasing-industry-sales-per-worker",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-mechanic-count",
+      "kind": "ranking",
+      "key": "industrial-machinery-mechanic-count",
+      "title": "産業機械などの整備・修理の仕事をする人の人数",
+      "href": "/ranking/industrial-machinery-mechanic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-rental-sales",
+      "kind": "ranking",
+      "key": "industrial-machinery-rental-sales",
+      "title": "産業用機械・設備全体のレンタル売上高",
+      "href": "/ranking/industrial-machinery-rental-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-seaborne-cargo",
+      "kind": "ranking",
+      "key": "industrial-machinery-seaborne-cargo",
+      "title": "産業機械の海上出入貨物量",
+      "href": "/ranking/industrial-machinery-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-wholesale-establishments",
+      "kind": "ranking",
+      "key": "industrial-machinery-wholesale-establishments",
+      "title": "産業機械の卸売事業所の数",
+      "href": "/ranking/industrial-machinery-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-wholesale-sales",
+      "kind": "ranking",
+      "key": "industrial-machinery-wholesale-sales",
+      "title": "産業機械の卸売の年間販売額",
+      "href": "/ranking/industrial-machinery-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-machinery-wholesale-workers",
+      "kind": "ranking",
+      "key": "industrial-machinery-wholesale-workers",
+      "title": "産業機械の卸売事業所で働く人の数",
+      "href": "/ranking/industrial-machinery-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-model-pattern-producer-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-model-pattern-producer-establishment-count",
+      "title": "工業用模型の生産事業所数",
+      "href": "/ranking/industrial-model-pattern-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-model-pattern-shipment-value",
+      "kind": "ranking",
+      "key": "industrial-model-pattern-shipment-value",
+      "title": "工業用模型の出荷額",
+      "href": "/ranking/industrial-model-pattern-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-pattern-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "industrial-pattern-manufacturing-industry-employee-count",
+      "title": "工業用模型製造業の従業者数",
+      "href": "/ranking/industrial-pattern-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-plastic-processing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "industrial-plastic-processing-manufacturing-industry-employee-count",
+      "title": "工業用プラスチック製品加工業の従業者数",
+      "href": "/ranking/industrial-plastic-processing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-plastic-product-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "industrial-plastic-product-manufacturing-employee-count",
+      "title": "工業用プラスチック製品製造業の従業者数",
+      "href": "/ranking/industrial-plastic-product-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-plastic-product-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-plastic-product-manufacturing-establishment-count",
+      "title": "工業用プラスチック製品製造業の事業所数",
+      "href": "/ranking/industrial-plastic-product-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-rubber-product-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "industrial-rubber-product-manufacturing-industry-employee-count",
+      "title": "工業用ゴム製品製造業の従業者数",
+      "href": "/ranking/industrial-rubber-product-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-use-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "industrial-use-building-floor-area-starts",
+      "title": "産業用建築物の着工床面積",
+      "href": "/ranking/industrial-use-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-vehicle-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "industrial-vehicle-manufacturing-employee-count",
+      "title": "フォークリフトなど産業用運搬車両の製造業の従業者数",
+      "href": "/ranking/industrial-vehicle-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-vehicle-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-vehicle-manufacturing-establishment-count",
+      "title": "フォークリフトなど産業用運搬車両の製造業の事業所数",
+      "href": "/ranking/industrial-vehicle-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-acid-output",
+      "kind": "ranking",
+      "key": "industrial-waste-acid-output",
+      "title": "産業廃棄物の廃酸の排出量",
+      "href": "/ranking/industrial-waste-acid-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-alkali-output",
+      "kind": "ranking",
+      "key": "industrial-waste-alkali-output",
+      "title": "産業廃棄物の廃アルカリの排出量",
+      "href": "/ranking/industrial-waste-alkali-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-cinders-output",
+      "kind": "ranking",
+      "key": "industrial-waste-cinders-output",
+      "title": "産業廃棄物の燃え殻の排出量",
+      "href": "/ranking/industrial-waste-cinders-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-debris-output",
+      "kind": "ranking",
+      "key": "industrial-waste-debris-output",
+      "title": "産業廃棄物のがれき類の排出量",
+      "href": "/ranking/industrial-waste-debris-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-disposal-employee-count",
+      "kind": "ranking",
+      "key": "industrial-waste-disposal-employee-count",
+      "title": "産業廃棄物処理業の従業者数",
+      "href": "/ranking/industrial-waste-disposal-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-disposal-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-waste-disposal-establishment-count",
+      "title": "産業廃棄物処理業の事業所数",
+      "href": "/ranking/industrial-waste-disposal-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-disposal-sales",
+      "kind": "ranking",
+      "key": "industrial-waste-disposal-sales",
+      "title": "産業廃棄物の処理業の年間売上高",
+      "href": "/ranking/industrial-waste-disposal-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-dust-output",
+      "kind": "ranking",
+      "key": "industrial-waste-dust-output",
+      "title": "産業廃棄物のばいじんの排出量",
+      "href": "/ranking/industrial-waste-dust-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-food-residue-output",
+      "kind": "ranking",
+      "key": "industrial-waste-food-residue-output",
+      "title": "産業廃棄物の動植物性残さの排出量",
+      "href": "/ranking/industrial-waste-food-residue-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-generation",
+      "kind": "ranking",
+      "key": "industrial-waste-generation",
+      "title": "産業廃棄物の排出量",
+      "href": "/ranking/industrial-waste-generation",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-glass-ceramics-output",
+      "kind": "ranking",
+      "key": "industrial-waste-glass-ceramics-output",
+      "title": "産業廃棄物のガラス・コンクリート・陶磁器くずの排出量",
+      "href": "/ranking/industrial-waste-glass-ceramics-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-livestock-manure-output",
+      "kind": "ranking",
+      "key": "industrial-waste-livestock-manure-output",
+      "title": "産業廃棄物の家畜のふん尿の排出量",
+      "href": "/ranking/industrial-waste-livestock-manure-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-metal-output",
+      "kind": "ranking",
+      "key": "industrial-waste-metal-output",
+      "title": "産業廃棄物の金属くずの排出量",
+      "href": "/ranking/industrial-waste-metal-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-oil-output",
+      "kind": "ranking",
+      "key": "industrial-waste-oil-output",
+      "title": "産業廃棄物の廃油の排出量",
+      "href": "/ranking/industrial-waste-oil-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-paper-output",
+      "kind": "ranking",
+      "key": "industrial-waste-paper-output",
+      "title": "産業廃棄物の紙くずの排出量",
+      "href": "/ranking/industrial-waste-paper-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-plastics-output",
+      "kind": "ranking",
+      "key": "industrial-waste-plastics-output",
+      "title": "産業廃棄物の廃プラスチック類の排出量",
+      "href": "/ranking/industrial-waste-plastics-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-slag-output",
+      "kind": "ranking",
+      "key": "industrial-waste-slag-output",
+      "title": "産業廃棄物の鉱さいの排出量",
+      "href": "/ranking/industrial-waste-slag-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-sludge-output",
+      "kind": "ranking",
+      "key": "industrial-waste-sludge-output",
+      "title": "産業廃棄物の汚泥の排出量",
+      "href": "/ranking/industrial-waste-sludge-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-waste-wood-output",
+      "kind": "ranking",
+      "key": "industrial-waste-wood-output",
+      "title": "産業廃棄物の木くずの排出量",
+      "href": "/ranking/industrial-waste-wood-output",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-for-boilers",
+      "kind": "ranking",
+      "key": "industrial-water-for-boilers",
+      "title": "工場のボイラーで使う水の量",
+      "href": "/ranking/industrial-water-for-boilers",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-for-cooling",
+      "kind": "ranking",
+      "key": "industrial-water-for-cooling",
+      "title": "工場の冷却や温度調節で使う水の量",
+      "href": "/ranking/industrial-water-for-cooling",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-for-processing-washing",
+      "kind": "ranking",
+      "key": "industrial-water-for-processing-washing",
+      "title": "工場の製品処理と洗浄で使う水の量",
+      "href": "/ranking/industrial-water-for-processing-washing",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-for-raw-material",
+      "kind": "ranking",
+      "key": "industrial-water-for-raw-material",
+      "title": "工場で製品の原料にする水の量",
+      "href": "/ranking/industrial-water-for-raw-material",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-from-industrial-waterworks",
+      "kind": "ranking",
+      "key": "industrial-water-from-industrial-waterworks",
+      "title": "工場が工業用水道から取る水の量",
+      "href": "/ranking/industrial-water-from-industrial-waterworks",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-from-other-sources",
+      "kind": "ranking",
+      "key": "industrial-water-from-other-sources",
+      "title": "工場が川や湖などから取る水の量",
+      "href": "/ranking/industrial-water-from-other-sources",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-from-public-waterworks",
+      "kind": "ranking",
+      "key": "industrial-water-from-public-waterworks",
+      "title": "工場が上水道から取る水の量",
+      "href": "/ranking/industrial-water-from-public-waterworks",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-from-wells",
+      "kind": "ranking",
+      "key": "industrial-water-from-wells",
+      "title": "工場が井戸からくみ上げる水の量",
+      "href": "/ranking/industrial-water-from-wells",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-recycle-rate",
+      "kind": "ranking",
+      "key": "industrial-water-recycle-rate",
+      "title": "工業用水の回収率",
+      "href": "/ranking/industrial-water-recycle-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-recycled",
+      "kind": "ranking",
+      "key": "industrial-water-recycled",
+      "title": "工場で繰り返し使う水の量",
+      "href": "/ranking/industrial-water-recycled",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-usage",
+      "kind": "ranking",
+      "key": "industrial-water-usage",
+      "title": "工業用水量",
+      "href": "/ranking/industrial-water-usage",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-water-volume-freshwater",
+      "kind": "ranking",
+      "key": "industrial-water-volume-freshwater",
+      "title": "工業用水量",
+      "href": "/ranking/industrial-water-volume-freshwater",
+      "published": true
+    },
+    {
+      "id": "ranking:industrial-water-volume-seawater",
+      "kind": "ranking",
+      "key": "industrial-water-volume-seawater",
+      "title": "工業用水量",
+      "href": "/ranking/industrial-water-volume-seawater",
+      "published": true
+    },
+    {
+      "id": "ranking:industry-accommodation-food-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-accommodation-food-annual-bonus",
+      "title": "宿泊業・飲食サービス業の年間賞与",
+      "href": "/ranking/industry-accommodation-food-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-accommodation-food-average-tenure",
+      "kind": "ranking",
+      "key": "industry-accommodation-food-average-tenure",
+      "title": "宿泊業・飲食サービス業の平均勤続年数",
+      "href": "/ranking/industry-accommodation-food-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-accommodation-food-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-accommodation-food-scheduled-earnings",
+      "title": "宿泊業・飲食サービス業の月給（残業代を除く）",
+      "href": "/ranking/industry-accommodation-food-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-accommodation-food-scheduled-hours",
+      "kind": "ranking",
+      "key": "industry-accommodation-food-scheduled-hours",
+      "title": "宿泊業・飲食サービス業の月の労働時間（残業を除く）",
+      "href": "/ranking/industry-accommodation-food-scheduled-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-accommodation-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-accommodation-scheduled-earnings",
+      "title": "宿泊業の月給（残業代を除く）",
+      "href": "/ranking/industry-accommodation-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-amusement-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-amusement-scheduled-earnings",
+      "title": "娯楽業の月給（残業代を除く）",
+      "href": "/ranking/industry-amusement-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-beverage-manufacturing-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-beverage-manufacturing-scheduled-earnings",
+      "title": "飲料・たばこ・飼料製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-beverage-manufacturing-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-business-machinery-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-business-machinery-scheduled-earnings",
+      "title": "医療機器・事務機器などの製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-business-machinery-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-business-support-services-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-business-support-services-scheduled-earnings",
+      "title": "ビル清掃・警備などの事業サービス業の月給（残業代を除く）",
+      "href": "/ranking/industry-business-support-services-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-ceramics-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-ceramics-scheduled-earnings",
+      "title": "ガラス・セメントなどの製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-ceramics-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-chemical-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-chemical-scheduled-earnings",
+      "title": "化学工業の月給（残業代を除く）",
+      "href": "/ranking/industry-chemical-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-communication-equipment-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-communication-equipment-scheduled-earnings",
+      "title": "情報通信機械器具製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-communication-equipment-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-compound-services-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-compound-services-annual-bonus",
+      "title": "郵便局や農協など（複合サービス事業）の年間賞与",
+      "href": "/ranking/industry-compound-services-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-compound-services-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-compound-services-scheduled-earnings",
+      "title": "郵便局や協同組合の月給（残業代を除く）",
+      "href": "/ranking/industry-compound-services-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-compound-services-scheduled-hours",
+      "kind": "ranking",
+      "key": "industry-compound-services-scheduled-hours",
+      "title": "郵便局や協同組合の月の労働時間（残業を除く）",
+      "href": "/ranking/industry-compound-services-scheduled-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-construction-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-construction-annual-bonus",
+      "title": "建設業の年間賞与",
+      "href": "/ranking/industry-construction-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-construction-overtime-hours",
+      "kind": "ranking",
+      "key": "industry-construction-overtime-hours",
+      "title": "建設業の残業時間",
+      "href": "/ranking/industry-construction-overtime-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-construction-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-construction-scheduled-earnings",
+      "title": "建設業の月給（残業代を除く）",
+      "href": "/ranking/industry-construction-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-education-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-education-annual-bonus",
+      "title": "教育・学習支援業の年間賞与",
+      "href": "/ranking/industry-education-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-education-average-tenure",
+      "kind": "ranking",
+      "key": "industry-education-average-tenure",
+      "title": "教育・学習支援業の平均勤続年数",
+      "href": "/ranking/industry-education-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-education-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-education-scheduled-earnings",
+      "title": "教育・学習支援業の月給（残業代を除く）",
+      "href": "/ranking/industry-education-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-electrical-machinery-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-electrical-machinery-scheduled-earnings",
+      "title": "電気機械器具製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-electrical-machinery-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-electronic-parts-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-electronic-parts-scheduled-earnings",
+      "title": "電子部品・電子回路製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-electronic-parts-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-finance-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-finance-annual-bonus",
+      "title": "金融業・保険業の年間賞与",
+      "href": "/ranking/industry-finance-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-finance-average-tenure",
+      "kind": "ranking",
+      "key": "industry-finance-average-tenure",
+      "title": "金融業・保険業の平均勤続年数",
+      "href": "/ranking/industry-finance-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-finance-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-finance-scheduled-earnings",
+      "title": "金融業・保険業の月給（残業代を除く）",
+      "href": "/ranking/industry-finance-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-food-manufacturing-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-food-manufacturing-scheduled-earnings",
+      "title": "食料品製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-food-manufacturing-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-furniture-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-furniture-scheduled-earnings",
+      "title": "家具・装備品製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-furniture-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-general-machinery-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-general-machinery-scheduled-earnings",
+      "title": "ポンプ・エレベーターなどの機械製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-general-machinery-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-information-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-information-annual-bonus",
+      "title": "情報通信業の年間賞与",
+      "href": "/ranking/industry-information-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-information-average-tenure",
+      "kind": "ranking",
+      "key": "industry-information-average-tenure",
+      "title": "情報通信業の平均勤続年数",
+      "href": "/ranking/industry-information-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-information-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-information-scheduled-earnings",
+      "title": "情報通信業の月給（残業代を除く）",
+      "href": "/ranking/industry-information-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-information-services-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-information-services-scheduled-earnings",
+      "title": "情報サービス業の月給（残業代を除く）",
+      "href": "/ranking/industry-information-services-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-iron-steel-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-iron-steel-scheduled-earnings",
+      "title": "鉄鋼業の月給（残業代を除く）",
+      "href": "/ranking/industry-iron-steel-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-life-services-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-life-services-annual-bonus",
+      "title": "生活関連サービス業・娯楽業の年間賞与",
+      "href": "/ranking/industry-life-services-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-life-services-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-life-services-scheduled-earnings",
+      "title": "生活関連サービス業・娯楽業の月給（残業代を除く）",
+      "href": "/ranking/industry-life-services-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-manufacturing-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-manufacturing-annual-bonus",
+      "title": "製造業の年間賞与",
+      "href": "/ranking/industry-manufacturing-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-manufacturing-average-tenure",
+      "kind": "ranking",
+      "key": "industry-manufacturing-average-tenure",
+      "title": "製造業の平均勤続年数",
+      "href": "/ranking/industry-manufacturing-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-manufacturing-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-manufacturing-scheduled-earnings",
+      "title": "製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-manufacturing-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-medical-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-medical-scheduled-earnings",
+      "title": "医療業の月給（残業代を除く）",
+      "href": "/ranking/industry-medical-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-medical-welfare-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-medical-welfare-annual-bonus",
+      "title": "医療・福祉の年間賞与",
+      "href": "/ranking/industry-medical-welfare-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-medical-welfare-average-tenure",
+      "kind": "ranking",
+      "key": "industry-medical-welfare-average-tenure",
+      "title": "医療・福祉の平均勤続年数",
+      "href": "/ranking/industry-medical-welfare-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-medical-welfare-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-medical-welfare-scheduled-earnings",
+      "title": "医療・福祉の月給（残業代を除く）",
+      "href": "/ranking/industry-medical-welfare-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-metal-products-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-metal-products-scheduled-earnings",
+      "title": "金属製品製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-metal-products-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-mining-expense-prefecture",
+      "kind": "ranking",
+      "key": "industry-mining-expense-prefecture",
+      "title": "工鉱業費",
+      "href": "/ranking/industry-mining-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-nonferrous-metals-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-nonferrous-metals-scheduled-earnings",
+      "title": "非鉄金属製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-nonferrous-metals-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-other-education-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-other-education-scheduled-earnings",
+      "title": "学習支援業（学校教育を除く）の月給（残業代を除く）",
+      "href": "/ranking/industry-other-education-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-other-manufacturing-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-other-manufacturing-scheduled-earnings",
+      "title": "楽器・おもちゃなどの製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-other-manufacturing-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-other-services-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-other-services-annual-bonus",
+      "title": "警備・清掃・人材派遣などのサービス業の年間賞与",
+      "href": "/ranking/industry-other-services-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-other-services-average-age",
+      "kind": "ranking",
+      "key": "industry-other-services-average-age",
+      "title": "警備・清掃・人材派遣などのサービス業で働く人の平均年齢",
+      "href": "/ranking/industry-other-services-average-age",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-other-services-average-tenure",
+      "kind": "ranking",
+      "key": "industry-other-services-average-tenure",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業の平均勤続年数",
+      "href": "/ranking/industry-other-services-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-other-services-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-other-services-scheduled-earnings",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業の月給（残業代を除く）",
+      "href": "/ranking/industry-other-services-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-plastic-products-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-plastic-products-scheduled-earnings",
+      "title": "プラスチック製品製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-plastic-products-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-printing-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-printing-scheduled-earnings",
+      "title": "印刷・同関連業の月給（残業代を除く）",
+      "href": "/ranking/industry-printing-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-production-machinery-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-production-machinery-scheduled-earnings",
+      "title": "工作機械・農業機械などの製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-production-machinery-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-professional-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-professional-annual-bonus",
+      "title": "学術研究・専門・技術サービス業の年間賞与",
+      "href": "/ranking/industry-professional-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-professional-average-tenure",
+      "kind": "ranking",
+      "key": "industry-professional-average-tenure",
+      "title": "学術研究・専門・技術サービス業の平均勤続年数",
+      "href": "/ranking/industry-professional-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-professional-overtime-hours",
+      "kind": "ranking",
+      "key": "industry-professional-overtime-hours",
+      "title": "学術研究・専門・技術サービス業の残業時間",
+      "href": "/ranking/industry-professional-overtime-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-professional-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-professional-scheduled-earnings",
+      "title": "学術研究・専門・技術サービス業の月給（残業代を除く）",
+      "href": "/ranking/industry-professional-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-promotion-fund-balance-prefecture",
+      "kind": "ranking",
+      "key": "industry-promotion-fund-balance-prefecture",
+      "title": "産業振興の基金残高",
+      "href": "/ranking/industry-promotion-fund-balance-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-real-estate-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-real-estate-annual-bonus",
+      "title": "不動産業・物品賃貸業の年間賞与",
+      "href": "/ranking/industry-real-estate-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-real-estate-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-real-estate-scheduled-earnings",
+      "title": "不動産業・物品賃貸業の月給（残業代を除く）",
+      "href": "/ranking/industry-real-estate-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-real-estate-scheduled-hours",
+      "kind": "ranking",
+      "key": "industry-real-estate-scheduled-hours",
+      "title": "不動産業・物品賃貸業の月の労働時間（残業を除く）",
+      "href": "/ranking/industry-real-estate-scheduled-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-retail-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-retail-scheduled-earnings",
+      "title": "小売業の月給（残業代を除く）",
+      "href": "/ranking/industry-retail-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-rubber-products-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-rubber-products-scheduled-earnings",
+      "title": "ゴム製品製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-rubber-products-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-school-education-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-school-education-scheduled-earnings",
+      "title": "学校教育の月給（残業代を除く）",
+      "href": "/ranking/industry-school-education-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-staffing-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-staffing-scheduled-earnings",
+      "title": "職業紹介・労働者派遣業の月給（残業代を除く）",
+      "href": "/ranking/industry-staffing-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-textile-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-textile-scheduled-earnings",
+      "title": "繊維工業の月給（残業代を除く）",
+      "href": "/ranking/industry-textile-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-transport-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-transport-annual-bonus",
+      "title": "運輸業・郵便業の年間賞与",
+      "href": "/ranking/industry-transport-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-transport-average-tenure",
+      "kind": "ranking",
+      "key": "industry-transport-average-tenure",
+      "title": "運輸業・郵便業の平均勤続年数",
+      "href": "/ranking/industry-transport-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-transport-equipment-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-transport-equipment-scheduled-earnings",
+      "title": "輸送用機械器具製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-transport-equipment-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-transport-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-transport-scheduled-earnings",
+      "title": "運輸業・郵便業の月給（残業代を除く）",
+      "href": "/ranking/industry-transport-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-utilities-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-utilities-annual-bonus",
+      "title": "電気・ガス・熱供給・水道業の年間賞与",
+      "href": "/ranking/industry-utilities-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-utilities-average-tenure",
+      "kind": "ranking",
+      "key": "industry-utilities-average-tenure",
+      "title": "電気・ガス・水道業の平均勤続年数",
+      "href": "/ranking/industry-utilities-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-utilities-overtime-hours",
+      "kind": "ranking",
+      "key": "industry-utilities-overtime-hours",
+      "title": "電気・ガス・熱供給・水道業の残業時間",
+      "href": "/ranking/industry-utilities-overtime-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-utilities-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-utilities-scheduled-earnings",
+      "title": "電気・ガス・水道業の月給（残業代を除く）",
+      "href": "/ranking/industry-utilities-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-utilities-scheduled-hours",
+      "kind": "ranking",
+      "key": "industry-utilities-scheduled-hours",
+      "title": "電気・ガス・水道業の月の労働時間（残業を除く）",
+      "href": "/ranking/industry-utilities-scheduled-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-wholesale-retail-annual-bonus",
+      "kind": "ranking",
+      "key": "industry-wholesale-retail-annual-bonus",
+      "title": "卸売業・小売業の年間賞与",
+      "href": "/ranking/industry-wholesale-retail-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-wholesale-retail-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-wholesale-retail-scheduled-earnings",
+      "title": "卸売業・小売業の月給（残業代を除く）",
+      "href": "/ranking/industry-wholesale-retail-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-wholesale-retail-scheduled-hours",
+      "kind": "ranking",
+      "key": "industry-wholesale-retail-scheduled-hours",
+      "title": "卸売業・小売業の月の労働時間（残業を除く）",
+      "href": "/ranking/industry-wholesale-retail-scheduled-hours",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-wholesale-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-wholesale-scheduled-earnings",
+      "title": "卸売業の月給（残業代を除く）",
+      "href": "/ranking/industry-wholesale-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:industry-wood-products-scheduled-earnings",
+      "kind": "ranking",
+      "key": "industry-wood-products-scheduled-earnings",
+      "title": "木材・木製品製造業の月給（残業代を除く）",
+      "href": "/ranking/industry-wood-products-scheduled-earnings",
+      "published": false
+    },
+    {
+      "id": "ranking:infant-care-by-certified-childcare-center-rate",
+      "kind": "ranking",
+      "key": "infant-care-by-certified-childcare-center-rate",
+      "title": "認定こども園を利用する乳幼児の割合",
+      "href": "/ranking/infant-care-by-certified-childcare-center-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:infant-care-by-grandparents-rate",
+      "kind": "ranking",
+      "key": "infant-care-by-grandparents-rate",
+      "title": "乳幼児の保育に祖父母が関わる割合",
+      "href": "/ranking/infant-care-by-grandparents-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:infant-care-by-kindergarten-rate",
+      "kind": "ranking",
+      "key": "infant-care-by-kindergarten-rate",
+      "title": "幼稚園を利用する乳幼児の割合",
+      "href": "/ranking/infant-care-by-kindergarten-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:infant-care-by-licensed-nursery-rate",
+      "kind": "ranking",
+      "key": "infant-care-by-licensed-nursery-rate",
+      "title": "認可保育所を利用する乳幼児の割合",
+      "href": "/ranking/infant-care-by-licensed-nursery-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:infant-care-by-unlicensed-nursery-rate",
+      "kind": "ranking",
+      "key": "infant-care-by-unlicensed-nursery-rate",
+      "title": "認可外の保育施設を利用する乳幼児の割合",
+      "href": "/ranking/infant-care-by-unlicensed-nursery-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:infant-clothes-consumption-expenditure",
+      "kind": "ranking",
+      "key": "infant-clothes-consumption-expenditure",
+      "title": "乳児服消費支出額",
+      "href": "/ranking/infant-clothes-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-clothes-consumption-quantity",
+      "kind": "ranking",
+      "key": "infant-clothes-consumption-quantity",
+      "title": "乳児服購入数量",
+      "href": "/ranking/infant-clothes-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-deaths",
+      "kind": "ranking",
+      "key": "infant-deaths",
+      "title": "乳児死亡数",
+      "href": "/ranking/infant-deaths",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-health-guidance-count",
+      "kind": "ranking",
+      "key": "infant-health-guidance-count",
+      "title": "乳幼児保健指導数",
+      "href": "/ranking/infant-health-guidance-count",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-health-guidance-count-health-center",
+      "kind": "ranking",
+      "key": "infant-health-guidance-count-health-center",
+      "title": "乳幼児保健指導数",
+      "href": "/ranking/infant-health-guidance-count-health-center",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-health-guidance-count-municipality",
+      "kind": "ranking",
+      "key": "infant-health-guidance-count-municipality",
+      "title": "乳幼児保健指導数",
+      "href": "/ranking/infant-health-guidance-count-municipality",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-capacity",
+      "kind": "ranking",
+      "key": "infant-home-capacity",
+      "title": "乳児院定員数",
+      "href": "/ranking/infant-home-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-count",
+      "kind": "ranking",
+      "key": "infant-home-count",
+      "title": "乳児院数",
+      "href": "/ranking/infant-home-count",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-residents",
+      "kind": "ranking",
+      "key": "infant-home-residents",
+      "title": "乳児院在所者数",
+      "href": "/ranking/infant-home-residents",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-staff-count-fulltime",
+      "kind": "ranking",
+      "key": "infant-home-staff-count-fulltime",
+      "title": "乳児院従事者数",
+      "href": "/ranking/infant-home-staff-count-fulltime",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-visit-count",
+      "kind": "ranking",
+      "key": "infant-home-visit-count",
+      "title": "乳幼児訪問指導数",
+      "href": "/ranking/infant-home-visit-count",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-visit-count-health-center",
+      "kind": "ranking",
+      "key": "infant-home-visit-count-health-center",
+      "title": "乳幼児訪問指導数",
+      "href": "/ranking/infant-home-visit-count-health-center",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-home-visit-count-municipality",
+      "kind": "ranking",
+      "key": "infant-home-visit-count-municipality",
+      "title": "乳幼児訪問指導数",
+      "href": "/ranking/infant-home-visit-count-municipality",
+      "published": true
+    },
+    {
+      "id": "ranking:infant-mortality-rate-per-1000-births",
+      "kind": "ranking",
+      "key": "infant-mortality-rate-per-1000-births",
+      "title": "乳児死亡率",
+      "href": "/ranking/infant-mortality-rate-per-1000-births",
+      "published": true
+    },
+    {
+      "id": "ranking:infectious-disease-average-length-of-stay",
+      "kind": "ranking",
+      "key": "infectious-disease-average-length-of-stay",
+      "title": "感染症・寄生虫症の平均在院日数",
+      "href": "/ranking/infectious-disease-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:infectious-disease-bed-count",
+      "kind": "ranking",
+      "key": "infectious-disease-bed-count",
+      "title": "感染症病床数",
+      "href": "/ranking/infectious-disease-bed-count",
+      "published": true
+    },
+    {
+      "id": "ranking:inflammatory-arthritis-average-length-of-stay",
+      "kind": "ranking",
+      "key": "inflammatory-arthritis-average-length-of-stay",
+      "title": "炎症性の関節の病気の平均在院日数",
+      "href": "/ranking/inflammatory-arthritis-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:inflow-population-from-other-prefectures",
+      "kind": "ranking",
+      "key": "inflow-population-from-other-prefectures",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-from-other-prefectures",
+      "published": true
+    },
+    {
+      "id": "ranking:inflow-population-from-other-prefectures-female",
+      "kind": "ranking",
+      "key": "inflow-population-from-other-prefectures-female",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-from-other-prefectures-female",
+      "published": false
+    },
+    {
+      "id": "ranking:inflow-population-from-other-prefectures-male",
+      "kind": "ranking",
+      "key": "inflow-population-from-other-prefectures-male",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-from-other-prefectures-male",
+      "published": false
+    },
+    {
+      "id": "ranking:inflow-population-ratio",
+      "kind": "ranking",
+      "key": "inflow-population-ratio",
+      "title": "流入人口比率",
+      "href": "/ranking/inflow-population-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:inflow-population-within-prefecture",
+      "kind": "ranking",
+      "key": "inflow-population-within-prefecture",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-within-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:inflow-population-within-prefecture-female",
+      "kind": "ranking",
+      "key": "inflow-population-within-prefecture-female",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-within-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:inflow-population-within-prefecture-male",
+      "kind": "ranking",
+      "key": "inflow-population-within-prefecture-male",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-within-prefecture-male",
+      "published": false
+    },
+    {
+      "id": "ranking:influenza-cumulative-reports-per-sentinel",
+      "kind": "ranking",
+      "key": "influenza-cumulative-reports-per-sentinel",
+      "title": "インフルエンザの累積報告数",
+      "href": "/ranking/influenza-cumulative-reports-per-sentinel",
+      "published": false
+    },
+    {
+      "id": "ranking:influenza-death-count",
+      "kind": "ranking",
+      "key": "influenza-death-count",
+      "title": "インフルエンザによる死亡者数",
+      "href": "/ranking/influenza-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:influenza-vaccination-fee",
+      "kind": "ranking",
+      "key": "influenza-vaccination-fee",
+      "title": "インフルエンザ予防接種の料金",
+      "href": "/ranking/influenza-vaccination-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:information-communication-building-floor-area-starts",
+      "kind": "ranking",
+      "key": "information-communication-building-floor-area-starts",
+      "title": "情報通信業用の建築物の着工床面積",
+      "href": "/ranking/information-communication-building-floor-area-starts",
+      "published": false
+    },
+    {
+      "id": "ranking:information-communication-coefficient",
+      "kind": "ranking",
+      "key": "information-communication-coefficient",
+      "title": "情報通信係数",
+      "href": "/ranking/information-communication-coefficient",
+      "published": true
+    },
+    {
+      "id": "ranking:information-communication-expenditure",
+      "kind": "ranking",
+      "key": "information-communication-expenditure",
+      "title": "情報通信関係費",
+      "href": "/ranking/information-communication-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:information-communication-headquartered-company-count",
+      "kind": "ranking",
+      "key": "information-communication-headquartered-company-count",
+      "title": "情報通信業の本社企業数",
+      "href": "/ranking/information-communication-headquartered-company-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-communication-industry-annual-income",
+      "kind": "ranking",
+      "key": "information-communication-industry-annual-income",
+      "title": "情報通信業で働く人の平均年収",
+      "href": "/ranking/information-communication-industry-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:information-communication-private-net-value-added",
+      "kind": "ranking",
+      "key": "information-communication-private-net-value-added",
+      "title": "業種別の純付加価値額",
+      "href": "/ranking/information-communication-private-net-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:information-communication-private-sales",
+      "kind": "ranking",
+      "key": "information-communication-private-sales",
+      "title": "売上金額",
+      "href": "/ranking/information-communication-private-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:information-communications-employed-ratio",
+      "kind": "ranking",
+      "key": "information-communications-employed-ratio",
+      "title": "情報通信業で働く人の割合",
+      "href": "/ranking/information-communications-employed-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:information-continuous-employment-years",
+      "kind": "ranking",
+      "key": "information-continuous-employment-years",
+      "title": "情報通信業で働く人の平均勤続年数",
+      "href": "/ranking/information-continuous-employment-years",
+      "published": false
+    },
+    {
+      "id": "ranking:information-corporation-land-area",
+      "kind": "ranking",
+      "key": "information-corporation-land-area",
+      "title": "情報通信業の法人が所有する土地の面積",
+      "href": "/ranking/information-corporation-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:information-industry-telework-rate",
+      "kind": "ranking",
+      "key": "information-industry-telework-rate",
+      "title": "情報通信業のテレワーク実施率",
+      "href": "/ranking/information-industry-telework-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:information-private-employees",
+      "kind": "ranking",
+      "key": "information-private-employees",
+      "title": "情報通信業従業者数（民営）",
+      "href": "/ranking/information-private-employees",
+      "published": true
+    },
+    {
+      "id": "ranking:information-private-establishments",
+      "kind": "ranking",
+      "key": "information-private-establishments",
+      "title": "情報通信業事業所数（民営）",
+      "href": "/ranking/information-private-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:information-processing-headquartered-company-count",
+      "kind": "ranking",
+      "key": "information-processing-headquartered-company-count",
+      "title": "情報処理・提供サービス業の本社企業数",
+      "href": "/ranking/information-processing-headquartered-company-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-sales",
+      "kind": "ranking",
+      "key": "information-processing-sales",
+      "title": "情報処理サービスの年間売上高",
+      "href": "/ranking/information-processing-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-annual-sales",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-annual-sales",
+      "title": "情報処理・提供サービス業の年間売上高",
+      "href": "/ranking/information-processing-service-industry-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-female-worker-rate",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-female-worker-rate",
+      "title": "情報処理・提供サービス業で働く人のうち女性の割合",
+      "href": "/ranking/information-processing-service-industry-female-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-operating-expenses",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-operating-expenses",
+      "title": "情報処理・提供サービス業の年間営業費用",
+      "href": "/ranking/information-processing-service-industry-operating-expenses",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-part-time-worker-rate",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-part-time-worker-rate",
+      "title": "情報処理・提供サービス業で働く人のうちパート・アルバイトの割合",
+      "href": "/ranking/information-processing-service-industry-part-time-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-programmer-count",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-programmer-count",
+      "title": "情報処理・提供サービス業のプログラマーの数",
+      "href": "/ranking/information-processing-service-industry-programmer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-sales-per-establishment",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-sales-per-establishment",
+      "title": "情報処理・提供サービス業の1事業所当たりの年間売上高",
+      "href": "/ranking/information-processing-service-industry-sales-per-establishment",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-sales-per-worker",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-sales-per-worker",
+      "title": "情報処理・提供サービス業の従業者1人当たりの年間売上高",
+      "href": "/ranking/information-processing-service-industry-sales-per-worker",
+      "published": false
+    },
+    {
+      "id": "ranking:information-processing-service-industry-system-engineer-count",
+      "kind": "ranking",
+      "key": "information-processing-service-industry-system-engineer-count",
+      "title": "情報処理・提供サービス業のシステムエンジニアの数",
+      "href": "/ranking/information-processing-service-industry-system-engineer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-providing-service-employees",
+      "kind": "ranking",
+      "key": "information-providing-service-employees",
+      "title": "データベースなどの情報提供サービス業の従業者数",
+      "href": "/ranking/information-providing-service-employees",
+      "published": false
+    },
+    {
+      "id": "ranking:information-providing-service-establishments",
+      "kind": "ranking",
+      "key": "information-providing-service-establishments",
+      "title": "データベースなどの情報提供サービス業の事業所数",
+      "href": "/ranking/information-providing-service-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:information-providing-service-revenue",
+      "kind": "ranking",
+      "key": "information-providing-service-revenue",
+      "title": "データベースなどの情報提供サービス業の収入額",
+      "href": "/ranking/information-providing-service-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:information-service-employee-count",
+      "kind": "ranking",
+      "key": "information-service-employee-count",
+      "title": "情報サービス業の従業者数",
+      "href": "/ranking/information-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-service-establishment-count",
+      "kind": "ranking",
+      "key": "information-service-establishment-count",
+      "title": "情報サービス業の事業所数",
+      "href": "/ranking/information-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:information-services-internet-industry-sales",
+      "kind": "ranking",
+      "key": "information-services-internet-industry-sales",
+      "title": "情報サービス・インターネット業の売上高",
+      "href": "/ranking/information-services-internet-industry-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:inherited-vacant-home-count",
+      "kind": "ranking",
+      "key": "inherited-vacant-home-count",
+      "title": "住民が相続・贈与で得た空き家の数",
+      "href": "/ranking/inherited-vacant-home-count",
+      "published": true
+    },
+    {
+      "id": "ranking:injury-burn-under-treatment-person-count",
+      "kind": "ranking",
+      "key": "injury-burn-under-treatment-person-count",
+      "title": "骨折以外のけがややけどで通院している人の数",
+      "href": "/ranking/injury-burn-under-treatment-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:injury-poisoning-average-length-of-stay",
+      "kind": "ranking",
+      "key": "injury-poisoning-average-length-of-stay",
+      "title": "けがや中毒の平均在院日数",
+      "href": "/ranking/injury-poisoning-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:injury-suspect-received-count",
+      "kind": "ranking",
+      "key": "injury-suspect-received-count",
+      "title": "傷害事件で検察が受理した人員",
+      "href": "/ranking/injury-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-area",
+      "kind": "ranking",
+      "key": "inland-aquaculture-area",
+      "title": "川や湖の地域の養殖に使う池などの面積",
+      "href": "/ranking/inland-aquaculture-area",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-average-sales",
+      "kind": "ranking",
+      "key": "inland-aquaculture-average-sales",
+      "title": "川や湖の地域の養殖経営体1つあたりの平均販売金額",
+      "href": "/ranking/inland-aquaculture-average-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-company-count",
+      "kind": "ranking",
+      "key": "inland-aquaculture-company-count",
+      "title": "川や湖の地域で養殖を営む会社の数",
+      "href": "/ranking/inland-aquaculture-company-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-employee-count",
+      "kind": "ranking",
+      "key": "inland-aquaculture-employee-count",
+      "title": "川・湖・池の養殖業の従業者数",
+      "href": "/ranking/inland-aquaculture-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-entity-count",
+      "kind": "ranking",
+      "key": "inland-aquaculture-entity-count",
+      "title": "川や湖の地域で魚の養殖を営む経営体数",
+      "href": "/ranking/inland-aquaculture-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-establishment-count",
+      "kind": "ranking",
+      "key": "inland-aquaculture-establishment-count",
+      "title": "川・湖・池の養殖業の事業所数",
+      "href": "/ranking/inland-aquaculture-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-female-worker-share",
+      "kind": "ranking",
+      "key": "inland-aquaculture-female-worker-share",
+      "title": "川や湖の地域の養殖で働く人に占める女性の割合",
+      "href": "/ranking/inland-aquaculture-female-worker-share",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-full-time-household-share",
+      "kind": "ranking",
+      "key": "inland-aquaculture-full-time-household-share",
+      "title": "川や湖の地域の養殖を専業にする個人経営体の割合",
+      "href": "/ranking/inland-aquaculture-full-time-household-share",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-harvest",
+      "kind": "ranking",
+      "key": "inland-aquaculture-harvest",
+      "title": "内水面養殖業収獲量",
+      "href": "/ranking/inland-aquaculture-harvest",
+      "published": true
+    },
+    {
+      "id": "ranking:inland-aquaculture-pond-count",
+      "kind": "ranking",
+      "key": "inland-aquaculture-pond-count",
+      "title": "川や湖の地域の養殖に使う池の数",
+      "href": "/ranking/inland-aquaculture-pond-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-successor-secured-share",
+      "kind": "ranking",
+      "key": "inland-aquaculture-successor-secured-share",
+      "title": "川や湖の地域の養殖で後継者がいる個人経営体の割合",
+      "href": "/ranking/inland-aquaculture-successor-secured-share",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-worker-65plus-share",
+      "kind": "ranking",
+      "key": "inland-aquaculture-worker-65plus-share",
+      "title": "川や湖の地域の養殖で働く人のうち65歳以上の割合",
+      "href": "/ranking/inland-aquaculture-worker-65plus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-worker-count",
+      "kind": "ranking",
+      "key": "inland-aquaculture-worker-count",
+      "title": "川や湖の地域の養殖で働く人の数",
+      "href": "/ranking/inland-aquaculture-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-cooperative-direct-shop-visitors",
+      "kind": "ranking",
+      "key": "inland-cooperative-direct-shop-visitors",
+      "title": "川や湖の漁協の直売所の利用者数",
+      "href": "/ranking/inland-cooperative-direct-shop-visitors",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-cooperative-experience-participants",
+      "kind": "ranking",
+      "key": "inland-cooperative-experience-participants",
+      "title": "川や湖の漁業体験の参加者数",
+      "href": "/ranking/inland-cooperative-experience-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-cooperative-fish-eating-participants",
+      "kind": "ranking",
+      "key": "inland-cooperative-fish-eating-participants",
+      "title": "川や湖の漁協が開く魚食普及活動の参加者数",
+      "href": "/ranking/inland-cooperative-fish-eating-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-cooperative-fish-stocking-count",
+      "kind": "ranking",
+      "key": "inland-cooperative-fish-stocking-count",
+      "title": "川や湖に放流する魚の数",
+      "href": "/ranking/inland-cooperative-fish-stocking-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-cooperative-river-cleanup-count",
+      "kind": "ranking",
+      "key": "inland-cooperative-river-cleanup-count",
+      "title": "川や湖の清掃活動をする漁協の数",
+      "href": "/ranking/inland-cooperative-river-cleanup-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-cooperative-spawning-ground-count",
+      "kind": "ranking",
+      "key": "inland-cooperative-spawning-ground-count",
+      "title": "魚の産卵場を整える漁協の数",
+      "href": "/ranking/inland-cooperative-spawning-ground-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-fish-seedling-farm-count",
+      "kind": "ranking",
+      "key": "inland-fish-seedling-farm-count",
+      "title": "放流や養殖に使う稚魚を育てる経営体数",
+      "href": "/ranking/inland-fish-seedling-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-fishery-catch",
+      "kind": "ranking",
+      "key": "inland-fishery-catch",
+      "title": "内水面漁業漁獲量",
+      "href": "/ranking/inland-fishery-catch",
+      "published": true
+    },
+    {
+      "id": "ranking:inland-fishery-catch-ayu",
+      "kind": "ranking",
+      "key": "inland-fishery-catch-ayu",
+      "title": "川や湖のあゆの漁獲量",
+      "href": "/ranking/inland-fishery-catch-ayu",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-fishery-cooperative-count",
+      "kind": "ranking",
+      "key": "inland-fishery-cooperative-count",
+      "title": "川や湖の漁業協同組合の数",
+      "href": "/ranking/inland-fishery-cooperative-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-fishery-cooperative-member-count",
+      "kind": "ranking",
+      "key": "inland-fishery-cooperative-member-count",
+      "title": "川や湖の漁業協同組合の組合員数",
+      "href": "/ranking/inland-fishery-cooperative-member-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-fishery-employee-count",
+      "kind": "ranking",
+      "key": "inland-fishery-employee-count",
+      "title": "川や湖の漁業の従業者数",
+      "href": "/ranking/inland-fishery-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-fishery-management-entity-count",
+      "kind": "ranking",
+      "key": "inland-fishery-management-entity-count",
+      "title": "内水面漁業の経営体数",
+      "href": "/ranking/inland-fishery-management-entity-count",
+      "published": true
+    },
+    {
+      "id": "ranking:inland-flowing-water-pond-farm-count",
+      "kind": "ranking",
+      "key": "inland-flowing-water-pond-farm-count",
+      "title": "流れる水の池で魚を養殖する経営体数",
+      "href": "/ranking/inland-flowing-water-pond-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-rainbow-trout-farm-count",
+      "kind": "ranking",
+      "key": "inland-rainbow-trout-farm-count",
+      "title": "にじますを養殖する経営体数",
+      "href": "/ranking/inland-rainbow-trout-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-reservoir-farm-count",
+      "kind": "ranking",
+      "key": "inland-reservoir-farm-count",
+      "title": "ため池で魚を養殖する経営体数",
+      "href": "/ranking/inland-reservoir-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-trout-farm-count",
+      "kind": "ranking",
+      "key": "inland-trout-farm-count",
+      "title": "にじます以外のますを養殖する経営体数",
+      "href": "/ranking/inland-trout-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-water-researcher-count",
+      "kind": "ranking",
+      "key": "inland-water-researcher-count",
+      "title": "河川や湖の水産を担当する公設試験場の研究者数",
+      "href": "/ranking/inland-water-researcher-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-water-transport-employee-count",
+      "kind": "ranking",
+      "key": "inland-water-transport-employee-count",
+      "title": "港の中・川・湖の水運業の従業者数",
+      "href": "/ranking/inland-water-transport-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-water-transport-establishment-count",
+      "kind": "ranking",
+      "key": "inland-water-transport-establishment-count",
+      "title": "港の中・川・湖の水運業の事業所数",
+      "href": "/ranking/inland-water-transport-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inn-hotel-rooms",
+      "kind": "ranking",
+      "key": "inn-hotel-rooms",
+      "title": "旅館営業施設客室数",
+      "href": "/ranking/inn-hotel-rooms",
+      "published": true
+    },
+    {
+      "id": "ranking:inn-owner-manager-count",
+      "kind": "ranking",
+      "key": "inn-owner-manager-count",
+      "title": "旅館の主人・支配人の人数",
+      "href": "/ranking/inn-owner-manager-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inner-packaging-machine-producer-establishment-count",
+      "kind": "ranking",
+      "key": "inner-packaging-machine-producer-establishment-count",
+      "title": "個装・内装機械の生産事業所数",
+      "href": "/ranking/inner-packaging-machine-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:innovative-enterprise-share",
+      "kind": "ranking",
+      "key": "innovative-enterprise-share",
+      "title": "イノベーションを実現した企業の割合",
+      "href": "/ranking/innovative-enterprise-share",
+      "published": false
+    },
+    {
+      "id": "ranking:inns-hotels",
+      "kind": "ranking",
+      "key": "inns-hotels",
+      "title": "旅館営業施設数",
+      "href": "/ranking/inns-hotels",
+      "published": true
+    },
+    {
+      "id": "ranking:inorganic-chemical-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "inorganic-chemical-manufacturing-employee-count",
+      "title": "無機化学工業製品製造業の従業者数",
+      "href": "/ranking/inorganic-chemical-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inorganic-chemical-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "inorganic-chemical-manufacturing-establishment-count",
+      "title": "無機化学工業製品製造業の事業所数",
+      "href": "/ranking/inorganic-chemical-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatient-days-general-hospital",
+      "kind": "ranking",
+      "key": "inpatient-days-general-hospital",
+      "title": "在院患者延数",
+      "href": "/ranking/inpatient-days-general-hospital",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatient-days-psychiatric-hospital",
+      "kind": "ranking",
+      "key": "inpatient-days-psychiatric-hospital",
+      "title": "在院患者延数",
+      "href": "/ranking/inpatient-days-psychiatric-hospital",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatient-rate-by-bedtype",
+      "kind": "ranking",
+      "key": "inpatient-rate-by-bedtype",
+      "title": "入院受療率（病床総数）（患者調査）",
+      "href": "/ranking/inpatient-rate-by-bedtype",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatient-rate-per-100k",
+      "kind": "ranking",
+      "key": "inpatient-rate-per-100k",
+      "title": "入院受療率",
+      "href": "/ranking/inpatient-rate-per-100k",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatient-treatment-rate-age-0-4",
+      "kind": "ranking",
+      "key": "inpatient-treatment-rate-age-0-4",
+      "title": "0〜4歳の入院受療率",
+      "href": "/ranking/inpatient-treatment-rate-age-0-4",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatient-treatment-rate-age-5-14",
+      "kind": "ranking",
+      "key": "inpatient-treatment-rate-age-5-14",
+      "title": "5〜14歳の入院受療率",
+      "href": "/ranking/inpatient-treatment-rate-age-5-14",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatient-treatment-rate-age-65plus",
+      "kind": "ranking",
+      "key": "inpatient-treatment-rate-age-65plus",
+      "title": "65歳以上の入院受療率",
+      "href": "/ranking/inpatient-treatment-rate-age-65plus",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatient-treatment-rate-age-75plus",
+      "kind": "ranking",
+      "key": "inpatient-treatment-rate-age-75plus",
+      "title": "後期高齢者（75歳以上）の入院受療率",
+      "href": "/ranking/inpatient-treatment-rate-age-75plus",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatients-from-outside-prefecture-rate",
+      "kind": "ranking",
+      "key": "inpatients-from-outside-prefecture-rate",
+      "title": "県外から入院している患者の割合",
+      "href": "/ranking/inpatients-from-outside-prefecture-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatients-outside-medical-area-rate",
+      "kind": "ranking",
+      "key": "inpatients-outside-medical-area-rate",
+      "title": "住んでいる医療圏の外の病院に入院する患者の割合",
+      "href": "/ranking/inpatients-outside-medical-area-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:inpatients-per-fulltime-physician-per-day",
+      "kind": "ranking",
+      "key": "inpatients-per-fulltime-physician-per-day",
+      "title": "一般病院在院患者数",
+      "href": "/ranking/inpatients-per-fulltime-physician-per-day",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatients-per-nurse-per-day",
+      "kind": "ranking",
+      "key": "inpatients-per-nurse-per-day",
+      "title": "一般病院在院患者数",
+      "href": "/ranking/inpatients-per-nurse-per-day",
+      "published": true
+    },
+    {
+      "id": "ranking:inpatients-treated-outside-prefecture-rate",
+      "kind": "ranking",
+      "key": "inpatients-treated-outside-prefecture-rate",
+      "title": "県外の病院や診療所に入院している患者の割合",
+      "href": "/ranking/inpatients-treated-outside-prefecture-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:insect-repellent-price",
+      "kind": "ranking",
+      "key": "insect-repellent-price",
+      "title": "衣類の防虫剤の価格",
+      "href": "/ranking/insect-repellent-price",
+      "published": false
+    },
+    {
+      "id": "ranking:insecticide-consumption-expenditure",
+      "kind": "ranking",
+      "key": "insecticide-consumption-expenditure",
+      "title": "殺虫・防虫剤消費支出額",
+      "href": "/ranking/insecticide-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:insecticide-spray-price",
+      "kind": "ranking",
+      "key": "insecticide-spray-price",
+      "title": "殺虫剤の価格",
+      "href": "/ranking/insecticide-spray-price",
+      "published": true
+    },
+    {
+      "id": "ranking:insomnia-symptom-person-count",
+      "kind": "ranking",
+      "key": "insomnia-symptom-person-count",
+      "title": "眠れない自覚症状がある人の数",
+      "href": "/ranking/insomnia-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inspection-service-employee-count",
+      "kind": "ranking",
+      "key": "inspection-service-employee-count",
+      "title": "商品・非破壊検査業の従業者数",
+      "href": "/ranking/inspection-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:inspection-service-establishment-count",
+      "kind": "ranking",
+      "key": "inspection-service-establishment-count",
+      "title": "商品・非破壊検査業の事業所数",
+      "href": "/ranking/inspection-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:installment-debt-per-household",
+      "kind": "ranking",
+      "key": "installment-debt-per-household",
+      "title": "1世帯当たりの分割払いの残高",
+      "href": "/ranking/installment-debt-per-household",
+      "published": false
+    },
+    {
+      "id": "ranking:instant-coffee-price",
+      "kind": "ranking",
+      "key": "instant-coffee-price",
+      "title": "インスタントコーヒーの価格",
+      "href": "/ranking/instant-coffee-price",
+      "published": true
+    },
+    {
+      "id": "ranking:instant-coffee-special-sale-price",
+      "kind": "ranking",
+      "key": "instant-coffee-special-sale-price",
+      "title": "インスタントコーヒーの特売価格",
+      "href": "/ranking/instant-coffee-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:instant-corn-soup-price",
+      "kind": "ranking",
+      "key": "instant-corn-soup-price",
+      "title": "粉末コーンクリームスープの価格",
+      "href": "/ranking/instant-corn-soup-price",
+      "published": true
+    },
+    {
+      "id": "ranking:instant-noodles-consumption-expenditure",
+      "kind": "ranking",
+      "key": "instant-noodles-consumption-expenditure",
+      "title": "即席麺消費支出額",
+      "href": "/ranking/instant-noodles-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:instant-noodles-consumption-quantity",
+      "kind": "ranking",
+      "key": "instant-noodles-consumption-quantity",
+      "title": "即席麺消費量",
+      "href": "/ranking/instant-noodles-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:instant-noodles-price",
+      "kind": "ranking",
+      "key": "instant-noodles-price",
+      "title": "即席めんの価格",
+      "href": "/ranking/instant-noodles-price",
+      "published": false
+    },
+    {
+      "id": "ranking:instant-noodles-special-sale-price",
+      "kind": "ranking",
+      "key": "instant-noodles-special-sale-price",
+      "title": "即席めんの特売価格",
+      "href": "/ranking/instant-noodles-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:instant-water-heater-price",
+      "kind": "ranking",
+      "key": "instant-water-heater-price",
+      "title": "ガス湯沸器の価格",
+      "href": "/ranking/instant-water-heater-price",
+      "published": false
+    },
+    {
+      "id": "ranking:institutional-catering-employee-count",
+      "kind": "ranking",
+      "key": "institutional-catering-employee-count",
+      "title": "学校・病院・会社などの給食業の従業者数",
+      "href": "/ranking/institutional-catering-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:institutional-catering-establishment-count",
+      "kind": "ranking",
+      "key": "institutional-catering-establishment-count",
+      "title": "学校・病院・会社などの給食業の事業所数",
+      "href": "/ranking/institutional-catering-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:institutional-household-members",
+      "kind": "ranking",
+      "key": "institutional-household-members",
+      "title": "施設等の世帯人員数",
+      "href": "/ranking/institutional-household-members",
+      "published": true
+    },
+    {
+      "id": "ranking:institutional-households",
+      "kind": "ranking",
+      "key": "institutional-households",
+      "title": "施設等の世帯数",
+      "href": "/ranking/institutional-households",
+      "published": true
+    },
+    {
+      "id": "ranking:insulated-bottle-price",
+      "kind": "ranking",
+      "key": "insulated-bottle-price",
+      "title": "水筒の価格",
+      "href": "/ranking/insulated-bottle-price",
+      "published": true
+    },
+    {
+      "id": "ranking:insulation-renovation-rate",
+      "kind": "ranking",
+      "key": "insulation-renovation-rate",
+      "title": "断熱や結露防止の工事をした持ち家の割合",
+      "href": "/ranking/insulation-renovation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-agency-employee-count",
+      "kind": "ranking",
+      "key": "insurance-agency-employee-count",
+      "title": "保険代理業の従業者数",
+      "href": "/ranking/insurance-agency-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-agency-establishment-count",
+      "kind": "ranking",
+      "key": "insurance-agency-establishment-count",
+      "title": "保険代理業の事業所数",
+      "href": "/ranking/insurance-agency-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-agent-broker-count",
+      "kind": "ranking",
+      "key": "insurance-agent-broker-count",
+      "title": "保険代理店・保険仲立人の人数",
+      "href": "/ranking/insurance-agent-broker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-employee-count",
+      "kind": "ranking",
+      "key": "insurance-employee-count",
+      "title": "保険業の従業者数",
+      "href": "/ranking/insurance-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-establishment-count",
+      "kind": "ranking",
+      "key": "insurance-establishment-count",
+      "title": "保険業の事業所数",
+      "href": "/ranking/insurance-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-premiums-worker-households",
+      "kind": "ranking",
+      "key": "insurance-premiums-worker-households",
+      "title": "保険料",
+      "href": "/ranking/insurance-premiums-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:insurance-proceeds-worker-households",
+      "kind": "ranking",
+      "key": "insurance-proceeds-worker-households",
+      "title": "保険金",
+      "href": "/ranking/insurance-proceeds-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:insurance-sales-representative-annual-income",
+      "kind": "ranking",
+      "key": "insurance-sales-representative-annual-income",
+      "title": "保険の営業職の平均年収",
+      "href": "/ranking/insurance-sales-representative-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:insurance-service-employee-count",
+      "kind": "ranking",
+      "key": "insurance-service-employee-count",
+      "title": "保険料率の算出や損害査定などの保険サービス業の従業者数",
+      "href": "/ranking/insurance-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:insurance-service-establishment-count",
+      "kind": "ranking",
+      "key": "insurance-service-establishment-count",
+      "title": "保険料率の算出や損害査定などの保険サービス業の事業所数",
+      "href": "/ranking/insurance-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-authorized-capacity",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-authorized-capacity",
+      "title": "認定こども園の認可定員",
+      "href": "/ranking/integrated-childcare-center-authorized-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-classes",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-classes",
+      "title": "認定こども園の学級数",
+      "href": "/ranking/integrated-childcare-center-classes",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-cooks",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-cooks",
+      "title": "認定こども園の調理員の数",
+      "href": "/ranking/integrated-childcare-center-cooks",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-education-cost-per-student",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-education-cost-per-student",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/integrated-childcare-center-education-cost-per-student",
+      "published": true
+    },
+    {
+      "id": "ranking:integrated-childcare-center-education-only-capacity-share",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-education-only-capacity-share",
+      "title": "認定こども園の定員に占める教育だけを受ける枠の割合",
+      "href": "/ranking/integrated-childcare-center-education-only-capacity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-employee-count",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-employee-count",
+      "title": "幼保連携型認定こども園（公立を除く）で働く人の数",
+      "href": "/ranking/integrated-childcare-center-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-female-director-share",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-female-director-share",
+      "title": "認定こども園の女性園長の割合",
+      "href": "/ranking/integrated-childcare-center-female-director-share",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-graduates",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-graduates",
+      "title": "認定こども園の修了者数",
+      "href": "/ranking/integrated-childcare-center-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-male-staff-share",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-male-staff-share",
+      "title": "認定こども園の男性の教育・保育職員の割合",
+      "href": "/ranking/integrated-childcare-center-male-staff-share",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-staff",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-staff",
+      "title": "認定こども園の教育・保育職員の数",
+      "href": "/ranking/integrated-childcare-center-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-childcare-center-teachers-on-childcare-leave",
+      "kind": "ranking",
+      "key": "integrated-childcare-center-teachers-on-childcare-leave",
+      "title": "育児休業中の認定こども園の保育教諭などの数",
+      "href": "/ranking/integrated-childcare-center-teachers-on-childcare-leave",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-circuit-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "integrated-circuit-manufacturing-industry-employee-count",
+      "title": "集積回路製造業の従業者数",
+      "href": "/ranking/integrated-circuit-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-ece-center-enrolled-children",
+      "kind": "ranking",
+      "key": "integrated-ece-center-enrolled-children",
+      "title": "認定こども園在所児数",
+      "href": "/ranking/integrated-ece-center-enrolled-children",
+      "published": true
+    },
+    {
+      "id": "ranking:integrated-kindergarten-enrollment",
+      "kind": "ranking",
+      "key": "integrated-kindergarten-enrollment",
+      "title": "幼保連携型認定こども園在園者数",
+      "href": "/ranking/integrated-kindergarten-enrollment",
+      "published": true
+    },
+    {
+      "id": "ranking:integrated-school-affairs-system-rate-all",
+      "kind": "ranking",
+      "key": "integrated-school-affairs-system-rate-all",
+      "title": "統合型校務支援システムの割合",
+      "href": "/ranking/integrated-school-affairs-system-rate-all",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-school-affairs-system-rate-elementary",
+      "kind": "ranking",
+      "key": "integrated-school-affairs-system-rate-elementary",
+      "title": "統合型校務支援システムの割合",
+      "href": "/ranking/integrated-school-affairs-system-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-school-affairs-system-rate-high-school",
+      "kind": "ranking",
+      "key": "integrated-school-affairs-system-rate-high-school",
+      "title": "統合型校務支援システムの割合",
+      "href": "/ranking/integrated-school-affairs-system-rate-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-school-affairs-system-rate-junior-high",
+      "kind": "ranking",
+      "key": "integrated-school-affairs-system-rate-junior-high",
+      "title": "統合型校務支援システムの割合",
+      "href": "/ranking/integrated-school-affairs-system-rate-junior-high",
+      "published": false
+    },
+    {
+      "id": "ranking:integrated-school-affairs-system-rate-special-needs",
+      "kind": "ranking",
+      "key": "integrated-school-affairs-system-rate-special-needs",
+      "title": "統合型校務支援システムの割合",
+      "href": "/ranking/integrated-school-affairs-system-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:intellectual-crime-per-100k",
+      "kind": "ranking",
+      "key": "intellectual-crime-per-100k",
+      "title": "知能犯認知件数",
+      "href": "/ranking/intellectual-crime-per-100k",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-certificates-issued",
+      "kind": "ranking",
+      "key": "intellectual-disability-certificates-issued",
+      "title": "知的障害者療育手帳交付数",
+      "href": "/ranking/intellectual-disability-certificates-issued",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-rehabilitation-center-cases",
+      "kind": "ranking",
+      "key": "intellectual-disability-rehabilitation-center-cases",
+      "title": "知的障害者更生相談所取扱実人員",
+      "href": "/ranking/intellectual-disability-rehabilitation-center-cases",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-rehabilitation-center-cases-per-100k",
+      "kind": "ranking",
+      "key": "intellectual-disability-rehabilitation-center-cases-per-100k",
+      "title": "知的障害者更生相談所取扱実人員",
+      "href": "/ranking/intellectual-disability-rehabilitation-center-cases-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:intellectual-disability-support-facility-capacity",
+      "kind": "ranking",
+      "key": "intellectual-disability-support-facility-capacity",
+      "title": "知的障害者援護施設定員数",
+      "href": "/ranking/intellectual-disability-support-facility-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-support-facility-capacity-per-100k",
+      "kind": "ranking",
+      "key": "intellectual-disability-support-facility-capacity-per-100k",
+      "title": "知的障害者援護施設定員数",
+      "href": "/ranking/intellectual-disability-support-facility-capacity-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:intellectual-disability-support-facility-count-per-1m",
+      "kind": "ranking",
+      "key": "intellectual-disability-support-facility-count-per-1m",
+      "title": "知的障害者援護施設数",
+      "href": "/ranking/intellectual-disability-support-facility-count-per-1m",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-support-facility-residents",
+      "kind": "ranking",
+      "key": "intellectual-disability-support-facility-residents",
+      "title": "知的障害者援護施設在所者数",
+      "href": "/ranking/intellectual-disability-support-facility-residents",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-support-facility-residents-per-100k",
+      "kind": "ranking",
+      "key": "intellectual-disability-support-facility-residents-per-100k",
+      "title": "知的障害者援護施設在所者数",
+      "href": "/ranking/intellectual-disability-support-facility-residents-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:intellectual-disability-support-facility-staff-per-100k",
+      "kind": "ranking",
+      "key": "intellectual-disability-support-facility-staff-per-100k",
+      "title": "知的障害者援護施設従事者数",
+      "href": "/ranking/intellectual-disability-support-facility-staff-per-100k",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-disability-teachers-public",
+      "kind": "ranking",
+      "key": "intellectual-disability-teachers-public",
+      "title": "知的障害担当教員数",
+      "href": "/ranking/intellectual-disability-teachers-public",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectual-property-concern-household-rate",
+      "kind": "ranking",
+      "key": "intellectual-property-concern-household-rate",
+      "title": "知らずに知的財産権を侵害しないか不安な世帯の割合",
+      "href": "/ranking/intellectual-property-concern-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:intellectually-disabled-children-day-facility-capacity",
+      "kind": "ranking",
+      "key": "intellectually-disabled-children-day-facility-capacity",
+      "title": "知的障害児通園施設定員数",
+      "href": "/ranking/intellectually-disabled-children-day-facility-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-children-day-facility-count",
+      "kind": "ranking",
+      "key": "intellectually-disabled-children-day-facility-count",
+      "title": "知的障害児通園施設数",
+      "href": "/ranking/intellectually-disabled-children-day-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-children-facility-capacity",
+      "kind": "ranking",
+      "key": "intellectually-disabled-children-facility-capacity",
+      "title": "知的障害児施設定員数",
+      "href": "/ranking/intellectually-disabled-children-facility-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-children-facility-count",
+      "kind": "ranking",
+      "key": "intellectually-disabled-children-facility-count",
+      "title": "知的障害児施設数",
+      "href": "/ranking/intellectually-disabled-children-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-children-facility-residents",
+      "kind": "ranking",
+      "key": "intellectually-disabled-children-facility-residents",
+      "title": "知的障害児施設在所者数",
+      "href": "/ranking/intellectually-disabled-children-facility-residents",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-etc-job-placement-count",
+      "kind": "ranking",
+      "key": "intellectually-disabled-etc-job-placement-count",
+      "title": "知的障害者等就職件数",
+      "href": "/ranking/intellectually-disabled-etc-job-placement-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-job-placement-count",
+      "kind": "ranking",
+      "key": "intellectually-disabled-job-placement-count",
+      "title": "知的障害者就職件数",
+      "href": "/ranking/intellectually-disabled-job-placement-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-support-facility-count",
+      "kind": "ranking",
+      "key": "intellectually-disabled-support-facility-count",
+      "title": "知的障害者援護施設数",
+      "href": "/ranking/intellectually-disabled-support-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-support-facility-staff-count-dedicated",
+      "kind": "ranking",
+      "key": "intellectually-disabled-support-facility-staff-count-dedicated",
+      "title": "知的障害者援護施設従事者数",
+      "href": "/ranking/intellectually-disabled-support-facility-staff-count-dedicated",
+      "published": true
+    },
+    {
+      "id": "ranking:intellectually-disabled-support-facility-staff-count-fulltime",
+      "kind": "ranking",
+      "key": "intellectually-disabled-support-facility-staff-count-fulltime",
+      "title": "知的障害者援護施設従事者数",
+      "href": "/ranking/intellectually-disabled-support-facility-staff-count-fulltime",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboard-classroom-rate-all",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-classroom-rate-all",
+      "title": "普通教室の電子黒板整備率",
+      "href": "/ranking/interactive-whiteboard-classroom-rate-all",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboard-classroom-rate-elementary",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-classroom-rate-elementary",
+      "title": "普通教室の電子黒板整備率",
+      "href": "/ranking/interactive-whiteboard-classroom-rate-elementary",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboard-classroom-rate-high-school",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-classroom-rate-high-school",
+      "title": "普通教室の電子黒板整備率",
+      "href": "/ranking/interactive-whiteboard-classroom-rate-high-school",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboard-classroom-rate-junior-high",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-classroom-rate-junior-high",
+      "title": "普通教室の電子黒板整備率",
+      "href": "/ranking/interactive-whiteboard-classroom-rate-junior-high",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboard-classroom-rate-special-needs",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-classroom-rate-special-needs",
+      "title": "普通教室の電子黒板整備率",
+      "href": "/ranking/interactive-whiteboard-classroom-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboard-equipped-school-rate-all",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-all",
+      "title": "電子黒板のある学校の割合",
+      "href": "/ranking/interactive-whiteboard-equipped-school-rate-all",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboard-equipped-school-rate-elementary",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-elementary",
+      "title": "電子黒板のある学校の割合",
+      "href": "/ranking/interactive-whiteboard-equipped-school-rate-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboard-equipped-school-rate-high-school",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-high-school",
+      "title": "電子黒板のある学校の割合",
+      "href": "/ranking/interactive-whiteboard-equipped-school-rate-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboard-equipped-school-rate-junior-high",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-junior-high",
+      "title": "電子黒板のある学校の割合",
+      "href": "/ranking/interactive-whiteboard-equipped-school-rate-junior-high",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboard-equipped-school-rate-special-needs",
+      "kind": "ranking",
+      "key": "interactive-whiteboard-equipped-school-rate-special-needs",
+      "title": "電子黒板のある学校の割合",
+      "href": "/ranking/interactive-whiteboard-equipped-school-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboards-per-school-all",
+      "kind": "ranking",
+      "key": "interactive-whiteboards-per-school-all",
+      "title": "1学校当たりの電子黒板の整備台数",
+      "href": "/ranking/interactive-whiteboards-per-school-all",
+      "published": false
+    },
+    {
+      "id": "ranking:interactive-whiteboards-per-school-elementary",
+      "kind": "ranking",
+      "key": "interactive-whiteboards-per-school-elementary",
+      "title": "1学校当たりの電子黒板の整備台数",
+      "href": "/ranking/interactive-whiteboards-per-school-elementary",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboards-per-school-high-school",
+      "kind": "ranking",
+      "key": "interactive-whiteboards-per-school-high-school",
+      "title": "1学校当たりの電子黒板の整備台数",
+      "href": "/ranking/interactive-whiteboards-per-school-high-school",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboards-per-school-junior-high",
+      "kind": "ranking",
+      "key": "interactive-whiteboards-per-school-junior-high",
+      "title": "1学校当たりの電子黒板の整備台数",
+      "href": "/ranking/interactive-whiteboards-per-school-junior-high",
+      "published": true
+    },
+    {
+      "id": "ranking:interactive-whiteboards-per-school-special-needs",
+      "kind": "ranking",
+      "key": "interactive-whiteboards-per-school-special-needs",
+      "title": "1学校当たりの電子黒板の整備台数",
+      "href": "/ranking/interactive-whiteboards-per-school-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:interest-subsidy-future-expenditure",
+      "kind": "ranking",
+      "key": "interest-subsidy-future-expenditure",
+      "title": "利子補給の今後の支出予定額",
+      "href": "/ranking/interest-subsidy-future-expenditure",
+      "published": false
+    },
+    {
+      "id": "ranking:interest-tax-grant-municipal",
+      "kind": "ranking",
+      "key": "interest-tax-grant-municipal",
+      "title": "利子割交付金",
+      "href": "/ranking/interest-tax-grant-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:interior-decoration-consumption-expenditure",
+      "kind": "ranking",
+      "key": "interior-decoration-consumption-expenditure",
+      "title": "室内装飾品消費支出額",
+      "href": "/ranking/interior-decoration-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:interior-design-sales",
+      "kind": "ranking",
+      "key": "interior-design-sales",
+      "title": "インテリアデザインの年間売上高",
+      "href": "/ranking/interior-design-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-design-worker-count",
+      "kind": "ranking",
+      "key": "interior-design-worker-count",
+      "title": "インテリアデザインの仕事をする人の数",
+      "href": "/ranking/interior-design-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-finishing-works-contractor-completed-construction",
+      "kind": "ranking",
+      "key": "interior-finishing-works-contractor-completed-construction",
+      "title": "内装工事業の完成工事高",
+      "href": "/ranking/interior-finishing-works-contractor-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-finishing-works-contractor-count",
+      "kind": "ranking",
+      "key": "interior-finishing-works-contractor-count",
+      "title": "内装工事業の建設業者数",
+      "href": "/ranking/interior-finishing-works-contractor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-finishing-works-contractor-worker-count",
+      "kind": "ranking",
+      "key": "interior-finishing-works-contractor-worker-count",
+      "title": "内装工事業の業者で働く人の数",
+      "href": "/ranking/interior-finishing-works-contractor-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-furnishings-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "interior-furnishings-group-consumption-expenditure",
+      "title": "室内装備・装飾品消費支出額",
+      "href": "/ranking/interior-furnishings-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:interior-renovation-rate",
+      "kind": "ranking",
+      "key": "interior-renovation-rate",
+      "title": "内装の改修工事をした持ち家の割合",
+      "href": "/ranking/interior-renovation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-textile-wholesale-establishments",
+      "kind": "ranking",
+      "key": "interior-textile-wholesale-establishments",
+      "title": "カーテン・じゅうたんなど室内装飾品の卸売事業所の数",
+      "href": "/ranking/interior-textile-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-textile-wholesale-sales",
+      "kind": "ranking",
+      "key": "interior-textile-wholesale-sales",
+      "title": "カーテン・じゅうたんなど室内装飾品の卸売の年間販売額",
+      "href": "/ranking/interior-textile-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:interior-textile-wholesale-workers",
+      "kind": "ranking",
+      "key": "interior-textile-wholesale-workers",
+      "title": "カーテン・じゅうたんなど室内装飾品の卸売事業所で働く人の数",
+      "href": "/ranking/interior-textile-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:international-divorce-rate",
+      "kind": "ranking",
+      "key": "international-divorce-rate",
+      "title": "国際離婚の割合",
+      "href": "/ranking/international-divorce-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:international-marriage-rate",
+      "kind": "ranking",
+      "key": "international-marriage-rate",
+      "title": "国際結婚の割合",
+      "href": "/ranking/international-marriage-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:international-route-ship-passengers",
+      "kind": "ranking",
+      "key": "international-route-ship-passengers",
+      "title": "外国航路の船の乗降人員",
+      "href": "/ranking/international-route-ship-passengers",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-addiction-concern-household-rate",
+      "kind": "ranking",
+      "key": "internet-addiction-concern-household-rate",
+      "title": "インターネット依存が不安な世帯の割合",
+      "href": "/ranking/internet-addiction-concern-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-advertising-sales",
+      "kind": "ranking",
+      "key": "internet-advertising-sales",
+      "title": "インターネット広告の年間売上高",
+      "href": "/ranking/internet-advertising-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-anxiety-household-rate",
+      "kind": "ranking",
+      "key": "internet-anxiety-household-rate",
+      "title": "インターネット利用に不安を感じる世帯の割合",
+      "href": "/ranking/internet-anxiety-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-auction-user-rate",
+      "kind": "ranking",
+      "key": "internet-auction-user-rate",
+      "title": "インターネットオークションを使う人の割合",
+      "href": "/ranking/internet-auction-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-capable-tv-household-ownership-rate",
+      "kind": "ranking",
+      "key": "internet-capable-tv-household-ownership-rate",
+      "title": "ネット接続ができるテレビを持つ世帯の割合",
+      "href": "/ranking/internet-capable-tv-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-capable-tv-individual-ownership-rate",
+      "kind": "ranking",
+      "key": "internet-capable-tv-individual-ownership-rate",
+      "title": "ネット接続ができるテレビを持つ人の割合",
+      "href": "/ranking/internet-capable-tv-individual-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-connected-appliance-household-ownership-rate",
+      "kind": "ranking",
+      "key": "internet-connected-appliance-household-ownership-rate",
+      "title": "ネット接続ができる情報家電を持つ世帯の割合",
+      "href": "/ranking/internet-connected-appliance-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-connected-tv-household-rate",
+      "kind": "ranking",
+      "key": "internet-connected-tv-household-rate",
+      "title": "テレビをインターネットにつないでいる世帯の割合",
+      "href": "/ranking/internet-connected-tv-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-device-difficulty-complaint-household-rate",
+      "kind": "ranking",
+      "key": "internet-device-difficulty-complaint-household-rate",
+      "title": "パソコンなどの操作が難しいと感じる世帯の割合",
+      "href": "/ranking/internet-device-difficulty-complaint-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-device-price-complaint-household-rate",
+      "kind": "ranking",
+      "key": "internet-device-price-complaint-household-rate",
+      "title": "パソコンなどの機器が高いと感じる世帯の割合",
+      "href": "/ranking/internet-device-price-complaint-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-fee-consumption-expenditure",
+      "kind": "ranking",
+      "key": "internet-fee-consumption-expenditure",
+      "title": "インターネット接続料消費支出額",
+      "href": "/ranking/internet-fee-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:internet-fee-high-complaint-household-rate",
+      "kind": "ranking",
+      "key": "internet-fee-high-complaint-household-rate",
+      "title": "インターネットの通信料金が高いと感じる世帯の割合",
+      "href": "/ranking/internet-fee-high-complaint-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-game-console-individual-ownership-rate",
+      "kind": "ranking",
+      "key": "internet-game-console-individual-ownership-rate",
+      "title": "ネット対応のゲーム機などの機器を持つ人の割合",
+      "href": "/ranking/internet-game-console-individual-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-human-rights-consultation-count",
+      "kind": "ranking",
+      "key": "internet-human-rights-consultation-count",
+      "title": "インターネットでの人権相談件数",
+      "href": "/ranking/internet-human-rights-consultation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-human-rights-violation-case-count",
+      "kind": "ranking",
+      "key": "internet-human-rights-violation-case-count",
+      "title": "インターネットでの人権侵犯事件の件数",
+      "href": "/ranking/internet-human-rights-violation-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-music-player-household-ownership-rate",
+      "kind": "ranking",
+      "key": "internet-music-player-household-ownership-rate",
+      "title": "ネット接続ができる携帯音楽プレイヤーを持つ世帯の割合",
+      "href": "/ranking/internet-music-player-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-no-complaint-household-rate",
+      "kind": "ranking",
+      "key": "internet-no-complaint-household-rate",
+      "title": "インターネットに特に不満はない世帯の割合",
+      "href": "/ranking/internet-no-complaint-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-radio-listener-rate",
+      "kind": "ranking",
+      "key": "internet-radio-listener-rate",
+      "title": "ネットでラジオを聴く人の割合",
+      "href": "/ranking/internet-radio-listener-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-search-effort-complaint-household-rate",
+      "kind": "ranking",
+      "key": "internet-search-effort-complaint-household-rate",
+      "title": "情報検索に手間がかかると感じる世帯の割合",
+      "href": "/ranking/internet-search-effort-complaint-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-security-measures-household-rate",
+      "kind": "ranking",
+      "key": "internet-security-measures-household-rate",
+      "title": "インターネットのセキュリティ対策をしている世帯の割合",
+      "href": "/ranking/internet-security-measures-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-security-service-sales",
+      "kind": "ranking",
+      "key": "internet-security-service-sales",
+      "title": "情報セキュリティサービスの年間売上高",
+      "href": "/ranking/internet-security-service-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-employee-count",
+      "kind": "ranking",
+      "key": "internet-service-employee-count",
+      "title": "サイト運営などのネットサービス業の従業者数",
+      "href": "/ranking/internet-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-establishment-count",
+      "kind": "ranking",
+      "key": "internet-service-establishment-count",
+      "title": "サイト運営などのネットサービス業の事業所数",
+      "href": "/ranking/internet-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-industry-annual-sales",
+      "kind": "ranking",
+      "key": "internet-service-industry-annual-sales",
+      "title": "サイト運営などのネットサービス業の年間売上高",
+      "href": "/ranking/internet-service-industry-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-industry-female-worker-rate",
+      "kind": "ranking",
+      "key": "internet-service-industry-female-worker-rate",
+      "title": "サイト運営などのネットサービス業で働く人のうち女性の割合",
+      "href": "/ranking/internet-service-industry-female-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-industry-operating-expenses",
+      "kind": "ranking",
+      "key": "internet-service-industry-operating-expenses",
+      "title": "サイト運営などのネットサービス業の年間営業費用",
+      "href": "/ranking/internet-service-industry-operating-expenses",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-industry-part-time-worker-rate",
+      "kind": "ranking",
+      "key": "internet-service-industry-part-time-worker-rate",
+      "title": "サイト運営などのネットサービス業で働く人のうちパート・アルバイトの割合",
+      "href": "/ranking/internet-service-industry-part-time-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-industry-sales-per-establishment",
+      "kind": "ranking",
+      "key": "internet-service-industry-sales-per-establishment",
+      "title": "サイト運営などのネットサービス業の1事業所当たりの年間売上高",
+      "href": "/ranking/internet-service-industry-sales-per-establishment",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-service-industry-sales-per-worker",
+      "kind": "ranking",
+      "key": "internet-service-industry-sales-per-worker",
+      "title": "サイト運営などのネットサービス業の従業者1人当たりの年間売上高",
+      "href": "/ranking/internet-service-industry-sales-per-worker",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-services-headquartered-company-count",
+      "kind": "ranking",
+      "key": "internet-services-headquartered-company-count",
+      "title": "ポータルサイト運営などネットサービス業の本社企業数",
+      "href": "/ranking/internet-services-headquartered-company-count",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-slow-speed-complaint-household-rate",
+      "kind": "ranking",
+      "key": "internet-slow-speed-complaint-household-rate",
+      "title": "インターネットの接続が遅いと感じる世帯の割合",
+      "href": "/ranking/internet-slow-speed-complaint-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-trouble-experience-household-rate",
+      "kind": "ranking",
+      "key": "internet-trouble-experience-household-rate",
+      "title": "インターネット利用で被害を受けた世帯の割合",
+      "href": "/ranking/internet-trouble-experience-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-understanding-concern-household-rate",
+      "kind": "ranking",
+      "key": "internet-understanding-concern-household-rate",
+      "title": "ネットを正しく理解できているか不安な世帯の割合",
+      "href": "/ranking/internet-understanding-concern-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-unfamiliar-household-rate",
+      "kind": "ranking",
+      "key": "internet-unfamiliar-household-rate",
+      "title": "インターネットをよく知らないと答えた世帯の割合",
+      "href": "/ranking/internet-unfamiliar-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-unnecessary-household-rate",
+      "kind": "ranking",
+      "key": "internet-unnecessary-household-rate",
+      "title": "インターネットを利用する必要がないと考える世帯の割合",
+      "href": "/ranking/internet-unnecessary-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-usage-rate-10plus",
+      "kind": "ranking",
+      "key": "internet-usage-rate-10plus",
+      "title": "インターネットの利用行動者率",
+      "href": "/ranking/internet-usage-rate-10plus",
+      "published": true
+    },
+    {
+      "id": "ranking:internet-usage-rate-10plus-female",
+      "kind": "ranking",
+      "key": "internet-usage-rate-10plus-female",
+      "title": "インターネットの利用行動者率",
+      "href": "/ranking/internet-usage-rate-10plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-usage-rate-10plus-male",
+      "kind": "ranking",
+      "key": "internet-usage-rate-10plus-male",
+      "title": "インターネットの利用行動者率",
+      "href": "/ranking/internet-usage-rate-10plus-male",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-usage-rate-6plus",
+      "kind": "ranking",
+      "key": "internet-usage-rate-6plus",
+      "title": "インターネット利用率",
+      "href": "/ranking/internet-usage-rate-6plus",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-at-home-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-at-home-user-rate",
+      "title": "自宅でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-at-home-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-at-school-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-at-school-user-rate",
+      "title": "学校でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-at-school-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-at-work-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-at-work-user-rate",
+      "title": "職場でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-at-work-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-away-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-away-user-rate",
+      "title": "外出先でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-away-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-communication-rate",
+      "kind": "ranking",
+      "key": "internet-use-communication-rate",
+      "title": "電子メールや掲示板でやりとりする人の割合",
+      "href": "/ranking/internet-use-communication-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-hotel-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-hotel-user-rate",
+      "title": "ホテルなどの宿泊先でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-hotel-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-in-transit-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-in-transit-user-rate",
+      "title": "移動中の乗り物でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-in-transit-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-information-gathering-rate",
+      "kind": "ranking",
+      "key": "internet-use-information-gathering-rate",
+      "title": "ネットで情報を集める人の割合",
+      "href": "/ranking/internet-use-information-gathering-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-public-facility-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-public-facility-user-rate",
+      "title": "公共施設でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-public-facility-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-publishing-rate",
+      "kind": "ranking",
+      "key": "internet-use-publishing-rate",
+      "title": "ネットで情報を発信する人の割合",
+      "href": "/ranking/internet-use-publishing-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-restaurant-cafe-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-restaurant-cafe-user-rate",
+      "title": "飲食店や喫茶店でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-restaurant-cafe-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-shopping-rate",
+      "kind": "ranking",
+      "key": "internet-use-shopping-rate",
+      "title": "ネットで買い物や予約をする人の割合",
+      "href": "/ranking/internet-use-shopping-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-use-station-airport-user-rate",
+      "kind": "ranking",
+      "key": "internet-use-station-airport-user-rate",
+      "title": "駅や空港でインターネットを使う人の割合",
+      "href": "/ranking/internet-use-station-airport-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-using-household-rate",
+      "kind": "ranking",
+      "key": "internet-using-household-rate",
+      "title": "インターネットを利用した人がいる世帯の割合",
+      "href": "/ranking/internet-using-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:interprefecture-movers-in-foreign",
+      "kind": "ranking",
+      "key": "interprefecture-movers-in-foreign",
+      "title": "県外から転入した外国人の数",
+      "href": "/ranking/interprefecture-movers-in-foreign",
+      "published": false
+    },
+    {
+      "id": "ranking:interprefecture-movers-out-foreign",
+      "kind": "ranking",
+      "key": "interprefecture-movers-out-foreign",
+      "title": "県外へ転出した外国人の数",
+      "href": "/ranking/interprefecture-movers-out-foreign",
+      "published": false
+    },
+    {
+      "id": "ranking:interprefecture-net-migration-age15to24",
+      "kind": "ranking",
+      "key": "interprefecture-net-migration-age15to24",
+      "title": "15〜24歳の県間転入超過数",
+      "href": "/ranking/interprefecture-net-migration-age15to24",
+      "published": true
+    },
+    {
+      "id": "ranking:interprefecture-net-migration-age25to34",
+      "kind": "ranking",
+      "key": "interprefecture-net-migration-age25to34",
+      "title": "25〜34歳の県間転入超過数",
+      "href": "/ranking/interprefecture-net-migration-age25to34",
+      "published": true
+    },
+    {
+      "id": "ranking:interstitial-lung-disease-death-count",
+      "kind": "ranking",
+      "key": "interstitial-lung-disease-death-count",
+      "title": "間質性肺疾患による死亡者数",
+      "href": "/ranking/interstitial-lung-disease-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intervertebral-disc-disorder-patient-count",
+      "kind": "ranking",
+      "key": "intervertebral-disc-disorder-patient-count",
+      "title": "椎間板ヘルニアなど椎間板の病気の患者数",
+      "href": "/ranking/intervertebral-disc-disorder-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:intestinal-infection-average-length-of-stay",
+      "kind": "ranking",
+      "key": "intestinal-infection-average-length-of-stay",
+      "title": "腸の感染症の平均在院日数",
+      "href": "/ranking/intestinal-infection-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:intestinal-infection-death-count",
+      "kind": "ranking",
+      "key": "intestinal-infection-death-count",
+      "title": "腸の感染症による死亡者数",
+      "href": "/ranking/intestinal-infection-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intestinal-obstruction-hernia-death-count",
+      "kind": "ranking",
+      "key": "intestinal-obstruction-hernia-death-count",
+      "title": "腸閉塞・ヘルニアによる死亡者数",
+      "href": "/ranking/intestinal-obstruction-hernia-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:intimidation-suspect-received-count",
+      "kind": "ranking",
+      "key": "intimidation-suspect-received-count",
+      "title": "脅迫事件で検察が受理した人員",
+      "href": "/ranking/intimidation-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:intra-prefecture-migration-rate",
+      "kind": "ranking",
+      "key": "intra-prefecture-migration-rate",
+      "title": "県内のほかの市区町村へ引っ越した人の割合",
+      "href": "/ranking/intra-prefecture-migration-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:intra-prefecture-movers",
+      "kind": "ranking",
+      "key": "intra-prefecture-movers",
+      "title": "県内のほかの市区町村へ引っ越した人の数",
+      "href": "/ranking/intra-prefecture-movers",
+      "published": false
+    },
+    {
+      "id": "ranking:intracerebral-hemorrhage-death-count",
+      "kind": "ranking",
+      "key": "intracerebral-hemorrhage-death-count",
+      "title": "脳内出血による死亡者数",
+      "href": "/ranking/intracerebral-hemorrhage-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:inventory-change-nominal-h23",
+      "kind": "ranking",
+      "key": "inventory-change-nominal-h23",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-nominal-h23",
+      "published": true
+    },
+    {
+      "id": "ranking:inventory-change-nominal-h27",
+      "kind": "ranking",
+      "key": "inventory-change-nominal-h27",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:inventory-change-real-h23",
+      "kind": "ranking",
+      "key": "inventory-change-real-h23",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-real-h23",
+      "published": true
+    },
+    {
+      "id": "ranking:inventory-change-real-h27",
+      "kind": "ranking",
+      "key": "inventory-change-real-h27",
+      "title": "在庫変動",
+      "href": "/ranking/inventory-change-real-h27",
+      "published": true
+    },
+    {
+      "id": "ranking:inventory-increase-nominal",
+      "kind": "ranking",
+      "key": "inventory-increase-nominal",
+      "title": "在庫品増加",
+      "href": "/ranking/inventory-increase-nominal",
+      "published": true
+    },
+    {
+      "id": "ranking:inventory-increase-real",
+      "kind": "ranking",
+      "key": "inventory-increase-real",
+      "title": "在庫品増加",
+      "href": "/ranking/inventory-increase-real",
+      "published": true
+    },
+    {
+      "id": "ranking:invested-agri-cooperative-count",
+      "kind": "ranking",
+      "key": "invested-agri-cooperative-count",
+      "title": "出資制の農業協同組合の数",
+      "href": "/ranking/invested-agri-cooperative-count",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-balance-agriculture",
+      "kind": "ranking",
+      "key": "investment-balance-agriculture",
+      "title": "農林水産業関係の出資金残高",
+      "href": "/ranking/investment-balance-agriculture",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-balance-commerce-industry",
+      "kind": "ranking",
+      "key": "investment-balance-commerce-industry",
+      "title": "商工関係の出資金残高",
+      "href": "/ranking/investment-balance-commerce-industry",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-balance-development",
+      "kind": "ranking",
+      "key": "investment-balance-development",
+      "title": "開発関係の出資金残高",
+      "href": "/ranking/investment-balance-development",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-balance-housing",
+      "kind": "ranking",
+      "key": "investment-balance-housing",
+      "title": "住宅関係の出資金残高",
+      "href": "/ranking/investment-balance-housing",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-balance-prefecture",
+      "kind": "ranking",
+      "key": "investment-balance-prefecture",
+      "title": "出資金の残高",
+      "href": "/ranking/investment-balance-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-balance-tourism-transport",
+      "kind": "ranking",
+      "key": "investment-balance-tourism-transport",
+      "title": "観光・交通関係の出資金残高",
+      "href": "/ranking/investment-balance-tourism-transport",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-contributions-prefecture",
+      "kind": "ranking",
+      "key": "investment-contributions-prefecture",
+      "title": "投資及び出資金",
+      "href": "/ranking/investment-contributions-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:investment-expenditure-municipal",
+      "kind": "ranking",
+      "key": "investment-expenditure-municipal",
+      "title": "投資的経費",
+      "href": "/ranking/investment-expenditure-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:investment-expenditure-ratio-pref-finance",
+      "kind": "ranking",
+      "key": "investment-expenditure-ratio-pref-finance",
+      "title": "投資的経費の割合",
+      "href": "/ranking/investment-expenditure-ratio-pref-finance",
+      "published": true
+    },
+    {
+      "id": "ranking:investment-expenses-prefecture",
+      "kind": "ranking",
+      "key": "investment-expenses-prefecture",
+      "title": "投資的経費",
+      "href": "/ranking/investment-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:investment-trust-holdings-per-household",
+      "kind": "ranking",
+      "key": "investment-trust-holdings-per-household",
+      "title": "1世帯当たりの投資信託の保有額",
+      "href": "/ranking/investment-trust-holdings-per-household",
+      "published": false
+    },
+    {
+      "id": "ranking:investments-and-capital-municipal",
+      "kind": "ranking",
+      "key": "investments-and-capital-municipal",
+      "title": "投資及び出資金",
+      "href": "/ranking/investments-and-capital-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:ip-phone-household-use-rate",
+      "kind": "ranking",
+      "key": "ip-phone-household-use-rate",
+      "title": "IP電話を利用する世帯の割合",
+      "href": "/ranking/ip-phone-household-use-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:iptv-tuner-household-ownership-rate",
+      "kind": "ranking",
+      "key": "iptv-tuner-household-ownership-rate",
+      "title": "IPTV用のチューナーを持つ世帯の割合",
+      "href": "/ranking/iptv-tuner-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-casting-forging-employee-count",
+      "kind": "ranking",
+      "key": "iron-casting-forging-employee-count",
+      "title": "鉄の鋳物・鍛造品などの製造業の従業者数",
+      "href": "/ranking/iron-casting-forging-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-casting-forging-establishment-count",
+      "kind": "ranking",
+      "key": "iron-casting-forging-establishment-count",
+      "title": "鉄の鋳物・鍛造品などの製造業の事業所数",
+      "href": "/ranking/iron-casting-forging-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-scrap-processing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "iron-scrap-processing-manufacturing-industry-employee-count",
+      "title": "鉄スクラップ加工処理業の従業者数",
+      "href": "/ranking/iron-scrap-processing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-scrap-producer-establishment-count",
+      "kind": "ranking",
+      "key": "iron-scrap-producer-establishment-count",
+      "title": "鉄くずの生産事業所数",
+      "href": "/ranking/iron-scrap-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-scrap-shipment-value",
+      "kind": "ranking",
+      "key": "iron-scrap-shipment-value",
+      "title": "鉄くずの出荷額",
+      "href": "/ranking/iron-scrap-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-capital-investment",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-capital-investment",
+      "title": "鉄鋼業の設備投資額",
+      "href": "/ranking/iron-steel-manufacturing-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-cash-wages",
+      "title": "鉄鋼業の現金給与総額",
+      "href": "/ranking/iron-steel-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-employee-count",
+      "title": "鉄鋼業の従業者数",
+      "href": "/ranking/iron-steel-manufacturing-employee-count",
+      "published": true
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-establishment-count",
+      "title": "鉄鋼業の事業所数",
+      "href": "/ranking/iron-steel-manufacturing-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-raw-material-cost",
+      "title": "鉄鋼業の原材料使用額",
+      "href": "/ranking/iron-steel-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-shipment-amount",
+      "title": "鉄鋼業の出荷額",
+      "href": "/ranking/iron-steel-manufacturing-shipment-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:iron-steel-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "iron-steel-manufacturing-value-added",
+      "title": "鉄鋼業の付加価値額",
+      "href": "/ranking/iron-steel-manufacturing-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:iron-steel-nitrogen-oxide-emissions",
+      "kind": "ranking",
+      "key": "iron-steel-nitrogen-oxide-emissions",
+      "title": "鉄鋼業から出る窒素酸化物の量",
+      "href": "/ranking/iron-steel-nitrogen-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-seaborne-cargo",
+      "kind": "ranking",
+      "key": "iron-steel-seaborne-cargo",
+      "title": "鉄鋼の海上出入貨物量",
+      "href": "/ranking/iron-steel-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-smoke-facility-count",
+      "kind": "ranking",
+      "key": "iron-steel-smoke-facility-count",
+      "title": "鉄鋼業のばい煙発生施設の数",
+      "href": "/ranking/iron-steel-smoke-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-soot-dust-emissions",
+      "kind": "ranking",
+      "key": "iron-steel-soot-dust-emissions",
+      "title": "鉄鋼業から出るばいじんの量",
+      "href": "/ranking/iron-steel-soot-dust-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:iron-steel-sulfur-oxide-emissions",
+      "kind": "ranking",
+      "key": "iron-steel-sulfur-oxide-emissions",
+      "title": "鉄鋼業から出る硫黄酸化物の量",
+      "href": "/ranking/iron-steel-sulfur-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:ironworker-can-maker-count",
+      "kind": "ranking",
+      "key": "ironworker-can-maker-count",
+      "title": "鉄工・製缶の仕事をする人の人数",
+      "href": "/ranking/ironworker-can-maker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ironworking-can-making-worker-annual-income",
+      "kind": "ranking",
+      "key": "ironworking-can-making-worker-annual-income",
+      "title": "鉄工・製缶の作業者の平均年収",
+      "href": "/ranking/ironworking-can-making-worker-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:irrigation-pond-count-census",
+      "kind": "ranking",
+      "key": "irrigation-pond-count-census",
+      "title": "農業集落にあるため池の数",
+      "href": "/ranking/irrigation-pond-count-census",
+      "published": false
+    },
+    {
+      "id": "ranking:irritability-symptom-person-count",
+      "kind": "ranking",
+      "key": "irritability-symptom-person-count",
+      "title": "いらいらの自覚症状がある人の数",
+      "href": "/ranking/irritability-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ischemic-heart-disease-average-length-of-stay",
+      "kind": "ranking",
+      "key": "ischemic-heart-disease-average-length-of-stay",
+      "title": "狭心症・心筋梗塞の平均在院日数",
+      "href": "/ranking/ischemic-heart-disease-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:ischemic-heart-disease-death-count",
+      "kind": "ranking",
+      "key": "ischemic-heart-disease-death-count",
+      "title": "虚血性心疾患による死亡者数",
+      "href": "/ranking/ischemic-heart-disease-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:island-count",
+      "kind": "ranking",
+      "key": "island-count",
+      "title": "島の数",
+      "href": "/ranking/island-count",
+      "published": false
+    },
+    {
+      "id": "ranking:isolated-school-allowance-admin-prefecture",
+      "kind": "ranking",
+      "key": "isolated-school-allowance-admin-prefecture",
+      "title": "一般行政職 へき地手当",
+      "href": "/ranking/isolated-school-allowance-admin-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:isolated-school-allowance-education-prefecture",
+      "kind": "ranking",
+      "key": "isolated-school-allowance-education-prefecture",
+      "title": "教育公務員（教員など） へき地手当",
+      "href": "/ranking/isolated-school-allowance-education-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:it-engineer-count",
+      "kind": "ranking",
+      "key": "it-engineer-count",
+      "title": "IT技術者の人数",
+      "href": "/ranking/it-engineer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:italian-guest-nights",
+      "kind": "ranking",
+      "key": "italian-guest-nights",
+      "title": "イタリアからの延べ宿泊者数",
+      "href": "/ranking/italian-guest-nights",
+      "published": false
+    },
+    {
+      "id": "ranking:italian-necktie-price",
+      "kind": "ranking",
+      "key": "italian-necktie-price",
+      "title": "イタリア製ネクタイの価格",
+      "href": "/ranking/italian-necktie-price",
+      "published": false
+    },
+    {
+      "id": "ranking:itching-symptom-person-count",
+      "kind": "ranking",
+      "key": "itching-symptom-person-count",
+      "title": "かゆみの自覚症状がある人の数",
+      "href": "/ranking/itching-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iwana-stocking-count",
+      "kind": "ranking",
+      "key": "iwana-stocking-count",
+      "title": "川や湖に放流するいわなの数",
+      "href": "/ranking/iwana-stocking-count",
+      "published": false
+    },
+    {
+      "id": "ranking:iyokan-citrus-price",
+      "kind": "ranking",
+      "key": "iyokan-citrus-price",
+      "title": "いよかんの価格",
+      "href": "/ranking/iyokan-citrus-price",
+      "published": false
+    },
+    {
+      "id": "ranking:izakaya-beer-hall-sales",
+      "kind": "ranking",
+      "key": "izakaya-beer-hall-sales",
+      "title": "居酒屋・ビアホールの年間売上高",
+      "href": "/ranking/izakaya-beer-hall-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:izakaya-bottled-beer-price",
+      "kind": "ranking",
+      "key": "izakaya-bottled-beer-price",
+      "title": "居酒屋のビールの価格",
+      "href": "/ranking/izakaya-bottled-beer-price",
+      "published": true
+    },
+    {
+      "id": "ranking:izakaya-establishments",
+      "kind": "ranking",
+      "key": "izakaya-establishments",
+      "title": "居酒屋・ビヤホールの数",
+      "href": "/ranking/izakaya-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:izakaya-workers",
+      "kind": "ranking",
+      "key": "izakaya-workers",
+      "title": "居酒屋・ビヤホールで働く人の数",
+      "href": "/ranking/izakaya-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:izakaya-yakitori-price",
+      "kind": "ranking",
+      "key": "izakaya-yakitori-price",
+      "title": "居酒屋のやきとりの価格",
+      "href": "/ranking/izakaya-yakitori-price",
+      "published": true
+    }
+  ]
+}

@@ -17,13 +17,43 @@ export const valvularHeartDiseaseDeathCount: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0003411701",
     "cdCat02": "09204"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404310",
+        "cdTab": "20200",
+        "cdCat03": "0740",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "displayName": "人口動態統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404310"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "vital-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2024
+    "years": [
+      2010,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

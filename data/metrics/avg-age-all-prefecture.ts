@@ -1,0 +1,64 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const avgAgeAllPrefecture: MetricConfig = {
+  "key": "avg-age-all-prefecture",
+  "title": "都道府県職員（全職種） 平均年齢",
+  "description": "都道府県の全職種の職員の平均年齢。",
+  "note": "各年4月1日時点の調査。",
+  "unit": "歳",
+  "category": "administrativefinancial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003132176",
+    "cdTab": "480",
+    "cdCat02": "10",
+    "displayName": "地方公務員給与実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003132176"
+  },
+  "denominator": "none",
+  "surveyId": "local-public-employee-salary",
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003131596",
+        "cdTab": "480",
+        "cdCat01": "10",
+        "displayName": "地方公務員給与実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003131596"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2013,
+    "reason": "e-Stat のデータベースの表は2013年の調査まで"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2013
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

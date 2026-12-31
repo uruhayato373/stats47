@@ -21,12 +21,35 @@ export const outpatientRatePer100k: MetricConfig = {
     "displayName": "患者調査",
     "url": "https://www.mhlw.go.jp/toukei/saikin/hw/kanja/23/index.html",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002836",
+        "cdCat01": "1",
+        "cdCat02": "1",
+        "cdCat04": "4",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002836"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "years": [
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

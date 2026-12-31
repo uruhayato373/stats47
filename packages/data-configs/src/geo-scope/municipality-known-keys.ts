@@ -21,6 +21,7 @@ import {
   MUNICIPALITY_HOUSING_SURVEY_STATUS,
   MUNICIPALITY_HOUSING_SURVEY_THEME,
 } from './municipality-housing-survey-expansion';
+import { MUNICIPALITY_SURVEY_EXPANSION } from './municipality-survey-expansion';
 
 export type MunicipalityMetricAvailability =
   | {
@@ -58,7 +59,31 @@ export const MUNICIPALITY_METRIC_AVAILABILITY: Readonly<
   ...(availabilityData.metrics as Record<string, MunicipalityMetricAvailability>),
   ...ssdsExpansionAvailability(),
   ...housingSurveyAvailability(),
+  ...surveyExpansionAvailability(),
 };
+
+function surveyExpansionAvailability(): Record<string, MunicipalityMetricAvailability> {
+  const { batches, candidateKeys, positiveOnlyKeys } = MUNICIPALITY_SURVEY_EXPANSION;
+  const positiveOnly = new Set(positiveOnlyKeys);
+  return Object.fromEntries(
+    Object.values(batches).flatMap(({ status, reason, metricKeys }) =>
+      metricKeys.map((metricKey) => {
+        const waiting = candidateKeys[metricKey] ?? (status === 'published' ? undefined : (reason ?? status));
+        return [
+          metricKey,
+          waiting !== undefined
+            ? ({ status: 'candidate', reason: waiting } satisfies MunicipalityMetricAvailability)
+            : ({
+                status: 'published',
+                entityPolicyKey: STANDARD_MUNICIPALITY_ENTITY_POLICY_KEY,
+                comparisonModes: ['ranking', 'prefecture-filter', 'municipality-search'],
+                ...(positiveOnly.has(metricKey) ? { valuePolicy: { minExclusive: 0 } } : {}),
+              } satisfies MunicipalityMetricAvailability),
+        ];
+      })
+    )
+  );
+}
 
 function housingSurveyAvailability(): Record<string, MunicipalityMetricAvailability> {
   return Object.fromEntries(

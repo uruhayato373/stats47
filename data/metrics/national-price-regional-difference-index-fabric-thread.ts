@@ -1,0 +1,61 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const nationalPriceRegionalDifferenceIndexFabricThread: MetricConfig = {
+  "key": "national-price-regional-difference-index-fabric-thread",
+  "title": "全国物価地域差指数",
+  "subtitle": "生地・糸類",
+  "description": "全国物価統計調査の地域差指数のうち、生地と糸の物価水準。",
+  "note": "全国平均を100とした指数。2002年と1997年は前回（平成9年）の算式による公表表の値。",
+  "unit": "指数",
+  "category": "economy",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0000100182",
+    "cdCat01": "046",
+    "displayName": "全国物価統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0000100182"
+  },
+  "denominator": "none",
+  "surveyId": "national-price-statistics-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000100121",
+        "cdCat01": "047",
+        "displayName": "全国物価統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000100121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2002,
+    "reason": "2007年の調査ではこの区分が表章されていない（全国物価統計調査は2007年の調査が最後）"
+  },
+  "entities": ["prefecture", "city"],
+  "years": {
+    "years": [
+      1997,
+      2002
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

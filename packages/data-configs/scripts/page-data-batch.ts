@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { resolveEstatAppId } from "../../estat-api/src/ingest.js";
 /**
  * page-data-batch — TS-config 駆動の e-Stat → R2 直行バッチ
@@ -13,6 +14,7 @@ import { resolveEstatAppId } from "../../estat-api/src/ingest.js";
  *   tsx packages/data-configs/scripts/page-data-batch.ts --select-only      # JSON の選択結果のみ (取得・書込なし)
  *   tsx packages/data-configs/scripts/page-data-batch.ts --all              # 明示したときだけ全有効指標
  *   tsx packages/data-configs/scripts/page-data-batch.ts --metric <key>     # 単一
+ *   tsx packages/data-configs/scripts/page-data-batch.ts --metric-file <path> # key をカンマ区切りで書いたファイル (引数は Linux で 128KB まで)
  *   tsx packages/data-configs/scripts/page-data-batch.ts --kind city        # entity 限定 (city 出力)
  *   tsx packages/data-configs/scripts/page-data-batch.ts --since 2024-01    # 更新が古いものだけ
  *   tsx packages/data-configs/scripts/page-data-batch.ts --dry-run          # fetch + 形状検証 (書かない)
@@ -31,7 +33,7 @@ import { resolveEstatAppId } from "../../estat-api/src/ingest.js";
  *   - 計算系 metric (source.kind === "calculated") は本バッチでは対応しない (別 skill)
  *   - mlit / external source も別 fetcher 必要
  *   - 現状サポート source: estat (prefecture + city) / kakei-chousa (prefecture、estat 経路に写像)
- *   - city は社会・人口統計体系 (00000101xx/00000102xx) のみ対応 (prefToCityStatsDataId 参照)
+ *   - city の表の選び方は src/ingest/city-source.ts の cityEstatSource (専用の取得元・社会・人口統計体系の対応表・県と同じ表の順)
  *
  * 取得・整形・書き込みの本体は packages/data-configs/src/ingest/ にある。このファイルは CLI と再 export だけ。
  */
@@ -64,9 +66,11 @@ export function parseBatchArgs(argv = process.argv.slice(2)): Args {
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
-    if (a === "--metric") {
-      out.metric = argv[++i];
-      if (!out.metric?.trim() || out.metric.startsWith("--")) throw new Error("--metric requires keys");
+    if (a === "--metric" || a === "--metric-file") {
+      const value = argv[++i];
+      if (!value?.trim() || value.startsWith("--")) throw new Error(`${a} requires keys`);
+      out.metric = a === "--metric" ? value : readFileSync(value, "utf8").trim();
+      if (!out.metric) throw new Error(`${a} requires keys`);
     }
     else if (a === "--all") out.all = true;
     else if (a === "--select-only") out.selectOnly = true;
@@ -153,11 +157,20 @@ async function main() {
   const results: Awaited<ReturnType<typeof processOne>>[] = [];
   // concurrency-limited execution
   const queue = [...targets];
+  // e-Stat への接続は長い実行の途中で数件だけ切れることがある (2026-12-31 に 1,265 件中 4 件が fetch failed で、残りも公開できなかった)。
+  // 失敗した指標は列の最後でもう 1 回だけ取り直す
+  const retried = new Set<string>();
   const workers = Array.from({ length: args.concurrency }, async () => {
     while (queue.length > 0) {
       const c = queue.shift();
       if (!c) break;
       const result = await processOne(c, appId, args.dryRun, args.allowEmpty, args.allowShape);
+      if (result.status === "fail" && !retried.has(c.key)) {
+        retried.add(c.key);
+        queue.push(c);
+        console.log(`  [retry-later] ${result.key}: ${result.message}`);
+        continue;
+      }
       results.push(result);
       // status で分岐する (旧実装の message.includes("skipped") は文言依存で脆く、
       // かつ 0 件を表す種別が無いため rows=0 が ok に紛れ込んでいた)

@@ -16,14 +16,66 @@ export const medianCommuteTimeOwnerHouseholds: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004021694"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003355544",
+        "cdCat02": "1",
+        "cdTab": "37-2018",
+        "cdCat01": "0",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003355544"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105496",
+        "cdCat03": "00001",
+        "cdTab": "75",
+        "cdCat01": "00000",
+        "cdCat02": "00010",
+        "cdCat04": "00000",
+        "cdCat05": "00011",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105496"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083934",
+        "cdCat02": "001",
+        "cdCat01": "000",
+        "cdCat03": "001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083934"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2003,
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

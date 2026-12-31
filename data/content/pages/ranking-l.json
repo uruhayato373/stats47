@@ -1,0 +1,4965 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:labor-accident-severity-rate",
+      "kind": "ranking",
+      "key": "labor-accident-severity-rate",
+      "title": "労働災害強度率",
+      "href": "/ranking/labor-accident-severity-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-administration-expenses-prefecture",
+      "kind": "ranking",
+      "key": "labor-administration-expenses-prefecture",
+      "title": "労政費",
+      "href": "/ranking/labor-administration-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-consultant-office-establishments",
+      "kind": "ranking",
+      "key": "labor-consultant-office-establishments",
+      "title": "社会保険労務士事務所の数",
+      "href": "/ranking/labor-consultant-office-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-consultant-office-workers",
+      "kind": "ranking",
+      "key": "labor-consultant-office-workers",
+      "title": "社会保険労務士事務所で働く人の数",
+      "href": "/ranking/labor-consultant-office-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-dispute-count",
+      "kind": "ranking",
+      "key": "labor-dispute-count",
+      "title": "労働争議件数",
+      "href": "/ranking/labor-dispute-count",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-dispute-lost-working-days",
+      "kind": "ranking",
+      "key": "labor-dispute-lost-working-days",
+      "title": "労働損失日数",
+      "href": "/ranking/labor-dispute-lost-working-days",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-dispute-participants-count",
+      "kind": "ranking",
+      "key": "labor-dispute-participants-count",
+      "title": "争議行為参加人員",
+      "href": "/ranking/labor-dispute-participants-count",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-expenditure-ratio-pref-finance",
+      "kind": "ranking",
+      "key": "labor-expenditure-ratio-pref-finance",
+      "title": "労働費割合",
+      "href": "/ranking/labor-expenditure-ratio-pref-finance",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-expense-municipal",
+      "kind": "ranking",
+      "key": "labor-expense-municipal",
+      "title": "労働費",
+      "href": "/ranking/labor-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-expenses-prefecture",
+      "kind": "ranking",
+      "key": "labor-expenses-prefecture",
+      "title": "労働費",
+      "href": "/ranking/labor-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-force-participation-rate",
+      "kind": "ranking",
+      "key": "labor-force-participation-rate",
+      "title": "労働力人口比率",
+      "href": "/ranking/labor-force-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-force-population-city",
+      "kind": "ranking",
+      "key": "labor-force-population-city",
+      "title": "労働力人口",
+      "href": "/ranking/labor-force-population-city",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-force-population-female",
+      "kind": "ranking",
+      "key": "labor-force-population-female",
+      "title": "労働力人口",
+      "href": "/ranking/labor-force-population-female",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-force-population-male",
+      "kind": "ranking",
+      "key": "labor-force-population-male",
+      "title": "労働力人口",
+      "href": "/ranking/labor-force-population-male",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-force-population-ratio-man",
+      "kind": "ranking",
+      "key": "labor-force-population-ratio-man",
+      "title": "労働力人口比率",
+      "href": "/ranking/labor-force-population-ratio-man",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-force-population-ratio-woman",
+      "kind": "ranking",
+      "key": "labor-force-population-ratio-woman",
+      "title": "労働力人口比率",
+      "href": "/ranking/labor-force-population-ratio-woman",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-organization-employee-count",
+      "kind": "ranking",
+      "key": "labor-organization-employee-count",
+      "title": "労働団体の従業者数",
+      "href": "/ranking/labor-organization-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-organization-establishment-count",
+      "kind": "ranking",
+      "key": "labor-organization-establishment-count",
+      "title": "労働団体の事業所数",
+      "href": "/ranking/labor-organization-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-organization-revenue",
+      "kind": "ranking",
+      "key": "labor-organization-revenue",
+      "title": "労働団体の収入額",
+      "href": "/ranking/labor-organization-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-relations-commission-expense-prefecture",
+      "kind": "ranking",
+      "key": "labor-relations-commission-expense-prefecture",
+      "title": "労働委員会費",
+      "href": "/ranking/labor-relations-commission-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-rights-human-rights-consultation-count",
+      "kind": "ranking",
+      "key": "labor-rights-human-rights-consultation-count",
+      "title": "働く場の人権相談件数",
+      "href": "/ranking/labor-rights-human-rights-consultation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-rights-human-rights-violation-case-count",
+      "kind": "ranking",
+      "key": "labor-rights-human-rights-violation-case-count",
+      "title": "働く場の人権侵犯事件の件数",
+      "href": "/ranking/labor-rights-human-rights-violation-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-social-insurance-consultant-count",
+      "kind": "ranking",
+      "key": "labor-social-insurance-consultant-count",
+      "title": "社会保険労務士の人数",
+      "href": "/ranking/labor-social-insurance-consultant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:labor-union-count",
+      "kind": "ranking",
+      "key": "labor-union-count",
+      "title": "労働組合数",
+      "href": "/ranking/labor-union-count",
+      "published": true
+    },
+    {
+      "id": "ranking:labor-union-member-count",
+      "kind": "ranking",
+      "key": "labor-union-member-count",
+      "title": "労働組合員数",
+      "href": "/ranking/labor-union-member-count",
+      "published": true
+    },
+    {
+      "id": "ranking:lack-of-free-time-worry-person-count",
+      "kind": "ranking",
+      "key": "lack-of-free-time-worry-person-count",
+      "title": "自由な時間がないことの悩みやストレスがある人の数",
+      "href": "/ranking/lack-of-free-time-worry-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-maker-establishments",
+      "kind": "ranking",
+      "key": "lacquerware-maker-establishments",
+      "title": "漆器の製造所の数",
+      "href": "/ranking/lacquerware-maker-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lacquerware-maker-workers",
+      "kind": "ranking",
+      "key": "lacquerware-maker-workers",
+      "title": "漆器の製造所で働く人の数",
+      "href": "/ranking/lacquerware-maker-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:lactic-acid-drink-price",
+      "kind": "ranking",
+      "key": "lactic-acid-drink-price",
+      "title": "乳酸菌飲料の価格",
+      "href": "/ranking/lactic-acid-drink-price",
+      "published": false
+    },
+    {
+      "id": "ranking:lake-count",
+      "kind": "ranking",
+      "key": "lake-count",
+      "title": "湖沼数",
+      "href": "/ranking/lake-count",
+      "published": true
+    },
+    {
+      "id": "ranking:laminated-wood-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "laminated-wood-manufacturing-industry-employee-count",
+      "title": "集成材製造業の従業者数",
+      "href": "/ranking/laminated-wood-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-producer-establishment-count",
+      "kind": "ranking",
+      "key": "laminated-wood-producer-establishment-count",
+      "title": "集成材の生産事業所数",
+      "href": "/ranking/laminated-wood-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:laminated-wood-shipment-value",
+      "kind": "ranking",
+      "key": "laminated-wood-shipment-value",
+      "title": "集成材の出荷額",
+      "href": "/ranking/laminated-wood-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-area-from-land-development-corporation",
+      "kind": "ranking",
+      "key": "land-acquisition-area-from-land-development-corporation",
+      "title": "土地開発公社から取得した用地の面積",
+      "href": "/ranking/land-acquisition-area-from-land-development-corporation",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-area-from-municipalities",
+      "kind": "ranking",
+      "key": "land-acquisition-area-from-municipalities",
+      "title": "市町村などから取得した用地の面積",
+      "href": "/ranking/land-acquisition-area-from-municipalities",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-area-from-national-government",
+      "kind": "ranking",
+      "key": "land-acquisition-area-from-national-government",
+      "title": "国から取得した用地の面積",
+      "href": "/ranking/land-acquisition-area-from-national-government",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-compensation-prefecture",
+      "kind": "ranking",
+      "key": "land-acquisition-compensation-prefecture",
+      "title": "用地取得の補償費",
+      "href": "/ranking/land-acquisition-compensation-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-cost-from-land-development-corporation",
+      "kind": "ranking",
+      "key": "land-acquisition-cost-from-land-development-corporation",
+      "title": "土地開発公社からの用地取得費",
+      "href": "/ranking/land-acquisition-cost-from-land-development-corporation",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-cost-from-municipalities",
+      "kind": "ranking",
+      "key": "land-acquisition-cost-from-municipalities",
+      "title": "市町村などからの用地取得費",
+      "href": "/ranking/land-acquisition-cost-from-municipalities",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-cost-from-national-government",
+      "kind": "ranking",
+      "key": "land-acquisition-cost-from-national-government",
+      "title": "国からの用地取得費",
+      "href": "/ranking/land-acquisition-cost-from-national-government",
+      "published": false
+    },
+    {
+      "id": "ranking:land-acquisition-expenditure-prefecture",
+      "kind": "ranking",
+      "key": "land-acquisition-expenditure-prefecture",
+      "title": "用地取得費",
+      "href": "/ranking/land-acquisition-expenditure-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:land-category-change-registration-count",
+      "kind": "ranking",
+      "key": "land-category-change-registration-count",
+      "title": "土地の地目変更の登記の件数",
+      "href": "/ranking/land-category-change-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-consolidation-registration-count",
+      "kind": "ranking",
+      "key": "land-consolidation-registration-count",
+      "title": "土地の合筆登記の件数",
+      "href": "/ranking/land-consolidation-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-development-fund-balance-prefecture",
+      "kind": "ranking",
+      "key": "land-development-fund-balance-prefecture",
+      "title": "土地開発基金の残高",
+      "href": "/ranking/land-development-fund-balance-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:land-disposition-restriction-registration-count",
+      "kind": "ranking",
+      "key": "land-disposition-restriction-registration-count",
+      "title": "土地の差押えなど処分の制限の登記の件数",
+      "href": "/ranking/land-disposition-restriction-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-gift-transfer-registration-count",
+      "kind": "ranking",
+      "key": "land-gift-transfer-registration-count",
+      "title": "土地の贈与・遺贈による所有権移転登記の件数",
+      "href": "/ranking/land-gift-transfer-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-heir-declaration-registration-count",
+      "kind": "ranking",
+      "key": "land-heir-declaration-registration-count",
+      "title": "相続人申告の登記の件数",
+      "href": "/ranking/land-heir-declaration-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-house-debt-repayment-worker-households",
+      "kind": "ranking",
+      "key": "land-house-debt-repayment-worker-households",
+      "title": "土地家屋借金返済",
+      "href": "/ranking/land-house-debt-repayment-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:land-house-investigator-office-establishments",
+      "kind": "ranking",
+      "key": "land-house-investigator-office-establishments",
+      "title": "土地家屋調査士事務所の数",
+      "href": "/ranking/land-house-investigator-office-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:land-house-investigator-office-sales",
+      "kind": "ranking",
+      "key": "land-house-investigator-office-sales",
+      "title": "土地家屋調査士事務所の年間売上高",
+      "href": "/ranking/land-house-investigator-office-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:land-house-investigator-office-workers",
+      "kind": "ranking",
+      "key": "land-house-investigator-office-workers",
+      "title": "土地家屋調査士事務所で働く人の数",
+      "href": "/ranking/land-house-investigator-office-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:land-improvement-district-farm-road-length",
+      "kind": "ranking",
+      "key": "land-improvement-district-farm-road-length",
+      "title": "土地改良区などが管理する農道の長さ",
+      "href": "/ranking/land-improvement-district-farm-road-length",
+      "published": false
+    },
+    {
+      "id": "ranking:land-inheritance-transfer-registration-count",
+      "kind": "ranking",
+      "key": "land-inheritance-transfer-registration-count",
+      "title": "土地の相続などによる所有権移転登記の件数",
+      "href": "/ranking/land-inheritance-transfer-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-lease-right-registration-count",
+      "kind": "ranking",
+      "key": "land-lease-right-registration-count",
+      "title": "土地の賃借権の設定登記の件数",
+      "href": "/ranking/land-lease-right-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-leasing-farm-entity-count",
+      "kind": "ranking",
+      "key": "land-leasing-farm-entity-count",
+      "title": "耕地を人に貸している農業経営体の数",
+      "href": "/ranking/land-leasing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-mortgage-registration-count",
+      "kind": "ranking",
+      "key": "land-mortgage-registration-count",
+      "title": "土地の抵当権の設定登記の件数",
+      "href": "/ranking/land-mortgage-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-owner-household-other-prefecture-land-ratio",
+      "kind": "ranking",
+      "key": "land-owner-household-other-prefecture-land-ratio",
+      "title": "土地を持つ世帯のうち県外に土地がある割合",
+      "href": "/ranking/land-owner-household-other-prefecture-land-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:land-owner-name-address-change-registration-count",
+      "kind": "ranking",
+      "key": "land-owner-name-address-change-registration-count",
+      "title": "土地の所有者の住所・氏名の変更登記の件数",
+      "href": "/ranking/land-owner-name-address-change-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-ownership-preservation-registration-count",
+      "kind": "ranking",
+      "key": "land-ownership-preservation-registration-count",
+      "title": "土地の所有権保存登記の件数",
+      "href": "/ranking/land-ownership-preservation-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-owning-non-farm-household-count",
+      "kind": "ranking",
+      "key": "land-owning-non-farm-household-count",
+      "title": "農地を持つ非農家の数",
+      "href": "/ranking/land-owning-non-farm-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-productivity-per-ha",
+      "kind": "ranking",
+      "key": "land-productivity-per-ha",
+      "title": "土地生産性",
+      "href": "/ranking/land-productivity-per-ha",
+      "published": true
+    },
+    {
+      "id": "ranking:land-readjustment-expense-prefecture",
+      "kind": "ranking",
+      "key": "land-readjustment-expense-prefecture",
+      "title": "区画整理費",
+      "href": "/ranking/land-readjustment-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:land-rent-consumption-expenditure",
+      "kind": "ranking",
+      "key": "land-rent-consumption-expenditure",
+      "title": "地代消費支出額",
+      "href": "/ranking/land-rent-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:land-revolving-mortgage-registration-count",
+      "kind": "ranking",
+      "key": "land-revolving-mortgage-registration-count",
+      "title": "土地の根抵当権の設定登記の件数",
+      "href": "/ranking/land-revolving-mortgage-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-sale-transfer-registration-count",
+      "kind": "ranking",
+      "key": "land-sale-transfer-registration-count",
+      "title": "土地の売買による所有権移転登記の件数",
+      "href": "/ranking/land-sale-transfer-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-subdivision-registration-count",
+      "kind": "ranking",
+      "key": "land-subdivision-registration-count",
+      "title": "土地の分筆登記の件数",
+      "href": "/ranking/land-subdivision-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-superficies-registration-count",
+      "kind": "ranking",
+      "key": "land-superficies-registration-count",
+      "title": "地上権の設定登記の件数",
+      "href": "/ranking/land-superficies-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:land-trust-registration-count",
+      "kind": "ranking",
+      "key": "land-trust-registration-count",
+      "title": "土地の信託の登記の件数",
+      "href": "/ranking/land-trust-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:landfill-disposal-site-capacity",
+      "kind": "ranking",
+      "key": "landfill-disposal-site-capacity",
+      "title": "最終処分場埋立容量",
+      "href": "/ranking/landfill-disposal-site-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:landline-bill-consumption-expenditure",
+      "kind": "ranking",
+      "key": "landline-bill-consumption-expenditure",
+      "title": "固定電話通信料消費支出額",
+      "href": "/ranking/landline-bill-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:landline-telephone-price",
+      "kind": "ranking",
+      "key": "landline-telephone-price",
+      "title": "固定電話機の価格",
+      "href": "/ranking/landline-telephone-price",
+      "published": false
+    },
+    {
+      "id": "ranking:landscape-gardening-service-employee-count",
+      "kind": "ranking",
+      "key": "landscape-gardening-service-employee-count",
+      "title": "庭木の手入れなどの園芸サービス業の従業者数",
+      "href": "/ranking/landscape-gardening-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:landscape-gardening-service-establishment-count",
+      "kind": "ranking",
+      "key": "landscape-gardening-service-establishment-count",
+      "title": "庭木の手入れなどの園芸サービス業の事業所数",
+      "href": "/ranking/landscape-gardening-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:landscaping-works-contractor-completed-construction",
+      "kind": "ranking",
+      "key": "landscaping-works-contractor-completed-construction",
+      "title": "造園工事業の完成工事高",
+      "href": "/ranking/landscaping-works-contractor-completed-construction",
+      "published": false
+    },
+    {
+      "id": "ranking:landscaping-works-contractor-worker-count",
+      "kind": "ranking",
+      "key": "landscaping-works-contractor-worker-count",
+      "title": "造園工事業の業者で働く人の数",
+      "href": "/ranking/landscaping-works-contractor-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:landslide-special-warning-zone-count",
+      "kind": "ranking",
+      "key": "landslide-special-warning-zone-count",
+      "title": "土砂災害特別警戒区域数",
+      "href": "/ranking/landslide-special-warning-zone-count",
+      "published": true
+    },
+    {
+      "id": "ranking:landslide-warning-zone-count",
+      "kind": "ranking",
+      "key": "landslide-warning-zone-count",
+      "title": "土砂災害警戒区域数",
+      "href": "/ranking/landslide-warning-zone-count",
+      "published": true
+    },
+    {
+      "id": "ranking:landslip-special-warning-zone-count",
+      "kind": "ranking",
+      "key": "landslip-special-warning-zone-count",
+      "title": "地滑りの特別警戒区域数",
+      "href": "/ranking/landslip-special-warning-zone-count",
+      "published": true
+    },
+    {
+      "id": "ranking:landslip-warning-zone-count",
+      "kind": "ranking",
+      "key": "landslip-warning-zone-count",
+      "title": "地滑りの警戒区域数",
+      "href": "/ranking/landslip-warning-zone-count",
+      "published": true
+    },
+    {
+      "id": "ranking:language-lesson-consumption-expenditure",
+      "kind": "ranking",
+      "key": "language-lesson-consumption-expenditure",
+      "title": "語学月謝消費支出額",
+      "href": "/ranking/language-lesson-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:laparoscopic-surgery-postoperative-length-of-stay",
+      "kind": "ranking",
+      "key": "laparoscopic-surgery-postoperative-length-of-stay",
+      "title": "腹腔鏡手術の手術後の平均在院日数",
+      "href": "/ranking/laparoscopic-surgery-postoperative-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:laparoscopic-surgery-preoperative-length-of-stay",
+      "kind": "ranking",
+      "key": "laparoscopic-surgery-preoperative-length-of-stay",
+      "title": "腹腔鏡手術の手術前の平均在院日数",
+      "href": "/ranking/laparoscopic-surgery-preoperative-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:laparotomy-postoperative-length-of-stay",
+      "kind": "ranking",
+      "key": "laparotomy-postoperative-length-of-stay",
+      "title": "開腹手術の手術後の平均在院日数",
+      "href": "/ranking/laparotomy-postoperative-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:laparotomy-preoperative-length-of-stay",
+      "kind": "ranking",
+      "key": "laparotomy-preoperative-length-of-stay",
+      "title": "開腹手術の手術前の平均在院日数",
+      "href": "/ranking/laparotomy-preoperative-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:laptop-pc-household-ownership-rate",
+      "kind": "ranking",
+      "key": "laptop-pc-household-ownership-rate",
+      "title": "ノートパソコンの普及率",
+      "href": "/ranking/laptop-pc-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:laptop-pc-ownership-multi-person-households",
+      "kind": "ranking",
+      "key": "laptop-pc-ownership-multi-person-households",
+      "title": "パソコン（ノート型（モバイル・ネットブックを含む））所有数量",
+      "href": "/ranking/laptop-pc-ownership-multi-person-households",
+      "published": true
+    },
+    {
+      "id": "ranking:laptop-pc-price",
+      "kind": "ranking",
+      "key": "laptop-pc-price",
+      "title": "ノートパソコンの価格",
+      "href": "/ranking/laptop-pc-price",
+      "published": false
+    },
+    {
+      "id": "ranking:larch-planted-forest-area",
+      "kind": "ranking",
+      "key": "larch-planted-forest-area",
+      "title": "カラマツの人工林の面積",
+      "href": "/ranking/larch-planted-forest-area",
+      "published": false
+    },
+    {
+      "id": "ranking:larch-planted-forest-timber-stock",
+      "kind": "ranking",
+      "key": "larch-planted-forest-timber-stock",
+      "title": "カラマツの人工林の蓄積量",
+      "href": "/ranking/larch-planted-forest-timber-stock",
+      "published": false
+    },
+    {
+      "id": "ranking:large-appliance-store-employee-count",
+      "kind": "ranking",
+      "key": "large-appliance-store-employee-count",
+      "title": "家電大型専門店の従業者数",
+      "href": "/ranking/large-appliance-store-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-appliance-store-sales-floor-area",
+      "kind": "ranking",
+      "key": "large-appliance-store-sales-floor-area",
+      "title": "家電大型専門店の売場面積",
+      "href": "/ranking/large-appliance-store-sales-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:large-bottle-beer-dining-price",
+      "kind": "ranking",
+      "key": "large-bottle-beer-dining-price",
+      "title": "外食のビール（大瓶）の価格",
+      "href": "/ranking/large-bottle-beer-dining-price",
+      "published": false
+    },
+    {
+      "id": "ranking:large-company-share-of-job-separations",
+      "kind": "ranking",
+      "key": "large-company-share-of-job-separations",
+      "title": "離職した人のうち大企業を離れた人の割合",
+      "href": "/ranking/large-company-share-of-job-separations",
+      "published": false
+    },
+    {
+      "id": "ranking:large-company-share-of-new-hires",
+      "kind": "ranking",
+      "key": "large-company-share-of-new-hires",
+      "title": "就職・転職した人のうち大企業に入った人の割合",
+      "href": "/ranking/large-company-share-of-new-hires",
+      "published": false
+    },
+    {
+      "id": "ranking:large-display-classroom-rate-elementary",
+      "kind": "ranking",
+      "key": "large-display-classroom-rate-elementary",
+      "title": "普通教室の大型提示装置整備率",
+      "href": "/ranking/large-display-classroom-rate-elementary",
+      "published": true
+    },
+    {
+      "id": "ranking:large-display-classroom-rate-high-school",
+      "kind": "ranking",
+      "key": "large-display-classroom-rate-high-school",
+      "title": "普通教室の大型提示装置整備率",
+      "href": "/ranking/large-display-classroom-rate-high-school",
+      "published": true
+    },
+    {
+      "id": "ranking:large-display-classroom-rate-junior-high",
+      "kind": "ranking",
+      "key": "large-display-classroom-rate-junior-high",
+      "title": "普通教室の大型提示装置整備率",
+      "href": "/ranking/large-display-classroom-rate-junior-high",
+      "published": true
+    },
+    {
+      "id": "ranking:large-dwelling-150sqm-or-more-rate",
+      "kind": "ranking",
+      "key": "large-dwelling-150sqm-or-more-rate",
+      "title": "150平方メートル以上の広い住宅の割合",
+      "href": "/ranking/large-dwelling-150sqm-or-more-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:large-electronics-store-count",
+      "kind": "ranking",
+      "key": "large-electronics-store-count",
+      "title": "家電大型専門店店舗数",
+      "href": "/ranking/large-electronics-store-count",
+      "published": true
+    },
+    {
+      "id": "ranking:large-electronics-store-sales",
+      "kind": "ranking",
+      "key": "large-electronics-store-sales",
+      "title": "家電大型専門店販売額",
+      "href": "/ranking/large-electronics-store-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:large-embankment-population-share",
+      "kind": "ranking",
+      "key": "large-embankment-population-share",
+      "title": "大規模盛土造成地に住む人口の割合",
+      "href": "/ranking/large-embankment-population-share",
+      "published": true
+    },
+    {
+      "id": "ranking:large-enterprise-employee-rate",
+      "kind": "ranking",
+      "key": "large-enterprise-employee-rate",
+      "title": "大企業(1,000人以上)で働く人の割合",
+      "href": "/ranking/large-enterprise-employee-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:large-farm-entity-cultivated-land-share",
+      "kind": "ranking",
+      "key": "large-farm-entity-cultivated-land-share",
+      "title": "10ha以上の経営体が耕す面積の割合",
+      "href": "/ranking/large-farm-entity-cultivated-land-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-hospital-inpatient-share",
+      "kind": "ranking",
+      "key": "large-hospital-inpatient-share",
+      "title": "500床以上の大病院に入院する患者の割合",
+      "href": "/ranking/large-hospital-inpatient-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-hospital-over-10km-population-share",
+      "kind": "ranking",
+      "key": "large-hospital-over-10km-population-share",
+      "title": "200床以上の病院まで10km超に住む人口の割合",
+      "href": "/ranking/large-hospital-over-10km-population-share",
+      "published": true
+    },
+    {
+      "id": "ranking:large-lot-new-dwelling-share",
+      "kind": "ranking",
+      "key": "large-lot-new-dwelling-share",
+      "title": "敷地が350㎡以上ある新築住宅の割合",
+      "href": "/ranking/large-lot-new-dwelling-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-new-dwelling-share",
+      "kind": "ranking",
+      "key": "large-new-dwelling-share",
+      "title": "床面積100㎡を超える新築住宅の割合",
+      "href": "/ranking/large-new-dwelling-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-store-count",
+      "kind": "ranking",
+      "key": "large-retail-store-count",
+      "title": "大型小売店数",
+      "href": "/ranking/large-retail-store-count",
+      "published": true
+    },
+    {
+      "id": "ranking:large-retail-store-count-per-100k",
+      "kind": "ranking",
+      "key": "large-retail-store-count-per-100k",
+      "title": "大型小売店数",
+      "href": "/ranking/large-retail-store-count-per-100k",
+      "published": true
+    },
+    {
+      "id": "ranking:large-retail-store-count-per-100k-alt",
+      "kind": "ranking",
+      "key": "large-retail-store-count-per-100k-alt",
+      "title": "大型小売店数",
+      "href": "/ranking/large-retail-store-count-per-100k-alt",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-stores-establishment-census",
+      "kind": "ranking",
+      "key": "large-retail-stores-establishment-census",
+      "title": "大型小売店数",
+      "href": "/ranking/large-retail-stores-establishment-census",
+      "published": true
+    },
+    {
+      "id": "ranking:large-sales-floor-retail-share",
+      "kind": "ranking",
+      "key": "large-sales-floor-retail-share",
+      "title": "売場面積1,000㎡以上の小売店の割合",
+      "href": "/ranking/large-sales-floor-retail-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-sawmill-count",
+      "kind": "ranking",
+      "key": "large-sawmill-count",
+      "title": "大型の製材工場の数",
+      "href": "/ranking/large-sawmill-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-scale-park-area",
+      "kind": "ranking",
+      "key": "large-scale-park-area",
+      "title": "大規模公園面積",
+      "href": "/ranking/large-scale-park-area",
+      "published": true
+    },
+    {
+      "id": "ranking:large-scale-park-count",
+      "kind": "ranking",
+      "key": "large-scale-park-count",
+      "title": "大規模公園数",
+      "href": "/ranking/large-scale-park-count",
+      "published": true
+    },
+    {
+      "id": "ranking:large-scale-retail-floor-area-share",
+      "kind": "ranking",
+      "key": "large-scale-retail-floor-area-share",
+      "title": "小売の売場面積に占める大型商業施設の割合",
+      "href": "/ranking/large-scale-retail-floor-area-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-scale-retail-location-count",
+      "kind": "ranking",
+      "key": "large-scale-retail-location-count",
+      "title": "大型商業施設の数",
+      "href": "/ranking/large-scale-retail-location-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-scale-retail-sales-floor-area",
+      "kind": "ranking",
+      "key": "large-scale-retail-sales-floor-area",
+      "title": "大型商業施設の売場面積",
+      "href": "/ranking/large-scale-retail-sales-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:large-scale-retail-sales-share",
+      "kind": "ranking",
+      "key": "large-scale-retail-sales-share",
+      "title": "小売の販売額に占める大型商業施設の割合",
+      "href": "/ranking/large-scale-retail-sales-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-scale-retail-stores-10-per",
+      "kind": "ranking",
+      "key": "large-scale-retail-stores-10-per",
+      "title": "大型小売店数",
+      "href": "/ranking/large-scale-retail-stores-10-per",
+      "published": false
+    },
+    {
+      "id": "ranking:large-scale-retail-tenant-count",
+      "kind": "ranking",
+      "key": "large-scale-retail-tenant-count",
+      "title": "大型商業施設の中にある小売店の数",
+      "href": "/ranking/large-scale-retail-tenant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-storage-space-dwelling-rate",
+      "kind": "ranking",
+      "key": "large-storage-space-dwelling-rate",
+      "title": "収納スペースが広い住宅の割合",
+      "href": "/ranking/large-storage-space-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:laryngeal-cancer-death-count",
+      "kind": "ranking",
+      "key": "laryngeal-cancer-death-count",
+      "title": "喉頭がんによる死亡者数",
+      "href": "/ranking/laryngeal-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:laserdisc-player-household-ownership-rate",
+      "kind": "ranking",
+      "key": "laserdisc-player-household-ownership-rate",
+      "title": "レーザーディスクプレーヤーの普及率",
+      "href": "/ranking/laserdisc-player-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:laspeyres-index-prefecture",
+      "kind": "ranking",
+      "key": "laspeyres-index-prefecture",
+      "title": "ラスパイレス指数",
+      "href": "/ranking/laspeyres-index-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:laspeyres-index-without-national-pay-cut",
+      "kind": "ranking",
+      "key": "laspeyres-index-without-national-pay-cut",
+      "title": "ラスパイレス指数の参考値（国の給与減額がない場合）",
+      "href": "/ranking/laspeyres-index-without-national-pay-cut",
+      "published": false
+    },
+    {
+      "id": "ranking:late-elderly-income-per-insured",
+      "kind": "ranking",
+      "key": "late-elderly-income-per-insured",
+      "title": "後期高齢者医療の加入者1人当たりの所得",
+      "href": "/ranking/late-elderly-income-per-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:late-elderly-insurance-premium-per-person",
+      "kind": "ranking",
+      "key": "late-elderly-insurance-premium-per-person",
+      "title": "後期高齢者医療の1人当たり保険料",
+      "href": "/ranking/late-elderly-insurance-premium-per-person",
+      "published": true
+    },
+    {
+      "id": "ranking:late-elderly-medical-expense-per-insured",
+      "kind": "ranking",
+      "key": "late-elderly-medical-expense-per-insured",
+      "title": "後期高齢者医療費",
+      "href": "/ranking/late-elderly-medical-expense-per-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:late-elderly-no-income-rate",
+      "kind": "ranking",
+      "key": "late-elderly-no-income-rate",
+      "title": "所得がない後期高齢者の割合",
+      "href": "/ranking/late-elderly-no-income-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:late-first-marriage-rate-husband",
+      "kind": "ranking",
+      "key": "late-first-marriage-rate-husband",
+      "title": "40歳以上で初婚した夫の割合",
+      "href": "/ranking/late-first-marriage-rate-husband",
+      "published": false
+    },
+    {
+      "id": "ranking:late-first-marriage-rate-wife",
+      "kind": "ranking",
+      "key": "late-first-marriage-rate-wife",
+      "title": "40歳以上で初婚した妻の割合",
+      "href": "/ranking/late-first-marriage-rate-wife",
+      "published": false
+    },
+    {
+      "id": "ranking:late-pregnancy-notification-rate",
+      "kind": "ranking",
+      "key": "late-pregnancy-notification-rate",
+      "title": "妊娠20週以降に妊娠を届け出た人の割合",
+      "href": "/ranking/late-pregnancy-notification-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:late-stage-elderly-dental-medical-cost",
+      "kind": "ranking",
+      "key": "late-stage-elderly-dental-medical-cost",
+      "title": "後期高齢者医療の歯科医療費の総額",
+      "href": "/ranking/late-stage-elderly-dental-medical-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-circulatory-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-circulatory-cost-share",
+      "title": "後期高齢者の入院医療費のうち高血圧や心臓病などの循環器の病気の割合",
+      "href": "/ranking/late-stage-elderly-inpatient-circulatory-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-genitourinary-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-genitourinary-cost-share",
+      "title": "後期高齢者の入院医療費のうち腎臓や尿路などの病気の割合",
+      "href": "/ranking/late-stage-elderly-inpatient-genitourinary-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-medical-cost",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-medical-cost",
+      "title": "後期高齢者医療の入院医療費の総額",
+      "href": "/ranking/late-stage-elderly-inpatient-medical-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-mental-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-mental-cost-share",
+      "title": "後期高齢者の入院医療費のうち精神と行動の病気の割合",
+      "href": "/ranking/late-stage-elderly-inpatient-mental-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-metabolic-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-metabolic-cost-share",
+      "title": "後期高齢者の入院医療費のうち糖尿病などの内分泌・代謝の病気の割合",
+      "href": "/ranking/late-stage-elderly-inpatient-metabolic-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-musculoskeletal-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-musculoskeletal-cost-share",
+      "title": "後期高齢者の入院医療費のうち骨や関節などの病気の割合",
+      "href": "/ranking/late-stage-elderly-inpatient-musculoskeletal-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-inpatient-neoplasm-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-inpatient-neoplasm-cost-share",
+      "title": "後期高齢者の入院医療費のうちがんなどの新生物の割合",
+      "href": "/ranking/late-stage-elderly-inpatient-neoplasm-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-insured-count",
+      "kind": "ranking",
+      "key": "late-stage-elderly-insured-count",
+      "title": "後期高齢者医療被保険者数",
+      "href": "/ranking/late-stage-elderly-insured-count",
+      "published": true
+    },
+    {
+      "id": "ranking:late-stage-elderly-medical-expenses",
+      "kind": "ranking",
+      "key": "late-stage-elderly-medical-expenses",
+      "title": "後期高齢者医療費",
+      "href": "/ranking/late-stage-elderly-medical-expenses",
+      "published": true
+    },
+    {
+      "id": "ranking:late-stage-elderly-medical-expenses-per-person",
+      "kind": "ranking",
+      "key": "late-stage-elderly-medical-expenses-per-person",
+      "title": "1人当たり後期高齢者医療費",
+      "href": "/ranking/late-stage-elderly-medical-expenses-per-person",
+      "published": true
+    },
+    {
+      "id": "ranking:late-stage-elderly-outpatient-circulatory-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-outpatient-circulatory-cost-share",
+      "title": "後期高齢者の通院医療費のうち高血圧や心臓病などの循環器の病気の割合",
+      "href": "/ranking/late-stage-elderly-outpatient-circulatory-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-outpatient-genitourinary-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-outpatient-genitourinary-cost-share",
+      "title": "後期高齢者の通院医療費のうち腎臓や尿路などの病気の割合",
+      "href": "/ranking/late-stage-elderly-outpatient-genitourinary-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-outpatient-mental-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-outpatient-mental-cost-share",
+      "title": "後期高齢者の通院医療費のうち精神と行動の病気の割合",
+      "href": "/ranking/late-stage-elderly-outpatient-mental-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-outpatient-metabolic-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-outpatient-metabolic-cost-share",
+      "title": "後期高齢者の通院医療費のうち糖尿病などの内分泌・代謝の病気の割合",
+      "href": "/ranking/late-stage-elderly-outpatient-metabolic-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-outpatient-musculoskeletal-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-outpatient-musculoskeletal-cost-share",
+      "title": "後期高齢者の通院医療費のうち骨や関節などの病気の割合",
+      "href": "/ranking/late-stage-elderly-outpatient-musculoskeletal-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-outpatient-neoplasm-cost-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-outpatient-neoplasm-cost-share",
+      "title": "後期高齢者の通院医療費のうちがんなどの新生物の割合",
+      "href": "/ranking/late-stage-elderly-outpatient-neoplasm-cost-share",
+      "published": false
+    },
+    {
+      "id": "ranking:late-stage-elderly-three-or-more-providers-share",
+      "kind": "ranking",
+      "key": "late-stage-elderly-three-or-more-providers-share",
+      "title": "後期高齢者のうち3か所以上の医療機関にかかる人の割合",
+      "href": "/ranking/late-stage-elderly-three-or-more-providers-share",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-beauty-bath-industry-employees",
+      "kind": "ranking",
+      "key": "laundry-beauty-bath-industry-employees",
+      "title": "洗濯・理容・美容・浴場業の従業者数",
+      "href": "/ranking/laundry-beauty-bath-industry-employees",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-beauty-bath-industry-establishments",
+      "kind": "ranking",
+      "key": "laundry-beauty-bath-industry-establishments",
+      "title": "洗濯・理容・美容・浴場業の事業所数",
+      "href": "/ranking/laundry-beauty-bath-industry-establishments",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-beauty-bath-industry-net-value-added",
+      "kind": "ranking",
+      "key": "laundry-beauty-bath-industry-net-value-added",
+      "title": "洗濯・理容・美容・浴場業の企業純付加価値額",
+      "href": "/ranking/laundry-beauty-bath-industry-net-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-beauty-bath-industry-revenue",
+      "kind": "ranking",
+      "key": "laundry-beauty-bath-industry-revenue",
+      "title": "洗濯・理容・美容・浴場業の企業売上高",
+      "href": "/ranking/laundry-beauty-bath-industry-revenue",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-business-count",
+      "kind": "ranking",
+      "key": "laundry-business-count",
+      "title": "クリーニング業数",
+      "href": "/ranking/laundry-business-count",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-business-revenue",
+      "kind": "ranking",
+      "key": "laundry-business-revenue",
+      "title": "クリーニングなどの洗濯業の収入額",
+      "href": "/ranking/laundry-business-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-detergent-consumption-expenditure",
+      "kind": "ranking",
+      "key": "laundry-detergent-consumption-expenditure",
+      "title": "洗濯用洗剤消費支出額",
+      "href": "/ranking/laundry-detergent-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-detergent-price",
+      "kind": "ranking",
+      "key": "laundry-detergent-price",
+      "title": "洗濯用洗剤の価格",
+      "href": "/ranking/laundry-detergent-price",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-detergent-special-sale-price",
+      "kind": "ranking",
+      "key": "laundry-detergent-special-sale-price",
+      "title": "洗濯用洗剤の特売価格",
+      "href": "/ranking/laundry-detergent-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-fee",
+      "kind": "ranking",
+      "key": "laundry-fee",
+      "title": "洗濯代",
+      "href": "/ranking/laundry-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-hanger-price",
+      "kind": "ranking",
+      "key": "laundry-hanger-price",
+      "title": "物干し用ハンガーの価格",
+      "href": "/ranking/laundry-hanger-price",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-nitrogen-oxide-emissions",
+      "kind": "ranking",
+      "key": "laundry-nitrogen-oxide-emissions",
+      "title": "洗濯業から出る窒素酸化物の量",
+      "href": "/ranking/laundry-nitrogen-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-service-consumption-expenditure",
+      "kind": "ranking",
+      "key": "laundry-service-consumption-expenditure",
+      "title": "洗濯代消費支出額",
+      "href": "/ranking/laundry-service-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-shop-workers",
+      "kind": "ranking",
+      "key": "laundry-shop-workers",
+      "title": "クリーニング店などの洗濯業の事業所で働く人の数",
+      "href": "/ranking/laundry-shop-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-smoke-facility-count",
+      "kind": "ranking",
+      "key": "laundry-smoke-facility-count",
+      "title": "洗濯業のばい煙発生施設の数",
+      "href": "/ranking/laundry-smoke-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-sulfur-oxide-emissions",
+      "kind": "ranking",
+      "key": "laundry-sulfur-oxide-emissions",
+      "title": "洗濯業から出る硫黄酸化物の量",
+      "href": "/ranking/laundry-sulfur-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-worker-annual-income",
+      "kind": "ranking",
+      "key": "laundry-worker-annual-income",
+      "title": "クリーニング職の平均年収",
+      "href": "/ranking/laundry-worker-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:laundry-worker-count",
+      "kind": "ranking",
+      "key": "laundry-worker-count",
+      "title": "クリーニングの仕事をする人の人数",
+      "href": "/ranking/laundry-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:law-office-establishments-census",
+      "kind": "ranking",
+      "key": "law-office-establishments-census",
+      "title": "法律事務所の数",
+      "href": "/ranking/law-office-establishments-census",
+      "published": false
+    },
+    {
+      "id": "ranking:law-office-sales",
+      "kind": "ranking",
+      "key": "law-office-sales",
+      "title": "法律事務所の年間売上高",
+      "href": "/ranking/law-office-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:law-office-workers",
+      "kind": "ranking",
+      "key": "law-office-workers",
+      "title": "法律事務所で働く人の数",
+      "href": "/ranking/law-office-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:law-patent-office-establishments",
+      "kind": "ranking",
+      "key": "law-patent-office-establishments",
+      "title": "法律事務所・特許事務所の数",
+      "href": "/ranking/law-patent-office-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:law-patent-office-workers",
+      "kind": "ranking",
+      "key": "law-patent-office-workers",
+      "title": "法律事務所・特許事務所で働く人の数",
+      "href": "/ranking/law-patent-office-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-chick-introduction-count",
+      "kind": "ranking",
+      "key": "layer-chick-introduction-count",
+      "title": "採卵用のひなの導入羽数",
+      "href": "/ranking/layer-chick-introduction-count",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-farm-count",
+      "kind": "ranking",
+      "key": "layer-farm-count",
+      "title": "採卵鶏の飼養戸数",
+      "href": "/ranking/layer-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-hen-count",
+      "kind": "ranking",
+      "key": "layer-hen-count",
+      "title": "採卵鶏の成鶏めす飼養羽数",
+      "href": "/ranking/layer-hen-count",
+      "published": true
+    },
+    {
+      "id": "ranking:layer-hen-manure-output",
+      "kind": "ranking",
+      "key": "layer-hen-manure-output",
+      "title": "採卵鶏のふん尿の排出量",
+      "href": "/ranking/layer-hen-manure-output",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-hens-per-farm",
+      "kind": "ranking",
+      "key": "layer-hens-per-farm",
+      "title": "採卵鶏1戸当たりの成鶏めすの羽数",
+      "href": "/ranking/layer-hens-per-farm",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-pullet-count",
+      "kind": "ranking",
+      "key": "layer-pullet-count",
+      "title": "採卵用のひなの飼養羽数",
+      "href": "/ranking/layer-pullet-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lcd-television-household-ownership-rate",
+      "kind": "ranking",
+      "key": "lcd-television-household-ownership-rate",
+      "title": "液晶テレビの普及率",
+      "href": "/ranking/lcd-television-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lcd-tv-price",
+      "kind": "ranking",
+      "key": "lcd-tv-price",
+      "title": "液晶テレビの価格",
+      "href": "/ranking/lcd-tv-price",
+      "published": false
+    },
+    {
+      "id": "ranking:leaf-green-onion-1kg-price",
+      "kind": "ranking",
+      "key": "leaf-green-onion-1kg-price",
+      "title": "葉ねぎの価格",
+      "href": "/ranking/leaf-green-onion-1kg-price",
+      "published": false
+    },
+    {
+      "id": "ranking:leaf-tobacco-agricultural-output-value",
+      "kind": "ranking",
+      "key": "leaf-tobacco-agricultural-output-value",
+      "title": "葉たばこの農業産出額",
+      "href": "/ranking/leaf-tobacco-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:leafy-nabana-harvest-volume",
+      "kind": "ranking",
+      "key": "leafy-nabana-harvest-volume",
+      "title": "葉と茎を食べるなばなの収穫量",
+      "href": "/ranking/leafy-nabana-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:leafy-nabana-planted-area",
+      "kind": "ranking",
+      "key": "leafy-nabana-planted-area",
+      "title": "葉と茎を食べるなばなの作付面積",
+      "href": "/ranking/leafy-nabana-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:leafy-vegetables-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "leafy-vegetables-group-consumption-expenditure",
+      "title": "葉茎菜消費支出額",
+      "href": "/ranking/leafy-vegetables-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:leafy-vegetables-group-consumption-quantity",
+      "kind": "ranking",
+      "key": "leafy-vegetables-group-consumption-quantity",
+      "title": "葉茎菜消費量",
+      "href": "/ranking/leafy-vegetables-group-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:learning-pc-per-student-elementary",
+      "kind": "ranking",
+      "key": "learning-pc-per-student-elementary",
+      "title": "児童生徒一人当たりの学習用PC台数",
+      "href": "/ranking/learning-pc-per-student-elementary",
+      "published": true
+    },
+    {
+      "id": "ranking:learning-pc-per-student-high-school",
+      "kind": "ranking",
+      "key": "learning-pc-per-student-high-school",
+      "title": "児童生徒一人当たりの学習用PC台数",
+      "href": "/ranking/learning-pc-per-student-high-school",
+      "published": true
+    },
+    {
+      "id": "ranking:learning-pc-per-student-junior-high",
+      "kind": "ranking",
+      "key": "learning-pc-per-student-junior-high",
+      "title": "児童生徒一人当たりの学習用PC台数",
+      "href": "/ranking/learning-pc-per-student-junior-high",
+      "published": true
+    },
+    {
+      "id": "ranking:learning-research-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "learning-research-participation-rate-age-15-over",
+      "title": "学習・研究行動者率",
+      "href": "/ranking/learning-research-participation-rate-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:learning-research-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "learning-research-participation-rate-age-15-over-female",
+      "title": "学習・研究行動者率",
+      "href": "/ranking/learning-research-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:learning-research-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "learning-research-participation-rate-age-15-over-male",
+      "title": "学習・研究行動者率",
+      "href": "/ranking/learning-research-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:leased-car-fleet-count",
+      "kind": "ranking",
+      "key": "leased-car-fleet-count",
+      "title": "カーリース用の自動車の保有台数",
+      "href": "/ranking/leased-car-fleet-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leased-land-owner-occupied-home-share",
+      "kind": "ranking",
+      "key": "leased-land-owner-occupied-home-share",
+      "title": "持ち家のうち借地などに建つ家の割合",
+      "href": "/ranking/leased-land-owner-occupied-home-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leased-out-farmland-area-by-farm-entity",
+      "kind": "ranking",
+      "key": "leased-out-farmland-area-by-farm-entity",
+      "title": "農業経営体が貸している耕地の面積",
+      "href": "/ranking/leased-out-farmland-area-by-farm-entity",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-cash-wages",
+      "title": "革製品・毛皮製造業の現金給与総額",
+      "href": "/ranking/leather-fur-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-employee-count",
+      "title": "革製品・毛皮製造業の従業者数",
+      "href": "/ranking/leather-fur-manufacturing-employee-count",
+      "published": true
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-establishment-count",
+      "title": "革製品・毛皮製造業の事業所数",
+      "href": "/ranking/leather-fur-manufacturing-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-raw-material-cost",
+      "title": "革製品・毛皮製造業の原材料使用額",
+      "href": "/ranking/leather-fur-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-shipment-amount",
+      "title": "革製品・毛皮製造業の出荷額",
+      "href": "/ranking/leather-fur-manufacturing-shipment-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:leather-fur-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "leather-fur-manufacturing-value-added",
+      "title": "革製品・毛皮製造業の付加価値額",
+      "href": "/ranking/leather-fur-manufacturing-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:leather-handbag-price",
+      "kind": "ranking",
+      "key": "leather-handbag-price",
+      "title": "ハンドバッグの価格",
+      "href": "/ranking/leather-handbag-price",
+      "published": true
+    },
+    {
+      "id": "ranking:leather-shoe-maker-establishments",
+      "kind": "ranking",
+      "key": "leather-shoe-maker-establishments",
+      "title": "革靴の製造所の数",
+      "href": "/ranking/leather-shoe-maker-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-shoe-maker-workers",
+      "kind": "ranking",
+      "key": "leather-shoe-maker-workers",
+      "title": "革靴の製造所で働く人の数",
+      "href": "/ranking/leather-shoe-maker-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:led-lighting-household-ownership-rate",
+      "kind": "ranking",
+      "key": "led-lighting-household-ownership-rate",
+      "title": "LED照明器具の普及率",
+      "href": "/ranking/led-lighting-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:leek-consumption-expenditure",
+      "kind": "ranking",
+      "key": "leek-consumption-expenditure",
+      "title": "ねぎ消費支出額",
+      "href": "/ranking/leek-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:leek-consumption-quantity",
+      "kind": "ranking",
+      "key": "leek-consumption-quantity",
+      "title": "ねぎ消費量",
+      "href": "/ranking/leek-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:leg-swelling-symptom-person-count",
+      "kind": "ranking",
+      "key": "leg-swelling-symptom-person-count",
+      "title": "足のむくみやだるさの自覚症状がある人の数",
+      "href": "/ranking/leg-swelling-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:legal-professional-count",
+      "kind": "ranking",
+      "key": "legal-professional-count",
+      "title": "法律の専門職の人数",
+      "href": "/ranking/legal-professional-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leisure-oriented-lodging-guest-night-share",
+      "kind": "ranking",
+      "key": "leisure-oriented-lodging-guest-night-share",
+      "title": "観光客が中心の宿に泊まった人の割合",
+      "href": "/ranking/leisure-oriented-lodging-guest-night-share",
+      "published": false
+    },
+    {
+      "id": "ranking:leisure-pool-count-private",
+      "kind": "ranking",
+      "key": "leisure-pool-count-private",
+      "title": "レジャープール数",
+      "href": "/ranking/leisure-pool-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:leisure-pool-count-public",
+      "kind": "ranking",
+      "key": "leisure-pool-count-public",
+      "title": "レジャープール数",
+      "href": "/ranking/leisure-pool-count-public",
+      "published": true
+    },
+    {
+      "id": "ranking:leisure-support-business-establishments",
+      "kind": "ranking",
+      "key": "leisure-support-business-establishments",
+      "title": "プレイガイドなど娯楽を支えるサービス業の数",
+      "href": "/ranking/leisure-support-business-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:leisure-support-business-sales",
+      "kind": "ranking",
+      "key": "leisure-support-business-sales",
+      "title": "プレイガイドなど娯楽を支えるサービス業の年間売上高",
+      "href": "/ranking/leisure-support-business-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:leisure-support-business-workers",
+      "kind": "ranking",
+      "key": "leisure-support-business-workers",
+      "title": "プレイガイドなど娯楽を支えるサービス業で働く人の数",
+      "href": "/ranking/leisure-support-business-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:lemon-price",
+      "kind": "ranking",
+      "key": "lemon-price",
+      "title": "レモンの価格",
+      "href": "/ranking/lemon-price",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-fees-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "lesson-fees-group-consumption-expenditure",
+      "title": "月謝類消費支出額",
+      "href": "/ranking/lesson-fees-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:lesson-school-annual-sales",
+      "kind": "ranking",
+      "key": "lesson-school-annual-sales",
+      "title": "習い事の教室の年間売上高",
+      "href": "/ranking/lesson-school-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-establishments",
+      "kind": "ranking",
+      "key": "lesson-school-establishments",
+      "title": "音楽・書道・英会話などの習い事の教室の数",
+      "href": "/ranking/lesson-school-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-female-worker-rate",
+      "kind": "ranking",
+      "key": "lesson-school-female-worker-rate",
+      "title": "習い事の教室で働く人のうち女性の割合",
+      "href": "/ranking/lesson-school-female-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-instructor-count",
+      "kind": "ranking",
+      "key": "lesson-school-instructor-count",
+      "title": "習い事の教室の講師・インストラクターの数",
+      "href": "/ranking/lesson-school-instructor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-members",
+      "kind": "ranking",
+      "key": "lesson-school-members",
+      "title": "習い事の教室に通う人の数",
+      "href": "/ranking/lesson-school-members",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-operating-expenses",
+      "kind": "ranking",
+      "key": "lesson-school-operating-expenses",
+      "title": "習い事の教室の年間営業費用",
+      "href": "/ranking/lesson-school-operating-expenses",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-part-time-worker-rate",
+      "kind": "ranking",
+      "key": "lesson-school-part-time-worker-rate",
+      "title": "習い事の教室で働く人のうちパート・アルバイトの割合",
+      "href": "/ranking/lesson-school-part-time-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-sales-per-establishment",
+      "kind": "ranking",
+      "key": "lesson-school-sales-per-establishment",
+      "title": "習い事の教室の1事業所当たりの年間売上高",
+      "href": "/ranking/lesson-school-sales-per-establishment",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-sales-per-worker",
+      "kind": "ranking",
+      "key": "lesson-school-sales-per-worker",
+      "title": "習い事の教室の従業者1人当たりの年間売上高",
+      "href": "/ranking/lesson-school-sales-per-worker",
+      "published": false
+    },
+    {
+      "id": "ranking:lesson-school-workers",
+      "kind": "ranking",
+      "key": "lesson-school-workers",
+      "title": "音楽・書道・英会話などの習い事の教室で働く人の数",
+      "href": "/ranking/lesson-school-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:letter-paper-price",
+      "kind": "ranking",
+      "key": "letter-paper-price",
+      "title": "便せんの価格",
+      "href": "/ranking/letter-paper-price",
+      "published": false
+    },
+    {
+      "id": "ranking:letterpress-printed-matter-producer-establishment-count",
+      "kind": "ranking",
+      "key": "letterpress-printed-matter-producer-establishment-count",
+      "title": "凸版の印刷物の生産事業所数",
+      "href": "/ranking/letterpress-printed-matter-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:letterpress-printed-matter-shipment-value",
+      "kind": "ranking",
+      "key": "letterpress-printed-matter-shipment-value",
+      "title": "凸版の印刷物の出荷額",
+      "href": "/ranking/letterpress-printed-matter-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lettuce-agricultural-output-value",
+      "kind": "ranking",
+      "key": "lettuce-agricultural-output-value",
+      "title": "レタスの農業産出額",
+      "href": "/ranking/lettuce-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lettuce-consumption-expenditure",
+      "kind": "ranking",
+      "key": "lettuce-consumption-expenditure",
+      "title": "レタス消費支出額",
+      "href": "/ranking/lettuce-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:lettuce-consumption-quantity",
+      "kind": "ranking",
+      "key": "lettuce-consumption-quantity",
+      "title": "レタス消費量",
+      "href": "/ranking/lettuce-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:lettuce-growing-farm-entity-count",
+      "kind": "ranking",
+      "key": "lettuce-growing-farm-entity-count",
+      "title": "レタスを作る農業経営体の数",
+      "href": "/ranking/lettuce-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lettuce-harvest-volume",
+      "kind": "ranking",
+      "key": "lettuce-harvest-volume",
+      "title": "レタスの収穫量",
+      "href": "/ranking/lettuce-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:lettuce-planted-area",
+      "kind": "ranking",
+      "key": "lettuce-planted-area",
+      "title": "レタスの作付面積",
+      "href": "/ranking/lettuce-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lettuce-price",
+      "kind": "ranking",
+      "key": "lettuce-price",
+      "title": "レタスの価格",
+      "href": "/ranking/lettuce-price",
+      "published": true
+    },
+    {
+      "id": "ranking:lettuce-shipment-volume",
+      "kind": "ranking",
+      "key": "lettuce-shipment-volume",
+      "title": "レタスの出荷量",
+      "href": "/ranking/lettuce-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:lettuce-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "lettuce-wholesale-market-shipment-volume",
+      "title": "レタスの市場出荷量",
+      "href": "/ranking/lettuce-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:lettuce-yield-per-10a",
+      "kind": "ranking",
+      "key": "lettuce-yield-per-10a",
+      "title": "レタスの10a当たり収量",
+      "href": "/ranking/lettuce-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:leukemia-death-count",
+      "kind": "ranking",
+      "key": "leukemia-death-count",
+      "title": "白血病による死亡者数",
+      "href": "/ranking/leukemia-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:liabilities-balance-multi-person-households",
+      "kind": "ranking",
+      "key": "liabilities-balance-multi-person-households",
+      "title": "負債現在高",
+      "href": "/ranking/liabilities-balance-multi-person-households",
+      "published": true
+    },
+    {
+      "id": "ranking:liabilities-balance-multi-person-households-per-household",
+      "kind": "ranking",
+      "key": "liabilities-balance-multi-person-households-per-household",
+      "title": "負債現在高",
+      "href": "/ranking/liabilities-balance-multi-person-households-per-household",
+      "published": true
+    },
+    {
+      "id": "ranking:liabilities-balance-worker-households",
+      "kind": "ranking",
+      "key": "liabilities-balance-worker-households",
+      "title": "負債現在高",
+      "href": "/ranking/liabilities-balance-worker-households",
+      "published": true
+    },
+    {
+      "id": "ranking:librarian-curator-count",
+      "kind": "ranking",
+      "key": "librarian-curator-count",
+      "title": "図書館司書・学芸員の人数",
+      "href": "/ranking/librarian-curator-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-accessible-parking-rate",
+      "kind": "ranking",
+      "key": "library-accessible-parking-rate",
+      "title": "障害者用駐車場がある図書館の割合",
+      "href": "/ranking/library-accessible-parking-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-accessible-toilet-rate",
+      "kind": "ranking",
+      "key": "library-accessible-toilet-rate",
+      "title": "障害者用トイレがある図書館の割合",
+      "href": "/ranking/library-accessible-toilet-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-acquired-books",
+      "kind": "ranking",
+      "key": "library-acquired-books",
+      "title": "図書館の図書受入冊数",
+      "href": "/ranking/library-acquired-books",
+      "published": false
+    },
+    {
+      "id": "ranking:library-assistant-librarian-count",
+      "kind": "ranking",
+      "key": "library-assistant-librarian-count",
+      "title": "図書館の司書補数",
+      "href": "/ranking/library-assistant-librarian-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-audiovisual-lending",
+      "kind": "ranking",
+      "key": "library-audiovisual-lending",
+      "title": "図書館の視聴覚資料の貸出点数",
+      "href": "/ranking/library-audiovisual-lending",
+      "published": false
+    },
+    {
+      "id": "ranking:library-audiovisual-room-rate",
+      "kind": "ranking",
+      "key": "library-audiovisual-room-rate",
+      "title": "視聴覚室がある図書館の割合",
+      "href": "/ranking/library-audiovisual-room-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-barrier-free-rate",
+      "kind": "ranking",
+      "key": "library-barrier-free-rate",
+      "title": "バリアフリー設備がある図書館の割合",
+      "href": "/ranking/library-barrier-free-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-books",
+      "kind": "ranking",
+      "key": "library-books",
+      "title": "図書館蔵書数",
+      "href": "/ranking/library-books",
+      "published": true
+    },
+    {
+      "id": "ranking:library-borrowers",
+      "kind": "ranking",
+      "key": "library-borrowers",
+      "title": "図書館帯出者数",
+      "href": "/ranking/library-borrowers",
+      "published": true
+    },
+    {
+      "id": "ranking:library-braille-guide-rate",
+      "kind": "ranking",
+      "key": "library-braille-guide-rate",
+      "title": "点字の案内がある図書館の割合",
+      "href": "/ranking/library-braille-guide-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-branch-count",
+      "kind": "ranking",
+      "key": "library-branch-count",
+      "title": "図書館の分館数",
+      "href": "/ranking/library-branch-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-briefing-information-rate",
+      "kind": "ranking",
+      "key": "library-briefing-information-rate",
+      "title": "説明会や訪問で情報を出す図書館の割合",
+      "href": "/ranking/library-briefing-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-child-borrowers",
+      "kind": "ranking",
+      "key": "library-child-borrowers",
+      "title": "図書館で本を借りた児童の延べ人数",
+      "href": "/ranking/library-child-borrowers",
+      "published": false
+    },
+    {
+      "id": "ranking:library-child-lending-books",
+      "kind": "ranking",
+      "key": "library-child-lending-books",
+      "title": "図書館の児童への貸出冊数",
+      "href": "/ranking/library-child-lending-books",
+      "published": false
+    },
+    {
+      "id": "ranking:library-child-lending-rate",
+      "kind": "ranking",
+      "key": "library-child-lending-rate",
+      "title": "図書館の貸出冊数に占める児童向けの割合",
+      "href": "/ranking/library-child-lending-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-child-registered-users",
+      "kind": "ranking",
+      "key": "library-child-registered-users",
+      "title": "図書館の児童の登録者数",
+      "href": "/ranking/library-child-registered-users",
+      "published": false
+    },
+    {
+      "id": "ranking:library-childcare-room-rate",
+      "kind": "ranking",
+      "key": "library-childcare-room-rate",
+      "title": "託児室がある図書館の割合",
+      "href": "/ranking/library-childcare-room-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-children-room-rate",
+      "kind": "ranking",
+      "key": "library-children-room-rate",
+      "title": "児童室がある図書館の割合",
+      "href": "/ranking/library-children-room-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-count-city",
+      "kind": "ranking",
+      "key": "library-count-city",
+      "title": "図書館数",
+      "href": "/ranking/library-count-city",
+      "published": true
+    },
+    {
+      "id": "ranking:library-count-per-million",
+      "kind": "ranking",
+      "key": "library-count-per-million",
+      "title": "図書館数",
+      "href": "/ranking/library-count-per-million",
+      "published": true
+    },
+    {
+      "id": "ranking:library-designated-manager-librarian-count",
+      "kind": "ranking",
+      "key": "library-designated-manager-librarian-count",
+      "title": "図書館の指定管理者の司書数",
+      "href": "/ranking/library-designated-manager-librarian-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-designated-manager-staff-rate",
+      "kind": "ranking",
+      "key": "library-designated-manager-staff-rate",
+      "title": "図書館職員に占める指定管理者の職員の割合",
+      "href": "/ranking/library-designated-manager-staff-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-elevator-rate",
+      "kind": "ranking",
+      "key": "library-elevator-rate",
+      "title": "エレベーターがある図書館の割合",
+      "href": "/ranking/library-elevator-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-email-magazine-information-rate",
+      "kind": "ranking",
+      "key": "library-email-magazine-information-rate",
+      "title": "メールマガジンで情報を出す図書館の割合",
+      "href": "/ranking/library-email-magazine-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-evaluation-publication-rate",
+      "kind": "ranking",
+      "key": "library-evaluation-publication-rate",
+      "title": "運営の評価結果を公表する図書館の割合",
+      "href": "/ranking/library-evaluation-publication-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-evaluation-rate",
+      "kind": "ranking",
+      "key": "library-evaluation-rate",
+      "title": "運営状況の評価を行う図書館の割合",
+      "href": "/ranking/library-evaluation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-expenditure-per-capita",
+      "kind": "ranking",
+      "key": "library-expenditure-per-capita",
+      "title": "人口1人当たりの図書館費",
+      "href": "/ranking/library-expenditure-per-capita",
+      "published": false
+    },
+    {
+      "id": "ranking:library-external-evaluation-rate",
+      "kind": "ranking",
+      "key": "library-external-evaluation-rate",
+      "title": "運営の外部評価を行う図書館の割合",
+      "href": "/ranking/library-external-evaluation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-female-full-time-staff-rate",
+      "kind": "ranking",
+      "key": "library-female-full-time-staff-rate",
+      "title": "図書館の専任職員に占める女性の割合",
+      "href": "/ranking/library-female-full-time-staff-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-foreign-language-guide-rate",
+      "kind": "ranking",
+      "key": "library-foreign-language-guide-rate",
+      "title": "外国人向けの案内表示がある図書館の割合",
+      "href": "/ranking/library-foreign-language-guide-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-full-time-librarian-count",
+      "kind": "ranking",
+      "key": "library-full-time-librarian-count",
+      "title": "図書館の専任司書数",
+      "href": "/ranking/library-full-time-librarian-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-lending-books",
+      "kind": "ranking",
+      "key": "library-lending-books",
+      "title": "図書館館外貸出冊数",
+      "href": "/ranking/library-lending-books",
+      "published": true
+    },
+    {
+      "id": "ranking:library-librarian-count",
+      "kind": "ranking",
+      "key": "library-librarian-count",
+      "title": "図書館の司書数",
+      "href": "/ranking/library-librarian-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-magnifier-rate",
+      "kind": "ranking",
+      "key": "library-magnifier-rate",
+      "title": "拡大読書器や拡大鏡がある図書館の割合",
+      "href": "/ranking/library-magnifier-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-main-count",
+      "kind": "ranking",
+      "key": "library-main-count",
+      "title": "図書館本館数",
+      "href": "/ranking/library-main-count",
+      "published": true
+    },
+    {
+      "id": "ranking:library-mass-media-information-rate",
+      "kind": "ranking",
+      "key": "library-mass-media-information-rate",
+      "title": "放送や新聞で情報を出す図書館の割合",
+      "href": "/ranking/library-mass-media-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-material-exhibition-count",
+      "kind": "ranking",
+      "key": "library-material-exhibition-count",
+      "title": "図書館の資料展示会の件数",
+      "href": "/ranking/library-material-exhibition-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-new-building-rate",
+      "kind": "ranking",
+      "key": "library-new-building-rate",
+      "title": "築10年以内の図書館の割合",
+      "href": "/ranking/library-new-building-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-old-building-rate",
+      "kind": "ranking",
+      "key": "library-old-building-rate",
+      "title": "築40年以上の図書館の割合",
+      "href": "/ranking/library-old-building-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-own-publication-information-rate",
+      "kind": "ranking",
+      "key": "library-own-publication-information-rate",
+      "title": "機関紙やパンフレットで情報を出す図書館の割合",
+      "href": "/ranking/library-own-publication-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-part-time-librarian-count",
+      "kind": "ranking",
+      "key": "library-part-time-librarian-count",
+      "title": "図書館の非常勤司書数",
+      "href": "/ranking/library-part-time-librarian-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-part-time-staff-rate",
+      "kind": "ranking",
+      "key": "library-part-time-staff-rate",
+      "title": "図書館職員に占める非常勤職員の割合",
+      "href": "/ranking/library-part-time-staff-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-public-newsletter-information-rate",
+      "kind": "ranking",
+      "key": "library-public-newsletter-information-rate",
+      "title": "公共の広報誌で情報を出す図書館の割合",
+      "href": "/ranking/library-public-newsletter-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-qualified-director-rate",
+      "kind": "ranking",
+      "key": "library-qualified-director-rate",
+      "title": "図書館長に占める司書有資格者の割合",
+      "href": "/ranking/library-qualified-director-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-ramp-rate",
+      "kind": "ranking",
+      "key": "library-ramp-rate",
+      "title": "スロープがある図書館の割合",
+      "href": "/ranking/library-ramp-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-reading-aloud-room-rate",
+      "kind": "ranking",
+      "key": "library-reading-aloud-room-rate",
+      "title": "対面朗読室がある図書館の割合",
+      "href": "/ranking/library-reading-aloud-room-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-reading-group-count",
+      "kind": "ranking",
+      "key": "library-reading-group-count",
+      "title": "図書館の読書会・研究会の件数",
+      "href": "/ranking/library-reading-group-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-reading-group-participants",
+      "kind": "ranking",
+      "key": "library-reading-group-participants",
+      "title": "図書館の読書会・研究会の参加者数",
+      "href": "/ranking/library-reading-group-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:library-reference-count",
+      "kind": "ranking",
+      "key": "library-reference-count",
+      "title": "図書館のレファレンス件数",
+      "href": "/ranking/library-reference-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-reference-service-rate",
+      "kind": "ranking",
+      "key": "library-reference-service-rate",
+      "title": "レファレンスを行う図書館の割合",
+      "href": "/ranking/library-reference-service-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-registered-users",
+      "kind": "ranking",
+      "key": "library-registered-users",
+      "title": "図書館登録者数",
+      "href": "/ranking/library-registered-users",
+      "published": true
+    },
+    {
+      "id": "ranking:library-research-room-rate",
+      "kind": "ranking",
+      "key": "library-research-room-rate",
+      "title": "調査研究室・会議室がある図書館の割合",
+      "href": "/ranking/library-research-room-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-screening-count",
+      "kind": "ranking",
+      "key": "library-screening-count",
+      "title": "図書館の鑑賞会・映写会の件数",
+      "href": "/ranking/library-screening-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-screening-participants",
+      "kind": "ranking",
+      "key": "library-screening-participants",
+      "title": "図書館の鑑賞会・映写会の参加者数",
+      "href": "/ranking/library-screening-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:library-social-media-information-rate",
+      "kind": "ranking",
+      "key": "library-social-media-information-rate",
+      "title": "SNSで情報を出す図書館の割合",
+      "href": "/ranking/library-social-media-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-staff",
+      "kind": "ranking",
+      "key": "library-staff",
+      "title": "図書館職員数",
+      "href": "/ranking/library-staff",
+      "published": true
+    },
+    {
+      "id": "ranking:library-staff-full-time",
+      "kind": "ranking",
+      "key": "library-staff-full-time",
+      "title": "図書館職員数",
+      "href": "/ranking/library-staff-full-time",
+      "published": true
+    },
+    {
+      "id": "ranking:library-stair-lift-rate",
+      "kind": "ranking",
+      "key": "library-stair-lift-rate",
+      "title": "簡易昇降機がある図書館の割合",
+      "href": "/ranking/library-stair-lift-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-user-internet-computer-count",
+      "kind": "ranking",
+      "key": "library-user-internet-computer-count",
+      "title": "図書館の利用者向けネット接続パソコン台数",
+      "href": "/ranking/library-user-internet-computer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-user-internet-computer-rate",
+      "kind": "ranking",
+      "key": "library-user-internet-computer-rate",
+      "title": "利用者がネットを使えるパソコンがある図書館の割合",
+      "href": "/ranking/library-user-internet-computer-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-accessibility-service-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-accessibility-service-rate",
+      "title": "障害者向けの朗読や点訳を行うボランティアがいる図書館の割合",
+      "href": "/ranking/library-volunteer-accessibility-service-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-book-repair-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-book-repair-rate",
+      "title": "本の修理を担うボランティアがいる図書館の割合",
+      "href": "/ranking/library-volunteer-book-repair-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-cleaning-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-cleaning-rate",
+      "title": "館内の美化などを担うボランティアがいる図書館の割合",
+      "href": "/ranking/library-volunteer-cleaning-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-group-count",
+      "kind": "ranking",
+      "key": "library-volunteer-group-count",
+      "title": "図書館の登録ボランティア団体数",
+      "href": "/ranking/library-volunteer-group-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-shelving-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-shelving-rate",
+      "title": "本の整理を担うボランティアがいる図書館の割合",
+      "href": "/ranking/library-volunteer-shelving-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-storytelling-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-storytelling-rate",
+      "title": "読み聞かせを行うボランティアがいる図書館の割合",
+      "href": "/ranking/library-volunteer-storytelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-system-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-system-rate",
+      "title": "ボランティア登録制度がある図書館の割合",
+      "href": "/ranking/library-volunteer-system-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteer-training-rate",
+      "kind": "ranking",
+      "key": "library-volunteer-training-rate",
+      "title": "ボランティア研修を行う図書館の割合",
+      "href": "/ranking/library-volunteer-training-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-volunteers",
+      "kind": "ranking",
+      "key": "library-volunteers",
+      "title": "図書館の登録ボランティア数",
+      "href": "/ranking/library-volunteers",
+      "published": false
+    },
+    {
+      "id": "ranking:library-website-information-rate",
+      "kind": "ranking",
+      "key": "library-website-information-rate",
+      "title": "ホームページで情報を出す図書館の割合",
+      "href": "/ranking/library-website-information-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-wooden-rate",
+      "kind": "ranking",
+      "key": "library-wooden-rate",
+      "title": "木造の図書館の割合",
+      "href": "/ranking/library-wooden-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:library-youth-reading-group-count",
+      "kind": "ranking",
+      "key": "library-youth-reading-group-count",
+      "title": "図書館の子ども向け読書会の件数",
+      "href": "/ranking/library-youth-reading-group-count",
+      "published": false
+    },
+    {
+      "id": "ranking:library-youth-reading-group-participants",
+      "kind": "ranking",
+      "key": "library-youth-reading-group-participants",
+      "title": "図書館の子ども向け読書会の参加者数",
+      "href": "/ranking/library-youth-reading-group-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:library-youth-screening-participants",
+      "kind": "ranking",
+      "key": "library-youth-screening-participants",
+      "title": "図書館の子ども向け鑑賞会・映写会の参加者数",
+      "href": "/ranking/library-youth-screening-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-0-female",
+      "kind": "ranking",
+      "key": "life-expectancy-0-female",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-female",
+      "published": true
+    },
+    {
+      "id": "ranking:life-expectancy-0-female-age-40",
+      "kind": "ranking",
+      "key": "life-expectancy-0-female-age-40",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-female-age-40",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-0-female-age-60",
+      "kind": "ranking",
+      "key": "life-expectancy-0-female-age-60",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-female-age-60",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-0-male",
+      "kind": "ranking",
+      "key": "life-expectancy-0-male",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-male",
+      "published": true
+    },
+    {
+      "id": "ranking:life-expectancy-0-male-age-40",
+      "kind": "ranking",
+      "key": "life-expectancy-0-male-age-40",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-male-age-40",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-0-male-age-60",
+      "kind": "ranking",
+      "key": "life-expectancy-0-male-age-60",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-0-male-age-60",
+      "published": false
+    },
+    {
+      "id": "ranking:life-expectancy-65-male",
+      "kind": "ranking",
+      "key": "life-expectancy-65-male",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-65-male",
+      "published": true
+    },
+    {
+      "id": "ranking:life-expectancy-at-birth-female",
+      "kind": "ranking",
+      "key": "life-expectancy-at-birth-female",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-at-birth-female",
+      "published": true
+    },
+    {
+      "id": "ranking:life-expectancy-at-birth-male",
+      "kind": "ranking",
+      "key": "life-expectancy-at-birth-male",
+      "title": "平均余命",
+      "href": "/ranking/life-expectancy-at-birth-male",
+      "published": true
+    },
+    {
+      "id": "ranking:life-insurance-balance-per-household",
+      "kind": "ranking",
+      "key": "life-insurance-balance-per-household",
+      "title": "1世帯当たりの生命保険などの掛け込み額",
+      "href": "/ranking/life-insurance-balance-per-household",
+      "published": false
+    },
+    {
+      "id": "ranking:life-insurance-employee-count",
+      "kind": "ranking",
+      "key": "life-insurance-employee-count",
+      "title": "生命保険業の従業者数",
+      "href": "/ranking/life-insurance-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:life-insurance-establishment-count",
+      "kind": "ranking",
+      "key": "life-insurance-establishment-count",
+      "title": "生命保険業の事業所数",
+      "href": "/ranking/life-insurance-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:life-insurance-two-or-more-person-households-national-household-survey",
+      "kind": "ranking",
+      "key": "life-insurance-two-or-more-person-households-national-household-survey",
+      "title": "生命保険など",
+      "href": "/ranking/life-insurance-two-or-more-person-households-national-household-survey",
+      "published": true
+    },
+    {
+      "id": "ranking:life-insurance-worker-households-national-household-survey",
+      "kind": "ranking",
+      "key": "life-insurance-worker-households-national-household-survey",
+      "title": "生命保険など",
+      "href": "/ranking/life-insurance-worker-households-national-household-survey",
+      "published": true
+    },
+    {
+      "id": "ranking:life-threatening-inpatient-rate",
+      "kind": "ranking",
+      "key": "life-threatening-inpatient-rate",
+      "title": "生命の危険がある入院患者の割合",
+      "href": "/ranking/life-threatening-inpatient-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-class-count",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-class-count",
+      "title": "生涯学習センターの学級・講座数",
+      "href": "/ranking/lifelong-learning-center-class-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-class-participants",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-class-participants",
+      "title": "生涯学習センターの学級・講座の受講者数",
+      "href": "/ranking/lifelong-learning-center-class-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-consultation-count",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-consultation-count",
+      "title": "生涯学習センターの学習相談の件数",
+      "href": "/ranking/lifelong-learning-center-consultation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-count",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-count",
+      "title": "生涯学習センターの数",
+      "href": "/ranking/lifelong-learning-center-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-leader-training-participants",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-leader-training-participants",
+      "title": "生涯学習センターの指導者研修の参加者数",
+      "href": "/ranking/lifelong-learning-center-leader-training-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-meeting-participants",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-meeting-participants",
+      "title": "生涯学習センターの集会や行事の参加者数",
+      "href": "/ranking/lifelong-learning-center-meeting-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-staff",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-staff",
+      "title": "生涯学習センターの職員数",
+      "href": "/ranking/lifelong-learning-center-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-users",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-users",
+      "title": "生涯学習センターの利用者数",
+      "href": "/ranking/lifelong-learning-center-users",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-center-volunteers",
+      "kind": "ranking",
+      "key": "lifelong-learning-center-volunteers",
+      "title": "生涯学習センターの登録ボランティア数",
+      "href": "/ranking/lifelong-learning-center-volunteers",
+      "published": false
+    },
+    {
+      "id": "ranking:lifelong-learning-corporation-count",
+      "kind": "ranking",
+      "key": "lifelong-learning-corporation-count",
+      "title": "生涯学習・社会教育関係法人数",
+      "href": "/ranking/lifelong-learning-corporation-count",
+      "published": true
+    },
+    {
+      "id": "ranking:light-and-small-special-vehicle-count",
+      "kind": "ranking",
+      "key": "light-and-small-special-vehicle-count",
+      "title": "軽自動車及び小型特殊自動車台数",
+      "href": "/ranking/light-and-small-special-vehicle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:light-bulb-price",
+      "kind": "ranking",
+      "key": "light-bulb-price",
+      "title": "電球の価格",
+      "href": "/ranking/light-bulb-price",
+      "published": false
+    },
+    {
+      "id": "ranking:light-bulbs-consumption-expenditure",
+      "kind": "ranking",
+      "key": "light-bulbs-consumption-expenditure",
+      "title": "電球・ランプ消費支出額",
+      "href": "/ranking/light-bulbs-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:light-cargo-transport-employee-count",
+      "kind": "ranking",
+      "key": "light-cargo-transport-employee-count",
+      "title": "軽トラック・バイクなどの運送業の従業者数",
+      "href": "/ranking/light-cargo-transport-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:light-cargo-transport-establishment-count",
+      "kind": "ranking",
+      "key": "light-cargo-transport-establishment-count",
+      "title": "軽トラック・バイクなどの運送業の事業所数",
+      "href": "/ranking/light-cargo-transport-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:light-gauge-steel-frame-producer-establishment-count",
+      "kind": "ranking",
+      "key": "light-gauge-steel-frame-producer-establishment-count",
+      "title": "軽量鉄骨の生産事業所数",
+      "href": "/ranking/light-gauge-steel-frame-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:light-gauge-steel-frame-shipment-value",
+      "kind": "ranking",
+      "key": "light-gauge-steel-frame-shipment-value",
+      "title": "軽量鉄骨の出荷額",
+      "href": "/ranking/light-gauge-steel-frame-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:light-incontinence-pad-price",
+      "kind": "ranking",
+      "key": "light-incontinence-pad-price",
+      "title": "尿もれパッドの価格",
+      "href": "/ranking/light-incontinence-pad-price",
+      "published": true
+    },
+    {
+      "id": "ranking:light-industry-products-seaborne-cargo",
+      "kind": "ranking",
+      "key": "light-industry-products-seaborne-cargo",
+      "title": "軽工業品の海上出入貨物量",
+      "href": "/ranking/light-industry-products-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:light-oil-delivery-tax-grant-municipal",
+      "kind": "ranking",
+      "key": "light-oil-delivery-tax-grant-municipal",
+      "title": "軽油引取税交付金",
+      "href": "/ranking/light-oil-delivery-tax-grant-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:light-oil-delivery-tax-revenue",
+      "kind": "ranking",
+      "key": "light-oil-delivery-tax-revenue",
+      "title": "軽油引取税の収入額",
+      "href": "/ranking/light-oil-delivery-tax-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:light-seasoning-rate-20plus",
+      "kind": "ranking",
+      "key": "light-seasoning-rate-20plus",
+      "title": "うす味のものを食べる人の割合",
+      "href": "/ranking/light-seasoning-rate-20plus",
+      "published": false
+    },
+    {
+      "id": "ranking:lighting-consumption-expenditure",
+      "kind": "ranking",
+      "key": "lighting-consumption-expenditure",
+      "title": "照明器具消費支出額",
+      "href": "/ranking/lighting-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:lighting-electricity-consumption",
+      "kind": "ranking",
+      "key": "lighting-electricity-consumption",
+      "title": "電灯使用電力量",
+      "href": "/ranking/lighting-electricity-consumption",
+      "published": true
+    },
+    {
+      "id": "ranking:lighting-equipment-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "lighting-equipment-manufacturing-employee-count",
+      "title": "電球・電気照明器具製造業の従業者数",
+      "href": "/ranking/lighting-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lighting-equipment-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "lighting-equipment-manufacturing-establishment-count",
+      "title": "電球・電気照明器具製造業の事業所数",
+      "href": "/ranking/lighting-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lighting-fixture-part-producer-establishment-count",
+      "kind": "ranking",
+      "key": "lighting-fixture-part-producer-establishment-count",
+      "title": "電気照明器具の部分品の生産事業所数",
+      "href": "/ranking/lighting-fixture-part-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-agricultural-output-value",
+      "kind": "ranking",
+      "key": "lily-agricultural-output-value",
+      "title": "切り花のゆりの農業産出額",
+      "href": "/ranking/lily-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-cut-flower-area",
+      "kind": "ranking",
+      "key": "lily-cut-flower-area",
+      "title": "ゆり(切り花)の作付面積",
+      "href": "/ranking/lily-cut-flower-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-cut-flower-grower-count",
+      "kind": "ranking",
+      "key": "lily-cut-flower-grower-count",
+      "title": "ゆり(切り花)を栽培する農家の数",
+      "href": "/ranking/lily-cut-flower-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "lily-cut-flower-output-value",
+      "title": "ゆり(切り花)の産出額",
+      "href": "/ranking/lily-cut-flower-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lily-cut-flower-shipment",
+      "kind": "ranking",
+      "key": "lily-cut-flower-shipment",
+      "title": "ゆり(切り花)の出荷量",
+      "href": "/ranking/lily-cut-flower-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:limb-numbness-symptom-person-count",
+      "kind": "ranking",
+      "key": "limb-numbness-symptom-person-count",
+      "title": "手足のしびれの自覚症状がある人の数",
+      "href": "/ranking/limb-numbness-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:limb-orthopedic-surgery-postoperative-length-of-stay",
+      "kind": "ranking",
+      "key": "limb-orthopedic-surgery-postoperative-length-of-stay",
+      "title": "手足や体幹の骨・筋肉の手術の手術後の平均在院日数",
+      "href": "/ranking/limb-orthopedic-surgery-postoperative-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:limb-orthopedic-surgery-preoperative-length-of-stay",
+      "kind": "ranking",
+      "key": "limb-orthopedic-surgery-preoperative-length-of-stay",
+      "title": "手足や体幹の骨・筋肉の手術の手術前の平均在院日数",
+      "href": "/ranking/limb-orthopedic-surgery-preoperative-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:limb-stiffness-symptom-person-count",
+      "kind": "ranking",
+      "key": "limb-stiffness-symptom-person-count",
+      "title": "手足の動きの悪さの自覚症状がある人の数",
+      "href": "/ranking/limb-stiffness-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lime-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "lime-manufacturing-industry-employee-count",
+      "title": "石灰製造業の従業者数",
+      "href": "/ranking/lime-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:limestone-seaborne-cargo",
+      "kind": "ranking",
+      "key": "limestone-seaborne-cargo",
+      "title": "石灰石の海上出入貨物量",
+      "href": "/ranking/limestone-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:limited-liability-partnership-formation-registration-count",
+      "kind": "ranking",
+      "key": "limited-liability-partnership-formation-registration-count",
+      "title": "有限責任事業組合(LLP)の設立登記の件数",
+      "href": "/ranking/limited-liability-partnership-formation-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:limited-partnership-company-dissolution-registration-count",
+      "kind": "ranking",
+      "key": "limited-partnership-company-dissolution-registration-count",
+      "title": "合資会社の解散登記の件数",
+      "href": "/ranking/limited-partnership-company-dissolution-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:limited-to-stock-company-conversion-registration-count",
+      "kind": "ranking",
+      "key": "limited-to-stock-company-conversion-registration-count",
+      "title": "有限会社から株式会社への移行の登記件数",
+      "href": "/ranking/limited-to-stock-company-conversion-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-supply-establishments-census",
+      "kind": "ranking",
+      "key": "linen-supply-establishments-census",
+      "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）の数",
+      "href": "/ranking/linen-supply-establishments-census",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-supply-sales",
+      "kind": "ranking",
+      "key": "linen-supply-sales",
+      "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）の年間売上高",
+      "href": "/ranking/linen-supply-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:linen-supply-workers",
+      "kind": "ranking",
+      "key": "linen-supply-workers",
+      "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）で働く人の数",
+      "href": "/ranking/linen-supply-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:lipstick-consumption-expenditure",
+      "kind": "ranking",
+      "key": "lipstick-consumption-expenditure",
+      "title": "口紅消費支出額",
+      "href": "/ranking/lipstick-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:lipstick-price",
+      "kind": "ranking",
+      "key": "lipstick-price",
+      "title": "口紅の価格",
+      "href": "/ranking/lipstick-price",
+      "published": false
+    },
+    {
+      "id": "ranking:lipstick-self-select-price",
+      "kind": "ranking",
+      "key": "lipstick-self-select-price",
+      "title": "セルフ向け口紅の価格",
+      "href": "/ranking/lipstick-self-select-price",
+      "published": false
+    },
+    {
+      "id": "ranking:liquid-garden-fertilizer-price",
+      "kind": "ranking",
+      "key": "liquid-garden-fertilizer-price",
+      "title": "園芸用の液体肥料の価格",
+      "href": "/ranking/liquid-garden-fertilizer-price",
+      "published": true
+    },
+    {
+      "id": "ranking:liquid-hair-styling-price",
+      "kind": "ranking",
+      "key": "liquid-hair-styling-price",
+      "title": "液状整髪料の価格",
+      "href": "/ranking/liquid-hair-styling-price",
+      "published": false
+    },
+    {
+      "id": "ranking:liquid-seasoning-210g-price",
+      "kind": "ranking",
+      "key": "liquid-seasoning-210g-price",
+      "title": "液体調味料の価格",
+      "href": "/ranking/liquid-seasoning-210g-price",
+      "published": false
+    },
+    {
+      "id": "ranking:liquid-seasoning-400g-price",
+      "kind": "ranking",
+      "key": "liquid-seasoning-400g-price",
+      "title": "液体調味料の価格",
+      "href": "/ranking/liquid-seasoning-400g-price",
+      "published": false
+    },
+    {
+      "id": "ranking:liquid-seasoning-special-sale-price",
+      "kind": "ranking",
+      "key": "liquid-seasoning-special-sale-price",
+      "title": "液体調味料の特売価格",
+      "href": "/ranking/liquid-seasoning-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "liquor-retail-goods-seller-count",
+      "title": "酒類を売る店の数",
+      "href": "/ranking/liquor-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-retail-item-sales",
+      "kind": "ranking",
+      "key": "liquor-retail-item-sales",
+      "title": "酒類の小売販売額",
+      "href": "/ranking/liquor-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-store-establishments",
+      "kind": "ranking",
+      "key": "liquor-store-establishments",
+      "title": "酒屋の数",
+      "href": "/ranking/liquor-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-store-floor-area",
+      "kind": "ranking",
+      "key": "liquor-store-floor-area",
+      "title": "酒屋の売場面積",
+      "href": "/ranking/liquor-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-store-sales",
+      "kind": "ranking",
+      "key": "liquor-store-sales",
+      "title": "酒屋の年間販売額",
+      "href": "/ranking/liquor-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-store-workers",
+      "kind": "ranking",
+      "key": "liquor-store-workers",
+      "title": "酒屋で働く人の数",
+      "href": "/ranking/liquor-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-wholesale-establishments",
+      "kind": "ranking",
+      "key": "liquor-wholesale-establishments",
+      "title": "酒類の卸売事業所の数",
+      "href": "/ranking/liquor-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-wholesale-sales",
+      "kind": "ranking",
+      "key": "liquor-wholesale-sales",
+      "title": "酒類の卸売の年間販売額",
+      "href": "/ranking/liquor-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:liquor-wholesale-workers",
+      "kind": "ranking",
+      "key": "liquor-wholesale-workers",
+      "title": "酒類の卸売事業所で働く人の数",
+      "href": "/ranking/liquor-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:lisianthus-cut-flower-area",
+      "kind": "ranking",
+      "key": "lisianthus-cut-flower-area",
+      "title": "トルコギキョウ(切り花)の作付面積",
+      "href": "/ranking/lisianthus-cut-flower-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lisianthus-cut-flower-grower-count",
+      "kind": "ranking",
+      "key": "lisianthus-cut-flower-grower-count",
+      "title": "トルコギキョウ(切り花)を栽培する農家の数",
+      "href": "/ranking/lisianthus-cut-flower-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lisianthus-cut-flower-shipment",
+      "kind": "ranking",
+      "key": "lisianthus-cut-flower-shipment",
+      "title": "トルコギキョウ(切り花)の出荷量",
+      "href": "/ranking/lisianthus-cut-flower-shipment",
+      "published": false
+    },
+    {
+      "id": "ranking:listed-company-land-area",
+      "kind": "ranking",
+      "key": "listed-company-land-area",
+      "title": "上場企業が所有する土地の面積",
+      "href": "/ranking/listed-company-land-area",
+      "published": false
+    },
+    {
+      "id": "ranking:live-entertainment-industry-female-worker-rate",
+      "kind": "ranking",
+      "key": "live-entertainment-industry-female-worker-rate",
+      "title": "劇場・劇団・プロスポーツなどの興行業で働く人のうち女性の割合",
+      "href": "/ranking/live-entertainment-industry-female-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:live-entertainment-industry-operating-expenses",
+      "kind": "ranking",
+      "key": "live-entertainment-industry-operating-expenses",
+      "title": "劇場・劇団・プロスポーツなどの興行業の年間営業費用",
+      "href": "/ranking/live-entertainment-industry-operating-expenses",
+      "published": false
+    },
+    {
+      "id": "ranking:live-entertainment-industry-part-time-worker-rate",
+      "kind": "ranking",
+      "key": "live-entertainment-industry-part-time-worker-rate",
+      "title": "劇場・劇団・プロスポーツなどの興行業で働く人のうちパート・アルバイトの割合",
+      "href": "/ranking/live-entertainment-industry-part-time-worker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:live-entertainment-industry-sales-per-establishment",
+      "kind": "ranking",
+      "key": "live-entertainment-industry-sales-per-establishment",
+      "title": "劇場・劇団・プロスポーツなどの興行業の1事業所当たりの年間売上高",
+      "href": "/ranking/live-entertainment-industry-sales-per-establishment",
+      "published": false
+    },
+    {
+      "id": "ranking:live-entertainment-industry-sales-per-worker",
+      "kind": "ranking",
+      "key": "live-entertainment-industry-sales-per-worker",
+      "title": "劇場・劇団・プロスポーツなどの興行業の従業者1人当たりの年間売上高",
+      "href": "/ranking/live-entertainment-industry-sales-per-worker",
+      "published": false
+    },
+    {
+      "id": "ranking:liver-cancer-death-count",
+      "kind": "ranking",
+      "key": "liver-cancer-death-count",
+      "title": "肝臓がんによる死亡者数",
+      "href": "/ranking/liver-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:liver-cirrhosis-death-count",
+      "kind": "ranking",
+      "key": "liver-cirrhosis-death-count",
+      "title": "肝硬変による死亡者数",
+      "href": "/ranking/liver-cirrhosis-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:liver-disease-average-length-of-stay",
+      "kind": "ranking",
+      "key": "liver-disease-average-length-of-stay",
+      "title": "肝臓病の平均在院日数",
+      "href": "/ranking/liver-disease-average-length-of-stay",
+      "published": true
+    },
+    {
+      "id": "ranking:liver-disease-death-count",
+      "kind": "ranking",
+      "key": "liver-disease-death-count",
+      "title": "肝疾患による死亡者数",
+      "href": "/ranking/liver-disease-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:liver-disease-death-rate",
+      "kind": "ranking",
+      "key": "liver-disease-death-rate",
+      "title": "肝疾患による死亡者数",
+      "href": "/ranking/liver-disease-death-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:liver-gallbladder-under-treatment-person-count",
+      "kind": "ranking",
+      "key": "liver-gallbladder-under-treatment-person-count",
+      "title": "肝臓や胆のうの病気で通院している人の数",
+      "href": "/ranking/liver-gallbladder-under-treatment-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:liver-meat-price",
+      "kind": "ranking",
+      "key": "liver-meat-price",
+      "title": "レバーの価格",
+      "href": "/ranking/liver-meat-price",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-carcass-weight",
+      "kind": "ranking",
+      "key": "livestock-carcass-weight",
+      "title": "家畜の死体の量",
+      "href": "/ranking/livestock-carcass-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-cooperative-corporation-count",
+      "kind": "ranking",
+      "key": "livestock-cooperative-corporation-count",
+      "title": "畜産の農事組合法人の数",
+      "href": "/ranking/livestock-cooperative-corporation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-expense-prefecture",
+      "kind": "ranking",
+      "key": "livestock-expense-prefecture",
+      "title": "畜産業費",
+      "href": "/ranking/livestock-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-farming-industry-employee-count",
+      "kind": "ranking",
+      "key": "livestock-farming-industry-employee-count",
+      "title": "牛・豚・鶏などを飼う畜産業の従業者数",
+      "href": "/ranking/livestock-farming-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-farming-industry-establishment-count",
+      "kind": "ranking",
+      "key": "livestock-farming-industry-establishment-count",
+      "title": "牛・豚・鶏などを飼う畜産業の事業所数",
+      "href": "/ranking/livestock-farming-industry-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-farming-worker-count",
+      "kind": "ranking",
+      "key": "livestock-farming-worker-count",
+      "title": "畜産の仕事をする人の人数",
+      "href": "/ranking/livestock-farming-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-main-farm-entity-share",
+      "kind": "ranking",
+      "key": "livestock-main-farm-entity-share",
+      "title": "畜産が稼ぎ頭の農業経営体の割合",
+      "href": "/ranking/livestock-main-farm-entity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-death-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-death-head-count",
+      "title": "死亡などで家畜共済の対象になった肉用牛の頭数",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-death-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-death-loss-ratio",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-death-loss-ratio",
+      "title": "肉用牛の死亡に備える家畜共済の補償額に対する支払額の割合",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-death-loss-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-death-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-death-payout-amount",
+      "title": "肉用牛の死亡などに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-death-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-insured-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-insured-amount",
+      "title": "肉用牛の死亡に備える家畜共済の補償の限度額",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-insured-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-insured-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-insured-head-count",
+      "title": "家畜共済に加入した肉用牛の頭数",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-insured-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-medical-case-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-medical-case-count",
+      "title": "家畜共済の対象になった肉用牛の病気・けがの件数",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-medical-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-beef-cattle-medical-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-beef-cattle-medical-payout-amount",
+      "title": "肉用牛の病気・けがに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-beef-cattle-medical-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-death-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-death-head-count",
+      "title": "死亡などで家畜共済の対象になった乳用牛の頭数",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-death-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-death-loss-ratio",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-death-loss-ratio",
+      "title": "乳用牛の死亡に備える家畜共済の補償額に対する支払額の割合",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-death-loss-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-death-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-death-payout-amount",
+      "title": "乳用牛の死亡などに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-death-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-insured-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-insured-amount",
+      "title": "乳用牛の死亡に備える家畜共済の補償の限度額",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-insured-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-insured-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-insured-head-count",
+      "title": "家畜共済に加入した乳用牛の頭数",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-insured-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-medical-case-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-medical-case-count",
+      "title": "家畜共済の対象になった乳用牛の病気・けがの件数",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-medical-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-dairy-cattle-medical-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-dairy-cattle-medical-payout-amount",
+      "title": "乳用牛の病気・けがに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-dairy-cattle-medical-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-death-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-death-head-count",
+      "title": "死亡などで家畜共済の対象になった家畜の頭数",
+      "href": "/ranking/livestock-mutual-aid-death-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-death-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-death-payout-amount",
+      "title": "家畜の死亡などに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-death-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-insured-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-insured-amount",
+      "title": "死亡に備える家畜共済の補償の限度額",
+      "href": "/ranking/livestock-mutual-aid-insured-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-insured-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-insured-head-count",
+      "title": "死亡に備える家畜共済に加入した家畜の頭数",
+      "href": "/ranking/livestock-mutual-aid-insured-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-medical-case-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-medical-case-count",
+      "title": "家畜共済の対象になった家畜の病気・けがの件数",
+      "href": "/ranking/livestock-mutual-aid-medical-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-medical-insured-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-medical-insured-amount",
+      "title": "病気・けがに備える家畜共済の補償の限度額",
+      "href": "/ranking/livestock-mutual-aid-medical-insured-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-medical-insured-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-medical-insured-head-count",
+      "title": "病気・けがに備える家畜共済に加入した家畜の頭数",
+      "href": "/ranking/livestock-mutual-aid-medical-insured-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-medical-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-medical-payout-amount",
+      "title": "家畜の病気・けがに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-medical-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-pig-death-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-pig-death-head-count",
+      "title": "死亡などで家畜共済の対象になった豚の頭数",
+      "href": "/ranking/livestock-mutual-aid-pig-death-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-pig-death-loss-ratio",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-pig-death-loss-ratio",
+      "title": "豚の死亡に備える家畜共済の補償額に対する支払額の割合",
+      "href": "/ranking/livestock-mutual-aid-pig-death-loss-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-pig-death-payout-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-pig-death-payout-amount",
+      "title": "豚の死亡などに支払われた家畜共済の共済金",
+      "href": "/ranking/livestock-mutual-aid-pig-death-payout-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-pig-insured-amount",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-pig-insured-amount",
+      "title": "豚の死亡に備える家畜共済の補償の限度額",
+      "href": "/ranking/livestock-mutual-aid-pig-insured-amount",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-mutual-aid-pig-insured-head-count",
+      "kind": "ranking",
+      "key": "livestock-mutual-aid-pig-insured-head-count",
+      "title": "家畜共済に加入した豚の頭数",
+      "href": "/ranking/livestock-mutual-aid-pig-insured-head-count",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-output-national-share",
+      "kind": "ranking",
+      "key": "livestock-output-national-share",
+      "title": "畜産の産出額の全国シェア",
+      "href": "/ranking/livestock-output-national-share",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-share-of-agricultural-output",
+      "kind": "ranking",
+      "key": "livestock-share-of-agricultural-output",
+      "title": "農業産出額に占める畜産の割合",
+      "href": "/ranking/livestock-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "ranking:living-dining-kitchen-dwelling-rate",
+      "kind": "ranking",
+      "key": "living-dining-kitchen-dwelling-rate",
+      "title": "リビングダイニングキッチンの住宅の割合",
+      "href": "/ranking/living-dining-kitchen-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:living-environment-worry-person-count",
+      "kind": "ranking",
+      "key": "living-environment-worry-person-count",
+      "title": "住まいや生活の環境の悩みやストレスがある人の数",
+      "href": "/ranking/living-environment-worry-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:living-services-amusement-industry-sales",
+      "kind": "ranking",
+      "key": "living-services-amusement-industry-sales",
+      "title": "生活関連サービス業・娯楽業の売上高",
+      "href": "/ranking/living-services-amusement-industry-sales",
+      "published": true
+    },
+    {
+      "id": "ranking:living-with-children-ratio-65-plus",
+      "kind": "ranking",
+      "key": "living-with-children-ratio-65-plus",
+      "title": "子と同居している高齢者の割合",
+      "href": "/ranking/living-with-children-ratio-65-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:living-with-parents-ratio-age-25-29",
+      "kind": "ranking",
+      "key": "living-with-parents-ratio-age-25-29",
+      "title": "親と同居している人の割合",
+      "href": "/ranking/living-with-parents-ratio-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:living-with-parents-ratio-age-35-39",
+      "kind": "ranking",
+      "key": "living-with-parents-ratio-age-35-39",
+      "title": "親と同居している人の割合",
+      "href": "/ranking/living-with-parents-ratio-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:living-with-parents-ratio-age-45-49",
+      "kind": "ranking",
+      "key": "living-with-parents-ratio-age-45-49",
+      "title": "親と同居している人の割合",
+      "href": "/ranking/living-with-parents-ratio-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:llc-dissolution-registration-count",
+      "kind": "ranking",
+      "key": "llc-dissolution-registration-count",
+      "title": "合同会社の解散登記の件数",
+      "href": "/ranking/llc-dissolution-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:llc-incorporation-registration-count",
+      "kind": "ranking",
+      "key": "llc-incorporation-registration-count",
+      "title": "合同会社の設立登記の件数",
+      "href": "/ranking/llc-incorporation-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lng-seaborne-cargo",
+      "kind": "ranking",
+      "key": "lng-seaborne-cargo",
+      "title": "液化天然ガス（LNG）の海上出入貨物量",
+      "href": "/ranking/lng-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-balance-agriculture",
+      "kind": "ranking",
+      "key": "loan-balance-agriculture",
+      "title": "農林水産業関係の貸付金残高",
+      "href": "/ranking/loan-balance-agriculture",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-balance-commerce-industry",
+      "kind": "ranking",
+      "key": "loan-balance-commerce-industry",
+      "title": "商工関係の貸付金残高",
+      "href": "/ranking/loan-balance-commerce-industry",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-balance-education",
+      "kind": "ranking",
+      "key": "loan-balance-education",
+      "title": "教育関係の貸付金残高",
+      "href": "/ranking/loan-balance-education",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-balance-prefecture",
+      "kind": "ranking",
+      "key": "loan-balance-prefecture",
+      "title": "貸付金の残高",
+      "href": "/ranking/loan-balance-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-balance-tourism-transport",
+      "kind": "ranking",
+      "key": "loan-balance-tourism-transport",
+      "title": "観光・交通関係の貸付金残高",
+      "href": "/ranking/loan-balance-tourism-transport",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-balance-welfare-labor",
+      "kind": "ranking",
+      "key": "loan-balance-welfare-labor",
+      "title": "福祉・労働関係の貸付金残高",
+      "href": "/ranking/loan-balance-welfare-labor",
+      "published": false
+    },
+    {
+      "id": "ranking:loan-funds-prefecture",
+      "kind": "ranking",
+      "key": "loan-funds-prefecture",
+      "title": "貸付金",
+      "href": "/ranking/loan-funds-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:loan-repayment-revenue-prefecture",
+      "kind": "ranking",
+      "key": "loan-repayment-revenue-prefecture",
+      "title": "貸付金の元利収入",
+      "href": "/ranking/loan-repayment-revenue-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:loans-expense-municipal",
+      "kind": "ranking",
+      "key": "loans-expense-municipal",
+      "title": "貸付金",
+      "href": "/ranking/loans-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-allocation-tax-municipal",
+      "kind": "ranking",
+      "key": "local-allocation-tax-municipal",
+      "title": "地方交付税",
+      "href": "/ranking/local-allocation-tax-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-allocation-tax-prefecture",
+      "kind": "ranking",
+      "key": "local-allocation-tax-prefecture",
+      "title": "地方交付税",
+      "href": "/ranking/local-allocation-tax-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:local-allocation-tax-ratio-municipal",
+      "kind": "ranking",
+      "key": "local-allocation-tax-ratio-municipal",
+      "title": "歳入に占める地方交付税の割合",
+      "href": "/ranking/local-allocation-tax-ratio-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:local-allocation-tax-ratio-pref-finance",
+      "kind": "ranking",
+      "key": "local-allocation-tax-ratio-pref-finance",
+      "title": "地方交付税割合",
+      "href": "/ranking/local-allocation-tax-ratio-pref-finance",
+      "published": true
+    },
+    {
+      "id": "ranking:local-assigned-tax-prefecture",
+      "kind": "ranking",
+      "key": "local-assigned-tax-prefecture",
+      "title": "地方譲与税",
+      "href": "/ranking/local-assigned-tax-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:local-bond-balance-city-banks",
+      "kind": "ranking",
+      "key": "local-bond-balance-city-banks",
+      "title": "市中銀行からの地方債残高",
+      "href": "/ranking/local-bond-balance-city-banks",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bond-balance-fiscal-loan-fund",
+      "kind": "ranking",
+      "key": "local-bond-balance-fiscal-loan-fund",
+      "title": "財政融資資金からの地方債残高",
+      "href": "/ranking/local-bond-balance-fiscal-loan-fund",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bond-balance-jfm",
+      "kind": "ranking",
+      "key": "local-bond-balance-jfm",
+      "title": "地方公共団体金融機構からの地方債残高",
+      "href": "/ranking/local-bond-balance-jfm",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bond-balance-municipal",
+      "kind": "ranking",
+      "key": "local-bond-balance-municipal",
+      "title": "地方債現在高",
+      "href": "/ranking/local-bond-balance-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-bond-balance-other-financial-institutions",
+      "kind": "ranking",
+      "key": "local-bond-balance-other-financial-institutions",
+      "title": "銀行以外の金融機関からの地方債残高",
+      "href": "/ranking/local-bond-balance-other-financial-institutions",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bond-balance-per-capita-municipal",
+      "kind": "ranking",
+      "key": "local-bond-balance-per-capita-municipal",
+      "title": "地方債現在高",
+      "href": "/ranking/local-bond-balance-per-capita-municipal",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bond-balance-postal-funds",
+      "kind": "ranking",
+      "key": "local-bond-balance-postal-funds",
+      "title": "郵政公社の資金からの地方債残高",
+      "href": "/ranking/local-bond-balance-postal-funds",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bond-interest-payment-prefecture",
+      "kind": "ranking",
+      "key": "local-bond-interest-payment-prefecture",
+      "title": "地方債の利子支払額",
+      "href": "/ranking/local-bond-interest-payment-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:local-bonds-prefecture",
+      "kind": "ranking",
+      "key": "local-bonds-prefecture",
+      "title": "地方債",
+      "href": "/ranking/local-bonds-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:local-bus-fare-fee",
+      "kind": "ranking",
+      "key": "local-bus-fare-fee",
+      "title": "路線バスの運賃",
+      "href": "/ranking/local-bus-fare-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:local-consumption-tax-grant-municipal",
+      "kind": "ranking",
+      "key": "local-consumption-tax-grant-municipal",
+      "title": "地方消費税交付金",
+      "href": "/ranking/local-consumption-tax-grant-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-consumption-tax-import-levy-revenue",
+      "kind": "ranking",
+      "key": "local-consumption-tax-import-levy-revenue",
+      "title": "輸入品にかかる地方消費税の収入額（貨物割）",
+      "href": "/ranking/local-consumption-tax-import-levy-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:local-consumption-tax-revenue-prefecture",
+      "kind": "ranking",
+      "key": "local-consumption-tax-revenue-prefecture",
+      "title": "地方消費税の収入額",
+      "href": "/ranking/local-consumption-tax-revenue-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:local-consumption-tax-transfer-levy-revenue",
+      "kind": "ranking",
+      "key": "local-consumption-tax-transfer-levy-revenue",
+      "title": "国内の取引にかかる地方消費税の収入額（譲渡割）",
+      "href": "/ranking/local-consumption-tax-transfer-levy-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:local-corporate-special-transfer-tax-prefecture",
+      "kind": "ranking",
+      "key": "local-corporate-special-transfer-tax-prefecture",
+      "title": "地方法人特別譲与税",
+      "href": "/ranking/local-corporate-special-transfer-tax-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:local-debt-current",
+      "kind": "ranking",
+      "key": "local-debt-current",
+      "title": "地方債現在高",
+      "href": "/ranking/local-debt-current",
+      "published": true
+    },
+    {
+      "id": "ranking:local-debt-current-ratio",
+      "kind": "ranking",
+      "key": "local-debt-current-ratio",
+      "title": "地方債現在高の割合",
+      "href": "/ranking/local-debt-current-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:local-gasoline-transfer-tax-prefecture",
+      "kind": "ranking",
+      "key": "local-gasoline-transfer-tax-prefecture",
+      "title": "地方揮発油譲与税",
+      "href": "/ranking/local-gasoline-transfer-tax-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-employed-persons",
+      "kind": "ranking",
+      "key": "local-government-employed-persons",
+      "title": "都道府県や市区町村の役所などで働く人の数",
+      "href": "/ranking/local-government-employed-persons",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-final-consumption-expenditure-nominal-h27",
+      "kind": "ranking",
+      "key": "local-government-final-consumption-expenditure-nominal-h27",
+      "title": "地方政府等最終消費支出",
+      "href": "/ranking/local-government-final-consumption-expenditure-nominal-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:local-government-final-consumption-expenditure-real-h27",
+      "kind": "ranking",
+      "key": "local-government-final-consumption-expenditure-real-h27",
+      "title": "地方政府等最終消費支出",
+      "href": "/ranking/local-government-final-consumption-expenditure-real-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:local-museum-admission-fee",
+      "kind": "ranking",
+      "key": "local-museum-admission-fee",
+      "title": "郷土資料館の入館料",
+      "href": "/ranking/local-museum-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:local-newspaper-subscription-fee",
+      "kind": "ranking",
+      "key": "local-newspaper-subscription-fee",
+      "title": "新聞代（地方・ブロック紙）",
+      "href": "/ranking/local-newspaper-subscription-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:local-road-temporary-grant-prefecture",
+      "kind": "ranking",
+      "key": "local-road-temporary-grant-prefecture",
+      "title": "地方道路整備臨時交付金",
+      "href": "/ranking/local-road-temporary-grant-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:local-special-grant-municipal",
+      "kind": "ranking",
+      "key": "local-special-grant-municipal",
+      "title": "地方特例交付金",
+      "href": "/ranking/local-special-grant-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-special-grant-prefecture",
+      "kind": "ranking",
+      "key": "local-special-grant-prefecture",
+      "title": "地方特例交付金",
+      "href": "/ranking/local-special-grant-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:local-tax-prefecture",
+      "kind": "ranking",
+      "key": "local-tax-prefecture",
+      "title": "地方税",
+      "href": "/ranking/local-tax-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:local-tax-ratio-pref-finance",
+      "kind": "ranking",
+      "key": "local-tax-ratio-pref-finance",
+      "title": "地方税割合",
+      "href": "/ranking/local-tax-ratio-pref-finance",
+      "published": true
+    },
+    {
+      "id": "ranking:local-tax-revenue-municipal",
+      "kind": "ranking",
+      "key": "local-tax-revenue-municipal",
+      "title": "地方税",
+      "href": "/ranking/local-tax-revenue-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-transfer-tax-municipal",
+      "kind": "ranking",
+      "key": "local-transfer-tax-municipal",
+      "title": "地方譲与税",
+      "href": "/ranking/local-transfer-tax-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:local-travel-time-travelers",
+      "kind": "ranking",
+      "key": "local-travel-time-travelers",
+      "title": "移動した人の移動時間（通勤・通学を除く）",
+      "href": "/ranking/local-travel-time-travelers",
+      "published": false
+    },
+    {
+      "id": "ranking:lodging-and-boarding-single-residents",
+      "kind": "ranking",
+      "key": "lodging-and-boarding-single-residents",
+      "title": "間借り・下宿の単身者数",
+      "href": "/ranking/lodging-and-boarding-single-residents",
+      "published": false
+    },
+    {
+      "id": "ranking:lodging-establishments",
+      "kind": "ranking",
+      "key": "lodging-establishments",
+      "title": "宿泊業の事業所数",
+      "href": "/ranking/lodging-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lodging-floor-area-starts",
+      "kind": "ranking",
+      "key": "lodging-floor-area-starts",
+      "title": "宿泊施設の着工床面積",
+      "href": "/ranking/lodging-floor-area-starts",
+      "published": true
+    },
+    {
+      "id": "ranking:lodging-industry-employee-count",
+      "kind": "ranking",
+      "key": "lodging-industry-employee-count",
+      "title": "宿泊業の従業者数",
+      "href": "/ranking/lodging-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lodging-revenue",
+      "kind": "ranking",
+      "key": "lodging-revenue",
+      "title": "宿泊業の収入額",
+      "href": "/ranking/lodging-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-dried-shiitake-producer-count",
+      "kind": "ranking",
+      "key": "log-grown-dried-shiitake-producer-count",
+      "title": "原木の乾しいたけの生産者の数",
+      "href": "/ranking/log-grown-dried-shiitake-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-dried-shiitake-production",
+      "kind": "ranking",
+      "key": "log-grown-dried-shiitake-production",
+      "title": "原木栽培の乾しいたけの生産量",
+      "href": "/ranking/log-grown-dried-shiitake-production",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-fresh-shiitake-production",
+      "kind": "ranking",
+      "key": "log-grown-fresh-shiitake-production",
+      "title": "原木栽培の生しいたけの生産量",
+      "href": "/ranking/log-grown-fresh-shiitake-production",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-fresh-shiitake-share",
+      "kind": "ranking",
+      "key": "log-grown-fresh-shiitake-share",
+      "title": "生しいたけのうち原木栽培の割合",
+      "href": "/ranking/log-grown-fresh-shiitake-share",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-nameko-producer-count",
+      "kind": "ranking",
+      "key": "log-grown-nameko-producer-count",
+      "title": "原木なめこの生産者の数",
+      "href": "/ranking/log-grown-nameko-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-nameko-production",
+      "kind": "ranking",
+      "key": "log-grown-nameko-production",
+      "title": "原木栽培のなめこの生産量",
+      "href": "/ranking/log-grown-nameko-production",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-shiitake-producer-count",
+      "kind": "ranking",
+      "key": "log-grown-shiitake-producer-count",
+      "title": "原木しいたけの生産者の数",
+      "href": "/ranking/log-grown-shiitake-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:log-producing-forestry-entity-count",
+      "kind": "ranking",
+      "key": "log-producing-forestry-entity-count",
+      "title": "丸太を生産した林業経営体の数",
+      "href": "/ranking/log-producing-forestry-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:log-production-employee-count",
+      "kind": "ranking",
+      "key": "log-production-employee-count",
+      "title": "丸太を切り出す林業の従業者数",
+      "href": "/ranking/log-production-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:log-production-entrusted-share",
+      "kind": "ranking",
+      "key": "log-production-entrusted-share",
+      "title": "丸太生産のうち請負や立木買いの割合",
+      "href": "/ranking/log-production-entrusted-share",
+      "published": false
+    },
+    {
+      "id": "ranking:log-production-establishment-count",
+      "kind": "ranking",
+      "key": "log-production-establishment-count",
+      "title": "丸太を切り出す林業の事業所数",
+      "href": "/ranking/log-production-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:log-seaborne-cargo",
+      "kind": "ranking",
+      "key": "log-seaborne-cargo",
+      "title": "原木の海上出入貨物量",
+      "href": "/ranking/log-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:log-selling-forestry-entity-count",
+      "kind": "ranking",
+      "key": "log-selling-forestry-entity-count",
+      "title": "丸太にして木を売った林業経営体の数",
+      "href": "/ranking/log-selling-forestry-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:logging-worker-count",
+      "kind": "ranking",
+      "key": "logging-worker-count",
+      "title": "木を伐り出す仕事の人の人数",
+      "href": "/ranking/logging-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:long-absence-middle-school-illness-per-1000",
+      "kind": "ranking",
+      "key": "long-absence-middle-school-illness-per-1000",
+      "title": "病気による中学校長期欠席生徒比率",
+      "href": "/ranking/long-absence-middle-school-illness-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:long-absence-primary-school-illness-per-1000",
+      "kind": "ranking",
+      "key": "long-absence-primary-school-illness-per-1000",
+      "title": "病気による小学校長期欠席児童比率",
+      "href": "/ranking/long-absence-primary-school-illness-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:long-established-establishment-share",
+      "kind": "ranking",
+      "key": "long-established-establishment-share",
+      "title": "長く続く事業所の割合",
+      "href": "/ranking/long-established-establishment-share",
+      "published": false
+    },
+    {
+      "id": "ranking:long-green-onion-price",
+      "kind": "ranking",
+      "key": "long-green-onion-price",
+      "title": "ねぎの価格",
+      "href": "/ranking/long-green-onion-price",
+      "published": true
+    },
+    {
+      "id": "ranking:long-held-home-site-share",
+      "kind": "ranking",
+      "key": "long-held-home-site-share",
+      "title": "住まいの敷地を長く持ち続ける世帯の割合",
+      "href": "/ranking/long-held-home-site-share",
+      "published": false
+    },
+    {
+      "id": "ranking:long-hours-49plus-employed-ratio",
+      "kind": "ranking",
+      "key": "long-hours-49plus-employed-ratio",
+      "title": "長い時間働く就業者の割合",
+      "href": "/ranking/long-hours-49plus-employed-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:long-residence-30years-main-household-ratio",
+      "kind": "ranking",
+      "key": "long-residence-30years-main-household-ratio",
+      "title": "30年以上同じ住宅に住む世帯の割合",
+      "href": "/ranking/long-residence-30years-main-household-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:long-stay-over-one-year-rate",
+      "kind": "ranking",
+      "key": "long-stay-over-one-year-rate",
+      "title": "1年以上入院している患者の割合",
+      "href": "/ranking/long-stay-over-one-year-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:long-term-care-bed-average-length-of-stay",
+      "kind": "ranking",
+      "key": "long-term-care-bed-average-length-of-stay",
+      "title": "療養病床の平均在院日数",
+      "href": "/ranking/long-term-care-bed-average-length-of-stay",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-bed-occupancy-rate",
+      "kind": "ranking",
+      "key": "long-term-care-bed-occupancy-rate",
+      "title": "療養病床の利用率",
+      "href": "/ranking/long-term-care-bed-occupancy-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-bed-treatment-rate",
+      "kind": "ranking",
+      "key": "long-term-care-bed-treatment-rate",
+      "title": "療養病床の入院受療率",
+      "href": "/ranking/long-term-care-bed-treatment-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:long-term-care-certification-rate",
+      "kind": "ranking",
+      "key": "long-term-care-certification-rate",
+      "title": "要介護・要支援の認定率",
+      "href": "/ranking/long-term-care-certification-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-certified-persons",
+      "kind": "ranking",
+      "key": "long-term-care-certified-persons",
+      "title": "要支援・要介護認定者数",
+      "href": "/ranking/long-term-care-certified-persons",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-dischargeable-inpatient-rate",
+      "kind": "ranking",
+      "key": "long-term-care-dischargeable-inpatient-rate",
+      "title": "療養病床で受け入れ先が整えば退院できる患者の割合",
+      "href": "/ranking/long-term-care-dischargeable-inpatient-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:long-term-care-insurance-benefit-amount",
+      "kind": "ranking",
+      "key": "long-term-care-insurance-benefit-amount",
+      "title": "介護保険給付",
+      "href": "/ranking/long-term-care-insurance-benefit-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-insurance-benefit-count",
+      "kind": "ranking",
+      "key": "long-term-care-insurance-benefit-count",
+      "title": "介護保険給付",
+      "href": "/ranking/long-term-care-insurance-benefit-count",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-medical-facility-capacity",
+      "kind": "ranking",
+      "key": "long-term-care-medical-facility-capacity",
+      "title": "介護療養型医療施設定員数",
+      "href": "/ranking/long-term-care-medical-facility-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-medical-facility-count",
+      "kind": "ranking",
+      "key": "long-term-care-medical-facility-count",
+      "title": "介護療養型医療施設数",
+      "href": "/ranking/long-term-care-medical-facility-count",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-medical-facility-count-per-100k-65plus",
+      "kind": "ranking",
+      "key": "long-term-care-medical-facility-count-per-100k-65plus",
+      "title": "介護療養型医療施設数",
+      "href": "/ranking/long-term-care-medical-facility-count-per-100k-65plus",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-medical-facility-inpatients",
+      "kind": "ranking",
+      "key": "long-term-care-medical-facility-inpatients",
+      "title": "介護療養型医療施設在院者数",
+      "href": "/ranking/long-term-care-medical-facility-inpatients",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-care-medical-facility-staff-fulltime",
+      "kind": "ranking",
+      "key": "long-term-care-medical-facility-staff-fulltime",
+      "title": "介護療養型医療施設従事者数",
+      "href": "/ranking/long-term-care-medical-facility-staff-fulltime",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-ill-children-care-guidance-count-health-center",
+      "kind": "ranking",
+      "key": "long-term-ill-children-care-guidance-count-health-center",
+      "title": "長期療養児療育指導数",
+      "href": "/ranking/long-term-ill-children-care-guidance-count-health-center",
+      "published": true
+    },
+    {
+      "id": "ranking:long-term-job-seeker-rate",
+      "kind": "ranking",
+      "key": "long-term-job-seeker-rate",
+      "title": "1年以上仕事を探している人の割合",
+      "href": "/ranking/long-term-job-seeker-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:longline-fishery-output-value",
+      "kind": "ranking",
+      "key": "longline-fishery-output-value",
+      "title": "まぐろ以外のはえ縄の漁業産出額",
+      "href": "/ranking/longline-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:loose-leaf-lettuce-harvest-volume",
+      "kind": "ranking",
+      "key": "loose-leaf-lettuce-harvest-volume",
+      "title": "玉にならないレタスの収穫量",
+      "href": "/ranking/loose-leaf-lettuce-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:loose-leaf-lettuce-planted-area",
+      "kind": "ranking",
+      "key": "loose-leaf-lettuce-planted-area",
+      "title": "玉にならないレタスの作付面積",
+      "href": "/ranking/loose-leaf-lettuce-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:loquat-bearing-tree-area",
+      "kind": "ranking",
+      "key": "loquat-bearing-tree-area",
+      "title": "びわの結果樹面積",
+      "href": "/ranking/loquat-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:loquat-farm-entity-count",
+      "kind": "ranking",
+      "key": "loquat-farm-entity-count",
+      "title": "びわを栽培する農業経営体の数",
+      "href": "/ranking/loquat-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:loquat-harvest-volume",
+      "kind": "ranking",
+      "key": "loquat-harvest-volume",
+      "title": "びわの収穫量",
+      "href": "/ranking/loquat-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:loquat-shipment-volume",
+      "kind": "ranking",
+      "key": "loquat-shipment-volume",
+      "title": "びわの出荷量",
+      "href": "/ranking/loquat-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:loquat-yield-per-10a",
+      "kind": "ranking",
+      "key": "loquat-yield-per-10a",
+      "title": "びわの10a当たり収量",
+      "href": "/ranking/loquat-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-profit-prefecture",
+      "kind": "ranking",
+      "key": "lottery-profit-prefecture",
+      "title": "宝くじの収益金",
+      "href": "/ranking/lottery-profit-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:lottery-ticket-sales-amount-prefecture",
+      "kind": "ranking",
+      "key": "lottery-ticket-sales-amount-prefecture",
+      "title": "宝くじの売上額",
+      "href": "/ranking/lottery-ticket-sales-amount-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:lotus-root-consumption-expenditure",
+      "kind": "ranking",
+      "key": "lotus-root-consumption-expenditure",
+      "title": "れんこん消費支出額",
+      "href": "/ranking/lotus-root-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:lotus-root-consumption-quantity",
+      "kind": "ranking",
+      "key": "lotus-root-consumption-quantity",
+      "title": "れんこん消費量",
+      "href": "/ranking/lotus-root-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:lotus-root-harvest-volume",
+      "kind": "ranking",
+      "key": "lotus-root-harvest-volume",
+      "title": "れんこんの収穫量",
+      "href": "/ranking/lotus-root-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:lotus-root-planted-area",
+      "kind": "ranking",
+      "key": "lotus-root-planted-area",
+      "title": "れんこんの作付面積",
+      "href": "/ranking/lotus-root-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lotus-root-price",
+      "kind": "ranking",
+      "key": "lotus-root-price",
+      "title": "れんこんの価格",
+      "href": "/ranking/lotus-root-price",
+      "published": true
+    },
+    {
+      "id": "ranking:lotus-root-shipment-volume",
+      "kind": "ranking",
+      "key": "lotus-root-shipment-volume",
+      "title": "れんこんの出荷量",
+      "href": "/ranking/lotus-root-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:lotus-root-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "lotus-root-wholesale-market-shipment-volume",
+      "title": "れんこんの市場出荷量",
+      "href": "/ranking/lotus-root-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:lotus-root-yield-per-10a",
+      "kind": "ranking",
+      "key": "lotus-root-yield-per-10a",
+      "title": "れんこんの10a当たり収量",
+      "href": "/ranking/lotus-root-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:love-sex-worry-person-count",
+      "kind": "ranking",
+      "key": "love-sex-worry-person-count",
+      "title": "恋愛や性のことの悩みやストレスがある人の数",
+      "href": "/ranking/love-sex-worry-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:low-back-pain-sciatica-patient-count",
+      "kind": "ranking",
+      "key": "low-back-pain-sciatica-patient-count",
+      "title": "腰痛症・坐骨神経痛の患者数",
+      "href": "/ranking/low-back-pain-sciatica-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:low-back-pain-symptom-person-count",
+      "kind": "ranking",
+      "key": "low-back-pain-symptom-person-count",
+      "title": "腰痛の自覚症状がある人の数",
+      "href": "/ranking/low-back-pain-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:low-back-pain-under-treatment-person-count",
+      "kind": "ranking",
+      "key": "low-back-pain-under-treatment-person-count",
+      "title": "腰痛症で通院している人の数",
+      "href": "/ranking/low-back-pain-under-treatment-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:low-birth-weight-births-under-2500g",
+      "kind": "ranking",
+      "key": "low-birth-weight-births-under-2500g",
+      "title": "2500ｇ未満の出生数",
+      "href": "/ranking/low-birth-weight-births-under-2500g",
+      "published": true
+    },
+    {
+      "id": "ranking:low-birth-weight-births-under-2500g-female",
+      "kind": "ranking",
+      "key": "low-birth-weight-births-under-2500g-female",
+      "title": "女性の2500ｇ未満の出生数",
+      "href": "/ranking/low-birth-weight-births-under-2500g-female",
+      "published": false
+    },
+    {
+      "id": "ranking:low-birth-weight-births-under-2500g-male",
+      "kind": "ranking",
+      "key": "low-birth-weight-births-under-2500g-male",
+      "title": "男性の2500ｇ未満の出生数",
+      "href": "/ranking/low-birth-weight-births-under-2500g-male",
+      "published": false
+    },
+    {
+      "id": "ranking:low-birth-weight-rate",
+      "kind": "ranking",
+      "key": "low-birth-weight-rate",
+      "title": "低出生体重児の割合",
+      "href": "/ranking/low-birth-weight-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:low-birthweight-rate-per-1000-births",
+      "kind": "ranking",
+      "key": "low-birthweight-rate-per-1000-births",
+      "title": "2,500g未満の出生率",
+      "href": "/ranking/low-birthweight-rate-per-1000-births",
+      "published": true
+    },
+    {
+      "id": "ranking:low-cost-care-home-capacity",
+      "kind": "ranking",
+      "key": "low-cost-care-home-capacity",
+      "title": "軽費老人ホーム定員数",
+      "href": "/ranking/low-cost-care-home-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:low-cost-care-home-count",
+      "kind": "ranking",
+      "key": "low-cost-care-home-count",
+      "title": "軽費老人ホーム数",
+      "href": "/ranking/low-cost-care-home-count",
+      "published": true
+    },
+    {
+      "id": "ranking:low-cost-care-home-residents",
+      "kind": "ranking",
+      "key": "low-cost-care-home-residents",
+      "title": "軽費老人ホーム在所者数",
+      "href": "/ranking/low-cost-care-home-residents",
+      "published": true
+    },
+    {
+      "id": "ranking:low-cost-care-home-staff",
+      "kind": "ranking",
+      "key": "low-cost-care-home-staff",
+      "title": "軽費老人ホーム従事者数",
+      "href": "/ranking/low-cost-care-home-staff",
+      "published": true
+    },
+    {
+      "id": "ranking:low-elevation-10m-rural-settlement-share",
+      "kind": "ranking",
+      "key": "low-elevation-10m-rural-settlement-share",
+      "title": "標高10m未満の低地にある農業集落の割合",
+      "href": "/ranking/low-elevation-10m-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "ranking:low-elevation-population-ratio-5m",
+      "kind": "ranking",
+      "key": "low-elevation-population-ratio-5m",
+      "title": "平均標高5m以下の地域に住む人口の割合",
+      "href": "/ranking/low-elevation-population-ratio-5m",
+      "published": true
+    },
+    {
+      "id": "ranking:low-equivalized-income-age-75-84-ratio",
+      "kind": "ranking",
+      "key": "low-equivalized-income-age-75-84-ratio",
+      "title": "手取りが低い世帯で暮らす75〜84歳の割合",
+      "href": "/ranking/low-equivalized-income-age-75-84-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:low-equivalized-income-children-ratio",
+      "kind": "ranking",
+      "key": "low-equivalized-income-children-ratio",
+      "title": "手取りが低い世帯で暮らす子どもの割合",
+      "href": "/ranking/low-equivalized-income-children-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:low-equivalized-income-population-ratio",
+      "kind": "ranking",
+      "key": "low-equivalized-income-population-ratio",
+      "title": "手取りが低い世帯で暮らす人の割合",
+      "href": "/ranking/low-equivalized-income-population-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:low-frequency-therapy-device-price",
+      "kind": "ranking",
+      "key": "low-frequency-therapy-device-price",
+      "title": "低周波治療器の価格",
+      "href": "/ranking/low-frequency-therapy-device-price",
+      "published": false
+    },
+    {
+      "id": "ranking:low-table-price",
+      "kind": "ranking",
+      "key": "low-table-price",
+      "title": "座卓の価格",
+      "href": "/ranking/low-table-price",
+      "published": false
+    },
+    {
+      "id": "ranking:low-threshold-bathtub-dwelling-rate",
+      "kind": "ranking",
+      "key": "low-threshold-bathtub-dwelling-rate",
+      "title": "またぎやすい浴槽のある住宅の割合",
+      "href": "/ranking/low-threshold-bathtub-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lowest-monthly-mean-daily-min-temperature",
+      "kind": "ranking",
+      "key": "lowest-monthly-mean-daily-min-temperature",
+      "title": "最低気温",
+      "href": "/ranking/lowest-monthly-mean-daily-min-temperature",
+      "published": true
+    },
+    {
+      "id": "ranking:lowest-temperature",
+      "kind": "ranking",
+      "key": "lowest-temperature",
+      "title": "最低気温",
+      "href": "/ranking/lowest-temperature",
+      "published": true
+    },
+    {
+      "id": "ranking:lpg-cooking-dwelling-rate",
+      "kind": "ranking",
+      "key": "lpg-cooking-dwelling-rate",
+      "title": "プロパンガスで炊事する住宅の割合",
+      "href": "/ranking/lpg-cooking-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lpg-seaborne-cargo",
+      "kind": "ranking",
+      "key": "lpg-seaborne-cargo",
+      "title": "液化石油ガス（LPG）の海上出入貨物量",
+      "href": "/ranking/lpg-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:lpg-storage-tank-capacity",
+      "kind": "ranking",
+      "key": "lpg-storage-tank-capacity",
+      "title": "LPガスの貯蔵タンクの容量",
+      "href": "/ranking/lpg-storage-tank-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:lpg-transfer-tax-prefecture",
+      "kind": "ranking",
+      "key": "lpg-transfer-tax-prefecture",
+      "title": "石油ガス譲与税",
+      "href": "/ranking/lpg-transfer-tax-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:lpg-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "lpg-wholesale-goods-sales",
+      "title": "LPガスの卸売販売額",
+      "href": "/ranking/lpg-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:lpg-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "lpg-wholesale-goods-seller-count",
+      "title": "LPガスを扱う卸売事業所の数",
+      "href": "/ranking/lpg-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lte-bwa-home-line-household-rate",
+      "kind": "ranking",
+      "key": "lte-bwa-home-line-household-rate",
+      "title": "自宅のネット回線にLTE・BWAを使う世帯の割合",
+      "href": "/ranking/lte-bwa-home-line-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricating-oil-sales-volume-refiners",
+      "kind": "ranking",
+      "key": "lubricating-oil-sales-volume-refiners",
+      "title": "潤滑油の販売量",
+      "href": "/ranking/lubricating-oil-sales-volume-refiners",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-board-producer-establishment-count",
+      "kind": "ranking",
+      "key": "lumber-board-producer-establishment-count",
+      "title": "製材の板類の生産事業所数",
+      "href": "/ranking/lumber-board-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-board-shipment-value",
+      "kind": "ranking",
+      "key": "lumber-board-shipment-value",
+      "title": "製材の板類の出荷額",
+      "href": "/ranking/lumber-board-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-box-material-producer-establishment-count",
+      "kind": "ranking",
+      "key": "lumber-box-material-producer-establishment-count",
+      "title": "箱や荷造りに使う木材（仕組材）の生産事業所数",
+      "href": "/ranking/lumber-box-material-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-box-material-shipment-value",
+      "kind": "ranking",
+      "key": "lumber-box-material-shipment-value",
+      "title": "箱や荷造りに使う木材（仕組材）の出荷額",
+      "href": "/ranking/lumber-box-material-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-hikikaku-producer-establishment-count",
+      "kind": "ranking",
+      "key": "lumber-hikikaku-producer-establishment-count",
+      "title": "製材の角材（ひき角類）の生産事業所数",
+      "href": "/ranking/lumber-hikikaku-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-hikikaku-shipment-value",
+      "kind": "ranking",
+      "key": "lumber-hikikaku-shipment-value",
+      "title": "製材の角材（ひき角類）の出荷額",
+      "href": "/ranking/lumber-hikikaku-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-hikiwari-producer-establishment-count",
+      "kind": "ranking",
+      "key": "lumber-hikiwari-producer-establishment-count",
+      "title": "製材の細い角材（ひき割類）の生産事業所数",
+      "href": "/ranking/lumber-hikiwari-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-hikiwari-shipment-value",
+      "kind": "ranking",
+      "key": "lumber-hikiwari-shipment-value",
+      "title": "製材の細い角材（ひき割類）の出荷額",
+      "href": "/ranking/lumber-hikiwari-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-seaborne-cargo",
+      "kind": "ranking",
+      "key": "lumber-seaborne-cargo",
+      "title": "製材の海上出入貨物量",
+      "href": "/ranking/lumber-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wholesale-establishments",
+      "kind": "ranking",
+      "key": "lumber-wholesale-establishments",
+      "title": "木材・竹材の卸売事業所の数",
+      "href": "/ranking/lumber-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wholesale-sales",
+      "kind": "ranking",
+      "key": "lumber-wholesale-sales",
+      "title": "木材・竹材の卸売の年間販売額",
+      "href": "/ranking/lumber-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wholesale-workers",
+      "kind": "ranking",
+      "key": "lumber-wholesale-workers",
+      "title": "木材・竹材の卸売事業所で働く人の数",
+      "href": "/ranking/lumber-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-capital-investment",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-capital-investment",
+      "title": "木材・木製品製造業の設備投資額",
+      "href": "/ranking/lumber-wood-manufacturing-capital-investment",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-cash-wages",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-cash-wages",
+      "title": "木材・木製品製造業の現金給与総額",
+      "href": "/ranking/lumber-wood-manufacturing-cash-wages",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-employee-count",
+      "title": "木材・木製品製造業の従業者数",
+      "href": "/ranking/lumber-wood-manufacturing-employee-count",
+      "published": true
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-establishment-count",
+      "title": "木材・木製品製造業の事業所数",
+      "href": "/ranking/lumber-wood-manufacturing-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-raw-material-cost",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-raw-material-cost",
+      "title": "木材・木製品製造業の原材料使用額",
+      "href": "/ranking/lumber-wood-manufacturing-raw-material-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-shipment-amount",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-shipment-amount",
+      "title": "木材・木製品製造業の出荷額",
+      "href": "/ranking/lumber-wood-manufacturing-shipment-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:lumber-wood-manufacturing-value-added",
+      "kind": "ranking",
+      "key": "lumber-wood-manufacturing-value-added",
+      "title": "木材・木製品製造業の付加価値額",
+      "href": "/ranking/lumber-wood-manufacturing-value-added",
+      "published": true
+    },
+    {
+      "id": "ranking:lung-cancer-average-length-of-stay",
+      "kind": "ranking",
+      "key": "lung-cancer-average-length-of-stay",
+      "title": "肺がんの平均在院日数",
+      "href": "/ranking/lung-cancer-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:lung-cancer-death-count",
+      "kind": "ranking",
+      "key": "lung-cancer-death-count",
+      "title": "肺がんによる死亡者数",
+      "href": "/ranking/lung-cancer-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:lung-cancer-screening-rate-40plus",
+      "kind": "ranking",
+      "key": "lung-cancer-screening-rate-40plus",
+      "title": "肺がん検診を受けた人の割合",
+      "href": "/ranking/lung-cancer-screening-rate-40plus",
+      "published": true
+    },
+    {
+      "id": "ranking:lung-cancer-screening-recipients-workplace",
+      "kind": "ranking",
+      "key": "lung-cancer-screening-recipients-workplace",
+      "title": "肺がん検診受診者数",
+      "href": "/ranking/lung-cancer-screening-recipients-workplace",
+      "published": true
+    },
+    {
+      "id": "ranking:lung-screening-municipal-share",
+      "kind": "ranking",
+      "key": "lung-screening-municipal-share",
+      "title": "肺がん検診を市区町村の検診で受けた人の割合",
+      "href": "/ranking/lung-screening-municipal-share",
+      "published": false
+    },
+    {
+      "id": "ranking:lung-screening-workplace-share",
+      "kind": "ranking",
+      "key": "lung-screening-workplace-share",
+      "title": "肺がん検診を勤め先の健診で受けた人の割合",
+      "href": "/ranking/lung-screening-workplace-share",
+      "published": false
+    }
+  ]
+}

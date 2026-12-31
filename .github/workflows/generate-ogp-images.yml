@@ -38,7 +38,7 @@ on:
         type: boolean
         default: false
       ranking_keys:
-        description: 'ranking のみ: 対象キーのカンマ区切り (最大50件)'
+        description: 'ranking のみ: 対象キーのカンマ区切り (最大500件)'
         required: false
         default: ''
       staged_asset_id:
@@ -108,7 +108,7 @@ jobs:
             npx tsx -e '
               import { getMetricConfig } from "@stats47/data-configs";
               const keys = process.env.RANKING_KEYS.split(",");
-              if (keys.length > 50 || new Set(keys).size !== keys.length) throw new Error("Expected 1-50 unique ranking keys");
+              if (keys.length > 500 || new Set(keys).size !== keys.length) throw new Error("Expected 1-500 unique ranking keys");
               for (const key of keys) {
                 if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key)) throw new Error("Invalid ranking key: " + key);
                 const config = getMetricConfig(key);

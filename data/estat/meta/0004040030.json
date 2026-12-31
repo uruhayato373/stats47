@@ -1,0 +1,1318 @@
+{
+  "statsDataId": "0004040030",
+  "title": "1世帯当たり1か月間の収入と支出‐（都道府県） 都道府県，世帯区分(4区分)，高齢者世帯類型(21区分)，収支項目分類（中分類）別1世帯当たり1か月間の収入と支出－都道府県",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 8,
+      "sampleValues": [
+        {
+          "code": "06-2024",
+          "name": "集計世帯数（概数）",
+          "unit": null
+        },
+        {
+          "code": "07-2024",
+          "name": "世帯数分布",
+          "unit": null
+        },
+        {
+          "code": "08-2024",
+          "name": "世帯人員",
+          "unit": "人"
+        },
+        {
+          "code": "09-2024",
+          "name": "18歳未満人員",
+          "unit": "人"
+        },
+        {
+          "code": "10-2024",
+          "name": "65歳以上人員",
+          "unit": "人"
+        },
+        {
+          "code": "11-2024",
+          "name": "有業人員",
+          "unit": "人"
+        },
+        {
+          "code": "12-2024",
+          "name": "世帯主の年齢",
+          "unit": "歳"
+        },
+        {
+          "code": "01-2024",
+          "name": "1世帯当たり1か月間の収入と支出",
+          "unit": "円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "世帯区分４区分",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "全世帯",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "勤労者世帯",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "無職世帯",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "その他の世帯",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "収支項目分類（中分類）173区分",
+      "valueCount": 173,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "総数",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "平均",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "支払",
+          "unit": null
+        },
+        {
+          "code": "21",
+          "name": "実支出",
+          "unit": null
+        },
+        {
+          "code": "2101",
+          "name": "消費支出",
+          "unit": null
+        },
+        {
+          "code": "210101",
+          "name": "食料",
+          "unit": null
+        },
+        {
+          "code": "21010101",
+          "name": "穀類",
+          "unit": null
+        },
+        {
+          "code": "21010102",
+          "name": "魚介類",
+          "unit": null
+        },
+        {
+          "code": "21010103",
+          "name": "肉類",
+          "unit": null
+        },
+        {
+          "code": "21010104",
+          "name": "乳卵類",
+          "unit": null
+        },
+        {
+          "code": "21010105",
+          "name": "野菜・海藻",
+          "unit": null
+        },
+        {
+          "code": "21010106",
+          "name": "果物",
+          "unit": null
+        },
+        {
+          "code": "21010107",
+          "name": "油脂・調味料",
+          "unit": null
+        },
+        {
+          "code": "21010108",
+          "name": "菓子類",
+          "unit": null
+        },
+        {
+          "code": "21010109",
+          "name": "調理食品",
+          "unit": null
+        },
+        {
+          "code": "21010110",
+          "name": "飲料",
+          "unit": null
+        },
+        {
+          "code": "21010111",
+          "name": "酒類",
+          "unit": null
+        },
+        {
+          "code": "21010112",
+          "name": "外食",
+          "unit": null
+        },
+        {
+          "code": "210101121",
+          "name": "一般外食",
+          "unit": null
+        },
+        {
+          "code": "210101122",
+          "name": "学校給食",
+          "unit": null
+        },
+        {
+          "code": "210101123",
+          "name": "賄い費",
+          "unit": null
+        },
+        {
+          "code": "210102",
+          "name": "住居",
+          "unit": null
+        },
+        {
+          "code": "21010201",
+          "name": "家賃地代",
+          "unit": null
+        },
+        {
+          "code": "21010202",
+          "name": "設備修繕・維持",
+          "unit": null
+        },
+        {
+          "code": "210102021",
+          "name": "設備材料",
+          "unit": null
+        },
+        {
+          "code": "210102022",
+          "name": "工事その他のサービス",
+          "unit": null
+        },
+        {
+          "code": "210103",
+          "name": "光熱・水道",
+          "unit": null
+        },
+        {
+          "code": "21010301",
+          "name": "電気代",
+          "unit": null
+        },
+        {
+          "code": "21010302",
+          "name": "ガス代",
+          "unit": null
+        },
+        {
+          "code": "21010303",
+          "name": "他の光熱",
+          "unit": null
+        },
+        {
+          "code": "21010304",
+          "name": "上下水道料",
+          "unit": null
+        },
+        {
+          "code": "210104",
+          "name": "家具・家事用品",
+          "unit": null
+        },
+        {
+          "code": "21010401",
+          "name": "家庭用耐久財",
+          "unit": null
+        },
+        {
+          "code": "210104011",
+          "name": "家事用耐久財",
+          "unit": null
+        },
+        {
+          "code": "210104012",
+          "name": "冷暖房用器具",
+          "unit": null
+        },
+        {
+          "code": "210104013",
+          "name": "一般家具",
+          "unit": null
+        },
+        {
+          "code": "21010402",
+          "name": "室内装備・装飾品",
+          "unit": null
+        },
+        {
+          "code": "21010403",
+          "name": "寝具類",
+          "unit": null
+        },
+        {
+          "code": "21010404",
+          "name": "家事雑貨",
+          "unit": null
+        },
+        {
+          "code": "21010405",
+          "name": "家事用消耗品",
+          "unit": null
+        },
+        {
+          "code": "210104051",
+          "name": "ティッシュペーパー・トイレットペーパー",
+          "unit": null
+        },
+        {
+          "code": "210104052",
+          "name": "洗剤",
+          "unit": null
+        },
+        {
+          "code": "210104053",
+          "name": "他の家事用消耗品",
+          "unit": null
+        },
+        {
+          "code": "21010406",
+          "name": "家事サービス",
+          "unit": null
+        },
+        {
+          "code": "210105",
+          "name": "被服及び履物",
+          "unit": null
+        },
+        {
+          "code": "21010501",
+          "name": "和服",
+          "unit": null
+        },
+        {
+          "code": "21010502",
+          "name": "洋服",
+          "unit": null
+        },
+        {
+          "code": "21010503",
+          "name": "シャツ・セーター類",
+          "unit": null
+        },
+        {
+          "code": "21010504",
+          "name": "下着類",
+          "unit": null
+        },
+        {
+          "code": "21010505",
+          "name": "生地・糸類",
+          "unit": null
+        },
+        {
+          "code": "21010506",
+          "name": "他の被服",
+          "unit": null
+        },
+        {
+          "code": "21010507",
+          "name": "履物類",
+          "unit": null
+        },
+        {
+          "code": "21010508",
+          "name": "被服関連サービス",
+          "unit": null
+        },
+        {
+          "code": "210106",
+          "name": "保健医療",
+          "unit": null
+        },
+        {
+          "code": "21010601",
+          "name": "医薬品",
+          "unit": null
+        },
+        {
+          "code": "21010602",
+          "name": "健康保持用摂取品",
+          "unit": null
+        },
+        {
+          "code": "21010603",
+          "name": "保健医療用品・器具",
+          "unit": null
+        },
+        {
+          "code": "21010604",
+          "name": "保健医療サービス",
+          "unit": null
+        },
+        {
+          "code": "210107",
+          "name": "交通・通信",
+          "unit": null
+        },
+        {
+          "code": "21010701",
+          "name": "交通",
+          "unit": null
+        },
+        {
+          "code": "21010702",
+          "name": "自動車等関係費",
+          "unit": null
+        },
+        {
+          "code": "210107021",
+          "name": "自動車等購入",
+          "unit": null
+        },
+        {
+          "code": "210107022",
+          "name": "自転車購入",
+          "unit": null
+        },
+        {
+          "code": "210107023",
+          "name": "自動車等維持",
+          "unit": null
+        },
+        {
+          "code": "21010703",
+          "name": "通信",
+          "unit": null
+        },
+        {
+          "code": "210108",
+          "name": "教育",
+          "unit": null
+        },
+        {
+          "code": "21010801",
+          "name": "授業料等",
+          "unit": null
+        },
+        {
+          "code": "21010802",
+          "name": "教科書・学習参考教材",
+          "unit": null
+        },
+        {
+          "code": "21010803",
+          "name": "補習教育",
+          "unit": null
+        },
+        {
+          "code": "210109",
+          "name": "教養娯楽",
+          "unit": null
+        },
+        {
+          "code": "21010901",
+          "name": "教養娯楽用耐久財",
+          "unit": null
+        },
+        {
+          "code": "21010902",
+          "name": "教養娯楽用品",
+          "unit": null
+        },
+        {
+          "code": "210109021",
+          "name": "文房具",
+          "unit": null
+        },
+        {
+          "code": "210109022",
+          "name": "運動用具類",
+          "unit": null
+        },
+        {
+          "code": "210109023",
+          "name": "玩具",
+          "unit": null
+        },
+        {
+          "code": "210109024",
+          "name": "切り花",
+          "unit": null
+        },
+        {
+          "code": "210109025",
+          "name": "他の教養娯楽用品",
+          "unit": null
+        },
+        {
+          "code": "210109026",
+          "name": "動物病院代",
+          "unit": null
+        },
+        {
+          "code": "210109027",
+          "name": "他のペット関連サービス",
+          "unit": null
+        },
+        {
+          "code": "210109028",
+          "name": "教養娯楽用品修理代",
+          "unit": null
+        },
+        {
+          "code": "21010903",
+          "name": "書籍・他の印刷物",
+          "unit": null
+        },
+        {
+          "code": "21010904",
+          "name": "教養娯楽サービス",
+          "unit": null
+        },
+        {
+          "code": "210109041",
+          "name": "宿泊料",
+          "unit": null
+        },
+        {
+          "code": "210109042",
+          "name": "パック旅行費",
+          "unit": null
+        },
+        {
+          "code": "210109043",
+          "name": "月謝類",
+          "unit": null
+        },
+        {
+          "code": "210109044",
+          "name": "他の教養娯楽サービス",
+          "unit": null
+        },
+        {
+          "code": "210110",
+          "name": "その他の消費支出",
+          "unit": null
+        },
+        {
+          "code": "21011001",
+          "name": "諸雑費",
+          "unit": null
+        },
+        {
+          "code": "210110011",
+          "name": "理美容サービス",
+          "unit": null
+        },
+        {
+          "code": "210110012",
+          "name": "理美容用品",
+          "unit": null
+        },
+        {
+          "code": "210110013",
+          "name": "身の回り用品",
+          "unit": null
+        },
+        {
+          "code": "210110014",
+          "name": "たばこ",
+          "unit": null
+        },
+        {
+          "code": "210110015",
+          "name": "他の諸雑費",
+          "unit": null
+        },
+        {
+          "code": "21011002",
+          "name": "こづかい（使途不明）",
+          "unit": null
+        },
+        {
+          "code": "21011003",
+          "name": "交際費",
+          "unit": null
+        },
+        {
+          "code": "210110031",
+          "name": "贈与金",
+          "unit": null
+        },
+        {
+          "code": "210110032",
+          "name": "他の交際費",
+          "unit": null
+        },
+        {
+          "code": "21011004",
+          "name": "仕送り金",
+          "unit": null
+        },
+        {
+          "code": "2102",
+          "name": "非消費支出",
+          "unit": null
+        },
+        {
+          "code": "210200001",
+          "name": "直接税",
+          "unit": null
+        },
+        {
+          "code": "210200002",
+          "name": "社会保険料",
+          "unit": null
+        },
+        {
+          "code": "210200003",
+          "name": "他の非消費支出",
+          "unit": null
+        },
+        {
+          "code": "22",
+          "name": "［持ち家（現住居）の帰属家賃］",
+          "unit": null
+        },
+        {
+          "code": "23",
+          "name": "実支出以外の支払（繰越金を除く）",
+          "unit": null
+        },
+        {
+          "code": "23000001",
+          "name": "預貯金",
+          "unit": null
+        },
+        {
+          "code": "23000002",
+          "name": "保険料",
+          "unit": null
+        },
+        {
+          "code": "230000021",
+          "name": "個人年金保険料",
+          "unit": null
+        },
+        {
+          "code": "230000022",
+          "name": "企業年金保険料",
+          "unit": null
+        },
+        {
+          "code": "230000023",
+          "name": "他の保険料",
+          "unit": null
+        },
+        {
+          "code": "23000003",
+          "name": "有価証券購入",
+          "unit": null
+        },
+        {
+          "code": "23000004",
+          "name": "土地家屋借金返済",
+          "unit": null
+        },
+        {
+          "code": "23000005",
+          "name": "他の借金返済",
+          "unit": null
+        },
+        {
+          "code": "23000006",
+          "name": "クレジット購入借入金返済",
+          "unit": null
+        },
+        {
+          "code": "23000007",
+          "name": "財産購入",
+          "unit": null
+        },
+        {
+          "code": "23000008",
+          "name": "実支出以外の支払のその他",
+          "unit": null
+        },
+        {
+          "code": "24",
+          "name": "繰越金",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "受取",
+          "unit": null
+        },
+        {
+          "code": "31",
+          "name": "実収入",
+          "unit": null
+        },
+        {
+          "code": "3101",
+          "name": "経常収入",
+          "unit": null
+        },
+        {
+          "code": "310101",
+          "name": "勤め先収入",
+          "unit": null
+        },
+        {
+          "code": "31010101",
+          "name": "世帯主収入",
+          "unit": null
+        },
+        {
+          "code": "310101011",
+          "name": "定期収入",
+          "unit": null
+        },
+        {
+          "code": "310101012",
+          "name": "臨時収入・賞与",
+          "unit": null
+        },
+        {
+          "code": "31010102",
+          "name": "世帯主の配偶者の収入",
+          "unit": null
+        },
+        {
+          "code": "31010103",
+          "name": "他の世帯員収入",
+          "unit": null
+        },
+        {
+          "code": "310102",
+          "name": "事業・内職収入",
+          "unit": null
+        },
+        {
+          "code": "31010201",
+          "name": "家賃収入",
+          "unit": null
+        },
+        {
+          "code": "31010202",
+          "name": "他の事業収入",
+          "unit": null
+        },
+        {
+          "code": "31010203",
+          "name": "内職収入",
+          "unit": null
+        },
+        {
+          "code": "310103",
+          "name": "他の経常収入",
+          "unit": null
+        },
+        {
+          "code": "31010301",
+          "name": "財産収入",
+          "unit": null
+        },
+        {
+          "code": "31010302",
+          "name": "社会保障給付",
+          "unit": null
+        },
+        {
+          "code": "310103021",
+          "name": "公的年金給付",
+          "unit": null
+        },
+        {
+          "code": "310103022",
+          "name": "他の社会保障給付",
+          "unit": null
+        },
+        {
+          "code": "31010303",
+          "name": "仕送り金",
+          "unit": null
+        },
+        {
+          "code": "3102",
+          "name": "特別収入",
+          "unit": null
+        },
+        {
+          "code": "310201",
+          "name": "受贈金",
+          "unit": null
+        },
+        {
+          "code": "310202",
+          "name": "他の特別収入",
+          "unit": null
+        },
+        {
+          "code": "32",
+          "name": "実収入以外の受取（繰入金を除く）",
+          "unit": null
+        },
+        {
+          "code": "3201",
+          "name": "預貯金引出",
+          "unit": null
+        },
+        {
+          "code": "3202",
+          "name": "保険金",
+          "unit": null
+        },
+        {
+          "code": "320201",
+          "name": "個人年金保険金",
+          "unit": null
+        },
+        {
+          "code": "320202",
+          "name": "企業年金保険金",
+          "unit": null
+        },
+        {
+          "code": "320203",
+          "name": "他の保険金",
+          "unit": null
+        },
+        {
+          "code": "3203",
+          "name": "有価証券売却",
+          "unit": null
+        },
+        {
+          "code": "3204",
+          "name": "土地家屋借入金",
+          "unit": null
+        },
+        {
+          "code": "3205",
+          "name": "他の借入金",
+          "unit": null
+        },
+        {
+          "code": "3206",
+          "name": "クレジット購入借入金",
+          "unit": null
+        },
+        {
+          "code": "3207",
+          "name": "財産売却",
+          "unit": null
+        },
+        {
+          "code": "3208",
+          "name": "実収入以外の受取のその他",
+          "unit": null
+        },
+        {
+          "code": "33",
+          "name": "繰入金",
+          "unit": null
+        },
+        {
+          "code": "4",
+          "name": "可処分所得",
+          "unit": null
+        },
+        {
+          "code": "5",
+          "name": "（特掲：用途分類）交際費",
+          "unit": null
+        },
+        {
+          "code": "5001",
+          "name": "（特掲：用途分類）食料",
+          "unit": null
+        },
+        {
+          "code": "5002",
+          "name": "（特掲：用途分類）住居",
+          "unit": null
+        },
+        {
+          "code": "5003",
+          "name": "（特掲：用途分類）光熱・水道",
+          "unit": null
+        },
+        {
+          "code": "5004",
+          "name": "（特掲：用途分類）家具・家事用品",
+          "unit": null
+        },
+        {
+          "code": "5005",
+          "name": "（特掲：用途分類）被服及び履物",
+          "unit": null
+        },
+        {
+          "code": "5006",
+          "name": "（特掲：用途分類）保健医療",
+          "unit": null
+        },
+        {
+          "code": "5007",
+          "name": "（特掲：用途分類）交通・通信",
+          "unit": null
+        },
+        {
+          "code": "5008",
+          "name": "（特掲：用途分類）教育",
+          "unit": null
+        },
+        {
+          "code": "5009",
+          "name": "（特掲：用途分類）教養娯楽",
+          "unit": null
+        },
+        {
+          "code": "5010",
+          "name": "（特掲：用途分類）諸雑費",
+          "unit": null
+        },
+        {
+          "code": "5011",
+          "name": "（特掲：用途分類）贈与金",
+          "unit": null
+        },
+        {
+          "code": "5012",
+          "name": "（特掲：用途分類）他の交際費",
+          "unit": null
+        },
+        {
+          "code": "501201",
+          "name": "（特掲：用途分類）つきあい費",
+          "unit": null
+        },
+        {
+          "code": "501202",
+          "name": "（特掲：用途分類）住宅関係負担費",
+          "unit": null
+        },
+        {
+          "code": "501203",
+          "name": "（特掲：用途分類）他の負担費",
+          "unit": null
+        },
+        {
+          "code": "6",
+          "name": "（再掲）移転支出",
+          "unit": null
+        },
+        {
+          "code": "7",
+          "name": "（再掲）賃金のデジタル払いの額",
+          "unit": null
+        },
+        {
+          "code": "71",
+          "name": "（再掲）世帯主の賃金のデジタル払いの額",
+          "unit": null
+        },
+        {
+          "code": "72",
+          "name": "（再掲）世帯主の配偶者の賃金のデジタル払いの額",
+          "unit": null
+        },
+        {
+          "code": "73",
+          "name": "（再掲）他の世帯員の賃金のデジタル払いの額",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "高齢者世帯類型21区分",
+      "valueCount": 21,
+      "sampleValues": [
+        {
+          "code": "1",
+          "name": "総世帯",
+          "unit": null
+        },
+        {
+          "code": "11",
+          "name": "高齢者のいる世帯",
+          "unit": null
+        },
+        {
+          "code": "12",
+          "name": "高齢者のいない世帯",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "二人以上の世帯",
+          "unit": null
+        },
+        {
+          "code": "21",
+          "name": "高齢者のいる世帯",
+          "unit": null
+        },
+        {
+          "code": "211",
+          "name": "高齢者夫婦のみの世帯",
+          "unit": null
+        },
+        {
+          "code": "2111",
+          "name": "うち65歳以上の夫婦のみの世帯",
+          "unit": null
+        },
+        {
+          "code": "212",
+          "name": "高齢者夫婦と未婚の子供の世帯",
+          "unit": null
+        },
+        {
+          "code": "213",
+          "name": "高齢者夫婦と子供夫婦の世帯",
+          "unit": null
+        },
+        {
+          "code": "214",
+          "name": "高齢者夫婦と子供夫婦と未婚の孫の世帯",
+          "unit": null
+        },
+        {
+          "code": "215",
+          "name": "男親又は女親（65歳以上）と未婚の子供の世帯",
+          "unit": null
+        },
+        {
+          "code": "216",
+          "name": "男親又は女親（65歳以上）と子供夫婦の世帯",
+          "unit": null
+        },
+        {
+          "code": "217",
+          "name": "男親又は女親（65歳以上）と子供夫婦と未婚の孫の世帯",
+          "unit": null
+        },
+        {
+          "code": "218",
+          "name": "その他の世帯",
+          "unit": null
+        },
+        {
+          "code": "22",
+          "name": "高齢者のいない世帯",
+          "unit": null
+        },
+        {
+          "code": "2R1",
+          "name": "（再掲）夫婦のみの世帯で夫の年齢が60歳以上の世帯",
+          "unit": null
+        },
+        {
+          "code": "2R11",
+          "name": "（再掲）夫65歳以上，妻60歳以上の夫婦のみの世帯",
+          "unit": null
+        },
+        {
+          "code": "2R111",
+          "name": "（再掲）夫婦高齢者世帯（65歳以上の夫婦のみの世帯）",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "単身世帯",
+          "unit": null
+        },
+        {
+          "code": "31",
+          "name": "高齢者のいる世帯",
+          "unit": null
+        },
+        {
+          "code": "32",
+          "name": "高齢者のいない世帯",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "地域区分（都道府県）",
+      "valueCount": 47,
+      "sampleValues": [
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年次)",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2024000000",
+          "name": "2024年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

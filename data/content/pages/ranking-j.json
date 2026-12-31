@@ -1,0 +1,4229 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:ja-agricultural-warehouse-capacity",
+      "kind": "ranking",
+      "key": "ja-agricultural-warehouse-capacity",
+      "title": "農協の農業倉庫の収容力",
+      "href": "/ranking/ja-agricultural-warehouse-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-associate-member-count",
+      "kind": "ranking",
+      "key": "ja-associate-member-count",
+      "title": "農協の准組合員数",
+      "href": "/ranking/ja-associate-member-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-associate-member-share",
+      "kind": "ranking",
+      "key": "ja-associate-member-share",
+      "title": "農協の准組合員の割合",
+      "href": "/ranking/ja-associate-member-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-atm-count",
+      "kind": "ranking",
+      "key": "ja-atm-count",
+      "title": "農協のATMの台数",
+      "href": "/ranking/ja-atm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-automobile-supply-value",
+      "kind": "ranking",
+      "key": "ja-automobile-supply-value",
+      "title": "農協の自動車の供給高",
+      "href": "/ranking/ja-automobile-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-average-retirement-allowance",
+      "kind": "ranking",
+      "key": "ja-average-retirement-allowance",
+      "title": "農協職員の平均退職金",
+      "href": "/ranking/ja-average-retirement-allowance",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-beef-cattle-sales-value",
+      "kind": "ranking",
+      "key": "ja-beef-cattle-sales-value",
+      "title": "農協の肉用牛の販売取扱高",
+      "href": "/ranking/ja-beef-cattle-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-branch-office-count",
+      "kind": "ranking",
+      "key": "ja-branch-office-count",
+      "title": "農協の支所・出張所数",
+      "href": "/ranking/ja-branch-office-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-building-mutual-aid-in-force",
+      "kind": "ranking",
+      "key": "ja-building-mutual-aid-in-force",
+      "title": "農協の建物更生共済の保有契約高",
+      "href": "/ranking/ja-building-mutual-aid-in-force",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-certified-farmer-officer-share",
+      "kind": "ranking",
+      "key": "ja-certified-farmer-officer-share",
+      "title": "農協の役員に占める認定農業者の割合",
+      "href": "/ranking/ja-certified-farmer-officer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-children-mutual-aid-contracts",
+      "kind": "ranking",
+      "key": "ja-children-mutual-aid-contracts",
+      "title": "農協のこども共済の保有契約件数",
+      "href": "/ranking/ja-children-mutual-aid-contracts",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-clothing-supply-value",
+      "kind": "ranking",
+      "key": "ja-clothing-supply-value",
+      "title": "農協の衣料品の供給高",
+      "href": "/ranking/ja-clothing-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-country-elevator-count",
+      "kind": "ranking",
+      "key": "ja-country-elevator-count",
+      "title": "農協のカントリーエレベーターの数",
+      "href": "/ranking/ja-country-elevator-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-credit-business-employee-count",
+      "kind": "ranking",
+      "key": "ja-credit-business-employee-count",
+      "title": "農協で貯金や貸出しを担当する職員数",
+      "href": "/ranking/ja-credit-business-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-credit-gross-profit",
+      "kind": "ranking",
+      "key": "ja-credit-gross-profit",
+      "title": "農協の貯金・貸出し事業の総利益",
+      "href": "/ranking/ja-credit-gross-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-daily-goods-supply-value",
+      "kind": "ranking",
+      "key": "ja-daily-goods-supply-value",
+      "title": "農協の日用雑貨の供給高",
+      "href": "/ranking/ja-daily-goods-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-deposit-balance",
+      "kind": "ranking",
+      "key": "ja-deposit-balance",
+      "title": "農協の貯金残高",
+      "href": "/ranking/ja-deposit-balance",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-direct-sales-store-count",
+      "kind": "ranking",
+      "key": "ja-direct-sales-store-count",
+      "title": "農協の農産物直売施設の数",
+      "href": "/ranking/ja-direct-sales-store-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-durable-goods-supply-value",
+      "kind": "ranking",
+      "key": "ja-durable-goods-supply-value",
+      "title": "農協の耐久消費財の供給高",
+      "href": "/ranking/ja-durable-goods-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-egg-sales-value",
+      "kind": "ranking",
+      "key": "ja-egg-sales-value",
+      "title": "農協の鶏卵の販売取扱高",
+      "href": "/ranking/ja-egg-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-employee-annual-bonus",
+      "kind": "ranking",
+      "key": "ja-employee-annual-bonus",
+      "title": "農協職員の年間賞与額",
+      "href": "/ranking/ja-employee-annual-bonus",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-employee-average-age",
+      "kind": "ranking",
+      "key": "ja-employee-average-age",
+      "title": "農協職員の平均年齢",
+      "href": "/ranking/ja-employee-average-age",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-employee-average-tenure",
+      "kind": "ranking",
+      "key": "ja-employee-average-tenure",
+      "title": "農協職員の平均勤続年数",
+      "href": "/ranking/ja-employee-average-tenure",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-employee-count",
+      "kind": "ranking",
+      "key": "ja-employee-count",
+      "title": "農協の職員数",
+      "href": "/ranking/ja-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-employee-monthly-salary",
+      "kind": "ranking",
+      "key": "ja-employee-monthly-salary",
+      "title": "農協職員の平均給与",
+      "href": "/ranking/ja-employee-monthly-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-advisor-count",
+      "kind": "ranking",
+      "key": "ja-farm-advisor-count",
+      "title": "農協の営農指導員数",
+      "href": "/ranking/ja-farm-advisor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-advisor-fruit-count",
+      "kind": "ranking",
+      "key": "ja-farm-advisor-fruit-count",
+      "title": "果樹を担当する農協の営農指導員数",
+      "href": "/ranking/ja-farm-advisor-fruit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-advisor-livestock-count",
+      "kind": "ranking",
+      "key": "ja-farm-advisor-livestock-count",
+      "title": "畜産を担当する農協の営農指導員数",
+      "href": "/ranking/ja-farm-advisor-livestock-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-advisor-management-count",
+      "kind": "ranking",
+      "key": "ja-farm-advisor-management-count",
+      "title": "農家の経営指導を担当する農協の営農指導員数",
+      "href": "/ranking/ja-farm-advisor-management-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-advisor-vegetable-count",
+      "kind": "ranking",
+      "key": "ja-farm-advisor-vegetable-count",
+      "title": "野菜を担当する農協の営農指導員数",
+      "href": "/ranking/ja-farm-advisor-vegetable-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-fuel-supply-value",
+      "kind": "ranking",
+      "key": "ja-farm-fuel-supply-value",
+      "title": "農協の生産用燃料の供給高",
+      "href": "/ranking/ja-farm-fuel-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-machinery-supply-value",
+      "kind": "ranking",
+      "key": "ja-farm-machinery-supply-value",
+      "title": "農協の農業機械の供給高",
+      "href": "/ranking/ja-farm-machinery-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-product-export-value",
+      "kind": "ranking",
+      "key": "ja-farm-product-export-value",
+      "title": "農協の農畜産物の輸出額",
+      "href": "/ranking/ja-farm-product-export-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-farm-product-sales-value",
+      "kind": "ranking",
+      "key": "ja-farm-product-sales-value",
+      "title": "農協の農畜産物の販売取扱高",
+      "href": "/ranking/ja-farm-product-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-feed-supply-value",
+      "kind": "ranking",
+      "key": "ja-feed-supply-value",
+      "title": "農協の飼料の供給高",
+      "href": "/ranking/ja-feed-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-female-employee-monthly-salary",
+      "kind": "ranking",
+      "key": "ja-female-employee-monthly-salary",
+      "title": "農協の女性職員の平均給与",
+      "href": "/ranking/ja-female-employee-monthly-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-female-employee-share",
+      "kind": "ranking",
+      "key": "ja-female-employee-share",
+      "title": "農協の職員に占める女性の割合",
+      "href": "/ranking/ja-female-employee-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-female-male-salary-ratio",
+      "kind": "ranking",
+      "key": "ja-female-male-salary-ratio",
+      "title": "農協職員の男女の給与差（女性/男性）",
+      "href": "/ranking/ja-female-male-salary-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-female-officer-share",
+      "kind": "ranking",
+      "key": "ja-female-officer-share",
+      "title": "農協の役員に占める女性の割合",
+      "href": "/ranking/ja-female-officer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-female-regular-member-share",
+      "kind": "ranking",
+      "key": "ja-female-regular-member-share",
+      "title": "農協の正組合員に占める女性の割合",
+      "href": "/ranking/ja-female-regular-member-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-fertilizer-supply-value",
+      "kind": "ranking",
+      "key": "ja-fertilizer-supply-value",
+      "title": "農協の肥料の供給高",
+      "href": "/ranking/ja-fertilizer-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-flower-sales-value",
+      "kind": "ranking",
+      "key": "ja-flower-sales-value",
+      "title": "農協の花き・花木の販売取扱高",
+      "href": "/ranking/ja-flower-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-food-supply-value",
+      "kind": "ranking",
+      "key": "ja-food-supply-value",
+      "title": "農協の食料品の供給高",
+      "href": "/ranking/ja-food-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-fruit-sales-value",
+      "kind": "ranking",
+      "key": "ja-fruit-sales-value",
+      "title": "農協の果実の販売取扱高",
+      "href": "/ranking/ja-fruit-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-funeral-center-count",
+      "kind": "ranking",
+      "key": "ja-funeral-center-count",
+      "title": "農協の葬祭センターの数",
+      "href": "/ranking/ja-funeral-center-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-gas-station-count",
+      "kind": "ranking",
+      "key": "ja-gas-station-count",
+      "title": "農協の給油所の数",
+      "href": "/ranking/ja-gas-station-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-gross-business-profit",
+      "kind": "ranking",
+      "key": "ja-gross-business-profit",
+      "title": "農協の事業総利益",
+      "href": "/ranking/ja-gross-business-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-hamlet-organization-count",
+      "kind": "ranking",
+      "key": "ja-hamlet-organization-count",
+      "title": "農協の集落組織の数",
+      "href": "/ranking/ja-hamlet-organization-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-high-school-graduate-female-starting-salary",
+      "kind": "ranking",
+      "key": "ja-high-school-graduate-female-starting-salary",
+      "title": "農協に採用された高卒女性の初任給",
+      "href": "/ranking/ja-high-school-graduate-female-starting-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-high-school-graduate-male-starting-salary",
+      "kind": "ranking",
+      "key": "ja-high-school-graduate-male-starting-salary",
+      "title": "農協に採用された高卒男性の初任給",
+      "href": "/ranking/ja-high-school-graduate-male-starting-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-hog-sales-value",
+      "kind": "ranking",
+      "key": "ja-hog-sales-value",
+      "title": "農協の肉豚の販売取扱高",
+      "href": "/ranking/ja-hog-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-household-fuel-supply-value",
+      "kind": "ranking",
+      "key": "ja-household-fuel-supply-value",
+      "title": "農協の家庭燃料の供給高",
+      "href": "/ranking/ja-household-fuel-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-investment-dividend",
+      "kind": "ranking",
+      "key": "ja-investment-dividend",
+      "title": "農協が出資に応じて組合員に配った配当金",
+      "href": "/ranking/ja-investment-dividend",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-life-mutual-aid-in-force",
+      "kind": "ranking",
+      "key": "ja-life-mutual-aid-in-force",
+      "title": "農協の生命総合共済の保有契約高",
+      "href": "/ranking/ja-life-mutual-aid-in-force",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-livestock-product-sales-value",
+      "kind": "ranking",
+      "key": "ja-livestock-product-sales-value",
+      "title": "農協の畜産物の販売取扱高",
+      "href": "/ranking/ja-livestock-product-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-living-goods-supply-value",
+      "kind": "ranking",
+      "key": "ja-living-goods-supply-value",
+      "title": "農協の生活物資の供給高",
+      "href": "/ranking/ja-living-goods-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-loan-balance",
+      "kind": "ranking",
+      "key": "ja-loan-balance",
+      "title": "農協の貸出金残高",
+      "href": "/ranking/ja-loan-balance",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-long-term-mutual-aid-in-force",
+      "kind": "ranking",
+      "key": "ja-long-term-mutual-aid-in-force",
+      "title": "農協の長期共済の保有契約高",
+      "href": "/ranking/ja-long-term-mutual-aid-in-force",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-long-term-mutual-aid-new-contracts",
+      "kind": "ranking",
+      "key": "ja-long-term-mutual-aid-new-contracts",
+      "title": "農協の長期共済の新契約高",
+      "href": "/ranking/ja-long-term-mutual-aid-new-contracts",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-low-temperature-warehouse-capacity",
+      "kind": "ranking",
+      "key": "ja-low-temperature-warehouse-capacity",
+      "title": "農協の低温倉庫の収容力",
+      "href": "/ranking/ja-low-temperature-warehouse-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-male-employee-monthly-salary",
+      "kind": "ranking",
+      "key": "ja-male-employee-monthly-salary",
+      "title": "農協の男性職員の平均給与",
+      "href": "/ranking/ja-male-employee-monthly-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-marketing-employee-count",
+      "kind": "ranking",
+      "key": "ja-marketing-employee-count",
+      "title": "農協の販売事業の職員数",
+      "href": "/ranking/ja-marketing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-marketing-gross-profit",
+      "kind": "ranking",
+      "key": "ja-marketing-gross-profit",
+      "title": "農協の販売事業の総利益",
+      "href": "/ranking/ja-marketing-gross-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-member-count",
+      "kind": "ranking",
+      "key": "ja-member-count",
+      "title": "農協の組合員数",
+      "href": "/ranking/ja-member-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-miso-soy-sauce-sales",
+      "kind": "ranking",
+      "key": "ja-miso-soy-sauce-sales",
+      "title": "農協のみそ・しょうゆ加工の売上高",
+      "href": "/ranking/ja-miso-soy-sauce-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-mutual-aid-employee-count",
+      "kind": "ranking",
+      "key": "ja-mutual-aid-employee-count",
+      "title": "農協で共済(保険)を担当する職員数",
+      "href": "/ranking/ja-mutual-aid-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-mutual-aid-gross-profit",
+      "kind": "ranking",
+      "key": "ja-mutual-aid-gross-profit",
+      "title": "農協の共済事業の総利益",
+      "href": "/ranking/ja-mutual-aid-gross-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-net-assets",
+      "kind": "ranking",
+      "key": "ja-net-assets",
+      "title": "農協の純資産",
+      "href": "/ranking/ja-net-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-net-surplus",
+      "kind": "ranking",
+      "key": "ja-net-surplus",
+      "title": "農協の当期剰余金",
+      "href": "/ranking/ja-net-surplus",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-new-graduate-hire-count",
+      "kind": "ranking",
+      "key": "ja-new-graduate-hire-count",
+      "title": "農協の新卒採用者数",
+      "href": "/ranking/ja-new-graduate-hire-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-officer-count",
+      "kind": "ranking",
+      "key": "ja-officer-count",
+      "title": "農協の役員数",
+      "href": "/ranking/ja-officer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-operating-profit",
+      "kind": "ranking",
+      "key": "ja-operating-profit",
+      "title": "農協の事業利益",
+      "href": "/ranking/ja-operating-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-ordinary-profit",
+      "kind": "ranking",
+      "key": "ja-ordinary-profit",
+      "title": "農協の経常利益",
+      "href": "/ranking/ja-ordinary-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-paid-in-capital",
+      "kind": "ranking",
+      "key": "ja-paid-in-capital",
+      "title": "農協の出資金",
+      "href": "/ranking/ja-paid-in-capital",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-patronage-refund",
+      "kind": "ranking",
+      "key": "ja-patronage-refund",
+      "title": "農協が利用量に応じて組合員に配った配当金",
+      "href": "/ranking/ja-patronage-refund",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-personnel-cost",
+      "kind": "ranking",
+      "key": "ja-personnel-cost",
+      "title": "農協の人件費",
+      "href": "/ranking/ja-personnel-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-pesticide-supply-value",
+      "kind": "ranking",
+      "key": "ja-pesticide-supply-value",
+      "title": "農協の農薬の供給高",
+      "href": "/ranking/ja-pesticide-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-processed-product-sales",
+      "kind": "ranking",
+      "key": "ja-processed-product-sales",
+      "title": "農協の加工事業の売上高",
+      "href": "/ranking/ja-processed-product-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-produce-shipping-facility-count",
+      "kind": "ranking",
+      "key": "ja-produce-shipping-facility-count",
+      "title": "農協の青果物集出荷施設の数",
+      "href": "/ranking/ja-produce-shipping-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-producer-group-count",
+      "kind": "ranking",
+      "key": "ja-producer-group-count",
+      "title": "農協の生産部会・生産組織の数",
+      "href": "/ranking/ja-producer-group-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-production-material-supply-value",
+      "kind": "ranking",
+      "key": "ja-production-material-supply-value",
+      "title": "農協の生産資材の供給高",
+      "href": "/ranking/ja-production-material-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-pulses-sales-value",
+      "kind": "ranking",
+      "key": "ja-pulses-sales-value",
+      "title": "農協の雑穀・豆類の販売取扱高",
+      "href": "/ranking/ja-pulses-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-purchase-and-sale-share",
+      "kind": "ranking",
+      "key": "ja-purchase-and-sale-share",
+      "title": "農協が農産物を買い取って販売する割合",
+      "href": "/ranking/ja-purchase-and-sale-share",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-purchasing-employee-count",
+      "kind": "ranking",
+      "key": "ja-purchasing-employee-count",
+      "title": "農協で資材や生活用品の供給を担当する職員数",
+      "href": "/ranking/ja-purchasing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-purchasing-gross-profit",
+      "kind": "ranking",
+      "key": "ja-purchasing-gross-profit",
+      "title": "農協の資材・生活用品の供給事業の総利益",
+      "href": "/ranking/ja-purchasing-gross-profit",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-purchasing-supply-value",
+      "kind": "ranking",
+      "key": "ja-purchasing-supply-value",
+      "title": "農協の生産資材と生活用品の供給高",
+      "href": "/ranking/ja-purchasing-supply-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-raw-milk-sales-value",
+      "kind": "ranking",
+      "key": "ja-raw-milk-sales-value",
+      "title": "農協の生乳の販売取扱高",
+      "href": "/ranking/ja-raw-milk-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-regular-member-count",
+      "kind": "ranking",
+      "key": "ja-regular-member-count",
+      "title": "農協の正組合員数",
+      "href": "/ranking/ja-regular-member-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-regular-member-household-count",
+      "kind": "ranking",
+      "key": "ja-regular-member-household-count",
+      "title": "農協の正組合員戸数",
+      "href": "/ranking/ja-regular-member-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-retail-store-count",
+      "kind": "ranking",
+      "key": "ja-retail-store-count",
+      "title": "農協の店舗の数",
+      "href": "/ranking/ja-retail-store-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-retail-store-sales",
+      "kind": "ranking",
+      "key": "ja-retail-store-sales",
+      "title": "農協の店舗の売上高",
+      "href": "/ranking/ja-retail-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-rice-center-count",
+      "kind": "ranking",
+      "key": "ja-rice-center-count",
+      "title": "農協のライスセンターの数",
+      "href": "/ranking/ja-rice-center-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-rice-milling-sales",
+      "kind": "ranking",
+      "key": "ja-rice-milling-sales",
+      "title": "農協の精米・精麦加工の売上高",
+      "href": "/ranking/ja-rice-milling-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-rice-sales-value",
+      "kind": "ranking",
+      "key": "ja-rice-sales-value",
+      "title": "農協の米の販売取扱高",
+      "href": "/ranking/ja-rice-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-securities-balance",
+      "kind": "ranking",
+      "key": "ja-securities-balance",
+      "title": "農協の有価証券の保有額",
+      "href": "/ranking/ja-securities-balance",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-seedling-nursery-count",
+      "kind": "ranking",
+      "key": "ja-seedling-nursery-count",
+      "title": "農協の共同育苗施設の数",
+      "href": "/ranking/ja-seedling-nursery-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-short-term-mutual-aid-contracts",
+      "kind": "ranking",
+      "key": "ja-short-term-mutual-aid-contracts",
+      "title": "農協の短期共済の契約件数",
+      "href": "/ranking/ja-short-term-mutual-aid-contracts",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-subsidy-received",
+      "kind": "ranking",
+      "key": "ja-subsidy-received",
+      "title": "農協が受けた補助金・助成金",
+      "href": "/ranking/ja-subsidy-received",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-temporary-employee-count",
+      "kind": "ranking",
+      "key": "ja-temporary-employee-count",
+      "title": "農協の臨時・パート職員数",
+      "href": "/ranking/ja-temporary-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-total-assets",
+      "kind": "ranking",
+      "key": "ja-total-assets",
+      "title": "農協の総資産",
+      "href": "/ranking/ja-total-assets",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-university-graduate-female-starting-salary",
+      "kind": "ranking",
+      "key": "ja-university-graduate-female-starting-salary",
+      "title": "農協に採用された大卒女性の初任給",
+      "href": "/ranking/ja-university-graduate-female-starting-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-university-graduate-male-starting-salary",
+      "kind": "ranking",
+      "key": "ja-university-graduate-male-starting-salary",
+      "title": "農協に採用された大卒男性の初任給",
+      "href": "/ranking/ja-university-graduate-male-starting-salary",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-vegetable-sales-value",
+      "kind": "ranking",
+      "key": "ja-vegetable-sales-value",
+      "title": "農協の野菜の販売取扱高",
+      "href": "/ranking/ja-vegetable-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ja-wheat-barley-sales-value",
+      "kind": "ranking",
+      "key": "ja-wheat-barley-sales-value",
+      "title": "農協の麦の販売取扱高",
+      "href": "/ranking/ja-wheat-barley-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:jam-consumption-expenditure",
+      "kind": "ranking",
+      "key": "jam-consumption-expenditure",
+      "title": "ジャム消費支出額",
+      "href": "/ranking/jam-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:jam-consumption-quantity",
+      "kind": "ranking",
+      "key": "jam-consumption-quantity",
+      "title": "ジャム消費量",
+      "href": "/ranking/jam-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount-medical-fee",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount-medical-fee",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount-medical-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount-medical-fee-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "title": "全国健康保険協会管掌健康保険給付金額",
+      "href": "/ranking/japan-health-insurance-society-benefit-amount-medical-fee-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count-medical-fee",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count-medical-fee",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count-medical-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count-medical-fee-dependents",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "title": "全国健康保険協会管掌健康保険給付件数",
+      "href": "/ranking/japan-health-insurance-society-benefit-count-medical-fee-insured",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-dependents-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-dependents-count",
+      "title": "全国健康保険協会管掌健康保険被扶養者数",
+      "href": "/ranking/japan-health-insurance-society-dependents-count",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-enrollees-per-1000",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-enrollees-per-1000",
+      "title": "全国保険協会管掌健康保険加入者数",
+      "href": "/ranking/japan-health-insurance-society-enrollees-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-establishment-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-establishment-count",
+      "title": "全国健康保険協会管掌健康保険事業所数",
+      "href": "/ranking/japan-health-insurance-society-establishment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-insured-count",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-insured-count",
+      "title": "全国健康保険協会管掌健康保険被保険者数",
+      "href": "/ranking/japan-health-insurance-society-insured-count",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-medical-expense-dependents-per-person",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-medical-expense-dependents-per-person",
+      "title": "全国保険協会管掌健康保険医療費",
+      "href": "/ranking/japan-health-insurance-society-medical-expense-dependents-per-person",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-medical-expense-insured-per-person",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-medical-expense-insured-per-person",
+      "title": "全国保険協会管掌健康保険医療費",
+      "href": "/ranking/japan-health-insurance-society-medical-expense-insured-per-person",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-medical-expense-per-person-total",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-medical-expense-per-person-total",
+      "title": "全国健康保険協会管掌健康保険1人当たり医療費",
+      "href": "/ranking/japan-health-insurance-society-medical-expense-per-person-total",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-visit-rate-dependents-per-1000",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-visit-rate-dependents-per-1000",
+      "title": "全国保険協会管掌健康保険受診率",
+      "href": "/ranking/japan-health-insurance-society-visit-rate-dependents-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:japan-health-insurance-society-visit-rate-insured-per-1000",
+      "kind": "ranking",
+      "key": "japan-health-insurance-society-visit-rate-insured-per-1000",
+      "title": "全国保険協会管掌健康保険受診率",
+      "href": "/ranking/japan-health-insurance-society-visit-rate-insured-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-anchovy-fishery-output-value",
+      "kind": "ranking",
+      "key": "japanese-anchovy-fishery-output-value",
+      "title": "かたくちいわしの漁業産出額",
+      "href": "/ranking/japanese-anchovy-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-animation-film-admissions",
+      "kind": "ranking",
+      "key": "japanese-animation-film-admissions",
+      "title": "日本のアニメ映画の入場者数",
+      "href": "/ranking/japanese-animation-film-admissions",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-apricot-cultivated-area-census",
+      "kind": "ranking",
+      "key": "japanese-apricot-cultivated-area-census",
+      "title": "うめの栽培面積",
+      "href": "/ranking/japanese-apricot-cultivated-area-census",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-apricot-farm-entity-count",
+      "kind": "ranking",
+      "key": "japanese-apricot-farm-entity-count",
+      "title": "うめを栽培する農業経営体の数",
+      "href": "/ranking/japanese-apricot-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-black-cattle-count",
+      "kind": "ranking",
+      "key": "japanese-black-cattle-count",
+      "title": "黒毛和種の飼養頭数",
+      "href": "/ranking/japanese-black-cattle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-brown-cattle-count",
+      "kind": "ranking",
+      "key": "japanese-brown-cattle-count",
+      "title": "褐毛和種（あか牛）の飼養頭数",
+      "href": "/ranking/japanese-brown-cattle-count",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-butterbur-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-butterbur-harvest-volume",
+      "title": "ふきの収穫量",
+      "href": "/ranking/japanese-butterbur-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-butterbur-planted-area",
+      "kind": "ranking",
+      "key": "japanese-butterbur-planted-area",
+      "title": "ふきの作付面積",
+      "href": "/ranking/japanese-butterbur-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-butterbur-shipment-volume",
+      "kind": "ranking",
+      "key": "japanese-butterbur-shipment-volume",
+      "title": "ふきの出荷量",
+      "href": "/ranking/japanese-butterbur-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-butterbur-yield-per-10a",
+      "kind": "ranking",
+      "key": "japanese-butterbur-yield-per-10a",
+      "title": "ふきの10a当たり収量",
+      "href": "/ranking/japanese-butterbur-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-accessory-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "japanese-clothing-accessory-manufacturing-employee-count",
+      "title": "和装品・ネクタイ・帽子など身の回り品の製造業の従業者数",
+      "href": "/ranking/japanese-clothing-accessory-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-accessory-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "japanese-clothing-accessory-manufacturing-establishment-count",
+      "title": "和装品・ネクタイ・帽子など身の回り品の製造業の事業所数",
+      "href": "/ranking/japanese-clothing-accessory-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "japanese-clothing-group-consumption-expenditure",
+      "title": "和服消費支出額",
+      "href": "/ranking/japanese-clothing-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-clothing-maker-establishments",
+      "kind": "ranking",
+      "key": "japanese-clothing-maker-establishments",
+      "title": "和装品（着物・足袋など）の製造所の数",
+      "href": "/ranking/japanese-clothing-maker-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-clothing-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "japanese-clothing-manufacturing-industry-employee-count",
+      "title": "和装品（着物・足袋など）の製造業の従業者数",
+      "href": "/ranking/japanese-clothing-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-confectionery-producer-establishment-count",
+      "kind": "ranking",
+      "key": "japanese-confectionery-producer-establishment-count",
+      "title": "和生菓子の生産事業所数",
+      "href": "/ranking/japanese-confectionery-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-confectionery-shipment-value",
+      "kind": "ranking",
+      "key": "japanese-confectionery-shipment-value",
+      "title": "和生菓子の出荷額",
+      "href": "/ranking/japanese-confectionery-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-entries",
+      "kind": "ranking",
+      "key": "japanese-entries",
+      "title": "日本人入国者数",
+      "href": "/ranking/japanese-entries",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-entries-female",
+      "kind": "ranking",
+      "key": "japanese-entries-female",
+      "title": "入国者数（日本人）",
+      "href": "/ranking/japanese-entries-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-entries-male",
+      "kind": "ranking",
+      "key": "japanese-entries-male",
+      "title": "入国者数（日本人）",
+      "href": "/ranking/japanese-entries-male",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-film-admission-share",
+      "kind": "ranking",
+      "key": "japanese-film-admission-share",
+      "title": "映画館の入場者に占める日本映画の割合",
+      "href": "/ranking/japanese-film-admission-share",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-film-admissions",
+      "kind": "ranking",
+      "key": "japanese-film-admissions",
+      "title": "日本映画の入場者数",
+      "href": "/ranking/japanese-film-admissions",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-food-dining-consumption-expenditure",
+      "kind": "ranking",
+      "key": "japanese-food-dining-consumption-expenditure",
+      "title": "和食消費支出額",
+      "href": "/ranking/japanese-food-dining-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-footwear-store-establishments",
+      "kind": "ranking",
+      "key": "japanese-footwear-store-establishments",
+      "title": "履物店（靴を除く）の数",
+      "href": "/ranking/japanese-footwear-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-footwear-store-floor-area",
+      "kind": "ranking",
+      "key": "japanese-footwear-store-floor-area",
+      "title": "履物店（靴を除く）の売場面積",
+      "href": "/ranking/japanese-footwear-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-footwear-store-sales",
+      "kind": "ranking",
+      "key": "japanese-footwear-store-sales",
+      "title": "履物店（靴を除く）の年間販売額",
+      "href": "/ranking/japanese-footwear-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-footwear-store-workers",
+      "kind": "ranking",
+      "key": "japanese-footwear-store-workers",
+      "title": "履物店（靴を除く）で働く人の数",
+      "href": "/ranking/japanese-footwear-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-schools-foreign",
+      "kind": "ranking",
+      "key": "japanese-instruction-schools-foreign",
+      "title": "日本語の指導が必要な外国籍の子どもがいる学校数",
+      "href": "/ranking/japanese-instruction-schools-foreign",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-chinese-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-chinese-speaking",
+      "title": "日本語の指導が必要な中国語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-chinese-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-elementary",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-elementary",
+      "title": "日本語の指導が必要な小学生数",
+      "href": "/ranking/japanese-instruction-students-elementary",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-english-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-english-speaking",
+      "title": "日本語の指導が必要な英語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-english-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-filipino-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-filipino-speaking",
+      "title": "日本語の指導が必要なフィリピノ語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-filipino-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-foreign-national",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-foreign-national",
+      "title": "日本語の指導が必要な外国籍の児童生徒数",
+      "href": "/ranking/japanese-instruction-students-foreign-national",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-high-school",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-high-school",
+      "title": "日本語の指導が必要な高校生数",
+      "href": "/ranking/japanese-instruction-students-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-japanese-national",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-japanese-national",
+      "title": "日本語の指導が必要な日本国籍の児童生徒数",
+      "href": "/ranking/japanese-instruction-students-japanese-national",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-junior-high",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-junior-high",
+      "title": "日本語の指導が必要な中学生数",
+      "href": "/ranking/japanese-instruction-students-junior-high",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-korean-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-korean-speaking",
+      "title": "日本語の指導が必要な韓国・朝鮮語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-korean-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-portuguese-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-portuguese-speaking",
+      "title": "日本語の指導が必要なポルトガル語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-portuguese-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-spanish-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-spanish-speaking",
+      "title": "日本語の指導が必要なスペイン語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-spanish-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-special-needs",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-special-needs",
+      "title": "日本語の指導が必要な特別支援学校の児童生徒数",
+      "href": "/ranking/japanese-instruction-students-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-instruction-students-vietnamese-speaking",
+      "kind": "ranking",
+      "key": "japanese-instruction-students-vietnamese-speaking",
+      "title": "日本語の指導が必要なベトナム語を母語とする児童生徒数",
+      "href": "/ranking/japanese-instruction-students-vietnamese-speaking",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-movers-in",
+      "kind": "ranking",
+      "key": "japanese-movers-in",
+      "title": "転入者数",
+      "href": "/ranking/japanese-movers-in",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-movers-in-female",
+      "kind": "ranking",
+      "key": "japanese-movers-in-female",
+      "title": "転入者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-in-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-movers-in-male",
+      "kind": "ranking",
+      "key": "japanese-movers-in-male",
+      "title": "転入者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-in-male",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-movers-out",
+      "kind": "ranking",
+      "key": "japanese-movers-out",
+      "title": "転出者数",
+      "href": "/ranking/japanese-movers-out",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-movers-out-female",
+      "kind": "ranking",
+      "key": "japanese-movers-out-female",
+      "title": "転出者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-out-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-movers-out-male",
+      "kind": "ranking",
+      "key": "japanese-movers-out-male",
+      "title": "転出者数（日本人移動者）",
+      "href": "/ranking/japanese-movers-out-male",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-noodle-producer-establishment-count",
+      "kind": "ranking",
+      "key": "japanese-noodle-producer-establishment-count",
+      "title": "和風めんの生産事業所数",
+      "href": "/ranking/japanese-noodle-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-noodle-shipment-value",
+      "kind": "ranking",
+      "key": "japanese-noodle-shipment-value",
+      "title": "和風めんの出荷額",
+      "href": "/ranking/japanese-noodle-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-0-4",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-0-4",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-0-4",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-10-14",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-10-14",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-10-14",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-15-19",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-15-19",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-20-24",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-20-24",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-20-24",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-25-29",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-25-29",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-30-34",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-30-34",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-30-34",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-35-39",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-35-39",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-35-39",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-40-44",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-40-44",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-40-44",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-45-49",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-45-49",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-45-49",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-5-9",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-5-9",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-5-9",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-50-54",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-50-54",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-50-54",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-55-59",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-55-59",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-55-59",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-60-64",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-60-64",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-60-64",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-65-69",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-65-69",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-65-69",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-age-70-plus",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-age-70-plus",
+      "title": "海外渡航した日本人の数",
+      "href": "/ranking/japanese-overseas-departures-age-70-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-female",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-female",
+      "title": "海外渡航した日本人女性の数",
+      "href": "/ranking/japanese-overseas-departures-female",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-female-share",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-female-share",
+      "title": "日本人の海外渡航者に占める女性の割合",
+      "href": "/ranking/japanese-overseas-departures-female-share",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-overseas-departures-male",
+      "kind": "ranking",
+      "key": "japanese-overseas-departures-male",
+      "title": "海外渡航した日本人男性の数",
+      "href": "/ranking/japanese-overseas-departures-male",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-agricultural-output-value",
+      "kind": "ranking",
+      "key": "japanese-pear-agricultural-output-value",
+      "title": "日本なしの農業産出額",
+      "href": "/ranking/japanese-pear-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-bearing-tree-area",
+      "kind": "ranking",
+      "key": "japanese-pear-bearing-tree-area",
+      "title": "日本なしの結果樹面積",
+      "href": "/ranking/japanese-pear-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-farm-entity-count",
+      "kind": "ranking",
+      "key": "japanese-pear-farm-entity-count",
+      "title": "日本なしを栽培する農業経営体の数",
+      "href": "/ranking/japanese-pear-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-harvest-volume",
+      "title": "梨（日本なし）の収穫量",
+      "href": "/ranking/japanese-pear-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-pear-hosui-bearing-tree-area",
+      "kind": "ranking",
+      "key": "japanese-pear-hosui-bearing-tree-area",
+      "title": "豊水(日本なし)の結果樹面積",
+      "href": "/ranking/japanese-pear-hosui-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-hosui-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-hosui-harvest-volume",
+      "title": "豊水(日本なし)の収穫量",
+      "href": "/ranking/japanese-pear-hosui-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-hosui-shipment-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-hosui-shipment-volume",
+      "title": "豊水(日本なし)の出荷量",
+      "href": "/ranking/japanese-pear-hosui-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-hosui-yield-per-10a",
+      "kind": "ranking",
+      "key": "japanese-pear-hosui-yield-per-10a",
+      "title": "豊水(日本なし)の10a当たり収量",
+      "href": "/ranking/japanese-pear-hosui-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-kosui-bearing-tree-area",
+      "kind": "ranking",
+      "key": "japanese-pear-kosui-bearing-tree-area",
+      "title": "幸水(日本なし)の結果樹面積",
+      "href": "/ranking/japanese-pear-kosui-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-kosui-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-kosui-harvest-volume",
+      "title": "幸水(日本なし)の収穫量",
+      "href": "/ranking/japanese-pear-kosui-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-kosui-shipment-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-kosui-shipment-volume",
+      "title": "幸水(日本なし)の出荷量",
+      "href": "/ranking/japanese-pear-kosui-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-kosui-yield-per-10a",
+      "kind": "ranking",
+      "key": "japanese-pear-kosui-yield-per-10a",
+      "title": "幸水(日本なし)の10a当たり収量",
+      "href": "/ranking/japanese-pear-kosui-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-niitaka-bearing-tree-area",
+      "kind": "ranking",
+      "key": "japanese-pear-niitaka-bearing-tree-area",
+      "title": "新高(日本なし)の結果樹面積",
+      "href": "/ranking/japanese-pear-niitaka-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-niitaka-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-niitaka-harvest-volume",
+      "title": "新高(日本なし)の収穫量",
+      "href": "/ranking/japanese-pear-niitaka-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-niitaka-shipment-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-niitaka-shipment-volume",
+      "title": "新高(日本なし)の出荷量",
+      "href": "/ranking/japanese-pear-niitaka-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-niitaka-yield-per-10a",
+      "kind": "ranking",
+      "key": "japanese-pear-niitaka-yield-per-10a",
+      "title": "新高(日本なし)の10a当たり収量",
+      "href": "/ranking/japanese-pear-niitaka-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-nijisseiki-bearing-tree-area",
+      "kind": "ranking",
+      "key": "japanese-pear-nijisseiki-bearing-tree-area",
+      "title": "二十世紀(日本なし)の結果樹面積",
+      "href": "/ranking/japanese-pear-nijisseiki-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-nijisseiki-harvest-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-nijisseiki-harvest-volume",
+      "title": "二十世紀(日本なし)の収穫量",
+      "href": "/ranking/japanese-pear-nijisseiki-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-nijisseiki-shipment-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-nijisseiki-shipment-volume",
+      "title": "二十世紀(日本なし)の出荷量",
+      "href": "/ranking/japanese-pear-nijisseiki-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-nijisseiki-yield-per-10a",
+      "kind": "ranking",
+      "key": "japanese-pear-nijisseiki-yield-per-10a",
+      "title": "二十世紀(日本なし)の10a当たり収量",
+      "href": "/ranking/japanese-pear-nijisseiki-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-price",
+      "kind": "ranking",
+      "key": "japanese-pear-price",
+      "title": "梨の価格",
+      "href": "/ranking/japanese-pear-price",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-pear-shipment-volume",
+      "kind": "ranking",
+      "key": "japanese-pear-shipment-volume",
+      "title": "日本なしの出荷量",
+      "href": "/ranking/japanese-pear-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pear-yield-per-10a",
+      "kind": "ranking",
+      "key": "japanese-pear-yield-per-10a",
+      "title": "日本なしの10a当たり収量",
+      "href": "/ranking/japanese-pear-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-pilchard-fishery-output-value",
+      "kind": "ranking",
+      "key": "japanese-pilchard-fishery-output-value",
+      "title": "まいわしの漁業産出額",
+      "href": "/ranking/japanese-pilchard-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-plum-farm-entity-count",
+      "kind": "ranking",
+      "key": "japanese-plum-farm-entity-count",
+      "title": "すももを栽培する農業経営体の数",
+      "href": "/ranking/japanese-plum-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-population",
+      "kind": "ranking",
+      "key": "japanese-population",
+      "title": "日本人人口",
+      "href": "/ranking/japanese-population",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-population-female",
+      "kind": "ranking",
+      "key": "japanese-population-female",
+      "title": "女性の日本人人口",
+      "href": "/ranking/japanese-population-female",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-population-male",
+      "kind": "ranking",
+      "key": "japanese-population-male",
+      "title": "男性の日本人人口",
+      "href": "/ranking/japanese-population-male",
+      "published": true
+    },
+    {
+      "id": "ranking:japanese-restaurant-establishments-census",
+      "kind": "ranking",
+      "key": "japanese-restaurant-establishments-census",
+      "title": "日本料理店の数",
+      "href": "/ranking/japanese-restaurant-establishments-census",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-restaurant-sales",
+      "kind": "ranking",
+      "key": "japanese-restaurant-sales",
+      "title": "日本料理店の年間売上高",
+      "href": "/ranking/japanese-restaurant-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-restaurant-workers",
+      "kind": "ranking",
+      "key": "japanese-restaurant-workers",
+      "title": "日本料理店で働く人の数",
+      "href": "/ranking/japanese-restaurant-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-sea-bass-fishery-output-value",
+      "kind": "ranking",
+      "key": "japanese-sea-bass-fishery-output-value",
+      "title": "すずき類の漁業産出額",
+      "href": "/ranking/japanese-sea-bass-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-turnip-price",
+      "kind": "ranking",
+      "key": "japanese-turnip-price",
+      "title": "かぶの価格",
+      "href": "/ranking/japanese-turnip-price",
+      "published": false
+    },
+    {
+      "id": "ranking:japanese-umbrella-price",
+      "kind": "ranking",
+      "key": "japanese-umbrella-price",
+      "title": "日本製の洋傘の価格",
+      "href": "/ranking/japanese-umbrella-price",
+      "published": false
+    },
+    {
+      "id": "ranking:jelly-consumption-expenditure",
+      "kind": "ranking",
+      "key": "jelly-consumption-expenditure",
+      "title": "ゼリー消費支出額",
+      "href": "/ranking/jelly-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:jelly-drink-price",
+      "kind": "ranking",
+      "key": "jelly-drink-price",
+      "title": "ゼリー飲料の価格",
+      "href": "/ranking/jelly-drink-price",
+      "published": true
+    },
+    {
+      "id": "ranking:jet-fuel-sales-volume-refiners",
+      "kind": "ranking",
+      "key": "jet-fuel-sales-volume-refiners",
+      "title": "ジェット燃料の販売量",
+      "href": "/ranking/jet-fuel-sales-volume-refiners",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "jewelry-manufacturing-industry-employee-count",
+      "title": "ジュエリー製造業の従業者数",
+      "href": "/ranking/jewelry-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "jewelry-retail-goods-seller-count",
+      "title": "宝飾品を売る店の数",
+      "href": "/ranking/jewelry-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-retail-item-sales",
+      "kind": "ranking",
+      "key": "jewelry-retail-item-sales",
+      "title": "宝飾品の小売販売額",
+      "href": "/ranking/jewelry-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-store-establishments",
+      "kind": "ranking",
+      "key": "jewelry-store-establishments",
+      "title": "宝石店の数",
+      "href": "/ranking/jewelry-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-store-floor-area",
+      "kind": "ranking",
+      "key": "jewelry-store-floor-area",
+      "title": "宝石店の売場面積",
+      "href": "/ranking/jewelry-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-store-sales",
+      "kind": "ranking",
+      "key": "jewelry-store-sales",
+      "title": "宝石店の年間販売額",
+      "href": "/ranking/jewelry-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-store-workers",
+      "kind": "ranking",
+      "key": "jewelry-store-workers",
+      "title": "宝石店で働く人の数",
+      "href": "/ranking/jewelry-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-wholesale-establishments",
+      "kind": "ranking",
+      "key": "jewelry-wholesale-establishments",
+      "title": "ジュエリーの卸売事業所の数",
+      "href": "/ranking/jewelry-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-wholesale-sales",
+      "kind": "ranking",
+      "key": "jewelry-wholesale-sales",
+      "title": "ジュエリーの卸売の年間販売額",
+      "href": "/ranking/jewelry-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:jewelry-wholesale-workers",
+      "kind": "ranking",
+      "key": "jewelry-wholesale-workers",
+      "title": "ジュエリーの卸売事業所で働く人の数",
+      "href": "/ranking/jewelry-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:jig-machining-accessory-producer-establishment-count",
+      "kind": "ranking",
+      "key": "jig-machining-accessory-producer-establishment-count",
+      "title": "治具・金属加工用の附属品の生産事業所数",
+      "href": "/ranking/jig-machining-accessory-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:jig-machining-accessory-shipment-value",
+      "kind": "ranking",
+      "key": "jig-machining-accessory-shipment-value",
+      "title": "治具・金属加工用の附属品の出荷額",
+      "href": "/ranking/jig-machining-accessory-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:job-applications-aged-45-plus",
+      "kind": "ranking",
+      "key": "job-applications-aged-45-plus",
+      "title": "中高年（45歳以上）の新規求職件数",
+      "href": "/ranking/job-applications-aged-45-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:job-applications-aged-65-plus",
+      "kind": "ranking",
+      "key": "job-applications-aged-65-plus",
+      "title": "高齢者（65歳以上）の新規求職件数",
+      "href": "/ranking/job-applications-aged-65-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-rate",
+      "kind": "ranking",
+      "key": "job-change-rate",
+      "title": "転職率",
+      "href": "/ranking/job-change-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-change-seekers",
+      "kind": "ranking",
+      "key": "job-change-seekers",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers",
+      "published": true
+    },
+    {
+      "id": "ranking:job-change-seekers-female",
+      "kind": "ranking",
+      "key": "job-change-seekers-female",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-seekers-job-hunting",
+      "kind": "ranking",
+      "key": "job-change-seekers-job-hunting",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-job-hunting",
+      "published": true
+    },
+    {
+      "id": "ranking:job-change-seekers-job-hunting-female",
+      "kind": "ranking",
+      "key": "job-change-seekers-job-hunting-female",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-job-hunting-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-seekers-job-hunting-male",
+      "kind": "ranking",
+      "key": "job-change-seekers-job-hunting-male",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-job-hunting-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-seekers-male",
+      "kind": "ranking",
+      "key": "job-change-seekers-male",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-rate",
+      "title": "転職したい人の割合",
+      "href": "/ranking/job-change-wish-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-business-anxiety-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-business-anxiety-rate",
+      "title": "会社の先行き不安で転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-business-anxiety-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-contract-end-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-contract-end-rate",
+      "title": "定年や契約満了に備えて転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-contract-end-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-heavy-burden-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-heavy-burden-rate",
+      "title": "仕事の負担の大きさで転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-heavy-burden-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-housework-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-housework-rate",
+      "title": "家事の都合で転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-housework-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-leisure-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-leisure-rate",
+      "title": "余暇を増やすために転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-leisure-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-low-income-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-low-income-rate",
+      "title": "収入の少なさで転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-low-income-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-temporary-job-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-temporary-job-rate",
+      "title": "一時的な仕事だから転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-temporary-job-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wish-reason-use-skills-rate",
+      "kind": "ranking",
+      "key": "job-change-wish-reason-use-skills-rate",
+      "title": "知識や技能を生かすために転職したい人の割合",
+      "href": "/ranking/job-change-wish-reason-use-skills-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wisher-job-seeking-rate",
+      "kind": "ranking",
+      "key": "job-change-wisher-job-seeking-rate",
+      "title": "転職したい人のうち実際に仕事を探している人の割合",
+      "href": "/ranking/job-change-wisher-job-seeking-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-wisher-regular-preference-rate",
+      "kind": "ranking",
+      "key": "job-change-wisher-regular-preference-rate",
+      "title": "転職希望者のうち正社員になりたい人の割合",
+      "href": "/ranking/job-change-wisher-regular-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-changer-ratio",
+      "kind": "ranking",
+      "key": "job-changer-ratio",
+      "title": "転職者比率",
+      "href": "/ranking/job-changer-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:job-changers-employment-structure-survey",
+      "kind": "ranking",
+      "key": "job-changers-employment-structure-survey",
+      "title": "転職者数",
+      "href": "/ranking/job-changers-employment-structure-survey",
+      "published": true
+    },
+    {
+      "id": "ranking:job-changers-employment-structure-survey-female",
+      "kind": "ranking",
+      "key": "job-changers-employment-structure-survey-female",
+      "title": "女性の転職者数",
+      "href": "/ranking/job-changers-employment-structure-survey-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-changers-employment-structure-survey-male",
+      "kind": "ranking",
+      "key": "job-changers-employment-structure-survey-male",
+      "title": "男性の転職者数",
+      "href": "/ranking/job-changers-employment-structure-survey-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-leavers",
+      "kind": "ranking",
+      "key": "job-leavers",
+      "title": "離職者数",
+      "href": "/ranking/job-leavers",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leavers-female",
+      "kind": "ranking",
+      "key": "job-leavers-female",
+      "title": "女性の離職者数",
+      "href": "/ranking/job-leavers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-leavers-male",
+      "kind": "ranking",
+      "key": "job-leavers-male",
+      "title": "男性の離職者数",
+      "href": "/ranking/job-leavers-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-leaving-reason-bankruptcy-layoff-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-bankruptcy-layoff-rate",
+      "title": "会社の倒産や人員整理で仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-bankruptcy-layoff-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-business-anxiety-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-business-anxiety-rate",
+      "title": "会社の業績不振や先行き不安で仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-business-anxiety-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-childbirth-childcare-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-childbirth-childcare-rate",
+      "title": "出産・育児を理由に仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-childbirth-childcare-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-contract-expiry-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-contract-expiry-rate",
+      "title": "契約期間の満了で仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-contract-expiry-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-family-transfer-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-family-transfer-rate",
+      "title": "家族の転勤や事業所の移転で仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-family-transfer-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-illness-old-age-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-illness-old-age-rate",
+      "title": "病気や高齢を理由に仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-illness-old-age-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-low-income-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-low-income-rate",
+      "title": "収入の少なさを理由に仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-low-income-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-marriage-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-marriage-rate",
+      "title": "結婚を理由に仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-marriage-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-nursing-care-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-nursing-care-rate",
+      "title": "介護・看護を理由に仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-nursing-care-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-poor-conditions-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-poor-conditions-rate",
+      "title": "労働条件の悪さを理由に仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-poor-conditions-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-retirement-age-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-retirement-age-rate",
+      "title": "定年で仕事を辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-retirement-age-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-leaving-reason-unsuited-job-rate",
+      "kind": "ranking",
+      "key": "job-leaving-reason-unsuited-job-rate",
+      "title": "仕事が自分に向かず辞めた人の割合",
+      "href": "/ranking/job-leaving-reason-unsuited-job-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:job-placement-fulfilled-count-general",
+      "kind": "ranking",
+      "key": "job-placement-fulfilled-count-general",
+      "title": "充足数",
+      "href": "/ranking/job-placement-fulfilled-count-general",
+      "published": true
+    },
+    {
+      "id": "ranking:job-placements-aged-45-plus",
+      "kind": "ranking",
+      "key": "job-placements-aged-45-plus",
+      "title": "中高年（45歳以上）の就職件数",
+      "href": "/ranking/job-placements-aged-45-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:job-placements-aged-65-plus",
+      "kind": "ranking",
+      "key": "job-placements-aged-65-plus",
+      "title": "高齢者（65歳以上）の就職件数",
+      "href": "/ranking/job-placements-aged-65-plus",
+      "published": false
+    },
+    {
+      "id": "ranking:job-placements-general-annual-total",
+      "kind": "ranking",
+      "key": "job-placements-general-annual-total",
+      "title": "就職件数（一般）",
+      "href": "/ranking/job-placements-general-annual-total",
+      "published": true
+    },
+    {
+      "id": "ranking:job-placements-general-annual-total-female",
+      "kind": "ranking",
+      "key": "job-placements-general-annual-total-female",
+      "title": "就職件数",
+      "href": "/ranking/job-placements-general-annual-total-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-placements-general-annual-total-male",
+      "kind": "ranking",
+      "key": "job-placements-general-annual-total-male",
+      "title": "就職件数",
+      "href": "/ranking/job-placements-general-annual-total-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count",
+      "kind": "ranking",
+      "key": "job-separation-count",
+      "title": "1年間に離職した人の数",
+      "href": "/ranking/job-separation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-accommodation-food",
+      "kind": "ranking",
+      "key": "job-separation-count-accommodation-food",
+      "title": "宿泊業・飲食サービス業を離職した人の数",
+      "href": "/ranking/job-separation-count-accommodation-food",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-education",
+      "kind": "ranking",
+      "key": "job-separation-count-education",
+      "title": "教育・学習支援業を離職した人の数",
+      "href": "/ranking/job-separation-count-education",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-female",
+      "kind": "ranking",
+      "key": "job-separation-count-female",
+      "title": "1年間に離職した人の数",
+      "href": "/ranking/job-separation-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-finance",
+      "kind": "ranking",
+      "key": "job-separation-count-finance",
+      "title": "金融業・保険業を離職した人の数",
+      "href": "/ranking/job-separation-count-finance",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-information",
+      "kind": "ranking",
+      "key": "job-separation-count-information",
+      "title": "情報通信業を離職した人の数",
+      "href": "/ranking/job-separation-count-information",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-life-services",
+      "kind": "ranking",
+      "key": "job-separation-count-life-services",
+      "title": "生活関連サービス業・娯楽業を離職した人の数",
+      "href": "/ranking/job-separation-count-life-services",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-male",
+      "kind": "ranking",
+      "key": "job-separation-count-male",
+      "title": "1年間に離職した人の数",
+      "href": "/ranking/job-separation-count-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-manufacturing",
+      "kind": "ranking",
+      "key": "job-separation-count-manufacturing",
+      "title": "製造業を離職した人の数",
+      "href": "/ranking/job-separation-count-manufacturing",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-medical-welfare",
+      "kind": "ranking",
+      "key": "job-separation-count-medical-welfare",
+      "title": "医療・福祉を離職した人の数",
+      "href": "/ranking/job-separation-count-medical-welfare",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-professional",
+      "kind": "ranking",
+      "key": "job-separation-count-professional",
+      "title": "学術研究・専門・技術サービス業を離職した人の数",
+      "href": "/ranking/job-separation-count-professional",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-real-estate",
+      "kind": "ranking",
+      "key": "job-separation-count-real-estate",
+      "title": "不動産業・物品賃貸業を離職した人の数",
+      "href": "/ranking/job-separation-count-real-estate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-services",
+      "kind": "ranking",
+      "key": "job-separation-count-services",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業を離職した人の数",
+      "href": "/ranking/job-separation-count-services",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-transport",
+      "kind": "ranking",
+      "key": "job-separation-count-transport",
+      "title": "運輸業・郵便業を離職した人の数",
+      "href": "/ranking/job-separation-count-transport",
+      "published": false
+    },
+    {
+      "id": "ranking:job-separation-count-wholesale-retail",
+      "kind": "ranking",
+      "key": "job-separation-count-wholesale-retail",
+      "title": "卸売業・小売業を離職した人の数",
+      "href": "/ranking/job-separation-count-wholesale-retail",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wish-reason-health-rate",
+      "kind": "ranking",
+      "key": "job-wish-reason-health-rate",
+      "title": "健康を保つために働きたい人の割合",
+      "href": "/ranking/job-wish-reason-health-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wish-reason-join-society-rate",
+      "kind": "ranking",
+      "key": "job-wish-reason-join-society-rate",
+      "title": "社会に出たくて働きたい人の割合",
+      "href": "/ranking/job-wish-reason-join-society-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wish-reason-need-income-rate",
+      "kind": "ranking",
+      "key": "job-wish-reason-need-income-rate",
+      "title": "収入が必要になって働きたい人の割合",
+      "href": "/ranking/job-wish-reason-need-income-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wish-reason-spare-time-rate",
+      "kind": "ranking",
+      "key": "job-wish-reason-spare-time-rate",
+      "title": "時間に余裕ができて働きたい人の割合",
+      "href": "/ranking/job-wish-reason-spare-time-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wish-reason-unemployed-rate",
+      "kind": "ranking",
+      "key": "job-wish-reason-unemployed-rate",
+      "title": "失業して仕事を求めている人の割合",
+      "href": "/ranking/job-wish-reason-unemployed-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wish-reason-use-skills-rate",
+      "kind": "ranking",
+      "key": "job-wish-reason-use-skills-rate",
+      "title": "知識や技能を生かすために働きたい人の割合",
+      "href": "/ranking/job-wish-reason-use-skills-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-agriculture-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-agriculture-preference-rate",
+      "title": "農林漁業の仕事を希望する人の割合",
+      "href": "/ranking/job-wisher-agriculture-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-any-job-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-any-job-preference-rate",
+      "title": "仕事の種類にこだわらない求職希望者の割合",
+      "href": "/ranking/job-wisher-any-job-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-carrying-cleaning-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-carrying-cleaning-preference-rate",
+      "title": "運搬・清掃・包装の仕事を希望する人の割合",
+      "href": "/ranking/job-wisher-carrying-cleaning-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-clerical-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-clerical-preference-rate",
+      "title": "事務職を希望する人の割合",
+      "href": "/ranking/job-wisher-clerical-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-job-seeking-rate",
+      "kind": "ranking",
+      "key": "job-wisher-job-seeking-rate",
+      "title": "働きたい人のうち仕事を探している人の割合",
+      "href": "/ranking/job-wisher-job-seeking-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-part-time-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-part-time-preference-rate",
+      "title": "パート・アルバイトで働きたい人の割合",
+      "href": "/ranking/job-wisher-part-time-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-production-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-production-preference-rate",
+      "title": "製造の仕事を希望する人の割合",
+      "href": "/ranking/job-wisher-production-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-professional-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-professional-preference-rate",
+      "title": "専門・技術職を希望する人の割合",
+      "href": "/ranking/job-wisher-professional-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-regular-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-regular-preference-rate",
+      "title": "正社員で働きたい人の割合",
+      "href": "/ranking/job-wisher-regular-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-sales-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-sales-preference-rate",
+      "title": "営業・販売の仕事を希望する人の割合",
+      "href": "/ranking/job-wisher-sales-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-service-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-service-preference-rate",
+      "title": "サービスの仕事を希望する人の割合",
+      "href": "/ranking/job-wisher-service-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:job-wisher-startup-preference-rate",
+      "kind": "ranking",
+      "key": "job-wisher-startup-preference-rate",
+      "title": "自分で事業を起こしたい人の割合",
+      "href": "/ranking/job-wisher-startup-preference-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:jobless-household-birth-rate",
+      "kind": "ranking",
+      "key": "jobless-household-birth-rate",
+      "title": "無職の世帯に生まれた子の割合",
+      "href": "/ranking/jobless-household-birth-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:joint-pain-symptom-person-count",
+      "kind": "ranking",
+      "key": "joint-pain-symptom-person-count",
+      "title": "手足の関節の痛みの自覚症状がある人の数",
+      "href": "/ranking/joint-pain-symptom-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:journalist-editor-count",
+      "kind": "ranking",
+      "key": "journalist-editor-count",
+      "title": "記者・編集者の人数",
+      "href": "/ranking/journalist-editor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:jr-freight-shipment",
+      "kind": "ranking",
+      "key": "jr-freight-shipment",
+      "title": "ＪＲ貨物発送量",
+      "href": "/ranking/jr-freight-shipment",
+      "published": true
+    },
+    {
+      "id": "ranking:jr-freight-shipped-excl-container",
+      "kind": "ranking",
+      "key": "jr-freight-shipped-excl-container",
+      "title": "ＪＲ貨物発送量",
+      "href": "/ranking/jr-freight-shipped-excl-container",
+      "published": true
+    },
+    {
+      "id": "ranking:jr-passenger-transport",
+      "kind": "ranking",
+      "key": "jr-passenger-transport",
+      "title": "ＪＲ輸送人員",
+      "href": "/ranking/jr-passenger-transport",
+      "published": true
+    },
+    {
+      "id": "ranking:judge-prosecutor-lawyer-count",
+      "kind": "ranking",
+      "key": "judge-prosecutor-lawyer-count",
+      "title": "弁護士・裁判官・検察官の人数",
+      "href": "/ranking/judge-prosecutor-lawyer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:judicial-scrivener-office-establishments",
+      "kind": "ranking",
+      "key": "judicial-scrivener-office-establishments",
+      "title": "司法書士・土地家屋調査士などの事務所の数",
+      "href": "/ranking/judicial-scrivener-office-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:judicial-scrivener-office-workers",
+      "kind": "ranking",
+      "key": "judicial-scrivener-office-workers",
+      "title": "司法書士・土地家屋調査士などの事務所で働く人の数",
+      "href": "/ranking/judicial-scrivener-office-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:judicial-scrivener-only-office-establishments",
+      "kind": "ranking",
+      "key": "judicial-scrivener-only-office-establishments",
+      "title": "公証役場・司法書士事務所の数",
+      "href": "/ranking/judicial-scrivener-only-office-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:judicial-scrivener-only-office-sales",
+      "kind": "ranking",
+      "key": "judicial-scrivener-only-office-sales",
+      "title": "公証役場・司法書士事務所の年間売上高",
+      "href": "/ranking/judicial-scrivener-only-office-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:judicial-scrivener-only-office-workers",
+      "kind": "ranking",
+      "key": "judicial-scrivener-only-office-workers",
+      "title": "公証役場・司法書士事務所で働く人の数",
+      "href": "/ranking/judicial-scrivener-only-office-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:judicial-scrivener-patent-attorney-count",
+      "kind": "ranking",
+      "key": "judicial-scrivener-patent-attorney-count",
+      "title": "司法書士・弁理士の人数",
+      "href": "/ranking/judicial-scrivener-patent-attorney-count",
+      "published": false
+    },
+    {
+      "id": "ranking:judo-kendo-hall-count-private",
+      "kind": "ranking",
+      "key": "judo-kendo-hall-count-private",
+      "title": "柔道・剣道・柔剣道場数",
+      "href": "/ranking/judo-kendo-hall-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:judo-kendo-hall-count-public",
+      "kind": "ranking",
+      "key": "judo-kendo-hall-count-public",
+      "title": "柔道・剣道・柔剣道場数",
+      "href": "/ranking/judo-kendo-hall-count-public",
+      "published": true
+    },
+    {
+      "id": "ranking:judo-therapist-count",
+      "kind": "ranking",
+      "key": "judo-therapist-count",
+      "title": "柔道整復師数",
+      "href": "/ranking/judo-therapist-count",
+      "published": true
+    },
+    {
+      "id": "ranking:judo-therapist-rate",
+      "kind": "ranking",
+      "key": "judo-therapist-rate",
+      "title": "人口10万対柔道整復師数",
+      "href": "/ranking/judo-therapist-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:juice-producer-establishment-count",
+      "kind": "ranking",
+      "key": "juice-producer-establishment-count",
+      "title": "ジュースの生産事業所数",
+      "href": "/ranking/juice-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:juice-shipment-value",
+      "kind": "ranking",
+      "key": "juice-shipment-value",
+      "title": "ジュースの出荷額",
+      "href": "/ranking/juice-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-and-university-entrants",
+      "kind": "ranking",
+      "key": "junior-college-and-university-entrants",
+      "title": "短期大学・大学入学者数",
+      "href": "/ranking/junior-college-and-university-entrants",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-and-university-entrants-female",
+      "kind": "ranking",
+      "key": "junior-college-and-university-entrants-female",
+      "title": "女性の短期大学・大学入学者数",
+      "href": "/ranking/junior-college-and-university-entrants-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-and-university-entrants-male",
+      "kind": "ranking",
+      "key": "junior-college-and-university-entrants-male",
+      "title": "男性の短期大学・大学入学者数",
+      "href": "/ranking/junior-college-and-university-entrants-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-capacity-index",
+      "kind": "ranking",
+      "key": "junior-college-capacity-index",
+      "title": "短期大学収容力指数",
+      "href": "/ranking/junior-college-capacity-index",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-count",
+      "kind": "ranking",
+      "key": "junior-college-count",
+      "title": "短期大学数",
+      "href": "/ranking/junior-college-count",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-count-per-100k",
+      "kind": "ranking",
+      "key": "junior-college-count-per-100k",
+      "title": "短期大学数",
+      "href": "/ranking/junior-college-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-count-private",
+      "kind": "ranking",
+      "key": "junior-college-count-private",
+      "title": "短期大学数",
+      "href": "/ranking/junior-college-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-count-public",
+      "kind": "ranking",
+      "key": "junior-college-count-public",
+      "title": "短期大学数",
+      "href": "/ranking/junior-college-count-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-entrants",
+      "kind": "ranking",
+      "key": "junior-college-entrants",
+      "title": "短期大学入学者数",
+      "href": "/ranking/junior-college-entrants",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-entrants-female",
+      "kind": "ranking",
+      "key": "junior-college-entrants-female",
+      "title": "女性の短期大学入学者数",
+      "href": "/ranking/junior-college-entrants-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-entrants-from-in-prefecture-high-school",
+      "kind": "ranking",
+      "key": "junior-college-entrants-from-in-prefecture-high-school",
+      "title": "当該県の高校出身者である短期大学入学者数",
+      "href": "/ranking/junior-college-entrants-from-in-prefecture-high-school",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-entrants-male",
+      "kind": "ranking",
+      "key": "junior-college-entrants-male",
+      "title": "男性の短期大学入学者数",
+      "href": "/ranking/junior-college-entrants-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduate-share-female",
+      "kind": "ranking",
+      "key": "junior-college-graduate-share-female",
+      "title": "短大・高専を卒業した女性の割合",
+      "href": "/ranking/junior-college-graduate-share-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates",
+      "kind": "ranking",
+      "key": "junior-college-graduates",
+      "title": "短期大学卒業者数",
+      "href": "/ranking/junior-college-graduates",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-graduates-advancing",
+      "kind": "ranking",
+      "key": "junior-college-graduates-advancing",
+      "title": "短期大学卒業者のうち進学者数",
+      "href": "/ranking/junior-college-graduates-advancing",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-graduates-advancing-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-advancing-female",
+      "title": "女性の短期大学卒業者のうち進学者数",
+      "href": "/ranking/junior-college-graduates-advancing-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-advancing-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-advancing-male",
+      "title": "男性の短期大学卒業者のうち進学者数",
+      "href": "/ranking/junior-college-graduates-advancing-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-employed",
+      "kind": "ranking",
+      "key": "junior-college-graduates-employed",
+      "title": "短期大学卒業者のうち就職者数",
+      "href": "/ranking/junior-college-graduates-employed",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-graduates-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-female",
+      "title": "女性の短期大学卒業者数",
+      "href": "/ranking/junior-college-graduates-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-further-study-rate",
+      "kind": "ranking",
+      "key": "junior-college-graduates-further-study-rate",
+      "title": "短大卒業者の進学率",
+      "href": "/ranking/junior-college-graduates-further-study-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-hired-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-hired-female",
+      "title": "女性の短期大学卒業者のうち就職者数",
+      "href": "/ranking/junior-college-graduates-hired-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-hired-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-hired-male",
+      "title": "男性の短期大学卒業者のうち就職者数",
+      "href": "/ranking/junior-college-graduates-hired-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-homemaker-or-undecided",
+      "kind": "ranking",
+      "key": "junior-college-graduates-homemaker-or-undecided",
+      "title": "短期大学卒業者のうち家事手伝い・進路未定者数",
+      "href": "/ranking/junior-college-graduates-homemaker-or-undecided",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-graduates-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-male",
+      "title": "男性の短期大学卒業者数",
+      "href": "/ranking/junior-college-graduates-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-undecided-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-undecided-female",
+      "title": "女性の短期大学卒業者のうち家事手伝い・進路未定者数",
+      "href": "/ranking/junior-college-graduates-undecided-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-undecided-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-undecided-male",
+      "title": "男性の短期大学卒業者のうち家事手伝い・進路未定者数",
+      "href": "/ranking/junior-college-graduates-undecided-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-new-graduates-unemployment-rate",
+      "kind": "ranking",
+      "key": "junior-college-new-graduates-unemployment-rate",
+      "title": "短大新規卒業者の無業者率",
+      "href": "/ranking/junior-college-new-graduates-unemployment-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-students",
+      "kind": "ranking",
+      "key": "junior-college-students",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-students-female",
+      "kind": "ranking",
+      "key": "junior-college-students-female",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-students-male",
+      "kind": "ranking",
+      "key": "junior-college-students-male",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-students-private",
+      "kind": "ranking",
+      "key": "junior-college-students-private",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-private",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-students-private-female",
+      "kind": "ranking",
+      "key": "junior-college-students-private-female",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-private-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-students-private-male",
+      "kind": "ranking",
+      "key": "junior-college-students-private-male",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-private-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-students-public",
+      "kind": "ranking",
+      "key": "junior-college-students-public",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-teachers",
+      "kind": "ranking",
+      "key": "junior-college-teachers",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-teachers-female",
+      "kind": "ranking",
+      "key": "junior-college-teachers-female",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-teachers-male",
+      "kind": "ranking",
+      "key": "junior-college-teachers-male",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-teachers-private",
+      "kind": "ranking",
+      "key": "junior-college-teachers-private",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers-private",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-college-teachers-public",
+      "kind": "ranking",
+      "key": "junior-college-teachers-public",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-central-kitchen-lunch-share",
+      "kind": "ranking",
+      "key": "junior-high-central-kitchen-lunch-share",
+      "title": "共同調理場の給食を食べている中学生の割合",
+      "href": "/ranking/junior-high-central-kitchen-lunch-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-club-per100-badminton",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-badminton",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-badminton",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-baseball-soft",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-baseball-soft",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-baseball-soft",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-basketball",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-basketball",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-basketball",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-kendo",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-kendo",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-kendo",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-soccer",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-soccer",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-soccer",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-soft-tennis",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-soft-tennis",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-soft-tennis",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-swimming",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-swimming",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-swimming",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-table-tennis",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-table-tennis",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-table-tennis",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-track-and-field",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-track-and-field",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-track-and-field",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-club-per100-volleyball",
+      "kind": "ranking",
+      "key": "junior-high-club-per100-volleyball",
+      "title": "中学部活動 100人あたり部員数",
+      "href": "/ranking/junior-high-club-per100-volleyball",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-cram-school-fee",
+      "kind": "ranking",
+      "key": "junior-high-cram-school-fee",
+      "title": "中学生の学習塾の授業料",
+      "href": "/ranking/junior-high-cram-school-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-full-school-lunch-rate",
+      "kind": "ranking",
+      "key": "junior-high-full-school-lunch-rate",
+      "title": "完全給食を受けている中学生の割合",
+      "href": "/ranking/junior-high-full-school-lunch-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-full-school-lunch-school-rate",
+      "kind": "ranking",
+      "key": "junior-high-full-school-lunch-school-rate",
+      "title": "完全給食を実施する中学校の割合",
+      "href": "/ranking/junior-high-full-school-lunch-school-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-graduates-advancing-outside-prefecture-share",
+      "kind": "ranking",
+      "key": "junior-high-graduates-advancing-outside-prefecture-share",
+      "title": "県外の高校へ進学する中学卒業者の割合",
+      "href": "/ranking/junior-high-graduates-advancing-outside-prefecture-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-graduates-neither-study-nor-work",
+      "kind": "ranking",
+      "key": "junior-high-graduates-neither-study-nor-work",
+      "title": "中学卒業後に進学も就職もしていない人の数",
+      "href": "/ranking/junior-high-graduates-neither-study-nor-work",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-graduates-to-correspondence-high-school-share",
+      "kind": "ranking",
+      "key": "junior-high-graduates-to-correspondence-high-school-share",
+      "title": "高校などへ進む中学卒業者のうち通信制を選ぶ人の割合",
+      "href": "/ranking/junior-high-graduates-to-correspondence-high-school-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-graduates-to-part-time-high-school-share",
+      "kind": "ranking",
+      "key": "junior-high-graduates-to-part-time-high-school-share",
+      "title": "中学卒業後に定時制高校へ進む人の割合",
+      "href": "/ranking/junior-high-graduates-to-part-time-high-school-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-graduates-to-technical-college-share",
+      "kind": "ranking",
+      "key": "junior-high-graduates-to-technical-college-share",
+      "title": "中学卒業後に高専へ進む人の割合",
+      "href": "/ranking/junior-high-graduates-to-technical-college-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-new-graduates-employed",
+      "kind": "ranking",
+      "key": "junior-high-new-graduates-employed",
+      "title": "新規学卒者就職者数",
+      "href": "/ranking/junior-high-new-graduates-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-new-graduates-job-openings",
+      "kind": "ranking",
+      "key": "junior-high-new-graduates-job-openings",
+      "title": "新規学卒者求人数",
+      "href": "/ranking/junior-high-new-graduates-job-openings",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-new-graduates-job-seekers",
+      "kind": "ranking",
+      "key": "junior-high-new-graduates-job-seekers",
+      "title": "新規学卒者求職者数",
+      "href": "/ranking/junior-high-new-graduates-job-seekers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-or-less-share-age-25-29",
+      "kind": "ranking",
+      "key": "junior-high-or-less-share-age-25-29",
+      "title": "20代後半の中学卒以下の割合",
+      "href": "/ranking/junior-high-or-less-share-age-25-29",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-own-kitchen-lunch-school-share",
+      "kind": "ranking",
+      "key": "junior-high-own-kitchen-lunch-school-share",
+      "title": "自校の調理場で給食を作る中学校の割合",
+      "href": "/ranking/junior-high-own-kitchen-lunch-school-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-11-or-fewer-classes-share",
+      "kind": "ranking",
+      "key": "junior-high-school-11-or-fewer-classes-share",
+      "title": "11学級以下の小規模な公立中学校の割合",
+      "href": "/ranking/junior-high-school-11-or-fewer-classes-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-600-or-more-students-share",
+      "kind": "ranking",
+      "key": "junior-high-school-600-or-more-students-share",
+      "title": "生徒600人以上の公立中学校の割合",
+      "href": "/ranking/junior-high-school-600-or-more-students-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-advancement-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-advancement-rate",
+      "title": "中学校卒業者の進学率",
+      "href": "/ranking/junior-high-school-advancement-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-advancement-rate-female",
+      "kind": "ranking",
+      "key": "junior-high-school-advancement-rate-female",
+      "title": "中学校卒業者の進学率",
+      "href": "/ranking/junior-high-school-advancement-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-advancement-rate-male",
+      "kind": "ranking",
+      "key": "junior-high-school-advancement-rate-male",
+      "title": "中学校卒業者の進学率",
+      "href": "/ranking/junior-high-school-advancement-rate-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-autism-emotional-class-student-share",
+      "kind": "ranking",
+      "key": "junior-high-school-autism-emotional-class-student-share",
+      "title": "自閉症・情緒障害の特別支援学級に在籍する生徒の割合（公立中学校）",
+      "href": "/ranking/junior-high-school-autism-emotional-class-student-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-capital-expenditure-per-student",
+      "kind": "ranking",
+      "key": "junior-high-school-capital-expenditure-per-student",
+      "title": "公立中学校の生徒1人当たりの施設整備などの費用",
+      "href": "/ranking/junior-high-school-capital-expenditure-per-student",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-childcare-leave-substitute-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-childcare-leave-substitute-teachers",
+      "title": "公立中学校の育休代替の教員の数",
+      "href": "/ranking/junior-high-school-childcare-leave-substitute-teachers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-class-20-or-fewer-share",
+      "kind": "ranking",
+      "key": "junior-high-school-class-20-or-fewer-share",
+      "title": "20人以下の学級が占める割合",
+      "href": "/ranking/junior-high-school-class-20-or-fewer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-class-over-35-share",
+      "kind": "ranking",
+      "key": "junior-high-school-class-over-35-share",
+      "title": "36人以上の学級が占める割合",
+      "href": "/ranking/junior-high-school-class-over-35-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-classes",
+      "kind": "ranking",
+      "key": "junior-high-school-classes",
+      "title": "中学校学級数",
+      "href": "/ranking/junior-high-school-classes",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-classes-multi-grade-public",
+      "kind": "ranking",
+      "key": "junior-high-school-classes-multi-grade-public",
+      "title": "中学校学級数（複式学級）",
+      "href": "/ranking/junior-high-school-classes-multi-grade-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-classes-national",
+      "kind": "ranking",
+      "key": "junior-high-school-classes-national",
+      "title": "中学校学級数",
+      "href": "/ranking/junior-high-school-classes-national",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-classes-private",
+      "kind": "ranking",
+      "key": "junior-high-school-classes-private",
+      "title": "中学校学級数",
+      "href": "/ranking/junior-high-school-classes-private",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-classes-public",
+      "kind": "ranking",
+      "key": "junior-high-school-classes-public",
+      "title": "中学校学級数",
+      "href": "/ranking/junior-high-school-classes-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-classes-single-grade-public",
+      "kind": "ranking",
+      "key": "junior-high-school-classes-single-grade-public",
+      "title": "中学校学級数（単式学級）",
+      "href": "/ranking/junior-high-school-classes-single-grade-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-classes-special-needs-public",
+      "kind": "ranking",
+      "key": "junior-high-school-classes-special-needs-public",
+      "title": "中学校学級数（特別支援学級）",
+      "href": "/ranking/junior-high-school-classes-special-needs-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-count",
+      "kind": "ranking",
+      "key": "junior-high-school-count",
+      "title": "中学校数",
+      "href": "/ranking/junior-high-school-count",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-count-national",
+      "kind": "ranking",
+      "key": "junior-high-school-count-national",
+      "title": "中学校数",
+      "href": "/ranking/junior-high-school-count-national",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-count-per-100k-12-14",
+      "kind": "ranking",
+      "key": "junior-high-school-count-per-100k-12-14",
+      "title": "中学校数",
+      "href": "/ranking/junior-high-school-count-per-100k-12-14",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-count-per-100km2-habitable",
+      "kind": "ranking",
+      "key": "junior-high-school-count-per-100km2-habitable",
+      "title": "中学校数",
+      "href": "/ranking/junior-high-school-count-per-100km2-habitable",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-count-private",
+      "kind": "ranking",
+      "key": "junior-high-school-count-private",
+      "title": "中学校数",
+      "href": "/ranking/junior-high-school-count-private",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-count-public",
+      "kind": "ranking",
+      "key": "junior-high-school-count-public",
+      "title": "中学校数",
+      "href": "/ranking/junior-high-school-count-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-deferred-schooling",
+      "kind": "ranking",
+      "key": "junior-high-school-deferred-schooling",
+      "title": "中学校就学猶予者数",
+      "href": "/ranking/junior-high-school-deferred-schooling",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-diet-and-nutrition-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-diet-and-nutrition-teachers",
+      "title": "中学校の栄養教諭の数",
+      "href": "/ranking/junior-high-school-diet-and-nutrition-teachers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-education-cost-per-class",
+      "kind": "ranking",
+      "key": "junior-high-school-education-cost-per-class",
+      "title": "公立中学校の1学級当たりの教育費",
+      "href": "/ranking/junior-high-school-education-cost-per-class",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-education-cost-per-student",
+      "kind": "ranking",
+      "key": "junior-high-school-education-cost-per-student",
+      "title": "中学校教育費",
+      "href": "/ranking/junior-high-school-education-cost-per-student",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-employee-count",
+      "kind": "ranking",
+      "key": "junior-high-school-employee-count",
+      "title": "中学校・義務教育学校（公立を除く）で働く人の数",
+      "href": "/ranking/junior-high-school-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-exempted-from-schooling",
+      "kind": "ranking",
+      "key": "junior-high-school-exempted-from-schooling",
+      "title": "中学校就学免除者数",
+      "href": "/ranking/junior-high-school-exempted-from-schooling",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-expenditure-educational-activities-share",
+      "kind": "ranking",
+      "key": "junior-high-school-expenditure-educational-activities-share",
+      "title": "公立中学校の費用に占める教育活動費の割合",
+      "href": "/ranking/junior-high-school-expenditure-educational-activities-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-expenditure-management-share",
+      "kind": "ranking",
+      "key": "junior-high-school-expenditure-management-share",
+      "title": "公立中学校の費用に占める管理費の割合",
+      "href": "/ranking/junior-high-school-expenditure-management-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-expenditure-personnel-share",
+      "kind": "ranking",
+      "key": "junior-high-school-expenditure-personnel-share",
+      "title": "公立中学校の費用に占める人件費の割合",
+      "href": "/ranking/junior-high-school-expenditure-personnel-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-expenditure-school-building-share",
+      "kind": "ranking",
+      "key": "junior-high-school-expenditure-school-building-share",
+      "title": "公立中学校の費用に占める校舎などの建築費の割合",
+      "href": "/ranking/junior-high-school-expenditure-school-building-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-expense-municipal",
+      "kind": "ranking",
+      "key": "junior-high-school-expense-municipal",
+      "title": "中学校費",
+      "href": "/ranking/junior-high-school-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-expenses-prefecture",
+      "kind": "ranking",
+      "key": "junior-high-school-expenses-prefecture",
+      "title": "中学校費",
+      "href": "/ranking/junior-high-school-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-female-principal-share",
+      "kind": "ranking",
+      "key": "junior-high-school-female-principal-share",
+      "title": "中学校の女性校長の割合",
+      "href": "/ranking/junior-high-school-female-principal-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-female-vice-principal-share",
+      "kind": "ranking",
+      "key": "junior-high-school-female-vice-principal-share",
+      "title": "中学校の女性の副校長・教頭の割合",
+      "href": "/ranking/junior-high-school-female-vice-principal-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-foreign-students",
+      "kind": "ranking",
+      "key": "junior-high-school-foreign-students",
+      "title": "外国籍の中学生の数",
+      "href": "/ranking/junior-high-school-foreign-students",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduate-count",
+      "kind": "ranking",
+      "key": "junior-high-school-graduate-count",
+      "title": "中学校卒業者数",
+      "href": "/ranking/junior-high-school-graduate-count",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduate-count-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduate-count-female",
+      "title": "中学校卒業者数",
+      "href": "/ranking/junior-high-school-graduate-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduate-count-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduate-count-male",
+      "title": "中学校卒業者数",
+      "href": "/ranking/junior-high-school-graduate-count-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-advancing",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-advancing",
+      "title": "中学校卒業者のうち進学者数",
+      "href": "/ranking/junior-high-school-graduates-advancing",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-advancing-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-advancing-female",
+      "title": "中学校卒業者のうち進学者数",
+      "href": "/ranking/junior-high-school-graduates-advancing-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-advancing-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-advancing-male",
+      "title": "中学校卒業者のうち進学者数",
+      "href": "/ranking/junior-high-school-graduates-advancing-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-employed",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-employed",
+      "title": "中学校卒業者のうち就職者数",
+      "href": "/ranking/junior-high-school-graduates-employed",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-employed-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-employed-female",
+      "title": "女性の中学校卒業者のうち就職者数",
+      "href": "/ranking/junior-high-school-graduates-employed-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-employed-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-employed-male",
+      "title": "男性の中学校卒業者のうち就職者数",
+      "href": "/ranking/junior-high-school-graduates-employed-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-entering-vocational-school",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-entering-vocational-school",
+      "title": "中学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/junior-high-school-graduates-entering-vocational-school",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-entering-vocational-school-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-entering-vocational-school-female",
+      "title": "女性の中学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/junior-high-school-graduates-entering-vocational-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-entering-vocational-school-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-entering-vocational-school-male",
+      "title": "男性の中学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/junior-high-school-graduates-entering-vocational-school-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-wishing-to-advance",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-wishing-to-advance",
+      "title": "中学校卒業者の進学希望者数",
+      "href": "/ranking/junior-high-school-graduates-wishing-to-advance",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-wishing-to-advance-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-wishing-to-advance-female",
+      "title": "女性の中学校卒業者の進学希望者数",
+      "href": "/ranking/junior-high-school-graduates-wishing-to-advance-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-wishing-to-advance-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-wishing-to-advance-male",
+      "title": "男性の中学校卒業者の進学希望者数",
+      "href": "/ranking/junior-high-school-graduates-wishing-to-advance-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-gymnasium-count",
+      "kind": "ranking",
+      "key": "junior-high-school-gymnasium-count",
+      "title": "中学校体育館設置箇所数",
+      "href": "/ranking/junior-high-school-gymnasium-count",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-hired-teacher-former-temporary-teacher-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-hired-teacher-former-temporary-teacher-rate",
+      "title": "中学校の採用教員に占める元非常勤講師などの割合",
+      "href": "/ranking/junior-high-school-hired-teacher-former-temporary-teacher-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-hired-teacher-graduate-school-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-hired-teacher-graduate-school-rate",
+      "title": "中学校の採用教員に占める大学院修了者の割合",
+      "href": "/ranking/junior-high-school-hired-teacher-graduate-school-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-hired-teacher-new-graduate-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-hired-teacher-new-graduate-rate",
+      "title": "中学校の採用教員に占める新卒者の割合",
+      "href": "/ranking/junior-high-school-hired-teacher-new-graduate-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-hired-teacher-private-sector-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-hired-teacher-private-sector-rate",
+      "title": "中学校の採用教員に占める民間企業出身者の割合",
+      "href": "/ranking/junior-high-school-hired-teacher-private-sector-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-hired-teacher-under-30-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-hired-teacher-under-30-rate",
+      "title": "中学校の採用教員に占める30歳未満の割合",
+      "href": "/ranking/junior-high-school-hired-teacher-under-30-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-integrated-with-high-school",
+      "kind": "ranking",
+      "key": "junior-high-school-integrated-with-high-school",
+      "title": "中高一貫教育を行う中学校の数",
+      "href": "/ranking/junior-high-school-integrated-with-high-school",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-lecturer-share-of-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-lecturer-share-of-teachers",
+      "title": "中学校の教員に占める講師の割合",
+      "href": "/ranking/junior-high-school-lecturer-share-of-teachers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-librarian-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-librarian-teachers",
+      "title": "公立中学校の司書教諭の数",
+      "href": "/ranking/junior-high-school-librarian-teachers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-long-absence-other-reason",
+      "kind": "ranking",
+      "key": "junior-high-school-long-absence-other-reason",
+      "title": "病気や不登校以外の理由で長く休んだ中学生の数",
+      "href": "/ranking/junior-high-school-long-absence-other-reason",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+      "kind": "ranking",
+      "key": "junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+      "title": "不登校による中学校長期欠席生徒比率",
+      "href": "/ranking/junior-high-school-long-absence-ratio-nonattendance-over-30days-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-long-absence-ratio-over-30days-per-1000",
+      "kind": "ranking",
+      "key": "junior-high-school-long-absence-ratio-over-30days-per-1000",
+      "title": "中学校長期欠席生徒比率",
+      "href": "/ranking/junior-high-school-long-absence-ratio-over-30days-per-1000",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-long-term-absence",
+      "kind": "ranking",
+      "key": "junior-high-school-long-term-absence",
+      "title": "中学校長期欠席生徒数",
+      "href": "/ranking/junior-high-school-long-term-absence",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-long-term-absence-school-refusal",
+      "kind": "ranking",
+      "key": "junior-high-school-long-term-absence-school-refusal",
+      "title": "中学校長期欠席生徒数（不登校）",
+      "href": "/ranking/junior-high-school-long-term-absence-school-refusal",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-long-term-absent-students-illness-30-days-plus",
+      "kind": "ranking",
+      "key": "junior-high-school-long-term-absent-students-illness-30-days-plus",
+      "title": "中学校長期欠席生徒数（病気）",
+      "href": "/ranking/junior-high-school-long-term-absent-students-illness-30-days-plus",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-lunch-fee",
+      "kind": "ranking",
+      "key": "junior-high-school-lunch-fee",
+      "title": "中学校の給食費",
+      "href": "/ranking/junior-high-school-lunch-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-lunch-parent-burden-monthly",
+      "kind": "ranking",
+      "key": "junior-high-school-lunch-parent-burden-monthly",
+      "title": "学校給食費の保護者負担額（月額）",
+      "href": "/ranking/junior-high-school-lunch-parent-burden-monthly",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-maternity-leave-substitute-staff",
+      "kind": "ranking",
+      "key": "junior-high-school-maternity-leave-substitute-staff",
+      "title": "公立中学校の産休代替の教職員の数",
+      "href": "/ranking/junior-high-school-maternity-leave-substitute-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-new-graduate-hire-other-prefecture-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-new-graduate-hire-other-prefecture-rate",
+      "title": "中学校の新卒採用教員に占める県外の学校出身の割合",
+      "href": "/ranking/junior-high-school-new-graduate-hire-other-prefecture-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-office-staff",
+      "kind": "ranking",
+      "key": "junior-high-school-office-staff",
+      "title": "公立中学校の事務職員の数",
+      "href": "/ranking/junior-high-school-office-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-part-time-post-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-part-time-post-teachers",
+      "title": "公立中学校の兼務や非常勤の教員の数",
+      "href": "/ranking/junior-high-school-part-time-post-teachers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-pta-fee",
+      "kind": "ranking",
+      "key": "junior-high-school-pta-fee",
+      "title": "中学校のPTA会費",
+      "href": "/ranking/junior-high-school-pta-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-remote-area-designated-schools",
+      "kind": "ranking",
+      "key": "junior-high-school-remote-area-designated-schools",
+      "title": "へき地の公立中学校の数",
+      "href": "/ranking/junior-high-school-remote-area-designated-schools",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-remote-area-school-students",
+      "kind": "ranking",
+      "key": "junior-high-school-remote-area-school-students",
+      "title": "へき地の公立中学校に通う中学生の数",
+      "href": "/ranking/junior-high-school-remote-area-school-students",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-returnee-students",
+      "kind": "ranking",
+      "key": "junior-high-school-returnee-students",
+      "title": "中学校帰国生徒数",
+      "href": "/ranking/junior-high-school-returnee-students",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-running-expenditure-per-student",
+      "kind": "ranking",
+      "key": "junior-high-school-running-expenditure-per-student",
+      "title": "公立中学校の生徒1人当たりの運営費（人件費や教育活動費）",
+      "href": "/ranking/junior-high-school-running-expenditure-per-student",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-school-custodians",
+      "kind": "ranking",
+      "key": "junior-high-school-school-custodians",
+      "title": "公立中学校の用務員の数",
+      "href": "/ranking/junior-high-school-school-custodians",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-school-library-clerks",
+      "kind": "ranking",
+      "key": "junior-high-school-school-library-clerks",
+      "title": "公立中学校の学校図書館事務員の数",
+      "href": "/ranking/junior-high-school-school-library-clerks",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-school-lunch-cooks",
+      "kind": "ranking",
+      "key": "junior-high-school-school-lunch-cooks",
+      "title": "公立中学校の給食調理員の数",
+      "href": "/ranking/junior-high-school-school-lunch-cooks",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-school-nutrition-staff",
+      "kind": "ranking",
+      "key": "junior-high-school-school-nutrition-staff",
+      "title": "公立中学校の学校栄養職員の数",
+      "href": "/ranking/junior-high-school-school-nutrition-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-senior-and-advanced-skill-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-senior-and-advanced-skill-teachers",
+      "title": "中学校の主幹教諭・指導教諭の数",
+      "href": "/ranking/junior-high-school-senior-and-advanced-skill-teachers",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-special-needs-class-student-share",
+      "kind": "ranking",
+      "key": "junior-high-school-special-needs-class-student-share",
+      "title": "特別支援学級に在籍する生徒の割合（公立中学校）",
+      "href": "/ranking/junior-high-school-special-needs-class-student-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-special-needs-class-teacher-license-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-special-needs-class-teacher-license-rate",
+      "title": "特別支援学級の担任が専門の免許を持つ割合",
+      "href": "/ranking/junior-high-school-special-needs-class-teacher-license-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-bullying-disapproval-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-students-bullying-disapproval-rate",
+      "title": "いじめはいけないと思う中学生の割合",
+      "href": "/ranking/junior-high-school-students-bullying-disapproval-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-consult-adults-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-students-consult-adults-rate",
+      "title": "学校の大人にいつでも相談できる中学生の割合",
+      "href": "/ranking/junior-high-school-students-consult-adults-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-count",
+      "kind": "ranking",
+      "key": "junior-high-school-students-count",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-count",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-count-female",
+      "kind": "ranking",
+      "key": "junior-high-school-students-count-female",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-count-male",
+      "kind": "ranking",
+      "key": "junior-high-school-students-count-male",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-count-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-multi-grade-public",
+      "kind": "ranking",
+      "key": "junior-high-school-students-multi-grade-public",
+      "title": "中学校生徒数（複式学級）",
+      "href": "/ranking/junior-high-school-students-multi-grade-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-per-school-city",
+      "kind": "ranking",
+      "key": "junior-high-school-students-per-school-city",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-per-school-city",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-per-teacher",
+      "kind": "ranking",
+      "key": "junior-high-school-students-per-teacher",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-per-teacher",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-public",
+      "kind": "ranking",
+      "key": "junior-high-school-students-public",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-public-female",
+      "kind": "ranking",
+      "key": "junior-high-school-students-public-female",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-public-male",
+      "kind": "ranking",
+      "key": "junior-high-school-students-public-male",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-public-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-single-grade-public",
+      "kind": "ranking",
+      "key": "junior-high-school-students-single-grade-public",
+      "title": "中学校生徒数（単式学級）",
+      "href": "/ranking/junior-high-school-students-single-grade-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-special-needs-public",
+      "kind": "ranking",
+      "key": "junior-high-school-students-special-needs-public",
+      "title": "中学校生徒数（特別支援学級）",
+      "href": "/ranking/junior-high-school-students-special-needs-public",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-teacher-leaver-under-30-rate",
+      "kind": "ranking",
+      "key": "junior-high-school-teacher-leaver-under-30-rate",
+      "title": "中学校の離職教員に占める30歳未満の割合",
+      "href": "/ranking/junior-high-school-teacher-leaver-under-30-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-teachers",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers",
+      "title": "中学校教員数",
+      "href": "/ranking/junior-high-school-teachers",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-female",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-female",
+      "title": "中学校教員数",
+      "href": "/ranking/junior-high-school-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-male",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-male",
+      "title": "中学校教員数",
+      "href": "/ranking/junior-high-school-teachers-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-on-childcare-leave",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-on-childcare-leave",
+      "title": "育児休業中の公立中学校の教員の数",
+      "href": "/ranking/junior-high-school-teachers-on-childcare-leave",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-on-sick-leave",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-on-sick-leave",
+      "title": "病気などで休職中の公立中学校の教員の数",
+      "href": "/ranking/junior-high-school-teachers-on-sick-leave",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-school-nurse",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-school-nurse",
+      "title": "中学校教員数",
+      "href": "/ranking/junior-high-school-teachers-school-nurse",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-teachers-school-nurse-female",
+      "kind": "ranking",
+      "key": "junior-high-school-teachers-school-nurse-female",
+      "title": "中学校教員数（養護教諭・養護助教諭）",
+      "href": "/ranking/junior-high-school-teachers-school-nurse-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-under-100-students-share",
+      "kind": "ranking",
+      "key": "junior-high-school-under-100-students-share",
+      "title": "生徒100人未満の公立中学校の割合",
+      "href": "/ranking/junior-high-school-under-100-students-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-within-1km-household-ratio",
+      "kind": "ranking",
+      "key": "junior-high-school-within-1km-household-ratio",
+      "title": "中学校まで1km未満の世帯の割合",
+      "href": "/ranking/junior-high-school-within-1km-household-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-special-needs-class-graduates-to-high-school-share",
+      "kind": "ranking",
+      "key": "junior-high-special-needs-class-graduates-to-high-school-share",
+      "title": "特別支援学級を卒業した中学生が高校へ進む割合",
+      "href": "/ranking/junior-high-special-needs-class-graduates-to-high-school-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-students-schoolwork-time",
+      "kind": "ranking",
+      "key": "junior-high-students-schoolwork-time",
+      "title": "中学生の学業時間",
+      "href": "/ranking/junior-high-students-schoolwork-time",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-students-sleep-time",
+      "kind": "ranking",
+      "key": "junior-high-students-sleep-time",
+      "title": "中学生の睡眠時間",
+      "href": "/ranking/junior-high-students-sleep-time",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-students-smartphone-3h-plus-rate",
+      "kind": "ranking",
+      "key": "junior-high-students-smartphone-3h-plus-rate",
+      "title": "スマホ・パソコンを1日3時間以上使う中学生の割合",
+      "href": "/ranking/junior-high-students-smartphone-3h-plus-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-tutoring-consumption-expenditure",
+      "kind": "ranking",
+      "key": "junior-high-tutoring-consumption-expenditure",
+      "title": "中学校補習教育消費支出額",
+      "href": "/ranking/junior-high-tutoring-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:junior-sneakers-price",
+      "kind": "ranking",
+      "key": "junior-sneakers-price",
+      "title": "ジュニア用運動靴の価格",
+      "href": "/ranking/junior-sneakers-price",
+      "published": false
+    },
+    {
+      "id": "ranking:jute-mallow-harvest-volume",
+      "kind": "ranking",
+      "key": "jute-mallow-harvest-volume",
+      "title": "モロヘイヤの収穫量",
+      "href": "/ranking/jute-mallow-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:juvenile-criminal-arrest-person",
+      "kind": "ranking",
+      "key": "juvenile-criminal-arrest-person",
+      "title": "少年刑法犯検挙人員",
+      "href": "/ranking/juvenile-criminal-arrest-person",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-criminal-arrest-person-per-population",
+      "kind": "ranking",
+      "key": "juvenile-criminal-arrest-person-per-population",
+      "title": "少年刑法犯検挙人員",
+      "href": "/ranking/juvenile-criminal-arrest-person-per-population",
+      "published": false
+    },
+    {
+      "id": "ranking:juvenile-fraud-crime-arrestees",
+      "kind": "ranking",
+      "key": "juvenile-fraud-crime-arrestees",
+      "title": "少年知能犯検挙人員",
+      "href": "/ranking/juvenile-fraud-crime-arrestees",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-law-violators-guided",
+      "kind": "ranking",
+      "key": "juvenile-law-violators-guided",
+      "title": "触法少年補導人員",
+      "href": "/ranking/juvenile-law-violators-guided",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-protection-case-new-received-count",
+      "kind": "ranking",
+      "key": "juvenile-protection-case-new-received-count",
+      "title": "少年保護事件新受入人員",
+      "href": "/ranking/juvenile-protection-case-new-received-count",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-reverse-referral-suspect-count",
+      "kind": "ranking",
+      "key": "juvenile-reverse-referral-suspect-count",
+      "title": "家庭裁判所から検察に送り返された少年の人員",
+      "href": "/ranking/juvenile-reverse-referral-suspect-count",
+      "published": false
+    },
+    {
+      "id": "ranking:juvenile-serious-crime-arrestees",
+      "kind": "ranking",
+      "key": "juvenile-serious-crime-arrestees",
+      "title": "少年凶悪犯検挙人員",
+      "href": "/ranking/juvenile-serious-crime-arrestees",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-sex-crime-arrestees",
+      "kind": "ranking",
+      "key": "juvenile-sex-crime-arrestees",
+      "title": "少年風俗犯検挙人員",
+      "href": "/ranking/juvenile-sex-crime-arrestees",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-suspect-received-count",
+      "kind": "ranking",
+      "key": "juvenile-suspect-received-count",
+      "title": "少年の被疑者を検察が受理した人員",
+      "href": "/ranking/juvenile-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:juvenile-theft-arrestees",
+      "kind": "ranking",
+      "key": "juvenile-theft-arrestees",
+      "title": "少年窃盗犯検挙人員",
+      "href": "/ranking/juvenile-theft-arrestees",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-theft-offender-arrests-per-1000-14-19",
+      "kind": "ranking",
+      "key": "juvenile-theft-offender-arrests-per-1000-14-19",
+      "title": "少年窃盗犯検挙人員",
+      "href": "/ranking/juvenile-theft-offender-arrests-per-1000-14-19",
+      "published": true
+    },
+    {
+      "id": "ranking:juvenile-violent-crime-arrestees",
+      "kind": "ranking",
+      "key": "juvenile-violent-crime-arrestees",
+      "title": "少年粗暴犯検挙人員",
+      "href": "/ranking/juvenile-violent-crime-arrestees",
+      "published": true
+    }
+  ]
+}

@@ -53,6 +53,7 @@ export {
   normalizeAreaName,
   resolveAreaAxis,
   surveyYearFromDate,
+  surveyYearFromTable,
   type AreaAxisMapping,
   type AreaAxisMember,
 } from "./area-axis";

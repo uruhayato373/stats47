@@ -1,0 +1,1561 @@
+{
+  "statsDataId": "0004003257",
+  "title": "都道府県別、東京特別区・政令指定都市別、産業分類細分類別の事業所数（従業者規模別）、従業者数、 年間商品販売額及び売場面積",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "701-2021",
+          "name": "事業所数",
+          "unit": "事業所"
+        },
+        {
+          "code": "723-2021",
+          "name": "従業者数_合計",
+          "unit": "人"
+        },
+        {
+          "code": "703-2021",
+          "name": "年間商品販売額",
+          "unit": "百万円"
+        },
+        {
+          "code": "704-2021",
+          "name": "売場面積",
+          "unit": "m2"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "産業細分類（卸小売）",
+      "valueCount": 220,
+      "sampleValues": [
+        {
+          "code": "I",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "I1",
+          "name": "卸売業計",
+          "unit": null
+        },
+        {
+          "code": "50",
+          "name": "各種商品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5011",
+          "name": "各種商品卸売業(従業者が常時100人以上のもの)",
+          "unit": null
+        },
+        {
+          "code": "5019",
+          "name": "その他の各種商品卸売業",
+          "unit": null
+        },
+        {
+          "code": "51",
+          "name": "繊維・衣服等卸売業",
+          "unit": null
+        },
+        {
+          "code": "511",
+          "name": "繊維品卸売業(衣服，身の回り品を除く)",
+          "unit": null
+        },
+        {
+          "code": "5111",
+          "name": "繊維原料卸売業",
+          "unit": null
+        },
+        {
+          "code": "5112",
+          "name": "糸卸売業",
+          "unit": null
+        },
+        {
+          "code": "5113",
+          "name": "織物卸売業(室内装飾繊維品を除く)",
+          "unit": null
+        },
+        {
+          "code": "512",
+          "name": "衣服卸売業",
+          "unit": null
+        },
+        {
+          "code": "5121",
+          "name": "男子服卸売業",
+          "unit": null
+        },
+        {
+          "code": "5122",
+          "name": "婦人・子供服卸売業",
+          "unit": null
+        },
+        {
+          "code": "5123",
+          "name": "下着類卸売業",
+          "unit": null
+        },
+        {
+          "code": "5129",
+          "name": "その他の衣服卸売業",
+          "unit": null
+        },
+        {
+          "code": "513",
+          "name": "身の回り品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5131",
+          "name": "寝具類卸売業",
+          "unit": null
+        },
+        {
+          "code": "5132",
+          "name": "靴・履物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5133",
+          "name": "かばん・袋物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5139",
+          "name": "その他の身の回り品卸売業",
+          "unit": null
+        },
+        {
+          "code": "52",
+          "name": "飲食料品卸売業",
+          "unit": null
+        },
+        {
+          "code": "521",
+          "name": "農畜産物・水産物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5211",
+          "name": "米麦卸売業",
+          "unit": null
+        },
+        {
+          "code": "5212",
+          "name": "雑穀・豆類卸売業",
+          "unit": null
+        },
+        {
+          "code": "5213",
+          "name": "野菜卸売業",
+          "unit": null
+        },
+        {
+          "code": "5214",
+          "name": "果実卸売業",
+          "unit": null
+        },
+        {
+          "code": "5215",
+          "name": "食肉卸売業",
+          "unit": null
+        },
+        {
+          "code": "5216",
+          "name": "生鮮魚介卸売業",
+          "unit": null
+        },
+        {
+          "code": "5219",
+          "name": "その他の農畜産物・水産物卸売業",
+          "unit": null
+        },
+        {
+          "code": "522",
+          "name": "食料・飲料卸売業",
+          "unit": null
+        },
+        {
+          "code": "5221",
+          "name": "砂糖・味そ・しょう油卸売業",
+          "unit": null
+        },
+        {
+          "code": "5222",
+          "name": "酒類卸売業",
+          "unit": null
+        },
+        {
+          "code": "5223",
+          "name": "乾物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5224",
+          "name": "菓子・パン類卸売業",
+          "unit": null
+        },
+        {
+          "code": "5225",
+          "name": "飲料卸売業(別掲を除く)",
+          "unit": null
+        },
+        {
+          "code": "5226",
+          "name": "茶類卸売業",
+          "unit": null
+        },
+        {
+          "code": "5227",
+          "name": "牛乳・乳製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5229",
+          "name": "その他の食料・飲料卸売業",
+          "unit": null
+        },
+        {
+          "code": "53",
+          "name": "建築材料，鉱物・金属材料等卸売業",
+          "unit": null
+        },
+        {
+          "code": "531",
+          "name": "建築材料卸売業",
+          "unit": null
+        },
+        {
+          "code": "5311",
+          "name": "木材・竹材卸売業",
+          "unit": null
+        },
+        {
+          "code": "5312",
+          "name": "セメント卸売業",
+          "unit": null
+        },
+        {
+          "code": "5313",
+          "name": "板ガラス卸売業",
+          "unit": null
+        },
+        {
+          "code": "5314",
+          "name": "建築用金属製品卸売業(建築用金物を除く)",
+          "unit": null
+        },
+        {
+          "code": "5319",
+          "name": "その他の建築材料卸売業",
+          "unit": null
+        },
+        {
+          "code": "532",
+          "name": "化学製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5321",
+          "name": "塗料卸売業",
+          "unit": null
+        },
+        {
+          "code": "5322",
+          "name": "プラスチック卸売業",
+          "unit": null
+        },
+        {
+          "code": "5329",
+          "name": "その他の化学製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "533",
+          "name": "石油・鉱物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5331",
+          "name": "石油卸売業",
+          "unit": null
+        },
+        {
+          "code": "5332",
+          "name": "鉱物卸売業(石油を除く)",
+          "unit": null
+        },
+        {
+          "code": "534",
+          "name": "鉄鋼製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5341",
+          "name": "鉄鋼粗製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5342",
+          "name": "鉄鋼一次製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5349",
+          "name": "その他の鉄鋼製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "535",
+          "name": "非鉄金属卸売業",
+          "unit": null
+        },
+        {
+          "code": "5351",
+          "name": "非鉄金属地金卸売業",
+          "unit": null
+        },
+        {
+          "code": "5352",
+          "name": "非鉄金属製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "536",
+          "name": "再生資源卸売業",
+          "unit": null
+        },
+        {
+          "code": "5361",
+          "name": "空瓶・空缶等空容器卸売業",
+          "unit": null
+        },
+        {
+          "code": "5362",
+          "name": "鉄スクラップ卸売業",
+          "unit": null
+        },
+        {
+          "code": "5363",
+          "name": "非鉄金属スクラップ卸売業",
+          "unit": null
+        },
+        {
+          "code": "5364",
+          "name": "古紙卸売業",
+          "unit": null
+        },
+        {
+          "code": "5369",
+          "name": "その他の再生資源卸売業",
+          "unit": null
+        },
+        {
+          "code": "54",
+          "name": "機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "541",
+          "name": "産業機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5411",
+          "name": "農業用機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5412",
+          "name": "建設機械・鉱山機械卸売業",
+          "unit": null
+        },
+        {
+          "code": "5413",
+          "name": "金属加工機械卸売業",
+          "unit": null
+        },
+        {
+          "code": "5414",
+          "name": "事務用機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5419",
+          "name": "その他の産業機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "542",
+          "name": "自動車卸売業",
+          "unit": null
+        },
+        {
+          "code": "5421",
+          "name": "自動車卸売業(二輪自動車を含む)",
+          "unit": null
+        },
+        {
+          "code": "5422",
+          "name": "自動車部分品・附属品卸売業(中古品を除く)",
+          "unit": null
+        },
+        {
+          "code": "5423",
+          "name": "自動車中古部品卸売業",
+          "unit": null
+        },
+        {
+          "code": "543",
+          "name": "電気機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5431",
+          "name": "家庭用電気機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5432",
+          "name": "電気機械器具卸売業(家庭用電気機械器具を除く)",
+          "unit": null
+        },
+        {
+          "code": "549",
+          "name": "その他の機械器具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5491",
+          "name": "輸送用機械器具卸売業(自動車を除く)",
+          "unit": null
+        },
+        {
+          "code": "5492",
+          "name": "計量器・理化学機械器具・光学機械器具等卸売業",
+          "unit": null
+        },
+        {
+          "code": "5493",
+          "name": "医療用機械器具卸売業(歯科用機械器具を含む)",
+          "unit": null
+        },
+        {
+          "code": "55",
+          "name": "その他の卸売業",
+          "unit": null
+        },
+        {
+          "code": "551",
+          "name": "家具・建具・じゅう器等卸売業",
+          "unit": null
+        },
+        {
+          "code": "5511",
+          "name": "家具・建具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5512",
+          "name": "荒物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5513",
+          "name": "畳卸売業",
+          "unit": null
+        },
+        {
+          "code": "5514",
+          "name": "室内装飾繊維品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5515",
+          "name": "陶磁器・ガラス器卸売業",
+          "unit": null
+        },
+        {
+          "code": "5519",
+          "name": "その他のじゅう器卸売業",
+          "unit": null
+        },
+        {
+          "code": "552",
+          "name": "医薬品・化粧品等卸売業",
+          "unit": null
+        },
+        {
+          "code": "5521",
+          "name": "医薬品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5522",
+          "name": "医療用品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5523",
+          "name": "化粧品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5524",
+          "name": "合成洗剤卸売業",
+          "unit": null
+        },
+        {
+          "code": "553",
+          "name": "紙・紙製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5531",
+          "name": "紙卸売業",
+          "unit": null
+        },
+        {
+          "code": "5532",
+          "name": "紙製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "559",
+          "name": "他に分類されない卸売業",
+          "unit": null
+        },
+        {
+          "code": "5591",
+          "name": "金物卸売業",
+          "unit": null
+        },
+        {
+          "code": "5592",
+          "name": "肥料・飼料卸売業",
+          "unit": null
+        },
+        {
+          "code": "5593",
+          "name": "スポーツ用品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5594",
+          "name": "娯楽用品・がん具卸売業",
+          "unit": null
+        },
+        {
+          "code": "5595",
+          "name": "たばこ卸売業",
+          "unit": null
+        },
+        {
+          "code": "5596",
+          "name": "ジュエリー製品卸売業",
+          "unit": null
+        },
+        {
+          "code": "5597",
+          "name": "書籍・雑誌卸売業",
+          "unit": null
+        },
+        {
+          "code": "5598",
+          "name": "代理商，仲立業",
+          "unit": null
+        },
+        {
+          "code": "5599",
+          "name": "他に分類されないその他の卸売業",
+          "unit": null
+        },
+        {
+          "code": "I2",
+          "name": "小売業計",
+          "unit": null
+        },
+        {
+          "code": "56",
+          "name": "各種商品小売業",
+          "unit": null
+        },
+        {
+          "code": "561",
+          "name": "百貨店，総合スーパー",
+          "unit": null
+        },
+        {
+          "code": "569",
+          "name": "その他の各種商品小売業(従業者が常時50人未満のもの)",
+          "unit": null
+        },
+        {
+          "code": "57",
+          "name": "織物・衣服・身の回り品小売業",
+          "unit": null
+        },
+        {
+          "code": "571",
+          "name": "呉服・服地・寝具小売業",
+          "unit": null
+        },
+        {
+          "code": "5711",
+          "name": "呉服・服地小売業",
+          "unit": null
+        },
+        {
+          "code": "5712",
+          "name": "寝具小売業",
+          "unit": null
+        },
+        {
+          "code": "572",
+          "name": "男子服小売業",
+          "unit": null
+        },
+        {
+          "code": "573",
+          "name": "婦人・子供服小売業",
+          "unit": null
+        },
+        {
+          "code": "5731",
+          "name": "婦人服小売業",
+          "unit": null
+        },
+        {
+          "code": "5732",
+          "name": "子供服小売業",
+          "unit": null
+        },
+        {
+          "code": "574",
+          "name": "靴・履物小売業",
+          "unit": null
+        },
+        {
+          "code": "5741",
+          "name": "靴小売業",
+          "unit": null
+        },
+        {
+          "code": "5742",
+          "name": "履物小売業(靴を除く)",
+          "unit": null
+        },
+        {
+          "code": "579",
+          "name": "その他の織物・衣服・身の回り品小売業",
+          "unit": null
+        },
+        {
+          "code": "5791",
+          "name": "かばん・袋物小売業",
+          "unit": null
+        },
+        {
+          "code": "5792",
+          "name": "下着類小売業",
+          "unit": null
+        },
+        {
+          "code": "5793",
+          "name": "洋品雑貨・小間物小売業",
+          "unit": null
+        },
+        {
+          "code": "5799",
+          "name": "他に分類されない織物・衣服・身の回り品小売業",
+          "unit": null
+        },
+        {
+          "code": "58",
+          "name": "飲食料品小売業",
+          "unit": null
+        },
+        {
+          "code": "581",
+          "name": "各種食料品小売業",
+          "unit": null
+        },
+        {
+          "code": "582",
+          "name": "野菜・果実小売業",
+          "unit": null
+        },
+        {
+          "code": "5821",
+          "name": "野菜小売業",
+          "unit": null
+        },
+        {
+          "code": "5822",
+          "name": "果実小売業",
+          "unit": null
+        },
+        {
+          "code": "583",
+          "name": "食肉小売業",
+          "unit": null
+        },
+        {
+          "code": "5831",
+          "name": "食肉小売業(卵，鳥肉を除く)",
+          "unit": null
+        },
+        {
+          "code": "5832",
+          "name": "卵・鳥肉小売業",
+          "unit": null
+        },
+        {
+          "code": "584",
+          "name": "鮮魚小売業",
+          "unit": null
+        },
+        {
+          "code": "585",
+          "name": "酒小売業",
+          "unit": null
+        },
+        {
+          "code": "586",
+          "name": "菓子・パン小売業",
+          "unit": null
+        },
+        {
+          "code": "5861",
+          "name": "菓子小売業(製造小売)",
+          "unit": null
+        },
+        {
+          "code": "5862",
+          "name": "菓子小売業(製造小売でないもの)",
+          "unit": null
+        },
+        {
+          "code": "5863",
+          "name": "パン小売業(製造小売)",
+          "unit": null
+        },
+        {
+          "code": "5864",
+          "name": "パン小売業(製造小売でないもの)",
+          "unit": null
+        },
+        {
+          "code": "589",
+          "name": "その他の飲食料品小売業",
+          "unit": null
+        },
+        {
+          "code": "5891",
+          "name": "コンビニエンスストア(飲食料品を中心とするものに限る)",
+          "unit": null
+        },
+        {
+          "code": "5892",
+          "name": "牛乳小売業",
+          "unit": null
+        },
+        {
+          "code": "5893",
+          "name": "飲料小売業(別掲を除く)",
+          "unit": null
+        },
+        {
+          "code": "5894",
+          "name": "茶類小売業",
+          "unit": null
+        },
+        {
+          "code": "5895",
+          "name": "料理品小売業",
+          "unit": null
+        },
+        {
+          "code": "5896",
+          "name": "米穀類小売業",
+          "unit": null
+        },
+        {
+          "code": "5897",
+          "name": "豆腐・かまぼこ等加工食品小売業",
+          "unit": null
+        },
+        {
+          "code": "5898",
+          "name": "乾物小売業",
+          "unit": null
+        },
+        {
+          "code": "5899",
+          "name": "他に分類されない飲食料品小売業",
+          "unit": null
+        },
+        {
+          "code": "59",
+          "name": "機械器具小売業",
+          "unit": null
+        },
+        {
+          "code": "591",
+          "name": "自動車小売業",
+          "unit": null
+        },
+        {
+          "code": "5911",
+          "name": "自動車(新車)小売業",
+          "unit": null
+        },
+        {
+          "code": "5912",
+          "name": "中古自動車小売業",
+          "unit": null
+        },
+        {
+          "code": "5913",
+          "name": "自動車部分品・附属品小売業",
+          "unit": null
+        },
+        {
+          "code": "5914",
+          "name": "二輪自動車小売業(原動機付自転車を含む)",
+          "unit": null
+        },
+        {
+          "code": "592",
+          "name": "自転車小売業",
+          "unit": null
+        },
+        {
+          "code": "593",
+          "name": "機械器具小売業(自動車，自転車を除く)",
+          "unit": null
+        },
+        {
+          "code": "5931",
+          "name": "電気機械器具小売業(中古品を除く)",
+          "unit": null
+        },
+        {
+          "code": "5932",
+          "name": "電気事務機械器具小売業(中古品を除く)",
+          "unit": null
+        },
+        {
+          "code": "5933",
+          "name": "中古電気製品小売業",
+          "unit": null
+        },
+        {
+          "code": "5939",
+          "name": "その他の機械器具小売業",
+          "unit": null
+        },
+        {
+          "code": "60",
+          "name": "その他の小売業",
+          "unit": null
+        },
+        {
+          "code": "601",
+          "name": "家具・建具・畳小売業",
+          "unit": null
+        },
+        {
+          "code": "6011",
+          "name": "家具小売業",
+          "unit": null
+        },
+        {
+          "code": "6012",
+          "name": "建具小売業",
+          "unit": null
+        },
+        {
+          "code": "6013",
+          "name": "畳小売業",
+          "unit": null
+        },
+        {
+          "code": "6014",
+          "name": "宗教用具小売業",
+          "unit": null
+        },
+        {
+          "code": "602",
+          "name": "じゅう器小売業",
+          "unit": null
+        },
+        {
+          "code": "6021",
+          "name": "金物小売業",
+          "unit": null
+        },
+        {
+          "code": "6022",
+          "name": "荒物小売業",
+          "unit": null
+        },
+        {
+          "code": "6023",
+          "name": "陶磁器・ガラス器小売業",
+          "unit": null
+        },
+        {
+          "code": "6029",
+          "name": "他に分類されないじゅう器小売業",
+          "unit": null
+        },
+        {
+          "code": "603",
+          "name": "医薬品・化粧品小売業",
+          "unit": null
+        },
+        {
+          "code": "6031",
+          "name": "ドラッグストア",
+          "unit": null
+        },
+        {
+          "code": "6032",
+          "name": "医薬品小売業(調剤薬局を除く)",
+          "unit": null
+        },
+        {
+          "code": "6033",
+          "name": "調剤薬局",
+          "unit": null
+        },
+        {
+          "code": "6034",
+          "name": "化粧品小売業",
+          "unit": null
+        },
+        {
+          "code": "604",
+          "name": "農耕用品小売業",
+          "unit": null
+        },
+        {
+          "code": "6041",
+          "name": "農業用機械器具小売業",
+          "unit": null
+        },
+        {
+          "code": "6042",
+          "name": "苗・種子小売業",
+          "unit": null
+        },
+        {
+          "code": "6043",
+          "name": "肥料・飼料小売業",
+          "unit": null
+        },
+        {
+          "code": "605",
+          "name": "燃料小売業",
+          "unit": null
+        },
+        {
+          "code": "6051",
+          "name": "ガソリンスタンド",
+          "unit": null
+        },
+        {
+          "code": "6052",
+          "name": "燃料小売業(ガソリンスタンドを除く)",
+          "unit": null
+        },
+        {
+          "code": "606",
+          "name": "書籍・文房具小売業",
+          "unit": null
+        },
+        {
+          "code": "6061",
+          "name": "書籍・雑誌小売業(古本を除く)",
+          "unit": null
+        },
+        {
+          "code": "6062",
+          "name": "古本小売業",
+          "unit": null
+        },
+        {
+          "code": "6063",
+          "name": "新聞小売業",
+          "unit": null
+        },
+        {
+          "code": "6064",
+          "name": "紙・文房具小売業",
+          "unit": null
+        },
+        {
+          "code": "607",
+          "name": "スポーツ用品・がん具・娯楽用品・楽器小売業",
+          "unit": null
+        },
+        {
+          "code": "6071",
+          "name": "スポーツ用品小売業",
+          "unit": null
+        },
+        {
+          "code": "6072",
+          "name": "がん具・娯楽用品小売業",
+          "unit": null
+        },
+        {
+          "code": "6073",
+          "name": "楽器小売業",
+          "unit": null
+        },
+        {
+          "code": "608",
+          "name": "写真機・時計・眼鏡小売業",
+          "unit": null
+        },
+        {
+          "code": "6081",
+          "name": "写真機・写真材料小売業",
+          "unit": null
+        },
+        {
+          "code": "6082",
+          "name": "時計・眼鏡・光学機械小売業",
+          "unit": null
+        },
+        {
+          "code": "609",
+          "name": "他に分類されない小売業",
+          "unit": null
+        },
+        {
+          "code": "6091",
+          "name": "ホームセンター",
+          "unit": null
+        },
+        {
+          "code": "6092",
+          "name": "たばこ・喫煙具専門小売業",
+          "unit": null
+        },
+        {
+          "code": "6093",
+          "name": "花・植木小売業",
+          "unit": null
+        },
+        {
+          "code": "6094",
+          "name": "建築材料小売業",
+          "unit": null
+        },
+        {
+          "code": "6095",
+          "name": "ジュエリー製品小売業",
+          "unit": null
+        },
+        {
+          "code": "6096",
+          "name": "ペット・ペット用品小売業",
+          "unit": null
+        },
+        {
+          "code": "6097",
+          "name": "骨とう品小売業",
+          "unit": null
+        },
+        {
+          "code": "6098",
+          "name": "中古品小売業(骨とう品を除く)",
+          "unit": null
+        },
+        {
+          "code": "6099",
+          "name": "他に分類されないその他の小売業",
+          "unit": null
+        },
+        {
+          "code": "61",
+          "name": "無店舗小売業",
+          "unit": null
+        },
+        {
+          "code": "611",
+          "name": "通信販売・訪問販売小売業",
+          "unit": null
+        },
+        {
+          "code": "6111",
+          "name": "無店舗小売業(各種商品小売)",
+          "unit": null
+        },
+        {
+          "code": "6112",
+          "name": "無店舗小売業(織物・衣服・身の回り品小売)",
+          "unit": null
+        },
+        {
+          "code": "6113",
+          "name": "無店舗小売業(飲食料品小売)",
+          "unit": null
+        },
+        {
+          "code": "6114",
+          "name": "無店舗小売業(機械器具小売)",
+          "unit": null
+        },
+        {
+          "code": "6119",
+          "name": "無店舗小売業(その他の小売)",
+          "unit": null
+        },
+        {
+          "code": "612",
+          "name": "自動販売機による小売業",
+          "unit": null
+        },
+        {
+          "code": "619",
+          "name": "その他の無店舗小売業",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "従業者規模別",
+      "valueCount": 9,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "2人以下",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "3～4人",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "5～9人",
+          "unit": null
+        },
+        {
+          "code": "4",
+          "name": "10～19人",
+          "unit": null
+        },
+        {
+          "code": "5",
+          "name": "20～29人",
+          "unit": null
+        },
+        {
+          "code": "6",
+          "name": "30～49人",
+          "unit": null
+        },
+        {
+          "code": "7",
+          "name": "50～99人",
+          "unit": null
+        },
+        {
+          "code": "8",
+          "name": "100人以上",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "地域区分",
+      "valueCount": 70,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        },
+        {
+          "code": "0039A",
+          "name": "特別区部・政令指定都市計",
+          "unit": null
+        },
+        {
+          "code": "01100",
+          "name": "札幌市",
+          "unit": null
+        },
+        {
+          "code": "04100",
+          "name": "仙台市",
+          "unit": null
+        },
+        {
+          "code": "11100",
+          "name": "さいたま市",
+          "unit": null
+        },
+        {
+          "code": "12100",
+          "name": "千葉市",
+          "unit": null
+        },
+        {
+          "code": "13100",
+          "name": "特別区部",
+          "unit": null
+        },
+        {
+          "code": "14100",
+          "name": "横浜市",
+          "unit": null
+        },
+        {
+          "code": "14130",
+          "name": "川崎市",
+          "unit": null
+        },
+        {
+          "code": "14150",
+          "name": "相模原市",
+          "unit": null
+        },
+        {
+          "code": "15100",
+          "name": "新潟市",
+          "unit": null
+        },
+        {
+          "code": "22100",
+          "name": "静岡市",
+          "unit": null
+        },
+        {
+          "code": "22130",
+          "name": "浜松市",
+          "unit": null
+        },
+        {
+          "code": "23100",
+          "name": "名古屋市",
+          "unit": null
+        },
+        {
+          "code": "26100",
+          "name": "京都市",
+          "unit": null
+        },
+        {
+          "code": "27100",
+          "name": "大阪市",
+          "unit": null
+        },
+        {
+          "code": "27140",
+          "name": "堺市",
+          "unit": null
+        },
+        {
+          "code": "28100",
+          "name": "神戸市",
+          "unit": null
+        },
+        {
+          "code": "33100",
+          "name": "岡山市",
+          "unit": null
+        },
+        {
+          "code": "34100",
+          "name": "広島市",
+          "unit": null
+        },
+        {
+          "code": "40100",
+          "name": "北九州市",
+          "unit": null
+        },
+        {
+          "code": "40130",
+          "name": "福岡市",
+          "unit": null
+        },
+        {
+          "code": "43100",
+          "name": "熊本市",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2021000000",
+          "name": "2021年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

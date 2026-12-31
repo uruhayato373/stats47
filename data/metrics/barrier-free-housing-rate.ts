@@ -21,12 +21,38 @@ export const barrierFreeHousingRate: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.stat.go.jp/data/jyutaku/2023/index.html",
   },
-  "entities": [
-    "prefecture",
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003355407",
+        "cdTab": "01-2018",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "1"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003355407"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
   ],
+  "entities": ["prefecture", "city"],
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "years": [
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -39,14 +39,59 @@ export const weekdayDinner20OrLaterRatio: MetricConfig = {
     "displayName": "社会生活基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003457762"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003199262",
+        "cdTab": "2016A12",
+        "cdCat01": "1",
+        "cdCat03": "0",
+        "cdCat05": "0",
+        "axisSum": {
+          "axis": "cat06",
+          "codes": [
+            "H1217",
+            "H1218",
+            "H1219",
+            "H1220",
+            "H1221",
+            "H1222",
+            "H1223",
+            "H1224",
+            "H1225",
+            "H1226",
+            "H1227",
+            "H1228",
+            "H1229",
+            "H1230",
+            "H1231",
+            "H1232"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003199262"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-life-basic-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

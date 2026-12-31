@@ -1,0 +1,42 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const medicalExpenseGrowthRate: MetricConfig = {
+  "key": "medical-expense-growth-rate",
+  "title": "医療費の前年度からの伸び率",
+  "description": "概算医療費の総額が前の年度から何％増えたか。",
+  "note": "概算医療費（労災や全額自費の分は含まない）で、医療機関がある都道府県で数える。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003276755",
+    "cdTab": "170",
+    "cdCat01": "100",
+    "displayName": "「医療費の動向」調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003276755"
+  },
+  "denominator": "none",
+  "surveyId": "medical-expenditure-trend",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2015,
+    "to": 2021
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

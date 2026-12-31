@@ -1,0 +1,489 @@
+{
+  "statsDataId": "0003281491",
+  "title": "登記統計 登録免許税・登記手数料",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "170",
+          "name": "納付額",
+          "unit": "千円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "登記事件の種類別（登録免許税）",
+      "valueCount": 11,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "総額",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "不動産登記（土地，建物）",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "不動産登記（土地，建物）_（うち）所有権の保存_土地",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "不動産登記（土地，建物）_（うち）所有権の保存_建物",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "不動産登記（土地，建物）_（うち）売買による所有権の移転_土地",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "不動産登記（土地，建物）_（うち）売買による所有権の移転_建物",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "商業・法人登記",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "商業・法人登記_（うち）会社",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "動産譲渡登記",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "債権譲渡登記",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "その他の登記",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "法務局・地方法務局管内別",
+      "valueCount": 59,
+      "sampleValues": [
+        {
+          "code": "50000",
+          "name": "総数",
+          "unit": null
+        },
+        {
+          "code": "51000",
+          "name": "札幌法務局管内",
+          "unit": null
+        },
+        {
+          "code": "51010",
+          "name": "札幌法務局",
+          "unit": null
+        },
+        {
+          "code": "51020",
+          "name": "函館地方法務局",
+          "unit": null
+        },
+        {
+          "code": "51030",
+          "name": "旭川地方法務局",
+          "unit": null
+        },
+        {
+          "code": "51040",
+          "name": "釧路地方法務局",
+          "unit": null
+        },
+        {
+          "code": "52000",
+          "name": "仙台法務局管内",
+          "unit": null
+        },
+        {
+          "code": "52010",
+          "name": "仙台法務局",
+          "unit": null
+        },
+        {
+          "code": "52020",
+          "name": "青森地方法務局",
+          "unit": null
+        },
+        {
+          "code": "52030",
+          "name": "盛岡地方法務局",
+          "unit": null
+        },
+        {
+          "code": "52040",
+          "name": "秋田地方法務局",
+          "unit": null
+        },
+        {
+          "code": "52050",
+          "name": "山形地方法務局",
+          "unit": null
+        },
+        {
+          "code": "52060",
+          "name": "福島地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53000",
+          "name": "東京法務局管内",
+          "unit": null
+        },
+        {
+          "code": "53010",
+          "name": "東京法務局",
+          "unit": null
+        },
+        {
+          "code": "53020",
+          "name": "水戸地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53030",
+          "name": "宇都宮地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53040",
+          "name": "前橋地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53050",
+          "name": "さいたま地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53060",
+          "name": "千葉地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53070",
+          "name": "横浜地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53080",
+          "name": "新潟地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53090",
+          "name": "甲府地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53100",
+          "name": "長野地方法務局",
+          "unit": null
+        },
+        {
+          "code": "53110",
+          "name": "静岡地方法務局",
+          "unit": null
+        },
+        {
+          "code": "54000",
+          "name": "名古屋法務局管内",
+          "unit": null
+        },
+        {
+          "code": "54010",
+          "name": "名古屋法務局",
+          "unit": null
+        },
+        {
+          "code": "54020",
+          "name": "富山地方法務局",
+          "unit": null
+        },
+        {
+          "code": "54030",
+          "name": "金沢地方法務局",
+          "unit": null
+        },
+        {
+          "code": "54040",
+          "name": "福井地方法務局",
+          "unit": null
+        },
+        {
+          "code": "54050",
+          "name": "岐阜地方法務局",
+          "unit": null
+        },
+        {
+          "code": "54060",
+          "name": "津地方法務局",
+          "unit": null
+        },
+        {
+          "code": "55000",
+          "name": "大阪法務局管内",
+          "unit": null
+        },
+        {
+          "code": "55010",
+          "name": "大阪法務局",
+          "unit": null
+        },
+        {
+          "code": "55020",
+          "name": "大津地方法務局",
+          "unit": null
+        },
+        {
+          "code": "55030",
+          "name": "京都地方法務局",
+          "unit": null
+        },
+        {
+          "code": "55040",
+          "name": "神戸地方法務局",
+          "unit": null
+        },
+        {
+          "code": "55050",
+          "name": "奈良地方法務局",
+          "unit": null
+        },
+        {
+          "code": "55060",
+          "name": "和歌山地方法務局",
+          "unit": null
+        },
+        {
+          "code": "56000",
+          "name": "広島法務局管内",
+          "unit": null
+        },
+        {
+          "code": "56010",
+          "name": "広島法務局",
+          "unit": null
+        },
+        {
+          "code": "56020",
+          "name": "鳥取地方法務局",
+          "unit": null
+        },
+        {
+          "code": "56030",
+          "name": "松江地方法務局",
+          "unit": null
+        },
+        {
+          "code": "56040",
+          "name": "岡山地方法務局",
+          "unit": null
+        },
+        {
+          "code": "56050",
+          "name": "山口地方法務局",
+          "unit": null
+        },
+        {
+          "code": "57000",
+          "name": "高松法務局管内",
+          "unit": null
+        },
+        {
+          "code": "57010",
+          "name": "高松法務局",
+          "unit": null
+        },
+        {
+          "code": "57020",
+          "name": "徳島地方法務局",
+          "unit": null
+        },
+        {
+          "code": "57030",
+          "name": "松山地方法務局",
+          "unit": null
+        },
+        {
+          "code": "57040",
+          "name": "高知地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58000",
+          "name": "福岡法務局管内",
+          "unit": null
+        },
+        {
+          "code": "58010",
+          "name": "福岡法務局",
+          "unit": null
+        },
+        {
+          "code": "58020",
+          "name": "佐賀地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58030",
+          "name": "長崎地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58040",
+          "name": "熊本地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58050",
+          "name": "大分地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58060",
+          "name": "宮崎地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58070",
+          "name": "鹿児島地方法務局",
+          "unit": null
+        },
+        {
+          "code": "58080",
+          "name": "那覇地方法務局",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年度次)",
+      "valueCount": 20,
+      "sampleValues": [
+        {
+          "code": "2025100000",
+          "name": "2025年度",
+          "unit": null
+        },
+        {
+          "code": "2024100000",
+          "name": "2024年度",
+          "unit": null
+        },
+        {
+          "code": "2023100000",
+          "name": "2023年度",
+          "unit": null
+        },
+        {
+          "code": "2022100000",
+          "name": "2022年度",
+          "unit": null
+        },
+        {
+          "code": "2021100000",
+          "name": "2021年度",
+          "unit": null
+        },
+        {
+          "code": "2020100000",
+          "name": "2020年度",
+          "unit": null
+        },
+        {
+          "code": "2019100000",
+          "name": "2019年度",
+          "unit": null
+        },
+        {
+          "code": "2018100000",
+          "name": "2018年度",
+          "unit": null
+        },
+        {
+          "code": "2017100000",
+          "name": "2017年度",
+          "unit": null
+        },
+        {
+          "code": "2016100000",
+          "name": "2016年度",
+          "unit": null
+        },
+        {
+          "code": "2015100000",
+          "name": "2015年度",
+          "unit": null
+        },
+        {
+          "code": "2014100000",
+          "name": "2014年度",
+          "unit": null
+        },
+        {
+          "code": "2013100000",
+          "name": "2013年度",
+          "unit": null
+        },
+        {
+          "code": "2012100000",
+          "name": "2012年度",
+          "unit": null
+        },
+        {
+          "code": "2011100000",
+          "name": "2011年度",
+          "unit": null
+        },
+        {
+          "code": "2010100000",
+          "name": "2010年度",
+          "unit": null
+        },
+        {
+          "code": "2009100000",
+          "name": "2009年度",
+          "unit": null
+        },
+        {
+          "code": "2008100000",
+          "name": "2008年度",
+          "unit": null
+        },
+        {
+          "code": "2007100000",
+          "name": "2007年度",
+          "unit": null
+        },
+        {
+          "code": "2006100000",
+          "name": "2006年度",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

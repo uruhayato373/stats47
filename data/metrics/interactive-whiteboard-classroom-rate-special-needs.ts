@@ -1,0 +1,47 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const interactiveWhiteboardClassroomRateSpecialNeeds: MetricConfig = {
+  "key": "interactive-whiteboard-classroom-rate-special-needs",
+  "title": "普通教室の電子黒板整備率",
+  "subtitle": "特別支援学校",
+  "description": "学校における教育の情報化の実態等に関する調査で、公立の特別支援学校の普通教室の数に対する電子黒板の整備台数の割合。",
+  "note": "公立学校が対象。台数を普通教室の数で割った値で、100%を超えることがある。",
+  "unit": "％",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003273183",
+    "cdCat01": "200",
+    "cdCat02": "170",
+    "displayName": "学校における教育の情報化の実態等に関する調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003273183"
+  },
+  "denominator": "none",
+  "surveyId": "school-ict-environment-survey",
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2016,
+    "to": 2016
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

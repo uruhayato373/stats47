@@ -1,0 +1,389 @@
+{
+  "statsDataId": "0003411453",
+  "title": "第10-1-2、10-1-3表　総括表　(都道府県別)",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "新設増設",
+      "valueCount": 3,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "新設",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "増設",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "総括表（敷地面積、設備投資総額等）",
+      "valueCount": 14,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "件数",
+          "unit": "件"
+        },
+        {
+          "code": "110",
+          "name": "敷地面積",
+          "unit": "千m2"
+        },
+        {
+          "code": "120",
+          "name": "建築予定面積",
+          "unit": "千m2"
+        },
+        {
+          "code": "130",
+          "name": "雇用予定従業者数",
+          "unit": "人"
+        },
+        {
+          "code": "140",
+          "name": "雇用予定従業者数_うち地場雇用者数",
+          "unit": "人"
+        },
+        {
+          "code": "150",
+          "name": "設備投資総額",
+          "unit": "百万円"
+        },
+        {
+          "code": "160",
+          "name": "設備投資総額_うち用地取得費",
+          "unit": "百万円"
+        },
+        {
+          "code": "170",
+          "name": "件数割合",
+          "unit": "%"
+        },
+        {
+          "code": "180",
+          "name": "敷地面積割合",
+          "unit": "%"
+        },
+        {
+          "code": "190",
+          "name": "建築予定面積割合",
+          "unit": "%"
+        },
+        {
+          "code": "200",
+          "name": "雇用予定従業者数割合",
+          "unit": "%"
+        },
+        {
+          "code": "210",
+          "name": "雇用予定従業者数_うち地場雇用者数割合",
+          "unit": "%"
+        },
+        {
+          "code": "220",
+          "name": "設備投資総額割合",
+          "unit": "%"
+        },
+        {
+          "code": "230",
+          "name": "設備投資総額_うち用地取得費割合",
+          "unit": "%"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "都道府県",
+      "valueCount": 48,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年次)",
+      "valueCount": 6,
+      "sampleValues": [
+        {
+          "code": "2020000000",
+          "name": "2020年",
+          "unit": null
+        },
+        {
+          "code": "2019000000",
+          "name": "2019年",
+          "unit": null
+        },
+        {
+          "code": "2018000000",
+          "name": "2018年",
+          "unit": null
+        },
+        {
+          "code": "2017000000",
+          "name": "2017年",
+          "unit": null
+        },
+        {
+          "code": "2016000000",
+          "name": "2016年",
+          "unit": null
+        },
+        {
+          "code": "2015000000",
+          "name": "2015年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

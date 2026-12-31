@@ -5,7 +5,7 @@ export const sawnwoodShipmentVolume: MetricConfig = {
   "key": "sawnwood-shipment-volume",
   "title": "製材品出荷量",
   "description": "製材品出荷量を都道府県別に比較する。",
-  "note": "2024年確報。製材用動力7.5kW以上の製材工場。工場数は12月31日現在に操業又は3か月未満休業中の工場、出荷量は1年間に出荷のあった工場の合計。工場所在地別。出荷量は国産材・輸入材の両方を含み、素材生産量の県帰属と異なる。表示単位未満四捨五入。数値0は単位未満を含む。",
+  "note": "確報。製材用動力7.5kW以上の製材工場。工場数は12月31日現在に操業又は3か月未満休業中の工場、出荷量は1年間に出荷のあった工場の合計。工場所在地別。出荷量は国産材・輸入材の両方を含み、素材生産量の県帰属と異なる。表示単位未満四捨五入。数値0は単位未満を含む。",
   "unit": "千ｍ3",
   "category": "agriculture",
   "source": {
@@ -40,6 +40,25 @@ export const sawnwoodShipmentVolume: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002066027",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002066027"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -49,8 +68,10 @@ export const sawnwoodShipmentVolume: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2021,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "display": {

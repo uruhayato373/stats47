@@ -94,7 +94,7 @@ synthesize せず終わる事故が続いたため (2026-07-04)、**サブ agent
 
 ```bash
 # (a) 既登録かの一次チェック (登録済みなら投入不要)
-grep -c '"<candidate-key>":' packages/data-configs/src/registry.ts
+ls data/metrics/<candidate-key>.ts
 # (b) 既知 Gap は backlog に statsDataId 付きで documented なことがある (再利用可)
 grep -iE "<theme 関連語>" .claude/todo/backlog.md
 ```

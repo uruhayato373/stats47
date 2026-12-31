@@ -1,6 +1,6 @@
 import { METRIC_DEFINITIONS_DIR } from '../../../config/paths.mjs';
 /**
- * src/metrics/*.ts を walk して src/registry.ts の autogen 部分を再生成する。
+ * data/metrics/*.ts を並べて src/registry-source.ts の autogen 部分を再生成する。
  *
  * 使い方:
  *   tsx packages/data-configs/scripts/build-registry.ts
@@ -50,12 +50,12 @@ function main() {
     )
     .replace(
       new RegExp(`${REGISTRY_START}[\\s\\S]*?${REGISTRY_END}`),
-      `${REGISTRY_START}\nconst METRICS: readonly MetricConfig[] = [\n${registryLines}\n];\n\nexport const METRICS_REGISTRY: MetricRegistry = Object.fromEntries(METRICS.map((metric) => [metric.key, metric]));\n${REGISTRY_END}`,
+      `${REGISTRY_START}\nexport const METRICS: readonly MetricConfig[] = [\n${registryLines}\n];\n${REGISTRY_END}`,
     );
 
   if (check) {
     if (newContent !== oldContent) {
-      console.error(`[registry] stale: ${entries.length} metric files do not match registry.ts`);
+      console.error(`[registry] stale: ${entries.length} metric files do not match registry-source.ts`);
       console.error("[registry] fix: npm run build:registry --workspace=@stats47/data-configs");
       process.exit(1);
     }

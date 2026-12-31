@@ -5,7 +5,7 @@ export const treatmentRateCerebrovascularInpatient: MetricConfig = {
   "key": "treatment-rate-cerebrovascular-inpatient",
   "title": "脳血管疾患の受療率（入院）",
   "subtitle": "入院患者の受療率",
-  "description": "厚生労働省「患者調査」（2023年）の傷病分類別受療率（人口10万対）。脳血管疾患の受療率（入院）のデータ。",
+  "description": "厚生労働省「患者調査」の傷病分類別受療率（人口10万対）。脳血管疾患の受療率（入院）のデータ。",
   "unit": "人（人口10万対）",
   "category": "socialsecurity",
   "source": {
@@ -20,6 +20,98 @@ export const treatmentRateCerebrovascularInpatient: MetricConfig = {
     "displayName": "患者調査 第37表 傷病分類別受療率（脳血管疾患・入院）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004026105",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002837",
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002837"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313537",
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313537"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128697",
+        "cdCat01": "28",
+        "cdCat03": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128697"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027290",
+        "cdCat03": "28",
+        "cdCat01": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027290"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003070664",
+        "cdCat03": "28",
+        "cdCat01": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査 第37表 傷病分類別受療率（脳血管疾患・入院）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003070664"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
@@ -29,8 +121,14 @@ export const treatmentRateCerebrovascularInpatient: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "years": [
+      2008,
+      2011,
+      2014,
+      2017,
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "calculation": {

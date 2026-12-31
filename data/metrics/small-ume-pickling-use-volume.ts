@@ -1,0 +1,46 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const smallUmePicklingUseVolume: MetricConfig = {
+  "key": "small-ume-pickling-use-volume",
+  "title": "梅漬け用の小梅の量",
+  "description": "小梅のうち、梅干しや梅漬けの加工に向けた量。",
+  "unit": "t",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003409044",
+    "cdTab": "220",
+    "cdCat01": "0110",
+    "cdCat02": "120",
+    "displayName": "特産果樹生産動態等調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003409044"
+  },
+  "denominator": "none",
+  "surveyId": "special-fruit-production-survey",
+  "seriesEnd": {
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースの2007年より後の年は、値が0でない県が25に満たず、都道府県の順位にできない"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2002,
+    "to": 2006
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

@@ -21,8 +21,8 @@ const ENTITY_GRAIN = { prefecture: "prefecture", city: "municipality" };
 
 /** 指標の定義の本文から粒度を読む (TS を import せず、entities の配列だけを見る) */
 export function grainsOfMetricSource(text) {
-  const m = /["']?entities["']?:\s*\[([^\]]*)\]/.exec(text);
-  const entities = m ? m[1].split(",").map((s) => s.replace(/[\s"']/g, "")) : [];
+  // 年を補う出典 (supplementalSources) も entities を持ち、本体より先に書かれる。補う側は本体の一部なので、全部を合わせれば本体の粒度になる
+  const entities = [...text.matchAll(/["']?entities["']?:\s*\[([^\]]*)\]/g)].flatMap((m) => m[1].split(",").map((s) => s.replace(/[\s"']/g, "")));
   const grains = new Set(entities.map((e) => ENTITY_GRAIN[e]).filter(Boolean));
   // 家計調査の都道府県の値は県庁所在市の二人以上世帯の値で、県全体の値ではない
   if (/["']?kind["']?:\s*["']kakei-chousa["']/.test(text) && grains.delete("prefecture")) grains.add("capital-city");

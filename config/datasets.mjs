@@ -165,7 +165,7 @@ export const OUTSIDE_DATA = [
   { path: "packages/product-factory/src/channels/kindle/manuscripts/K-S1-17/data/facts.json", why: "generated", note: "自治体財政の本の数字 (local-finance-book.ts が照合済みの値から作る。原稿が引く)" },
   { path: "packages/product-factory/src/channels/kindle/manuscripts/K-S1-17/links.json", why: "generated", note: "自治体財政の本の章ごとの導線 (local-finance-book.ts が作る)" },
   { path: "packages/product-factory/kits/", why: "app", note: "note で売る設定フォルダの原本 (Claude Code の許可設定など。build-estat-kit.mjs が配布物に組み立てる)" },
-  { path: "packages/data-configs/src/registry.ts", why: "generated", note: "data/metrics から作る一覧 (build-registry.ts)" },
+  { path: "packages/data-configs/src/registry-source.ts", why: "generated", note: "data/metrics から作る一覧 (build-registry.ts)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-anim.json", why: "app", note: "地図カードの見本 (実際のカードの仕様は sns.buzz-map-specs)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-landlocked.json", why: "app", note: "地図カードの見本 (Studio のプレビューが import する)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-towns-villages.json", why: "app", note: "地図カードの見本" },
@@ -230,7 +230,7 @@ export const REGISTRIES = {
   },
   metrics: {
     description: "都道府県の指標 (METRICS_REGISTRY のキー)",
-    files: ["packages/data-configs/src/registry.ts"],
+    files: ["packages/data-configs/src/registry-source.ts"],
     between: ["AUTOGEN_IMPORTS_START", "AUTOGEN_IMPORTS_END"],
     pattern: "data/metrics/([a-z0-9][a-z0-9_-]*)\";$",
   },
@@ -1171,6 +1171,13 @@ export const DATASETS = [
       { field: "keys[]", to: "registry:metrics" },
       { field: "theme.defaultMetricKey", to: "registry:metrics" },
       { field: "notes.$keys", to: "municipalities.housing-survey-expansion", key: "keys[]" },
+    ],
+  }),
+  d("municipalities.survey-expansion", "data/municipalities/catalog/survey-expansion.json", "ledger", "data", "data", "経済センサス・商業統計・国勢調査・住宅・土地統計調査など、社会・人口統計体系以外の調査から足す市区町村指標 (足した回ごとの束と公開の状態・値が入らず待つ指標と理由・0 を除いて順位を付ける指標)。読み込みは packages/data-configs/src/geo-scope/municipality-survey-expansion.ts", {
+    schema: "config/schema/municipalities.survey-expansion.schema.json",
+    refs: [
+      { field: "batches.*.metricKeys[]", to: "registry:metrics" },
+      { field: "positiveOnlyKeys[]", to: "registry:metrics" },
     ],
   }),
   d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定と段階 (約 100 指標ずつ出す。外した指標の理由を excluded に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {

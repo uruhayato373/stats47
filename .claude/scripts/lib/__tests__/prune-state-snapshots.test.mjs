@@ -135,7 +135,7 @@ test("追跡中の日付名 state は必ず寿命 (policy / 恒久宣言 / basel
   const tracked = execFileSync(
     "git",
     ["ls-files", "-z", ".claude/state/metrics", "data/search-growth", ".claude/skills/analytics", "data"],
-    { cwd: root, encoding: "utf8" },
+    { cwd: root, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }, // data/ の一覧は指標の定義だけで 1MB (既定の上限) を超える
   )
     .split("\0")
     .filter(Boolean)

@@ -409,12 +409,14 @@ jobs:
           BEFORE: ${{ github.event.before }}
         run: |
           # push は before..after、見張り役・人の起動 (workflow_dispatch) は before が無いので squash の親と比べる
-          KEYS=$(node packages/ops/src/ci/plan-metric-ingest.mjs "$BEFORE" "$GITHUB_SHA")
-          echo "変えた指標の定義: ${KEYS:-(なし)}"
-          echo "keys=$KEYS" >> "$GITHUB_OUTPUT"
+          # 鍵の一覧はファイルで渡す。Linux は引数・環境変数 1 つを 128KB までしか受けず、約 1.2 万件 (465KB) だと次の段が起動できない
+          node packages/ops/src/ci/plan-metric-ingest.mjs "$BEFORE" "$GITHUB_SHA" > "$RUNNER_TEMP/metric-keys.txt"
+          COUNT=$(tr ',' '\n' < "$RUNNER_TEMP/metric-keys.txt" | grep -c . || true)
+          echo "変えた指標の定義: ${COUNT} 件"
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
 
       - name: Setup Node.js
-        if: steps.changed.outputs.keys != ''
+        if: steps.changed.outputs.count != '0'
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "22"
@@ -425,7 +427,7 @@ jobs:
         # key は cache-node-modules.yml / develop-quality-gate.yml と同一。restore だけで save しない
         # (build 中に node_modules へ書かれた生成物を共有キャッシュへ混ぜないため。温めるのは cache-node-modules.yml)。
         id: node-modules-cache
-        if: steps.changed.outputs.keys != ''
+        if: steps.changed.outputs.count != '0'
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
@@ -435,31 +437,31 @@ jobs:
           key: node-modules-${{ runner.os }}-node20-${{ hashFiles('package-lock.json') }}
 
       - name: Install dependencies
-        if: steps.changed.outputs.keys != '' && steps.node-modules-cache.outputs.cache-hit != 'true'
+        if: steps.changed.outputs.count != '0' && steps.node-modules-cache.outputs.cache-hit != 'true'
         run: npm ci
 
       - name: Keep metrics whose stored recipe differs
         id: plan
-        if: steps.changed.outputs.keys != ''
-        env:
-          KEYS: ${{ steps.changed.outputs.keys }}
+        if: steps.changed.outputs.count != '0'
         run: |
-          npx tsx packages/data-configs/scripts/page-data-batch.ts --select-only --metric "$KEYS" > /tmp/selection.json
+          npx tsx packages/data-configs/scripts/page-data-batch.ts --select-only --metric-file "$RUNNER_TEMP/metric-keys.txt" > /tmp/selection.json
           METRIC=$(node -e 'const s=require("/tmp/selection.json");process.stdout.write(s.reasons.filter((r)=>r.configHashChanged).map((r)=>r.key).join(","))')
           echo "取り込む指標: ${METRIC:-(なし。R2 の記録が今の設定と同じ)}"
-          echo "metric=$METRIC" >> "$GITHUB_OUTPUT"
+          # workflow_dispatch の入力は合計 65,535 文字まで。2026-12-18 に約 2,000 指標のキーを並べて HTTP 422
+          # (inputs are too large) で落ちた (run 50241807596)。長いときは metric を空で渡す。空は data-refresh.yml が
+          # 「設定の記録 (configHash) が R2 と違う有効な指標」と e-Stat 側で更新のあった表の指標を自分で選ぶ (変えた指標を含む上位集合)。
+          AUTO=false
+          if [ "${#METRIC}" -gt 60000 ]; then
+            echo "指標のキーが ${#METRIC} 文字で入力の上限に近いので、metric を空にして自動選択で起動する"
+            METRIC=""
+            AUTO=true
+          fi
+          { echo "metric=$METRIC"; echo "auto=$AUTO"; } >> "$GITHUB_OUTPUT"
 
       - name: Dispatch data-refresh.yml on main
-        if: steps.plan.outputs.metric != ''
+        if: steps.plan.outputs.metric != '' || steps.plan.outputs.auto == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
           METRIC: ${{ steps.plan.outputs.metric }}
         run: |
-          # workflow_dispatch の入力は合計 65,535 文字まで。2026-12-18 に約 2,000 指標のキーを並べて HTTP 422
-          # (inputs are too large) で落ちた (run 50241807596)。長いときは metric を空で渡す。空は data-refresh.yml が
-          # 「設定の記録 (configHash) が R2 と違う有効な指標」と e-Stat 側で更新のあった表の指標を自分で選ぶ (変えた指標を含む上位集合)。
-          if [ "${#METRIC}" -gt 60000 ]; then
-            echo "指標のキーが ${#METRIC} 文字で入力の上限に近いので、metric を空にして自動選択で起動する"
-            METRIC=""
-          fi
           gh workflow run data-refresh.yml --repo "$GITHUB_REPOSITORY" --ref main -f metric="$METRIC" -f dry_run=false -f snapshot_scope=auto

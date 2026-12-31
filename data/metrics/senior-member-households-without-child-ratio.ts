@@ -1,0 +1,50 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const seniorMemberHouseholdsWithoutChildRatio: MetricConfig = {
+  "key": "senior-member-households-without-child-ratio",
+  "title": "高齢者のいる世帯で子がいない割合",
+  "description": "住宅・土地統計調査の65歳以上の世帯員がいる主世帯のうち、子がいない世帯の割合。",
+  "note": "標本調査の推計値。分母は子がいる世帯と子がいない世帯の合計で、子の有無が分からない世帯は除く。不詳の割合が高い県があるので注意が要る。",
+  "unit": "％",
+  "category": "population",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004021845",
+    "cdCat01": "S1",
+    "cdCat02": "0",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "2"
+      ],
+      "denominatorCodes": [
+        "1",
+        "2"
+      ]
+    },
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004021845"
+  },
+  "denominator": "none",
+  "surveyId": "housing-land-survey",
+  "entities": ["prefecture", "city"],
+  "years": {
+    "from": 2023,
+    "to": 2023
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

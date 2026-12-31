@@ -1,0 +1,345 @@
+{
+  "statsDataId": "0004049045",
+  "title": "地域振興 市町村交付金",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(U002-r06-2-009)年度・地域",
+      "valueCount": 56,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "2023年度",
+          "unit": null
+        },
+        {
+          "code": "1002",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "1003",
+          "name": "東北",
+          "unit": null
+        },
+        {
+          "code": "1004",
+          "name": "関東",
+          "unit": null
+        },
+        {
+          "code": "1005",
+          "name": "中部",
+          "unit": null
+        },
+        {
+          "code": "1006",
+          "name": "近畿中国",
+          "unit": null
+        },
+        {
+          "code": "1007",
+          "name": "四国",
+          "unit": null
+        },
+        {
+          "code": "1008",
+          "name": "九州",
+          "unit": null
+        },
+        {
+          "code": "1009",
+          "name": "林野庁",
+          "unit": null
+        },
+        {
+          "code": "1010",
+          "name": "１北海道",
+          "unit": null
+        },
+        {
+          "code": "1011",
+          "name": "２青森",
+          "unit": null
+        },
+        {
+          "code": "1012",
+          "name": "３岩手",
+          "unit": null
+        },
+        {
+          "code": "1013",
+          "name": "４宮城",
+          "unit": null
+        },
+        {
+          "code": "1014",
+          "name": "５秋田",
+          "unit": null
+        },
+        {
+          "code": "1015",
+          "name": "６山形",
+          "unit": null
+        },
+        {
+          "code": "1016",
+          "name": "７福島",
+          "unit": null
+        },
+        {
+          "code": "1017",
+          "name": "８茨城",
+          "unit": null
+        },
+        {
+          "code": "1018",
+          "name": "９栃木",
+          "unit": null
+        },
+        {
+          "code": "1019",
+          "name": "10群馬",
+          "unit": null
+        },
+        {
+          "code": "1020",
+          "name": "11埼玉",
+          "unit": null
+        },
+        {
+          "code": "1021",
+          "name": "12千葉",
+          "unit": null
+        },
+        {
+          "code": "1022",
+          "name": "13東京",
+          "unit": null
+        },
+        {
+          "code": "1023",
+          "name": "14神奈川",
+          "unit": null
+        },
+        {
+          "code": "1024",
+          "name": "15新潟",
+          "unit": null
+        },
+        {
+          "code": "1025",
+          "name": "16富山",
+          "unit": null
+        },
+        {
+          "code": "1026",
+          "name": "17石川",
+          "unit": null
+        },
+        {
+          "code": "1027",
+          "name": "18福井",
+          "unit": null
+        },
+        {
+          "code": "1028",
+          "name": "19山梨",
+          "unit": null
+        },
+        {
+          "code": "1029",
+          "name": "20長野",
+          "unit": null
+        },
+        {
+          "code": "1030",
+          "name": "21岐阜",
+          "unit": null
+        },
+        {
+          "code": "1031",
+          "name": "22静岡",
+          "unit": null
+        },
+        {
+          "code": "1032",
+          "name": "23愛知",
+          "unit": null
+        },
+        {
+          "code": "1033",
+          "name": "24三重",
+          "unit": null
+        },
+        {
+          "code": "1034",
+          "name": "25滋賀",
+          "unit": null
+        },
+        {
+          "code": "1035",
+          "name": "26京都",
+          "unit": null
+        },
+        {
+          "code": "1036",
+          "name": "27大阪",
+          "unit": null
+        },
+        {
+          "code": "1037",
+          "name": "28兵庫",
+          "unit": null
+        },
+        {
+          "code": "1038",
+          "name": "29奈良",
+          "unit": null
+        },
+        {
+          "code": "1039",
+          "name": "30和歌山",
+          "unit": null
+        },
+        {
+          "code": "1040",
+          "name": "31鳥取",
+          "unit": null
+        },
+        {
+          "code": "1041",
+          "name": "32島根",
+          "unit": null
+        },
+        {
+          "code": "1042",
+          "name": "33岡山",
+          "unit": null
+        },
+        {
+          "code": "1043",
+          "name": "34広島",
+          "unit": null
+        },
+        {
+          "code": "1044",
+          "name": "35山口",
+          "unit": null
+        },
+        {
+          "code": "1045",
+          "name": "36徳島",
+          "unit": null
+        },
+        {
+          "code": "1046",
+          "name": "37香川",
+          "unit": null
+        },
+        {
+          "code": "1047",
+          "name": "38愛媛",
+          "unit": null
+        },
+        {
+          "code": "1048",
+          "name": "39高知",
+          "unit": null
+        },
+        {
+          "code": "1049",
+          "name": "40福岡",
+          "unit": null
+        },
+        {
+          "code": "1050",
+          "name": "41佐賀",
+          "unit": null
+        },
+        {
+          "code": "1051",
+          "name": "42長崎",
+          "unit": null
+        },
+        {
+          "code": "1052",
+          "name": "43熊本",
+          "unit": null
+        },
+        {
+          "code": "1053",
+          "name": "44大分",
+          "unit": null
+        },
+        {
+          "code": "1054",
+          "name": "45宮崎",
+          "unit": null
+        },
+        {
+          "code": "1055",
+          "name": "46鹿児島",
+          "unit": null
+        },
+        {
+          "code": "1056",
+          "name": "47沖縄",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(U002-k03-1-017)市町村交付金",
+      "valueCount": 9,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "交付金交付市町村数_その他",
+          "unit": "件"
+        },
+        {
+          "code": "1002",
+          "name": "交付金交付市町村数",
+          "unit": "件"
+        },
+        {
+          "code": "1003",
+          "name": "交付金総額_林野庁に所属する固定資産に対する交付金",
+          "unit": "千円"
+        },
+        {
+          "code": "1004",
+          "name": "交付金総額",
+          "unit": "千円"
+        },
+        {
+          "code": "1005",
+          "name": "国有林野_交付対象面積",
+          "unit": "ha"
+        },
+        {
+          "code": "1006",
+          "name": "国有林野_交付金額_その他",
+          "unit": "千円"
+        },
+        {
+          "code": "1007",
+          "name": "国有林野_交付金額",
+          "unit": "千円"
+        },
+        {
+          "code": "1008",
+          "name": "その他貸付資産_交付金額_林野庁に所属する固定資産に対する交付金",
+          "unit": "千円"
+        },
+        {
+          "code": "1009",
+          "name": "その他貸付資産_交付金額",
+          "unit": "千円"
+        }
+      ]
+    }
+  ]
+}

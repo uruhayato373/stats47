@@ -18,12 +18,102 @@ export const drugstoreStoreCount: MetricConfig = {
     "displayName": "商業動態統計調査",
     "url": "https://www.meti.go.jp/statistics/tyo/syoudou/",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003343986",
+        "cdCat01": "110",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003343986"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019,
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004013862",
+        "cdCat01": "0105200",
+        "cdCat02": "01040200",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004013862"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004010388",
+        "cdCat01": "0105200",
+        "cdCat02": "01040200",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004010388"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004009969",
+        "cdCat01": "0105200",
+        "cdCat02": "01040200",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004009969"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004026205",
+        "cdCat01": "0105200",
+        "cdCat02": "01040200",
+        "cdCat03": "01030100",
+        "timeScope": "annual",
+        "displayName": "商業動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026205"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2022,
-    "to": 2024,
+    "years": [
+      2014,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

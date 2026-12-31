@@ -1,0 +1,45 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const blackSoybeanHarvestVolume: MetricConfig = {
+  "key": "black-soybean-harvest-volume",
+  "title": "黒大豆の収穫量",
+  "description": "作物統計調査で調べた黒大豆の収穫量。",
+  "note": "乾燥子実をとるもの。値が無い県は、該当が無いか公表されていない。",
+  "unit": "t",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003008489",
+    "cdCat01": "003",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003008489"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "seriesEnd": {
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2006,
+    "to": 2006
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

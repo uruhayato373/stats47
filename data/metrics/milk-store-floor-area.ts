@@ -1,0 +1,56 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const milkStoreFloorArea: MetricConfig = {
+  "key": "milk-store-floor-area",
+  "title": "牛乳販売店の売場面積",
+  "description": "経済センサス‐活動調査で、主な事業が「牛乳小売業」の小売事業所の売場面積の合計。",
+  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。売場面積を調べない業態は含まない。",
+  "unit": "m²",
+  "category": "commercial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003403634",
+    "cdCat01": "350",
+    "cdCat02": "12550",
+    "displayName": "経済センサス-活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003403634"
+  },
+  "denominator": "none",
+  "surveyId": "economic-census-activity",
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "経済センサス‐活動調査の2021年の卸売・小売の表は細分類の値が一部の事業所にとどまり（全国計が小分類と大きく食い違う）、県どうしを比べられない"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2016,
+    "to": 2016
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "m²/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

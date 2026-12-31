@@ -1,0 +1,2205 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:vacant-detached-share-of-vacant-housing",
+      "kind": "ranking",
+      "key": "vacant-detached-share-of-vacant-housing",
+      "title": "空き家のうち一戸建ての割合",
+      "href": "/ranking/vacant-detached-share-of-vacant-housing",
+      "published": false
+    },
+    {
+      "id": "ranking:vacant-home-owning-household-ratio",
+      "kind": "ranking",
+      "key": "vacant-home-owning-household-ratio",
+      "title": "空き家を持つ世帯の割合",
+      "href": "/ranking/vacant-home-owning-household-ratio",
+      "published": false
+    },
+    {
+      "id": "ranking:vacant-houses-city",
+      "kind": "ranking",
+      "key": "vacant-houses-city",
+      "title": "空き家数",
+      "href": "/ranking/vacant-houses-city",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-housing-excluding-rental-sale-secondary",
+      "kind": "ranking",
+      "key": "vacant-housing-excluding-rental-sale-secondary",
+      "title": "賃貸・売却用及び二次的住宅を除く空き家",
+      "href": "/ranking/vacant-housing-excluding-rental-sale-secondary",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-housing-for-rent",
+      "kind": "ranking",
+      "key": "vacant-housing-for-rent",
+      "title": "賃貸用の空き家",
+      "href": "/ranking/vacant-housing-for-rent",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-housing-for-sale",
+      "kind": "ranking",
+      "key": "vacant-housing-for-sale",
+      "title": "売却用の空き家",
+      "href": "/ranking/vacant-housing-for-sale",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-housing-rate",
+      "kind": "ranking",
+      "key": "vacant-housing-rate",
+      "title": "空き家率",
+      "href": "/ranking/vacant-housing-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-housing-rate-excluding-rental-sale-secondary",
+      "kind": "ranking",
+      "key": "vacant-housing-rate-excluding-rental-sale-secondary",
+      "title": "賃貸・売却用及び二次的住宅を除く空き家率",
+      "href": "/ranking/vacant-housing-rate-excluding-rental-sale-secondary",
+      "published": false
+    },
+    {
+      "id": "ranking:vacant-housing-rate-for-rent",
+      "kind": "ranking",
+      "key": "vacant-housing-rate-for-rent",
+      "title": "賃貸用の空き家率",
+      "href": "/ranking/vacant-housing-rate-for-rent",
+      "published": false
+    },
+    {
+      "id": "ranking:vacant-housing-ratio",
+      "kind": "ranking",
+      "key": "vacant-housing-ratio",
+      "title": "空き家比率",
+      "href": "/ranking/vacant-housing-ratio",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-housing-secondary-residences",
+      "kind": "ranking",
+      "key": "vacant-housing-secondary-residences",
+      "title": "二次的住宅",
+      "href": "/ranking/vacant-housing-secondary-residences",
+      "published": true
+    },
+    {
+      "id": "ranking:vacant-rental-share-of-vacant-housing",
+      "kind": "ranking",
+      "key": "vacant-rental-share-of-vacant-housing",
+      "title": "空き家のうち賃貸用の空き家の割合",
+      "href": "/ranking/vacant-rental-share-of-vacant-housing",
+      "published": false
+    },
+    {
+      "id": "ranking:vacant-unused-share-of-vacant-housing",
+      "kind": "ranking",
+      "key": "vacant-unused-share-of-vacant-housing",
+      "title": "空き家のうち使い道が決まっていない空き家の割合",
+      "href": "/ranking/vacant-unused-share-of-vacant-housing",
+      "published": false
+    },
+    {
+      "id": "ranking:vaccination-recipients-disease",
+      "kind": "ranking",
+      "key": "vaccination-recipients-disease",
+      "title": "ＨＰＶワクチン定期予防接種者数（都道府県別）",
+      "href": "/ranking/vaccination-recipients-disease",
+      "published": true
+    },
+    {
+      "id": "ranking:vaccination-visit-patient-count",
+      "kind": "ranking",
+      "key": "vaccination-visit-patient-count",
+      "title": "予防接種で受診した人の数",
+      "href": "/ranking/vaccination-visit-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-cleaner-consumption-expenditure",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-consumption-expenditure",
+      "title": "電気掃除機消費支出額",
+      "href": "/ranking/vacuum-cleaner-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:vacuum-cleaner-consumption-quantity",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-consumption-quantity",
+      "title": "電気掃除機購入数量",
+      "href": "/ranking/vacuum-cleaner-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:vacuum-cleaner-ownership-per-1000-households",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-ownership-per-1000-households",
+      "title": "1000世帯当たりの掃除機の保有台数",
+      "href": "/ranking/vacuum-cleaner-ownership-per-1000-households",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-cleaner-price",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-price",
+      "title": "掃除機の価格",
+      "href": "/ranking/vacuum-cleaner-price",
+      "published": true
+    },
+    {
+      "id": "ranking:vacuum-equipment-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "vacuum-equipment-manufacturing-industry-employee-count",
+      "title": "真空装置・真空機器製造業の従業者数",
+      "href": "/ranking/vacuum-equipment-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-part-producer-establishment-count",
+      "kind": "ranking",
+      "key": "vacuum-equipment-part-producer-establishment-count",
+      "title": "真空装置・真空機器の部分品の生産事業所数",
+      "href": "/ranking/vacuum-equipment-part-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-equipment-part-shipment-value",
+      "kind": "ranking",
+      "key": "vacuum-equipment-part-shipment-value",
+      "title": "真空装置・真空機器の部分品の出荷額",
+      "href": "/ranking/vacuum-equipment-part-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:valley-terrain-rural-settlement-share",
+      "kind": "ranking",
+      "key": "valley-terrain-rural-settlement-share",
+      "title": "谷あいにある農業集落の割合",
+      "href": "/ranking/valley-terrain-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-accommodation-food-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-accommodation-food-census",
+      "title": "宿泊業・飲食サービス業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-accommodation-food-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-all-industries-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-all-industries-census",
+      "title": "働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-all-industries-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-construction-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-construction-census",
+      "title": "建設業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-construction-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-finance-insurance-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-finance-insurance-census",
+      "title": "金融業・保険業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-finance-insurance-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-information-communication-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-information-communication-census",
+      "title": "情報通信業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-information-communication-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-living-amusement-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-living-amusement-census",
+      "title": "生活関連サービス業・娯楽業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-living-amusement-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-manufacturing-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-manufacturing-census",
+      "title": "製造業で働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-manufacturing-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-medical-welfare-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-medical-welfare-census",
+      "title": "医療・福祉の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-medical-welfare-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-other-services-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-other-services-census",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-other-services-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-professional-technical-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-professional-technical-census",
+      "title": "学術研究・専門・技術サービス業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-professional-technical-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-real-estate-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-real-estate-census",
+      "title": "不動産業・物品賃貸業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-real-estate-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-transport-postal-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-transport-postal-census",
+      "title": "運輸業・郵便業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-transport-postal-census",
+      "published": false
+    },
+    {
+      "id": "ranking:value-added-per-worker-wholesale-retail-census",
+      "kind": "ranking",
+      "key": "value-added-per-worker-wholesale-retail-census",
+      "title": "卸売業・小売業の働く人1人当たりの付加価値額",
+      "href": "/ranking/value-added-per-worker-wholesale-retail-census",
+      "published": false
+    },
+    {
+      "id": "ranking:valve-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "valve-manufacturing-industry-employee-count",
+      "title": "弁（バルブ・コック）製造業の従業者数",
+      "href": "/ranking/valve-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:valvular-heart-disease-death-count",
+      "kind": "ranking",
+      "key": "valvular-heart-disease-death-count",
+      "title": "心臓弁膜症による死亡者数",
+      "href": "/ranking/valvular-heart-disease-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:vanilla-ice-cream-price",
+      "kind": "ranking",
+      "key": "vanilla-ice-cream-price",
+      "title": "バニラアイスクリームの価格",
+      "href": "/ranking/vanilla-ice-cream-price",
+      "published": true
+    },
+    {
+      "id": "ranking:vanity-washstand-household-ownership-rate",
+      "kind": "ranking",
+      "key": "vanity-washstand-household-ownership-rate",
+      "title": "洗髪できる洗面化粧台の普及率",
+      "href": "/ranking/vanity-washstand-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:vcr-ownership-all-households",
+      "kind": "ranking",
+      "key": "vcr-ownership-all-households",
+      "title": "ビデオテープレコーダ所有数量",
+      "href": "/ranking/vcr-ownership-all-households",
+      "published": true
+    },
+    {
+      "id": "ranking:vcr-price",
+      "kind": "ranking",
+      "key": "vcr-price",
+      "title": "ビデオデッキの価格",
+      "href": "/ranking/vcr-price",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-contract-work-entity-count",
+      "kind": "ranking",
+      "key": "vegetable-contract-work-entity-count",
+      "title": "野菜づくりの作業を請け負う農業経営体の数",
+      "href": "/ranking/vegetable-contract-work-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-cultivation-area",
+      "kind": "ranking",
+      "key": "vegetable-cultivation-area",
+      "title": "野菜作付面積 都道府県別合計（だいこん）",
+      "href": "/ranking/vegetable-cultivation-area",
+      "published": true
+    },
+    {
+      "id": "ranking:vegetable-growing-farm-entity-count",
+      "kind": "ranking",
+      "key": "vegetable-growing-farm-entity-count",
+      "title": "野菜を作る農業経営体の数",
+      "href": "/ranking/vegetable-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-intake-female-age-adjusted",
+      "kind": "ranking",
+      "key": "vegetable-intake-female-age-adjusted",
+      "title": "女性の野菜摂取量（年齢調整値）",
+      "href": "/ranking/vegetable-intake-female-age-adjusted",
+      "published": true
+    },
+    {
+      "id": "ranking:vegetable-intake-male-age-adjusted",
+      "kind": "ranking",
+      "key": "vegetable-intake-male-age-adjusted",
+      "title": "男性の野菜摂取量（年齢調整値）",
+      "href": "/ranking/vegetable-intake-male-age-adjusted",
+      "published": true
+    },
+    {
+      "id": "ranking:vegetable-juice-price",
+      "kind": "ranking",
+      "key": "vegetable-juice-price",
+      "title": "野菜ジュースの価格",
+      "href": "/ranking/vegetable-juice-price",
+      "published": true
+    },
+    {
+      "id": "ranking:vegetable-main-farm-entity-share",
+      "kind": "ranking",
+      "key": "vegetable-main-farm-entity-share",
+      "title": "野菜づくりが稼ぎ頭の農業経営体の割合",
+      "href": "/ranking/vegetable-main-farm-entity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-output-national-share",
+      "kind": "ranking",
+      "key": "vegetable-output-national-share",
+      "title": "野菜の産出額の全国シェア",
+      "href": "/ranking/vegetable-output-national-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-researcher-count",
+      "kind": "ranking",
+      "key": "vegetable-researcher-count",
+      "title": "野菜を担当する公設試験場の研究者数",
+      "href": "/ranking/vegetable-researcher-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "vegetable-retail-goods-seller-count",
+      "title": "野菜を売る店の数",
+      "href": "/ranking/vegetable-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-seaweed-tsukudani-consumption-expenditure",
+      "kind": "ranking",
+      "key": "vegetable-seaweed-tsukudani-consumption-expenditure",
+      "title": "他の野菜・海藻のつくだ煮消費支出額",
+      "href": "/ranking/vegetable-seaweed-tsukudani-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:vegetable-share-of-agricultural-output",
+      "kind": "ranking",
+      "key": "vegetable-share-of-agricultural-output",
+      "title": "農業産出額に占める野菜の割合",
+      "href": "/ranking/vegetable-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-wholesale-establishments",
+      "kind": "ranking",
+      "key": "vegetable-wholesale-establishments",
+      "title": "野菜の卸売事業所の数",
+      "href": "/ranking/vegetable-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-wholesale-sales",
+      "kind": "ranking",
+      "key": "vegetable-wholesale-sales",
+      "title": "野菜の卸売の年間販売額",
+      "href": "/ranking/vegetable-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetable-wholesale-workers",
+      "kind": "ranking",
+      "key": "vegetable-wholesale-workers",
+      "title": "野菜の卸売事業所で働く人の数",
+      "href": "/ranking/vegetable-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetables-fruits-seaborne-cargo",
+      "kind": "ranking",
+      "key": "vegetables-fruits-seaborne-cargo",
+      "title": "野菜・果物の海上出入貨物量",
+      "href": "/ranking/vegetables-fruits-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetables-retail-item-sales",
+      "kind": "ranking",
+      "key": "vegetables-retail-item-sales",
+      "title": "野菜の小売販売額",
+      "href": "/ranking/vegetables-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetables-seaweed-group-consumption-expenditure",
+      "kind": "ranking",
+      "key": "vegetables-seaweed-group-consumption-expenditure",
+      "title": "野菜・海藻消費支出額",
+      "href": "/ranking/vegetables-seaweed-group-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:vehicle-body-trailer-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "vehicle-body-trailer-manufacturing-industry-employee-count",
+      "title": "自動車の車体・トレーラー製造業の従業者数",
+      "href": "/ranking/vehicle-body-trailer-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-diesel-consumption",
+      "kind": "ranking",
+      "key": "vehicle-diesel-consumption",
+      "title": "自動車が使う軽油の量",
+      "href": "/ranking/vehicle-diesel-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-distance-all",
+      "kind": "ranking",
+      "key": "vehicle-distance-all",
+      "title": "自動車の走行距離の合計",
+      "href": "/ranking/vehicle-distance-all",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-distance-bus",
+      "kind": "ranking",
+      "key": "vehicle-distance-bus",
+      "title": "バスの走行距離の合計",
+      "href": "/ranking/vehicle-distance-bus",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-distance-passenger-car",
+      "kind": "ranking",
+      "key": "vehicle-distance-passenger-car",
+      "title": "乗用車の走行距離の合計",
+      "href": "/ranking/vehicle-distance-passenger-car",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-distance-private-hybrid",
+      "kind": "ranking",
+      "key": "vehicle-distance-private-hybrid",
+      "title": "自家用ハイブリッド乗用車の走行距離の合計",
+      "href": "/ranking/vehicle-distance-private-hybrid",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-distance-small-truck",
+      "kind": "ranking",
+      "key": "vehicle-distance-small-truck",
+      "title": "小型貨物車の走行距離の合計",
+      "href": "/ranking/vehicle-distance-small-truck",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-distance-standard-truck",
+      "kind": "ranking",
+      "key": "vehicle-distance-standard-truck",
+      "title": "普通貨物車の走行距離の合計",
+      "href": "/ranking/vehicle-distance-standard-truck",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-driver-count",
+      "kind": "ranking",
+      "key": "vehicle-driver-count",
+      "title": "トラック・バス・タクシーなどの運転手の人数",
+      "href": "/ranking/vehicle-driver-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-gasoline-consumption",
+      "kind": "ranking",
+      "key": "vehicle-gasoline-consumption",
+      "title": "自動車が使うガソリンの量",
+      "href": "/ranking/vehicle-gasoline-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:vehicle-kilometers-traveled",
+      "kind": "ranking",
+      "key": "vehicle-kilometers-traveled",
+      "title": "自動車走行台キロ",
+      "href": "/ranking/vehicle-kilometers-traveled",
+      "published": true
+    },
+    {
+      "id": "ranking:vehicle-lpg-consumption",
+      "kind": "ranking",
+      "key": "vehicle-lpg-consumption",
+      "title": "自動車が使うLPGの量",
+      "href": "/ranking/vehicle-lpg-consumption",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-retail-establishments",
+      "kind": "ranking",
+      "key": "vending-machine-retail-establishments",
+      "title": "自動販売機で売る事業所の数",
+      "href": "/ranking/vending-machine-retail-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-retail-sales",
+      "kind": "ranking",
+      "key": "vending-machine-retail-sales",
+      "title": "自動販売機で売る事業所の年間販売額",
+      "href": "/ranking/vending-machine-retail-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:vending-machine-retail-workers",
+      "kind": "ranking",
+      "key": "vending-machine-retail-workers",
+      "title": "自動販売機で売る事業所で働く人の数",
+      "href": "/ranking/vending-machine-retail-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:venison-loin-sales-volume",
+      "kind": "ranking",
+      "key": "venison-loin-sales-volume",
+      "title": "シカのロース肉の販売量",
+      "href": "/ranking/venison-loin-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:venison-loin-unit-price",
+      "kind": "ranking",
+      "key": "venison-loin-unit-price",
+      "title": "シカのロース肉の販売単価",
+      "href": "/ranking/venison-loin-unit-price",
+      "published": false
+    },
+    {
+      "id": "ranking:venison-sales-volume",
+      "kind": "ranking",
+      "key": "venison-sales-volume",
+      "title": "食肉として販売されたシカ肉の量",
+      "href": "/ranking/venison-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:venison-thigh-sales-volume",
+      "kind": "ranking",
+      "key": "venison-thigh-sales-volume",
+      "title": "シカのモモ肉の販売量",
+      "href": "/ranking/venison-thigh-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:venison-thigh-unit-price",
+      "kind": "ranking",
+      "key": "venison-thigh-unit-price",
+      "title": "シカのモモ肉の販売単価",
+      "href": "/ranking/venison-thigh-unit-price",
+      "published": false
+    },
+    {
+      "id": "ranking:venison-unit-price",
+      "kind": "ranking",
+      "key": "venison-unit-price",
+      "title": "シカ肉の販売単価",
+      "href": "/ranking/venison-unit-price",
+      "published": false
+    },
+    {
+      "id": "ranking:venue-rental-revenue",
+      "kind": "ranking",
+      "key": "venue-rental-revenue",
+      "title": "劇場・ホールなどの貸し出し収入",
+      "href": "/ranking/venue-rental-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:very-large-retail-location-count",
+      "kind": "ranking",
+      "key": "very-large-retail-location-count",
+      "title": "売場面積1万㎡以上の大型商業施設の数",
+      "href": "/ranking/very-large-retail-location-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vet-fee-consumption-expenditure",
+      "kind": "ranking",
+      "key": "vet-fee-consumption-expenditure",
+      "title": "動物病院代消費支出額",
+      "href": "/ranking/vet-fee-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:veterinarian-annual-income",
+      "kind": "ranking",
+      "key": "veterinarian-annual-income",
+      "title": "獣医師の平均年収",
+      "href": "/ranking/veterinarian-annual-income",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinarian-worker-count",
+      "kind": "ranking",
+      "key": "veterinarian-worker-count",
+      "title": "獣医師の人数",
+      "href": "/ranking/veterinarian-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-clinic-sales",
+      "kind": "ranking",
+      "key": "veterinary-clinic-sales",
+      "title": "動物病院などの獣医業の年間売上高",
+      "href": "/ranking/veterinary-clinic-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-fee",
+      "kind": "ranking",
+      "key": "veterinary-fee",
+      "title": "獣医代",
+      "href": "/ranking/veterinary-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-practice-employee-count",
+      "kind": "ranking",
+      "key": "veterinary-practice-employee-count",
+      "title": "動物病院などの獣医業の従業者数",
+      "href": "/ranking/veterinary-practice-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:veterinary-practice-establishment-count",
+      "kind": "ranking",
+      "key": "veterinary-practice-establishment-count",
+      "title": "動物病院などの獣医業の事業所数",
+      "href": "/ranking/veterinary-practice-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vhs-tape-3pack-price",
+      "kind": "ranking",
+      "key": "vhs-tape-3pack-price",
+      "title": "VHSビデオテープの価格",
+      "href": "/ranking/vhs-tape-3pack-price",
+      "published": false
+    },
+    {
+      "id": "ranking:vice-governor-salary-prefecture",
+      "kind": "ranking",
+      "key": "vice-governor-salary-prefecture",
+      "title": "副知事 給料月額",
+      "href": "/ranking/vice-governor-salary-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:video-camera-ownership-multi-person-households",
+      "kind": "ranking",
+      "key": "video-camera-ownership-multi-person-households",
+      "title": "ビデオカメラ所有数量",
+      "href": "/ranking/video-camera-ownership-multi-person-households",
+      "published": true
+    },
+    {
+      "id": "ranking:video-camera-price",
+      "kind": "ranking",
+      "key": "video-camera-price",
+      "title": "ビデオカメラの価格",
+      "href": "/ranking/video-camera-price",
+      "published": false
+    },
+    {
+      "id": "ranking:video-content-via-pc-user-rate",
+      "kind": "ranking",
+      "key": "video-content-via-pc-user-rate",
+      "title": "動画や音声をパソコンで楽しむ人の割合",
+      "href": "/ranking/video-content-via-pc-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-content-via-smartphone-user-rate",
+      "kind": "ranking",
+      "key": "video-content-via-smartphone-user-rate",
+      "title": "動画や音声をスマートフォンで楽しむ人の割合",
+      "href": "/ranking/video-content-via-smartphone-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-content-via-tablet-user-rate",
+      "kind": "ranking",
+      "key": "video-content-via-tablet-user-rate",
+      "title": "動画や音声をタブレット型端末で楽しむ人の割合",
+      "href": "/ranking/video-content-via-tablet-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-game-console-household-ownership-rate",
+      "kind": "ranking",
+      "key": "video-game-console-household-ownership-rate",
+      "title": "テレビゲーム機の普及率",
+      "href": "/ranking/video-game-console-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-game-software-price",
+      "kind": "ranking",
+      "key": "video-game-software-price",
+      "title": "ゲームソフトの価格",
+      "href": "/ranking/video-game-software-price",
+      "published": true
+    },
+    {
+      "id": "ranking:video-production-distribution-employee-count",
+      "kind": "ranking",
+      "key": "video-production-distribution-employee-count",
+      "title": "映画・テレビ番組などの映像制作・配給業の従業者数",
+      "href": "/ranking/video-production-distribution-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:video-production-distribution-establishment-count",
+      "kind": "ranking",
+      "key": "video-production-distribution-establishment-count",
+      "title": "映画・テレビ番組などの映像制作・配給業の事業所数",
+      "href": "/ranking/video-production-distribution-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:video-production-headquartered-company-count",
+      "kind": "ranking",
+      "key": "video-production-headquartered-company-count",
+      "title": "映画・テレビ番組などの映像制作・配給会社の本社数",
+      "href": "/ranking/video-production-headquartered-company-count",
+      "published": false
+    },
+    {
+      "id": "ranking:video-purpose-anytime-anywhere-rate",
+      "kind": "ranking",
+      "key": "video-purpose-anytime-anywhere-rate",
+      "title": "好きな時と場所で見たくて動画配信を使う人の割合",
+      "href": "/ranking/video-purpose-anytime-anywhere-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-purpose-favorite-artist-rate",
+      "kind": "ranking",
+      "key": "video-purpose-favorite-artist-rate",
+      "title": "好きなアーティストの動画を見る人の割合",
+      "href": "/ranking/video-purpose-favorite-artist-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-purpose-missed-program-rate",
+      "kind": "ranking",
+      "key": "video-purpose-missed-program-rate",
+      "title": "見逃した番組をネットで見る人の割合",
+      "href": "/ranking/video-purpose-missed-program-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-purpose-trending-rate",
+      "kind": "ranking",
+      "key": "video-purpose-trending-rate",
+      "title": "話題の動画や番組をネットで見る人の割合",
+      "href": "/ranking/video-purpose-trending-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-purpose-web-exclusive-rate",
+      "kind": "ranking",
+      "key": "video-purpose-web-exclusive-rate",
+      "title": "特定サイト限定の動画を見る人の割合",
+      "href": "/ranking/video-purpose-web-exclusive-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-recorder-consumption-expenditure",
+      "kind": "ranking",
+      "key": "video-recorder-consumption-expenditure",
+      "title": "ビデオレコーダー・プレイヤー消費支出額",
+      "href": "/ranking/video-recorder-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:video-recorder-consumption-quantity",
+      "kind": "ranking",
+      "key": "video-recorder-consumption-quantity",
+      "title": "ビデオレコーダー・プレイヤー購入数量",
+      "href": "/ranking/video-recorder-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:video-recorder-ownership-two-or-more-person-households",
+      "kind": "ranking",
+      "key": "video-recorder-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）",
+      "href": "/ranking/video-recorder-ownership-two-or-more-person-households",
+      "published": true
+    },
+    {
+      "id": "ranking:video-recorder-price",
+      "kind": "ranking",
+      "key": "video-recorder-price",
+      "title": "録画機（レコーダー）の価格",
+      "href": "/ranking/video-recorder-price",
+      "published": false
+    },
+    {
+      "id": "ranking:video-rental-establishments",
+      "kind": "ranking",
+      "key": "video-rental-establishments",
+      "title": "CD・DVDなど音楽・映像ソフトのレンタル店の数",
+      "href": "/ranking/video-rental-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:video-rental-fee",
+      "kind": "ranking",
+      "key": "video-rental-fee",
+      "title": "ビデオソフトのレンタル料",
+      "href": "/ranking/video-rental-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:video-rental-sales",
+      "kind": "ranking",
+      "key": "video-rental-sales",
+      "title": "CD・DVDなど音楽・映像ソフトのレンタル店の年間売上高",
+      "href": "/ranking/video-rental-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:video-rental-workers",
+      "kind": "ranking",
+      "key": "video-rental-workers",
+      "title": "CD・DVDなど音楽・映像ソフトのレンタル店で働く人の数",
+      "href": "/ranking/video-rental-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:video-sharing-live-viewer-rate",
+      "kind": "ranking",
+      "key": "video-sharing-live-viewer-rate",
+      "title": "ライブ配信の動画共有サービスを見る人の割合",
+      "href": "/ranking/video-sharing-live-viewer-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-sharing-on-demand-viewer-rate",
+      "kind": "ranking",
+      "key": "video-sharing-on-demand-viewer-rate",
+      "title": "投稿型の動画共有サービスを見る人の割合",
+      "href": "/ranking/video-sharing-on-demand-viewer-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-sharing-site-user-rate",
+      "kind": "ranking",
+      "key": "video-sharing-site-user-rate",
+      "title": "動画投稿・共有サイトを使う人の割合",
+      "href": "/ranking/video-sharing-site-user-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:video-tape-price",
+      "kind": "ranking",
+      "key": "video-tape-price",
+      "title": "ビデオテープの価格",
+      "href": "/ranking/video-tape-price",
+      "published": false
+    },
+    {
+      "id": "ranking:vietnamese-guest-nights",
+      "kind": "ranking",
+      "key": "vietnamese-guest-nights",
+      "title": "ベトナムからの延べ宿泊者数",
+      "href": "/ranking/vietnamese-guest-nights",
+      "published": false
+    },
+    {
+      "id": "ranking:villa-dwelling-rate",
+      "kind": "ranking",
+      "key": "villa-dwelling-rate",
+      "title": "別荘の割合",
+      "href": "/ranking/villa-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:vinegar-consumption-expenditure",
+      "kind": "ranking",
+      "key": "vinegar-consumption-expenditure",
+      "title": "酢消費支出額",
+      "href": "/ranking/vinegar-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:vinegar-consumption-quantity",
+      "kind": "ranking",
+      "key": "vinegar-consumption-quantity",
+      "title": "酢消費量",
+      "href": "/ranking/vinegar-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:vinegar-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "vinegar-manufacturing-industry-employee-count",
+      "title": "食酢製造業の従業者数",
+      "href": "/ranking/vinegar-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vinegar-price",
+      "kind": "ranking",
+      "key": "vinegar-price",
+      "title": "酢の価格",
+      "href": "/ranking/vinegar-price",
+      "published": true
+    },
+    {
+      "id": "ranking:vinegar-shipment-value",
+      "kind": "ranking",
+      "key": "vinegar-shipment-value",
+      "title": "食酢の出荷額",
+      "href": "/ranking/vinegar-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:violence-incidents",
+      "kind": "ranking",
+      "key": "violence-incidents",
+      "title": "都道府県別暴力行為発生件数",
+      "href": "/ranking/violence-incidents",
+      "published": true
+    },
+    {
+      "id": "ranking:violent-crime-arrestees",
+      "kind": "ranking",
+      "key": "violent-crime-arrestees",
+      "title": "粗暴犯検挙人員",
+      "href": "/ranking/violent-crime-arrestees",
+      "published": true
+    },
+    {
+      "id": "ranking:violent-crime-clearance-count",
+      "kind": "ranking",
+      "key": "violent-crime-clearance-count",
+      "title": "粗暴犯検挙件数",
+      "href": "/ranking/violent-crime-clearance-count",
+      "published": true
+    },
+    {
+      "id": "ranking:violent-crime-per-100k",
+      "kind": "ranking",
+      "key": "violent-crime-per-100k",
+      "title": "粗暴犯認知件数",
+      "href": "/ranking/violent-crime-per-100k",
+      "published": true
+    },
+    {
+      "id": "ranking:viral-hepatitis-death-count",
+      "kind": "ranking",
+      "key": "viral-hepatitis-death-count",
+      "title": "ウイルス性肝炎による死亡者数",
+      "href": "/ranking/viral-hepatitis-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:viral-skin-infection-average-length-of-stay",
+      "kind": "ranking",
+      "key": "viral-skin-infection-average-length-of-stay",
+      "title": "皮膚や粘膜に症状が出るウイルス感染症の平均在院日数",
+      "href": "/ranking/viral-skin-infection-average-length-of-stay",
+      "published": false
+    },
+    {
+      "id": "ranking:visit-rate-american-visitors",
+      "kind": "ranking",
+      "key": "visit-rate-american-visitors",
+      "title": "訪日米国人旅行者の訪問率",
+      "href": "/ranking/visit-rate-american-visitors",
+      "published": false
+    },
+    {
+      "id": "ranking:visit-rate-chinese-visitors",
+      "kind": "ranking",
+      "key": "visit-rate-chinese-visitors",
+      "title": "訪日中国人旅行者の訪問率",
+      "href": "/ranking/visit-rate-chinese-visitors",
+      "published": false
+    },
+    {
+      "id": "ranking:visit-rate-korean-visitors",
+      "kind": "ranking",
+      "key": "visit-rate-korean-visitors",
+      "title": "訪日韓国人旅行者の訪問率",
+      "href": "/ranking/visit-rate-korean-visitors",
+      "published": false
+    },
+    {
+      "id": "ranking:visit-rate-taiwanese-visitors",
+      "kind": "ranking",
+      "key": "visit-rate-taiwanese-visitors",
+      "title": "訪日台湾人旅行者の訪問率",
+      "href": "/ranking/visit-rate-taiwanese-visitors",
+      "published": false
+    },
+    {
+      "id": "ranking:visiting-foreigner-suspect-received-count",
+      "kind": "ranking",
+      "key": "visiting-foreigner-suspect-received-count",
+      "title": "来日外国人の被疑事件の受理人員",
+      "href": "/ranking/visiting-foreigner-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:visual-impairment-teachers-public",
+      "kind": "ranking",
+      "key": "visual-impairment-teachers-public",
+      "title": "視覚障害担当教員数",
+      "href": "/ranking/visual-impairment-teachers-public",
+      "published": true
+    },
+    {
+      "id": "ranking:visually-impaired-massage-practitioner-rate",
+      "kind": "ranking",
+      "key": "visually-impaired-massage-practitioner-rate",
+      "title": "目が見えないあん摩マッサージ指圧師の割合",
+      "href": "/ranking/visually-impaired-massage-practitioner-rate",
+      "published": true
+    },
+    {
+      "id": "ranking:vitamin-b-preparation-price",
+      "kind": "ranking",
+      "key": "vitamin-b-preparation-price",
+      "title": "ビタミン主薬製剤の価格",
+      "href": "/ranking/vitamin-b-preparation-price",
+      "published": true
+    },
+    {
+      "id": "ranking:vitamin-health-supplement-medicine-price",
+      "kind": "ranking",
+      "key": "vitamin-health-supplement-medicine-price",
+      "title": "ビタミン含有保健剤の価格",
+      "href": "/ranking/vitamin-health-supplement-medicine-price",
+      "published": true
+    },
+    {
+      "id": "ranking:vitamin-supplement-drug-price",
+      "kind": "ranking",
+      "key": "vitamin-supplement-drug-price",
+      "title": "ビタミン剤の価格",
+      "href": "/ranking/vitamin-supplement-drug-price",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-adhesive-tape-dryer-count",
+      "kind": "ranking",
+      "key": "voc-adhesive-tape-dryer-count",
+      "title": "揮発性有機化合物（VOC）を出す粘着テープなどの接着乾燥施設の数",
+      "href": "/ranking/voc-adhesive-tape-dryer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-bonding-dryer-count",
+      "kind": "ranking",
+      "key": "voc-bonding-dryer-count",
+      "title": "揮発性有機化合物（VOC）を出す接着の乾燥施設の数",
+      "href": "/ranking/voc-bonding-dryer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-concentration-measurement-count",
+      "kind": "ranking",
+      "key": "voc-concentration-measurement-count",
+      "title": "揮発性有機化合物（VOC）の濃度の測定件数",
+      "href": "/ranking/voc-concentration-measurement-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-emission-facility-count",
+      "kind": "ranking",
+      "key": "voc-emission-facility-count",
+      "title": "揮発性有機化合物を排出する施設の数",
+      "href": "/ranking/voc-emission-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-facility-establishment-count",
+      "kind": "ranking",
+      "key": "voc-facility-establishment-count",
+      "title": "揮発性有機化合物（VOC）を出す施設がある工場・事業場の数",
+      "href": "/ranking/voc-facility-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-gravure-printing-dryer-count",
+      "kind": "ranking",
+      "key": "voc-gravure-printing-dryer-count",
+      "title": "揮発性有機化合物（VOC）を出すグラビア印刷の乾燥施設の数",
+      "href": "/ranking/voc-gravure-printing-dryer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-painting-dryer-count",
+      "kind": "ranking",
+      "key": "voc-painting-dryer-count",
+      "title": "揮発性有機化合物（VOC）を出す塗装の乾燥施設の数",
+      "href": "/ranking/voc-painting-dryer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:voc-painting-facility-count",
+      "kind": "ranking",
+      "key": "voc-painting-facility-count",
+      "title": "揮発性有機化合物（VOC）を出す塗装施設の数",
+      "href": "/ranking/voc-painting-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-college-capacity-fill-rate",
+      "kind": "ranking",
+      "key": "vocational-college-capacity-fill-rate",
+      "title": "専門学校の入学定員の充足率",
+      "href": "/ranking/vocational-college-capacity-fill-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-college-count",
+      "kind": "ranking",
+      "key": "vocational-college-count",
+      "title": "専門学校の数",
+      "href": "/ranking/vocational-college-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-college-entrants",
+      "kind": "ranking",
+      "key": "vocational-college-entrants",
+      "title": "専門学校の入学者数",
+      "href": "/ranking/vocational-college-entrants",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-college-entrants-with-university-degree",
+      "kind": "ranking",
+      "key": "vocational-college-entrants-with-university-degree",
+      "title": "大学や短大を出て専門学校に入る人の数",
+      "href": "/ranking/vocational-college-entrants-with-university-degree",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-college-graduates",
+      "kind": "ranking",
+      "key": "vocational-college-graduates",
+      "title": "専門学校の卒業者数",
+      "href": "/ranking/vocational-college-graduates",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-education-support-employee-count",
+      "kind": "ranking",
+      "key": "vocational-education-support-employee-count",
+      "title": "職業訓練校などの職業・教育支援施設（民営）で働く人の数",
+      "href": "/ranking/vocational-education-support-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-education-support-establishment-count",
+      "kind": "ranking",
+      "key": "vocational-education-support-establishment-count",
+      "title": "職業訓練校などの職業・教育支援施設（民営）の数",
+      "href": "/ranking/vocational-education-support-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-education-support-facility-revenue",
+      "kind": "ranking",
+      "key": "vocational-education-support-facility-revenue",
+      "title": "職業訓練校などの職業・教育支援施設の収入額",
+      "href": "/ranking/vocational-education-support-facility-revenue",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-school-consumption-expenditure",
+      "kind": "ranking",
+      "key": "vocational-school-consumption-expenditure",
+      "title": "専修学校消費支出額",
+      "href": "/ranking/vocational-school-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-education-cost-per-student",
+      "kind": "ranking",
+      "key": "vocational-school-education-cost-per-student",
+      "title": "在学者1人当たり学校教育費",
+      "href": "/ranking/vocational-school-education-cost-per-student",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-employee-count",
+      "kind": "ranking",
+      "key": "vocational-school-employee-count",
+      "title": "専修学校・各種学校（公立を除く）で働く人の数",
+      "href": "/ranking/vocational-school-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-school-running-cost-prefecture",
+      "kind": "ranking",
+      "key": "vocational-school-running-cost-prefecture",
+      "title": "職業能力開発校の運営費",
+      "href": "/ranking/vocational-school-running-cost-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-school-students-agriculture-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-agriculture-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-agriculture-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-business-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-business-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-business-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-clothing-home-economics-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-clothing-home-economics-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-clothing-home-economics-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-culture-liberal-arts-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-culture-liberal-arts-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-culture-liberal-arts-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-education-welfare-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-education-welfare-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-education-welfare-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-general-course",
+      "kind": "ranking",
+      "key": "vocational-school-students-general-course",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-general-course",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-hygiene-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-hygiene-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-hygiene-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-industry-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-industry-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-industry-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-medical-related",
+      "kind": "ranking",
+      "key": "vocational-school-students-medical-related",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-medical-related",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-specialized-course",
+      "kind": "ranking",
+      "key": "vocational-school-students-specialized-course",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-specialized-course",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-students-upper-secondary-course",
+      "kind": "ranking",
+      "key": "vocational-school-students-upper-secondary-course",
+      "title": "専修学校生徒数",
+      "href": "/ranking/vocational-school-students-upper-secondary-course",
+      "published": true
+    },
+    {
+      "id": "ranking:vocational-school-tuition-fee",
+      "kind": "ranking",
+      "key": "vocational-school-tuition-fee",
+      "title": "専門学校の授業料",
+      "href": "/ranking/vocational-school-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:vocational-training-expenses-prefecture",
+      "kind": "ranking",
+      "key": "vocational-training-expenses-prefecture",
+      "title": "職業訓練費",
+      "href": "/ranking/vocational-training-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-auto-insurance-claims-paid-amount",
+      "kind": "ranking",
+      "key": "voluntary-auto-insurance-claims-paid-amount",
+      "title": "任意自動車保険保険金支払金額",
+      "href": "/ranking/voluntary-auto-insurance-claims-paid-amount",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-auto-insurance-claims-paid-count",
+      "kind": "ranking",
+      "key": "voluntary-auto-insurance-claims-paid-count",
+      "title": "任意自動車保険保険金支払件数",
+      "href": "/ranking/voluntary-auto-insurance-claims-paid-count",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-auto-insurance-contract-vehicles",
+      "kind": "ranking",
+      "key": "voluntary-auto-insurance-contract-vehicles",
+      "title": "任意自動車保険契約台数",
+      "href": "/ranking/voluntary-auto-insurance-contract-vehicles",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-auto-insurance-penetration-passenger-injury",
+      "kind": "ranking",
+      "key": "voluntary-auto-insurance-penetration-passenger-injury",
+      "title": "任意自動車保険普及率",
+      "href": "/ranking/voluntary-auto-insurance-penetration-passenger-injury",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-auto-insurance-premiums",
+      "kind": "ranking",
+      "key": "voluntary-auto-insurance-premiums",
+      "title": "任意自動車保険契約保険料",
+      "href": "/ranking/voluntary-auto-insurance-premiums",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-car-insurance-rate-bodily-injury",
+      "kind": "ranking",
+      "key": "voluntary-car-insurance-rate-bodily-injury",
+      "title": "任意自動車保険普及率",
+      "href": "/ranking/voluntary-car-insurance-rate-bodily-injury",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-car-insurance-rate-property",
+      "kind": "ranking",
+      "key": "voluntary-car-insurance-rate-property",
+      "title": "任意自動車保険普及率",
+      "href": "/ranking/voluntary-car-insurance-rate-property",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-car-insurance-rate-vehicle",
+      "kind": "ranking",
+      "key": "voluntary-car-insurance-rate-vehicle",
+      "title": "任意自動車保険普及率",
+      "href": "/ranking/voluntary-car-insurance-rate-vehicle",
+      "published": true
+    },
+    {
+      "id": "ranking:voluntary-marketed-rice-farm-gate-price",
+      "kind": "ranking",
+      "key": "voluntary-marketed-rice-farm-gate-price",
+      "title": "自主流通米（玄米）の農家の販売価格",
+      "href": "/ranking/voluntary-marketed-rice-farm-gate-price",
+      "published": false
+    },
+    {
+      "id": "ranking:voluntary-surrender-case-suspect-count",
+      "kind": "ranking",
+      "key": "voluntary-surrender-case-suspect-count",
+      "title": "自首がきっかけの事件の人員",
+      "href": "/ranking/voluntary-surrender-case-suspect-count",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-annual-participation-rate-10plus",
+      "kind": "ranking",
+      "key": "volunteer-activity-annual-participation-rate-10plus",
+      "title": "ボランティア活動の年間行動者率",
+      "href": "/ranking/volunteer-activity-annual-participation-rate-10plus",
+      "published": true
+    },
+    {
+      "id": "ranking:volunteer-activity-annual-participation-rate-10plus-female",
+      "kind": "ranking",
+      "key": "volunteer-activity-annual-participation-rate-10plus-female",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-annual-participation-rate-10plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-annual-participation-rate-10plus-male",
+      "kind": "ranking",
+      "key": "volunteer-activity-annual-participation-rate-10plus-male",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-annual-participation-rate-10plus-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-annual-participation-rate-15plus",
+      "kind": "ranking",
+      "key": "volunteer-activity-annual-participation-rate-15plus",
+      "title": "ボランティア活動の年間行動者率",
+      "href": "/ranking/volunteer-activity-annual-participation-rate-15plus",
+      "published": true
+    },
+    {
+      "id": "ranking:volunteer-activity-international-cooperation-15plus",
+      "kind": "ranking",
+      "key": "volunteer-activity-international-cooperation-15plus",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-international-cooperation-15plus",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-international-cooperation-15plus-female",
+      "kind": "ranking",
+      "key": "volunteer-activity-international-cooperation-15plus-female",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-international-cooperation-15plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-international-cooperation-15plus-male",
+      "kind": "ranking",
+      "key": "volunteer-activity-international-cooperation-15plus-male",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-international-cooperation-15plus-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-annual-days-community-building",
+      "kind": "ranking",
+      "key": "volunteer-annual-days-community-building",
+      "title": "まちづくりのボランティアをする人の年間活動日数",
+      "href": "/ranking/volunteer-annual-days-community-building",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-club-participation-rate",
+      "kind": "ranking",
+      "key": "volunteer-club-participation-rate",
+      "title": "サークル・市民団体でボランティアをする人の割合",
+      "href": "/ranking/volunteer-club-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-daily-participation-rate",
+      "kind": "ranking",
+      "key": "volunteer-daily-participation-rate",
+      "title": "1日のうちにボランティアをする人の割合",
+      "href": "/ranking/volunteer-daily-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-fire-corps-branch-count",
+      "kind": "ranking",
+      "key": "volunteer-fire-corps-branch-count",
+      "title": "消防分団数",
+      "href": "/ranking/volunteer-fire-corps-branch-count",
+      "published": true
+    },
+    {
+      "id": "ranking:volunteer-fire-corps-count",
+      "kind": "ranking",
+      "key": "volunteer-fire-corps-count",
+      "title": "消防団数",
+      "href": "/ranking/volunteer-fire-corps-count",
+      "published": true
+    },
+    {
+      "id": "ranking:volunteer-firefighters",
+      "kind": "ranking",
+      "key": "volunteer-firefighters",
+      "title": "消防団員数",
+      "href": "/ranking/volunteer-firefighters",
+      "published": true
+    },
+    {
+      "id": "ranking:volunteer-group-member-participation-rate",
+      "kind": "ranking",
+      "key": "volunteer-group-member-participation-rate",
+      "title": "団体に入ってボランティアをする人の割合",
+      "href": "/ranking/volunteer-group-member-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-independent-participation-rate",
+      "kind": "ranking",
+      "key": "volunteer-independent-participation-rate",
+      "title": "団体に入らずにボランティアをする人の割合",
+      "href": "/ranking/volunteer-independent-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-neighborhood-association-participation-rate",
+      "kind": "ranking",
+      "key": "volunteer-neighborhood-association-participation-rate",
+      "title": "町内会などを通じてボランティアをする人の割合",
+      "href": "/ranking/volunteer-neighborhood-association-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-age-15-over-female",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-age-15-over-male",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children",
+      "title": "子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-10-over-female",
+      "title": "10歳以上・女性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-10-over-male",
+      "title": "10歳以上・男性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-15-over",
+      "title": "15歳以上の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-15-over-female",
+      "title": "15歳以上・女性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-15-over-male",
+      "title": "15歳以上・男性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community",
+      "title": "まちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-10-over-female",
+      "title": "10歳以上・女性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-10-over-male",
+      "title": "10歳以上・男性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-15-over",
+      "title": "15歳以上のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-15-over-female",
+      "title": "15歳以上・女性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-15-over-male",
+      "title": "15歳以上・男性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disability",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disability",
+      "title": "障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disability",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-10-over-female",
+      "title": "10歳以上・女性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-10-over-male",
+      "title": "10歳以上・男性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-15-over",
+      "title": "15歳以上の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-15-over-female",
+      "title": "15歳以上・女性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-15-over-male",
+      "title": "15歳以上・男性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster",
+      "title": "災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-10-over-female",
+      "title": "10歳以上・女性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-10-over-male",
+      "title": "10歳以上・男性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-15-over",
+      "title": "15歳以上の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-15-over-female",
+      "title": "15歳以上・女性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-15-over-male",
+      "title": "15歳以上・男性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly",
+      "title": "高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-10-over-female",
+      "title": "10歳以上・女性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-10-over-male",
+      "title": "10歳以上・男性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-15-over",
+      "title": "15歳以上の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-15-over-female",
+      "title": "15歳以上・女性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-15-over-male",
+      "title": "15歳以上・男性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-environment",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-environment",
+      "title": "自然や環境を守るためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-environment",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health",
+      "title": "健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-10-over-female",
+      "title": "10歳以上・女性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-10-over-male",
+      "title": "10歳以上・男性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-15-over",
+      "title": "15歳以上の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-15-over-female",
+      "title": "15歳以上・女性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-15-over-male",
+      "title": "15歳以上・男性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-international",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-international",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-international",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-international-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-international-female",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-international-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-international-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-international-male",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-international-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-10-over-female",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-10-over-male",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-15-over",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-15-over-female",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-15-over-male",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other",
+      "title": "その他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-10-over-female",
+      "title": "10歳以上・女性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-10-over-male",
+      "title": "10歳以上・男性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-15-over",
+      "title": "15歳以上のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-15-over-female",
+      "title": "15歳以上・女性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-15-over-male",
+      "title": "15歳以上・男性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-10-over-female",
+      "title": "10歳以上・女性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-10-over-male",
+      "title": "10歳以上・男性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-15-over",
+      "title": "15歳以上の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-15-over-female",
+      "title": "15歳以上・女性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-15-over-male",
+      "title": "15歳以上・男性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safety",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safety",
+      "title": "安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safety",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture",
+      "title": "スポーツ・文化・芸術・学術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-10-over-female",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-10-over-male",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-15-over",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-15-over-female",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-15-over-male",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:voter-list-registrants",
+      "kind": "ranking",
+      "key": "voter-list-registrants",
+      "title": "選挙人名簿登録者数",
+      "href": "/ranking/voter-list-registrants",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-city-assembly",
+      "kind": "ranking",
+      "key": "voter-turnout-city-assembly",
+      "title": "市区町村議会議員選挙投票率",
+      "href": "/ranking/voter-turnout-city-assembly",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-council-district",
+      "kind": "ranking",
+      "key": "voter-turnout-council-district",
+      "title": "参議院議員選挙投票率（選挙区）",
+      "href": "/ranking/voter-turnout-council-district",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-council-proportional",
+      "kind": "ranking",
+      "key": "voter-turnout-council-proportional",
+      "title": "参議院議員選挙投票率（比例代表）",
+      "href": "/ranking/voter-turnout-council-proportional",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-governor",
+      "kind": "ranking",
+      "key": "voter-turnout-governor",
+      "title": "都道府県知事選挙投票率",
+      "href": "/ranking/voter-turnout-governor",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-house-proportional",
+      "kind": "ranking",
+      "key": "voter-turnout-house-proportional",
+      "title": "衆議院議員選挙投票率（比例代表）",
+      "href": "/ranking/voter-turnout-house-proportional",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-house-single",
+      "kind": "ranking",
+      "key": "voter-turnout-house-single",
+      "title": "衆議院議員選挙投票率（小選挙区）",
+      "href": "/ranking/voter-turnout-house-single",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-mayor",
+      "kind": "ranking",
+      "key": "voter-turnout-mayor",
+      "title": "市区町村長選挙投票率",
+      "href": "/ranking/voter-turnout-mayor",
+      "published": true
+    },
+    {
+      "id": "ranking:voter-turnout-pref-assembly",
+      "kind": "ranking",
+      "key": "voter-turnout-pref-assembly",
+      "title": "都道府県議会議員選挙投票率",
+      "href": "/ranking/voter-turnout-pref-assembly",
+      "published": true
+    }
+  ]
+}

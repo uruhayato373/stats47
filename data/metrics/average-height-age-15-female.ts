@@ -1,0 +1,266 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const averageHeightAge15Female: MetricConfig = {
+  "key": "average-height-age-15-female",
+  "title": "平均身長",
+  "subtitle": "高校1年・女子",
+  "description": "高校1年（15歳）の女子の身長の平均値。",
+  "note": "抽出した学校の健康診断から求めた標本調査の値で、県ごとの小さな差は誤差のことがある。2011年度は岩手県・宮城県・福島県の値が無い。",
+  "unit": "cm",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003146482",
+    "cdCat01": "110",
+    "cdCat02": "0000010",
+    "cdCat03": "0000010",
+    "cdCat04": "30",
+    "displayName": "学校保健統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003146482"
+  },
+  "denominator": "none",
+  "surveyId": "school-health-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107275",
+        "cdCat01": "110",
+        "cdCat02": "0000010",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107275"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061937",
+        "cdCat01": "110",
+        "cdCat02": "0000010",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061937"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037957",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037957"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003040201",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003040201"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003040100",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003040100"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039405",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039405"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003038442",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003038442"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003038544",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003038544"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039030",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039030"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039093",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039093"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039156",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039156"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039241",
+        "cdCat01": "0000010",
+        "cdCat02": "110",
+        "cdCat03": "0000010",
+        "cdCat04": "30",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039241"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2019,
+    "reason": "e-Stat のデータベースに2019年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

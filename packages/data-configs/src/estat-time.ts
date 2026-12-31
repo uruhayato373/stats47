@@ -1,4 +1,4 @@
-import { surveyYearFromDate } from "./area-axis";
+import { surveyYearFromTable, yearFromTimeName } from "./area-axis";
 
 /**
  * time 軸を持たない e-Stat 表の年を補う (2026-07-31 新設)。
@@ -17,16 +17,17 @@ import { surveyYearFromDate } from "./area-axis";
  * 出典と違う年でデータを配信してしまう。実際この 8 件は config が 2018 なのに
  * 表は 2003 年調査で、config を根拠にすると 2003 年のデータが 2018 年として出る。
  *
+ * `SURVEY_DATE` が `0` の表は、統計名に 1 つだけ書かれた調査の年を使う (`surveyYearFromTable`)。
  * 取り出せなければ**推測せず throw** する (年が違えば別の統計になる)。
  */
 export function fillMissingTimeFromSurveyDate<T extends { "@time"?: string }>(
   values: T[],
-  surveyDate: unknown,
+  tableInf: unknown,
   statsDataId: string,
 ): T[] {
   if (!values.some((v) => v["@time"] === undefined)) return values;
 
-  const surveyYear = surveyYearFromDate(surveyDate);
+  const surveyYear = surveyYearFromTable(tableInf);
   if (!surveyYear) {
     throw new Error(
       `time 軸が無く TABLE_INF.SURVEY_DATE からも年を決められません (statsDataId=${statsDataId})`,
@@ -60,7 +61,7 @@ export function resolveSerialTimeCodes<T extends { "@time"?: string }>(
   for (const v of values) {
     const code = v["@time"];
     if (code === undefined || !isSerial(code)) continue;
-    const year = nameOf.get(code)?.match(/^(\d{4})年/)?.[1];
+    const year = yearFromTimeName(nameOf.get(code) ?? "");
     if (!year) {
       throw new Error(`時間コード ${code} の名称から年を決められません (statsDataId=${statsDataId})`);
     }

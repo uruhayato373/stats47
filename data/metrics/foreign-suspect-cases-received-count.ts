@@ -16,6 +16,28 @@ export const foreignSuspectCasesReceivedCount: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003274062",
+        "cdCat01": "100",
+        "areaAxis": {
+          "scheme": "bureau",
+          "axis": "area"
+        },
+        "displayName": "検察統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003274062"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた元の統計の表から補う"
+    }
+  ],
   "entities": [
     "prefecture"
   ],

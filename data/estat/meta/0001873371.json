@@ -1,0 +1,410 @@
+{
+  "statsDataId": "0001873371",
+  "title": "D　花き生産状況（参考） 4.平成30年産切り花類、球根類、鉢もの類及び花き苗類の品目別、都道府県別産出額",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(P014-30-2-010)都道府県",
+      "valueCount": 55,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "002",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "003",
+          "name": "東北",
+          "unit": null
+        },
+        {
+          "code": "004",
+          "name": "東北_青森",
+          "unit": null
+        },
+        {
+          "code": "005",
+          "name": "東北_岩手",
+          "unit": null
+        },
+        {
+          "code": "006",
+          "name": "東北_宮城",
+          "unit": null
+        },
+        {
+          "code": "007",
+          "name": "東北_秋田",
+          "unit": null
+        },
+        {
+          "code": "008",
+          "name": "東北_山形",
+          "unit": null
+        },
+        {
+          "code": "009",
+          "name": "東北_福島",
+          "unit": null
+        },
+        {
+          "code": "010",
+          "name": "関東",
+          "unit": null
+        },
+        {
+          "code": "011",
+          "name": "関東_茨城",
+          "unit": null
+        },
+        {
+          "code": "012",
+          "name": "関東_栃木",
+          "unit": null
+        },
+        {
+          "code": "013",
+          "name": "関東_群馬",
+          "unit": null
+        },
+        {
+          "code": "014",
+          "name": "関東_埼玉",
+          "unit": null
+        },
+        {
+          "code": "015",
+          "name": "関東_千葉",
+          "unit": null
+        },
+        {
+          "code": "016",
+          "name": "関東_東京",
+          "unit": null
+        },
+        {
+          "code": "017",
+          "name": "関東_神奈川",
+          "unit": null
+        },
+        {
+          "code": "018",
+          "name": "関東_山梨",
+          "unit": null
+        },
+        {
+          "code": "019",
+          "name": "関東_長野",
+          "unit": null
+        },
+        {
+          "code": "020",
+          "name": "関東_静岡",
+          "unit": null
+        },
+        {
+          "code": "021",
+          "name": "北陸",
+          "unit": null
+        },
+        {
+          "code": "022",
+          "name": "北陸_新潟",
+          "unit": null
+        },
+        {
+          "code": "023",
+          "name": "北陸_富山",
+          "unit": null
+        },
+        {
+          "code": "024",
+          "name": "北陸_石川",
+          "unit": null
+        },
+        {
+          "code": "025",
+          "name": "北陸_福井",
+          "unit": null
+        },
+        {
+          "code": "026",
+          "name": "東海",
+          "unit": null
+        },
+        {
+          "code": "027",
+          "name": "東海_岐阜",
+          "unit": null
+        },
+        {
+          "code": "028",
+          "name": "東海_愛知",
+          "unit": null
+        },
+        {
+          "code": "029",
+          "name": "東海_三重",
+          "unit": null
+        },
+        {
+          "code": "030",
+          "name": "近畿",
+          "unit": null
+        },
+        {
+          "code": "031",
+          "name": "近畿_滋賀",
+          "unit": null
+        },
+        {
+          "code": "032",
+          "name": "近畿_京都",
+          "unit": null
+        },
+        {
+          "code": "033",
+          "name": "近畿_大阪",
+          "unit": null
+        },
+        {
+          "code": "034",
+          "name": "近畿_兵庫",
+          "unit": null
+        },
+        {
+          "code": "035",
+          "name": "近畿_奈良",
+          "unit": null
+        },
+        {
+          "code": "036",
+          "name": "近畿_和歌山",
+          "unit": null
+        },
+        {
+          "code": "037",
+          "name": "中国四国",
+          "unit": null
+        },
+        {
+          "code": "038",
+          "name": "中国四国_鳥取",
+          "unit": null
+        },
+        {
+          "code": "039",
+          "name": "中国四国_島根",
+          "unit": null
+        },
+        {
+          "code": "040",
+          "name": "中国四国_岡山",
+          "unit": null
+        },
+        {
+          "code": "041",
+          "name": "中国四国_広島",
+          "unit": null
+        },
+        {
+          "code": "042",
+          "name": "中国四国_山口",
+          "unit": null
+        },
+        {
+          "code": "043",
+          "name": "中国四国_徳島",
+          "unit": null
+        },
+        {
+          "code": "044",
+          "name": "中国四国_香川",
+          "unit": null
+        },
+        {
+          "code": "045",
+          "name": "中国四国_愛媛",
+          "unit": null
+        },
+        {
+          "code": "046",
+          "name": "中国四国_高知",
+          "unit": null
+        },
+        {
+          "code": "047",
+          "name": "九州",
+          "unit": null
+        },
+        {
+          "code": "048",
+          "name": "九州_福岡",
+          "unit": null
+        },
+        {
+          "code": "049",
+          "name": "九州_佐賀",
+          "unit": null
+        },
+        {
+          "code": "050",
+          "name": "九州_長崎",
+          "unit": null
+        },
+        {
+          "code": "051",
+          "name": "九州_熊本",
+          "unit": null
+        },
+        {
+          "code": "052",
+          "name": "九州_大分",
+          "unit": null
+        },
+        {
+          "code": "053",
+          "name": "九州_宮崎",
+          "unit": null
+        },
+        {
+          "code": "054",
+          "name": "九州_鹿児島",
+          "unit": null
+        },
+        {
+          "code": "055",
+          "name": "沖縄",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(P014-30-1-009)品目",
+      "valueCount": 23,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "切り花類",
+          "unit": "億円"
+        },
+        {
+          "code": "002",
+          "name": "切り花類_きく",
+          "unit": "億円"
+        },
+        {
+          "code": "003",
+          "name": "切り花類_カーネーション",
+          "unit": "億円"
+        },
+        {
+          "code": "004",
+          "name": "切り花類_ばら",
+          "unit": "億円"
+        },
+        {
+          "code": "005",
+          "name": "切り花類_りんどう",
+          "unit": "億円"
+        },
+        {
+          "code": "006",
+          "name": "切り花類_かすみそう",
+          "unit": "億円"
+        },
+        {
+          "code": "007",
+          "name": "切り花類_洋ラン類",
+          "unit": "億円"
+        },
+        {
+          "code": "008",
+          "name": "切り花類_スターチス",
+          "unit": "億円"
+        },
+        {
+          "code": "009",
+          "name": "切り花類_ガーベラ",
+          "unit": "億円"
+        },
+        {
+          "code": "010",
+          "name": "切り花類_トルコギキョウ",
+          "unit": "億円"
+        },
+        {
+          "code": "011",
+          "name": "切り花類_ストック",
+          "unit": "億円"
+        },
+        {
+          "code": "012",
+          "name": "切り花類_ゆり",
+          "unit": "億円"
+        },
+        {
+          "code": "013",
+          "name": "切り花類_チューリップ",
+          "unit": "億円"
+        },
+        {
+          "code": "014",
+          "name": "切り花類_アルストロメリア",
+          "unit": "億円"
+        },
+        {
+          "code": "015",
+          "name": "切り花類_切り葉",
+          "unit": "億円"
+        },
+        {
+          "code": "016",
+          "name": "切り花類_切り枝",
+          "unit": "億円"
+        },
+        {
+          "code": "017",
+          "name": "鉢もの類",
+          "unit": "億円"
+        },
+        {
+          "code": "018",
+          "name": "鉢もの類_シクラメン",
+          "unit": "億円"
+        },
+        {
+          "code": "019",
+          "name": "鉢もの類_洋ラン類",
+          "unit": "億円"
+        },
+        {
+          "code": "020",
+          "name": "鉢もの類_観葉植物",
+          "unit": "億円"
+        },
+        {
+          "code": "021",
+          "name": "鉢もの類_花木類",
+          "unit": "億円"
+        },
+        {
+          "code": "022",
+          "name": "花き苗類",
+          "unit": "億円"
+        },
+        {
+          "code": "023",
+          "name": "花き苗類_パンジー",
+          "unit": "億円"
+        }
+      ]
+    }
+  ]
+}

@@ -4,9 +4,9 @@ import type { MetricConfig } from '../../packages/data-configs/src/types';
 export const vacantHousingExcludingRentalSaleSecondary: MetricConfig = {
   key: 'vacant-housing-excluding-rental-sale-secondary',
   title: '賃貸・売却用及び二次的住宅を除く空き家',
-  subtitle: '2023年10月1日・住宅及び世帯に関する基本集計',
+  subtitle: "住宅及び世帯に関する基本集計",
   description: '賃貸・売却用及び二次的住宅を除く空き家の都道府県別推計戸数。',
-  note: '住宅・土地統計調査の標本調査による推計。全国と都道府県は100戸単位の丸めで公表され、総数と内訳の合計は丸めや不詳により一致しない場合があります。二次的住宅は別荘とその他を含み、別荘を重ねて加算しません。賃貸・売却用等を除く区分を、管理不全空家や特定空家の認定件数とはみなしません。原表34-1の建て方・構造・腐朽破損はすべて総数を使用します。',
+  note: "住宅・土地統計調査の標本調査による推計。全国と都道府県は100戸単位の丸めで公表され、総数と内訳の合計は丸めや不詳により一致しない場合があります。二次的住宅は別荘とその他を含み、別荘を重ねて加算しません。賃貸・売却用等を除く区分を、管理不全空家や特定空家の認定件数とはみなしません。建て方・構造・腐朽破損はすべて総数を使用します。",
   unit: '戸',
   category: 'construction',
   source: {
@@ -20,6 +20,47 @@ export const vacantHousingExcludingRentalSaleSecondary: MetricConfig = {
     displayName: '住宅・土地統計調査',
     url: 'https://www.stat.go.jp/data/jyutaku/2023/index.html',
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003355276",
+        "cdCat01": "224",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003355276"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003099761",
+        "cdCat01": "00014",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003099761"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009571",
+        "cdCat01": "12",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009571"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -27,8 +68,12 @@ export const vacantHousingExcludingRentalSaleSecondary: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2023,
-    to: 2023,
+    "years": [
+      2008,
+      2013,
+      2018,
+      2023
+    ]
   },
   yearFormat: 'calendar',
   display: {

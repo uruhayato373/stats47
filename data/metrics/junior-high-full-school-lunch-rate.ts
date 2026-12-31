@@ -6,7 +6,7 @@ export const juniorHighFullSchoolLunchRate: MetricConfig = {
   "title": "完全給食を受けている中学生の割合",
   "subtitle": "公立中学校",
   "description": "公立中学校の生徒のうち、主食・おかず・ミルクがそろった完全給食を受けている生徒の割合。",
-  "note": "各年5月1日現在。2018・2021・2023・2025年度の調査で、間の年度の値は無い。おかずとミルクなどの補食給食と、ミルクだけの給食は含まない。",
+  "note": "各年5月1日現在。載せているのは調査のある年度だけで、間の年度の値は無い。おかずとミルクなどの補食給食と、ミルクだけの給食は含まない。",
   "unit": "％",
   "category": "educationsports",
   "source": {
@@ -34,12 +34,43 @@ export const juniorHighFullSchoolLunchRate: MetricConfig = {
     "displayName": "文部科学省「学校給食実施状況等調査」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00400802"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2015,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003348325",
+        "cdTab": "130",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "学校給食実施状況等調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003348325"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2025
+    "years": [
+      2015,
+      2016,
+      2018,
+      2021,
+      2023,
+      2025
+    ]
   },
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,

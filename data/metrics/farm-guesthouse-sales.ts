@@ -20,12 +20,153 @@ export const farmGuesthouseSales: MetricConfig = {
     "displayName": "６次産業化総合調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004038820"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111815",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111815"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002066814",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002066814"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001995887",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001995887"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001902596",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001902596"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001879417",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001879417"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001786029",
+        "cdCat02": "001",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001786029"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003282472",
+        "cdCat01": "001",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003282472"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003295154",
+        "cdTab": "100",
+        "cdCat01": "120",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003295154"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216407",
+        "cdCat01": "001",
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216407"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "sixth-industry-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
+    "from": 2013,
     "to": 2023
   },
   "yearFormat": "fiscal",

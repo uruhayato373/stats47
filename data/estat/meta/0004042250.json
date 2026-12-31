@@ -1,0 +1,2760 @@
+{
+  "statsDataId": "0004042250",
+  "title": "都道府県別統計表 引受 水稲 合計(全相殺方式・半相殺方式・地域インデックス方式・品質方式・一筆方式)",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(R009-r02-2-006)引受_水稲_合計(品質方式あり)",
+      "valueCount": 522,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "2019年_計_計",
+          "unit": null
+        },
+        {
+          "code": "1002",
+          "name": "2020年_計_計",
+          "unit": null
+        },
+        {
+          "code": "1003",
+          "name": "2020年_９割",
+          "unit": null
+        },
+        {
+          "code": "1004",
+          "name": "2020年_８割",
+          "unit": null
+        },
+        {
+          "code": "1005",
+          "name": "2020年_７割",
+          "unit": null
+        },
+        {
+          "code": "1006",
+          "name": "2020年_６割",
+          "unit": null
+        },
+        {
+          "code": "1007",
+          "name": "2020年_５割",
+          "unit": null
+        },
+        {
+          "code": "1008",
+          "name": "2020年_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1009",
+          "name": "2020年_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1010",
+          "name": "2020年_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1011",
+          "name": "2020年_９割_４類",
+          "unit": null
+        },
+        {
+          "code": "1012",
+          "name": "2020年_９割_５類",
+          "unit": null
+        },
+        {
+          "code": "1013",
+          "name": "2020年_９割_６類",
+          "unit": null
+        },
+        {
+          "code": "1014",
+          "name": "2020年_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1015",
+          "name": "2020年_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1016",
+          "name": "2020年_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1017",
+          "name": "2020年_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1018",
+          "name": "2020年_８割_４類",
+          "unit": null
+        },
+        {
+          "code": "1019",
+          "name": "2020年_８割_５類",
+          "unit": null
+        },
+        {
+          "code": "1020",
+          "name": "2020年_８割_６類",
+          "unit": null
+        },
+        {
+          "code": "1021",
+          "name": "2020年_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1022",
+          "name": "2020年_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1023",
+          "name": "2020年_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1024",
+          "name": "2020年_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1025",
+          "name": "2020年_７割_４類",
+          "unit": null
+        },
+        {
+          "code": "1026",
+          "name": "2020年_７割_５類",
+          "unit": null
+        },
+        {
+          "code": "1027",
+          "name": "2020年_７割_６類",
+          "unit": null
+        },
+        {
+          "code": "1028",
+          "name": "2020年_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1029",
+          "name": "2020年_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1030",
+          "name": "2020年_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1031",
+          "name": "2020年_６割_３類",
+          "unit": null
+        },
+        {
+          "code": "1032",
+          "name": "2020年_６割_４類",
+          "unit": null
+        },
+        {
+          "code": "1033",
+          "name": "2020年_６割_５類",
+          "unit": null
+        },
+        {
+          "code": "1034",
+          "name": "2020年_６割_６類",
+          "unit": null
+        },
+        {
+          "code": "1035",
+          "name": "2020年_６割_７類",
+          "unit": null
+        },
+        {
+          "code": "1036",
+          "name": "2020年_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1037",
+          "name": "2020年_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1038",
+          "name": "2020年_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1039",
+          "name": "2020年_５割_４類",
+          "unit": null
+        },
+        {
+          "code": "1040",
+          "name": "2020年_５割_５類",
+          "unit": null
+        },
+        {
+          "code": "1041",
+          "name": "2020年_５割_６類",
+          "unit": null
+        },
+        {
+          "code": "1042",
+          "name": "2020年_５割_７類",
+          "unit": null
+        },
+        {
+          "code": "1043",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "1044",
+          "name": "北海道_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1045",
+          "name": "北海道_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1046",
+          "name": "北海道_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1047",
+          "name": "北海道_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1048",
+          "name": "北海道_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1049",
+          "name": "北海道_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1050",
+          "name": "北海道_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1051",
+          "name": "北海道_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1052",
+          "name": "北海道_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1053",
+          "name": "北海道_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1054",
+          "name": "北海道_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1055",
+          "name": "北海道_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1056",
+          "name": "北海道_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1057",
+          "name": "北海道_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1058",
+          "name": "青森",
+          "unit": null
+        },
+        {
+          "code": "1059",
+          "name": "青森_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1060",
+          "name": "青森_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1061",
+          "name": "青森_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1062",
+          "name": "青森_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1063",
+          "name": "青森_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1064",
+          "name": "青森_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1065",
+          "name": "青森_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1066",
+          "name": "青森_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1067",
+          "name": "青森_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1068",
+          "name": "青森_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1069",
+          "name": "青森_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1070",
+          "name": "青森_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1071",
+          "name": "岩手",
+          "unit": null
+        },
+        {
+          "code": "1072",
+          "name": "岩手_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1073",
+          "name": "岩手_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1074",
+          "name": "岩手_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1075",
+          "name": "岩手_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1076",
+          "name": "岩手_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1077",
+          "name": "岩手_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1078",
+          "name": "岩手_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1079",
+          "name": "岩手_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1080",
+          "name": "岩手_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1081",
+          "name": "岩手_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1082",
+          "name": "岩手_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1083",
+          "name": "岩手_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1084",
+          "name": "岩手_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1085",
+          "name": "岩手_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1086",
+          "name": "岩手_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1087",
+          "name": "宮城",
+          "unit": null
+        },
+        {
+          "code": "1088",
+          "name": "宮城_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1089",
+          "name": "宮城_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1090",
+          "name": "宮城_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1091",
+          "name": "宮城_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1092",
+          "name": "宮城_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1093",
+          "name": "宮城_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1094",
+          "name": "宮城_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1095",
+          "name": "宮城_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1096",
+          "name": "宮城_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1097",
+          "name": "宮城_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1098",
+          "name": "宮城_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1099",
+          "name": "宮城_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1100",
+          "name": "宮城_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1101",
+          "name": "秋田",
+          "unit": null
+        },
+        {
+          "code": "1102",
+          "name": "秋田_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1103",
+          "name": "秋田_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1104",
+          "name": "秋田_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1105",
+          "name": "秋田_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1106",
+          "name": "秋田_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1107",
+          "name": "秋田_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1108",
+          "name": "秋田_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1109",
+          "name": "秋田_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1110",
+          "name": "秋田_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1111",
+          "name": "秋田_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1112",
+          "name": "秋田_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1113",
+          "name": "秋田_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1114",
+          "name": "秋田_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1115",
+          "name": "秋田_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1116",
+          "name": "秋田_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1117",
+          "name": "秋田_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1118",
+          "name": "山形",
+          "unit": null
+        },
+        {
+          "code": "1119",
+          "name": "山形_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1120",
+          "name": "山形_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1121",
+          "name": "山形_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1122",
+          "name": "山形_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1123",
+          "name": "山形_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1124",
+          "name": "山形_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1125",
+          "name": "山形_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1126",
+          "name": "山形_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1127",
+          "name": "山形_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1128",
+          "name": "山形_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1129",
+          "name": "山形_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1130",
+          "name": "山形_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1131",
+          "name": "山形_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1132",
+          "name": "山形_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1133",
+          "name": "山形_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1134",
+          "name": "山形_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1135",
+          "name": "山形_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1136",
+          "name": "福島",
+          "unit": null
+        },
+        {
+          "code": "1137",
+          "name": "福島_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1138",
+          "name": "福島_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1139",
+          "name": "福島_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1140",
+          "name": "福島_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1141",
+          "name": "福島_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1142",
+          "name": "福島_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1143",
+          "name": "福島_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1144",
+          "name": "福島_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1145",
+          "name": "福島_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1146",
+          "name": "福島_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1147",
+          "name": "福島_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1148",
+          "name": "福島_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1149",
+          "name": "福島_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1150",
+          "name": "福島_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1151",
+          "name": "福島_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1152",
+          "name": "茨城",
+          "unit": null
+        },
+        {
+          "code": "1153",
+          "name": "茨城_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1154",
+          "name": "茨城_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1155",
+          "name": "茨城_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1156",
+          "name": "茨城_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1157",
+          "name": "茨城_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1158",
+          "name": "茨城_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1159",
+          "name": "茨城_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1160",
+          "name": "茨城_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1161",
+          "name": "茨城_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1162",
+          "name": "茨城_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1163",
+          "name": "栃木",
+          "unit": null
+        },
+        {
+          "code": "1164",
+          "name": "栃木_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1165",
+          "name": "栃木_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1166",
+          "name": "栃木_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1167",
+          "name": "栃木_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1168",
+          "name": "栃木_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1169",
+          "name": "栃木_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1170",
+          "name": "栃木_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1171",
+          "name": "栃木_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1172",
+          "name": "栃木_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1173",
+          "name": "栃木_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1174",
+          "name": "栃木_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1175",
+          "name": "栃木_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1176",
+          "name": "栃木_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1177",
+          "name": "栃木_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1178",
+          "name": "群馬",
+          "unit": null
+        },
+        {
+          "code": "1179",
+          "name": "群馬_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1180",
+          "name": "群馬_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1181",
+          "name": "群馬_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1182",
+          "name": "群馬_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1183",
+          "name": "群馬_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1184",
+          "name": "群馬_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1185",
+          "name": "群馬_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1186",
+          "name": "群馬_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1187",
+          "name": "群馬_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1188",
+          "name": "群馬_６割_３類",
+          "unit": null
+        },
+        {
+          "code": "1189",
+          "name": "群馬_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1190",
+          "name": "群馬_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1191",
+          "name": "群馬_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1192",
+          "name": "埼玉",
+          "unit": null
+        },
+        {
+          "code": "1193",
+          "name": "埼玉_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1194",
+          "name": "埼玉_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1195",
+          "name": "埼玉_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1196",
+          "name": "埼玉_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1197",
+          "name": "埼玉_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1198",
+          "name": "埼玉_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1199",
+          "name": "千葉",
+          "unit": null
+        },
+        {
+          "code": "1200",
+          "name": "千葉_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1201",
+          "name": "千葉_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1202",
+          "name": "千葉_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1203",
+          "name": "千葉_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1204",
+          "name": "千葉_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1205",
+          "name": "千葉_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1206",
+          "name": "千葉_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1207",
+          "name": "千葉_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1208",
+          "name": "千葉_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1209",
+          "name": "千葉_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1210",
+          "name": "千葉_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1211",
+          "name": "千葉_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1212",
+          "name": "千葉_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1213",
+          "name": "千葉_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1214",
+          "name": "千葉_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1215",
+          "name": "東京",
+          "unit": null
+        },
+        {
+          "code": "1216",
+          "name": "東京_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1217",
+          "name": "東京_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1218",
+          "name": "東京_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1219",
+          "name": "神奈川",
+          "unit": null
+        },
+        {
+          "code": "1220",
+          "name": "神奈川_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1221",
+          "name": "神奈川_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1222",
+          "name": "新潟",
+          "unit": null
+        },
+        {
+          "code": "1223",
+          "name": "新潟_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1224",
+          "name": "新潟_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1225",
+          "name": "新潟_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1226",
+          "name": "新潟_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1227",
+          "name": "新潟_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1228",
+          "name": "新潟_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1229",
+          "name": "新潟_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1230",
+          "name": "新潟_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1231",
+          "name": "新潟_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1232",
+          "name": "新潟_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1233",
+          "name": "新潟_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1234",
+          "name": "新潟_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1235",
+          "name": "新潟_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1236",
+          "name": "新潟_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1237",
+          "name": "富山",
+          "unit": null
+        },
+        {
+          "code": "1238",
+          "name": "富山_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1239",
+          "name": "富山_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1240",
+          "name": "富山_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1241",
+          "name": "富山_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1242",
+          "name": "石川",
+          "unit": null
+        },
+        {
+          "code": "1243",
+          "name": "石川_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1244",
+          "name": "石川_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1245",
+          "name": "石川_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1246",
+          "name": "石川_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1247",
+          "name": "石川_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1248",
+          "name": "石川_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1249",
+          "name": "石川_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1250",
+          "name": "石川_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1251",
+          "name": "石川_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1252",
+          "name": "福井",
+          "unit": null
+        },
+        {
+          "code": "1253",
+          "name": "福井_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1254",
+          "name": "福井_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1255",
+          "name": "福井_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1256",
+          "name": "福井_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1257",
+          "name": "福井_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1258",
+          "name": "福井_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1259",
+          "name": "福井_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1260",
+          "name": "福井_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1261",
+          "name": "福井_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1262",
+          "name": "福井_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1263",
+          "name": "山梨",
+          "unit": null
+        },
+        {
+          "code": "1264",
+          "name": "山梨_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1265",
+          "name": "山梨_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1266",
+          "name": "山梨_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1267",
+          "name": "山梨_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1268",
+          "name": "山梨_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1269",
+          "name": "山梨_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1270",
+          "name": "山梨_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1271",
+          "name": "長野",
+          "unit": null
+        },
+        {
+          "code": "1272",
+          "name": "長野_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1273",
+          "name": "長野_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1274",
+          "name": "長野_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1275",
+          "name": "長野_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1276",
+          "name": "長野_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1277",
+          "name": "長野_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1278",
+          "name": "長野_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1279",
+          "name": "長野_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1280",
+          "name": "長野_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1281",
+          "name": "長野_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1282",
+          "name": "長野_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1283",
+          "name": "長野_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1284",
+          "name": "岐阜",
+          "unit": null
+        },
+        {
+          "code": "1285",
+          "name": "岐阜_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1286",
+          "name": "岐阜_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1287",
+          "name": "岐阜_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1288",
+          "name": "岐阜_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1289",
+          "name": "岐阜_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1290",
+          "name": "岐阜_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1291",
+          "name": "岐阜_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1292",
+          "name": "岐阜_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1293",
+          "name": "岐阜_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1294",
+          "name": "岐阜_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1295",
+          "name": "静岡",
+          "unit": null
+        },
+        {
+          "code": "1296",
+          "name": "静岡_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1297",
+          "name": "静岡_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1298",
+          "name": "静岡_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1299",
+          "name": "静岡_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1300",
+          "name": "静岡_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1301",
+          "name": "静岡_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1302",
+          "name": "静岡_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1303",
+          "name": "愛知",
+          "unit": null
+        },
+        {
+          "code": "1304",
+          "name": "愛知_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1305",
+          "name": "愛知_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1306",
+          "name": "愛知_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1307",
+          "name": "愛知_８割_７類",
+          "unit": null
+        },
+        {
+          "code": "1308",
+          "name": "愛知_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1309",
+          "name": "愛知_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1310",
+          "name": "愛知_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1311",
+          "name": "愛知_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1312",
+          "name": "愛知_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1313",
+          "name": "三重",
+          "unit": null
+        },
+        {
+          "code": "1314",
+          "name": "三重_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1315",
+          "name": "三重_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1316",
+          "name": "三重_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1317",
+          "name": "三重_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1318",
+          "name": "三重_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1319",
+          "name": "三重_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1320",
+          "name": "三重_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1321",
+          "name": "三重_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1322",
+          "name": "三重_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1323",
+          "name": "三重_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1324",
+          "name": "滋賀",
+          "unit": null
+        },
+        {
+          "code": "1325",
+          "name": "滋賀_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1326",
+          "name": "滋賀_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1327",
+          "name": "滋賀_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1328",
+          "name": "滋賀_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1329",
+          "name": "滋賀_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1330",
+          "name": "滋賀_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1331",
+          "name": "滋賀_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1332",
+          "name": "京都",
+          "unit": null
+        },
+        {
+          "code": "1333",
+          "name": "京都_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1334",
+          "name": "京都_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1335",
+          "name": "京都_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1336",
+          "name": "京都_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1337",
+          "name": "京都_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1338",
+          "name": "大阪",
+          "unit": null
+        },
+        {
+          "code": "1339",
+          "name": "大阪_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1340",
+          "name": "大阪_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1341",
+          "name": "大阪_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1342",
+          "name": "兵庫",
+          "unit": null
+        },
+        {
+          "code": "1343",
+          "name": "兵庫_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1344",
+          "name": "兵庫_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1345",
+          "name": "兵庫_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1346",
+          "name": "兵庫_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1347",
+          "name": "兵庫_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1348",
+          "name": "兵庫_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1349",
+          "name": "兵庫_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1350",
+          "name": "奈良",
+          "unit": null
+        },
+        {
+          "code": "1351",
+          "name": "奈良_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1352",
+          "name": "奈良_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1353",
+          "name": "奈良_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1354",
+          "name": "和歌山",
+          "unit": null
+        },
+        {
+          "code": "1355",
+          "name": "和歌山_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1356",
+          "name": "和歌山_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1357",
+          "name": "鳥取",
+          "unit": null
+        },
+        {
+          "code": "1358",
+          "name": "鳥取_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1359",
+          "name": "鳥取_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1360",
+          "name": "鳥取_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1361",
+          "name": "鳥取_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1362",
+          "name": "鳥取_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1363",
+          "name": "鳥取_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1364",
+          "name": "鳥取_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1365",
+          "name": "鳥取_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1366",
+          "name": "鳥取_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1367",
+          "name": "鳥取_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1368",
+          "name": "鳥取_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1369",
+          "name": "島根",
+          "unit": null
+        },
+        {
+          "code": "1370",
+          "name": "島根_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1371",
+          "name": "島根_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1372",
+          "name": "島根_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1373",
+          "name": "島根_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1374",
+          "name": "島根_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1375",
+          "name": "島根_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1376",
+          "name": "島根_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1377",
+          "name": "島根_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1378",
+          "name": "島根_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1379",
+          "name": "島根_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1380",
+          "name": "島根_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1381",
+          "name": "岡山",
+          "unit": null
+        },
+        {
+          "code": "1382",
+          "name": "岡山_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1383",
+          "name": "岡山_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1384",
+          "name": "岡山_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1385",
+          "name": "岡山_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1386",
+          "name": "岡山_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1387",
+          "name": "岡山_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1388",
+          "name": "岡山_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1389",
+          "name": "岡山_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1390",
+          "name": "岡山_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1391",
+          "name": "岡山_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1392",
+          "name": "岡山_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1393",
+          "name": "岡山_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1394",
+          "name": "広島",
+          "unit": null
+        },
+        {
+          "code": "1395",
+          "name": "広島_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1396",
+          "name": "広島_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1397",
+          "name": "広島_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1398",
+          "name": "広島_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1399",
+          "name": "広島_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1400",
+          "name": "広島_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1401",
+          "name": "広島_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1402",
+          "name": "広島_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1403",
+          "name": "山口",
+          "unit": null
+        },
+        {
+          "code": "1404",
+          "name": "山口_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1405",
+          "name": "山口_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1406",
+          "name": "山口_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1407",
+          "name": "山口_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1408",
+          "name": "山口_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1409",
+          "name": "山口_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1410",
+          "name": "山口_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1411",
+          "name": "山口_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1412",
+          "name": "山口_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1413",
+          "name": "山口_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1414",
+          "name": "山口_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1415",
+          "name": "山口_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1416",
+          "name": "徳島",
+          "unit": null
+        },
+        {
+          "code": "1417",
+          "name": "徳島_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1418",
+          "name": "徳島_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1419",
+          "name": "徳島_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1420",
+          "name": "徳島_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1421",
+          "name": "徳島_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1422",
+          "name": "徳島_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1423",
+          "name": "徳島_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1424",
+          "name": "香川",
+          "unit": null
+        },
+        {
+          "code": "1425",
+          "name": "香川_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1426",
+          "name": "香川_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1427",
+          "name": "香川_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1428",
+          "name": "香川_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1429",
+          "name": "愛媛",
+          "unit": null
+        },
+        {
+          "code": "1430",
+          "name": "愛媛_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1431",
+          "name": "愛媛_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1432",
+          "name": "愛媛_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1433",
+          "name": "愛媛_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1434",
+          "name": "愛媛_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1435",
+          "name": "愛媛_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1436",
+          "name": "愛媛_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1437",
+          "name": "高知",
+          "unit": null
+        },
+        {
+          "code": "1438",
+          "name": "高知_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1439",
+          "name": "高知_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1440",
+          "name": "高知_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1441",
+          "name": "高知_８割_３類",
+          "unit": null
+        },
+        {
+          "code": "1442",
+          "name": "高知_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1443",
+          "name": "高知_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1444",
+          "name": "高知_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1445",
+          "name": "高知_７割_４類",
+          "unit": null
+        },
+        {
+          "code": "1446",
+          "name": "高知_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1447",
+          "name": "高知_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1448",
+          "name": "高知_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1449",
+          "name": "高知_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1450",
+          "name": "高知_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1451",
+          "name": "高知_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1452",
+          "name": "福岡",
+          "unit": null
+        },
+        {
+          "code": "1453",
+          "name": "福岡_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1454",
+          "name": "福岡_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1455",
+          "name": "福岡_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1456",
+          "name": "福岡_８割_２類",
+          "unit": null
+        },
+        {
+          "code": "1457",
+          "name": "福岡_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1458",
+          "name": "福岡_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1459",
+          "name": "福岡_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1460",
+          "name": "福岡_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1461",
+          "name": "福岡_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1462",
+          "name": "佐賀",
+          "unit": null
+        },
+        {
+          "code": "1463",
+          "name": "佐賀_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1464",
+          "name": "佐賀_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1465",
+          "name": "佐賀_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1466",
+          "name": "佐賀_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1467",
+          "name": "長崎",
+          "unit": null
+        },
+        {
+          "code": "1468",
+          "name": "長崎_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1469",
+          "name": "長崎_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1470",
+          "name": "長崎_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1471",
+          "name": "長崎_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1472",
+          "name": "長崎_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1473",
+          "name": "長崎_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1474",
+          "name": "長崎_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1475",
+          "name": "長崎_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1476",
+          "name": "長崎_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1477",
+          "name": "熊本",
+          "unit": null
+        },
+        {
+          "code": "1478",
+          "name": "熊本_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1479",
+          "name": "熊本_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1480",
+          "name": "熊本_９割_３類",
+          "unit": null
+        },
+        {
+          "code": "1481",
+          "name": "熊本_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1482",
+          "name": "熊本_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1483",
+          "name": "熊本_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1484",
+          "name": "熊本_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1485",
+          "name": "熊本_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1486",
+          "name": "熊本_６割_２類",
+          "unit": null
+        },
+        {
+          "code": "1487",
+          "name": "熊本_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1488",
+          "name": "大分",
+          "unit": null
+        },
+        {
+          "code": "1489",
+          "name": "大分_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1490",
+          "name": "大分_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1491",
+          "name": "大分_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1492",
+          "name": "大分_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1493",
+          "name": "大分_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1494",
+          "name": "大分_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1495",
+          "name": "大分_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1496",
+          "name": "大分_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1497",
+          "name": "大分_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1498",
+          "name": "大分_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1499",
+          "name": "大分_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1500",
+          "name": "大分_５割_３類",
+          "unit": null
+        },
+        {
+          "code": "1501",
+          "name": "宮崎",
+          "unit": null
+        },
+        {
+          "code": "1502",
+          "name": "宮崎_９割_１類",
+          "unit": null
+        },
+        {
+          "code": "1503",
+          "name": "宮崎_９割_２類",
+          "unit": null
+        },
+        {
+          "code": "1504",
+          "name": "宮崎_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1505",
+          "name": "宮崎_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1506",
+          "name": "宮崎_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1507",
+          "name": "宮崎_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1508",
+          "name": "鹿児島",
+          "unit": null
+        },
+        {
+          "code": "1509",
+          "name": "鹿児島_９割_７類",
+          "unit": null
+        },
+        {
+          "code": "1510",
+          "name": "鹿児島_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1511",
+          "name": "鹿児島_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1512",
+          "name": "鹿児島_７割_２類",
+          "unit": null
+        },
+        {
+          "code": "1513",
+          "name": "鹿児島_７割_３類",
+          "unit": null
+        },
+        {
+          "code": "1514",
+          "name": "鹿児島_７割_７類",
+          "unit": null
+        },
+        {
+          "code": "1515",
+          "name": "鹿児島_６割_１類",
+          "unit": null
+        },
+        {
+          "code": "1516",
+          "name": "鹿児島_５割_１類",
+          "unit": null
+        },
+        {
+          "code": "1517",
+          "name": "鹿児島_５割_２類",
+          "unit": null
+        },
+        {
+          "code": "1518",
+          "name": "沖縄",
+          "unit": null
+        },
+        {
+          "code": "1519",
+          "name": "沖縄_８割_１類",
+          "unit": null
+        },
+        {
+          "code": "1520",
+          "name": "沖縄_８割_４類",
+          "unit": null
+        },
+        {
+          "code": "1521",
+          "name": "沖縄_７割_１類",
+          "unit": null
+        },
+        {
+          "code": "1522",
+          "name": "沖縄_７割_４類",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(R009-r02-1-004)引受_水稲_合計(品質方式あり)",
+      "valueCount": 26,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "組合等数",
+          "unit": null
+        },
+        {
+          "code": "1002",
+          "name": "引受戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "1003",
+          "name": "引受筆数",
+          "unit": "筆"
+        },
+        {
+          "code": "1004",
+          "name": "引受面積",
+          "unit": "a"
+        },
+        {
+          "code": "1005",
+          "name": "うち一筆半損特約有り【引受面積】",
+          "unit": "a"
+        },
+        {
+          "code": "1006",
+          "name": "基準収穫量",
+          "unit": "kg"
+        },
+        {
+          "code": "1007",
+          "name": "基準生産金額(PQ方式）",
+          "unit": "円"
+        },
+        {
+          "code": "1008",
+          "name": "引受収量",
+          "unit": "kg"
+        },
+        {
+          "code": "1009",
+          "name": "共済限度額(PQ方式)",
+          "unit": "円"
+        },
+        {
+          "code": "1010",
+          "name": "共済金額",
+          "unit": "円"
+        },
+        {
+          "code": "1011",
+          "name": "総額【通常責任共済金額】",
+          "unit": "円"
+        },
+        {
+          "code": "1012",
+          "name": "組合等責任金額【通常責任共済金額】",
+          "unit": "円"
+        },
+        {
+          "code": "1013",
+          "name": "通常歩合保険金額【通常責任共済金額】",
+          "unit": "円"
+        },
+        {
+          "code": "1014",
+          "name": "保険金額",
+          "unit": "円"
+        },
+        {
+          "code": "1015",
+          "name": "農作物異常責任共済金額",
+          "unit": "円"
+        },
+        {
+          "code": "1016",
+          "name": "農作物異常責任保険金額",
+          "unit": "円"
+        },
+        {
+          "code": "1017",
+          "name": "再保険金額",
+          "unit": "円"
+        },
+        {
+          "code": "1018",
+          "name": "総額【共済掛金】",
+          "unit": "円"
+        },
+        {
+          "code": "1019",
+          "name": "交付対象負担金額(国庫負担額)【共済掛金】",
+          "unit": "円"
+        },
+        {
+          "code": "1020",
+          "name": "組合員等負担額【共済掛金】",
+          "unit": "円"
+        },
+        {
+          "code": "1021",
+          "name": "組合等手持掛金",
+          "unit": "円"
+        },
+        {
+          "code": "1022",
+          "name": "総額【保険料】",
+          "unit": "円"
+        },
+        {
+          "code": "1023",
+          "name": "異常部分保険料【保険料】",
+          "unit": "円"
+        },
+        {
+          "code": "1024",
+          "name": "通常歩合保険料【保険料】",
+          "unit": "円"
+        },
+        {
+          "code": "1025",
+          "name": "連合会手持保険料",
+          "unit": "円"
+        },
+        {
+          "code": "1026",
+          "name": "再保険料",
+          "unit": "円"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,539 @@
+{
+  "statsDataId": "0003423295",
+  "title": "米生産費 米の道府県別生産費　北海道～三重・滋賀～鹿児島　生産費［60kg当たり］",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "0180",
+          "name": "生産費",
+          "unit": "円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "農産物生産費_H30",
+      "valueCount": 54,
+      "sampleValues": [
+        {
+          "code": "0100",
+          "name": "物財費",
+          "unit": null
+        },
+        {
+          "code": "0110",
+          "name": "物財費_種苗費",
+          "unit": null
+        },
+        {
+          "code": "0120",
+          "name": "物財費_種苗費_購入",
+          "unit": null
+        },
+        {
+          "code": "0130",
+          "name": "物財費_種苗費_自給",
+          "unit": null
+        },
+        {
+          "code": "0140",
+          "name": "物財費_肥料費",
+          "unit": null
+        },
+        {
+          "code": "0150",
+          "name": "物財費_肥料費_購入",
+          "unit": null
+        },
+        {
+          "code": "0160",
+          "name": "物財費_肥料費_自給",
+          "unit": null
+        },
+        {
+          "code": "0180",
+          "name": "物財費_農業薬剤費(購入)",
+          "unit": null
+        },
+        {
+          "code": "0190",
+          "name": "物財費_光熱動力費",
+          "unit": null
+        },
+        {
+          "code": "0200",
+          "name": "物財費_光熱動力費_購入",
+          "unit": null
+        },
+        {
+          "code": "0210",
+          "name": "物財費_光熱動力費_自給",
+          "unit": null
+        },
+        {
+          "code": "0220",
+          "name": "物財費_その他の諸材料費",
+          "unit": null
+        },
+        {
+          "code": "0230",
+          "name": "物財費_その他の諸材料費_購入",
+          "unit": null
+        },
+        {
+          "code": "0240",
+          "name": "物財費_その他の諸材料費_自給",
+          "unit": null
+        },
+        {
+          "code": "0250",
+          "name": "物財費_土地改良及び水利費",
+          "unit": null
+        },
+        {
+          "code": "0260",
+          "name": "物財費_賃借料及び料金",
+          "unit": null
+        },
+        {
+          "code": "0270",
+          "name": "物財費_物件税及び公課諸負担",
+          "unit": null
+        },
+        {
+          "code": "0280",
+          "name": "物財費_建物費",
+          "unit": null
+        },
+        {
+          "code": "0290",
+          "name": "物財費_建物費_償却費",
+          "unit": null
+        },
+        {
+          "code": "0300",
+          "name": "物財費_建物費_修繕費及び購入補充費",
+          "unit": null
+        },
+        {
+          "code": "0310",
+          "name": "物財費_建物費_修繕費及び購入補充費_購入",
+          "unit": null
+        },
+        {
+          "code": "0320",
+          "name": "物財費_建物費_修繕費及び購入補充費_自給",
+          "unit": null
+        },
+        {
+          "code": "0330",
+          "name": "物財費_自動車費",
+          "unit": null
+        },
+        {
+          "code": "0340",
+          "name": "物財費_自動車費_償却費",
+          "unit": null
+        },
+        {
+          "code": "0370",
+          "name": "物財費_自動車費_修繕費及び購入補充費",
+          "unit": null
+        },
+        {
+          "code": "0380",
+          "name": "物財費_自動車費_修繕費及び購入補充費_購入",
+          "unit": null
+        },
+        {
+          "code": "0390",
+          "name": "物財費_自動車費_修繕費及び購入補充費_自給",
+          "unit": null
+        },
+        {
+          "code": "0400",
+          "name": "物財費_農機具費",
+          "unit": null
+        },
+        {
+          "code": "0410",
+          "name": "物財費_農機具費_償却費",
+          "unit": null
+        },
+        {
+          "code": "0600",
+          "name": "物財費_農機具費_修繕費及び購入補充費",
+          "unit": null
+        },
+        {
+          "code": "0610",
+          "name": "物財費_農機具費_修繕費及び購入補充費_購入",
+          "unit": null
+        },
+        {
+          "code": "0620",
+          "name": "物財費_農機具費_修繕費及び購入補充費_自給",
+          "unit": null
+        },
+        {
+          "code": "0630",
+          "name": "物財費_生産管理費",
+          "unit": null
+        },
+        {
+          "code": "0640",
+          "name": "物財費_生産管理費_償却費",
+          "unit": null
+        },
+        {
+          "code": "0660",
+          "name": "物財費_生産管理費_購入・支払",
+          "unit": null
+        },
+        {
+          "code": "0680",
+          "name": "労働費",
+          "unit": null
+        },
+        {
+          "code": "0700",
+          "name": "労働費_直接労働費",
+          "unit": null
+        },
+        {
+          "code": "0710",
+          "name": "労働費_直接労働費_家族",
+          "unit": null
+        },
+        {
+          "code": "0720",
+          "name": "労働費_直接労働費_雇用",
+          "unit": null
+        },
+        {
+          "code": "0730",
+          "name": "労働費_間接労働費",
+          "unit": null
+        },
+        {
+          "code": "0740",
+          "name": "労働費_間接労働費_家族",
+          "unit": null
+        },
+        {
+          "code": "0750",
+          "name": "労働費_間接労働費_雇用",
+          "unit": null
+        },
+        {
+          "code": "0760",
+          "name": "費用合計",
+          "unit": null
+        },
+        {
+          "code": "0770",
+          "name": "費用合計_購入(支払)",
+          "unit": null
+        },
+        {
+          "code": "0780",
+          "name": "費用合計_自給",
+          "unit": null
+        },
+        {
+          "code": "0790",
+          "name": "費用合計_償却",
+          "unit": null
+        },
+        {
+          "code": "0800",
+          "name": "副産物価額",
+          "unit": null
+        },
+        {
+          "code": "0810",
+          "name": "生産費(副産物価額差引)",
+          "unit": null
+        },
+        {
+          "code": "0820",
+          "name": "生産費(副産物価額差引)_支払利子",
+          "unit": null
+        },
+        {
+          "code": "0830",
+          "name": "生産費(副産物価額差引)_支払地代",
+          "unit": null
+        },
+        {
+          "code": "0860",
+          "name": "支払利子・地代算入生産費",
+          "unit": null
+        },
+        {
+          "code": "0870",
+          "name": "支払利子・地代算入生産費_自己資本利子",
+          "unit": null
+        },
+        {
+          "code": "0880",
+          "name": "支払利子・地代算入生産費_自作地地代",
+          "unit": null
+        },
+        {
+          "code": "0920",
+          "name": "資本利子・地代全額算入生産費(全算入生産費)",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "(E034-30-1-040)米生産地域",
+      "valueCount": 45,
+      "sampleValues": [
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "西暦(和暦)_年次",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2018000000",
+          "name": "2018年（平成30年）",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

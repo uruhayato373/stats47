@@ -1,0 +1,196 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const highSchoolGraduatesNeitherStudyNorWorkShare: MetricConfig = {
+  "key": "high-school-graduates-neither-study-nor-work-share",
+  "title": "高校卒業後に進学も就職もしていない人の割合",
+  "description": "高等学校の卒業者のうち、進学・入学も就職もせず、一時的な仕事にも就いていない人の割合。",
+  "note": "値は学校のある都道府県のもの。その年の3月に卒業した人について、5月1日現在で調べた。全日制と定時制の卒業者（国公私立）が対象。大学の受験準備中の人なども含む。",
+  "unit": "％",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003190021",
+    "cdCat01": "002",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "790"
+      ],
+      "denominatorCodes": [
+        "010"
+      ]
+    },
+    "displayName": "学校基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003190021"
+  },
+  "denominator": "none",
+  "surveyId": "school-basic-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003142889",
+        "cdCat01": "002",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "790"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003142889"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105750",
+        "cdCat01": "002",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "170"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105750"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066042",
+        "cdCat01": "002",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "170"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066042"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023769",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "090"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023769"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003078026",
+        "cdCat01": "00011",
+        "cdCat02": "0000000010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "170"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003078026"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003047534",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "170"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003047534"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2007,
+      2010,
+      2011,
+      2013,
+      2014,
+      2015,
+      2016
+    ]
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

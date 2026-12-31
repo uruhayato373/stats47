@@ -1,0 +1,142 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const admittedFromHomeMedicalCareRate: MetricConfig = {
+  "key": "admitted-from-home-medical-care-rate",
+  "title": "在宅医療を受けていて入院した患者の割合",
+  "description": "病院を退院した患者のうち、入院する前は自宅で訪問診療や訪問看護を受けていた人の割合。",
+  "note": "病院を退院した患者の抽出調査（9月の1か月）。病院の所在地で集計する。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004026116",
+    "cdTab": "49",
+    "cdCat02": "1",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "13"
+      ],
+      "denominatorCodes": [
+        "01"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "患者調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004026116"
+  },
+  "denominator": "none",
+  "surveyId": "patient-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002560",
+        "cdTab": "49",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "13"
+          ],
+          "denominatorCodes": [
+            "01"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002560"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003315945",
+        "cdTab": "49",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "13"
+          ],
+          "denominatorCodes": [
+            "01"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003315945"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128845",
+        "cdTab": "49",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "13"
+          ],
+          "denominatorCodes": [
+            "01"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128845"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2014,
+      2017,
+      2020,
+      2023
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

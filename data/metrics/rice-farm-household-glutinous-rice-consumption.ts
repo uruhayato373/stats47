@@ -1,0 +1,73 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const riceFarmHouseholdGlutinousRiceConsumption: MetricConfig = {
+  "key": "rice-farm-household-glutinous-rice-consumption",
+  "title": "米農家1戸当たりのもち米の消費量",
+  "description": "米農家1戸が1年間にご飯などとして食べたもち米の量。",
+  "note": "米を作る農家を抽出して調べた1戸当たりの平均。年度の値。",
+  "unit": "kg",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003348565",
+    "cdCat01": "006",
+    "displayName": "生産者の米穀在庫等調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003348565"
+  },
+  "denominator": "none",
+  "surveyId": "producer-rice-stock-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003321514",
+        "cdCat01": "006",
+        "displayName": "生産者の米穀在庫等調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003321514"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003201483",
+        "cdCat01": "006",
+        "displayName": "生産者の米穀在庫等調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003201483"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2017,
+    "reason": "e-Stat のデータベースに2017年度より後の生産者の米穀在庫の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2015,
+    "to": 2017
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

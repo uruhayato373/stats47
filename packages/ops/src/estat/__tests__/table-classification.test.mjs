@@ -29,9 +29,12 @@ test("地域の軸を、比較できる・一部だけ・無い・未確認に�
   assert.equal(one({}), "unverified");
 });
 
-test("古い表は、メタ情報が無くても古い表として閉じる", () => {
-  assert.equal(run([row("a", { sd: "201601-201612" })]).get("a").class, "stale");
-  assert.equal(run([row("a", { sd: 0, sn: "調査", up: "2012-05-01" })]).get("a").class, "stale");
+test("古い表も地域の軸を確かめるまで閉じず、比べられる表は古い表として採否に残す", () => {
+  const old = row("a", { sd: "201601-201612" });
+  assert.equal(run([old]).get("a").class, "unverified");
+  assert.equal(run([old], { meta: { a: { has47Pref: true } } }).get("a").class, "comparable-old");
+  assert.equal(run([old], { meta: { a: { areaKind: "national", named: [] } } }).get("a").class, "no-region");
+  assert.equal(run([row("a", { sd: 0, sn: "調査", up: "2012-05-01" })], { meta: { a: { has47Pref: true } } }).get("a").class, "comparable-old");
 });
 
 test("表番号ごとの採否と使用中の表を、旧回や地域の区分より先に見る", () => {

@@ -1,0 +1,81 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const regularEmployeeShareWholesaleRetailEstablishments: MetricConfig = {
+  "key": "regular-employee-share-wholesale-retail-establishments",
+  "title": "卸売業・小売業で働く人に占める正社員の割合",
+  "description": "経済センサス‐活動調査で、卸売業・小売業の民営事業所の従業者のうち、正社員・正職員の割合。",
+  "note": "分母には個人業主、家族従業者、役員、臨時雇用者も含む。",
+  "unit": "％",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003218582",
+    "cdCat01": "000",
+    "cdCat03": "10540",
+    "axisRatio": {
+      "axis": "tab",
+      "numeratorCodes": [
+        "3790"
+      ],
+      "denominatorCodes": [
+        "005"
+      ]
+    },
+    "displayName": "経済センサス-活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003218582"
+  },
+  "denominator": "none",
+  "surveyId": "economic-census-activity",
+  "supplementalSources": [
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085536",
+        "cdCat02": "12340",
+        "axisRatio": {
+          "axis": "tab",
+          "numeratorCodes": [
+            "877"
+          ],
+          "denominatorCodes": [
+            "005"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "経済センサス‐活動調査の2021年の表は雇用者を無期と有期で分け、正社員・正職員の区分が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2012,
+      2016
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

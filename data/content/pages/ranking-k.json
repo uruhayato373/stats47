@@ -1,0 +1,1445 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "ranking:k6-known-score-estimated-persons-12plus",
+      "kind": "ranking",
+      "key": "k6-known-score-estimated-persons-12plus",
+      "title": "K6の点数が判明している推計人数（12歳以上）",
+      "href": "/ranking/k6-known-score-estimated-persons-12plus",
+      "published": true
+    },
+    {
+      "id": "ranking:k6-score10plus-estimated-persons-12plus",
+      "kind": "ranking",
+      "key": "k6-score10plus-estimated-persons-12plus",
+      "title": "K6が10点以上の推計人数（12歳以上）",
+      "href": "/ranking/k6-score10plus-estimated-persons-12plus",
+      "published": true
+    },
+    {
+      "id": "ranking:k6-score10plus-rate-12plus",
+      "kind": "ranking",
+      "key": "k6-score10plus-rate-12plus",
+      "title": "K6が10点以上の人の割合（12歳以上）",
+      "href": "/ranking/k6-score10plus-rate-12plus",
+      "published": true
+    },
+    {
+      "id": "ranking:kamaboko-price",
+      "kind": "ranking",
+      "key": "kamaboko-price",
+      "title": "かまぼこの価格",
+      "href": "/ranking/kamaboko-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kamaboko-production",
+      "kind": "ranking",
+      "key": "kamaboko-production",
+      "title": "かまぼこ類の生産量",
+      "href": "/ranking/kamaboko-production",
+      "published": false
+    },
+    {
+      "id": "ranking:kamameshi-mix-price",
+      "kind": "ranking",
+      "key": "kamameshi-mix-price",
+      "title": "釜めしの素の価格",
+      "href": "/ranking/kamameshi-mix-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kampo-medicine-price",
+      "kind": "ranking",
+      "key": "kampo-medicine-price",
+      "title": "漢方薬の価格",
+      "href": "/ranking/kampo-medicine-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kanpyo-roll-sushi-eating-out-price",
+      "kind": "ranking",
+      "key": "kanpyo-roll-sushi-eating-out-price",
+      "title": "外食のかんぴょう巻きの価格",
+      "href": "/ranking/kanpyo-roll-sushi-eating-out-price",
+      "published": false
+    },
+    {
+      "id": "ranking:karaage-bento-price",
+      "kind": "ranking",
+      "key": "karaage-bento-price",
+      "title": "からあげ弁当の価格",
+      "href": "/ranking/karaage-bento-price",
+      "published": true
+    },
+    {
+      "id": "ranking:karaage-price",
+      "kind": "ranking",
+      "key": "karaage-price",
+      "title": "鶏のからあげの価格",
+      "href": "/ranking/karaage-price",
+      "published": true
+    },
+    {
+      "id": "ranking:karaoke-box-establishments-census",
+      "kind": "ranking",
+      "key": "karaoke-box-establishments-census",
+      "title": "カラオケボックスの数",
+      "href": "/ranking/karaoke-box-establishments-census",
+      "published": false
+    },
+    {
+      "id": "ranking:karaoke-box-sales",
+      "kind": "ranking",
+      "key": "karaoke-box-sales",
+      "title": "カラオケボックスの年間売上高",
+      "href": "/ranking/karaoke-box-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:karaoke-box-workers",
+      "kind": "ranking",
+      "key": "karaoke-box-workers",
+      "title": "カラオケボックスで働く人の数",
+      "href": "/ranking/karaoke-box-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:karaoke-machine-household-ownership-rate",
+      "kind": "ranking",
+      "key": "karaoke-machine-household-ownership-rate",
+      "title": "家にカラオケ装置がある世帯の割合",
+      "href": "/ranking/karaoke-machine-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:karaoke-room-fee",
+      "kind": "ranking",
+      "key": "karaoke-room-fee",
+      "title": "カラオケルームの使用料",
+      "href": "/ranking/karaoke-room-fee",
+      "published": true
+    },
+    {
+      "id": "ranking:kasuzuke-fish-100g-price",
+      "kind": "ranking",
+      "key": "kasuzuke-fish-100g-price",
+      "title": "魚のかす漬の価格",
+      "href": "/ranking/kasuzuke-fish-100g-price",
+      "published": false
+    },
+    {
+      "id": "ranking:katsudon-takeout-price",
+      "kind": "ranking",
+      "key": "katsudon-takeout-price",
+      "title": "持ち帰りカツ丼の価格",
+      "href": "/ranking/katsudon-takeout-price",
+      "published": true
+    },
+    {
+      "id": "ranking:katsuobushi-consumption-expenditure",
+      "kind": "ranking",
+      "key": "katsuobushi-consumption-expenditure",
+      "title": "かつお節・削り節消費支出額",
+      "href": "/ranking/katsuobushi-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:katsuobushi-consumption-quantity",
+      "kind": "ranking",
+      "key": "katsuobushi-consumption-quantity",
+      "title": "かつお節・削り節消費量",
+      "href": "/ranking/katsuobushi-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:katsuobushi-flakes-price",
+      "kind": "ranking",
+      "key": "katsuobushi-flakes-price",
+      "title": "かつお節の価格",
+      "href": "/ranking/katsuobushi-flakes-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kawara-senbei-price",
+      "kind": "ranking",
+      "key": "kawara-senbei-price",
+      "title": "瓦せんべいの価格",
+      "href": "/ranking/kawara-senbei-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kei-car-count",
+      "kind": "ranking",
+      "key": "kei-car-count",
+      "title": "軽自動車等台数",
+      "href": "/ranking/kei-car-count",
+      "published": true
+    },
+    {
+      "id": "ranking:kei-car-household-ownership-rate",
+      "kind": "ranking",
+      "key": "kei-car-household-ownership-rate",
+      "title": "軽自動車を持つ世帯の割合（普及率）",
+      "href": "/ranking/kei-car-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kei-car-ownership-per-1000-households",
+      "kind": "ranking",
+      "key": "kei-car-ownership-per-1000-households",
+      "title": "1000世帯当たりの軽自動車の保有台数",
+      "href": "/ranking/kei-car-ownership-per-1000-households",
+      "published": false
+    },
+    {
+      "id": "ranking:kenmin-shotoku-h27",
+      "kind": "ranking",
+      "key": "kenmin-shotoku-h27",
+      "title": "県民所得",
+      "href": "/ranking/kenmin-shotoku-h27",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-consumption-expenditure",
+      "kind": "ranking",
+      "key": "kerosene-consumption-expenditure",
+      "title": "灯油消費支出額",
+      "href": "/ranking/kerosene-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:kerosene-consumption-quantity",
+      "kind": "ranking",
+      "key": "kerosene-consumption-quantity",
+      "title": "灯油消費量",
+      "href": "/ranking/kerosene-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:kerosene-delivery-price",
+      "kind": "ranking",
+      "key": "kerosene-delivery-price",
+      "title": "灯油の価格",
+      "href": "/ranking/kerosene-delivery-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-fan-heater-price",
+      "kind": "ranking",
+      "key": "kerosene-fan-heater-price",
+      "title": "石油ファンヒーターの価格",
+      "href": "/ranking/kerosene-fan-heater-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kerosene-price",
+      "kind": "ranking",
+      "key": "kerosene-price",
+      "title": "灯油の価格",
+      "href": "/ranking/kerosene-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kerosene-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "kerosene-retail-goods-seller-count",
+      "title": "灯油を売る店の数",
+      "href": "/ranking/kerosene-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-retail-item-sales",
+      "kind": "ranking",
+      "key": "kerosene-retail-item-sales",
+      "title": "灯油の小売販売額",
+      "href": "/ranking/kerosene-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-sales-volume-refiners",
+      "kind": "ranking",
+      "key": "kerosene-sales-volume-refiners",
+      "title": "灯油の販売量",
+      "href": "/ranking/kerosene-sales-volume-refiners",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-storage-capacity",
+      "kind": "ranking",
+      "key": "kerosene-storage-capacity",
+      "title": "灯油の貯油タンクの容量",
+      "href": "/ranking/kerosene-storage-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-stove-household-ownership-rate",
+      "kind": "ranking",
+      "key": "kerosene-stove-household-ownership-rate",
+      "title": "石油ストーブの普及率",
+      "href": "/ranking/kerosene-stove-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-stove-price",
+      "kind": "ranking",
+      "key": "kerosene-stove-price",
+      "title": "石油ストーブの価格",
+      "href": "/ranking/kerosene-stove-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-wholesale-goods-sales",
+      "kind": "ranking",
+      "key": "kerosene-wholesale-goods-sales",
+      "title": "灯油の卸売販売額",
+      "href": "/ranking/kerosene-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kerosene-wholesale-goods-seller-count",
+      "kind": "ranking",
+      "key": "kerosene-wholesale-goods-seller-count",
+      "title": "灯油を扱う卸売事業所の数",
+      "href": "/ranking/kerosene-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ketchup-consumption-expenditure",
+      "kind": "ranking",
+      "key": "ketchup-consumption-expenditure",
+      "title": "ケチャップ消費支出額",
+      "href": "/ranking/ketchup-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:ketchup-consumption-quantity",
+      "kind": "ranking",
+      "key": "ketchup-consumption-quantity",
+      "title": "ケチャップ消費量",
+      "href": "/ranking/ketchup-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:ketchup-price",
+      "kind": "ranking",
+      "key": "ketchup-price",
+      "title": "ケチャップの価格",
+      "href": "/ranking/ketchup-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kettle-price",
+      "kind": "ranking",
+      "key": "kettle-price",
+      "title": "やかんの価格",
+      "href": "/ranking/kettle-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kezuribushi-processing-plant-count",
+      "kind": "ranking",
+      "key": "kezuribushi-processing-plant-count",
+      "title": "削り節をつくる加工場の数",
+      "href": "/ranking/kezuribushi-processing-plant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kidnapping-trafficking-arrestee-count",
+      "kind": "ranking",
+      "key": "kidnapping-trafficking-arrestee-count",
+      "title": "誘拐・人身売買の検挙人員",
+      "href": "/ranking/kidnapping-trafficking-arrestee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kidnapping-trafficking-clearance-count",
+      "kind": "ranking",
+      "key": "kidnapping-trafficking-clearance-count",
+      "title": "誘拐・人身売買の検挙件数",
+      "href": "/ranking/kidnapping-trafficking-clearance-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kidnapping-trafficking-recognized-count",
+      "kind": "ranking",
+      "key": "kidnapping-trafficking-recognized-count",
+      "title": "誘拐・人身売買の認知件数",
+      "href": "/ranking/kidnapping-trafficking-recognized-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kidney-bean-harvest-volume",
+      "kind": "ranking",
+      "key": "kidney-bean-harvest-volume",
+      "title": "いんげん豆の収穫量",
+      "href": "/ranking/kidney-bean-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:kidney-bean-planted-area",
+      "kind": "ranking",
+      "key": "kidney-bean-planted-area",
+      "title": "いんげん豆の作付面積",
+      "href": "/ranking/kidney-bean-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kidney-bean-yield-per-10a",
+      "kind": "ranking",
+      "key": "kidney-bean-yield-per-10a",
+      "title": "いんげん豆の10a当たり収量",
+      "href": "/ranking/kidney-bean-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:kidney-disease-average-length-of-stay",
+      "kind": "ranking",
+      "key": "kidney-disease-average-length-of-stay",
+      "title": "腎臓の病気の平均在院日数",
+      "href": "/ranking/kidney-disease-average-length-of-stay",
+      "published": true
+    },
+    {
+      "id": "ranking:kidney-failure-death-count",
+      "kind": "ranking",
+      "key": "kidney-failure-death-count",
+      "title": "腎不全による死亡者数",
+      "href": "/ranking/kidney-failure-death-count",
+      "published": true
+    },
+    {
+      "id": "ranking:kidney-failure-death-rate",
+      "kind": "ranking",
+      "key": "kidney-failure-death-rate",
+      "title": "腎不全による死亡者数",
+      "href": "/ranking/kidney-failure-death-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kidney-under-treatment-person-count",
+      "kind": "ranking",
+      "key": "kidney-under-treatment-person-count",
+      "title": "腎臓の病気で通院している人の数",
+      "href": "/ranking/kidney-under-treatment-person-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kids-baseball-cap-price",
+      "kind": "ranking",
+      "key": "kids-baseball-cap-price",
+      "title": "子供の野球帽の価格",
+      "href": "/ranking/kids-baseball-cap-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kids-lunch-eating-out-price",
+      "kind": "ranking",
+      "key": "kids-lunch-eating-out-price",
+      "title": "お子様ランチの価格",
+      "href": "/ranking/kids-lunch-eating-out-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kikurage-production",
+      "kind": "ranking",
+      "key": "kikurage-production",
+      "title": "きくらげの生産量",
+      "href": "/ranking/kikurage-production",
+      "published": true
+    },
+    {
+      "id": "ranking:kimchi-price",
+      "kind": "ranking",
+      "key": "kimchi-price",
+      "title": "キムチの価格",
+      "href": "/ranking/kimchi-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kimono-bedding-store-establishments",
+      "kind": "ranking",
+      "key": "kimono-bedding-store-establishments",
+      "title": "呉服店・布団店などの和服・寝具の店の数",
+      "href": "/ranking/kimono-bedding-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-bedding-store-floor-area",
+      "kind": "ranking",
+      "key": "kimono-bedding-store-floor-area",
+      "title": "呉服店・布団店などの和服・寝具の店の売場面積",
+      "href": "/ranking/kimono-bedding-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-bedding-store-sales",
+      "kind": "ranking",
+      "key": "kimono-bedding-store-sales",
+      "title": "呉服店・布団店などの和服・寝具の店の年間販売額",
+      "href": "/ranking/kimono-bedding-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-bedding-store-workers",
+      "kind": "ranking",
+      "key": "kimono-bedding-store-workers",
+      "title": "呉服店・布団店などの和服・寝具の店で働く人の数",
+      "href": "/ranking/kimono-bedding-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-fabric-retail-goods-seller-count",
+      "kind": "ranking",
+      "key": "kimono-fabric-retail-goods-seller-count",
+      "title": "呉服・服地を売る店の数",
+      "href": "/ranking/kimono-fabric-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-fabric-retail-item-sales",
+      "kind": "ranking",
+      "key": "kimono-fabric-retail-item-sales",
+      "title": "呉服・服地の小売販売額",
+      "href": "/ranking/kimono-fabric-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-fabric-store-establishments",
+      "kind": "ranking",
+      "key": "kimono-fabric-store-establishments",
+      "title": "呉服店・服地店の数",
+      "href": "/ranking/kimono-fabric-store-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-fabric-store-floor-area",
+      "kind": "ranking",
+      "key": "kimono-fabric-store-floor-area",
+      "title": "呉服店・服地店の売場面積",
+      "href": "/ranking/kimono-fabric-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-fabric-store-sales",
+      "kind": "ranking",
+      "key": "kimono-fabric-store-sales",
+      "title": "呉服店・服地店の年間販売額",
+      "href": "/ranking/kimono-fabric-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-fabric-store-workers",
+      "kind": "ranking",
+      "key": "kimono-fabric-store-workers",
+      "title": "呉服店・服地店で働く人の数",
+      "href": "/ranking/kimono-fabric-store-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-washing-dyeing-shop-establishments",
+      "kind": "ranking",
+      "key": "kimono-washing-dyeing-shop-establishments",
+      "title": "着物の洗い張り・染め直しの店の数",
+      "href": "/ranking/kimono-washing-dyeing-shop-establishments",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-washing-dyeing-shop-sales",
+      "kind": "ranking",
+      "key": "kimono-washing-dyeing-shop-sales",
+      "title": "着物の洗い張り・染め直しの店の年間売上高",
+      "href": "/ranking/kimono-washing-dyeing-shop-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:kimono-washing-dyeing-shop-workers",
+      "kind": "ranking",
+      "key": "kimono-washing-dyeing-shop-workers",
+      "title": "着物の洗い張り・染め直しの店で働く人の数",
+      "href": "/ranking/kimono-washing-dyeing-shop-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-attendance-age-3",
+      "kind": "ranking",
+      "key": "kindergarten-attendance-age-3",
+      "title": "幼稚園に通う3歳児の割合",
+      "href": "/ranking/kindergarten-attendance-age-3",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-attendance-age-5",
+      "kind": "ranking",
+      "key": "kindergarten-attendance-age-5",
+      "title": "幼稚園に通う5歳児の割合",
+      "href": "/ranking/kindergarten-attendance-age-5",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-capacity",
+      "kind": "ranking",
+      "key": "kindergarten-capacity",
+      "title": "幼稚園定員数",
+      "href": "/ranking/kindergarten-capacity",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-capacity-national",
+      "kind": "ranking",
+      "key": "kindergarten-capacity-national",
+      "title": "幼稚園定員数",
+      "href": "/ranking/kindergarten-capacity-national",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-capacity-private",
+      "kind": "ranking",
+      "key": "kindergarten-capacity-private",
+      "title": "幼稚園定員数",
+      "href": "/ranking/kindergarten-capacity-private",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-capacity-public",
+      "kind": "ranking",
+      "key": "kindergarten-capacity-public",
+      "title": "幼稚園定員数",
+      "href": "/ranking/kindergarten-capacity-public",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-classes",
+      "kind": "ranking",
+      "key": "kindergarten-classes",
+      "title": "幼稚園学級数",
+      "href": "/ranking/kindergarten-classes",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-classes-national",
+      "kind": "ranking",
+      "key": "kindergarten-classes-national",
+      "title": "幼稚園学級数",
+      "href": "/ranking/kindergarten-classes-national",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-classes-private",
+      "kind": "ranking",
+      "key": "kindergarten-classes-private",
+      "title": "幼稚園学級数",
+      "href": "/ranking/kindergarten-classes-private",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-classes-public",
+      "kind": "ranking",
+      "key": "kindergarten-classes-public",
+      "title": "幼稚園学級数",
+      "href": "/ranking/kindergarten-classes-public",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-completers",
+      "kind": "ranking",
+      "key": "kindergarten-completers",
+      "title": "幼稚園修了者数",
+      "href": "/ranking/kindergarten-completers",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-completers-female",
+      "kind": "ranking",
+      "key": "kindergarten-completers-female",
+      "title": "幼稚園修了者数",
+      "href": "/ranking/kindergarten-completers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-completers-male",
+      "kind": "ranking",
+      "key": "kindergarten-completers-male",
+      "title": "幼稚園修了者数",
+      "href": "/ranking/kindergarten-completers-male",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-count-city",
+      "kind": "ranking",
+      "key": "kindergarten-count-city",
+      "title": "幼稚園数",
+      "href": "/ranking/kindergarten-count-city",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-count-per-100k-3-5",
+      "kind": "ranking",
+      "key": "kindergarten-count-per-100k-3-5",
+      "title": "幼稚園数",
+      "href": "/ranking/kindergarten-count-per-100k-3-5",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-count-public",
+      "kind": "ranking",
+      "key": "kindergarten-count-public",
+      "title": "幼稚園数",
+      "href": "/ranking/kindergarten-count-public",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-education-cost-per-student",
+      "kind": "ranking",
+      "key": "kindergarten-education-cost-per-student",
+      "title": "幼稚園教育費",
+      "href": "/ranking/kindergarten-education-cost-per-student",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-education-diffusion-rate",
+      "kind": "ranking",
+      "key": "kindergarten-education-diffusion-rate",
+      "title": "教育普及度",
+      "href": "/ranking/kindergarten-education-diffusion-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-employee-count",
+      "kind": "ranking",
+      "key": "kindergarten-employee-count",
+      "title": "幼稚園（公立を除く）で働く人の数",
+      "href": "/ranking/kindergarten-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-enrolled-children-public",
+      "kind": "ranking",
+      "key": "kindergarten-enrolled-children-public",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrolled-children-public",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-enrolled-children-public-female",
+      "kind": "ranking",
+      "key": "kindergarten-enrolled-children-public-female",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrolled-children-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-enrolled-children-public-male",
+      "kind": "ranking",
+      "key": "kindergarten-enrolled-children-public-male",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrolled-children-public-male",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-enrollment-city",
+      "kind": "ranking",
+      "key": "kindergarten-enrollment-city",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrollment-city",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-enrollment-city-female",
+      "kind": "ranking",
+      "key": "kindergarten-enrollment-city-female",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrollment-city-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-enrollment-city-male",
+      "kind": "ranking",
+      "key": "kindergarten-enrollment-city-male",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrollment-city-male",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-expense-municipal",
+      "kind": "ranking",
+      "key": "kindergarten-expense-municipal",
+      "title": "幼稚園費",
+      "href": "/ranking/kindergarten-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-expenses-prefecture",
+      "kind": "ranking",
+      "key": "kindergarten-expenses-prefecture",
+      "title": "幼稚園費",
+      "href": "/ranking/kindergarten-expenses-prefecture",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-female-principal-share",
+      "kind": "ranking",
+      "key": "kindergarten-female-principal-share",
+      "title": "幼稚園の女性園長の割合",
+      "href": "/ranking/kindergarten-female-principal-share",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-hired-teacher-former-temporary-teacher-rate",
+      "kind": "ranking",
+      "key": "kindergarten-hired-teacher-former-temporary-teacher-rate",
+      "title": "幼稚園の採用教員に占める元非常勤講師などの割合",
+      "href": "/ranking/kindergarten-hired-teacher-former-temporary-teacher-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-hired-teacher-graduate-school-rate",
+      "kind": "ranking",
+      "key": "kindergarten-hired-teacher-graduate-school-rate",
+      "title": "幼稚園の採用教員に占める大学院修了者の割合",
+      "href": "/ranking/kindergarten-hired-teacher-graduate-school-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-hired-teacher-new-graduate-rate",
+      "kind": "ranking",
+      "key": "kindergarten-hired-teacher-new-graduate-rate",
+      "title": "幼稚園の採用教員に占める新卒者の割合",
+      "href": "/ranking/kindergarten-hired-teacher-new-graduate-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-hired-teacher-private-sector-rate",
+      "kind": "ranking",
+      "key": "kindergarten-hired-teacher-private-sector-rate",
+      "title": "幼稚園の採用教員に占める民間企業出身者の割合",
+      "href": "/ranking/kindergarten-hired-teacher-private-sector-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-hired-teacher-under-30-rate",
+      "kind": "ranking",
+      "key": "kindergarten-hired-teacher-under-30-rate",
+      "title": "幼稚園の採用教員に占める30歳未満の割合",
+      "href": "/ranking/kindergarten-hired-teacher-under-30-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-male-teacher-share",
+      "kind": "ranking",
+      "key": "kindergarten-male-teacher-share",
+      "title": "幼稚園の男性教員の割合",
+      "href": "/ranking/kindergarten-male-teacher-share",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-new-graduate-hire-other-prefecture-rate",
+      "kind": "ranking",
+      "key": "kindergarten-new-graduate-hire-other-prefecture-rate",
+      "title": "幼稚園の新卒採用教員に占める県外の学校出身の割合",
+      "href": "/ranking/kindergarten-new-graduate-hire-other-prefecture-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-office-staff",
+      "kind": "ranking",
+      "key": "kindergarten-office-staff",
+      "title": "幼稚園の事務職員の数",
+      "href": "/ranking/kindergarten-office-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-other-staff",
+      "kind": "ranking",
+      "key": "kindergarten-other-staff",
+      "title": "幼稚園の用務員・警備員などの職員の数",
+      "href": "/ranking/kindergarten-other-staff",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-age-3",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-age-3",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-age-3",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-age-4",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-age-4",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-age-4",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-age-5",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-age-5",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-age-5",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-public-age-3",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-public-age-3",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-public-age-3",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-public-age-4",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-public-age-4",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-public-age-4",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-public-age-5",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-public-age-5",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-public-age-5",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-students-per-teacher",
+      "kind": "ranking",
+      "key": "kindergarten-students-per-teacher",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-students-per-teacher",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-teacher-annual-income",
+      "kind": "ranking",
+      "key": "kindergarten-teacher-annual-income",
+      "title": "幼稚園教員・保育教諭の平均年収",
+      "href": "/ranking/kindergarten-teacher-annual-income",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-teacher-leaver-under-30-rate",
+      "kind": "ranking",
+      "key": "kindergarten-teacher-leaver-under-30-rate",
+      "title": "幼稚園の離職教員に占める30歳未満の割合",
+      "href": "/ranking/kindergarten-teacher-leaver-under-30-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers",
+      "kind": "ranking",
+      "key": "kindergarten-teachers",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-teachers-female",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-female",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-male",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-male",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-male",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-on-childcare-leave",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-on-childcare-leave",
+      "title": "育児休業中の幼稚園の教員の数",
+      "href": "/ranking/kindergarten-teachers-on-childcare-leave",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-school-nurse",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-school-nurse",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-school-nurse",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-teachers-school-nurse-female",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-school-nurse-female",
+      "title": "幼稚園教員数（養護教諭・養護助教諭）",
+      "href": "/ranking/kindergarten-teachers-school-nurse-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-teaching-assistant",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-teaching-assistant",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-teaching-assistant",
+      "published": true
+    },
+    {
+      "id": "ranking:kindergarten-teachers-teaching-assistant-female",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-teaching-assistant-female",
+      "title": "幼稚園教員数（教育補助員）",
+      "href": "/ranking/kindergarten-teachers-teaching-assistant-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-teaching-assistant-male",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-teaching-assistant-male",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-teaching-assistant-male",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-three-year-old-share",
+      "kind": "ranking",
+      "key": "kindergarten-three-year-old-share",
+      "title": "幼稚園の園児に占める3歳児の割合",
+      "href": "/ranking/kindergarten-three-year-old-share",
+      "published": false
+    },
+    {
+      "id": "ranking:kinpira-price",
+      "kind": "ranking",
+      "key": "kinpira-price",
+      "title": "きんぴらの価格",
+      "href": "/ranking/kinpira-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kinu-tofu-100g-price",
+      "kind": "ranking",
+      "key": "kinu-tofu-100g-price",
+      "title": "絹ごし豆腐の価格",
+      "href": "/ranking/kinu-tofu-100g-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "kitchen-appliance-manufacturing-industry-employee-count",
+      "title": "厨房機器製造業の従業者数",
+      "href": "/ranking/kitchen-appliance-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-appliance-part-producer-establishment-count",
+      "kind": "ranking",
+      "key": "kitchen-appliance-part-producer-establishment-count",
+      "title": "厨房機器の部分品の生産事業所数",
+      "href": "/ranking/kitchen-appliance-part-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kitchen-cupboard-price",
+      "kind": "ranking",
+      "key": "kitchen-cupboard-price",
+      "title": "食器戸棚の価格",
+      "href": "/ranking/kitchen-cupboard-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kitchen-detergent-consumption-expenditure",
+      "kind": "ranking",
+      "key": "kitchen-detergent-consumption-expenditure",
+      "title": "台所・住居用洗剤消費支出額",
+      "href": "/ranking/kitchen-detergent-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:kitchen-paper-price",
+      "kind": "ranking",
+      "key": "kitchen-paper-price",
+      "title": "キッチンペーパーの価格",
+      "href": "/ranking/kitchen-paper-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kitchen-sponge-price",
+      "kind": "ranking",
+      "key": "kitchen-sponge-price",
+      "title": "スポンジたわしの価格",
+      "href": "/ranking/kitchen-sponge-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kitsune-udon-eating-out-price",
+      "kind": "ranking",
+      "key": "kitsune-udon-eating-out-price",
+      "title": "外食のきつねうどんの価格",
+      "href": "/ranking/kitsune-udon-eating-out-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kiwi-consumption-expenditure",
+      "kind": "ranking",
+      "key": "kiwi-consumption-expenditure",
+      "title": "キウイフルーツ消費支出額",
+      "href": "/ranking/kiwi-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:kiwi-consumption-quantity",
+      "kind": "ranking",
+      "key": "kiwi-consumption-quantity",
+      "title": "キウイフルーツ消費量",
+      "href": "/ranking/kiwi-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:kiwi-fruit-price",
+      "kind": "ranking",
+      "key": "kiwi-fruit-price",
+      "title": "キウイフルーツの価格",
+      "href": "/ranking/kiwi-fruit-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kiwifruit-bearing-tree-area",
+      "kind": "ranking",
+      "key": "kiwifruit-bearing-tree-area",
+      "title": "キウイフルーツの結果樹面積",
+      "href": "/ranking/kiwifruit-bearing-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kiwifruit-farm-entity-count",
+      "kind": "ranking",
+      "key": "kiwifruit-farm-entity-count",
+      "title": "キウイフルーツを栽培する農業経営体の数",
+      "href": "/ranking/kiwifruit-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kiwifruit-harvest-volume",
+      "kind": "ranking",
+      "key": "kiwifruit-harvest-volume",
+      "title": "キウイフルーツの収穫量",
+      "href": "/ranking/kiwifruit-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:kiwifruit-shipment-volume",
+      "kind": "ranking",
+      "key": "kiwifruit-shipment-volume",
+      "title": "キウイフルーツの出荷量",
+      "href": "/ranking/kiwifruit-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:kiwifruit-yield-per-10a",
+      "kind": "ranking",
+      "key": "kiwifruit-yield-per-10a",
+      "title": "キウイフルーツの10a当たり収量",
+      "href": "/ranking/kiwifruit-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:knee-supporter-price",
+      "kind": "ranking",
+      "key": "knee-supporter-price",
+      "title": "ひざ用サポーターの価格",
+      "href": "/ranking/knee-supporter-price",
+      "published": true
+    },
+    {
+      "id": "ranking:knit-fabric-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "knit-fabric-manufacturing-employee-count",
+      "title": "ニット生地製造業の従業者数",
+      "href": "/ranking/knit-fabric-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-fabric-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "knit-fabric-manufacturing-establishment-count",
+      "title": "ニット生地製造業の事業所数",
+      "href": "/ranking/knit-fabric-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outer-shirt-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "knit-outer-shirt-manufacturing-industry-employee-count",
+      "title": "ニット製アウターシャツ類製造業の従業者数",
+      "href": "/ranking/knit-outer-shirt-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-outerwear-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "knit-outerwear-manufacturing-industry-employee-count",
+      "title": "ニット製外衣製造業の従業者数",
+      "href": "/ranking/knit-outerwear-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-underwear-manufacturing-industry-employee-count",
+      "kind": "ranking",
+      "key": "knit-underwear-manufacturing-industry-employee-count",
+      "title": "ニット製下着製造業の従業者数",
+      "href": "/ranking/knit-underwear-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:knit-womens-sweater-producer-establishment-count",
+      "kind": "ranking",
+      "key": "knit-womens-sweater-producer-establishment-count",
+      "title": "婦人・少女用のニットのセーター類の生産事業所数",
+      "href": "/ranking/knit-womens-sweater-producer-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kofun-count",
+      "kind": "ranking",
+      "key": "kofun-count",
+      "title": "古墳の数",
+      "href": "/ranking/kofun-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kogomi-production",
+      "kind": "ranking",
+      "key": "kogomi-production",
+      "title": "こごみの生産量",
+      "href": "/ranking/kogomi-production",
+      "published": true
+    },
+    {
+      "id": "ranking:koji-malt-shipment-value",
+      "kind": "ranking",
+      "key": "koji-malt-shipment-value",
+      "title": "こうじ・麦芽の出荷額",
+      "href": "/ranking/koji-malt-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:komatsuna-agricultural-output-value",
+      "kind": "ranking",
+      "key": "komatsuna-agricultural-output-value",
+      "title": "こまつなの農業産出額",
+      "href": "/ranking/komatsuna-agricultural-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:komatsuna-harvest-volume",
+      "kind": "ranking",
+      "key": "komatsuna-harvest-volume",
+      "title": "こまつなの収穫量",
+      "href": "/ranking/komatsuna-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:komatsuna-planted-area",
+      "kind": "ranking",
+      "key": "komatsuna-planted-area",
+      "title": "こまつなの作付面積",
+      "href": "/ranking/komatsuna-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:komatsuna-shipment-volume",
+      "kind": "ranking",
+      "key": "komatsuna-shipment-volume",
+      "title": "こまつなの出荷量",
+      "href": "/ranking/komatsuna-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:komatsuna-wholesale-market-shipment-volume",
+      "kind": "ranking",
+      "key": "komatsuna-wholesale-market-shipment-volume",
+      "title": "こまつなの市場出荷量",
+      "href": "/ranking/komatsuna-wholesale-market-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:komatsuna-yield-per-10a",
+      "kind": "ranking",
+      "key": "komatsuna-yield-per-10a",
+      "title": "こまつなの10a当たり収量",
+      "href": "/ranking/komatsuna-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:kombu-kelp-price",
+      "kind": "ranking",
+      "key": "kombu-kelp-price",
+      "title": "こんぶの価格",
+      "href": "/ranking/kombu-kelp-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kombu-tsukudani-price",
+      "kind": "ranking",
+      "key": "kombu-tsukudani-price",
+      "title": "こんぶのつくだ煮の価格",
+      "href": "/ranking/kombu-tsukudani-price",
+      "published": true
+    },
+    {
+      "id": "ranking:kombu-tsukudani-processing-plant-count",
+      "kind": "ranking",
+      "key": "kombu-tsukudani-processing-plant-count",
+      "title": "こんぶの佃煮をつくる加工場の数",
+      "href": "/ranking/kombu-tsukudani-processing-plant-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kombu-tsukudani-production",
+      "kind": "ranking",
+      "key": "kombu-tsukudani-production",
+      "title": "昆布つくだ煮の生産量",
+      "href": "/ranking/kombu-tsukudani-production",
+      "published": false
+    },
+    {
+      "id": "ranking:konbu-consumption-expenditure",
+      "kind": "ranking",
+      "key": "konbu-consumption-expenditure",
+      "title": "こんぶ消費支出額",
+      "href": "/ranking/konbu-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:konbu-consumption-quantity",
+      "kind": "ranking",
+      "key": "konbu-consumption-quantity",
+      "title": "こんぶ消費量",
+      "href": "/ranking/konbu-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:konbu-tsukudani-consumption-expenditure",
+      "kind": "ranking",
+      "key": "konbu-tsukudani-consumption-expenditure",
+      "title": "こんぶつくだ煮消費支出額",
+      "href": "/ranking/konbu-tsukudani-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:konbu-tsukudani-consumption-quantity",
+      "kind": "ranking",
+      "key": "konbu-tsukudani-consumption-quantity",
+      "title": "こんぶつくだ煮消費量",
+      "href": "/ranking/konbu-tsukudani-consumption-quantity",
+      "published": true
+    },
+    {
+      "id": "ranking:konjac-farm-entity-count",
+      "kind": "ranking",
+      "key": "konjac-farm-entity-count",
+      "title": "こんにゃくいもを栽培する農業経営体の数",
+      "href": "/ranking/konjac-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:konjac-potato-cultivated-area",
+      "kind": "ranking",
+      "key": "konjac-potato-cultivated-area",
+      "title": "こんにゃくいもの栽培面積",
+      "href": "/ranking/konjac-potato-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:konjac-potato-harvest-volume",
+      "kind": "ranking",
+      "key": "konjac-potato-harvest-volume",
+      "title": "こんにゃくいもの収穫量",
+      "href": "/ranking/konjac-potato-harvest-volume",
+      "published": true
+    },
+    {
+      "id": "ranking:konjac-potato-yield-per-10a",
+      "kind": "ranking",
+      "key": "konjac-potato-yield-per-10a",
+      "title": "こんにゃくいもの10a当たり収量",
+      "href": "/ranking/konjac-potato-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:konjac-price",
+      "kind": "ranking",
+      "key": "konjac-price",
+      "title": "こんにゃくの価格",
+      "href": "/ranking/konjac-price",
+      "published": true
+    },
+    {
+      "id": "ranking:konnyaku-consumption-expenditure",
+      "kind": "ranking",
+      "key": "konnyaku-consumption-expenditure",
+      "title": "こんにゃく消費支出額",
+      "href": "/ranking/konnyaku-consumption-expenditure",
+      "published": true
+    },
+    {
+      "id": "ranking:koshiabura-production",
+      "kind": "ranking",
+      "key": "koshiabura-production",
+      "title": "こしあぶらの生産量",
+      "href": "/ranking/koshiabura-production",
+      "published": true
+    },
+    {
+      "id": "ranking:koshin-dried-shiitake-production",
+      "kind": "ranking",
+      "key": "koshin-dried-shiitake-production",
+      "title": "こうしん(乾しいたけ)の生産量",
+      "href": "/ranking/koshin-dried-shiitake-production",
+      "published": false
+    },
+    {
+      "id": "ranking:koshu-saisho-ume-harvest-volume",
+      "kind": "ranking",
+      "key": "koshu-saisho-ume-harvest-volume",
+      "title": "甲州最小(小梅)の収穫量",
+      "href": "/ranking/koshu-saisho-ume-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:kotatsu-household-ownership-rate",
+      "kind": "ranking",
+      "key": "kotatsu-household-ownership-rate",
+      "title": "こたつを持つ世帯の割合",
+      "href": "/ranking/kotatsu-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kotatsu-price",
+      "kind": "ranking",
+      "key": "kotatsu-price",
+      "title": "こたつの価格",
+      "href": "/ranking/kotatsu-price",
+      "published": false
+    },
+    {
+      "id": "ranking:kuruma-prawn-fishery-output-value",
+      "kind": "ranking",
+      "key": "kuruma-prawn-fishery-output-value",
+      "title": "くるまえびの漁業産出額",
+      "href": "/ranking/kuruma-prawn-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:kyoho-grape-price",
+      "kind": "ranking",
+      "key": "kyoho-grape-price",
+      "title": "巨峰（ぶどう）の価格",
+      "href": "/ranking/kyoho-grape-price",
+      "published": true
+    }
+  ]
+}

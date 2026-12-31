@@ -5,7 +5,7 @@ export const constructionEmployedResidents: MetricConfig = {
   "key": "construction-employed-residents",
   "title": "建設業就業者数（常住地）",
   "description": "国勢調査における常住地別の建設業就業者数（常住地）。産業大分類D（建設業）、労働力状態は就業者総数。",
-  "note": "2020年10月1日現在の常住地別。建設業の事業所所在地別従業者数、勤務県、許可業者数とは集計対象が異なる。産業が建設業と回答された15歳以上の就業者を対象とし、産業不詳・分類不能は含まない。年齢構成は技能水準や技能継承の成否を表さない。",
+  "note": "調査年の10月1日現在の常住地別。建設業の事業所所在地別従業者数、勤務県、許可業者数とは集計対象が異なる。産業が建設業と回答された15歳以上の就業者を対象とし、産業不詳・分類不能は含まない。年齢構成は技能水準や技能継承の成否を表さない。",
   "unit": "人",
   "category": "construction",
   "source": {
@@ -19,6 +19,24 @@ export const constructionEmployedResidents: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0003450610",
     "cdCat02": "00"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004019448",
+        "cdTab": "2020_05",
+        "cdCat01": "D",
+        "cdCat02": "0",
+        "cdCat03": "0",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004019448"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -28,8 +46,10 @@ export const constructionEmployedResidents: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "display": {

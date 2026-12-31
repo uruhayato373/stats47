@@ -1,0 +1,628 @@
+{
+  "statsDataId": "0004056011",
+  "title": "１世帯当たり年間収入額（都道府県） 都道府県，世帯区分(4区分)，世帯類型(12区分)，所得構成(44区分)別１世帯当たり年間収入額－都道府県",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 8,
+      "sampleValues": [
+        {
+          "code": "06-2024",
+          "name": "集計世帯数（概数）",
+          "unit": null
+        },
+        {
+          "code": "07-2024",
+          "name": "世帯数分布",
+          "unit": null
+        },
+        {
+          "code": "08-2024",
+          "name": "世帯人員",
+          "unit": "人"
+        },
+        {
+          "code": "09-2024",
+          "name": "18歳未満人員",
+          "unit": "人"
+        },
+        {
+          "code": "10-2024",
+          "name": "65歳以上人員",
+          "unit": "人"
+        },
+        {
+          "code": "11-2024",
+          "name": "有業人員",
+          "unit": "人"
+        },
+        {
+          "code": "12-2024",
+          "name": "世帯主の年齢",
+          "unit": "歳"
+        },
+        {
+          "code": "03-2024",
+          "name": "1世帯当たり年間収入額",
+          "unit": "千円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "世帯区分４区分",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "全世帯",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "勤労者世帯",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "無職世帯",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "その他の世帯",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "所得構成44区分",
+      "valueCount": 44,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "総数",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "平均",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "年間収入",
+          "unit": null
+        },
+        {
+          "code": "21",
+          "name": "現金収入",
+          "unit": null
+        },
+        {
+          "code": "211",
+          "name": "勤め先収入",
+          "unit": null
+        },
+        {
+          "code": "21101",
+          "name": "世帯主収入",
+          "unit": null
+        },
+        {
+          "code": "21102",
+          "name": "世帯主の配偶者の収入",
+          "unit": null
+        },
+        {
+          "code": "21103",
+          "name": "他の世帯員収入",
+          "unit": null
+        },
+        {
+          "code": "212",
+          "name": "事業・内職収入",
+          "unit": null
+        },
+        {
+          "code": "2121",
+          "name": "農林漁業収入",
+          "unit": null
+        },
+        {
+          "code": "2122",
+          "name": "農林漁業以外の事業収入",
+          "unit": null
+        },
+        {
+          "code": "2123",
+          "name": "家賃・地代",
+          "unit": null
+        },
+        {
+          "code": "2124",
+          "name": "内職収入",
+          "unit": null
+        },
+        {
+          "code": "213",
+          "name": "利子・配当金",
+          "unit": null
+        },
+        {
+          "code": "214",
+          "name": "公的年金・恩給給付",
+          "unit": null
+        },
+        {
+          "code": "21401",
+          "name": "世帯主への給付",
+          "unit": null
+        },
+        {
+          "code": "21402",
+          "name": "世帯主の配偶者への給付",
+          "unit": null
+        },
+        {
+          "code": "21403",
+          "name": "他の世帯員への給付",
+          "unit": null
+        },
+        {
+          "code": "215",
+          "name": "社会保障給付金（公的年金・恩給以外）",
+          "unit": null
+        },
+        {
+          "code": "216",
+          "name": "企業年金・個人年金給付",
+          "unit": null
+        },
+        {
+          "code": "21601",
+          "name": "世帯主への給付",
+          "unit": null
+        },
+        {
+          "code": "21602",
+          "name": "世帯主の配偶者への給付",
+          "unit": null
+        },
+        {
+          "code": "21603",
+          "name": "他の世帯員への給付",
+          "unit": null
+        },
+        {
+          "code": "216R1",
+          "name": "（再掲）企業年金給付",
+          "unit": null
+        },
+        {
+          "code": "216R2",
+          "name": "（再掲）個人年金給付",
+          "unit": null
+        },
+        {
+          "code": "217",
+          "name": "仕送り金",
+          "unit": null
+        },
+        {
+          "code": "218",
+          "name": "その他の収入",
+          "unit": null
+        },
+        {
+          "code": "22",
+          "name": "現物収入",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "年間第一次所得（参考：ＯＥＣＤ新基準準拠）",
+          "unit": null
+        },
+        {
+          "code": "4",
+          "name": "年間市場所得（参考：ＯＥＣＤ新基準準拠）",
+          "unit": null
+        },
+        {
+          "code": "5",
+          "name": "年間粗所得（参考：ＯＥＣＤ新基準準拠）",
+          "unit": null
+        },
+        {
+          "code": "6",
+          "name": "年間可処分所得（参考：従来型算定）",
+          "unit": null
+        },
+        {
+          "code": "7",
+          "name": "年間可処分所得（参考：ＯＥＣＤ新基準準拠）",
+          "unit": null
+        },
+        {
+          "code": "8",
+          "name": "（参考）控除推計金額",
+          "unit": null
+        },
+        {
+          "code": "81",
+          "name": "所得に課される税・社会保険料",
+          "unit": null
+        },
+        {
+          "code": "811",
+          "name": "所得税",
+          "unit": null
+        },
+        {
+          "code": "812",
+          "name": "住民税",
+          "unit": null
+        },
+        {
+          "code": "813",
+          "name": "公的年金保険料",
+          "unit": null
+        },
+        {
+          "code": "814",
+          "name": "健康保険料",
+          "unit": null
+        },
+        {
+          "code": "815",
+          "name": "介護保険料",
+          "unit": null
+        },
+        {
+          "code": "82",
+          "name": "固定資産税・都市計画税",
+          "unit": null
+        },
+        {
+          "code": "83",
+          "name": "自動車税・軽自動車税・自動車重量税",
+          "unit": null
+        },
+        {
+          "code": "84",
+          "name": "企業年金保険料",
+          "unit": null
+        },
+        {
+          "code": "85",
+          "name": "仕送り金支出",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "世帯類型12区分",
+      "valueCount": 12,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "総世帯",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "二人以上の世帯",
+          "unit": null
+        },
+        {
+          "code": "11",
+          "name": "核家族世帯",
+          "unit": null
+        },
+        {
+          "code": "111",
+          "name": "夫婦のみの世帯",
+          "unit": null
+        },
+        {
+          "code": "112",
+          "name": "夫婦と未婚の子供が１人の世帯",
+          "unit": null
+        },
+        {
+          "code": "113",
+          "name": "夫婦と未婚の子供が２人の世帯",
+          "unit": null
+        },
+        {
+          "code": "114",
+          "name": "夫婦と未婚の子供が３人以上の世帯",
+          "unit": null
+        },
+        {
+          "code": "115",
+          "name": "男親又は女親と未婚の子供の世帯",
+          "unit": null
+        },
+        {
+          "code": "12",
+          "name": "夫婦とその親の世帯",
+          "unit": null
+        },
+        {
+          "code": "13",
+          "name": "夫婦と子供と親の世帯",
+          "unit": null
+        },
+        {
+          "code": "14",
+          "name": "その他の世帯",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "単身世帯",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "地域区分（都道府県）",
+      "valueCount": 47,
+      "sampleValues": [
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年次)",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2024000000",
+          "name": "2024年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

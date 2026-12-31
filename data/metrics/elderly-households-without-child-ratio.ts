@@ -26,14 +26,41 @@ export const elderlyHouseholdsWithoutChildRatio: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004021845"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356494",
+        "cdTab": "13-2018",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "2"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356494"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

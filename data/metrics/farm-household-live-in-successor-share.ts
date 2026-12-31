@@ -1,0 +1,101 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const farmHouseholdLiveInSuccessorShare: MetricConfig = {
+  "key": "farm-household-live-in-successor-share",
+  "title": "同居の後継ぎがいる販売農家の割合",
+  "description": "販売農家のうち、農業の後継ぎで同居している人がいるものの割合。",
+  "note": "販売農家は、経営耕地が30a以上か農産物の販売金額が年50万円以上の農家。",
+  "unit": "％",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003168833",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "002"
+      ],
+      "denominatorCodes": [
+        "001"
+      ]
+    },
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003168833"
+  },
+  "denominator": "none",
+  "surveyId": "agriculture-forestry-census",
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061424",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061424"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003278867",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003278867"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "areaRemap": "single-prefecture-region"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2015,
+    "reason": "2020年調査で販売農家を単位にしたこの集計は無くなり、世帯の集計は個人経営体を単位にする形に変わった"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2005,
+      2010,
+      2015
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

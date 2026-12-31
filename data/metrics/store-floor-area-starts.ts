@@ -17,11 +17,64 @@ export const storeFloorAreaStarts: MetricConfig = {
     "displayName": "建築着工統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003117503"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "13",
+        "cdCat01": "11",
+        "cdCat02": "54",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119730",
+        "cdTab": "13",
+        "cdCat01": "11",
+        "cdCat02": "79",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119730"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2011,
+    "from": 1988,
     "to": 2023
   },
   "yearFormat": "fiscal",

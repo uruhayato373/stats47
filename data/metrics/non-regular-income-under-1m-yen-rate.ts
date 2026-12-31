@@ -1,0 +1,154 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const nonRegularIncomeUnder1mYenRate: MetricConfig = {
+  "key": "non-regular-income-under-1m-yen-rate",
+  "title": "年収100万円未満の非正規の割合",
+  "description": "非正規の職員・従業員のうち、年収が100万円未満の人の割合。",
+  "note": "就業構造基本調査(標本調査)の推計値。各年10月1日現在。年収は主な仕事から通常得ている税込みの年間収入・収益。勤務時間を抑えて働く人も含む。",
+  "unit": "％",
+  "category": "laborwage",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008481",
+    "cdTab": "001-2022",
+    "cdCat01": "0",
+    "cdCat02": "23",
+    "cdCat04": "00",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "01",
+        "02"
+      ],
+      "denominatorCodes": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008481"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222951",
+        "cdTab": "001-2017",
+        "cdCat03": "12",
+        "cdCat01": "0",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "01",
+            "02"
+          ],
+          "denominatorCodes": [
+            "01",
+            "02",
+            "03",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08",
+            "09",
+            "10",
+            "11",
+            "12",
+            "13",
+            "14",
+            "15",
+            "16"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222951"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090150",
+        "cdTab": "021",
+        "cdCat02": "015",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001",
+            "002"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "012",
+            "014",
+            "016",
+            "017",
+            "019",
+            "020",
+            "021",
+            "022",
+            "024"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090150"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2012,
+      2017,
+      2022
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

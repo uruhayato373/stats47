@@ -29,7 +29,7 @@ describe("applySampleCounts (DATA-WAGE-TEACHER-COVERAGE-01)", () => {
 
   it("賃金構造基本統計の職種別の表 (0003445758) の全指標が推計の人数と共通の注記を宣言している", () => {
     const wage = listAllMetrics().filter((m) => m.source.kind === "estat" && m.source.statsDataId === "0003445758");
-    expect(wage.length).toBe(113);
+    expect(wage.length).toBe(120);
     for (const metric of wage) {
       expect(metric.source.kind === "estat" && metric.source.sampleCount, metric.key).toEqual(spec);
       expect(metric.note, metric.key).toContain("推計が10人未満の県・年は順位から外して参考値として示す");

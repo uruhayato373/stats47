@@ -127,6 +127,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "agricultural-cooperative-count-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "agri-cooperative-corporation-count",
+        "title": "農事組合法人の数",
+        "readerLabel": "農事組合法人の数"
+      },
+      {
+        "rankingKey": "agri-cooperative-count",
+        "title": "農業協同組合の数",
+        "readerLabel": "農業協同組合の数"
+      },
+      {
+        "rankingKey": "beef-cattle-cooperative-corporation-count",
+        "title": "肉用牛の農事組合法人の数",
+        "readerLabel": "肉用牛の農事組合法人の数"
+      }
+    ]
+  },
   "agricultural-income-statistics": {
     "categoryKey": "agriculture",
     "representatives": [
@@ -146,6 +166,56 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "土地生産性",
         "readerLabel": "土地生産性",
         "subtitle": "耕地面積1ヘクタール当たり"
+      }
+    ]
+  },
+  "agricultural-price-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "cabbage-farm-gate-price",
+        "title": "キャベツの農家の販売価格",
+        "readerLabel": "キャベツの農家の販売価格"
+      },
+      {
+        "rankingKey": "brown-rice-farm-gate-price",
+        "title": "うるち玄米の農家の販売価格",
+        "readerLabel": "うるち玄米の農家の販売価格"
+      }
+    ]
+  },
+  "agricultural-research-institute-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "agri-research-institute-total-expenditure",
+        "title": "農林水産の試験研究機関の支出総額",
+        "readerLabel": "農林水産の試験研究機関の支出総額"
+      },
+      {
+        "rankingKey": "agri-research-institute-total-income",
+        "title": "農林水産の試験研究機関の収入総額",
+        "readerLabel": "農林水産の試験研究機関の収入総額"
+      },
+      {
+        "rankingKey": "agri-research-institute-administration-cost",
+        "title": "農林水産の試験研究機関の管理経費",
+        "readerLabel": "農林水産の試験研究機関の管理経費"
+      }
+    ]
+  },
+  "agricultural-structure-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "agricultural-worker-average-age-individual-farm",
+        "title": "農業に従事する世帯員の平均年齢",
+        "readerLabel": "農業に従事する世帯員の平均年齢"
+      },
+      {
+        "rankingKey": "agricultural-regular-employee-average-age",
+        "title": "農業で常に雇われている人の平均年齢",
+        "readerLabel": "農業で常に雇われている人の平均年齢"
       }
     ]
   },
@@ -190,6 +260,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "air-pollutant-emission-survey": {
+    "categoryKey": "safetyenvironment",
+    "representatives": [
+      {
+        "rankingKey": "agriculture-forestry-fishery-nitrogen-oxide-emissions",
+        "title": "農林漁業から出る窒素酸化物の量",
+        "readerLabel": "農林漁業から出る窒素酸化物の量"
+      },
+      {
+        "rankingKey": "agriculture-forestry-fishery-smoke-facility-count",
+        "title": "農林漁業のばい煙発生施設の数",
+        "readerLabel": "農林漁業のばい煙発生施設の数"
+      },
+      {
+        "rankingKey": "bathhouse-nitrogen-oxide-emissions",
+        "title": "浴場業から出る窒素酸化物の量",
+        "readerLabel": "浴場業から出る窒素酸化物の量"
+      }
+    ]
+  },
   "air-pollution-control-law-status": {
     "categoryKey": "safetyenvironment",
     "representatives": [
@@ -202,6 +292,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "general-dust-emission-facility-count",
         "title": "一般粉じん発生施設数",
         "readerLabel": "一般粉じん発生施設数"
+      },
+      {
+        "rankingKey": "asbestos-removal-work-notification-count",
+        "title": "アスベスト（石綿）の除去などの作業の届出件数",
+        "readerLabel": "アスベスト（石綿）の除去などの作業の届出件数"
       }
     ]
   },
@@ -426,6 +521,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "communications-usage-trend-survey": {
+    "categoryKey": "ict",
+    "representatives": [
+      {
+        "rankingKey": "cable-tv-internet-line-household-rate",
+        "title": "自宅のネット回線にケーブルテレビ回線を使う世帯の割合",
+        "readerLabel": "自宅のネット回線にケーブルテレビ回線を使う世帯の割合"
+      },
+      {
+        "rankingKey": "bank-transfer-online-shopper-rate",
+        "title": "ネット購入を窓口やATMの振込で払う人の割合",
+        "readerLabel": "ネット購入を窓口やATMの振込で払う人の割合"
+      },
+      {
+        "rankingKey": "broadband-home-line-household-rate",
+        "title": "自宅のネット回線にブロードバンドを使う世帯の割合",
+        "readerLabel": "自宅のネット回線にブロードバンドを使う世帯の割合"
+      }
+    ]
+  },
   "comprehensive-living-conditions-survey": {
     "categoryKey": "socialsecurity",
     "representatives": [
@@ -462,6 +577,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "公共工事の請負契約件数",
         "readerLabel": "公共工事の請負契約件数",
         "subtitle": "施工都道府県別・1件500万円以上"
+      },
+      {
+        "rankingKey": "building-works-contractor-count",
+        "title": "建築工事業の建設業者数",
+        "readerLabel": "建築工事業の建設業者数"
       }
     ]
   },
@@ -484,6 +604,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "元請完成工事高",
         "readerLabel": "元請完成工事高",
         "subtitle": "公共工事"
+      }
+    ]
+  },
+  "corporate-land-building-survey": {
+    "categoryKey": "construction",
+    "representatives": [
+      {
+        "rankingKey": "agriculture-forestry-corporation-land-area",
+        "title": "農業・林業の法人が所有する土地の面積",
+        "readerLabel": "農業・林業の法人が所有する土地の面積"
+      },
+      {
+        "rankingKey": "accommodation-food-corporation-land-area",
+        "title": "宿泊業・飲食サービス業の法人が所有する土地の面積",
+        "readerLabel": "宿泊業・飲食サービス業の法人が所有する土地の面積"
       }
     ]
   },
@@ -585,7 +720,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "economic-census-activity": {
-    "categoryKey": "economy",
+    "categoryKey": "commercial",
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -790,6 +925,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "family-register-statistics": {
+    "categoryKey": "population",
+    "representatives": [
+      {
+        "rankingKey": "adoption-dissolution-notification-count",
+        "title": "養子離縁の届出件数",
+        "readerLabel": "養子離縁の届出件数"
+      },
+      {
+        "rankingKey": "adoption-notification-count",
+        "title": "養子縁組の届出件数",
+        "readerLabel": "養子縁組の届出件数"
+      }
+    ]
+  },
   "farmland-transfer-conversion-report": {
     "categoryKey": "landweather",
     "representatives": [
@@ -872,6 +1022,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "水産加工場で働く人の数",
         "readerLabel": "水産加工場で働く人の数",
         "subtitle": "従業者"
+      }
+    ]
+  },
+  "fishery-output-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "abalone-fishery-output-value",
+        "title": "あわび類の漁業産出額",
+        "readerLabel": "あわび類の漁業産出額"
+      },
+      {
+        "rankingKey": "billfish-fishery-output-value",
+        "title": "かじき類の漁業産出額",
+        "readerLabel": "かじき類の漁業産出額"
+      },
+      {
+        "rankingKey": "black-sea-bream-fishery-output-value",
+        "title": "くろだい・へだいの漁業産出額",
+        "readerLabel": "くろだい・へだいの漁業産出額"
       }
     ]
   },
@@ -968,6 +1138,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "forest-resources-status": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "beech-natural-forest-timber-stock",
+        "title": "ブナの天然林の蓄積量",
+        "readerLabel": "ブナの天然林の蓄積量"
+      }
+    ]
+  },
   "forestry-output-statistics": {
     "categoryKey": "agriculture",
     "representatives": [
@@ -1022,6 +1202,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "ＪＲ貨物発送量",
         "readerLabel": "ＪＲ貨物発送量",
         "subtitle": "コンテナを除く"
+      }
+    ]
+  },
+  "fruit-vegetable-wholesale-market-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "cabbage-wholesale-market-shipment-volume",
+        "title": "キャベツの市場出荷量",
+        "readerLabel": "キャベツの市場出荷量",
+        "subtitle": "主な消費地の市場向け"
+      },
+      {
+        "rankingKey": "asparagus-wholesale-market-shipment-volume",
+        "title": "アスパラガスの市場出荷量",
+        "readerLabel": "アスパラガスの市場出荷量",
+        "subtitle": "主な消費地の市場向け"
+      },
+      {
+        "rankingKey": "bamboo-shoot-wholesale-market-shipment-volume",
+        "title": "たけのこの市場出荷量",
+        "readerLabel": "たけのこの市場出荷量",
+        "subtitle": "主な消費地の市場向け"
       }
     ]
   },
@@ -1233,8 +1436,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "industrial-production-statistics": {
+    "categoryKey": "energy",
+    "representatives": [
+      {
+        "rankingKey": "asphalt-sales-volume-refiners",
+        "title": "アスファルトの販売量",
+        "readerLabel": "アスファルトの販売量",
+        "subtitle": "石油元売りの販売分"
+      }
+    ]
+  },
   "industrial-statistics": {
-    "categoryKey": "economy",
+    "categoryKey": "miningindustry",
     "representatives": [
       {
         "rankingKey": "industrial-water-usage",
@@ -1253,6 +1467,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "工業用水量",
         "readerLabel": "工業用水量",
         "subtitle": "海水"
+      }
+    ]
+  },
+  "industrial-waste-survey": {
+    "categoryKey": "safetyenvironment",
+    "representatives": [
+      {
+        "rankingKey": "beef-cattle-carcass-weight",
+        "title": "肉用牛の死体の量",
+        "readerLabel": "肉用牛の死体の量"
+      },
+      {
+        "rankingKey": "beef-cattle-manure-output",
+        "title": "肉用牛のふん尿の排出量",
+        "readerLabel": "肉用牛のふん尿の排出量"
+      },
+      {
+        "rankingKey": "beef-cattle-mortality-rate",
+        "title": "肉用牛の死亡率",
+        "readerLabel": "肉用牛の死亡率"
       }
     ]
   },
@@ -1810,6 +2044,36 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "marine-products-distribution-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "bonito-flakes-production",
+        "title": "かつおのけずり節の生産量",
+        "readerLabel": "かつおのけずり節の生産量"
+      },
+      {
+        "rankingKey": "baked-fried-seafood-snack-production",
+        "title": "水産物の焼き・揚げ加工品の生産量",
+        "readerLabel": "水産物の焼き・揚げ加工品の生産量"
+      },
+      {
+        "rankingKey": "boiled-dried-seafood-production",
+        "title": "煮干し品の生産量",
+        "readerLabel": "煮干し品の生産量"
+      }
+    ]
+  },
+  "meat-inspection-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "broiler-inspection-bird-count",
+        "title": "食鳥検査を受けた若鶏（ブロイラー）の羽数",
+        "readerLabel": "食鳥検査を受けた若鶏（ブロイラー）の羽数"
+      }
+    ]
+  },
   "medical-facility-survey": {
     "categoryKey": "socialsecurity",
     "representatives": [
@@ -1840,6 +2104,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "生乳生産量",
         "readerLabel": "生乳生産量",
         "subtitle": "年間の生乳生産量（出荷・未出荷を含む）"
+      },
+      {
+        "rankingKey": "bottled-milk-share",
+        "title": "牛乳のうちびん入りで作る割合",
+        "readerLabel": "牛乳のうちびん入りで作る割合"
       }
     ]
   },
@@ -2004,14 +2273,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "national-forest-land-area",
-        "title": "国有林野の面積",
-        "readerLabel": "国有林野の面積"
-      },
-      {
         "rankingKey": "national-forest-protection-forest-area",
         "title": "国有林にある保安林の面積",
         "readerLabel": "国有林にある保安林の面積"
+      },
+      {
+        "rankingKey": "national-forest-land-area",
+        "title": "国有林野の面積",
+        "readerLabel": "国有林野の面積"
       }
     ]
   },
@@ -2197,6 +2466,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "国税徴収決定済額",
         "readerLabel": "国税徴収決定済額",
         "subtitle": "人口1人当たり"
+      }
+    ]
+  },
+  "nursing-school-enrolment-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "assistant-nurse-capacity-fill-rate",
+        "title": "准看護師養成所の定員充足率",
+        "readerLabel": "准看護師養成所の定員充足率"
+      },
+      {
+        "rankingKey": "assistant-nurse-entrants",
+        "title": "准看護師養成所の入学者数",
+        "readerLabel": "准看護師養成所の入学者数"
+      },
+      {
+        "rankingKey": "assistant-nurse-graduate-employment-rate",
+        "title": "准看護師養成所の卒業生の就業率",
+        "readerLabel": "准看護師養成所の卒業生の就業率"
       }
     ]
   },
@@ -2551,6 +2840,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "prosecution-statistics": {
+    "categoryKey": "safetyenvironment",
+    "representatives": [
+      {
+        "rankingKey": "arson-suspect-received-count",
+        "title": "放火事件で検察が受理した人員",
+        "readerLabel": "放火事件で検察が受理した人員"
+      },
+      {
+        "rankingKey": "assault-suspect-received-count",
+        "title": "暴行事件で検察が受理した人員",
+        "readerLabel": "暴行事件で検察が受理した人員"
+      },
+      {
+        "rankingKey": "business-obstruction-suspect-received-count",
+        "title": "業務妨害などで検察が受理した人員",
+        "readerLabel": "業務妨害などで検察が受理した人員"
+      }
+    ]
+  },
   "public-assistance-survey": {
     "categoryKey": "socialsecurity",
     "representatives": [
@@ -2629,6 +2938,41 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "health-checkup-recipients",
         "title": "生活習慣病健康診断受診延人員（都道府県別）",
         "readerLabel": "生活習慣病健康診断受診延人員"
+      }
+    ]
+  },
+  "regional-vegetable-production-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "bitter-gourd-harvest-volume",
+        "title": "にがうり（ゴーヤー）の収穫量",
+        "readerLabel": "にがうり（ゴーヤー）の収穫量"
+      },
+      {
+        "rankingKey": "bitter-gourd-planted-area",
+        "title": "にがうり（ゴーヤー）の作付面積",
+        "readerLabel": "にがうり（ゴーヤー）の作付面積"
+      }
+    ]
+  },
+  "registration-statistics": {
+    "categoryKey": "construction",
+    "representatives": [
+      {
+        "rankingKey": "agricultural-cooperative-dissolution-registration-count",
+        "title": "農業協同組合の解散登記の件数",
+        "readerLabel": "農業協同組合の解散登記の件数"
+      },
+      {
+        "rankingKey": "boundary-determination-application-count",
+        "title": "筆界特定の申請件数",
+        "readerLabel": "筆界特定の申請件数"
+      },
+      {
+        "rankingKey": "building-demolition-registration-count",
+        "title": "建物の滅失登記の件数",
+        "readerLabel": "建物の滅失登記の件数"
       }
     ]
   },
@@ -2855,6 +3199,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "service-industry-basic-survey": {
+    "categoryKey": "commercial",
+    "representatives": [
+      {
+        "rankingKey": "advertising-agency-employees",
+        "title": "広告代理業の従業者数",
+        "readerLabel": "広告代理業の従業者数"
+      },
+      {
+        "rankingKey": "advertising-agency-establishments",
+        "title": "広告代理業の事業所数",
+        "readerLabel": "広告代理業の事業所数"
+      },
+      {
+        "rankingKey": "boarding-house-revenue",
+        "title": "下宿業の収入額",
+        "readerLabel": "下宿業の収入額"
+      }
+    ]
+  },
   "service-industry-dynamics-survey": {
     "categoryKey": "economy",
     "representatives": [
@@ -3024,8 +3388,42 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       {
         "rankingKey": "dried-shiitake-production",
         "title": "乾しいたけの生産量",
-        "readerLabel": "乾しいたけの生産量",
-        "subtitle": "2024年"
+        "readerLabel": "乾しいたけの生産量"
+      }
+    ]
+  },
+  "special-fruit-production-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "bungo-ume-harvest-volume",
+        "title": "豊後(梅)の収穫量",
+        "readerLabel": "豊後(梅)の収穫量"
+      },
+      {
+        "rankingKey": "bungo-ume-pickling-use-volume",
+        "title": "梅干し用の豊後梅の量",
+        "readerLabel": "梅干し用の豊後梅の量"
+      }
+    ]
+  },
+  "specified-service-industries-survey": {
+    "categoryKey": "commercial",
+    "representatives": [
+      {
+        "rankingKey": "admission-box-office-revenue",
+        "title": "興行の入場料収入",
+        "readerLabel": "興行の入場料収入"
+      },
+      {
+        "rankingKey": "air-quality-measurement-sales",
+        "title": "大気の測定の年間売上高",
+        "readerLabel": "大気の測定の年間売上高"
+      },
+      {
+        "rankingKey": "basic-machine-design-sales",
+        "title": "機械の基本設計の年間売上高",
+        "readerLabel": "機械の基本設計の年間売上高"
       }
     ]
   },

@@ -1,0 +1,66 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const riceFarmingCooperativeCorporationCount: MetricConfig = {
+  "key": "rice-farming-cooperative-corporation-count",
+  "title": "稲作中心の農事組合法人の数",
+  "description": "稲作を主な作目にする農事組合法人の数。",
+  "note": "農事組合法人は、農業者が共同で農業などを行うための法人。各年3月31日現在の数。",
+  "unit": "件",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0002067014",
+    "cdCat02": "1015",
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "農業協同組合等現在数統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002067014"
+  },
+  "denominator": "none",
+  "surveyId": "agricultural-cooperative-count-statistics",
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001887907",
+        "cdCat02": "015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001887907"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2020,
+      2022
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

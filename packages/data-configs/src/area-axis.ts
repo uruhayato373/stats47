@@ -20,6 +20,7 @@
 
 import {
   INLAND_PREFECTURE_CODES,
+  PREFECTURE_CAPITAL_CITIES,
   fetchPrefectures,
   isPrefectureAreaCode,
   prefectureNameOf,
@@ -59,7 +60,8 @@ const BY_SHORT = new Map(PREFECTURES.map((p) => [p.short, p.code]));
  * 試すことで吸収する。
  */
 export function normalizeAreaName(raw: string): string {
-  return raw.replace(/^[^_]*_/, "").replace(/[\s　]/g, "");
+  // 総合農協統計表 2020 年度の表は大阪を「大坂」と書く
+  return raw.replace(/^[^_]*_/, "").replace(/[\s　]/g, "").replace(/^大坂/, "大阪");
 }
 
 /**
@@ -139,6 +141,71 @@ export function surveyYearFromDate(surveyDate: unknown): string | null {
   return year >= 1900 && year <= 2100 ? m[1] : null;
 }
 
+const ERA_BASE: Readonly<Record<string, number>> = { 昭和: 1925, 平成: 1988, 令和: 2018 };
+const ERA_YEAR = "(昭和|平成|令和)(元|\\d{1,2})年";
+const eraYear = (era: string, year: string): number => ERA_BASE[era] + (year === "元" ? 1 : Number(year));
+
+/** 時間軸の名称の先頭の年 (`2022年(令和4年)`・`平成２８年`) を西暦で返す。年で始まらなければ null */
+export function yearFromTimeName(name: string): string | null {
+  const text = name.normalize("NFKC").trim();
+  const western = /^(\d{4})年/.exec(text);
+  if (western) return western[1];
+  const era = new RegExp(`^${ERA_YEAR}`).exec(text);
+  return era ? String(eraYear(era[1], era[2])) : null;
+}
+
+/**
+ * e-Stat に登録された年が、値の年と違う表 (2026-12-31 に、使う表すべての題・統計名と突き合わせて見つけた)。
+ *
+ * - 0003015511: 題は「平成19年 石油製品製造・輸入業者 … 販売（平成19年）」だが `SURVEY_DATE` は 200901
+ * - 国有林野事業統計書の市町村交付金・治山事業: 表の見出しは「2023年度」だが `SURVEY_DATE` は公表の年 (202401-202412)
+ * - 00031362xx・0003136313: 統計名は「平成16年国民生活基礎調査 健康票 第４巻」だが `SURVEY_DATE` は 200601-200612
+ */
+const TABLE_YEAR_CORRECTIONS: ReadonlyMap<string, number> = new Map([
+  ["0003015511", 2007],
+  ["0003136256", 2004],
+  ["0003136274", 2004],
+  ["0003136276", 2004],
+  ["0003136294", 2004],
+  ["0003136295", 2004],
+  ["0003136296", 2004],
+  ["0003136299", 2004],
+  ["0003136313", 2004],
+  ["0002006216", 2019],
+  ["0002006256", 2020],
+  ["0002067080", 2021],
+  ["0002117144", 2022],
+  ["0004049045", 2023],
+  ["0004049051", 2023],
+]);
+
+/** `SURVEY_DATE` に実績の年度でなく公表の年を入れている調査 (野生鳥獣資源利用実態調査: 令和２年度の表が 202104-202203)。年は統計名から読む */
+const SURVEYS_DATED_BY_NAME: ReadonlySet<string> = new Set(["00500248"]);
+
+/**
+ * time 軸を持たない表の年を、表の情報 (`TABLE_INF`) から決める。
+ *
+ * 普段は `SURVEY_DATE`。2007・2008 年ごろの表には `SURVEY_DATE` が `0` のものがあり、そのときだけ統計名
+ * (`STATISTICS_NAME`) に書かれた調査の年を使う (例 `社会教育調査 平成２０年度 統計表` → 2008)。
+ * `平成８年～令和２年患者調査` のような期間は収録範囲なので除く。残る年が 1 つに決まらなければ null を返し、呼び元が fail する。
+ * 表題の年 (`平成19年度間` など) は値の対象期間で、調査の年と食い違うので使わない。
+ *
+ * `SURVEY_DATE` の登録そのものが値の年と違う表は、下の 2 つの一覧で訂正する。
+ */
+export function surveyYearFromTable(tableInf: unknown): string | null {
+  const table = (typeof tableInf === "object" && tableInf !== null ? tableInf : {}) as Record<string, unknown>;
+  const corrected = TABLE_YEAR_CORRECTIONS.get(String(table["@id"] ?? ""));
+  if (corrected !== undefined) return String(corrected);
+  const statCode = String((table.STAT_NAME as Record<string, unknown> | undefined)?.["@code"] ?? "");
+  const fromDate = surveyYearFromDate(table.SURVEY_DATE);
+  if (!SURVEYS_DATED_BY_NAME.has(statCode) && (fromDate || String(table.SURVEY_DATE ?? "").trim() !== "0")) return fromDate;
+  const name = String(table.STATISTICS_NAME ?? "").normalize("NFKC");
+  const era = `${ERA_YEAR}度?`;
+  const single = name.replace(new RegExp(`${era}\\s*[~〜～―-]\\s*${era}`, "g"), "");
+  const years = new Set([...single.matchAll(new RegExp(era, "g"))].map(([, e, n]) => eraYear(e, n)));
+  return years.size === 1 ? String([...years][0]) : null;
+}
+
 export interface AreaAxisMapping {
   /** 分類軸コード → 都道府県コード (5 桁) */
   byCode: Map<string, string>;
@@ -146,6 +213,33 @@ export interface AreaAxisMapping {
   unresolved: AreaAxisMember[];
   /** 解決できなかった都道府県 (47 に満たない場合) */
   missingPrefectures: string[];
+}
+
+/** 県 1 つだけで 1 つの地方になる県。地方の行と県の行が同じ名前で並ぶ */
+const SINGLE_PREFECTURE_REGIONS = ["北海道", "沖縄県"] as const;
+
+/**
+ * 県 1 つだけの地方 (北海道・沖縄) の行を整理する (`byCode` を直接直す)。
+ *
+ * - 地方の「北海道」と県の「北海道」が並ぶ表は、後ろにある県の行だけを残す (どちらも同じ値で、両方採ると重複行になる)。
+ *   名前に別の区分が付いた行 (「営農活動不明_石川」のような行) が重なるときは直さず、重複の検査で止める。
+ * - 北海道の行が「北海道経済産業局」しか無い表 (石油の販売量など) は、その行を北海道とする (管轄は北海道だけ)。
+ */
+function settleSinglePrefectureRegions(
+  members: readonly AreaAxisMember[],
+  byCode: Map<string, string>,
+  unresolved: AreaAxisMember[],
+): void {
+  for (const full of SINGLE_PREFECTURE_REGIONS) {
+    const prefCode = BY_FULL.get(full)!;
+    const rows = members.filter((m) => byCode.get(m.code) === prefCode);
+    const plain = (name: string) => /^(?:[（(]都道府県[）)]_|\d{2}_\d{2}_)?(?:北海道|沖縄県?)$/.test(name.replace(/[\s　]/g, ""));
+    if (rows.length === 2 && rows.every((m) => plain(m.name))) byCode.delete(rows[0].code);
+  }
+  const hokkaido = BY_FULL.get("北海道")!;
+  if ([...byCode.values()].includes(hokkaido)) return;
+  const bureau = unresolved.findIndex((m) => m.name.trim() === "北海道経済産業局");
+  if (bureau >= 0) byCode.set(unresolved.splice(bureau, 1)[0].code, hokkaido);
 }
 
 /**
@@ -181,7 +275,10 @@ export function resolveAreaAxis(
 
   for (const m of members) {
     if (isAggregateAreaName(m.name)) continue;
-    const byName = lookupPrefectureCode(normalizeAreaName(m.name));
+    // 接頭辞が 2 段の名前 (「市町村認定_東北_青森」「01_00_北海道」) は最後の部分でもう一度引く
+    const byName =
+      lookupPrefectureCode(normalizeAreaName(m.name)) ??
+      (scheme === "name" ? lookupPrefectureCode(normalizeAreaName(m.name.replace(/^.*_/, ""))) : null);
 
     if (scheme === "name") {
       if (byName) byCode.set(m.code, byName);
@@ -198,10 +295,41 @@ export function resolveAreaAxis(
     else unresolved.push(m);
   }
 
+  if (scheme === "name") settleSinglePrefectureRegions(members, byCode, unresolved);
+
   const mapped = new Set(byCode.values());
   const missingPrefectures = PREFECTURES.filter((p) => !mapped.has(p.code)).map((p) => p.name);
 
   return { byCode, unresolved, missingPrefectures };
+}
+
+/** 北海道の法務局・地検の管区。ほかの 46 都府県は県庁所在地の名前の管区が 1 つずつある */
+const HOKKAIDO_BUREAUS = ["札幌", "函館", "旭川", "釧路"] as const;
+const BUREAU_CITY_TO_PREFECTURE: ReadonlyMap<string, string> = new Map([
+  ...PREFECTURE_CAPITAL_CITIES.map((c) => [c.name.replace(/市$|都区部$|区部$/, ""), c.prefectureCode] as const),
+  ...HOKKAIDO_BUREAUS.map((city) => [city, "01000"] as const),
+]);
+const BUREAU_COUNT = PREFECTURES.length - 1 + HOKKAIDO_BUREAUS.length;
+
+/**
+ * 法務局・地方法務局、地方検察庁、地方裁判所の管区の軸 → 都道府県コード写像。
+ *
+ * 「札幌法務局管内」「東京高検管内」は複数の県を含む上位の管区、「東京地検管内_区検」は内訳なので採らない。
+ * 50 管区が 1 回ずつそろわなければ止める (一部の管区だけで県の値を作らない)。
+ */
+export function resolveBureauAxis(members: readonly AreaAxisMember[]): Map<string, string> {
+  const byCode = new Map<string, string>();
+  const cities = new Set<string>();
+  for (const m of members) {
+    const city = /^(.+?)(?:地方法務局|法務局|地検管内|地裁管内)$/.exec(m.name.replace(/[\s　]/g, "").replace(/^.*_/, ""))?.[1];
+    const prefCode = city && BUREAU_CITY_TO_PREFECTURE.get(city);
+    if (!prefCode) continue;
+    if (cities.has(city)) throw new Error(`bureau: ${city} の管区が 2 回ある (${m.code}=${m.name})`);
+    cities.add(city);
+    byCode.set(m.code, prefCode);
+  }
+  if (byCode.size !== BUREAU_COUNT) throw new Error(`bureau: 管区が ${byCode.size} 件しか解決できません (想定 ${BUREAU_COUNT})`);
+  return byCode;
 }
 
 // ---------------------------------------------------------------------------

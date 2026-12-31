@@ -1,0 +1,88 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const pre1981WoodenDwellingRate: MetricConfig = {
+  "key": "pre-1981-wooden-dwelling-rate",
+  "title": "旧耐震基準の時期に建った木造住宅の割合",
+  "description": "木造住宅のうち、1980年以前に建てられた住宅の割合。",
+  "note": "1981年6月に建築基準が改められる前の時期の目安として、1980年以前に建った住宅を数える。建築の時期が分からない住宅は分母に含めない。住宅・土地統計調査は標本調査の推計値で、該当する戸数が少ない県は誤差が大きい。",
+  "unit": "％",
+  "category": "construction",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004021696",
+    "cdCat02": "1",
+    "axisRatio": {
+      "axis": "cat01",
+      "numeratorCodes": [
+        "01",
+        "02"
+      ],
+      "denominatorCodes": [
+        "01",
+        "02",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08"
+      ]
+    },
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004021696"
+  },
+  "denominator": "none",
+  "surveyId": "housing-land-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003355614",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "01",
+            "02"
+          ],
+          "denominatorCodes": [
+            "01",
+            "02",
+            "04",
+            "05",
+            "06",
+            "07",
+            "08"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003355614"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": ["prefecture", "city"],
+  "years": {
+    "years": [
+      2018,
+      2023
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

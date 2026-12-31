@@ -1,0 +1,41 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const workersPerEstablishmentTransportPostal: MetricConfig = {
+  "key": "workers-per-establishment-transport-postal",
+  "title": "運輸業・郵便業の1事業所当たりの従業者数",
+  "description": "経済センサス‐活動調査で、運輸業・郵便業の民営事業所で働く人（事業従事者）の数を事業所数で割った数。",
+  "note": "事業従事者は、従業者に他社からの出向・派遣者を加え、他社への出向・派遣者を除いた人数。",
+  "unit": "人",
+  "category": "infrastructure",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004006340",
+    "cdTab": "151-2021",
+    "cdCat01": "H",
+    "cdCat02": "0",
+    "displayName": "経済センサス-活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004006340"
+  },
+  "denominator": "none",
+  "surveyId": "economic-census-activity",
+  "entities": ["prefecture", "city"],
+  "years": {
+    "from": 2021,
+    "to": 2021
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

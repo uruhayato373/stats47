@@ -1,10 +1,16 @@
 import type { AuthoredPresentation, Denominator, DenominatorKind, MetricPresentation } from "@stats47/types";
 import type { CategoryKey } from './category-keys.generated';
+
+/** 地域のコードを都道府県コードへそろえる方式。主出典 (`EstatSource.areaRemap`) と補完の表 (`SupplementalSource.areaRemap`) が使う */
+export const AREA_REMAPS = ['kakei-capital-city', 'capital-city-code', 'single-prefecture-region', 'prefecture-code-offset-2'] as const;
+export type AreaRemap = (typeof AREA_REMAPS)[number];
+export const isAreaRemap = (value: unknown): value is AreaRemap => AREA_REMAPS.some((remap) => remap === value);
+
 /**
  * MetricConfig 型定義 — page ごとの統計データ要件の真実源 (SSOT)
  *
  * 配置: data/metrics/<metric-key>.ts
- * registry: packages/data-configs/src/registry.ts (codegen)
+ * registry: packages/data-configs/src/registry-source.ts (codegen)。読む入口は registry.ts
  * D1 metrics テーブル: 上記から build-time export される cache (編集禁止)
  */
 
@@ -24,6 +30,9 @@ export type SourceConfig =
   | MlitSource
   | ExternalSource
   | CalculatedSource;
+
+/** e-Stat の表の分類の軸。就業構造基本調査・通信利用動向調査・学校教員統計調査は 7〜9 本の軸を持つ表がある */
+export type EstatCategoryAxis = 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05' | 'cat06' | 'cat07' | 'cat08' | 'cat09';
 
 export interface EstatSource {
   kind: 'estat';
@@ -48,6 +57,15 @@ export interface EstatSource {
   cdCat05?: string;
   /** 第6カテゴリ軸。就業構造基本調査 (0004008467) が 6 本持つ */
   cdCat06?: string;
+  /** 第7〜9カテゴリ軸。社会生活基本調査・住宅・土地統計調査・学校教員統計調査は第7、通信利用動向調査は第9まで持つ表がある */
+  cdCat07?: string;
+  cdCat08?: string;
+  cdCat09?: string;
+  /**
+   * 地域の軸の絞り込み。都道府県が分類の軸にあり、地域の軸が別の意味 (出身高校の県別の表での進学先など) を持つ表だけに使う。
+   * `areaAxis` と必ず組にする。単独では 1 県の値しか残らない。
+   */
+  cdArea?: string;
   /**
    * 表章項目 (tab) の絞り込み。
    * cat 軸ではなく tab に複数系列を持つ表がある (例 経済センサスの 701=事業所数 / 703=販売額、
@@ -94,7 +112,7 @@ export interface EstatSource {
    * ただし**全メンバーが欠測なら合算せず欠測**にする (0 を捏造しない)。
    */
   axisSum?: {
-    axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
+    axis: EstatCategoryAxis;
     codes: readonly string[];
   };
   /**
@@ -117,7 +135,7 @@ export interface EstatSource {
    * 値域は shape-gate の percent 検査が自動で見る (分子分母を取り違えると 100 を超えて落ちる)。
    */
   axisRatio?: {
-    axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05' | 'tab';
+    axis: EstatCategoryAxis | 'tab' | 'area';
     numeratorCodes: readonly string[];
     denominatorCodes: readonly string[];
   };
@@ -137,10 +155,13 @@ export interface EstatSource {
    *   (`CompoundNameAreaAxis`)。県と市区町村の両方を名前の地域コードで解決する。
    * - `seq-municipality`: 市町村名だけを地域コード順に並べた表用 (作物統計の市町村別データ)。並び順と名前で
    *   マスタと 1 対 1 に照合し、1 件でもずれれば fail する。県の行を持たないので `entities` は city だけ。
+   * - `bureau`: 法務局・地方法務局 (登記・戸籍・人権) と地方検察庁 (検察統計) の管区の表用。管区は県と 1 対 1 で、
+   *   北海道だけが札幌・函館・旭川・釧路の 4 つに分かれるので足して 1 県にする。**件数だけに使う** (率や平均は足せない)。
    */
   areaAxis?:
     | {
-        axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
+        /** 県のコードが標準の 5 桁でない表 (例 「東北_青森」=51020) は area 軸を `name` で読む */
+        axis: EstatCategoryAxis | 'area';
         scheme: 'seq-pref' | 'name';
         /**
          * 表が対象とする県の範囲。`coastal` は海面漁業統計のように海のない 8 県の行を持たない表で、
@@ -148,13 +169,19 @@ export interface EstatSource {
          */
         coverage?: 'coastal';
       }
-    | { axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05'; scheme: 'seq-municipality' }
+    | { axis: EstatCategoryAxis; scheme: 'seq-municipality' }
+    | { axis: EstatCategoryAxis | 'area'; scheme: 'bureau' }
     | CompoundNameAreaAxis;
   /**
    * 市区町村コード 5 桁の表から、県庁所在市 (東京は特別区部) の値を都道府県の値として採る (小売物価統計の都市別の表)。
    * 県全体の値ではないので、`note` に県庁所在市の値であることを書く。家計調査は `kakei-chousa` を使う。
+   *
+   * `single-prefecture-region`: 北海道と沖縄県の行が無く「北海道地方」「沖縄地方」の行だけがある表 (農地の権利移動・借賃等調査) で、
+   * 県 1 つだけの地方の行を県の値として採る。県の行がある表には使わない。
+   *
+   * `prefecture-code-offset-2`: 県コードが一律に 2 つずれた表 (工業統計調査 2017〜2020 年の産業編。03000 = 北海道、49000 = 沖縄) を正しいコードへ戻す。
    */
-  areaRemap?: 'capital-city-code';
+  areaRemap?: Exclude<AreaRemap, 'kakei-capital-city'>;
   /**
    * 時間軸の粒度を年計に限定する。
    * 月次・四半期を同じ表に持つ統計がある (例 商業動態統計は 1 年あたり 年計1 + 四半期4 + 月次12 = 17 行)。
@@ -200,7 +227,7 @@ export type CompoundNameField = 'time' | 'year' | 'area' | 'areaName' | 'class' 
  * 黙って捨てずに取り込みを失敗させる (純関数は `area-axis.ts` の `parseCompoundName`)。
  */
 export interface CompoundNameAreaAxis {
-  axis: 'cat01' | 'cat02' | 'cat03' | 'cat04' | 'cat05';
+  axis: EstatCategoryAxis;
   scheme: 'compound-name';
   /** 名称の区切り文字 (例 `_`) */
   separator: string;
@@ -326,7 +353,7 @@ export type CalculationFormula =
  */
 export type EstatSupplementSource = Pick<
   EstatSource,
-  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
 >;
 
 /**
@@ -366,9 +393,10 @@ export interface SupplementalSource {
    * 都道府県コードに載せているので、補完の表 (市単位) も同じに揃える。都道府県にならない市 (川崎・堺など) は捨てる。
    * - `kakei-capital-city`: 家計調査の地域コード (原則 NN003、福岡市は 40004)
    * - `capital-city-code`: 市区町村コード 5 桁 (消費者物価指数など。13100 = 東京都区部)
+   * - `single-prefecture-region`・`prefecture-code-offset-2`: `SourceConfig` の `areaRemap` と同じ
    * 補完は都道府県にだけ当てる (`entities: ['prefecture']` と併せて宣言する)。
    */
-  areaRemap?: 'kakei-capital-city' | 'capital-city-code';
+  areaRemap?: AreaRemap;
 }
 
 /**

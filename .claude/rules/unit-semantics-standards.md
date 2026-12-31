@@ -95,7 +95,7 @@ source: { kind: "estat", statsDataId: "0003445758", valueScale: 0.1, /* 千円 �
 
 | 決めごと | 内容 |
 |---|---|
-| 書ける値 | `10^k` のみ。期待値は `10^(原単位の指数 − config.unit の指数)` |
+| 書ける値 | `10^k` のみ。期待値は `10^(原単位の指数 − config.unit の指数)`。金額族の外で書けるのは、小数の比 (1.23) で載る表を `％` に直す `100` だけ |
 | 適用箇所 | `page-data-batch.ts` の `shapeForPrefecture` / `shapeForCity` (`applyValueScale`) |
 | 欠測 | `null` のまま。0 を捏造しない |
 | 浮動小数 | `4153.9 * 0.1` は 2 進で `415.39000000000004`。有効桁 15 で丸めて残差だけ落とす (整数は丸めない) |
@@ -165,7 +165,7 @@ Instagram の型の画像) は、**図ごとに 1 つ**の表示単位を選び�
 | 鏡 (`packages/data-configs/mirror/unit-semantics.mjs`) を直接編集 | 正典を編集して再生成 |
 | 「千」を無条件にスケール接頭辞とみなす | `isScalePrefixPartOfUnit(prefix, ssotUnit)` で判定 |
 | 検証器を作って「全 PASS」で満足する | 誤値を注入して**発火することを実測**する (§5) |
-| **金額族以外の unit に `valueScale` を付ける** | 金額族のみ。lint `[value-scale]` が error で弾く (§2.5) |
+| **金額族以外の unit に `valueScale` を付ける** | 金額族と「小数の比 → `％` の 100」のみ。lint `[value-scale]` が error で弾く (§2.5) |
 | **`valueScale` に `10^k` 以外を書く** | 同上。率や人数に付けると配信値が黙って何倍かになる |
 | **config を直しただけで再取り込みを省く** | 宣言を変えたら再取り込みまでやる (`audit-reingest-queue.ts` が `stale-delivery` で追う) |
 

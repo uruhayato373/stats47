@@ -1,0 +1,62 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const confectioneryShopEmployeeCount: MetricConfig = {
+  "key": "confectionery-shop-employee-count",
+  "title": "菓子店の従業者数",
+  "description": "商業統計調査の「菓子小売業(製造小売)」と「菓子小売業(製造小売でないもの)」の事業所で働く従業者の数。",
+  "note": "商業統計調査の集計対象の事業所の従業者で、経済センサスの従業者数とは一致しない。",
+  "unit": "人",
+  "category": "commercial",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003149486",
+    "cdCat01": "0133000",
+    "axisSum": {
+      "axis": "cat02",
+      "codes": [
+        "5861",
+        "5862"
+      ]
+    },
+    "displayName": "商業統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003149486"
+  },
+  "denominator": "none",
+  "surveyId": "commercial-statistics",
+  "seriesEnd": {
+    "lastYear": 2014,
+    "reason": "e-Stat のデータベースに、2014年より後の商業統計調査の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2014,
+    "to": 2014
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "人/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

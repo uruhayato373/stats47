@@ -30,7 +30,7 @@ const registryResult = spawnSync(process.execPath, [...tsxNodeArgs, '-r', './pac
   const { GONE_RANKING_KEYS } = require('./packages/ranking/src/config/gone-ranking-keys.ts');
   const { activeNormalizationOptions } = require('./packages/ranking/src/scripts/generate-ranking-normalized-values.ts');
   console.log('FIXTURE:' + JSON.stringify(listAllMetrics().filter(c => c.entities.includes('prefecture') && !GONE_RANKING_KEYS.has(c.key)).map(c => ({ rankingKey: c.key, yearFormat: c.yearFormat, normTypes: activeNormalizationOptions(c).map(o => o.type) }))));
-`], { cwd: root, encoding: 'utf8' });
+`], { cwd: root, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 }); // 指標が増えると既定の 1MB を超えて status が null になる
 assert.equal(registryResult.status, 0, registryResult.stderr);
 const registry = JSON.parse(registryResult.stdout.split('\n').find(line => line.startsWith('FIXTURE:')).slice(8));
 // 換算した値が欠けたときに止まるかも試すので、先頭は人口・面積の換算を持つ指標 (件数) でないと試験にならない
@@ -168,18 +168,17 @@ const sequence = [validate, batch, observations, ranking].map(entry => entry.run
 test('ranking scope fetches official observations before exact stats and derived PUTs; index remains full', () => {
   const result = run(sequence);
   assert.equal(result.status, 0, result.stderr);
+  // 置き場の中身が対象の指標と一致することを確かめてから、段ごとに 1 回で送る
   assert.deepEqual(puts(result).map(args => args.slice(-2)), [
-    ['--prefix', 'app/stats/general-hospital-count/'],
-    ['--prefix', 'app/stats/annual-precipitation/'],
-    ['--prefix', 'app/ranking/general-hospital-count/'],
-    ['--prefix', 'app/ranking/annual-precipitation/'],
+    ['--prefix', 'app/stats/'],
+    ['--prefix', 'app/ranking/'],
     ['--prefix', 'app/ranking-items/'],
   ]);
   const fetched = result.calls.find(args => args.some(arg => arg.endsWith('page-data-batch.ts')));
   assert.deepEqual(fetched.slice(-4), ['--metric', keys, '--kind', 'prefecture']);
   for (const generator of ['generate-ranking-items.ts', 'generate-ranking-values.ts', 'generate-ranking-normalized-values.ts']) {
     const index = result.calls.findIndex(args => args.some(arg => arg.endsWith(generator)));
-    assert.ok(index > result.calls.findIndex(args => args.includes('app/stats/annual-precipitation/')));
+    assert.ok(index > result.calls.findIndex(args => args.includes('app/stats/')));
     assert.deepEqual(result.calls[index].slice(-2), ['--only', keys]);
   }
 });
@@ -188,21 +187,21 @@ test('national series is pushed after observations and before ranking snapshots,
   const result = run([validate, batch, observations, japan, ranking].map(entry => entry.run).join('\n'), {}, { japanKey: 'general-hospital-count' });
   assert.equal(result.status, 0, result.stderr);
   const prefixes = puts(result).map(args => args.at(-1));
-  // 観測値 2 件の後、ranking の 3 件の前に 1 件だけ (系列の無い annual-precipitation は送らない)
-  assert.equal(prefixes.length, 6);
-  assert.equal(prefixes.indexOf('app/japan/general-hospital-count/'), 2);
+  // 観測値の後、ranking と索引の前に 1 件だけ (系列の無い annual-precipitation は送らない)
+  assert.equal(prefixes.length, 4);
+  assert.equal(prefixes.indexOf('app/japan/general-hospital-count/'), 1);
   assert.equal(prefixes.filter(prefix => prefix.startsWith('app/japan/')).length, 1);
-  assert.ok(puts(result)[2].includes('--allow-authoritative-overwrite'));
+  assert.ok(puts(result)[1].includes('--allow-authoritative-overwrite'));
 });
 
 test('failed national series refresh stops before ranking snapshots', () => {
   const result = run([validate, batch, observations, japan, ranking].map(entry => entry.run).join('\n'), {}, { japanFails: true });
   assert.notEqual(result.status, 0);
-  // 送ったのは観測値の 2 件だけ
-  assert.equal(puts(result).length, 2);
+  // 送ったのは観測値だけ
+  assert.equal(puts(result).length, 1);
 });
 
-for (const metric of ['', '../key', 'general-hospital-count,', 'general-hospital-count,general-hospital-count', 'general-hospital-count\n', 'unknown-key', 'projected-population-2045', 'ambulance-hospital-arrival-time', Array.from({ length: 51 }, (_, i) => `key-${i}`).join(',')]) {
+for (const metric of ['', '../key', 'general-hospital-count,', 'general-hospital-count,general-hospital-count', 'general-hospital-count\n', 'unknown-key', 'projected-population-2045', 'ambulance-hospital-arrival-time', Array.from({ length: 1501 }, (_, i) => `key-${i}`).join(',')]) {
   test(`invalid ranking scope fails before fetch and PUT: ${metric.slice(0, 55)}`, () => {
     const result = run(sequence, { REFRESH_METRIC: metric });
     assert.notEqual(result.status, 0);
@@ -237,7 +236,7 @@ for (const fixture of [{ itemsFail: true }, { valuesFail: true }, { partialIndex
   test(`incomplete derived snapshots cannot publish ranking or all.json: ${JSON.stringify(fixture)}`, () => {
     const result = run(sequence, {}, fixture);
     assert.notEqual(result.status, 0);
-    assert.equal(puts(result).length, 2, 'only prerequisite stats PUTs may have completed');
+    assert.equal(puts(result).length, 1, 'only prerequisite stats PUTs may have completed');
     assert.ok(puts(result).every(args => args.at(-1).startsWith('app/stats/')));
   });
 }
@@ -313,14 +312,26 @@ test('develop への push で起動したときだけ、派生 snapshot から p
 // 市区町村だけの指標 (都道府県の値を持たない) で公開中のもの。taxable-income-total は 2026-12-08 に都道府県の値を持ったので差し替えた
 const cityKeys = 'fiscal-strength-index,real-balance-ratio-city';
 const citySequence = [validate, batch, observations, municipality].map(entry => entry.run).join('\n');
+const statsPrefix = path.posix.dirname(path.posix.dirname(statsR2Key(cityKeys.split(',')[0], 'city'))) + '/';
+const citySequenceValuesOnly = [validate, batch, observations].map(entry => entry.run).join('\n');
+// 市区町村の値を取るが、市区町村ランキングとしては公開していない指標
+const unpublishedCityKeys = (() => {
+  const found = spawnSync(process.execPath, [...tsxNodeArgs, '-e', `
+    const { listAllMetrics } = require('@stats47/data-configs');
+    const { KNOWN_MUNICIPALITY_RANKING_KEYS } = require('@stats47/data-configs/geo-scope');
+    const keys = listAllMetrics().filter(c => c.isActive && c.source.kind === 'estat' && c.entities.includes('city') && !KNOWN_MUNICIPALITY_RANKING_KEYS.has(c.key));
+    process.stdout.write(keys.slice(0, 2).map(c => c.key).join(','));
+  `], { cwd: root, encoding: 'utf8' });
+  assert.equal(found.status, 0, found.stderr);
+  return found.stdout;
+})();
 const cityEnv = { SNAPSHOT_SCOPE: 'municipality', REFRESH_METRIC: cityKeys };
 
 test('municipality scope fetches city observations, then publishes only those rankings and the databooks', () => {
   const result = run(citySequence, cityEnv);
   assert.equal(result.status, 0, result.stderr);
   assert.deepEqual(puts(result).map(args => args.slice(-2)), [
-    ['--prefix', 'app/stats/fiscal-strength-index/'],
-    ['--prefix', 'app/stats/real-balance-ratio-city/'],
+    ['--prefix', statsPrefix],
     ['--prefix', 'app/municipalities/'],
     ['--prefix', 'app/areas/'],
   ]);
@@ -354,6 +365,28 @@ for (const fixture of [{ municipalityFails: true }, { databookFails: true }, { e
     const result = run(citySequence, cityEnv, fixture);
     assert.notEqual(result.status, 0);
     assert.ok(puts(result).every(args => args.at(-1).startsWith('app/stats/')));
+  });
+}
+
+test('city-values は未公開の市区町村の値だけを、上書きを許さずに 1 回で入れる', () => {
+  const env = { SNAPSHOT_SCOPE: 'city-values', REFRESH_METRIC: unpublishedCityKeys, SOURCE_REF: 'develop' };
+  const result = run(citySequenceValuesOnly, env);
+  assert.equal(result.status, 0, result.stderr);
+  assert.deepEqual(puts(result).map(args => args.slice(-2)), [['--prefix', statsPrefix]]);
+  assert.equal(puts(result)[0].includes('--allow-authoritative-overwrite'), false);
+  const fetched = result.calls.find(args => args.some(arg => arg.endsWith('page-data-batch.ts')));
+  assert.deepEqual(fetched.slice(-4), ['--metric', unpublishedCityKeys, '--kind', 'city']);
+  // 都道府県の「新しい指標だけ」の判定は通さない (都道府県の値は既にある)
+  assert.equal(result.calls.some(args => args.includes('assert-new')), false);
+  for (const step of [ranking, municipality]) assert.doesNotMatch(step.if, /city-values/);
+});
+
+for (const metric of ['', 'fiscal-strength-index', 'annual-clear-days', 'unknown-key']) {
+  test(`city-values は公開中・市区町村の無い指標を取得の前に断る: ${metric}`, () => {
+    const result = run(citySequenceValuesOnly, { SNAPSHOT_SCOPE: 'city-values', REFRESH_METRIC: metric, SOURCE_REF: 'develop' });
+    assert.notEqual(result.status, 0);
+    assert.equal(puts(result).length, 0);
+    assert.equal(result.calls.some(args => args.some(arg => arg.endsWith('page-data-batch.ts'))), false);
   });
 }
 
@@ -409,13 +442,13 @@ test('デプロイの後に、設定を変えた指標だけを data-refresh へ
   assert.equal(job.permissions.actions, 'write');
   const byId = Object.fromEntries(job.steps.filter(s => s.id).map(s => [s.id, s]));
   assert.match(byId.changed.run, /plan-metric-ingest\.mjs "\$BEFORE" "\$GITHUB_SHA"/);
-  assert.match(byId.plan.run, /--select-only --metric "\$KEYS"/);
+  assert.match(byId.plan.run, /--select-only --metric-file "\$RUNNER_TEMP\/metric-keys\.txt"/);
   assert.match(byId.plan.run, /filter\(\(r\)=>r\.configHashChanged\)/);
   const dispatch = job.steps.at(-1);
-  assert.equal(dispatch.if, "steps.plan.outputs.metric != ''");
+  assert.equal(dispatch.if, "steps.plan.outputs.metric != '' || steps.plan.outputs.auto == 'true'");
   assert.match(dispatch.run, /gh workflow run data-refresh\.yml [^\n]*--ref main -f metric="\$METRIC" -f dry_run=false -f snapshot_scope=auto/);
   // 指標を空で渡すと data-refresh は自動選択 (表の更新 + 記録の差) になり、変えていない指標まで取り込む
-  assert.ok(job.steps.filter(s => s.if?.includes('keys')).length >= 3, '指標の定義を変えていない push で依存を入れない');
+  assert.ok(job.steps.filter(s => s.if?.includes('changed.outputs.count')).length >= 3, '指標の定義を変えていない push で依存を入れない');
 });
 
 test('機械が起動した取り込みの失敗と回復は Issue で知らせ、人の手の起動では立てない', () => {
@@ -439,10 +472,12 @@ test('source_ref は main が既定で、develop のときだけ develop を che
   assert.equal(workflow.env.R2_AUTHORITATIVE_GUARD, "${{ inputs.source_ref == 'develop' && 'enforce' || '' }}");
 });
 
-test('source_ref=develop は ranking の範囲だけを受け付け、push の起動では develop の指定を読まない', () => {
-  const ok = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: 'ranking', INPUT_SOURCE_REF: 'develop', INPUT_DRY_RUN: 'false' });
-  assert.equal(ok.status, 0, ok.stderr);
-  assert.match(ok.outputs, /^source_ref=develop$/m);
+test('source_ref=develop は ranking と city-values の範囲だけを受け付け、push の起動では develop の指定を読まない', () => {
+  for (const scope of ['ranking', 'city-values']) {
+    const ok = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: scope, INPUT_SOURCE_REF: 'develop', INPUT_DRY_RUN: 'false' });
+    assert.equal(ok.status, 0, ok.stderr);
+    assert.match(ok.outputs, /^source_ref=develop$/m);
+  }
   for (const scope of ['auto', 'all', 'municipality']) {
     const rejected = run(resolveInputs.run, { INPUT_SNAPSHOT_SCOPE: scope, INPUT_SOURCE_REF: 'develop' });
     assert.notEqual(rejected.status, 0, scope);
@@ -470,8 +505,8 @@ test('source_ref=develop の観測値と全国の系列の push は上書きを�
   assert.equal(develop.status, 0, develop.stderr);
   const developPuts = puts(develop);
   assert.ok(developPuts.some(args => args.includes('app/japan/' + keys.split(',')[0] + '/')));
-  const statsPrefixes = keys.split(',').map(key => path.posix.dirname(statsR2Key(key, 'prefecture')) + '/');
-  assert.deepEqual(developPuts.filter(args => args.some(arg => statsPrefixes.includes(arg))).length, statsPrefixes.length);
+  const statsPrefix = path.posix.dirname(path.posix.dirname(statsR2Key(keys.split(',')[0], 'prefecture'))) + '/';
+  assert.equal(developPuts.filter(args => args.includes(statsPrefix)).length, 1);
   assert.equal(developPuts.some(args => args.includes('--allow-authoritative-overwrite')), false);
   const main = run(japanSequence, { SOURCE_REF: 'main' }, { japanKey: keys.split(',')[0] });
   assert.equal(main.status, 0, main.stderr);
@@ -492,7 +527,9 @@ test('リリース前の取り込みの起動役は develop の指標の定義�
   assert.equal(job.steps.find(entry => entry.name.includes('Checkout')).with.ref, 'develop');
   assert.match(job.steps.find(entry => entry.name.includes('Changed metric')).run, /plan-metric-ingest\.mjs origin\/main HEAD/);
   const runStep = job.steps.find(entry => entry.name.includes('Ingest new metrics via data-refresh'));
-  assert.match(runStep.run, /ingest-new-metrics\.mjs run --keys "\$KEYS"/);
+  assert.match(runStep.run, /ingest-new-metrics\.mjs run --keys-file "\$RUNNER_TEMP\/metric-keys\.txt"/);
+  // 1.2 万件の鍵は環境変数・引数の上限 (128KB) を超えて段が起動できない
+  assert.equal(runStep.env.KEYS, undefined);
   assert.match(runStep.run, /set -o pipefail/);
   assert.equal(runStep.env.GH_TOKEN, '${{ github.token }}');
 });

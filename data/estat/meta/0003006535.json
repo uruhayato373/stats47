@@ -1,0 +1,7659 @@
+{
+  "statsDataId": "0003006535",
+  "title": "銘柄別平均価格 － 全国，都市階級，地方，大都市圏，都道府県，人口10万以上市，都道府県内人口階級，都道府県内ブロック，ブロック内人口階級",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "平均価格",
+          "unit": "円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "銘柄A",
+      "valueCount": 279,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "うるち米（2kg） 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "002",
+          "name": "うるち米（2kg） 指定商標B",
+          "unit": null
+        },
+        {
+          "code": "003",
+          "name": "うるち米（2kg） 指定商標C",
+          "unit": null
+        },
+        {
+          "code": "004",
+          "name": "うるち米（2kg） 指定商標D",
+          "unit": null
+        },
+        {
+          "code": "005",
+          "name": "うるち米（5kg） 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "006",
+          "name": "うるち米（5kg） 指定商標B",
+          "unit": null
+        },
+        {
+          "code": "007",
+          "name": "うるち米（5kg） 指定商標C",
+          "unit": null
+        },
+        {
+          "code": "008",
+          "name": "うるち米（5kg） 指定商標D",
+          "unit": null
+        },
+        {
+          "code": "009",
+          "name": "食パン",
+          "unit": null
+        },
+        {
+          "code": "010",
+          "name": "あんパン",
+          "unit": null
+        },
+        {
+          "code": "011",
+          "name": "ゆでうどん",
+          "unit": null
+        },
+        {
+          "code": "012",
+          "name": "即席めん 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "013",
+          "name": "即席めん 指定商標B",
+          "unit": null
+        },
+        {
+          "code": "014",
+          "name": "生中華めん",
+          "unit": null
+        },
+        {
+          "code": "015",
+          "name": "もち",
+          "unit": null
+        },
+        {
+          "code": "016",
+          "name": "まぐろ 　100g",
+          "unit": null
+        },
+        {
+          "code": "017",
+          "name": "さけ　 　100g",
+          "unit": null
+        },
+        {
+          "code": "018",
+          "name": "ぶり　 　100g",
+          "unit": null
+        },
+        {
+          "code": "019",
+          "name": "いか     100g",
+          "unit": null
+        },
+        {
+          "code": "020",
+          "name": "えび　　100g",
+          "unit": null
+        },
+        {
+          "code": "021",
+          "name": "あさり    100g",
+          "unit": null
+        },
+        {
+          "code": "022",
+          "name": "塩さけ   100g",
+          "unit": null
+        },
+        {
+          "code": "023",
+          "name": "たらこ    100g",
+          "unit": null
+        },
+        {
+          "code": "024",
+          "name": "かまぼこ 100g",
+          "unit": null
+        },
+        {
+          "code": "025",
+          "name": "まぐろ缶詰(１缶) 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "026",
+          "name": "まぐろ缶詰(１缶) 指定商標B",
+          "unit": null
+        },
+        {
+          "code": "027",
+          "name": "まぐろ缶詰(４缶) 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "028",
+          "name": "牛肉(ロース)100g 国産品",
+          "unit": null
+        },
+        {
+          "code": "029",
+          "name": "牛肉(ロース)100g 輸入品",
+          "unit": null
+        },
+        {
+          "code": "030",
+          "name": "豚肉(ロース)100g",
+          "unit": null
+        },
+        {
+          "code": "031",
+          "name": "豚肉(もも肉)100g",
+          "unit": null
+        },
+        {
+          "code": "032",
+          "name": "鶏肉(もも肉)100g",
+          "unit": null
+        },
+        {
+          "code": "033",
+          "name": "鶏肉(むね肉)100g",
+          "unit": null
+        },
+        {
+          "code": "034",
+          "name": "ハム　100g",
+          "unit": null
+        },
+        {
+          "code": "035",
+          "name": "ソーセージ 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "036",
+          "name": "ソーセージ 指定商標B",
+          "unit": null
+        },
+        {
+          "code": "037",
+          "name": "牛乳",
+          "unit": null
+        },
+        {
+          "code": "038",
+          "name": "粉ミルク",
+          "unit": null
+        },
+        {
+          "code": "039",
+          "name": "ヨーグルト(500g) 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "040",
+          "name": "ヨーグルト(500g) 指定商標B",
+          "unit": null
+        },
+        {
+          "code": "041",
+          "name": "ヨーグルト(200g) 指定商標A",
+          "unit": null
+        },
+        {
+          "code": "042",
+          "name": "鶏卵(10個入り，Ｍサイズ)",
+          "unit": null
+        },
+        {
+          "code": "043",
+          "name": "鶏卵(10個入り，Ｌサイズ)",
+          "unit": null
+        },
+        {
+          "code": "044",
+          "name": "鶏卵(６個入り)",
+          "unit": null
+        },
+        {
+          "code": "045",
+          "name": "鶏卵(６個入り) 指定商標",
+          "unit": null
+        },
+        {
+          "code": "046",
+          "name": "キャベツ          1kg",
+          "unit": null
+        },
+        {
+          "code": "047",
+          "name": "ほうれんそう      1kg",
+          "unit": null
+        },
+        {
+          "code": "048",
+          "name": "ねぎ(根深ねぎ) 1kg",
+          "unit": null
+        },
+        {
+          "code": "049",
+          "name": "ねぎ(葉ねぎ)    1kg",
+          "unit": null
+        },
+        {
+          "code": "050",
+          "name": "ばれいしょ        1kg",
+          "unit": null
+        },
+        {
+          "code": "051",
+          "name": "だいこん           1kg",
+          "unit": null
+        },
+        {
+          "code": "052",
+          "name": "にんじん           1kg",
+          "unit": null
+        },
+        {
+          "code": "053",
+          "name": "たまねぎ 1kg",
+          "unit": null
+        },
+        {
+          "code": "054",
+          "name": "きゅうり    1kg",
+          "unit": null
+        },
+        {
+          "code": "055",
+          "name": "トマト      1kg",
+          "unit": null
+        },
+        {
+          "code": "056",
+          "name": "生しいたけ(国産品) 100g",
+          "unit": null
+        },
+        {
+          "code": "057",
+          "name": "生しいたけ(輸入品) 100g",
+          "unit": null
+        },
+        {
+          "code": "058",
+          "name": "のり(焼きのり)",
+          "unit": null
+        },
+        {
+          "code": "059",
+          "name": "のり(味付けのり)",
+          "unit": null
+        },
+        {
+          "code": "060",
+          "name": "豆腐(木綿)   100g",
+          "unit": null
+        },
+        {
+          "code": "061",
+          "name": "豆腐(絹ごし) 100g",
+          "unit": null
+        },
+        {
+          "code": "062",
+          "name": "納豆(50ｇ×3個組)",
+          "unit": null
+        },
+        {
+          "code": "063",
+          "name": "納豆(45ｇ×3個組)",
+          "unit": null
+        },
+        {
+          "code": "064",
+          "name": "納豆(45ｇ×2個組)",
+          "unit": null
+        },
+        {
+          "code": "065",
+          "name": "こんにゃく 100g",
+          "unit": null
+        },
+        {
+          "code": "066",
+          "name": "りんご       1kg",
+          "unit": null
+        },
+        {
+          "code": "067",
+          "name": "みかん     1kg",
+          "unit": null
+        },
+        {
+          "code": "068",
+          "name": "バナナ(高地栽培又は無農薬・有機栽培されたバナナに限る)  1kg",
+          "unit": null
+        },
+        {
+          "code": "069",
+          "name": "バナナ(高地栽培又は無農薬・有機栽培されたバナナ以外)     1kg",
+          "unit": null
+        },
+        {
+          "code": "070",
+          "name": "果物缶詰",
+          "unit": null
+        },
+        {
+          "code": "071",
+          "name": "食用油(400g)",
+          "unit": null
+        },
+        {
+          "code": "072",
+          "name": "食用油(1500g)",
+          "unit": null
+        },
+        {
+          "code": "073",
+          "name": "しょう油　指定商標",
+          "unit": null
+        },
+        {
+          "code": "074",
+          "name": "しょう油　指定商標以外",
+          "unit": null
+        },
+        {
+          "code": "075",
+          "name": "みそ(袋入り)1kg　指定商標",
+          "unit": null
+        },
+        {
+          "code": "076",
+          "name": "みそ(袋入り)1kg　指定商標以外",
+          "unit": null
+        },
+        {
+          "code": "077",
+          "name": "みそ(カップ入り)1kg　指定商標",
+          "unit": null
+        },
+        {
+          "code": "078",
+          "name": "みそ(カップ入り)1kg　指定商標以外",
+          "unit": null
+        },
+        {
+          "code": "079",
+          "name": "みそ(カップ入り)500g　指定商標",
+          "unit": null
+        },
+        {
+          "code": "080",
+          "name": "みそ(カップ入り)500g　指定商標以外",
+          "unit": null
+        },
+        {
+          "code": "081",
+          "name": "液体調味料(400g)",
+          "unit": null
+        },
+        {
+          "code": "082",
+          "name": "液体調味料(210g)",
+          "unit": null
+        },
+        {
+          "code": "083",
+          "name": "ようかん　　100g",
+          "unit": null
+        },
+        {
+          "code": "084",
+          "name": "まんじゅう　100g",
+          "unit": null
+        },
+        {
+          "code": "085",
+          "name": "ケーキ　　 100g",
+          "unit": null
+        },
+        {
+          "code": "086",
+          "name": "せんべい(１袋８～10枚入り)",
+          "unit": null
+        },
+        {
+          "code": "087",
+          "name": "せんべい(１袋20～24枚入り)",
+          "unit": null
+        },
+        {
+          "code": "088",
+          "name": "ビスケット",
+          "unit": null
+        },
+        {
+          "code": "089",
+          "name": "ポテトチップス(100g当たり)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "090",
+          "name": "ポテトチップス　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "091",
+          "name": "チョコレート　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "092",
+          "name": "チョコレート　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "093",
+          "name": "アイスクリーム　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "094",
+          "name": "アイスクリーム　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "095",
+          "name": "弁　当(幕の内弁当)",
+          "unit": null
+        },
+        {
+          "code": "096",
+          "name": "弁　当(からあげ弁当)",
+          "unit": null
+        },
+        {
+          "code": "097",
+          "name": "おにぎり",
+          "unit": null
+        },
+        {
+          "code": "098",
+          "name": "調理パン(タマゴサンド)　　100g",
+          "unit": null
+        },
+        {
+          "code": "099",
+          "name": "調理パン(ミックスサンド)　 100g",
+          "unit": null
+        },
+        {
+          "code": "100",
+          "name": "うなぎかば焼き   100g",
+          "unit": null
+        },
+        {
+          "code": "101",
+          "name": "サラダ",
+          "unit": null
+        },
+        {
+          "code": "102",
+          "name": "からあげ",
+          "unit": null
+        },
+        {
+          "code": "103",
+          "name": "冷凍調理コロッケ",
+          "unit": null
+        },
+        {
+          "code": "104",
+          "name": "煮豆　100g",
+          "unit": null
+        },
+        {
+          "code": "105",
+          "name": "緑茶",
+          "unit": null
+        },
+        {
+          "code": "106",
+          "name": "茶飲料(500ml)　　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "107",
+          "name": "茶飲料(500ml)　　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "108",
+          "name": "茶飲料(2000ml)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "109",
+          "name": "インスタントコーヒー　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "インスタントコーヒー　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "111",
+          "name": "コーヒー飲料",
+          "unit": null
+        },
+        {
+          "code": "112",
+          "name": "果実・野菜ジュース　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "113",
+          "name": "果実・野菜ジュース　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "114",
+          "name": "果実・野菜ジュース　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "115",
+          "name": "炭酸飲料　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "116",
+          "name": "炭酸飲料　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "117",
+          "name": "乳酸菌飲料　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "118",
+          "name": "乳酸菌飲料　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "119",
+          "name": "ミネラルウォーター(１本)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "ミネラルウォーター(１本)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "121",
+          "name": "ミネラルウォーター(１箱，６本)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "122",
+          "name": "清　酒　指定商標",
+          "unit": null
+        },
+        {
+          "code": "123",
+          "name": "清　酒　指定商標以外",
+          "unit": null
+        },
+        {
+          "code": "124",
+          "name": "焼ちゅう　指定商標",
+          "unit": null
+        },
+        {
+          "code": "125",
+          "name": "焼ちゅう　指定商標以外",
+          "unit": null
+        },
+        {
+          "code": "126",
+          "name": "ビール(１缶)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "127",
+          "name": "ビール(１缶)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "128",
+          "name": "ビール(１パック，６缶)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "129",
+          "name": "ビール(１パック，６缶)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "ビール(１箱，24缶)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "131",
+          "name": "ビール(１箱，24缶)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "132",
+          "name": "発泡酒(１缶)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "133",
+          "name": "発泡酒(１缶)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "134",
+          "name": "発泡酒(１パック，６缶)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "135",
+          "name": "発泡酒(１パック，６缶)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "136",
+          "name": "発泡酒(１箱，24缶)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "137",
+          "name": "発泡酒(１箱，24缶)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "138",
+          "name": "プロパンガス",
+          "unit": null
+        },
+        {
+          "code": "139",
+          "name": "灯油(店頭売り)",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "灯油(配達)",
+          "unit": null
+        },
+        {
+          "code": "141",
+          "name": "電気炊飯器　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "142",
+          "name": "電気炊飯器　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "143",
+          "name": "電気炊飯器　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "144",
+          "name": "電気炊飯器　指定商標D",
+          "unit": null
+        },
+        {
+          "code": "145",
+          "name": "電気冷蔵庫　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "146",
+          "name": "電気冷蔵庫　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "147",
+          "name": "電気冷蔵庫　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "148",
+          "name": "電気洗濯機　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "149",
+          "name": "電気洗濯機　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "電気洗濯機　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "151",
+          "name": "ルームエアコン　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "152",
+          "name": "ルームエアコン　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "153",
+          "name": "ルームエアコン　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "154",
+          "name": "ルームエアコン　指定商標D",
+          "unit": null
+        },
+        {
+          "code": "155",
+          "name": "ルームエアコン　指定商標E",
+          "unit": null
+        },
+        {
+          "code": "156",
+          "name": "食堂セット",
+          "unit": null
+        },
+        {
+          "code": "157",
+          "name": "カーペット",
+          "unit": null
+        },
+        {
+          "code": "158",
+          "name": "カーテン(１枚)",
+          "unit": null
+        },
+        {
+          "code": "159",
+          "name": "カーテン(２枚組)",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "洋掛布団",
+          "unit": null
+        },
+        {
+          "code": "161",
+          "name": "皿",
+          "unit": null
+        },
+        {
+          "code": "162",
+          "name": "なべ",
+          "unit": null
+        },
+        {
+          "code": "163",
+          "name": "蛍光ランプ(１本)",
+          "unit": null
+        },
+        {
+          "code": "164",
+          "name": "蛍光ランプ(２本組)",
+          "unit": null
+        },
+        {
+          "code": "165",
+          "name": "タオル",
+          "unit": null
+        },
+        {
+          "code": "166",
+          "name": "トイレットペーパー(再生紙，12ロール)",
+          "unit": null
+        },
+        {
+          "code": "167",
+          "name": "トイレットペーパー(再生紙，18ロール)",
+          "unit": null
+        },
+        {
+          "code": "168",
+          "name": "トイレットペーパー(パルプ100％，12ロール)",
+          "unit": null
+        },
+        {
+          "code": "169",
+          "name": "トイレットペーパー(パルプ100％，18ロール)",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "台所用洗剤　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "171",
+          "name": "台所用洗剤　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "172",
+          "name": "洗濯用洗剤　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "173",
+          "name": "洗濯用洗剤　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "174",
+          "name": "ラップ　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "175",
+          "name": "ラップ　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "176",
+          "name": "背広服",
+          "unit": null
+        },
+        {
+          "code": "177",
+          "name": "男子上着",
+          "unit": null
+        },
+        {
+          "code": "178",
+          "name": "男子ズボン(ウーステッド，毛100％)",
+          "unit": null
+        },
+        {
+          "code": "179",
+          "name": "男子ズボン(デニム，綿100％)",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "婦人上着",
+          "unit": null
+        },
+        {
+          "code": "181",
+          "name": "婦人スラックス(毛100％又は毛95%以上・ポリウレタン混用)",
+          "unit": null
+        },
+        {
+          "code": "182",
+          "name": "婦人スラックス(デニム，綿100%)",
+          "unit": null
+        },
+        {
+          "code": "183",
+          "name": "男児ズボン",
+          "unit": null
+        },
+        {
+          "code": "184",
+          "name": "スポーツシャツ(綿100%)",
+          "unit": null
+        },
+        {
+          "code": "185",
+          "name": "スポーツシャツ(綿・化学繊維混用)",
+          "unit": null
+        },
+        {
+          "code": "186",
+          "name": "婦人Ｔシャツ",
+          "unit": null
+        },
+        {
+          "code": "187",
+          "name": "婦人セーター",
+          "unit": null
+        },
+        {
+          "code": "188",
+          "name": "子供Ｔシャツ",
+          "unit": null
+        },
+        {
+          "code": "189",
+          "name": "男子シャツ(国産品)，１枚",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "男子シャツ(中国製)，２枚組",
+          "unit": null
+        },
+        {
+          "code": "191",
+          "name": "婦人ショーツ",
+          "unit": null
+        },
+        {
+          "code": "192",
+          "name": "子供シャツ(１枚)",
+          "unit": null
+        },
+        {
+          "code": "193",
+          "name": "子供シャツ(２枚組)",
+          "unit": null
+        },
+        {
+          "code": "194",
+          "name": "男子靴",
+          "unit": null
+        },
+        {
+          "code": "195",
+          "name": "婦人靴",
+          "unit": null
+        },
+        {
+          "code": "196",
+          "name": "男子靴下",
+          "unit": null
+        },
+        {
+          "code": "197",
+          "name": "感冒薬(総合かぜ薬)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "198",
+          "name": "感冒薬(総合かぜ薬)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "199",
+          "name": "感冒薬(解熱鎮痛剤)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "感冒薬(解熱鎮痛剤)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "201",
+          "name": "胃腸薬　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "202",
+          "name": "胃腸薬　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "203",
+          "name": "ビタミン剤　指定商標",
+          "unit": null
+        },
+        {
+          "code": "204",
+          "name": "漢方薬　指定商標",
+          "unit": null
+        },
+        {
+          "code": "205",
+          "name": "サプリメント　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "206",
+          "name": "サプリメント　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "207",
+          "name": "紙おむつ(乳幼児用)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "208",
+          "name": "紙おむつ(乳幼児用)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "209",
+          "name": "紙おむつ(大人用)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "紙おむつ(大人用)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "211",
+          "name": "生理用ナプキン(１袋)",
+          "unit": null
+        },
+        {
+          "code": "212",
+          "name": "生理用ナプキン(２袋組)",
+          "unit": null
+        },
+        {
+          "code": "213",
+          "name": "眼鏡フレーム(フルリム)",
+          "unit": null
+        },
+        {
+          "code": "214",
+          "name": "眼鏡フレーム(ハーフリム)",
+          "unit": null
+        },
+        {
+          "code": "215",
+          "name": "眼鏡フレーム(縁なし)",
+          "unit": null
+        },
+        {
+          "code": "216",
+          "name": "自転車",
+          "unit": null
+        },
+        {
+          "code": "217",
+          "name": "自動車ガソリン(スタッフ給油所)",
+          "unit": null
+        },
+        {
+          "code": "218",
+          "name": "自動車ガソリン(セルフ式給油所)",
+          "unit": null
+        },
+        {
+          "code": "219",
+          "name": "自動車タイヤ　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "自動車タイヤ　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "221",
+          "name": "テレビ(液晶テレビ)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "222",
+          "name": "テレビ(液晶テレビ)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "223",
+          "name": "テレビ(液晶テレビ)　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "224",
+          "name": "テレビ(液晶テレビ)　指定商標D",
+          "unit": null
+        },
+        {
+          "code": "225",
+          "name": "テレビ(プラズマテレビ)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "226",
+          "name": "テレビ(プラズマテレビ)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "227",
+          "name": "ＤＶＤレコーダー　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "228",
+          "name": "ＤＶＤレコーダー　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "229",
+          "name": "ＤＶＤレコーダー　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "パソコン(デスクトップ型)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "231",
+          "name": "パソコン(デスクトップ型)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "232",
+          "name": "パソコン(ノート型)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "233",
+          "name": "パソコン(ノート型)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "234",
+          "name": "デジタルカメラ(デジタル一眼レフカメラ)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "235",
+          "name": "デジタルカメラ(デジタル一眼レフカメラ)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "236",
+          "name": "デジタルカメラ(デジタルコンパクトカメラ)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "237",
+          "name": "デジタルカメラ(デジタルコンパクトカメラ)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "238",
+          "name": "ＯＡ用紙",
+          "unit": null
+        },
+        {
+          "code": "239",
+          "name": "トレーニングウエア",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "テレビゲーム(据え置き型)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "241",
+          "name": "テレビゲーム(据え置き型)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "242",
+          "name": "テレビゲーム(携帯型)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "243",
+          "name": "テレビゲーム(携帯型)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "244",
+          "name": "花(きく)",
+          "unit": null
+        },
+        {
+          "code": "245",
+          "name": "花(バラ)",
+          "unit": null
+        },
+        {
+          "code": "246",
+          "name": "ペットフード(ドッグフード)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "247",
+          "name": "ペットフード(ドッグフード)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "248",
+          "name": "ペットフード(キャットフード)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "249",
+          "name": "ペットフード(キャットフード)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "園芸用土(14L)",
+          "unit": null
+        },
+        {
+          "code": "251",
+          "name": "園芸用土(20L)",
+          "unit": null
+        },
+        {
+          "code": "252",
+          "name": "写真プリント代(カラー同時プリント)27枚",
+          "unit": null
+        },
+        {
+          "code": "253",
+          "name": "写真プリント代(デジカメプリント)１枚",
+          "unit": null
+        },
+        {
+          "code": "254",
+          "name": "歯ブラシ　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "255",
+          "name": "歯ブラシ　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "256",
+          "name": "シャンプー(ポリ容器入り，ポンプタイプ)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "257",
+          "name": "シャンプー(ポリ容器入り，ポンプタイプ)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "258",
+          "name": "シャンプー(ポリ容器入り，ポンプタイプ)　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "259",
+          "name": "シャンプー(詰め替え用，袋入り)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "シャンプー(詰め替え用，袋入り)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "261",
+          "name": "シャンプー(ポリ容器入り，レギュラータイプ)　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "262",
+          "name": "シャンプー(ポリ容器入り，レギュラータイプ)　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "263",
+          "name": "シャンプー(ポリ容器入り，レギュラータイプ)　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "264",
+          "name": "整髪料(液状整髪料)　指定商標",
+          "unit": null
+        },
+        {
+          "code": "265",
+          "name": "整髪料(ワックス)　指定商標",
+          "unit": null
+        },
+        {
+          "code": "266",
+          "name": "化粧クリーム　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "267",
+          "name": "化粧クリーム　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "268",
+          "name": "化粧水　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "269",
+          "name": "化粧水　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "ファンデーション　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "271",
+          "name": "ファンデーション　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "272",
+          "name": "ファンデーション　指定商標C",
+          "unit": null
+        },
+        {
+          "code": "273",
+          "name": "かばん(ハンドバッグ)　国産品",
+          "unit": null
+        },
+        {
+          "code": "274",
+          "name": "かばん(ハンドバッグ)　輸入品",
+          "unit": null
+        },
+        {
+          "code": "275",
+          "name": "かばん(男性用)",
+          "unit": null
+        },
+        {
+          "code": "276",
+          "name": "腕時計　指定商標A",
+          "unit": null
+        },
+        {
+          "code": "277",
+          "name": "腕時計　指定商標B",
+          "unit": null
+        },
+        {
+          "code": "278",
+          "name": "洋傘(日本製)",
+          "unit": null
+        },
+        {
+          "code": "279",
+          "name": "洋傘(中国製)",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "地域1684",
+      "valueCount": 1244,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "00012",
+          "name": "大都市",
+          "unit": null
+        },
+        {
+          "code": "00013",
+          "name": "中都市",
+          "unit": null
+        },
+        {
+          "code": "00014",
+          "name": "人口50～100万未満市",
+          "unit": null
+        },
+        {
+          "code": "00015",
+          "name": "人口30～50万未満市",
+          "unit": null
+        },
+        {
+          "code": "00016",
+          "name": "人口15～30万未満市",
+          "unit": null
+        },
+        {
+          "code": "00018",
+          "name": "小都市Ａ",
+          "unit": null
+        },
+        {
+          "code": "00019",
+          "name": "人口10～15万未満市",
+          "unit": null
+        },
+        {
+          "code": "00020",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "00021",
+          "name": "小都市Ｂ",
+          "unit": null
+        },
+        {
+          "code": "00022",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "00042",
+          "name": "北海道地方",
+          "unit": null
+        },
+        {
+          "code": "00043",
+          "name": "東北地方",
+          "unit": null
+        },
+        {
+          "code": "00044",
+          "name": "関東地方",
+          "unit": null
+        },
+        {
+          "code": "00049",
+          "name": "北陸地方",
+          "unit": null
+        },
+        {
+          "code": "00050",
+          "name": "東海地方",
+          "unit": null
+        },
+        {
+          "code": "00051",
+          "name": "近畿地方",
+          "unit": null
+        },
+        {
+          "code": "00053",
+          "name": "中国地方",
+          "unit": null
+        },
+        {
+          "code": "00054",
+          "name": "四国地方",
+          "unit": null
+        },
+        {
+          "code": "00056",
+          "name": "九州地方",
+          "unit": null
+        },
+        {
+          "code": "00057",
+          "name": "沖縄地方",
+          "unit": null
+        },
+        {
+          "code": "00101",
+          "name": "札幌大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00102",
+          "name": "仙台大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00103",
+          "name": "関東大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00111",
+          "name": "静岡大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00106",
+          "name": "中京大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00107",
+          "name": "京阪神大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00108",
+          "name": "広島大都市圏",
+          "unit": null
+        },
+        {
+          "code": "00109",
+          "name": "北九州・福岡大都市圏",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "01100",
+          "name": "札幌市",
+          "unit": null
+        },
+        {
+          "code": "01202",
+          "name": "函館市",
+          "unit": null
+        },
+        {
+          "code": "01203",
+          "name": "小樽市",
+          "unit": null
+        },
+        {
+          "code": "01204",
+          "name": "旭川市",
+          "unit": null
+        },
+        {
+          "code": "01206",
+          "name": "釧路市",
+          "unit": null
+        },
+        {
+          "code": "01207",
+          "name": "帯広市",
+          "unit": null
+        },
+        {
+          "code": "01208",
+          "name": "北見市",
+          "unit": null
+        },
+        {
+          "code": "01213",
+          "name": "苫小牧市",
+          "unit": null
+        },
+        {
+          "code": "01217",
+          "name": "江別市",
+          "unit": null
+        },
+        {
+          "code": "01901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "01903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "01904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "01910",
+          "name": "道南圏",
+          "unit": null
+        },
+        {
+          "code": "01911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "01914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "01920",
+          "name": "道央圏",
+          "unit": null
+        },
+        {
+          "code": "01921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "01923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "01924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "01930",
+          "name": "道北圏",
+          "unit": null
+        },
+        {
+          "code": "01931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "01934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "01940",
+          "name": "オホーツク圏",
+          "unit": null
+        },
+        {
+          "code": "01941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "01944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "01950",
+          "name": "十勝圏",
+          "unit": null
+        },
+        {
+          "code": "01951",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "01960",
+          "name": "釧路・根室圏",
+          "unit": null
+        },
+        {
+          "code": "01961",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "01963",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "01964",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "02201",
+          "name": "青森市",
+          "unit": null
+        },
+        {
+          "code": "02202",
+          "name": "弘前市",
+          "unit": null
+        },
+        {
+          "code": "02203",
+          "name": "八戸市",
+          "unit": null
+        },
+        {
+          "code": "02901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "02902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "02903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "02904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "02910",
+          "name": "青森圏域",
+          "unit": null
+        },
+        {
+          "code": "02911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "02914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "02920",
+          "name": "弘前圏域",
+          "unit": null
+        },
+        {
+          "code": "02921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "02922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "02923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "02924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "02930",
+          "name": "八戸圏域",
+          "unit": null
+        },
+        {
+          "code": "02931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "02932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "02933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "02934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "02940",
+          "name": "下北圏域",
+          "unit": null
+        },
+        {
+          "code": "02942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "03201",
+          "name": "盛岡市",
+          "unit": null
+        },
+        {
+          "code": "03205",
+          "name": "花巻市",
+          "unit": null
+        },
+        {
+          "code": "03209",
+          "name": "一関市",
+          "unit": null
+        },
+        {
+          "code": "03215",
+          "name": "奥州市",
+          "unit": null
+        },
+        {
+          "code": "03901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "03902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "03903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "03904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "03910",
+          "name": "県央広域振興圏",
+          "unit": null
+        },
+        {
+          "code": "03911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "03913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "03914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "03920",
+          "name": "県南広域振興圏",
+          "unit": null
+        },
+        {
+          "code": "03921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "03922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "03923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "03924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "03930",
+          "name": "沿岸広域振興圏",
+          "unit": null
+        },
+        {
+          "code": "03932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "03933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "03934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "03940",
+          "name": "県北広域振興圏",
+          "unit": null
+        },
+        {
+          "code": "03943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "03944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "04100",
+          "name": "仙台市",
+          "unit": null
+        },
+        {
+          "code": "04202",
+          "name": "石巻市",
+          "unit": null
+        },
+        {
+          "code": "04215",
+          "name": "大崎市",
+          "unit": null
+        },
+        {
+          "code": "04901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "04902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "04903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "04904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "04910",
+          "name": "仙南",
+          "unit": null
+        },
+        {
+          "code": "04913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "04914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "04920",
+          "name": "仙台",
+          "unit": null
+        },
+        {
+          "code": "04921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "04922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "04923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "04924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "04930",
+          "name": "石巻・気仙沼",
+          "unit": null
+        },
+        {
+          "code": "04931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "04932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "04933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "04934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "04940",
+          "name": "大崎・栗原・登米",
+          "unit": null
+        },
+        {
+          "code": "04941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "04942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "04944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "05201",
+          "name": "秋田市",
+          "unit": null
+        },
+        {
+          "code": "05203",
+          "name": "横手市",
+          "unit": null
+        },
+        {
+          "code": "05901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "05902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "05903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "05904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "05910",
+          "name": "県北",
+          "unit": null
+        },
+        {
+          "code": "05912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "05913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "05914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "05920",
+          "name": "県央",
+          "unit": null
+        },
+        {
+          "code": "05921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "05922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "05923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "05924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "05930",
+          "name": "県南",
+          "unit": null
+        },
+        {
+          "code": "05931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "05932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "05933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "05934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "06201",
+          "name": "山形市",
+          "unit": null
+        },
+        {
+          "code": "06203",
+          "name": "鶴岡市",
+          "unit": null
+        },
+        {
+          "code": "06204",
+          "name": "酒田市",
+          "unit": null
+        },
+        {
+          "code": "06901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "06902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "06903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "06904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "06910",
+          "name": "村山地域",
+          "unit": null
+        },
+        {
+          "code": "06911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "06912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "06913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "06914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "06920",
+          "name": "最上地域",
+          "unit": null
+        },
+        {
+          "code": "06923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "06924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "06930",
+          "name": "置賜地域",
+          "unit": null
+        },
+        {
+          "code": "06932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "06933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "06934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "06940",
+          "name": "庄内地域",
+          "unit": null
+        },
+        {
+          "code": "06941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "06944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "07201",
+          "name": "福島市",
+          "unit": null
+        },
+        {
+          "code": "07202",
+          "name": "会津若松市",
+          "unit": null
+        },
+        {
+          "code": "07203",
+          "name": "郡山市",
+          "unit": null
+        },
+        {
+          "code": "07204",
+          "name": "いわき市",
+          "unit": null
+        },
+        {
+          "code": "07901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "07902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "07903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "07904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "07910",
+          "name": "中通り",
+          "unit": null
+        },
+        {
+          "code": "07911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "07912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "07913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "07914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "07920",
+          "name": "会津",
+          "unit": null
+        },
+        {
+          "code": "07921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "07922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "07924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "07930",
+          "name": "浜通り",
+          "unit": null
+        },
+        {
+          "code": "07931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "07932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "07933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "07934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "08201",
+          "name": "水戸市",
+          "unit": null
+        },
+        {
+          "code": "08202",
+          "name": "日立市",
+          "unit": null
+        },
+        {
+          "code": "08203",
+          "name": "土浦市",
+          "unit": null
+        },
+        {
+          "code": "08204",
+          "name": "古河市",
+          "unit": null
+        },
+        {
+          "code": "08217",
+          "name": "取手市",
+          "unit": null
+        },
+        {
+          "code": "08220",
+          "name": "つくば市",
+          "unit": null
+        },
+        {
+          "code": "08221",
+          "name": "ひたちなか市",
+          "unit": null
+        },
+        {
+          "code": "08227",
+          "name": "筑西市",
+          "unit": null
+        },
+        {
+          "code": "08901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "08902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "08903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "08904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "08910",
+          "name": "県北",
+          "unit": null
+        },
+        {
+          "code": "08911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "08912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "08913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "08914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "08920",
+          "name": "県央",
+          "unit": null
+        },
+        {
+          "code": "08921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "08922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "08924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "08930",
+          "name": "鹿行",
+          "unit": null
+        },
+        {
+          "code": "08932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "08933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "08940",
+          "name": "県南",
+          "unit": null
+        },
+        {
+          "code": "08941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "08942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "08943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "08944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "08950",
+          "name": "県西",
+          "unit": null
+        },
+        {
+          "code": "08951",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "08952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "08953",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "08954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "09201",
+          "name": "宇都宮市",
+          "unit": null
+        },
+        {
+          "code": "09202",
+          "name": "足利市",
+          "unit": null
+        },
+        {
+          "code": "09204",
+          "name": "佐野市",
+          "unit": null
+        },
+        {
+          "code": "09205",
+          "name": "鹿沼市",
+          "unit": null
+        },
+        {
+          "code": "09208",
+          "name": "小山市",
+          "unit": null
+        },
+        {
+          "code": "09213",
+          "name": "那須塩原市",
+          "unit": null
+        },
+        {
+          "code": "09901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "09902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "09903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "09904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "09910",
+          "name": "県北",
+          "unit": null
+        },
+        {
+          "code": "09911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "09912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "09913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "09914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "09920",
+          "name": "県央",
+          "unit": null
+        },
+        {
+          "code": "09921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "09922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "09924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "09930",
+          "name": "県南",
+          "unit": null
+        },
+        {
+          "code": "09931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "09932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "09934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "10201",
+          "name": "前橋市",
+          "unit": null
+        },
+        {
+          "code": "10202",
+          "name": "高崎市",
+          "unit": null
+        },
+        {
+          "code": "10203",
+          "name": "桐生市",
+          "unit": null
+        },
+        {
+          "code": "10204",
+          "name": "伊勢崎市",
+          "unit": null
+        },
+        {
+          "code": "10205",
+          "name": "太田市",
+          "unit": null
+        },
+        {
+          "code": "10901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "10902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "10904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "10910",
+          "name": "県央",
+          "unit": null
+        },
+        {
+          "code": "10911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "10914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "10920",
+          "name": "県東",
+          "unit": null
+        },
+        {
+          "code": "10921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "10922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "10924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "10930",
+          "name": "県西",
+          "unit": null
+        },
+        {
+          "code": "10931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "10932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "10934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "10940",
+          "name": "県北",
+          "unit": null
+        },
+        {
+          "code": "10942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "10944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "11100",
+          "name": "さいたま市",
+          "unit": null
+        },
+        {
+          "code": "11201",
+          "name": "川越市",
+          "unit": null
+        },
+        {
+          "code": "11202",
+          "name": "熊谷市",
+          "unit": null
+        },
+        {
+          "code": "11203",
+          "name": "川口市",
+          "unit": null
+        },
+        {
+          "code": "11208",
+          "name": "所沢市",
+          "unit": null
+        },
+        {
+          "code": "11214",
+          "name": "春日部市",
+          "unit": null
+        },
+        {
+          "code": "11215",
+          "name": "狭山市",
+          "unit": null
+        },
+        {
+          "code": "11217",
+          "name": "鴻巣市",
+          "unit": null
+        },
+        {
+          "code": "11218",
+          "name": "深谷市",
+          "unit": null
+        },
+        {
+          "code": "11219",
+          "name": "上尾市",
+          "unit": null
+        },
+        {
+          "code": "11221",
+          "name": "草加市",
+          "unit": null
+        },
+        {
+          "code": "11222",
+          "name": "越谷市",
+          "unit": null
+        },
+        {
+          "code": "11224",
+          "name": "戸田市",
+          "unit": null
+        },
+        {
+          "code": "11225",
+          "name": "入間市",
+          "unit": null
+        },
+        {
+          "code": "11227",
+          "name": "朝霞市",
+          "unit": null
+        },
+        {
+          "code": "11230",
+          "name": "新座市",
+          "unit": null
+        },
+        {
+          "code": "11235",
+          "name": "富士見市",
+          "unit": null
+        },
+        {
+          "code": "11237",
+          "name": "三郷市",
+          "unit": null
+        },
+        {
+          "code": "11245",
+          "name": "ふじみ野市",
+          "unit": null
+        },
+        {
+          "code": "11901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "11902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "11904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "11910",
+          "name": "県中央",
+          "unit": null
+        },
+        {
+          "code": "11911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "11912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "11914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "11920",
+          "name": "県西部",
+          "unit": null
+        },
+        {
+          "code": "11921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "11922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "11924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "11930",
+          "name": "県東部",
+          "unit": null
+        },
+        {
+          "code": "11931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "11932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "11934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "11940",
+          "name": "県北部",
+          "unit": null
+        },
+        {
+          "code": "11941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "11942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "11944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "12100",
+          "name": "千葉市",
+          "unit": null
+        },
+        {
+          "code": "12203",
+          "name": "市川市",
+          "unit": null
+        },
+        {
+          "code": "12204",
+          "name": "船橋市",
+          "unit": null
+        },
+        {
+          "code": "12206",
+          "name": "木更津市",
+          "unit": null
+        },
+        {
+          "code": "12207",
+          "name": "松戸市",
+          "unit": null
+        },
+        {
+          "code": "12208",
+          "name": "野田市",
+          "unit": null
+        },
+        {
+          "code": "12211",
+          "name": "成田市",
+          "unit": null
+        },
+        {
+          "code": "12212",
+          "name": "佐倉市",
+          "unit": null
+        },
+        {
+          "code": "12216",
+          "name": "習志野市",
+          "unit": null
+        },
+        {
+          "code": "12217",
+          "name": "柏市",
+          "unit": null
+        },
+        {
+          "code": "12219",
+          "name": "市原市",
+          "unit": null
+        },
+        {
+          "code": "12220",
+          "name": "流山市",
+          "unit": null
+        },
+        {
+          "code": "12221",
+          "name": "八千代市",
+          "unit": null
+        },
+        {
+          "code": "12222",
+          "name": "我孫子市",
+          "unit": null
+        },
+        {
+          "code": "12224",
+          "name": "鎌ケ谷市",
+          "unit": null
+        },
+        {
+          "code": "12227",
+          "name": "浦安市",
+          "unit": null
+        },
+        {
+          "code": "12901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "12902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "12903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "12904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "12910",
+          "name": "県中央",
+          "unit": null
+        },
+        {
+          "code": "12911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "12912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "12913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "12914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "12920",
+          "name": "県東",
+          "unit": null
+        },
+        {
+          "code": "12921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "12922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "12923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "12924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "12930",
+          "name": "県南",
+          "unit": null
+        },
+        {
+          "code": "12931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "12932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "12933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "12934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "12940",
+          "name": "県西",
+          "unit": null
+        },
+        {
+          "code": "12941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "13100",
+          "name": "東京都区部",
+          "unit": null
+        },
+        {
+          "code": "13201",
+          "name": "八王子市",
+          "unit": null
+        },
+        {
+          "code": "13202",
+          "name": "立川市",
+          "unit": null
+        },
+        {
+          "code": "13203",
+          "name": "武蔵野市",
+          "unit": null
+        },
+        {
+          "code": "13204",
+          "name": "三鷹市",
+          "unit": null
+        },
+        {
+          "code": "13205",
+          "name": "青梅市",
+          "unit": null
+        },
+        {
+          "code": "13206",
+          "name": "府中市",
+          "unit": null
+        },
+        {
+          "code": "13207",
+          "name": "昭島市",
+          "unit": null
+        },
+        {
+          "code": "13208",
+          "name": "調布市",
+          "unit": null
+        },
+        {
+          "code": "13209",
+          "name": "町田市",
+          "unit": null
+        },
+        {
+          "code": "13210",
+          "name": "小金井市",
+          "unit": null
+        },
+        {
+          "code": "13211",
+          "name": "小平市",
+          "unit": null
+        },
+        {
+          "code": "13212",
+          "name": "日野市",
+          "unit": null
+        },
+        {
+          "code": "13213",
+          "name": "東村山市",
+          "unit": null
+        },
+        {
+          "code": "13214",
+          "name": "国分寺市",
+          "unit": null
+        },
+        {
+          "code": "13222",
+          "name": "東久留米市",
+          "unit": null
+        },
+        {
+          "code": "13224",
+          "name": "多摩市",
+          "unit": null
+        },
+        {
+          "code": "13229",
+          "name": "西東京市",
+          "unit": null
+        },
+        {
+          "code": "13901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "13904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "13910",
+          "name": "区部センターコアエリア",
+          "unit": null
+        },
+        {
+          "code": "13911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13920",
+          "name": "区部東部・北部エリア",
+          "unit": null
+        },
+        {
+          "code": "13921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13930",
+          "name": "区部西部・南部エリア",
+          "unit": null
+        },
+        {
+          "code": "13931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13940",
+          "name": "多摩東部エリア",
+          "unit": null
+        },
+        {
+          "code": "13941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "13950",
+          "name": "多摩中央部北エリア",
+          "unit": null
+        },
+        {
+          "code": "13951",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "13954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "13960",
+          "name": "多摩中央部南エリア",
+          "unit": null
+        },
+        {
+          "code": "13961",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "13962",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "13970",
+          "name": "多摩西部エリア",
+          "unit": null
+        },
+        {
+          "code": "13972",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "13980",
+          "name": "島しょエリア",
+          "unit": null
+        },
+        {
+          "code": "13984",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "14100",
+          "name": "横浜市",
+          "unit": null
+        },
+        {
+          "code": "14130",
+          "name": "川崎市",
+          "unit": null
+        },
+        {
+          "code": "14201",
+          "name": "横須賀市",
+          "unit": null
+        },
+        {
+          "code": "14203",
+          "name": "平塚市",
+          "unit": null
+        },
+        {
+          "code": "14204",
+          "name": "鎌倉市",
+          "unit": null
+        },
+        {
+          "code": "14205",
+          "name": "藤沢市",
+          "unit": null
+        },
+        {
+          "code": "14206",
+          "name": "小田原市",
+          "unit": null
+        },
+        {
+          "code": "14207",
+          "name": "茅ヶ崎市",
+          "unit": null
+        },
+        {
+          "code": "14209",
+          "name": "相模原市",
+          "unit": null
+        },
+        {
+          "code": "14211",
+          "name": "秦野市",
+          "unit": null
+        },
+        {
+          "code": "14212",
+          "name": "厚木市",
+          "unit": null
+        },
+        {
+          "code": "14213",
+          "name": "大和市",
+          "unit": null
+        },
+        {
+          "code": "14214",
+          "name": "伊勢原市",
+          "unit": null
+        },
+        {
+          "code": "14215",
+          "name": "海老名市",
+          "unit": null
+        },
+        {
+          "code": "14216",
+          "name": "座間市",
+          "unit": null
+        },
+        {
+          "code": "14901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "14902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "14903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "14904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "14910",
+          "name": "京浜",
+          "unit": null
+        },
+        {
+          "code": "14911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "14920",
+          "name": "湘南・三浦",
+          "unit": null
+        },
+        {
+          "code": "14921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "14922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "14923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "14924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "14930",
+          "name": "県央・津久井",
+          "unit": null
+        },
+        {
+          "code": "14931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "14932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "14934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "14940",
+          "name": "県西",
+          "unit": null
+        },
+        {
+          "code": "14941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "14943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "14944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "15100",
+          "name": "新潟市",
+          "unit": null
+        },
+        {
+          "code": "15202",
+          "name": "長岡市",
+          "unit": null
+        },
+        {
+          "code": "15204",
+          "name": "三条市",
+          "unit": null
+        },
+        {
+          "code": "15206",
+          "name": "新発田市",
+          "unit": null
+        },
+        {
+          "code": "15222",
+          "name": "上越市",
+          "unit": null
+        },
+        {
+          "code": "15901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "15902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "15903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "15904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "15910",
+          "name": "新潟地域",
+          "unit": null
+        },
+        {
+          "code": "15911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "15912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "15913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "15914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "15920",
+          "name": "長岡地域",
+          "unit": null
+        },
+        {
+          "code": "15921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "15922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "15923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "15924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "15930",
+          "name": "上越地域",
+          "unit": null
+        },
+        {
+          "code": "15931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "15933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "15940",
+          "name": "佐渡地域",
+          "unit": null
+        },
+        {
+          "code": "15942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "16201",
+          "name": "富山市",
+          "unit": null
+        },
+        {
+          "code": "16202",
+          "name": "高岡市",
+          "unit": null
+        },
+        {
+          "code": "16901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "16902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "16903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "16904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "16910",
+          "name": "富山",
+          "unit": null
+        },
+        {
+          "code": "16911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "16913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "16914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "16920",
+          "name": "高岡・射水",
+          "unit": null
+        },
+        {
+          "code": "16921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "16922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "16923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "16930",
+          "name": "新川",
+          "unit": null
+        },
+        {
+          "code": "16933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "16934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "16940",
+          "name": "砺波",
+          "unit": null
+        },
+        {
+          "code": "16942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "16943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "17201",
+          "name": "金沢市",
+          "unit": null
+        },
+        {
+          "code": "17203",
+          "name": "小松市",
+          "unit": null
+        },
+        {
+          "code": "17210",
+          "name": "白山市",
+          "unit": null
+        },
+        {
+          "code": "17901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "17902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "17903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "17904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "17910",
+          "name": "石川中央",
+          "unit": null
+        },
+        {
+          "code": "17911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "17913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "17914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "17920",
+          "name": "南加賀",
+          "unit": null
+        },
+        {
+          "code": "17921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "17922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "17923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "17930",
+          "name": "中能登",
+          "unit": null
+        },
+        {
+          "code": "17932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "17933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "17934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "17940",
+          "name": "奥能登",
+          "unit": null
+        },
+        {
+          "code": "17943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "17944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "18201",
+          "name": "福井市",
+          "unit": null
+        },
+        {
+          "code": "18901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "18902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "18903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "18904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "18910",
+          "name": "福井・坂井",
+          "unit": null
+        },
+        {
+          "code": "18911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "18912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "18913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "18914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "18920",
+          "name": "丹南",
+          "unit": null
+        },
+        {
+          "code": "18922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "18924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "18930",
+          "name": "奥越",
+          "unit": null
+        },
+        {
+          "code": "18933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "18940",
+          "name": "嶺南",
+          "unit": null
+        },
+        {
+          "code": "18942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "18943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "18944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "19201",
+          "name": "甲府市",
+          "unit": null
+        },
+        {
+          "code": "19901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "19902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "19903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "19904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "19910",
+          "name": "中北",
+          "unit": null
+        },
+        {
+          "code": "19911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "19912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "19913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "19914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "19920",
+          "name": "峡東",
+          "unit": null
+        },
+        {
+          "code": "19922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "19923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "19930",
+          "name": "峡南",
+          "unit": null
+        },
+        {
+          "code": "19934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "19940",
+          "name": "富士・東部",
+          "unit": null
+        },
+        {
+          "code": "19942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "19943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "19944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "20201",
+          "name": "長野市",
+          "unit": null
+        },
+        {
+          "code": "20202",
+          "name": "松本市",
+          "unit": null
+        },
+        {
+          "code": "20203",
+          "name": "上田市",
+          "unit": null
+        },
+        {
+          "code": "20205",
+          "name": "飯田市",
+          "unit": null
+        },
+        {
+          "code": "20217",
+          "name": "佐久市",
+          "unit": null
+        },
+        {
+          "code": "20901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "20902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "20903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "20904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "20910",
+          "name": "長野・北信",
+          "unit": null
+        },
+        {
+          "code": "20911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "20912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "20913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "20914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "20920",
+          "name": "佐久・上小",
+          "unit": null
+        },
+        {
+          "code": "20921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "20923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "20924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "20930",
+          "name": "諏訪・木曽・松本・北安",
+          "unit": null
+        },
+        {
+          "code": "20931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "20932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "20933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "20934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "20940",
+          "name": "上伊那・飯伊",
+          "unit": null
+        },
+        {
+          "code": "20941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "20942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "20943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "20944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "21201",
+          "name": "岐阜市",
+          "unit": null
+        },
+        {
+          "code": "21202",
+          "name": "大垣市",
+          "unit": null
+        },
+        {
+          "code": "21204",
+          "name": "多治見市",
+          "unit": null
+        },
+        {
+          "code": "21213",
+          "name": "各務原市",
+          "unit": null
+        },
+        {
+          "code": "21901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "21902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "21903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "21904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "21910",
+          "name": "岐阜圏域",
+          "unit": null
+        },
+        {
+          "code": "21911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "21912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "21913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "21914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "21920",
+          "name": "西濃圏域",
+          "unit": null
+        },
+        {
+          "code": "21921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "21923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "21924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "21930",
+          "name": "中濃圏域",
+          "unit": null
+        },
+        {
+          "code": "21932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "21933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "21934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "21940",
+          "name": "東濃圏域",
+          "unit": null
+        },
+        {
+          "code": "21941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "21942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "21943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "21950",
+          "name": "飛騨圏域",
+          "unit": null
+        },
+        {
+          "code": "21952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "21953",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "22100",
+          "name": "静岡市",
+          "unit": null
+        },
+        {
+          "code": "22130",
+          "name": "浜松市",
+          "unit": null
+        },
+        {
+          "code": "22203",
+          "name": "沼津市",
+          "unit": null
+        },
+        {
+          "code": "22206",
+          "name": "三島市",
+          "unit": null
+        },
+        {
+          "code": "22207",
+          "name": "富士宮市",
+          "unit": null
+        },
+        {
+          "code": "22210",
+          "name": "富士市",
+          "unit": null
+        },
+        {
+          "code": "22211",
+          "name": "磐田市",
+          "unit": null
+        },
+        {
+          "code": "22212",
+          "name": "焼津市",
+          "unit": null
+        },
+        {
+          "code": "22213",
+          "name": "掛川市",
+          "unit": null
+        },
+        {
+          "code": "22214",
+          "name": "藤枝市",
+          "unit": null
+        },
+        {
+          "code": "22901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "22902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "22903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "22904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "22910",
+          "name": "東部",
+          "unit": null
+        },
+        {
+          "code": "22911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "22912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "22913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "22914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "22920",
+          "name": "中部",
+          "unit": null
+        },
+        {
+          "code": "22921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "22922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "22923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "22924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "22930",
+          "name": "西部",
+          "unit": null
+        },
+        {
+          "code": "22931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "22932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "22933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "22934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "23100",
+          "name": "名古屋市",
+          "unit": null
+        },
+        {
+          "code": "23201",
+          "name": "豊橋市",
+          "unit": null
+        },
+        {
+          "code": "23202",
+          "name": "岡崎市",
+          "unit": null
+        },
+        {
+          "code": "23203",
+          "name": "一宮市",
+          "unit": null
+        },
+        {
+          "code": "23204",
+          "name": "瀬戸市",
+          "unit": null
+        },
+        {
+          "code": "23205",
+          "name": "半田市",
+          "unit": null
+        },
+        {
+          "code": "23206",
+          "name": "春日井市",
+          "unit": null
+        },
+        {
+          "code": "23207",
+          "name": "豊川市",
+          "unit": null
+        },
+        {
+          "code": "23210",
+          "name": "刈谷市",
+          "unit": null
+        },
+        {
+          "code": "23211",
+          "name": "豊田市",
+          "unit": null
+        },
+        {
+          "code": "23212",
+          "name": "安城市",
+          "unit": null
+        },
+        {
+          "code": "23213",
+          "name": "西尾市",
+          "unit": null
+        },
+        {
+          "code": "23219",
+          "name": "小牧市",
+          "unit": null
+        },
+        {
+          "code": "23220",
+          "name": "稲沢市",
+          "unit": null
+        },
+        {
+          "code": "23222",
+          "name": "東海市",
+          "unit": null
+        },
+        {
+          "code": "23901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "23902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "23903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "23904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "23910",
+          "name": "尾張地域",
+          "unit": null
+        },
+        {
+          "code": "23911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "23912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "23913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "23914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "23920",
+          "name": "西三河地域",
+          "unit": null
+        },
+        {
+          "code": "23921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "23922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "23923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "23924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "23930",
+          "name": "東三河地域",
+          "unit": null
+        },
+        {
+          "code": "23931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "23932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "23934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "24201",
+          "name": "津市",
+          "unit": null
+        },
+        {
+          "code": "24202",
+          "name": "四日市市",
+          "unit": null
+        },
+        {
+          "code": "24203",
+          "name": "伊勢市",
+          "unit": null
+        },
+        {
+          "code": "24204",
+          "name": "松阪市",
+          "unit": null
+        },
+        {
+          "code": "24205",
+          "name": "桑名市",
+          "unit": null
+        },
+        {
+          "code": "24207",
+          "name": "鈴鹿市",
+          "unit": null
+        },
+        {
+          "code": "24216",
+          "name": "伊賀市",
+          "unit": null
+        },
+        {
+          "code": "24901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "24902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "24903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "24904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "24910",
+          "name": "北勢",
+          "unit": null
+        },
+        {
+          "code": "24911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "24913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "24914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "24920",
+          "name": "津・松阪",
+          "unit": null
+        },
+        {
+          "code": "24921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "24924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "24930",
+          "name": "伊勢志摩",
+          "unit": null
+        },
+        {
+          "code": "24931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "24932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "24933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "24934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "24940",
+          "name": "伊賀",
+          "unit": null
+        },
+        {
+          "code": "24941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "24942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "24950",
+          "name": "東紀州",
+          "unit": null
+        },
+        {
+          "code": "24953",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "24954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "25201",
+          "name": "大津市",
+          "unit": null
+        },
+        {
+          "code": "25202",
+          "name": "彦根市",
+          "unit": null
+        },
+        {
+          "code": "25206",
+          "name": "草津市",
+          "unit": null
+        },
+        {
+          "code": "25213",
+          "name": "東近江市",
+          "unit": null
+        },
+        {
+          "code": "25901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "25902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "25903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "25904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "25910",
+          "name": "大津",
+          "unit": null
+        },
+        {
+          "code": "25911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "25920",
+          "name": "湖南",
+          "unit": null
+        },
+        {
+          "code": "25921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "25922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "25923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "25930",
+          "name": "湖東",
+          "unit": null
+        },
+        {
+          "code": "25931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "25932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "25934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "25940",
+          "name": "湖北",
+          "unit": null
+        },
+        {
+          "code": "25942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "25943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "25950",
+          "name": "湖西",
+          "unit": null
+        },
+        {
+          "code": "25952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "26100",
+          "name": "京都市",
+          "unit": null
+        },
+        {
+          "code": "26204",
+          "name": "宇治市",
+          "unit": null
+        },
+        {
+          "code": "26901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "26902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "26903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "26904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "26910",
+          "name": "丹後",
+          "unit": null
+        },
+        {
+          "code": "26912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "26913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "26914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "26920",
+          "name": "中丹",
+          "unit": null
+        },
+        {
+          "code": "26922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "26923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "26930",
+          "name": "南丹",
+          "unit": null
+        },
+        {
+          "code": "26932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "26933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "26934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "26940",
+          "name": "京都市",
+          "unit": null
+        },
+        {
+          "code": "26941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "26950",
+          "name": "山城",
+          "unit": null
+        },
+        {
+          "code": "26951",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "26952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "26954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "27100",
+          "name": "大阪市",
+          "unit": null
+        },
+        {
+          "code": "27140",
+          "name": "堺市",
+          "unit": null
+        },
+        {
+          "code": "27202",
+          "name": "岸和田市",
+          "unit": null
+        },
+        {
+          "code": "27203",
+          "name": "豊中市",
+          "unit": null
+        },
+        {
+          "code": "27204",
+          "name": "池田市",
+          "unit": null
+        },
+        {
+          "code": "27205",
+          "name": "吹田市",
+          "unit": null
+        },
+        {
+          "code": "27207",
+          "name": "高槻市",
+          "unit": null
+        },
+        {
+          "code": "27209",
+          "name": "守口市",
+          "unit": null
+        },
+        {
+          "code": "27210",
+          "name": "枚方市",
+          "unit": null
+        },
+        {
+          "code": "27211",
+          "name": "茨木市",
+          "unit": null
+        },
+        {
+          "code": "27212",
+          "name": "八尾市",
+          "unit": null
+        },
+        {
+          "code": "27214",
+          "name": "富田林市",
+          "unit": null
+        },
+        {
+          "code": "27215",
+          "name": "寝屋川市",
+          "unit": null
+        },
+        {
+          "code": "27216",
+          "name": "河内長野市",
+          "unit": null
+        },
+        {
+          "code": "27217",
+          "name": "松原市",
+          "unit": null
+        },
+        {
+          "code": "27218",
+          "name": "大東市",
+          "unit": null
+        },
+        {
+          "code": "27219",
+          "name": "和泉市",
+          "unit": null
+        },
+        {
+          "code": "27220",
+          "name": "箕面市",
+          "unit": null
+        },
+        {
+          "code": "27222",
+          "name": "羽曳野市",
+          "unit": null
+        },
+        {
+          "code": "27223",
+          "name": "門真市",
+          "unit": null
+        },
+        {
+          "code": "27227",
+          "name": "東大阪市",
+          "unit": null
+        },
+        {
+          "code": "27901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "27902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "27904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "27910",
+          "name": "大阪市地域",
+          "unit": null
+        },
+        {
+          "code": "27911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "27920",
+          "name": "北大阪地域",
+          "unit": null
+        },
+        {
+          "code": "27921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "27922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "27924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "27930",
+          "name": "東大阪地域",
+          "unit": null
+        },
+        {
+          "code": "27931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "27932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "27940",
+          "name": "南河内地域",
+          "unit": null
+        },
+        {
+          "code": "27941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "27942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "27950",
+          "name": "泉州地域",
+          "unit": null
+        },
+        {
+          "code": "27951",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "27952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "27954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "28100",
+          "name": "神戸市",
+          "unit": null
+        },
+        {
+          "code": "28201",
+          "name": "姫路市",
+          "unit": null
+        },
+        {
+          "code": "28202",
+          "name": "尼崎市",
+          "unit": null
+        },
+        {
+          "code": "28203",
+          "name": "明石市",
+          "unit": null
+        },
+        {
+          "code": "28204",
+          "name": "西宮市",
+          "unit": null
+        },
+        {
+          "code": "28207",
+          "name": "伊丹市",
+          "unit": null
+        },
+        {
+          "code": "28210",
+          "name": "加古川市",
+          "unit": null
+        },
+        {
+          "code": "28214",
+          "name": "宝塚市",
+          "unit": null
+        },
+        {
+          "code": "28217",
+          "name": "川西市",
+          "unit": null
+        },
+        {
+          "code": "28219",
+          "name": "三田市",
+          "unit": null
+        },
+        {
+          "code": "28901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "28902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "28903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "28904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "28910",
+          "name": "神戸市",
+          "unit": null
+        },
+        {
+          "code": "28911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "28920",
+          "name": "阪神地域",
+          "unit": null
+        },
+        {
+          "code": "28921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "28922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "28924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "28930",
+          "name": "東播磨地域",
+          "unit": null
+        },
+        {
+          "code": "28931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "28932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "28933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "28934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "28940",
+          "name": "西播磨地域",
+          "unit": null
+        },
+        {
+          "code": "28941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "28942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "28943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "28944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "28950",
+          "name": "但馬・丹波地域",
+          "unit": null
+        },
+        {
+          "code": "28952",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "28953",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "28954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "28960",
+          "name": "淡路地域",
+          "unit": null
+        },
+        {
+          "code": "28962",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "28963",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "29201",
+          "name": "奈良市",
+          "unit": null
+        },
+        {
+          "code": "29205",
+          "name": "橿原市",
+          "unit": null
+        },
+        {
+          "code": "29209",
+          "name": "生駒市",
+          "unit": null
+        },
+        {
+          "code": "29901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "29902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "29903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "29904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "29910",
+          "name": "北和圏",
+          "unit": null
+        },
+        {
+          "code": "29911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "29912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "29914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "29920",
+          "name": "中和圏",
+          "unit": null
+        },
+        {
+          "code": "29921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "29922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "29923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "29924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "29930",
+          "name": "東和圏",
+          "unit": null
+        },
+        {
+          "code": "29932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "29933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "29940",
+          "name": "南和圏",
+          "unit": null
+        },
+        {
+          "code": "29943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "29944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "30201",
+          "name": "和歌山市",
+          "unit": null
+        },
+        {
+          "code": "30901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "30902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "30903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "30904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "30910",
+          "name": "和歌山",
+          "unit": null
+        },
+        {
+          "code": "30911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "30912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "30914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "30920",
+          "name": "橋本",
+          "unit": null
+        },
+        {
+          "code": "30922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "30924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "30930",
+          "name": "御坊・有田",
+          "unit": null
+        },
+        {
+          "code": "30933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "30934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "30940",
+          "name": "田辺",
+          "unit": null
+        },
+        {
+          "code": "30942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "30944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "30950",
+          "name": "新宮",
+          "unit": null
+        },
+        {
+          "code": "30953",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "30954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "31201",
+          "name": "鳥取市",
+          "unit": null
+        },
+        {
+          "code": "31202",
+          "name": "米子市",
+          "unit": null
+        },
+        {
+          "code": "31901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "31902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "31903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "31904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "31910",
+          "name": "東部",
+          "unit": null
+        },
+        {
+          "code": "31911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "31914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "31920",
+          "name": "中部",
+          "unit": null
+        },
+        {
+          "code": "31922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "31924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "31930",
+          "name": "西部",
+          "unit": null
+        },
+        {
+          "code": "31931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "31933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "32201",
+          "name": "松江市",
+          "unit": null
+        },
+        {
+          "code": "32203",
+          "name": "出雲市",
+          "unit": null
+        },
+        {
+          "code": "32901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "32902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "32903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "32904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "32910",
+          "name": "出雲地域",
+          "unit": null
+        },
+        {
+          "code": "32911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "32913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "32914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "32920",
+          "name": "石見地域",
+          "unit": null
+        },
+        {
+          "code": "32922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "32923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "32924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "32930",
+          "name": "隠岐地域",
+          "unit": null
+        },
+        {
+          "code": "32934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "33201",
+          "name": "岡山市",
+          "unit": null
+        },
+        {
+          "code": "33202",
+          "name": "倉敷市",
+          "unit": null
+        },
+        {
+          "code": "33203",
+          "name": "津山市",
+          "unit": null
+        },
+        {
+          "code": "33901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "33902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "33903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "33904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "33910",
+          "name": "備前地区",
+          "unit": null
+        },
+        {
+          "code": "33911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "33912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "33913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "33914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "33920",
+          "name": "備中地区",
+          "unit": null
+        },
+        {
+          "code": "33921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "33922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "33923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "33924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "33930",
+          "name": "美作地区",
+          "unit": null
+        },
+        {
+          "code": "33931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "33932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "33933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "33934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "34100",
+          "name": "広島市",
+          "unit": null
+        },
+        {
+          "code": "34202",
+          "name": "呉市",
+          "unit": null
+        },
+        {
+          "code": "34204",
+          "name": "三原市",
+          "unit": null
+        },
+        {
+          "code": "34205",
+          "name": "尾道市",
+          "unit": null
+        },
+        {
+          "code": "34207",
+          "name": "福山市",
+          "unit": null
+        },
+        {
+          "code": "34212",
+          "name": "東広島市",
+          "unit": null
+        },
+        {
+          "code": "34213",
+          "name": "廿日市市",
+          "unit": null
+        },
+        {
+          "code": "34901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "34902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "34903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "34904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "34910",
+          "name": "広島",
+          "unit": null
+        },
+        {
+          "code": "34911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "34913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "34914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "34920",
+          "name": "備後",
+          "unit": null
+        },
+        {
+          "code": "34921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "34923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "34924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "34930",
+          "name": "備北",
+          "unit": null
+        },
+        {
+          "code": "34932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "34933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "35201",
+          "name": "下関市",
+          "unit": null
+        },
+        {
+          "code": "35202",
+          "name": "宇部市",
+          "unit": null
+        },
+        {
+          "code": "35203",
+          "name": "山口市",
+          "unit": null
+        },
+        {
+          "code": "35206",
+          "name": "防府市",
+          "unit": null
+        },
+        {
+          "code": "35208",
+          "name": "岩国市",
+          "unit": null
+        },
+        {
+          "code": "35215",
+          "name": "周南市",
+          "unit": null
+        },
+        {
+          "code": "35901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "35902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "35903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "35904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "35910",
+          "name": "岩国・柳井地域",
+          "unit": null
+        },
+        {
+          "code": "35911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "35913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "35914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "35920",
+          "name": "周南地域",
+          "unit": null
+        },
+        {
+          "code": "35921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "35922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "35924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "35930",
+          "name": "山口・防府・萩地域",
+          "unit": null
+        },
+        {
+          "code": "35931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "35932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "35934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "35940",
+          "name": "下関・宇部・長門地域",
+          "unit": null
+        },
+        {
+          "code": "35941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "35942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "35943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "36201",
+          "name": "徳島市",
+          "unit": null
+        },
+        {
+          "code": "36901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "36902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "36903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "36904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "36910",
+          "name": "東部圏域",
+          "unit": null
+        },
+        {
+          "code": "36911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "36912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "36913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "36914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "36920",
+          "name": "南部圏域",
+          "unit": null
+        },
+        {
+          "code": "36922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "36924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "36930",
+          "name": "西部圏域",
+          "unit": null
+        },
+        {
+          "code": "36933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "36934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "37201",
+          "name": "高松市",
+          "unit": null
+        },
+        {
+          "code": "37202",
+          "name": "丸亀市",
+          "unit": null
+        },
+        {
+          "code": "37901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "37902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "37903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "37904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "37910",
+          "name": "東讃地域",
+          "unit": null
+        },
+        {
+          "code": "37911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "37912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "37914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "37920",
+          "name": "西讃地域",
+          "unit": null
+        },
+        {
+          "code": "37921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "37922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "37923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "37924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "38201",
+          "name": "松山市",
+          "unit": null
+        },
+        {
+          "code": "38202",
+          "name": "今治市",
+          "unit": null
+        },
+        {
+          "code": "38205",
+          "name": "新居浜市",
+          "unit": null
+        },
+        {
+          "code": "38206",
+          "name": "西条市",
+          "unit": null
+        },
+        {
+          "code": "38901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "38902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "38903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "38904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "38910",
+          "name": "松山圏域",
+          "unit": null
+        },
+        {
+          "code": "38911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "38913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "38914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "38920",
+          "name": "新居浜・西条・四国中央圏域",
+          "unit": null
+        },
+        {
+          "code": "38921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "38922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "38930",
+          "name": "今治圏域",
+          "unit": null
+        },
+        {
+          "code": "38931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "38940",
+          "name": "宇和島・大州・西予・八幡浜圏域",
+          "unit": null
+        },
+        {
+          "code": "38942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "38943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "38944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "39201",
+          "name": "高知市",
+          "unit": null
+        },
+        {
+          "code": "39901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "39902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "39903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "39904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "39910",
+          "name": "安芸地域",
+          "unit": null
+        },
+        {
+          "code": "39913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "39920",
+          "name": "高知中央・高吾・土長地域",
+          "unit": null
+        },
+        {
+          "code": "39921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "39922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "39923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "39924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "39930",
+          "name": "高幡地域",
+          "unit": null
+        },
+        {
+          "code": "39933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "39934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "39940",
+          "name": "幡多地域",
+          "unit": null
+        },
+        {
+          "code": "39943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "39944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "40100",
+          "name": "北九州市",
+          "unit": null
+        },
+        {
+          "code": "40130",
+          "name": "福岡市",
+          "unit": null
+        },
+        {
+          "code": "40202",
+          "name": "大牟田市",
+          "unit": null
+        },
+        {
+          "code": "40203",
+          "name": "久留米市",
+          "unit": null
+        },
+        {
+          "code": "40205",
+          "name": "飯塚市",
+          "unit": null
+        },
+        {
+          "code": "40218",
+          "name": "春日市",
+          "unit": null
+        },
+        {
+          "code": "40901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "40902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "40903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "40904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "40910",
+          "name": "福岡地域",
+          "unit": null
+        },
+        {
+          "code": "40911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "40912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "40914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "40920",
+          "name": "北九州地域",
+          "unit": null
+        },
+        {
+          "code": "40921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "40922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "40923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "40924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "40930",
+          "name": "筑豊地域",
+          "unit": null
+        },
+        {
+          "code": "40931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "40932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "40933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "40934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "40940",
+          "name": "筑後地域",
+          "unit": null
+        },
+        {
+          "code": "40941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "40942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "40943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "40944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "41201",
+          "name": "佐賀市",
+          "unit": null
+        },
+        {
+          "code": "41202",
+          "name": "唐津市",
+          "unit": null
+        },
+        {
+          "code": "41901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "41902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "41903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "41904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "41910",
+          "name": "佐城",
+          "unit": null
+        },
+        {
+          "code": "41911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "41913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "41920",
+          "name": "三神",
+          "unit": null
+        },
+        {
+          "code": "41922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "41923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "41924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "41930",
+          "name": "東松",
+          "unit": null
+        },
+        {
+          "code": "41931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "41940",
+          "name": "西杵藤",
+          "unit": null
+        },
+        {
+          "code": "41942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "41943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "41944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "42201",
+          "name": "長崎市",
+          "unit": null
+        },
+        {
+          "code": "42202",
+          "name": "佐世保市",
+          "unit": null
+        },
+        {
+          "code": "42204",
+          "name": "諫早市",
+          "unit": null
+        },
+        {
+          "code": "42901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "42902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "42903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "42904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "42910",
+          "name": "長崎地域",
+          "unit": null
+        },
+        {
+          "code": "42911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "42914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "42920",
+          "name": "県央・島原地域",
+          "unit": null
+        },
+        {
+          "code": "42921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "42922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "42923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "42930",
+          "name": "県北地域",
+          "unit": null
+        },
+        {
+          "code": "42931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "42933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "42934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "42940",
+          "name": "離島地域",
+          "unit": null
+        },
+        {
+          "code": "42943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "42944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "43201",
+          "name": "熊本市",
+          "unit": null
+        },
+        {
+          "code": "43202",
+          "name": "八代市",
+          "unit": null
+        },
+        {
+          "code": "43901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "43902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "43903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "43904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "43910",
+          "name": "熊本中央地域",
+          "unit": null
+        },
+        {
+          "code": "43911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "43912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "43913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "43914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "43920",
+          "name": "県北地域",
+          "unit": null
+        },
+        {
+          "code": "43922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "43923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "43924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "43930",
+          "name": "県南地域",
+          "unit": null
+        },
+        {
+          "code": "43931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "43933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "43934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "43940",
+          "name": "天草地域",
+          "unit": null
+        },
+        {
+          "code": "43942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "43943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "44201",
+          "name": "大分市",
+          "unit": null
+        },
+        {
+          "code": "44202",
+          "name": "別府市",
+          "unit": null
+        },
+        {
+          "code": "44901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "44902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "44903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "44904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "44910",
+          "name": "東部・中部",
+          "unit": null
+        },
+        {
+          "code": "44911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "44913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "44914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "44920",
+          "name": "南部・豊肥",
+          "unit": null
+        },
+        {
+          "code": "44922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "44923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "44930",
+          "name": "西部・北部",
+          "unit": null
+        },
+        {
+          "code": "44932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "44933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "44934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "45201",
+          "name": "宮崎市",
+          "unit": null
+        },
+        {
+          "code": "45202",
+          "name": "都城市",
+          "unit": null
+        },
+        {
+          "code": "45203",
+          "name": "延岡市",
+          "unit": null
+        },
+        {
+          "code": "45901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "45902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "45903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "45904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "45910",
+          "name": "県央",
+          "unit": null
+        },
+        {
+          "code": "45911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "45913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "45914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "45920",
+          "name": "県南",
+          "unit": null
+        },
+        {
+          "code": "45921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "45923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "45924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "45930",
+          "name": "県北",
+          "unit": null
+        },
+        {
+          "code": "45931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "45932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "45934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "46201",
+          "name": "鹿児島市",
+          "unit": null
+        },
+        {
+          "code": "46203",
+          "name": "鹿屋市",
+          "unit": null
+        },
+        {
+          "code": "46215",
+          "name": "薩摩川内市",
+          "unit": null
+        },
+        {
+          "code": "46218",
+          "name": "霧島市",
+          "unit": null
+        },
+        {
+          "code": "46901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "46902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "46903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "46904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "46910",
+          "name": "鹿児島・南薩地域",
+          "unit": null
+        },
+        {
+          "code": "46911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "46912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "46913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "46914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "46920",
+          "name": "北薩地域",
+          "unit": null
+        },
+        {
+          "code": "46921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "46922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "46923",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "46924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "46930",
+          "name": "姶良・伊佐地域",
+          "unit": null
+        },
+        {
+          "code": "46931",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "46933",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "46934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "46940",
+          "name": "大隈地域",
+          "unit": null
+        },
+        {
+          "code": "46941",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "46943",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "46944",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "46950",
+          "name": "奄美・熊毛地域",
+          "unit": null
+        },
+        {
+          "code": "46953",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "46954",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        },
+        {
+          "code": "47201",
+          "name": "那覇市",
+          "unit": null
+        },
+        {
+          "code": "47208",
+          "name": "浦添市",
+          "unit": null
+        },
+        {
+          "code": "47211",
+          "name": "沖縄市",
+          "unit": null
+        },
+        {
+          "code": "47213",
+          "name": "うるま市",
+          "unit": null
+        },
+        {
+          "code": "47901",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "47902",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "47903",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "47904",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "47910",
+          "name": "南部",
+          "unit": null
+        },
+        {
+          "code": "47911",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "47912",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "47913",
+          "name": "人口5万未満市",
+          "unit": null
+        },
+        {
+          "code": "47914",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "47920",
+          "name": "中部",
+          "unit": null
+        },
+        {
+          "code": "47921",
+          "name": "人口10万以上市",
+          "unit": null
+        },
+        {
+          "code": "47922",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "47924",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "47930",
+          "name": "北部",
+          "unit": null
+        },
+        {
+          "code": "47932",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "47934",
+          "name": "町村",
+          "unit": null
+        },
+        {
+          "code": "47940",
+          "name": "宮古",
+          "unit": null
+        },
+        {
+          "code": "47942",
+          "name": "人口5～10万未満市",
+          "unit": null
+        },
+        {
+          "code": "47950",
+          "name": "八重山",
+          "unit": null
+        },
+        {
+          "code": "47953",
+          "name": "人口5万未満市",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年次)",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2007000000",
+          "name": "2007年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

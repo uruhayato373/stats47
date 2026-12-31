@@ -1,0 +1,669 @@
+{
+  "statsDataId": "0000120262",
+  "title": "産業中間分類（５７）、事業所数・従業者数・常用雇用者数及び収入額・経費総額・給与支給総額・設備投資額（総額、１事業所当たり）、都道府県（４７）",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "産業中５７120174",
+      "valueCount": 57,
+      "sampleValues": [
+        {
+          "code": "000",
+          "name": "調査対象産業",
+          "unit": null
+        },
+        {
+          "code": "001",
+          "name": "情報通信業",
+          "unit": null
+        },
+        {
+          "code": "002",
+          "name": "映像・音声・文字情報制作業",
+          "unit": null
+        },
+        {
+          "code": "003",
+          "name": "映像・音声・文字情報制作に附帯するサービス業",
+          "unit": null
+        },
+        {
+          "code": "004",
+          "name": "不動産業",
+          "unit": null
+        },
+        {
+          "code": "005",
+          "name": "不動産賃貸業・管理業",
+          "unit": null
+        },
+        {
+          "code": "006",
+          "name": "飲食店，宿泊業",
+          "unit": null
+        },
+        {
+          "code": "007",
+          "name": "一般飲食店",
+          "unit": null
+        },
+        {
+          "code": "008",
+          "name": "食堂，レストラン",
+          "unit": null
+        },
+        {
+          "code": "009",
+          "name": "宿泊業",
+          "unit": null
+        },
+        {
+          "code": "010",
+          "name": "旅館，ホテル",
+          "unit": null
+        },
+        {
+          "code": "011",
+          "name": "医療，福祉",
+          "unit": null
+        },
+        {
+          "code": "012",
+          "name": "医療業，保健衛生",
+          "unit": null
+        },
+        {
+          "code": "013",
+          "name": "社会保険・社会福祉・介護事業",
+          "unit": null
+        },
+        {
+          "code": "014",
+          "name": "老人福祉・介護事業（訪問介護事業を除く）",
+          "unit": null
+        },
+        {
+          "code": "015",
+          "name": "特別養護老人ホーム",
+          "unit": null
+        },
+        {
+          "code": "016",
+          "name": "介護老人保健施設",
+          "unit": null
+        },
+        {
+          "code": "017",
+          "name": "有料老人ホーム",
+          "unit": null
+        },
+        {
+          "code": "018",
+          "name": "その他の社会保険・社会福祉・介護事業",
+          "unit": null
+        },
+        {
+          "code": "019",
+          "name": "訪問介護事業",
+          "unit": null
+        },
+        {
+          "code": "020",
+          "name": "複合サービス事業",
+          "unit": null
+        },
+        {
+          "code": "021",
+          "name": "協同組合（他に分類されないもの）",
+          "unit": null
+        },
+        {
+          "code": "022",
+          "name": "教育，学習支援業，サービス業（他に分類されないもの）",
+          "unit": null
+        },
+        {
+          "code": "023",
+          "name": "その他の教育，学習支援業，学術・開発研究機関",
+          "unit": null
+        },
+        {
+          "code": "024",
+          "name": "教養・技能教授業",
+          "unit": null
+        },
+        {
+          "code": "025",
+          "name": "外国語会話教授業",
+          "unit": null
+        },
+        {
+          "code": "026",
+          "name": "専門サービス業（他に分類されないもの）",
+          "unit": null
+        },
+        {
+          "code": "027",
+          "name": "土木建築サービス業",
+          "unit": null
+        },
+        {
+          "code": "028",
+          "name": "建築設計業",
+          "unit": null
+        },
+        {
+          "code": "029",
+          "name": "測量業",
+          "unit": null
+        },
+        {
+          "code": "030",
+          "name": "洗濯・理容・美容・浴場業",
+          "unit": null
+        },
+        {
+          "code": "031",
+          "name": "洗濯業",
+          "unit": null
+        },
+        {
+          "code": "032",
+          "name": "普通洗濯業",
+          "unit": null
+        },
+        {
+          "code": "033",
+          "name": "理容業",
+          "unit": null
+        },
+        {
+          "code": "034",
+          "name": "美容業",
+          "unit": null
+        },
+        {
+          "code": "035",
+          "name": "その他の生活関連サービス業",
+          "unit": null
+        },
+        {
+          "code": "036",
+          "name": "他に分類されない生活関連サービス業",
+          "unit": null
+        },
+        {
+          "code": "037",
+          "name": "写真現像・焼付業",
+          "unit": null
+        },
+        {
+          "code": "038",
+          "name": "娯楽業",
+          "unit": null
+        },
+        {
+          "code": "039",
+          "name": "スポーツ施設提供業",
+          "unit": null
+        },
+        {
+          "code": "040",
+          "name": "遊戯場",
+          "unit": null
+        },
+        {
+          "code": "041",
+          "name": "ゲームセンター",
+          "unit": null
+        },
+        {
+          "code": "042",
+          "name": "その他の娯楽業",
+          "unit": null
+        },
+        {
+          "code": "043",
+          "name": "カラオケボックス業",
+          "unit": null
+        },
+        {
+          "code": "044",
+          "name": "廃棄物処理業",
+          "unit": null
+        },
+        {
+          "code": "045",
+          "name": "自動車整備業",
+          "unit": null
+        },
+        {
+          "code": "046",
+          "name": "機械等修理業（別掲を除く）",
+          "unit": null
+        },
+        {
+          "code": "047",
+          "name": "機械修理業（電気機械器具を除く）",
+          "unit": null
+        },
+        {
+          "code": "048",
+          "name": "物品賃貸業",
+          "unit": null
+        },
+        {
+          "code": "049",
+          "name": "広告業",
+          "unit": null
+        },
+        {
+          "code": "050",
+          "name": "その他の事業サービス業",
+          "unit": null
+        },
+        {
+          "code": "051",
+          "name": "建物サービス業",
+          "unit": null
+        },
+        {
+          "code": "052",
+          "name": "他に分類されない事業サービス業",
+          "unit": null
+        },
+        {
+          "code": "053",
+          "name": "労働者派遣業",
+          "unit": null
+        },
+        {
+          "code": "054",
+          "name": "政治・経済・文化団体",
+          "unit": null
+        },
+        {
+          "code": "055",
+          "name": "宗教",
+          "unit": null
+        },
+        {
+          "code": "056",
+          "name": "その他のサービス業",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "事業・従業者数120168",
+      "valueCount": 22,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "事業所数　平成１６年",
+          "unit": "事業所数"
+        },
+        {
+          "code": "002",
+          "name": "事業所数　平成１１年",
+          "unit": "事業所数"
+        },
+        {
+          "code": "003",
+          "name": "従業者数　平成１６年",
+          "unit": "人"
+        },
+        {
+          "code": "004",
+          "name": "従業者数　平成１１年",
+          "unit": "人"
+        },
+        {
+          "code": "005",
+          "name": "　うち常用雇用者数　平成１６年",
+          "unit": "人"
+        },
+        {
+          "code": "006",
+          "name": "　うち常用雇用者数　平成１１年",
+          "unit": "人"
+        },
+        {
+          "code": "007",
+          "name": "総額　収入額　平成１６年",
+          "unit": "百万円"
+        },
+        {
+          "code": "008",
+          "name": "総額　収入額　平成１１年",
+          "unit": "百万円"
+        },
+        {
+          "code": "009",
+          "name": "総額　経費総額　平成１６年",
+          "unit": "百万円"
+        },
+        {
+          "code": "010",
+          "name": "総額　経費総額　平成１１年",
+          "unit": "百万円"
+        },
+        {
+          "code": "011",
+          "name": "総額　　うち給与支給総額　平成１６年",
+          "unit": "百万円"
+        },
+        {
+          "code": "012",
+          "name": "総額　　うち給与支給総額　平成１１年",
+          "unit": "百万円"
+        },
+        {
+          "code": "013",
+          "name": "総額　設備投資額　平成１６年",
+          "unit": "百万円"
+        },
+        {
+          "code": "014",
+          "name": "総額　設備投資額　平成１１年",
+          "unit": "百万円"
+        },
+        {
+          "code": "015",
+          "name": "１事業所当たり　収入額　平成１６年",
+          "unit": "万円"
+        },
+        {
+          "code": "016",
+          "name": "１事業所当たり　収入額　平成１１年",
+          "unit": "万円"
+        },
+        {
+          "code": "017",
+          "name": "１事業所当たり　経費総額　平成１６年",
+          "unit": "万円"
+        },
+        {
+          "code": "018",
+          "name": "１事業所当たり　経費総額　平成１１年",
+          "unit": "万円"
+        },
+        {
+          "code": "019",
+          "name": "１事業所当たり　　うち給与支給総額　平成１６年",
+          "unit": "万円"
+        },
+        {
+          "code": "020",
+          "name": "１事業所当たり　　うち給与支給総額　平成１１年",
+          "unit": "万円"
+        },
+        {
+          "code": "021",
+          "name": "１事業所当たり　設備投資額　平成１６年",
+          "unit": "万円"
+        },
+        {
+          "code": "022",
+          "name": "１事業所当たり　設備投資額　平成１１年",
+          "unit": "万円"
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "県120020",
+      "valueCount": 47,
+      "sampleValues": [
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年次)",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2004000000",
+          "name": "2004年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

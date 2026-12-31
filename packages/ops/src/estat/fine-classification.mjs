@@ -7,14 +7,12 @@
  * 区分:
  *   duplicate    同じ量の指標が既にある・候補の中に同じ量がある → 作らない
  *   hold         年の区切りか出典が決まらない → 決まるまで作らない
- *   ended        47 都道府県がそろう最新の年が古い → 単独のランキングにしない (推移や過去の内訳にだけ使える)
  *   variant      同じ項目の「基本票」の指標が公開済みの「詳細票」 → 作らない
  *   breakdown    男女・年齢などの内訳 → 単独のランキングにせず、元の指標の内訳として載せる
  *   independent  上のどれでもない → 単独の指標の候補
+ *
+ * 最新の年が古いことは外す理由にしない (2026-12-31 オーナー判断。以前の区分 ended は廃止した)。年は画面と seriesEnd が示す。
  */
-
-/** 47 都道府県がそろう最新の年がこれより前なら、いまの姿を表さない系列として扱う */
-export const CURRENT_SINCE_YEAR = 2020;
 
 const DUPLICATE_ISSUES = ["別名の指標が既存定義にある", "候補内で同名", "元の項目の候補と同量", "元の項目が既存定義と同量", "既存定義と同名", "既存定義と同じ項目"];
 const UNRESOLVED_ISSUES = ["年・年度不明", "調査未解決", "最終年47県未充足", "重複行"];
@@ -31,7 +29,7 @@ export function classifyFine({ title, year, issues }, definedTitles) {
   const duplicated = issues.filter((issue) => DUPLICATE_ISSUES.includes(issue));
   if (duplicated.length) return { kind: "duplicate", reason: duplicated.join("・") };
   if (issues.length) return { kind: "hold", reason: issues.join("・") };
-  if (!(Number(year) >= CURRENT_SINCE_YEAR)) return { kind: "ended", reason: `最新が${year ?? "不明"}年` };
+  if (!Number(year)) return { kind: "hold", reason: "47都道府県がそろう年が無い" };
   const basic = title.replace("詳細票", "基本票");
   if (basic !== title && definedTitles.has(basic)) return { kind: "variant", reason: `${basic} が公開済み` };
   if (BREAKDOWN.test(title)) return { kind: "breakdown", reason: "男女・年齢などの内訳" };

@@ -14,12 +14,48 @@ export const fisheryWorkersCoastalOffshore: MetricConfig = {
     "displayName": "沿岸・沖合・遠洋別漁業就業者数（計）",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003262278",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001822443",
+        "cdCat01": "001",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001822443"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002144988",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002144988"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2003,
-    "to": 2003,
+    "years": [
+      2003,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

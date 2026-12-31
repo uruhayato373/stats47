@@ -6,7 +6,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 export const REPO_ROOT = resolve(__dirname, "../../..");
 export const PACKAGE_ROOT = resolve(__dirname, "..");
 export const METRICS_DIR = resolve(REPO_ROOT, METRIC_DEFINITIONS_DIR);
-export const REGISTRY_FILE = resolve(PACKAGE_ROOT, "src/registry.ts");
+export const REGISTRY_FILE = resolve(PACKAGE_ROOT, "src/registry-source.ts");
 
 /** kebab-case key → camelCase identifier (for TS variable name) */
 export function keyToIdentifier(key: string): string {

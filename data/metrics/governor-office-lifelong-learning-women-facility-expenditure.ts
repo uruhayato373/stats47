@@ -1,0 +1,84 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const governorOfficeLifelongLearningWomenFacilityExpenditure: MetricConfig = {
+  "key": "governor-office-lifelong-learning-women-facility-expenditure",
+  "title": "知事部局の女性関連施設費",
+  "description": "教育委員会ではなく知事部局（首長の部局）が所管する女性関連施設に使った費用。",
+  "note": "金額は調査の前の会計年度の支出。地方教育費には入らない分。所管の分け方は県や市町村で違う。",
+  "unit": "百万円",
+  "category": "educationsports",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003363438",
+    "valueScale": 0.001,
+    "cdCat02": "00001000",
+    "displayName": "地方教育費調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003363438"
+  },
+  "denominator": "none",
+  "surveyId": "local-education-expense-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363450",
+        "cdCat02": "00001000",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363462",
+        "cdCat02": "00001000",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363462"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2014,
+    "to": 2016
+  },
+  "yearFormat": "fiscal",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolatePurples",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false,
+    "normalizationOptions": [
+      {
+        "denominator": {
+          "kind": "population",
+          "per": 100000
+        },
+        "unit": "百万円/10万人",
+        "decimalPlaces": 1
+      }
+    ]
+  },
+  "isActive": true
+};

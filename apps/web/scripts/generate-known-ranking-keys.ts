@@ -42,8 +42,8 @@ console.log(
   `[generate-known-ranking-keys] checking ${activeMetrics.length} active prefecture metrics...`,
 );
 
-// R2 item.json の存在を並列確認（CONCURRENCY=30）
-const CONCURRENCY = 30;
+// R2 item.json の存在を並列確認（CONCURRENCY=60）
+const CONCURRENCY = 60;
 /** ネットワーク由来の失敗をリトライする回数 (404 はリトライしない — 答えが出ているため) */
 const HEAD_ATTEMPTS = 3;
 

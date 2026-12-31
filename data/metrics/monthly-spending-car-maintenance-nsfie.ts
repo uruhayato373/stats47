@@ -1,0 +1,67 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const monthlySpendingCarMaintenanceNsfie: MetricConfig = {
+  "key": "monthly-spending-car-maintenance-nsfie",
+  "title": "ガソリン代など自動車の維持費の支出額",
+  "subtitle": "二人以上の世帯・1か月の平均",
+  "description": "全国家計構造調査で、二人以上の世帯が1か月にガソリン、車の整備、駐車場などの自動車の維持に使った金額（1世帯当たりの平均）。",
+  "note": "10月と11月の2か月の平均で、年間の平均ではない。標本調査。家計調査の支出額（県庁所在市の値）とは違い、県全体の二人以上の世帯の平均。",
+  "unit": "円",
+  "category": "economy",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004040005",
+    "cdTab": "01-2024",
+    "cdCat01": "1",
+    "cdCat02": "0",
+    "cdCat03": "210107023",
+    "cdCat04": "000",
+    "displayName": "全国家計構造調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004040005"
+  },
+  "denominator": "none",
+  "surveyId": "national-household-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003424741",
+        "cdTab": "01-2019",
+        "cdCat01": "1",
+        "cdCat02": "0",
+        "cdCat03": "210107023",
+        "cdCat04": "000",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003424741"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2019,
+      2024
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateReds",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

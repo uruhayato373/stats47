@@ -72,19 +72,22 @@ const byId = new Map(normal.map((row) => [row.id, row]));
 const count = (list, key) => list.reduce((acc, item) => acc.set(key(item), (acc.get(key(item)) ?? 0) + 1), new Map());
 const classCounts = count([...result.values()], (v) => v.class);
 const problems = [];
-const ruleCounts = ledger.rules.map(() => 0);
+const RULES = { comparable: ledger.rules, "comparable-old": ledger.oldRules };
+const ruleCounts = Object.fromEntries(Object.entries(RULES).map(([cls, rules]) => [cls, rules.map(() => 0)]));
 const unmatched = [];
 for (const [id, { class: cls }] of result) {
-  if (cls !== "comparable") continue;
-  const index = matchRule(ledger.rules, byId.get(id));
+  if (!RULES[cls]) continue;
+  const index = matchRule(RULES[cls], byId.get(id));
   if (index < 0) unmatched.push(id);
-  else ruleCounts[index] += 1;
+  else ruleCounts[cls][index] += 1;
 }
 if (unmatched.length > 0) {
   problems.push(`規則に当たらない比較可能な表 ${unmatched.length} 件`);
   fs.writeFileSync(path.join(work, "unmatched.json"), JSON.stringify(unmatched.map((id) => byId.get(id)), null, 1));
 }
-ruleCounts.forEach((n, i) => { if (n === 0) problems.push(`どの表にも当たらない規則: ${ledger.rules[i].statCode} ${ledger.rules[i].match ?? "(全部)"}`); });
+for (const [cls, rules] of Object.entries(RULES)) {
+  rules.forEach((rule, i) => { if (ruleCounts[cls][i] === 0) problems.push(`どの表にも当たらない規則 (${cls}): ${rule.statCode} ${rule.match ?? "(全部)"}`); });
+}
 const bundleKey = (b) => `${b.statCode}/${b.year}/${b.grid}`;
 const smallCounts = count(small, (row) => bundleKey(smallAreaBundle(row)));
 const decidedBundles = new Map(ledger.smallArea.map((b) => [bundleKey(b), b]));
@@ -98,11 +101,12 @@ const next = {
   ...ledger,
   population: { ...ledger.population, normal: normal.length, smallArea: small.length },
   classes: Object.keys(CLASS_REASONS).filter((c) => classCounts.has(c)).map((c) => ({ class: c, count: classCounts.get(c), reason: CLASS_REASONS[c] })),
-  rules: ledger.rules.map((rule, i) => ({ ...rule, count: ruleCounts[i] })),
+  rules: ledger.rules.map((rule, i) => ({ ...rule, count: ruleCounts.comparable[i] })),
+  oldRules: ledger.oldRules.map((rule, i) => ({ ...rule, count: ruleCounts["comparable-old"][i] })),
   smallArea: ledger.smallArea.map((b) => ({ ...b, count: smallCounts.get(bundleKey(b)) ?? 0 })),
 };
 if (args.includes("--write")) fs.writeFileSync(ledgerFile, `${JSON.stringify(next, null, 2)}\n`);
 else if (JSON.stringify(next) !== JSON.stringify(ledger)) problems.push("台帳の件数が実物と違う (--write で更新)");
-console.log(Object.fromEntries(classCounts), `規則 ${ledger.rules.length}・小地域の束 ${smallCounts.size}`);
+console.log(Object.fromEntries(classCounts), `規則 ${ledger.rules.length}+${ledger.oldRules.length}・小地域の束 ${smallCounts.size}`);
 for (const problem of problems) console.error(`✗ ${problem}`);
 process.exitCode = problems.length > 0 ? 1 : 0;

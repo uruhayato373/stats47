@@ -175,6 +175,7 @@ export function resolveRankingItemDataSources(input: {
     const cdCat01 = provenanceCat01({
       cdCat01: nonEmpty(config?.recipe.estatParams?.cdCat01),
       axisRatio: config?.recipe.ops?.axisRatio,
+      axisSum: config?.recipe.ops?.axisSum,
     });
     // 一部の年を補助の出典 (supplementalSources) から取る指標は、その表も「どの年の値か」を添えて並べる。
     // 主の出典だけを出すと、補助の年の値の出典を読者が取り違える (METRIC-SUPPLEMENTAL-SOURCE-DISPLAY-01)
@@ -182,7 +183,12 @@ export function resolveRankingItemDataSources(input: {
       const supplementId = nonEmpty(supplement.estatParams?.statsDataId);
       if (!supplementId) return [];
       const years = supplement.years.map((year) => `${year}年`).join('・');
-      return estatEntries(supplementId, nonEmpty(supplement.estatParams?.cdCat01), `統計表（${years}の値）`);
+      const supplementCat01 = provenanceCat01({
+        cdCat01: nonEmpty(supplement.estatParams?.cdCat01),
+        axisRatio: supplement.axisRatio,
+        axisSum: supplement.axisSum,
+      });
+      return estatEntries(supplementId, supplementCat01, `統計表（${years}の値）`);
     });
     // e-Stat の外の取り込みが入れた年 (retained-published) は、その年の出典を年を添えて並べる
     const retained = (config?.recipe.ops?.retained ?? []).map((r): DataSourceEntry => ({

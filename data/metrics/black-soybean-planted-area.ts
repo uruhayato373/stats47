@@ -1,0 +1,45 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const blackSoybeanPlantedArea: MetricConfig = {
+  "key": "black-soybean-planted-area",
+  "title": "黒大豆の作付面積",
+  "description": "作物統計調査で調べた、黒大豆を作付けた面積。",
+  "note": "乾燥子実をとるもの。値が無い県は、該当が無いか公表されていない。",
+  "unit": "ha",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003008489",
+    "cdCat01": "001",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003008489"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "seriesEnd": {
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2006,
+    "to": 2006
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

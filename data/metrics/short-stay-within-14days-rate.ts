@@ -1,0 +1,175 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const shortStayWithin14daysRate: MetricConfig = {
+  "key": "short-stay-within-14days-rate",
+  "title": "入院して2週間以内の患者の割合",
+  "description": "入院患者のうち、入院してからの期間が14日以内の人の割合。",
+  "note": "患者調査は抽出調査で、調査日の1日に受診した患者から推計した値。患者の住所がある都道府県で集計する。",
+  "unit": "％",
+  "category": "socialsecurity",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004026090",
+    "cdTab": "30",
+    "cdCat02": "1",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "2",
+        "3"
+      ],
+      "denominatorCodes": [
+        "1"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "患者調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004026090"
+  },
+  "denominator": "none",
+  "surveyId": "patient-survey",
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002724",
+        "cdTab": "30",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "2",
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003315933",
+        "cdTab": "30",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "2",
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003315933"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128859",
+        "cdTab": "30",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "2",
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128859"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027544",
+        "cdTab": "30",
+        "cdCat02": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "2",
+            "3"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027544"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2008,
+      2014,
+      2017,
+      2020,
+      2023
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

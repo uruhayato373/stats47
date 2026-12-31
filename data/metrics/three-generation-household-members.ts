@@ -14,13 +14,65 @@ export const threeGenerationHouseholdMembers: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/stat-search/files?page=1&toukei=00200521",
   },
-  "entities": [
-    "prefecture",
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003152521",
+        "cdCat01": "0340",
+        "cdTab": "7",
+        "cdCat03": "0000",
+        "cdCat04": "0000",
+        "cdCat05": "0000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003152521"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004066349",
+        "cdCat01": "R1",
+        "cdTab": "2025_27",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004066349"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003052140",
+        "cdCat04": "0250",
+        "cdTab": "420",
+        "cdCat01": "00710",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat05": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003052140"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
   ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2010,
+      2015,
       2020,
-    ],
+      2025
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

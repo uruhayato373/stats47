@@ -12,7 +12,7 @@
  * 本番の観測値の正本をマージ前の定義で書き換えることになるので、ここでは扱わない (リリース後の取り込みが main のコードで扱う)。
  * data-refresh.yml の source_ref=develop も同じ判定 (assert-new) を通し、R2 の上書きの止めを強制にして二重に守る。
  *
- * 進め方: 50 件ずつ data-refresh を 1 本ずつ起動して終わりを待つ。r2-write の待ち枠は 1 本だけで、後から来た run が
+ * 進め方: 1500 件ずつ data-refresh を 1 本ずつ起動して終わりを待つ。r2-write の待ち枠は 1 本だけで、後から来た run が
  * 待っている run を黙って取り消す (memory feedback_r2_write_pending_replaced)。並べて起動しない。
  * - 成功: 次の束へ。
  * - 取り消し: 同じ束を起動し直す (上限あり)。
@@ -21,6 +21,8 @@
  * - 起動し直す前に R2 を見直し、値が入った指標 (失敗した run が観測値だけ上げた等) は束から外して報告する。
  * - 起動の前に、r2-write を使う workflow の待ち (pending) の run が無くなるまで待つ。待っている run があるときに起動すると、
  *   その run (デプロイなど) を取り消してしまう。待ち枠が空かないまま上限を過ぎたら、取り消さずに残りを次の機会に回す。
+ *
+ * 鍵の一覧は --keys-file でも渡せる。Linux は引数・環境変数 1 つを 128KB までしか受けず、約 1.2 万件 (465KB) だと起動できない。
  *
  * 使い方 (registry を読むので tsx で動かす):
  *   npx tsx packages/ops/src/ci/ingest-new-metrics.mjs plan --keys a,b        # 取り込める指標と外す理由を JSON で出す
@@ -36,8 +38,14 @@ import { pathToFileURL } from "node:url";
 import { datasetPath } from "../../../../config/datasets.mjs";
 import { R2_PUBLIC_ORIGIN, statsR2Key } from "../../../r2-storage/mirror/r2-keys.mjs";
 
-/** data-refresh の ranking の範囲が 1 回に受け付ける件数の上限 (data-refresh.yml の検査と同じ) */
-export const MAX_KEYS_PER_RUN = 50;
+/**
+ * data-refresh の ranking の範囲が 1 回に受け付ける件数の上限 (data-refresh.yml の検査と同じ)。
+ * 1 回の起動には件数によらない検査と全件の作り直しが約 12 分ある (2026-12-31 実測。50 件の束で全体 27 分)。
+ * 500 件の束は 52 分で、件数によらない点検と一覧の作り直しが約 16 分あったので 1500 件にした。検査は減らしていない。
+ */
+export const MAX_KEYS_PER_RUN = 1500;
+/** 1 束の key をつないだ長さの上限。workflow_dispatch の入力は合計 65,535 文字までで、超えると HTTP 422 になる */
+export const MAX_KEY_CHARS = 60000;
 /** 取り消された束を起動し直す回数の上限 */
 export const MAX_REDISPATCH = 3;
 /** 1 回の取り込みで起動する data-refresh の本数の上限 (束を割り続けて止まらなくなるのを防ぐ) */
@@ -68,17 +76,46 @@ export async function ineligibleReason(key, lookup) {
 export async function partitionNewMetrics(keys, lookup) {
   const eligible = [];
   const skipped = [];
-  for (const key of [...new Set(keys)].sort()) {
-    const reason = await ineligibleReason(key, lookup);
+  const unique = [...new Set(keys)].sort();
+  const reasons = await mapConcurrent(unique, (key) => ineligibleReason(key, lookup));
+  for (const [index, key] of unique.entries()) {
+    const reason = reasons[index];
     if (reason) skipped.push({ key, reason });
     else eligible.push(key);
   }
   return { eligible, skipped };
 }
 
+/** R2 への HEAD を並べて送る本数。1.2 万件を 1 件ずつ確かめると 20 分ほどかかる */
+const CHECK_CONCURRENCY = 20;
+
+/** 順番を保ったまま、決めた本数ずつ並べて処理する。1 件でも投げたら全体を止める */
+export async function mapConcurrent(items, fn, concurrency = CHECK_CONCURRENCY) {
+  const results = new Array(items.length);
+  let next = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      const index = next++;
+      results[index] = await fn(items[index]);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
+  return results;
+}
+
 export function chunkKeys(keys, size = MAX_KEYS_PER_RUN) {
   const chunks = [];
-  for (let i = 0; i < keys.length; i += size) chunks.push(keys.slice(i, i + size));
+  let length = 0;
+  for (const key of keys) {
+    const current = chunks.at(-1);
+    if (!current || current.length >= size || length + key.length + 1 > MAX_KEY_CHARS) {
+      chunks.push([key]);
+      length = key.length;
+    } else {
+      current.push(key);
+      length += key.length + 1;
+    }
+  }
   return chunks;
 }
 
@@ -127,8 +164,9 @@ export async function runNewMetricIngest(keys, { hasStoredValues, dispatch, wait
     }
     // 前の run (失敗・取り消し) が観測値だけ上げた指標は、次の run で「新しい指標」に当たらず assert-new で止まる。束から外して報告する
     const pending = [];
-    for (const key of item.keys) {
-      if (await hasStoredValues(key)) result.storedByFailedRun.push(key);
+    const stored = await mapConcurrent(item.keys, hasStoredValues);
+    for (const [index, key] of item.keys.entries()) {
+      if (stored[index]) result.storedByFailedRun.push(key);
       else pending.push(key);
     }
     if (pending.length === 0) continue;
@@ -224,8 +262,9 @@ async function waitDataRefresh(runId, repo) {
 }
 
 function parseKeys(argv) {
-  const index = argv.indexOf("--keys");
-  const raw = index >= 0 ? argv[index + 1] ?? "" : "";
+  const valueOf = (flag) => (argv.includes(flag) ? argv[argv.indexOf(flag) + 1] ?? "" : "");
+  const file = valueOf("--keys-file");
+  const raw = file ? readFileSync(file, "utf8") : valueOf("--keys");
   return raw.split(",").map((key) => key.trim()).filter(Boolean);
 }
 

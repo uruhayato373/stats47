@@ -21,12 +21,66 @@ export const childcareEmploymentRate: MetricConfig = {
     "displayName": "就業構造基本調査",
     "url": "https://www.stat.go.jp/data/shugyou/2022/index.html",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222885",
+        "cdCat02": "1",
+        "cdTab": "001-2017",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "1"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222885"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086545",
+        "cdCat01": "001",
+        "cdTab": "001",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086545"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2022,
-    "to": 2022,
+    "years": [
+      2012,
+      2017,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

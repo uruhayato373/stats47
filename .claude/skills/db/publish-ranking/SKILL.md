@@ -44,7 +44,7 @@ primary_agent: ranking-publisher
 - **実証ベース**: 本番 200 を Googlebot UA で実測してから「公開済み」と言う (`.claude/rules/evidence-based-judgment.md`)。
 - **KNOWN を手で再生成して develop 経由で出す場合**: `sync-ranking-keys` job の画像生成段は通らないが、develop への push と
   6 時間おきの定期実行で `ranking-ogp-new-keys.yml` が動き、develop にあって main に無いキーのうち og:image が R2 に無いもの
-  (1 回 50 件まで) の OGP を R2 に作る (2026-10-08 に追加。それまでは手で作り忘れると、デプロイ後の route smoke が
+  (1 回 1500 件まで) の OGP を R2 に作る (2026-10-08 に追加。それまでは手で作り忘れると、デプロイ後の route smoke が
   `og:image 404` で落ちていた)。run が R2 書き込みの待ち枠を奪われて取り消されても、次の実行が同じキーを拾い直す
   (2026-11-24 R2-WRITE-PENDING-DISPLACE-01)。main へマージする前に、最新の run の plan job が `missing=0` を出したことを確かめる。
   急ぐときだけ `gh workflow run generate-ogp-images.yml --ref main -f type=ranking -f ranking_keys=<key,...> -f apply=true`

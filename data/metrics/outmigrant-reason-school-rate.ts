@@ -1,0 +1,61 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const outmigrantReasonSchoolRate: MetricConfig = {
+  "key": "outmigrant-reason-school-rate",
+  "title": "進学・通学で県外へ出た人の割合",
+  "description": "その県から他の都道府県へ引っ越した人のうち、主な理由が「通学のため」の人の割合。",
+  "note": "就業構造基本調査(標本調査)の推計値。各年10月1日現在。引っ越し先で調査に答えた人を、前に住んでいた県で数える。過去5年以内の転居が対象。分母は理由を答えた人。",
+  "unit": "％",
+  "category": "population",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0004008570",
+    "cdTab": "001-2022",
+    "cdCat01": "0",
+    "cdCat02": "1",
+    "axisRatio": {
+      "axis": "cat03",
+      "numeratorCodes": [
+        "3"
+      ],
+      "denominatorCodes": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ]
+    },
+    "displayName": "就業構造基本調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004008570"
+  },
+  "denominator": "none",
+  "surveyId": "employment-structure-survey",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "from": 2022,
+    "to": 2022
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateBlues",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

@@ -159,7 +159,7 @@ test("empty scope preserves the existing full workflow path and shared R2 lock",
 
 test("image-only scope is distinct and validated before staging or any snapshot writes", () => {
   assert.deepEqual(sync.on.workflow_dispatch.inputs.ranking_image_keys, {
-    description: "ranking-items / master / 全task の画像のみ: 対象キーのカンマ区切り (最大50件、空なら従来のKNOWN最大50件)",
+    description: "ranking-items / master / 全task の画像のみ: 対象キーのカンマ区切り (最大50件、空なら従来のKNOWN最大1500件)",
     required: false,
     default: "",
   });
@@ -182,7 +182,7 @@ for (const task of ["ranking-items", "master", ""]) {
     assert.deepEqual(generated.map(args => args[args.indexOf("--type") + 1]), ["ranking"]);
     for (const args of generated) {
       assert.deepEqual(args.slice(args.indexOf("--key")), ["--key", "total-population,clothing-footwear-expenditure-total"]);
-      assert.equal(args[args.indexOf("--max-generate") + 1], "50");
+      assert.equal(args[args.indexOf("--max-generate") + 1], "1500");
     }
     const published = result.calls.filter(args => args.some(arg => arg.endsWith("push-generated-image-set.ts")));
     assert.deepEqual(published.map(args => args.slice(-2)), [
@@ -241,7 +241,7 @@ test("empty image scope retains default known self-heal and does not restrict un
   assert.equal(result.status, 0, result.stderr);
   const generated = result.calls.filter(args => args.some(arg => arg.endsWith("generate-ogp-images.ts")));
   assert.equal(generated.length, 1);
-  for (const args of generated) assert.deepEqual(args.slice(-6), ["--source", "known", "--limit", "50", "--max-generate", "50"]);
+  for (const args of generated) assert.deepEqual(args.slice(-6), ["--source", "known", "--limit", "1500", "--max-generate", "1500"]);
 });
 
 for (const fixture of [{ imageGenerationFails: true }, { imagePlanMissing: true }, { imagePushFails: true }]) {

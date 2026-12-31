@@ -6,7 +6,7 @@ export const pigSlaughterCount: MetricConfig = {
   "title": "豚のと畜頭数",
   "subtitle": "年計",
   "description": "1年間にと畜場で食肉に処理した豚の頭数。",
-  "note": "2024年。と畜場のある県で数える。飼っている頭数ではない。福井・滋賀・和歌山・山口は実績がなく、値を載せていない。",
+  "note": "と畜場のある県で数える。飼っている頭数ではない。2024年は福井・滋賀・和歌山・山口に実績がなく、値を載せていない。",
   "unit": "頭",
   "category": "agriculture",
   "source": {
@@ -20,12 +20,150 @@ export const pigSlaughterCount: MetricConfig = {
     "displayName": "畜産物流通調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004037197"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111088",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111088"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002066123",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002066123"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001995481",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001995481"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001899313",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001899313"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001875397",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001875397"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874750",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874750"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003275292",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003275292"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003215900",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003215900"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "surveyId": "livestock-distribution-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
+    "from": 2016,
     "to": 2024
   },
   "yearFormat": "calendar",

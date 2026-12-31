@@ -22,6 +22,91 @@ export const publicSewerHousingRatio: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004025576",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003407803",
+        "cdTab": "01-2018",
+        "cdCat01": "0",
+        "cdCat03": "00",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003407803"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105908",
+        "cdTab": "01",
+        "cdCat01": "00000",
+        "cdCat05": "00001",
+        "cdCat06": "00000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "00001"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105908"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009982",
+        "cdTab": "01",
+        "cdCat01": "00",
+        "cdCat02": "00",
+        "cdCat03": "00",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "01"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009982"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "citySource": {
     "kind": "estat",
     "statsDataId": "0004025576",
@@ -40,8 +125,12 @@ export const publicSewerHousingRatio: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2023,
-    "to": 2023,
+    "years": [
+      2008,
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

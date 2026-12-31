@@ -73,6 +73,16 @@ export const EXPECTED_SHAPE_ANOMALY: readonly ExpectedShapeAnomalyEntry[] = [
     until: "2027-08-31",
   },
   {
+    key: "car-theft-clearance-rate",
+    check: "percent-out-of-range",
+    disposition: "legitimate",
+    observedSeverity: 3836.4,
+    reason:
+      "2026-12-31 e-Stat 0003195003 (犯罪統計) を直接確認。検挙率は検挙件数÷認知件数で、前の年までに起きた事件の検挙も数えるため100％を超える。最大は鳥取県2013年で、同表の検挙422件÷認知11件×100=3836.4％と一致",
+    issue: "INDICATOR-CANDIDATES-01",
+    until: "2027-12-31",
+  },
+  {
     key: "employment-insurance-daily-receipt-rate",
     check: "percent-out-of-range",
     disposition: "legitimate",

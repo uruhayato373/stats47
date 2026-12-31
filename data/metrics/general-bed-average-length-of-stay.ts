@@ -16,13 +16,57 @@ export const generalBedAverageLengthOfStay: MetricConfig = {
     "displayName": "病院報告",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004045409"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004029028",
+        "cdTab": "310",
+        "cdCat01": "150",
+        "displayName": "病院報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004029028"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004024168",
+        "cdTab": "310",
+        "cdCat01": "150",
+        "displayName": "病院報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004024168"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004019980",
+        "cdTab": "310",
+        "cdCat01": "150",
+        "displayName": "病院報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004019980"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "hospital-report",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
+    "from": 2021,
     "to": 2024
   },
   "yearFormat": "calendar",

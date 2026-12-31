@@ -8,7 +8,7 @@ export const workerHealthCheckupFindingsRate: MetricConfig = {
   "unit": "％",
   "category": "socialsecurity",
   "description": "職場の定期健康診断を受けた人のうち、いずれかの検査項目で異常の所見があった人の割合。",
-  "note": "2024年の報告の値。報告の義務がある、労働者が50人以上の事業場の結果で、小さな事業場や自営業の人は含まない。年齢の構成をそろえていないので、働く人の年齢が高い県ほど高くなりやすい。",
+  "note": "報告の義務がある、労働者が50人以上の事業場の結果で、小さな事業場や自営業の人は含まない。年齢の構成をそろえていないので、働く人の年齢が高い県ほど高くなりやすい。",
   "source": {
     "kind": "external",
     "fetcherKey": "manual",
@@ -34,12 +34,33 @@ export const workerHealthCheckupFindingsRate: MetricConfig = {
     "displayName": "厚生労働省「定期健康診断結果報告」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00450211"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2015,
+        2016,
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003326702",
+        "cdCat02": "140",
+        "displayName": "定期健康診断結果報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003326702"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2015,
+      2016,
+      2017,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

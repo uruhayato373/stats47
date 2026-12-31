@@ -1,0 +1,721 @@
+{
+  "statsDataId": "0003441558",
+  "title": "地域別価格差 調査品目の地域差指数算出用年平均価格－全国，地方，都道府県（2013年～2019年）",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "10",
+          "name": "価格",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "銘柄",
+      "valueCount": 68,
+      "sampleValues": [
+        {
+          "code": "01001",
+          "name": "1001 うるち米(単一品種，「コシヒカリ」)",
+          "unit": null
+        },
+        {
+          "code": "01002",
+          "name": "1002 うるち米(単一品種，「コシヒカリ」以外)",
+          "unit": null
+        },
+        {
+          "code": "01021",
+          "name": "1021 食パン",
+          "unit": null
+        },
+        {
+          "code": "01022",
+          "name": "1022 あんパン",
+          "unit": null
+        },
+        {
+          "code": "01023",
+          "name": "1023 カレーパン",
+          "unit": null
+        },
+        {
+          "code": "01041",
+          "name": "1041 そうめん",
+          "unit": null
+        },
+        {
+          "code": "01051",
+          "name": "1051 カップ麺",
+          "unit": null
+        },
+        {
+          "code": "01142",
+          "name": "1142 たらこ",
+          "unit": null
+        },
+        {
+          "code": "01143",
+          "name": "1143 しらす干し",
+          "unit": null
+        },
+        {
+          "code": "01151",
+          "name": "1151 揚げかまぼこ",
+          "unit": null
+        },
+        {
+          "code": "01152",
+          "name": "1152 ちくわ",
+          "unit": null
+        },
+        {
+          "code": "01153",
+          "name": "1153 かまぼこ",
+          "unit": null
+        },
+        {
+          "code": "01201",
+          "name": "1201 牛肉(ロース)",
+          "unit": null
+        },
+        {
+          "code": "01211",
+          "name": "1211 豚肉(国産品,バラ)",
+          "unit": null
+        },
+        {
+          "code": "01212",
+          "name": "1212 豚肉(もも)",
+          "unit": null
+        },
+        {
+          "code": "01221",
+          "name": "1221 鶏肉",
+          "unit": null
+        },
+        {
+          "code": "01252",
+          "name": "1252 ハム",
+          "unit": null
+        },
+        {
+          "code": "01261",
+          "name": "1261 ソーセージ",
+          "unit": null
+        },
+        {
+          "code": "01303",
+          "name": "1303 牛乳",
+          "unit": null
+        },
+        {
+          "code": "01333",
+          "name": "1333 ヨーグルト",
+          "unit": null
+        },
+        {
+          "code": "01341",
+          "name": "1341 鶏卵",
+          "unit": null
+        },
+        {
+          "code": "01461",
+          "name": "1461 のり",
+          "unit": null
+        },
+        {
+          "code": "01462",
+          "name": "1462 わかめ",
+          "unit": null
+        },
+        {
+          "code": "01463",
+          "name": "1463 こんぶ",
+          "unit": null
+        },
+        {
+          "code": "01471",
+          "name": "1471 豆腐",
+          "unit": null
+        },
+        {
+          "code": "01472",
+          "name": "1472 油揚げ",
+          "unit": null
+        },
+        {
+          "code": "01473",
+          "name": "1473 納豆",
+          "unit": null
+        },
+        {
+          "code": "01481",
+          "name": "1481 こんにゃく",
+          "unit": null
+        },
+        {
+          "code": "01482",
+          "name": "1482 梅干し",
+          "unit": null
+        },
+        {
+          "code": "01483",
+          "name": "1483 たくあん漬",
+          "unit": null
+        },
+        {
+          "code": "01485",
+          "name": "1485 こんぶつくだ煮",
+          "unit": null
+        },
+        {
+          "code": "01601",
+          "name": "1601 食用油",
+          "unit": null
+        },
+        {
+          "code": "01621",
+          "name": "1621 しょう油",
+          "unit": null
+        },
+        {
+          "code": "01631",
+          "name": "1631 みそ",
+          "unit": null
+        },
+        {
+          "code": "01632",
+          "name": "1632 砂糖",
+          "unit": null
+        },
+        {
+          "code": "01643",
+          "name": "1643 マヨネーズ",
+          "unit": null
+        },
+        {
+          "code": "01721",
+          "name": "1721 ビスケット",
+          "unit": null
+        },
+        {
+          "code": "01732",
+          "name": "1732 あめ",
+          "unit": null
+        },
+        {
+          "code": "01741",
+          "name": "1741 せんべい",
+          "unit": null
+        },
+        {
+          "code": "01761",
+          "name": "1761 チョコレート",
+          "unit": null
+        },
+        {
+          "code": "01782",
+          "name": "1782 アイスクリーム",
+          "unit": null
+        },
+        {
+          "code": "01783",
+          "name": "1783 ポテトチップス",
+          "unit": null
+        },
+        {
+          "code": "01784",
+          "name": "1784 ゼリー",
+          "unit": null
+        },
+        {
+          "code": "01793",
+          "name": "1793 おにぎり",
+          "unit": null
+        },
+        {
+          "code": "01811",
+          "name": "1811 サラダ",
+          "unit": null
+        },
+        {
+          "code": "01821",
+          "name": "1821 コロッケ",
+          "unit": null
+        },
+        {
+          "code": "01902",
+          "name": "1902 緑茶",
+          "unit": null
+        },
+        {
+          "code": "01921",
+          "name": "1921 インスタントコーヒー",
+          "unit": null
+        },
+        {
+          "code": "02003",
+          "name": "2003 清酒",
+          "unit": null
+        },
+        {
+          "code": "02011",
+          "name": "2011 焼ちゅう",
+          "unit": null
+        },
+        {
+          "code": "02012",
+          "name": "2012 チューハイ",
+          "unit": null
+        },
+        {
+          "code": "02021",
+          "name": "2021 ビール",
+          "unit": null
+        },
+        {
+          "code": "02026",
+          "name": "2026 発泡酒",
+          "unit": null
+        },
+        {
+          "code": "02027",
+          "name": "2027 ビール風アルコール飲料",
+          "unit": null
+        },
+        {
+          "code": "02033",
+          "name": "2033 ウイスキー",
+          "unit": null
+        },
+        {
+          "code": "04401",
+          "name": "4401 ラップ",
+          "unit": null
+        },
+        {
+          "code": "04412",
+          "name": "4412 ティシュペーパー",
+          "unit": null
+        },
+        {
+          "code": "04413",
+          "name": "4413 トイレットペーパー",
+          "unit": null
+        },
+        {
+          "code": "04431",
+          "name": "4431 台所用洗剤",
+          "unit": null
+        },
+        {
+          "code": "04441",
+          "name": "4441 洗濯用洗剤",
+          "unit": null
+        },
+        {
+          "code": "06031",
+          "name": "6031 ドリンク剤",
+          "unit": null
+        },
+        {
+          "code": "09621",
+          "name": "9621 化粧石けん",
+          "unit": null
+        },
+        {
+          "code": "09623",
+          "name": "9623 歯磨き",
+          "unit": null
+        },
+        {
+          "code": "09624",
+          "name": "9624 ヘアコンディショナー",
+          "unit": null
+        },
+        {
+          "code": "09626",
+          "name": "9626 ボディーソープ",
+          "unit": null
+        },
+        {
+          "code": "09631",
+          "name": "9631 整髪料",
+          "unit": null
+        },
+        {
+          "code": "09641",
+          "name": "9641 ヘアートニック",
+          "unit": null
+        },
+        {
+          "code": "09661",
+          "name": "9661 化粧水(セルフ)",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "平均価格",
+      "valueCount": 2,
+      "sampleValues": [
+        {
+          "code": "00010",
+          "name": "算術平均",
+          "unit": null
+        },
+        {
+          "code": "00020",
+          "name": "調和平均",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "地域",
+      "valueCount": 58,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "00042",
+          "name": "北海道地方",
+          "unit": null
+        },
+        {
+          "code": "00043",
+          "name": "東北地方",
+          "unit": null
+        },
+        {
+          "code": "00044",
+          "name": "関東地方",
+          "unit": null
+        },
+        {
+          "code": "00049",
+          "name": "北陸地方",
+          "unit": null
+        },
+        {
+          "code": "00050",
+          "name": "東海地方",
+          "unit": null
+        },
+        {
+          "code": "00051",
+          "name": "近畿地方",
+          "unit": null
+        },
+        {
+          "code": "00053",
+          "name": "中国地方",
+          "unit": null
+        },
+        {
+          "code": "00054",
+          "name": "四国地方",
+          "unit": null
+        },
+        {
+          "code": "00056",
+          "name": "九州地方",
+          "unit": null
+        },
+        {
+          "code": "00057",
+          "name": "沖縄地方",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年)",
+      "valueCount": 7,
+      "sampleValues": [
+        {
+          "code": "2019000000",
+          "name": "2019年",
+          "unit": null
+        },
+        {
+          "code": "2018000000",
+          "name": "2018年",
+          "unit": null
+        },
+        {
+          "code": "2017000000",
+          "name": "2017年",
+          "unit": null
+        },
+        {
+          "code": "2016000000",
+          "name": "2016年",
+          "unit": null
+        },
+        {
+          "code": "2015000000",
+          "name": "2015年",
+          "unit": null
+        },
+        {
+          "code": "2014000000",
+          "name": "2014年",
+          "unit": null
+        },
+        {
+          "code": "2013000000",
+          "name": "2013年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

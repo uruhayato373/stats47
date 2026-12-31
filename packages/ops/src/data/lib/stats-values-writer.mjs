@@ -99,6 +99,10 @@ export function writeStatsValues({
   if (typeof recipe?.configHash !== "string" || !recipe.configHash) {
     throw new Error(`${metricKey}: recipe に configHash がありません`);
   }
+  if (recipe.ops?.supplements?.length) {
+    const years = recipe.ops.supplements.flatMap((s) => s.years).sort();
+    console.warn(`⚠️ ${metricKey}: ${years.join("・")} 年は e-Stat の表から足した年で、この書き出しには入らない。R2 へ上げた後に data-refresh を metric=${metricKey} で流して足し直す`);
+  }
   const byYear = new Map();
   for (const r of rows) {
     if (!CODE_BY_NAME[r.areaName]) throw new Error(`${metricKey}: 未知の都道府県 ${r.areaName}`);

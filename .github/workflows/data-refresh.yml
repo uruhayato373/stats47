@@ -7,13 +7,16 @@ name: 🔄 Data Refresh (e-Stat → R2)
 #   2. diff-push-r2 --prefix app/stats: 観測値を R2 に push
 #   3. sync-snapshots run.sh: 派生 snapshot (master / ranking-values / area-profile 等) を
 #      git TS + R2 観測値から再生成 → R2 push。CI reader はS3から更新済観測値を読む。
-#   snapshot_scope=ranking は指定1〜50件の都道府県stats/item/values/正規化値と
+#   snapshot_scope=ranking は指定1〜1500件の都道府県stats/item/values/正規化値と
 #   全件ranking-items索引だけを更新。master/area-profile/correlation等は更新しない。
 #   snapshot_scope=auto (既定) は指標から範囲を選ぶ: 全指標が公開中の市区町村だけの指標なら municipality、
 #   それ以外 (指定なし・都道府県の値を持つ指標を含む等) は all。ranking は自動では選ばない (下記の派生を作らないため)。
 #   snapshot_scope=municipality は市区町村の値を持つ指定1〜50件の
 #   観測値 (cities.json) と、その市区町村ランキング・全市区町村のデータブックだけを更新する
 #   (全範囲の作り直しは 90 分前後かかる。2026-10-28 に財政指標 8 件で実測)。
+#   snapshot_scope=city-values はまだ公開していない市区町村の値 (cities.json) だけを指定1〜1500件ぶん入れる。
+#   市区町村ランキングは値が R2 に入ってから公開の台帳を published にするので、その前に値だけを先に置くための範囲。
+#   画面が読むファイルは作らない。公開中の指標は受け付けず、R2 に別の値があれば上書きせずに止まる。
 #   都道府県の値も持つ指標は、変えたのが市区町村の値だけのときに明示で指定する。auto は選ばない
 #   (都道府県の値は読まず上げないので、都道府県の値が変わる取り込みには使わない)。
 #
@@ -64,11 +67,11 @@ on:
         required: false
         default: ""
       snapshot_scope:
-        description: "派生更新範囲。auto: 指標から自動で選ぶ (既定)。ranking: 指定1〜50件の都道府県rankingと全件索引のみ。municipality: 指定1〜50件の市区町村の値の市区町村ランキングとデータブックのみ"
+        description: "派生更新範囲。auto: 指標から自動で選ぶ (既定)。ranking: 指定1〜1500件の都道府県rankingと全件索引のみ。municipality: 指定1〜50件の市区町村の値の市区町村ランキングとデータブックのみ。city-values: 未公開の1〜1500件の市区町村の値だけ"
         required: false
         default: auto
         type: choice
-        options: [auto, all, ranking, municipality]
+        options: [auto, all, ranking, municipality, city-values]
       since:
         description: "差分取得の起点 (YYYY-MM-DD、空なら全期間)"
         required: false
@@ -186,22 +189,22 @@ jobs:
             MIGRATE_LEGACY_RECIPES="$INPUT_MIGRATE_LEGACY_RECIPES"
           fi
           case "$SNAPSHOT_SCOPE" in
-            auto|all|ranking|municipality) ;;
-            *) echo 'snapshot_scope must be auto, all, ranking or municipality' >&2; exit 1 ;;
+            auto|all|ranking|municipality|city-values) ;;
+            *) echo 'snapshot_scope must be auto, all, ranking, municipality or city-values' >&2; exit 1 ;;
           esac
-          # develop のコードで本番 R2 へ書くのは、新しい指標の都道府県ランキングだけ (派生の全範囲を develop で作らない)
+          # develop のコードで本番 R2 へ書くのは、新しい指標の都道府県ランキングと、未公開の市区町村の値だけ (派生の全範囲を develop で作らない)
           SOURCE_REF="main"
           [ "$EVENT_NAME" = "push" ] && SOURCE_REF="push"
           if [ "$EVENT_NAME" != "push" ] && [ "$INPUT_SOURCE_REF" = "develop" ]; then
             SOURCE_REF="develop"
-            if [ "$SNAPSHOT_SCOPE" != "ranking" ]; then
-              echo 'source_ref=develop requires snapshot_scope=ranking' >&2
+            if [ "$SNAPSHOT_SCOPE" != "ranking" ] && [ "$SNAPSHOT_SCOPE" != "city-values" ]; then
+              echo 'source_ref=develop requires snapshot_scope=ranking or city-values' >&2
               exit 1
             fi
           fi
           # ranking入力はGITHUB_OUTPUTへ渡す前にも形式を限定する。
-          if { [ "$SNAPSHOT_SCOPE" = "ranking" ] || [ "$SNAPSHOT_SCOPE" = "municipality" ] || { [ "$SNAPSHOT_SCOPE" = "auto" ] && [ -n "$METRIC" ]; }; } && ! [[ "$METRIC" =~ ^[a-z0-9]+(-[a-z0-9]+)*(,[a-z0-9]+(-[a-z0-9]+)*)*$ ]]; then
-            echo 'ranking/municipality scope requires explicit comma-separated metric keys' >&2
+          if { [ "$SNAPSHOT_SCOPE" = "ranking" ] || [ "$SNAPSHOT_SCOPE" = "municipality" ] || [ "$SNAPSHOT_SCOPE" = "city-values" ] || { [ "$SNAPSHOT_SCOPE" = "auto" ] && [ -n "$METRIC" ]; }; } && ! [[ "$METRIC" =~ ^[a-z0-9]+(-[a-z0-9]+)*(,[a-z0-9]+(-[a-z0-9]+)*)*$ ]]; then
+            echo 'ranking/municipality/city-values scope requires explicit comma-separated metric keys' >&2
             exit 1
           fi
           {
@@ -273,7 +276,7 @@ jobs:
           SOURCE_REF: ${{ steps.resolve.outputs.source_ref }}
         run: |
           [ "$SNAPSHOT_SCOPE" != "all" ] || exit 0
-          if [ "$SOURCE_REF" = "develop" ]; then
+          if [ "$SOURCE_REF" = "develop" ] && [ "$SNAPSHOT_SCOPE" = "ranking" ]; then
             # 全件が「R2 にまだ観測値の無い新しい指標」でなければ、取得の前に止める (判定は ingest-new-metrics.yml と同じ部品)
             npx tsx packages/ops/src/ci/ingest-new-metrics.mjs assert-new --keys "$REFRESH_METRIC"
           fi
@@ -281,7 +284,22 @@ jobs:
             echo 'scoped refresh requires full fetch without allow_empty; 互換recipeの移行と併用不可' >&2
             exit 1
           fi
-          if [ "$SNAPSHOT_SCOPE" = "municipality" ]; then
+          if [ "$SNAPSHOT_SCOPE" = "city-values" ]; then
+            # まだ公開していない指標に限る (公開中の値を入れ替えると、ランキングを作り直さないこの範囲では画面と値がずれる)
+            npx tsx -e '
+              const { getMetricConfig } = require("@stats47/data-configs");
+              const { KNOWN_MUNICIPALITY_RANKING_KEYS } = require("@stats47/data-configs/geo-scope");
+              const keys = process.env.REFRESH_METRIC.split(",");
+              if (keys.length > 1500 || new Set(keys).size !== keys.length) throw new Error("Expected 1-1500 unique metric keys");
+              for (const key of keys) {
+                const config = getMetricConfig(key);
+                if (!config?.isActive || !config.entities.includes("city")) throw new Error("Not an active city metric: " + key);
+                if (KNOWN_MUNICIPALITY_RANKING_KEYS.has(key)) throw new Error("Already a published municipality ranking: " + key);
+                if (config.source.kind !== "estat") throw new Error("No e-Stat fetch path: " + key);
+              }
+              console.log("Validated city-values refresh scope: " + keys.length);
+            '
+          elif [ "$SNAPSHOT_SCOPE" = "municipality" ]; then
             # 市区町村ランキングとして公開中の指標に限る。都道府県の値も持つ指標は、市区町村の値だけを
             # 変えたときに明示で指定できる (都道府県の値が変わるなら all で回す)。
             npx tsx -e '
@@ -303,7 +321,7 @@ jobs:
             const { getMetricConfig } = require("@stats47/data-configs");
             const { GONE_RANKING_KEYS } = require("./packages/ranking/src/config/gone-ranking-keys.ts");
             const keys = process.env.REFRESH_METRIC.split(",");
-            if (keys.length > 50 || new Set(keys).size !== keys.length) throw new Error("Expected 1-50 unique metric keys");
+            if (keys.length > 1500 || new Set(keys).size !== keys.length) throw new Error("Expected 1-1500 unique metric keys");
             for (const key of keys) {
               if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key)) throw new Error("Invalid metric key: " + key);
               const config = getMetricConfig(key);
@@ -340,7 +358,7 @@ jobs:
           [ -n "$REFRESH_ALLOW_EMPTY" ] && ARGS+=(--allow-empty "$REFRESH_ALLOW_EMPTY")
           [ "$REFRESH_DRY_RUN" = "true" ] && ARGS+=(--dry-run)
           [ "$SNAPSHOT_SCOPE" = "ranking" ] && ARGS+=(--kind prefecture)
-          [ "$SNAPSHOT_SCOPE" = "municipality" ] && ARGS+=(--kind city)
+          { [ "$SNAPSHOT_SCOPE" = "municipality" ] || [ "$SNAPSHOT_SCOPE" = "city-values" ]; } && ARGS+=(--kind city)
           echo "page-data-batch.ts ${ARGS[*]}"
           npx tsx packages/data-configs/scripts/page-data-batch.ts "${ARGS[@]}"
 
@@ -378,30 +396,34 @@ jobs:
                 if (data.metricKey !== key || data.entityKind !== "prefecture" || !data.rows?.length || data.meta?.rowCount !== data.rows.length || !data.meta?.recipe || !data.rows.some(row => Number.isFinite(row.value))) throw new Error("Empty/wrong stats: " + key);
               }
             '
-            IFS=',' read -r -a KEYS <<< "$REFRESH_METRIC"
-            for KEY in "${KEYS[@]}"; do
-              # app/stats は観測値の唯一の正本。e-Stat から取り直した値で更新するのがこの workflow の目的なので上書きを許す (develop のコードのときは除く)
-              npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix "app/stats/$KEY/"
-            done
-          elif [ "$SNAPSHOT_SCOPE" = "municipality" ]; then
-            test "$BATCH_OUTCOME" = "success" || { echo 'Scoped fetch failed; no observations published' >&2; exit 1; }
+            # app/stats は観測値の唯一の正本。e-Stat から取り直した値で更新するのがこの workflow の目的なので上書きを許す (develop のコードのときは除く)
+            # 直前の検査で置き場の中身が対象の指標と一致しているので、1 回でまとめて送る (1 件ずつ起動すると 500 件で 5 分以上かかる)
+            npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix app/stats/
+          elif [ "$SNAPSHOT_SCOPE" = "municipality" ] || [ "$SNAPSHOT_SCOPE" = "city-values" ]; then
+            if [ "$SNAPSHOT_SCOPE" = "municipality" ]; then
+              test "$BATCH_OUTCOME" = "success" || { echo 'Scoped fetch failed; no observations published' >&2; exit 1; }
+            else
+              # city-values は画面に出ていない値なので、取得のゲートに掛かった指標を除いた残りを入れ、run は最後の工程で赤にする。
+              # 上書きは許さない (R2 に別の値があれば止まる)
+              OVERWRITE=()
+            fi
             node -e '
               const fs = require("node:fs");
               const keys = process.env.REFRESH_METRIC.split(",");
               const base = ".local/r2/app/stats";
-              if (JSON.stringify(fs.readdirSync(base).sort()) !== JSON.stringify([...keys].sort())) throw new Error("Unexpected stats scope");
-              for (const key of keys) {
+              const staged = fs.readdirSync(base);
+              const complete = process.argv[1] === "city-values" ? staged.length > 0 && staged.every(key => keys.includes(key)) : JSON.stringify([...staged].sort()) === JSON.stringify([...keys].sort());
+              if (!complete) throw new Error("Unexpected stats scope");
+              for (const key of staged) {
                 const dir = base + "/" + key;
                 if (JSON.stringify(fs.readdirSync(dir)) !== JSON.stringify(["cities.json"])) throw new Error("Unexpected stats files: " + key);
                 const data = JSON.parse(fs.readFileSync(dir + "/cities.json", "utf8"));
                 if (data.metricKey !== key || data.entityKind !== "city" || !data.rows?.length || data.meta?.rowCount !== data.rows.length || !data.meta?.recipe || !data.rows.some(row => Number.isFinite(row.value))) throw new Error("Empty/wrong stats: " + key);
               }
-            '
-            IFS=',' read -r -a KEYS <<< "$REFRESH_METRIC"
-            for KEY in "${KEYS[@]}"; do
-              # app/stats は観測値の唯一の正本。e-Stat から取り直した値で更新するのがこの workflow の目的なので上書きを許す
-              npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix "app/stats/$KEY/"
-            done
+              console.log("Validated city values: " + staged.length + "/" + keys.length);
+            ' "$SNAPSHOT_SCOPE"
+            # 置き場の中身は直前の検査で対象の指標だけと確かめてあるので、1 回でまとめて送る
+            npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix app/stats/
           else
             # app/stats は観測値の唯一の正本。全指標を取り直した値で更新するのがこの workflow の目的なので上書きを許す
             npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --allow-authoritative-overwrite --prefix app/stats
@@ -511,10 +533,8 @@ jobs:
             }
             console.log("Validated full inventory and scoped ranking files: " + keys.length);
           '
-          IFS=',' read -r -a KEYS <<< "$REFRESH_METRIC"
-          for KEY in "${KEYS[@]}"; do
-            npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix "app/ranking/$KEY/"
-          done
+          # 直前の検査で置き場の中身が対象の指標と一致しているので、1 回でまとめて送る
+          npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/ranking/
           npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/ranking-items/
 
       # 観測値の PUT 後に、指定 key の市区町村ランキングだけを作り直し、全市区町村のデータブックを組み直す。

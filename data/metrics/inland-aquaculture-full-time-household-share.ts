@@ -1,0 +1,83 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const inlandAquacultureFullTimeHouseholdShare: MetricConfig = {
+  "key": "inland-aquaculture-full-time-household-share",
+  "title": "川や湖の地域の養殖を専業にする個人経営体の割合",
+  "description": "川や湖の地域で養殖を営む個人経営体のうち、専業の経営体の割合。",
+  "note": "内水面養殖の個人経営体が対象。",
+  "unit": "％",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0001838720",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "002"
+      ],
+      "denominatorCodes": [
+        "001"
+      ]
+    },
+    "areaAxis": {
+      "axis": "cat01",
+      "scheme": "name"
+    },
+    "displayName": "漁業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0001838720"
+  },
+  "denominator": "none",
+  "surveyId": "fishery-census",
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003118327",
+        "cdTab": "150",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "21"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003118327"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    }
+  ],
+  "seriesEnd": {
+    "lastYear": 2018,
+    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2013,
+      2018
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

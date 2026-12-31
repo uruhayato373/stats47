@@ -1,0 +1,436 @@
+{
+  "statsDataId": "0003138102",
+  "title": "都道府県、産業、性別常用労働者数、月間出勤日数、通常日１日の実労働時間数、月間きまって支給する現金給与額及び過去１年間特別に支払われた現金給与額（事業所規模１～４人） 2009年～",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 6,
+      "sampleValues": [
+        {
+          "code": "3039",
+          "name": "常用労働者数",
+          "unit": "人"
+        },
+        {
+          "code": "3054",
+          "name": "出勤日数",
+          "unit": "日"
+        },
+        {
+          "code": "3057",
+          "name": "通常日1日の実労働時間数",
+          "unit": "時間"
+        },
+        {
+          "code": "3058",
+          "name": "きまって支給する現金給与額",
+          "unit": "円"
+        },
+        {
+          "code": "3059",
+          "name": "特別に支払われた現金給与額（勤続1年以上）",
+          "unit": "円"
+        },
+        {
+          "code": "3060",
+          "name": "常用労働者数（勤続1年以上）",
+          "unit": "人"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "性別",
+      "valueCount": 3,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "全労働者",
+          "unit": null
+        },
+        {
+          "code": "002",
+          "name": "男性労働者",
+          "unit": null
+        },
+        {
+          "code": "003",
+          "name": "女性労働者",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "産業分類(200711改定)",
+      "valueCount": 17,
+      "sampleValues": [
+        {
+          "code": "TL",
+          "name": "TL_調査産業計",
+          "unit": null
+        },
+        {
+          "code": "C",
+          "name": "C_鉱業，採石業，砂利採取業",
+          "unit": null
+        },
+        {
+          "code": "D",
+          "name": "D_建設業",
+          "unit": null
+        },
+        {
+          "code": "E",
+          "name": "E_製造業",
+          "unit": null
+        },
+        {
+          "code": "F",
+          "name": "F_電気・ガス・熱供給・水道業",
+          "unit": null
+        },
+        {
+          "code": "G",
+          "name": "G_情報通信業",
+          "unit": null
+        },
+        {
+          "code": "H",
+          "name": "H_運輸業，郵便業",
+          "unit": null
+        },
+        {
+          "code": "I",
+          "name": "I_卸売業，小売業",
+          "unit": null
+        },
+        {
+          "code": "J",
+          "name": "J_金融業，保険業",
+          "unit": null
+        },
+        {
+          "code": "K",
+          "name": "K_不動産業，物品賃貸業",
+          "unit": null
+        },
+        {
+          "code": "L",
+          "name": "L_学術研究，専門・技術サービス業",
+          "unit": null
+        },
+        {
+          "code": "M",
+          "name": "M_宿泊業，飲食サービス業",
+          "unit": null
+        },
+        {
+          "code": "N",
+          "name": "N_生活関連サービス業，娯楽業",
+          "unit": null
+        },
+        {
+          "code": "O",
+          "name": "O_教育，学習支援業",
+          "unit": null
+        },
+        {
+          "code": "P",
+          "name": "P_医療，福祉",
+          "unit": null
+        },
+        {
+          "code": "Q",
+          "name": "Q_複合サービス事業",
+          "unit": null
+        },
+        {
+          "code": "R",
+          "name": "R_サービス業（他に分類されないもの）",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "府県",
+      "valueCount": 47,
+      "sampleValues": [
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "調査年",
+      "valueCount": 6,
+      "sampleValues": [
+        {
+          "code": "2009000000",
+          "name": "2009年",
+          "unit": null
+        },
+        {
+          "code": "2010000000",
+          "name": "2010年",
+          "unit": null
+        },
+        {
+          "code": "2011000000",
+          "name": "2011年",
+          "unit": null
+        },
+        {
+          "code": "2012000000",
+          "name": "2012年",
+          "unit": null
+        },
+        {
+          "code": "2013000000",
+          "name": "2013年",
+          "unit": null
+        },
+        {
+          "code": "2014000000",
+          "name": "2014年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}
