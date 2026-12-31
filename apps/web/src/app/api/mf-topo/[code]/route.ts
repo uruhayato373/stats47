@@ -47,5 +47,6 @@ export async function GET(
   }
 
   const upstream = await proxyR2Json(`${R2_BASE}/prefecture.topojson`, "topojson not found");
-  return upstream.ok ? new Response(upstream.body, { headers: { ...Object.fromEntries(upstream.headers), ...TOPOLOGY_HEADERS } }) : upstream;
+  if (upstream.ok) upstream.headers.set("X-Robots-Tag", "noindex");
+  return upstream;
 }

@@ -83,7 +83,7 @@ describe('R2 を中継する API の失敗の返し方', () => {
       const response = await mfTopo(request(), params({ code }));
       expect(response.status).toBe(200);
       expect(response.headers.get('X-Robots-Tag')).toBe('noindex');
-      expect(response.headers.get('Cache-Control')).not.toContain('no-store');
+      expect(response.headers.get('Cache-Control')).toBe('public, max-age=86400');
       expect(await response.json()).toEqual({ type: 'Topology' });
     }
   });
