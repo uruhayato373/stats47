@@ -2585,6 +2585,65 @@
           "years": [
             2021
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001884288",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001884288",
+          "filters": {
+            "cdCat02": "010"
+          },
+          "years": [
+            1960,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990
+          ]
         }
       ],
       "recipe": {
@@ -2695,11 +2754,76 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0001884288",
+                "cdCat02": "004"
+              },
+              "areaTables": "pigs",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1960,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990
+              ],
+              "estatParams": {
+                "statsDataId": "0001884288",
+                "cdCat02": "010"
+              },
+              "areaTables": "pigs",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "9844ac67f3f5fbd2"
+        "configHash": "b9442036c3fe6c11"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2965,6 +3089,46 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001882460",
+          "filters": {
+            "cdCat02": "003"
+          },
+          "years": [
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -3082,11 +3246,54 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001882460",
+                "cdCat02": "003"
+              },
+              "areaTables": "livestock-slaughter",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "97254bb2a9fb12a9"
+        "configHash": "65697fccf81f6abf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8824,6 +9031,25 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896173",
+          "filters": {
+            "cdCat02": "002",
+            "cdCat03": "001"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -8845,11 +9071,34 @@
                 "cdCat01": "120",
                 "cdCat02": "320"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896173",
+                "cdCat02": "002",
+                "cdCat03": "001"
+              },
+              "areaTables": "flower-bulbs",
+              "valueScale": 100,
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "4af63b55813719f8"
+        "configHash": "6b097a6b2ee32acc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17109,6 +17358,29 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "011"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001,
+            2010,
+            2013,
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -17141,11 +17413,37 @@
                 "cdCat01": "160",
                 "cdCat02": "210"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001,
+                2010,
+                2013,
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "011"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "286d12c1134cddc4"
+        "configHash": "375234bab31c9d39"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -23518,6 +23816,41 @@
       "consumers": [
         {
           "pageId": "ranking:vehicle-distance-passenger-car",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wagyu-steer-shipment-count",
+      "pageId": null,
+      "title": "去勢和牛の出荷頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "006"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882091",
+          "cdCat02": "006"
+        },
+        "ops": {
+          "areaTables": "livestock-shipments"
+        },
+        "derived": true,
+        "configHash": "21d2496ab30c3075"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wagyu-steer-shipment-count",
           "kind": "ranking"
         }
       ],

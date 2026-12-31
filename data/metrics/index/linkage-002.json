@@ -14705,6 +14705,41 @@
       "themes": []
     },
     {
+      "metricKey": "layer-total-hen-and-pullet-count",
+      "pageId": null,
+      "title": "採卵鶏の飼養羽数(ひなを含む)",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884438",
+          "filters": {
+            "cdCat02": "005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884438",
+          "cdCat02": "005"
+        },
+        "ops": {
+          "areaTables": "layers"
+        },
+        "derived": true,
+        "configHash": "0d7de36258096995"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:layer-total-hen-and-pullet-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "livestock-output-national-share",
       "pageId": null,
       "title": "畜産の産出額の全国シェア",
@@ -14861,6 +14896,16 @@
           "filters": {
             "cdCat01": "120"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001879796",
+          "filters": {
+            "cdCat02": "003"
+          },
+          "years": [
+            2018
+          ]
         }
       ],
       "recipe": {
@@ -14869,8 +14914,25 @@
           "statsDataId": "0003284049",
           "cdCat01": "120"
         },
-        "derived": false,
-        "configHash": "126d3ea04e01dcdb"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001879796",
+                "cdCat02": "003"
+              },
+              "areaTables": "milk-production",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d95c161d22ddd072"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17681,6 +17743,20 @@
             "cdTab": "330",
             "cdCat01": "100"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "001"
+          },
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ]
         }
       ],
       "recipe": {
@@ -17690,8 +17766,29 @@
           "cdCat01": "100",
           "cdTab": "330"
         },
-        "derived": false,
-        "configHash": "d8beb8dca854cdc7"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0001882091",
+                "cdCat02": "001"
+              },
+              "areaTables": "livestock-shipments",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2952ce0ad6d201cd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18460,6 +18557,41 @@
         },
         {
           "pageId": "ranking:population-aged-65-plus-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "pork-carcass-production",
+      "pageId": null,
+      "title": "豚肉(枝肉)の生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882508",
+          "filters": {
+            "cdCat02": "001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882508",
+          "cdCat02": "001"
+        },
+        "ops": {
+          "areaTables": "carcass-production"
+        },
+        "derived": true,
+        "configHash": "8e28eeee7ff5c769"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pork-carcass-production",
           "kind": "ranking"
         }
       ],
@@ -21567,6 +21699,41 @@
       "themes": []
     },
     {
+      "metricKey": "rice-crop-situation-index",
+      "pageId": null,
+      "title": "水稲の作況指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999241",
+          "filters": {
+            "cdCat02": "1017"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999241",
+          "cdCat02": "1017"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-paddy-rice"
+        },
+        "derived": true,
+        "configHash": "a02918164441e135"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-crop-situation-index",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "roundwood-broadleaf-production-volume",
       "pageId": null,
       "title": "広葉樹の丸太の生産量",
@@ -24078,6 +24245,41 @@
       "themes": []
     },
     {
+      "metricKey": "sow-keeping-pig-farm-count",
+      "pageId": null,
+      "title": "母豚を飼う養豚農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884288",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884288",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "pigs"
+        },
+        "derived": true,
+        "configHash": "50ff2df90d8ea920"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sow-keeping-pig-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "special-needs-school-count",
       "pageId": "ranking:special-needs-school-count",
       "title": "特別支援学校数",
@@ -25249,6 +25451,66 @@
       "consumers": [
         {
           "pageId": "ranking:unused-vacant-home-owning-household-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "upland-pasture-grass-area",
+      "pageId": null,
+      "title": "畑で作る牧草の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883790",
+          "filters": {
+            "cdCat02": "003"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883854",
+          "filters": {
+            "cdCat02": "003"
+          },
+          "years": [
+            2017
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883790",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaTables": "forage-crop-area-to-2016",
+          "supplements": [
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001883854",
+                "cdCat02": "003"
+              },
+              "areaTables": "forage-crop-area-to-2017",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "62f72a1b5928bcde"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:upland-pasture-grass-area",
           "kind": "ranking"
         }
       ],

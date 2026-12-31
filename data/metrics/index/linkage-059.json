@@ -5162,6 +5162,25 @@
           "years": [
             2023
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883342",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974
+          ]
         }
       ],
       "recipe": {
@@ -5219,11 +5238,33 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974
+              ],
+              "estatParams": {
+                "statsDataId": "0001883342",
+                "cdCat02": "004"
+              },
+              "areaTables": "farmland-levee-area",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "cf3bf6bbfc6d3fd8"
+        "configHash": "103a2253d9ff54c8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -23843,6 +23884,20 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ]
         }
       ],
       "recipe": {
@@ -23948,11 +24003,28 @@
                 "cdCat01": "130",
                 "cdTab": "330"
               }
+            },
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0001882091",
+                "cdCat02": "004"
+              },
+              "areaTables": "livestock-shipments",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "776306cc4f7e6e27"
+        "configHash": "b9ccdb3cc8be639f"
       },
       "dependencies": [],
       "normalizationDependencies": [],

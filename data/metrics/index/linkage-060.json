@@ -14177,6 +14177,41 @@
       "themes": []
     },
     {
+      "metricKey": "kiwifruit-orchard-area",
+      "pageId": null,
+      "title": "キウイフルーツの栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883662",
+          "filters": {
+            "cdCat02": "019"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883662",
+          "cdCat02": "019"
+        },
+        "ops": {
+          "areaTables": "fruit-orchard-area"
+        },
+        "derived": true,
+        "configHash": "db09c883025acdb6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:kiwifruit-orchard-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "labor-consultant-office-workers",
       "pageId": null,
       "title": "社会保険労務士事務所で働く人の数",
@@ -20189,6 +20224,16 @@
           "filters": {
             "cdCat01": "130"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001879796",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            2018
+          ]
         }
       ],
       "recipe": {
@@ -20197,8 +20242,25 @@
           "statsDataId": "0003284049",
           "cdCat01": "130"
         },
-        "derived": false,
-        "configHash": "976ddd3708550e94"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001879796",
+                "cdCat02": "004"
+              },
+              "areaTables": "milk-production",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d4306aed11d9feea"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21885,6 +21947,41 @@
       "consumers": [
         {
           "pageId": "ranking:rural-settlement-outside-partner-river-conservation-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rush-yield-per-10a",
+      "pageId": null,
+      "title": "い草の10a当たり収量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002000553",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002000553",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-rush"
+        },
+        "derived": true,
+        "configHash": "44cfb6eeb152ed99"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rush-yield-per-10a",
           "kind": "ranking"
         }
       ],

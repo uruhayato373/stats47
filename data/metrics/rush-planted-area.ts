@@ -1,0 +1,51 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const rushPlantedArea: MetricConfig = {
+  "key": "rush-planted-area",
+  "title": "い草の作付面積",
+  "description": "畳表の材料にするい草の作付面積。",
+  "note": "値が無い県は、該当が無いか公表されていない。",
+  "unit": "ha",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0002000553",
+    "cdCat02": "1001",
+    "areaTables": "crop-harvest-rush",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002000553"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "seriesEnd": {
+    "lastYear": 1968,
+    "reason": "e-Stat の県ごとの累年の表に、1968年より後の比べられる値が無い"
+  },
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      1958,
+      1959,
+      1960,
+      1961,
+      1968
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

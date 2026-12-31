@@ -2381,6 +2381,41 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "001"
+          },
+          "years": [
+            1977,
+            1978,
+            1979,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001,
+            2005,
+            2006,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -2413,11 +2448,49 @@
                 "cdCat01": "160",
                 "cdCat02": "590"
               }
+            },
+            {
+              "years": [
+                1977,
+                1978,
+                1979,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001,
+                2005,
+                2006,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001896287",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "001"
+              },
+              "areaTables": "bedding-plants",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "b6062ec14c83f1c8"
+        "configHash": "ffc7974fd2fc4b78"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2651,6 +2724,41 @@
         },
         {
           "pageId": "ranking:books-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "broiler-farm-count-distribution-survey",
+      "pageId": null,
+      "title": "ブロイラーの飼養戸数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882625",
+          "filters": {
+            "cdCat02": "001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882625",
+          "cdCat02": "001"
+        },
+        "ops": {
+          "areaTables": "broiler-farms"
+        },
+        "derived": true,
+        "configHash": "d02eaadb171afee8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:broiler-farm-count-distribution-survey",
           "kind": "ranking"
         }
       ],
@@ -8614,6 +8722,25 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896173",
+          "filters": {
+            "cdCat02": "003",
+            "cdCat03": "001"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -8635,11 +8762,33 @@
                 "cdCat01": "160",
                 "cdCat02": "320"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896173",
+                "cdCat02": "003",
+                "cdCat03": "001"
+              },
+              "areaTables": "flower-bulbs",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "189a3f6d7c00cab8"
+        "configHash": "1de750b4b85433a7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14691,6 +14840,41 @@
       "themes": []
     },
     {
+      "metricKey": "large-layer-farm-hen-count",
+      "pageId": null,
+      "title": "10万羽以上を飼う採卵鶏の農家の鶏の羽数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884538",
+          "filters": {
+            "cdCat02": "026"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884538",
+          "cdCat02": "026"
+        },
+        "ops": {
+          "areaTables": "layers-by-size"
+        },
+        "derived": true,
+        "configHash": "1d39b928f6a102ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-layer-farm-hen-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lesson-school-instructor-count",
       "pageId": null,
       "title": "習い事の教室の講師・インストラクターの数",
@@ -16206,6 +16390,26 @@
             "cdCat01": "100",
             "cdCat02": "620"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "004"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ]
         }
       ],
       "recipe": {
@@ -16215,8 +16419,35 @@
           "cdCat01": "100",
           "cdCat02": "620"
         },
-        "derived": false,
-        "configHash": "c1043d0cb0b4022f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896287",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "004"
+              },
+              "areaTables": "bedding-plants",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "17c2cddcbd26d4bf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -22069,6 +22300,37 @@
           "years": [
             2010
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000658",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1979,
+            2020
+          ]
         }
       ],
       "recipe": {
@@ -22215,11 +22477,45 @@
                 "statsDataId": "0003050538",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1979,
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002000658",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-rapeseed",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "33155e6fcade0e5e"
+        "configHash": "408ef1687987628b"
       },
       "dependencies": [],
       "normalizationDependencies": [],

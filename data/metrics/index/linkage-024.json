@@ -8361,6 +8361,41 @@
       "themes": []
     },
     {
+      "metricKey": "fattening-pig-count",
+      "pageId": null,
+      "title": "肥育豚の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884388",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884388",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "fattening-pigs-by-size"
+        },
+        "derived": true,
+        "configHash": "3a860bfd7f81a600"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fattening-pig-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "female-no-income-population-rate",
       "pageId": null,
       "title": "収入がない女性の割合",
@@ -27309,6 +27344,41 @@
       "consumers": [
         {
           "pageId": "ranking:university-graduates-non-regular-employment-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "upland-rice-crop-situation-index",
+      "pageId": null,
+      "title": "陸稲の作況指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999302",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999302",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-upland-rice"
+        },
+        "derived": true,
+        "configHash": "a63f59b9d7f9bdea"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:upland-rice-crop-situation-index",
           "kind": "ranking"
         }
       ],

@@ -11214,6 +11214,27 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "010"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001,
+            2010
+          ]
         }
       ],
       "recipe": {
@@ -11236,11 +11257,35 @@
                 "cdCat01": "160",
                 "cdCat02": "200"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001,
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "010"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "8d6b866f483d2d72"
+        "configHash": "ff5095ec224a8657"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -24458,6 +24503,42 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "005"
+          },
+          "years": [
+            2010,
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "005"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -24499,11 +24580,54 @@
                 "cdCat01": "110",
                 "cdCat02": "150"
               }
+            },
+            {
+              "years": [
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "005"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "005"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "41032950d041e3bb"
+        "configHash": "85773c67bdeaf850"
       },
       "dependencies": [],
       "normalizationDependencies": [],

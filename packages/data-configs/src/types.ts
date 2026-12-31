@@ -173,6 +173,11 @@ export interface EstatSource {
     | { axis: EstatCategoryAxis | 'area'; scheme: 'bureau' }
     | CompoundNameAreaAxis;
   /**
+   * 1 県 1 枚に分かれた表の束 (台帳 `estat.area-table-sets` の名前)。`statsDataId` には束の中の 1 枚 (出典リンクに使う) を書く。
+   * 地域と年は台帳が決めるので、`areaAxis` とは同時に使わない。
+   */
+  areaTables?: string;
+  /**
    * 市区町村コード 5 桁の表から、県庁所在市 (東京は特別区部) の値を都道府県の値として採る (小売物価統計の都市別の表)。
    * 県全体の値ではないので、`note` に県庁所在市の値であることを書く。家計調査は `kakei-chousa` を使う。
    *
@@ -353,7 +358,7 @@ export type CalculationFormula =
  */
 export type EstatSupplementSource = Pick<
   EstatSource,
-  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'areaTables' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
 >;
 
 /**

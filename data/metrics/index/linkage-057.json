@@ -4289,6 +4289,25 @@
           "filters": {
             "cdCat01": "C310702"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883342",
+          "filters": {
+            "cdCat02": "007"
+          },
+          "years": [
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974
+          ]
         }
       ],
       "recipe": {
@@ -4297,8 +4316,34 @@
           "statsDataId": "0000010103",
           "cdCat01": "C310702"
         },
-        "derived": false,
-        "configHash": "c20860e42d3cd65f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974
+              ],
+              "estatParams": {
+                "statsDataId": "0001883342",
+                "cdCat02": "007"
+              },
+              "areaTables": "farmland-levee-area",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f27c0210da01268b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4519,6 +4564,36 @@
           "filters": {
             "cdCat01": "C310703"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883406",
+          "filters": {
+            "cdCat02": "003"
+          },
+          "years": [
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
         }
       ],
       "recipe": {
@@ -4527,8 +4602,45 @@
           "statsDataId": "0000010103",
           "cdCat01": "C310703"
         },
-        "derived": false,
-        "configHash": "0e289819236fa85e"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001883406",
+                "cdCat02": "003"
+              },
+              "areaTables": "farmland-type-area",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d07d3f076f884f5e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9944,6 +10056,22 @@
             "cdCat01": "100",
             "cdCat02": "230"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "013"
+          },
+          "years": [
+            1991,
+            1992,
+            1993,
+            1994,
+            1997
+          ]
         }
       ],
       "recipe": {
@@ -9953,8 +10081,31 @@
           "cdCat01": "100",
           "cdCat02": "230"
         },
-        "derived": false,
-        "configHash": "77a4f68273a68c29"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1991,
+                1992,
+                1993,
+                1994,
+                1997
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "013"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "79299ed07e7cff53"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12773,6 +12924,24 @@
           "years": [
             2006
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000500",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1958,
+            1968,
+            1969,
+            1970,
+            1994,
+            1997,
+            2000,
+            2003,
+            2018
+          ]
         }
       ],
       "recipe": {
@@ -12822,11 +12991,32 @@
                 "statsDataId": "0003008517",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1958,
+                1968,
+                1969,
+                1970,
+                1994,
+                1997,
+                2000,
+                2003,
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0002000500",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-konjac",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c75e16c0c3112703"
+        "configHash": "538d64ea34738a65"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15845,6 +16035,35 @@
           "years": [
             2006
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000439",
+          "filters": {
+            "cdCat02": "1002"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1968,
+            1982,
+            1985,
+            1988,
+            1991,
+            1995,
+            1998,
+            2001,
+            2003,
+            2009,
+            2012,
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -15880,11 +16099,43 @@
                 "statsDataId": "0003008492",
                 "cdCat01": "002"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1968,
+                1982,
+                1985,
+                1988,
+                1991,
+                1995,
+                1998,
+                2001,
+                2003,
+                2009,
+                2012,
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0002000439",
+                "cdCat02": "1002"
+              },
+              "areaTables": "crop-harvest-peanut",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "7d19e8fc951f3507"
+        "configHash": "4cefa6b34e71f65e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19258,6 +19509,27 @@
             "cdCat01": "100",
             "cdCat02": "610"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "003"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            2006
+          ]
         }
       ],
       "recipe": {
@@ -19267,8 +19539,36 @@
           "cdCat01": "100",
           "cdCat02": "610"
         },
-        "derived": false,
-        "configHash": "ea589cf9308b92d2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0001896287",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "003"
+              },
+              "areaTables": "bedding-plants",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "796c42ae57b000e1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20905,6 +21205,71 @@
           "years": [
             2022
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001999817",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1948,
+            1949,
+            1950,
+            1951,
+            1952,
+            1953,
+            1954,
+            1955,
+            1956,
+            1957,
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003
+          ]
         }
       ],
       "recipe": {
@@ -21116,11 +21481,79 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1948,
+                1949,
+                1950,
+                1951,
+                1952,
+                1953,
+                1954,
+                1955,
+                1956,
+                1957,
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0001999817",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-soybean",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "dd0e639f08dbdec0"
+        "configHash": "e8a47dabce6f5764"
       },
       "dependencies": [],
       "normalizationDependencies": [],

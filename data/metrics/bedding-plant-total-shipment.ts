@@ -48,6 +48,48 @@ export const beddingPlantTotalShipment: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313733"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1977,
+        1978,
+        1979,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1997,
+        1999,
+        2000,
+        2001,
+        2005,
+        2006,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896287",
+        "cdCat02": "001",
+        "cdCat03": "003",
+        "cdCat04": "001",
+        "areaTables": "bedding-plants",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896287"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -59,10 +101,34 @@ export const beddingPlantTotalShipment: MetricConfig = {
   ],
   "years": {
     "years": [
+      1977,
+      1978,
+      1979,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1997,
+      1999,
+      2000,
+      2001,
       2002,
       2003,
       2004,
+      2005,
+      2006,
       2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
       2019
     ]
   },

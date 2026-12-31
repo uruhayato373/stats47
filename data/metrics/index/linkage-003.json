@@ -938,6 +938,41 @@
       "themes": []
     },
     {
+      "metricKey": "beef-dairy-breed-farm-count",
+      "pageId": null,
+      "title": "乳用種の牛を肉用に飼う農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884152",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "beef-cattle"
+        },
+        "derived": true,
+        "configHash": "4bd3366a91c92889"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-dairy-breed-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "births-age-25-29",
       "pageId": null,
       "title": "出生数",
@@ -1217,6 +1252,48 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "006"
+          },
+          "years": [
+            2010,
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "006"
+          },
+          "years": [
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1985,
+            1988,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -1271,11 +1348,60 @@
                 "statsDataId": "0003214421",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "006"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1985,
+                1988,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "006"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "8e106b73e7973580"
+        "configHash": "4e7ae0f6d7592aa9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2107,6 +2233,36 @@
           "filters": {
             "cdCat01": "C310705"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883406",
+          "filters": {
+            "cdCat02": "005"
+          },
+          "years": [
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
         }
       ],
       "recipe": {
@@ -2115,8 +2271,45 @@
           "statsDataId": "0000010103",
           "cdCat01": "C310705"
         },
-        "derived": false,
-        "configHash": "00162a17d9f6651c"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001883406",
+                "cdCat02": "005"
+              },
+              "areaTables": "farmland-type-area",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "39f1419fee75dd5a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2295,6 +2488,41 @@
         },
         {
           "pageId": "ranking:cutlery-tool-maker-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dairy-cow-shipment-count",
+      "pageId": null,
+      "title": "乳用めす牛の出荷頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "009"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882091",
+          "cdCat02": "009"
+        },
+        "ops": {
+          "areaTables": "livestock-shipments"
+        },
+        "derived": true,
+        "configHash": "5aa70be336f10714"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-cow-shipment-count",
           "kind": "ranking"
         }
       ],
@@ -17209,6 +17437,41 @@
       "themes": []
     },
     {
+      "metricKey": "sheep-shipment-count",
+      "pageId": null,
+      "title": "めん羊の出荷頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "020"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882091",
+          "cdCat02": "020"
+        },
+        "ops": {
+          "areaTables": "livestock-shipments"
+        },
+        "derived": true,
+        "configHash": "5bc772d27a309dfd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:sheep-shipment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "shinto-believers-count",
       "pageId": "ranking:shinto-believers-count",
       "title": "神道系信者数",
@@ -18559,6 +18822,39 @@
           "years": [
             2020
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000606",
+          "filters": {
+            "cdCat02": "1002"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1980,
+            1983,
+            1986,
+            1989,
+            1992,
+            1995,
+            1998,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006
+          ]
         }
       ],
       "recipe": {
@@ -18718,11 +19014,47 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1980,
+                1983,
+                1986,
+                1989,
+                1992,
+                1995,
+                1998,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0002000606",
+                "cdCat02": "1002"
+              },
+              "areaTables": "crop-harvest-soba",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "3da4b9f1ac13bb90"
+        "configHash": "f060883a1f637e69"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -22049,6 +22381,41 @@
       "consumers": [
         {
           "pageId": "ranking:wage-property-expense-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wagyu-cow-slaughter-count",
+      "pageId": null,
+      "title": "めす和牛のと畜頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882460",
+          "filters": {
+            "cdCat02": "005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882460",
+          "cdCat02": "005"
+        },
+        "ops": {
+          "areaTables": "livestock-slaughter"
+        },
+        "derived": true,
+        "configHash": "b01504ad9ca7baa6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wagyu-cow-slaughter-count",
           "kind": "ranking"
         }
       ],

@@ -16,6 +16,29 @@ export const horseShipmentCount: MetricConfig = {
     "displayName": "畜産物流通調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003368794"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2005,
+        2006,
+        2007,
+        2008,
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001882091",
+        "cdCat02": "018",
+        "areaTables": "livestock-shipments",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001882091"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "livestock-distribution-survey",
   "seriesEnd": {
@@ -27,7 +50,7 @@ export const horseShipmentCount: MetricConfig = {
   ],
   "years": {
     "from": 1985,
-    "to": 2004
+    "to": 2009
   },
   "yearFormat": "calendar",
   "visualization": {

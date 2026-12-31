@@ -638,6 +638,25 @@
             "cdCat01": "100",
             "cdCat02": "590"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "001"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            2005,
+            2006
+          ]
         }
       ],
       "recipe": {
@@ -647,8 +666,34 @@
           "cdCat01": "100",
           "cdCat02": "590"
         },
-        "derived": false,
-        "configHash": "34e46fee4a1b8f61"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                2005,
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0001896287",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "001"
+              },
+              "areaTables": "bedding-plants",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5ed170ea893462ed"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -691,6 +736,35 @@
           "years": [
             2023
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "040"
+          },
+          "years": [
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019,
+            2020
+          ]
         }
       ],
       "recipe": {
@@ -730,11 +804,43 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019,
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001884152",
+                "cdCat02": "040"
+              },
+              "areaTables": "beef-cattle",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "613cf14e326e1ea5"
+        "configHash": "366fd9e99b91a322"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3885,6 +3991,25 @@
           "filters": {
             "cdCat01": "C3107"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883342",
+          "filters": {
+            "cdCat02": "001"
+          },
+          "years": [
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974
+          ]
         }
       ],
       "recipe": {
@@ -3893,8 +4018,34 @@
           "statsDataId": "0000010103",
           "cdCat01": "C3107"
         },
-        "derived": false,
-        "configHash": "59dff56e0916c739"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974
+              ],
+              "estatParams": {
+                "statsDataId": "0001883342",
+                "cdCat02": "001"
+              },
+              "areaTables": "farmland-levee-area",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "efe6cea09d454193"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10021,6 +10172,41 @@
       "themes": []
     },
     {
+      "metricKey": "goat-shipment-count",
+      "pageId": null,
+      "title": "やぎの出荷頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "021"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882091",
+          "cdCat02": "021"
+        },
+        "ops": {
+          "areaTables": "livestock-shipments"
+        },
+        "derived": true,
+        "configHash": "f3546731c861a6d6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:goat-shipment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "grape-campbell-early-yield-per-10a",
       "pageId": null,
       "title": "キャンベルアーリー(ぶどう)の10a当たり収量",
@@ -10049,6 +10235,41 @@
       "consumers": [
         {
           "pageId": "ranking:grape-campbell-early-yield-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "green-manure-oat-planted-area",
+      "pageId": null,
+      "title": "緑肥用えん麦の作付面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883854",
+          "filters": {
+            "cdCat02": "011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883854",
+          "cdCat02": "011"
+        },
+        "ops": {
+          "areaTables": "forage-crop-area-to-2017"
+        },
+        "derived": true,
+        "configHash": "f867e5a213b761c1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:green-manure-oat-planted-area",
           "kind": "ranking"
         }
       ],

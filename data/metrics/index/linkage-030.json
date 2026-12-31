@@ -4347,6 +4347,46 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "001"
+          },
+          "years": [
+            2005,
+            2006,
+            2008,
+            2009,
+            2011,
+            2012,
+            2014,
+            2015,
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "001"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -4419,11 +4459,58 @@
                 "statsDataId": "0003214400",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                2005,
+                2006,
+                2008,
+                2009,
+                2011,
+                2012,
+                2014,
+                2015,
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "001"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "001"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "e5f331b30ed09cd8"
+        "configHash": "b73431b596340810"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14654,6 +14741,41 @@
       "themes": []
     },
     {
+      "metricKey": "milking-cow-count",
+      "pageId": null,
+      "title": "乳を搾っている牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883914",
+          "filters": {
+            "cdCat02": "005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883914",
+          "cdCat02": "005"
+        },
+        "ops": {
+          "areaTables": "dairy-cattle"
+        },
+        "derived": true,
+        "configHash": "ed17577512fb3034"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:milking-cow-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mobile-phone-including-smartphone-individual-ownership-rate",
       "pageId": null,
       "title": "携帯電話かスマートフォンを持つ人の割合",
@@ -22531,6 +22653,41 @@
       "consumers": [
         {
           "pageId": "ranking:university-students-private-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "upland-field-levee-area",
+      "pageId": null,
+      "title": "畑のけい畔の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883342",
+          "filters": {
+            "cdCat02": "009"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883342",
+          "cdCat02": "009"
+        },
+        "ops": {
+          "areaTables": "farmland-levee-area"
+        },
+        "derived": true,
+        "configHash": "72c5b2fa59e349e5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:upland-field-levee-area",
           "kind": "ranking"
         }
       ],

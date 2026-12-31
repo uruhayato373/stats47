@@ -208,16 +208,17 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "マグロ類漁獲量が最も多い県は？"
       },
       {
+        "rankingKey": "raw-milk-production",
+        "title": "生乳生産量",
+        "readerLabel": "生乳生産量",
+        "subtitle": "年間の生乳生産量（出荷・未出荷を含む）",
+        "hook": "生乳生産量が最も多い県は？"
+      },
+      {
         "rankingKey": "food-self-sufficiency-rate-calorie",
         "title": "食料自給率（カロリーベース）",
         "readerLabel": "食料自給率（カロリーベース）",
         "hook": "食料自給率（カロリーベース）が最も高い県は？"
-      },
-      {
-        "rankingKey": "roundwood-sugi-production-volume",
-        "title": "すぎの素材生産量",
-        "readerLabel": "すぎの素材生産量",
-        "hook": "すぎの素材生産量が最も多い県は？"
       }
     ]
   },
@@ -898,8 +899,8 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "fishery-species-catch-mackerel",
   "fishery-species-catch-snow-crab",
   "fishery-species-catch-tuna",
+  "raw-milk-production",
   "food-self-sufficiency-rate-calorie",
-  "roundwood-sugi-production-volume",
   "manufacturing-shipment-amount",
   "manufacturing-employees",
   "manufacturing-industry-added-value",
@@ -997,7 +998,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "average-weight-high-school-second-grade-female": 0.705,
   "average-weight-high-school-second-grade-male": 0.48,
   "avg-height-high-school-2nd-male": 1,
-  "beef-cattle-count": 0.6313,
+  "beef-cattle-count": 0.8313,
   "beef-consumption-quantity": 0.8841,
   "certified-childcare-center-count-per-100k-0-5": 0.6725,
   "chicken-consumption-expenditure": 0.775,
@@ -1013,7 +1014,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "cultivated-land-area-ratio": 0.55,
   "culture-recreation-expenditure-ratio-multi-person-households": 0.775,
   "current-savings-balance-multi-person-households": 0.3251,
-  "dairy-cattle-count": 0.7046,
+  "dairy-cattle-count": 0.8313,
   "education-expenditure-ratio-multi-person-households": 0.7188,
   "elderly-couple-only-household-ratio": 0.5529,
   "employee-ratio-10-29-employee-establishments-private": 0.4762,
@@ -1034,7 +1035,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "heatstroke-emergency-transports-per-100k": 0.28,
   "households": 0.6788,
   "kindergarten-count-per-100k-3-5": 0.6487,
-  "layer-hen-count": 0.575,
+  "layer-hen-count": 0.775,
   "library-count-per-million": 0.6675,
   "life-expectancy-0-female": 0.49,
   "life-expectancy-0-male": 0.6162,
@@ -1050,10 +1051,10 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "owner-occupied-housing-ratio": 0.785,
   "per-capita-prefectural-income-h27": 0.635,
   "pharmacy-sunday-opening-registered-per-100k": 0.3438,
-  "pig-count": 0.6313,
+  "pig-count": 0.8313,
   "population-density-per-km2-total-area": 0.8313,
   "residential-land-price-change-rate": 0.55,
-  "rice-harvest-volume": 0.6487,
+  "rice-harvest-volume": 0.7188,
   "road-traffic-congestion": 0.5375,
   "room-utilization-rate": 0.8164,
   "sake-consumption-expenditure": 0.6625,

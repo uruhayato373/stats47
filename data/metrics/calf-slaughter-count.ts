@@ -155,6 +155,28 @@ export const calfSlaughterCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003215900"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001882460",
+        "cdCat02": "025",
+        "areaTables": "livestock-slaughter",
+        "displayName": "畜産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001882460"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "denominator": "none",
@@ -163,7 +185,7 @@ export const calfSlaughterCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2016,
+    "from": 2010,
     "to": 2024
   },
   "yearFormat": "calendar",

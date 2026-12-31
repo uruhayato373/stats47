@@ -112,6 +112,20 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "003"
+          },
+          "years": [
+            2005,
+            2006,
+            2007,
+            2008,
+            2009
+          ]
         }
       ],
       "recipe": {
@@ -245,11 +259,28 @@
                 "cdCat01": "120",
                 "cdTab": "330"
               }
+            },
+            {
+              "years": [
+                2005,
+                2006,
+                2007,
+                2008,
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0001882091",
+                "cdCat02": "003"
+              },
+              "areaTables": "livestock-shipments",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "44c60e30faa6f7fb"
+        "configHash": "3ea634a9594c25c4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5581,6 +5612,80 @@
       "themes": []
     },
     {
+      "metricKey": "dairy-steer-shipment-count",
+      "pageId": null,
+      "title": "乳用おす牛の出荷頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882091",
+          "cdCat02": "010"
+        },
+        "ops": {
+          "areaTables": "livestock-shipments"
+        },
+        "derived": true,
+        "configHash": "4313c44d7f6acfa6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-steer-shipment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "daisy-bedding-plant-area",
+      "pageId": null,
+      "title": "デージー(花壇用の苗)の作付面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "007"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896287",
+          "cdCat02": "001",
+          "cdCat03": "002",
+          "cdCat04": "007"
+        },
+        "ops": {
+          "areaTables": "bedding-plants"
+        },
+        "derived": true,
+        "configHash": "f02ee833705c098a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:daisy-bedding-plant-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "day-rehabilitation-office-count-medical-facility",
       "pageId": "ranking:day-rehabilitation-office-count-medical-facility",
       "title": "通所リハビリテーション事業所数",
@@ -7639,6 +7744,41 @@
         },
         {
           "pageId": "ranking:environmental-sanitation-expenses-prefecture",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "european-pear-orchard-area",
+      "pageId": null,
+      "title": "西洋なしの栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883662",
+          "filters": {
+            "cdCat02": "009"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883662",
+          "cdCat02": "009"
+        },
+        "ops": {
+          "areaTables": "fruit-orchard-area"
+        },
+        "derived": true,
+        "configHash": "69d8307c84bdbd77"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:european-pear-orchard-area",
           "kind": "ranking"
         }
       ],
@@ -16514,6 +16654,41 @@
       "themes": []
     },
     {
+      "metricKey": "large-layer-farm-count",
+      "pageId": null,
+      "title": "10万羽以上を飼う採卵鶏の農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884488",
+          "filters": {
+            "cdCat02": "027"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884488",
+          "cdCat02": "027"
+        },
+        "ops": {
+          "areaTables": "layer-farms-by-size"
+        },
+        "derived": true,
+        "configHash": "7613fa967d96c525"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-layer-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "large-retail-store-count-per-100k",
       "pageId": "ranking:large-retail-store-count-per-100k",
       "title": "大型小売店数",
@@ -20552,6 +20727,78 @@
           "years": [
             2022
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883470",
+          "filters": {
+            "cdCat02": "002"
+          },
+          "years": [
+            1957,
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018,
+            2019
+          ]
         }
       ],
       "recipe": {
@@ -20578,11 +20825,86 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1957,
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001883470",
+                "cdCat02": "002"
+              },
+              "areaTables": "farmland-expansion-loss",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "b6e041a5b7d1fdcc"
+        "configHash": "cb0a7d8a48e91c85"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -23050,6 +23372,76 @@
           "years": [
             2023
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001999241",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017,
+            2018
+          ]
         }
       ],
       "recipe": {
@@ -23103,6 +23495,79 @@
               "entities": [
                 "city"
               ]
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017,
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001999241",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-paddy-rice",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
@@ -23111,7 +23576,7 @@
           "sourceUrl": "https://www.e-stat.go.jp/stat-search/file-download?statInfId=000040433915&fileKind=0"
         },
         "fetcherKey": "manual",
-        "configHash": "c20fb75ca3a1986f"
+        "configHash": "0e19167babedf26e"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -28010,6 +28475,66 @@
         },
         {
           "pageId": "ranking:two-wheeled-light-vehicle-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "upland-forage-corn-area",
+      "pageId": null,
+      "title": "畑で作る青刈りとうもろこしの面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883790",
+          "filters": {
+            "cdCat02": "007"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883854",
+          "filters": {
+            "cdCat02": "007"
+          },
+          "years": [
+            2017
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883790",
+          "cdCat02": "007"
+        },
+        "ops": {
+          "areaTables": "forage-crop-area-to-2016",
+          "supplements": [
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001883854",
+                "cdCat02": "007"
+              },
+              "areaTables": "forage-crop-area-to-2017",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "db29a5d353ffd4f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:upland-forage-corn-area",
           "kind": "ranking"
         }
       ],

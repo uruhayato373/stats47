@@ -5382,6 +5382,41 @@
       "themes": []
     },
     {
+      "metricKey": "drinking-milk-total-production",
+      "pageId": null,
+      "title": "飲用牛乳等の生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001879796",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001879796",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "milk-production"
+        },
+        "derived": true,
+        "configHash": "417eca414b4c14e6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:drinking-milk-total-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "driver-license-holders-class1-medium-under-11t",
       "pageId": "ranking:driver-license-holders-class1-medium-under-11t",
       "title": "運転免許保有者数",
@@ -16335,6 +16370,20 @@
             "cdCat01": "110",
             "cdCat02": "630"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "005"
+          },
+          "years": [
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -16344,8 +16393,29 @@
           "cdCat01": "110",
           "cdCat02": "630"
         },
-        "derived": false,
-        "configHash": "ccd8ac30b6371d2b"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896287",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "005"
+              },
+              "areaTables": "bedding-plants",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "77a567129ca07a8d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

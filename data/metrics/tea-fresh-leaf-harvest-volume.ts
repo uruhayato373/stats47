@@ -64,6 +64,35 @@ export const teaFreshLeafHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003318227"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1996,
+        1999,
+        2002,
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002000259",
+        "cdCat02": "1003",
+        "areaTables": "crop-harvest-tea",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002000259"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -71,6 +100,19 @@ export const teaFreshLeafHarvestVolume: MetricConfig = {
   ],
   "years": {
     "years": [
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1996,
+      1999,
+      2002,
+      2003,
       2004,
       2009,
       2014,

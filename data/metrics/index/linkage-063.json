@@ -481,6 +481,41 @@
       "themes": []
     },
     {
+      "metricKey": "apple-orchard-area",
+      "pageId": null,
+      "title": "りんごの栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883662",
+          "filters": {
+            "cdCat02": "007"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883662",
+          "cdCat02": "007"
+        },
+        "ops": {
+          "areaTables": "fruit-orchard-area"
+        },
+        "derived": true,
+        "configHash": "0f450e065cf1dacd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apple-orchard-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "arson-recognized-count",
       "pageId": "ranking:arson-recognized-count",
       "title": "放火の認知件数",
@@ -12855,6 +12890,26 @@
             "cdCat01": "100",
             "cdCat02": "600"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896287",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "002"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ]
         }
       ],
       "recipe": {
@@ -12864,8 +12919,35 @@
           "cdCat01": "100",
           "cdCat02": "600"
         },
-        "derived": false,
-        "configHash": "1476455e7adaa0ed"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896287",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "002"
+              },
+              "areaTables": "bedding-plants",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "06845180aa9f91d3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18743,6 +18825,41 @@
       "consumers": [
         {
           "pageId": "ranking:two-or-more-smartphones-household-ownership-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "two-row-barley-crop-situation-index",
+      "pageId": null,
+      "title": "二条大麦の作況指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999573",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999573",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-two-row-barley"
+        },
+        "derived": true,
+        "configHash": "70135f7bfc60de5e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:two-row-barley-crop-situation-index",
           "kind": "ranking"
         }
       ],

@@ -3079,6 +3079,51 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "002"
+          },
+          "years": [
+            2010,
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "002"
+          },
+          "years": [
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1985,
+            1988,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -3133,11 +3178,63 @@
                 "cdCat01": "110",
                 "cdCat02": "110"
               }
+            },
+            {
+              "years": [
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "002"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1985,
+                1988,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "002"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "b5319679792886b2"
+        "configHash": "317fd59e5c6dee59"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4202,6 +4299,32 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "003"
+          },
+          "years": [
+            1982,
+            1985,
+            1988,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1997,
+            1999,
+            2000,
+            2001,
+            2010,
+            2013
+          ]
         }
       ],
       "recipe": {
@@ -4256,11 +4379,40 @@
                 "statsDataId": "0003214385",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1982,
+                1985,
+                1988,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1997,
+                1999,
+                2000,
+                2001,
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "003"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "b5fca239d3c62eca"
+        "configHash": "0a861cb872109cb3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11152,6 +11304,23 @@
             "cdCat01": "100",
             "cdCat02": "200"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "010"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997
+          ]
         }
       ],
       "recipe": {
@@ -11161,8 +11330,32 @@
           "cdCat01": "100",
           "cdCat02": "200"
         },
-        "derived": false,
-        "configHash": "ef431503fbe73178"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "010"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b86ca317e390f0b2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14562,6 +14755,27 @@
           "years": [
             2006
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000500",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1968,
+            1969,
+            1970,
+            1994,
+            1997,
+            2000,
+            2003,
+            2018
+          ]
         }
       ],
       "recipe": {
@@ -14611,11 +14825,35 @@
                 "statsDataId": "0003008517",
                 "cdCat01": "003"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1968,
+                1969,
+                1970,
+                1994,
+                1997,
+                2000,
+                2003,
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0002000500",
+                "cdCat02": "1003"
+              },
+              "areaTables": "crop-harvest-konjac",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "0ec8b1ce69283001"
+        "configHash": "fdb3db1faf8871e6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14660,6 +14898,76 @@
         },
         {
           "pageId": "ranking:labor-organization-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "large-beef-farm-count",
+      "pageId": null,
+      "title": "肉用牛を200頭以上飼う農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884088",
+          "filters": {
+            "cdCat02": "022"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884088",
+          "cdCat02": "022"
+        },
+        "ops": {
+          "areaTables": "beef-farms-by-size"
+        },
+        "derived": true,
+        "configHash": "7954adb4868684c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-beef-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "large-dairy-farm-cattle-count",
+      "pageId": null,
+      "title": "乳牛を100頭以上飼う酪農家の乳牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884032",
+          "filters": {
+            "cdCat02": "019"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884032",
+          "cdCat02": "019"
+        },
+        "ops": {
+          "areaTables": "dairy-cattle-by-size"
+        },
+        "derived": true,
+        "configHash": "cefbdd1689d7f629"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-dairy-farm-cattle-count",
           "kind": "ranking"
         }
       ],
@@ -23136,6 +23444,41 @@
       "themes": []
     },
     {
+      "metricKey": "six-row-barley-crop-situation-index",
+      "pageId": null,
+      "title": "六条大麦の作況指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999634",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999634",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-six-row-barley"
+        },
+        "derived": true,
+        "configHash": "c4dc3b513f1d03a4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:six-row-barley-crop-situation-index",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "soba-udon-restaurant-sales",
       "pageId": null,
       "title": "そば・うどん屋の年間売上高",
@@ -23483,6 +23826,26 @@
             "cdCat01": "100",
             "cdCat02": "140"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "004"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ]
         }
       ],
       "recipe": {
@@ -23492,8 +23855,35 @@
           "cdCat01": "100",
           "cdCat02": "140"
         },
-        "derived": false,
-        "configHash": "c197528429497a6f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "004"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c7bbe7393f1ab622"
       },
       "dependencies": [],
       "normalizationDependencies": [],

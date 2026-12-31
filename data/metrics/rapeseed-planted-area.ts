@@ -206,6 +206,44 @@ export const rapeseedPlantedArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003050538"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1969,
+        1970,
+        1971,
+        1972,
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1979,
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002000658",
+        "cdCat02": "1001",
+        "areaTables": "crop-harvest-rapeseed",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002000658"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -213,6 +251,27 @@ export const rapeseedPlantedArea: MetricConfig = {
   ],
   "years": {
     "years": [
+      1958,
+      1959,
+      1960,
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970,
+      1971,
+      1972,
+      1973,
+      1974,
+      1975,
+      1976,
+      1977,
+      1979,
       2010,
       2011,
       2012,
@@ -223,6 +282,7 @@ export const rapeseedPlantedArea: MetricConfig = {
       2017,
       2018,
       2019,
+      2020,
       2021,
       2022,
       2023,

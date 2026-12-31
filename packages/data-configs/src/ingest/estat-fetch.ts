@@ -4,6 +4,7 @@ import { combineLinear, ratioPercent, round1, sumMembers, toEstatValue } from ".
 import type { SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
 import { fetchEstatAreaAxis } from "./area-axis-fetch.js";
+import { fetchEstatAreaTables } from "./area-tables.js";
 import { ESTAT_API, ESTAT_ENDPOINTS } from "../../../estat-api/src/ingest";
 import { executeWithRetry } from "../../../estat-api/src/core/utils/retry";
 
@@ -266,6 +267,9 @@ export async function fetchEstatData(
   }
   if (config.axisSum && config.axisSum.codes.length > 0) {
     return fetchEstatAxisSum(appId, config, config.axisSum);
+  }
+  if (config.areaTables) {
+    return fetchEstatAreaTables(config, config.areaTables, (statsDataId) => fetchEstatData(appId, { kind: "estat", statsDataId }));
   }
   if (config.areaAxis) {
     return fetchEstatAreaAxis(appId, config, config.areaAxis);

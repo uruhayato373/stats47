@@ -8071,6 +8071,63 @@
           "years": [
             2009
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000020",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ]
         }
       ],
       "recipe": {
@@ -8125,11 +8182,71 @@
                 "statsDataId": "0003050351",
                 "cdCat01": "003"
               }
+            },
+            {
+              "years": [
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0002000020",
+                "cdCat02": "1003"
+              },
+              "areaTables": "crop-harvest-forage-corn",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "f50cff77b572bb36"
+        "configHash": "c9d33270b1ae5763"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12142,6 +12259,27 @@
           "years": [
             2006
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000500",
+          "filters": {
+            "cdCat02": "1004"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1968,
+            1969,
+            1970,
+            1994,
+            1997,
+            2000,
+            2003,
+            2018
+          ]
         }
       ],
       "recipe": {
@@ -12191,11 +12329,35 @@
                 "statsDataId": "0003008517",
                 "cdCat01": "004"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1968,
+                1969,
+                1970,
+                1994,
+                1997,
+                2000,
+                2003,
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0002000500",
+                "cdCat02": "1004"
+              },
+              "areaTables": "crop-harvest-konjac",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "67ed6c19919691d2"
+        "configHash": "cc24cc7934987b14"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14281,6 +14443,41 @@
       "consumers": [
         {
           "pageId": "ranking:municipality-under-10000-population-ratio",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "naked-barley-crop-situation-index",
+      "pageId": null,
+      "title": "はだか麦の作況指数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999756",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999756",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-naked-barley"
+        },
+        "derived": true,
+        "configHash": "06c96dee261e1c9d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:naked-barley-crop-situation-index",
           "kind": "ranking"
         }
       ],
@@ -17343,6 +17540,30 @@
             "cdCat01": "120",
             "cdCat02": "460"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "004"
+          },
+          "years": [
+            1980,
+            1982,
+            1985,
+            1988,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -17352,8 +17573,39 @@
           "cdCat01": "120",
           "cdCat02": "460"
         },
-        "derived": false,
-        "configHash": "d3199a8fc0f8e2e8"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1980,
+                1982,
+                1985,
+                1988,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "004"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6af2835763c4b692"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20360,6 +20612,49 @@
           "years": [
             2009
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000081",
+          "filters": {
+            "cdCat02": "1002"
+          },
+          "years": [
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007
+          ]
         }
       ],
       "recipe": {
@@ -20414,11 +20709,57 @@
                 "statsDataId": "0003050352",
                 "cdCat01": "002"
               }
+            },
+            {
+              "years": [
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0002000081",
+                "cdCat02": "1002"
+              },
+              "areaTables": "crop-harvest-sorghum",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "8d946d957d4ed980"
+        "configHash": "1f271d766626046d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

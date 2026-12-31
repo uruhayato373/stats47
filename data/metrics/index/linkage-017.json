@@ -1344,6 +1344,41 @@
       "themes": []
     },
     {
+      "metricKey": "beef-japanese-bull-steer-count",
+      "pageId": null,
+      "title": "肉用種のおす牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "033"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884152",
+          "cdCat02": "033"
+        },
+        "ops": {
+          "areaTables": "beef-cattle"
+        },
+        "derived": true,
+        "configHash": "ebf6f8027398aad5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-japanese-bull-steer-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "below-minimum-floor-area-standard-ratio-senior-member",
       "pageId": "ranking:below-minimum-floor-area-standard-ratio-senior-member",
       "title": "高齢者のいる世帯で住まいが狭い割合",
@@ -4099,6 +4134,23 @@
             "cdCat01": "100",
             "cdCat02": "510"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "009"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997
+          ]
         }
       ],
       "recipe": {
@@ -4108,8 +4160,32 @@
           "cdCat01": "100",
           "cdCat02": "510"
         },
-        "derived": false,
-        "configHash": "641c69794ace9ede"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "009"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3a2be149514bc88a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

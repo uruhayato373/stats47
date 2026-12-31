@@ -232,6 +232,71 @@
           "years": [
             2007
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000317",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1948,
+            1949,
+            1950,
+            1951,
+            1952,
+            1953,
+            1954,
+            1955,
+            1956,
+            1957,
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003
+          ]
         }
       ],
       "recipe": {
@@ -372,11 +437,79 @@
                 "statsDataId": "0003023339",
                 "cdCat01": "01"
               }
+            },
+            {
+              "years": [
+                1948,
+                1949,
+                1950,
+                1951,
+                1952,
+                1953,
+                1954,
+                1955,
+                1956,
+                1957,
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0002000317",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-adzuki-bean",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "dd74ef8616b09979"
+        "configHash": "cca1e0cfdc2845ee"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8865,6 +8998,23 @@
             "cdCat01": "100",
             "cdCat02": "570"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "015"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997
+          ]
         }
       ],
       "recipe": {
@@ -8874,8 +9024,32 @@
           "cdCat01": "100",
           "cdCat02": "570"
         },
-        "derived": false,
-        "configHash": "d4442683508139e0"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "015"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "395c893cddde9197"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14693,6 +14867,41 @@
         },
         {
           "pageId": "ranking:laptop-pc-ownership-multi-person-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "large-pig-farm-count",
+      "pageId": null,
+      "title": "肥育豚を2,000頭以上飼う農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884338",
+          "filters": {
+            "cdCat02": "023"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884338",
+          "cdCat02": "023"
+        },
+        "ops": {
+          "areaTables": "pig-farms-by-size"
+        },
+        "derived": true,
+        "configHash": "9bd26a3b747c182c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-pig-farm-count",
           "kind": "ranking"
         }
       ],

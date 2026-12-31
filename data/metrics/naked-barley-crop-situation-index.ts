@@ -1,0 +1,70 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const nakedBarleyCropSituationIndex: MetricConfig = {
+  "key": "naked-barley-crop-situation-index",
+  "title": "はだか麦の作況指数",
+  "description": "その年のはだか麦の10a当たり収量を、平年を100として表した指数。",
+  "note": "100を下回ると平年より不作。値が無い県は、該当が無いか公表されていない。",
+  "unit": "指数",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0001999756",
+    "cdCat02": "1004",
+    "areaTables": "crop-harvest-naked-barley",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0001999756"
+  },
+  "denominator": "none",
+  "surveyId": "crop-statistics",
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      1948,
+      1949,
+      1950,
+      1951,
+      1952,
+      1953,
+      1954,
+      1955,
+      1956,
+      1957,
+      1958,
+      1959,
+      1960,
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1966,
+      1967,
+      1968,
+      1969,
+      1970,
+      1971,
+      1972,
+      2018,
+      2019,
+      2020
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

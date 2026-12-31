@@ -2586,6 +2586,41 @@
       "themes": []
     },
     {
+      "metricKey": "beef-carcass-production",
+      "pageId": null,
+      "title": "牛肉(枝肉)の生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882508",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882508",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaTables": "carcass-production"
+        },
+        "derived": true,
+        "configHash": "18514f84d5a2a3c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-carcass-production",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "beverage-tobacco-worker-count",
       "pageId": "ranking:beverage-tobacco-worker-count",
       "title": "飲料・たばこをつくる仕事の人の人数",
@@ -2922,6 +2957,45 @@
       "consumers": [
         {
           "pageId": "ranking:business-hotel-room-occupancy-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cactus-succulent-potted-shipment",
+      "pageId": null,
+      "title": "サボテン・多肉植物の出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "013"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896230",
+          "cdCat02": "001",
+          "cdCat03": "003",
+          "cdCat04": "013"
+        },
+        "ops": {
+          "areaTables": "potted-flowers"
+        },
+        "derived": true,
+        "configHash": "7a696c00cad4cb9b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cactus-succulent-potted-shipment",
           "kind": "ranking"
         }
       ],
@@ -5685,6 +5759,41 @@
       "consumers": [
         {
           "pageId": "ranking:debt-burden-school-future-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dedicated-tea-field-area",
+      "pageId": null,
+      "title": "茶だけを植えた畑の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883726",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883726",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "tea-field-area"
+        },
+        "derived": true,
+        "configHash": "7ddd8033303a5336"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dedicated-tea-field-area",
           "kind": "ranking"
         }
       ],
@@ -22532,6 +22641,30 @@
             "cdCat01": "100",
             "cdCat02": "170"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "007"
+          },
+          "years": [
+            1976,
+            1977,
+            1978,
+            1979,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
+          ]
         }
       ],
       "recipe": {
@@ -22541,8 +22674,39 @@
           "cdCat01": "100",
           "cdCat02": "170"
         },
-        "derived": false,
-        "configHash": "f16cd601fcef79ae"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1976,
+                1977,
+                1978,
+                1979,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "007"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f4b8206b589e2b14"
       },
       "dependencies": [],
       "normalizationDependencies": [],

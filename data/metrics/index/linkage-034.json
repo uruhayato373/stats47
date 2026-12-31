@@ -2600,6 +2600,30 @@
           "years": [
             2020
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "021"
+          },
+          "years": [
+            1987,
+            1988,
+            1989,
+            1991,
+            1992,
+            1993,
+            1994,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2019
+          ]
         }
       ],
       "recipe": {
@@ -2713,17 +2737,79 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1987,
+                1988,
+                1989,
+                1991,
+                1992,
+                1993,
+                1994,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001884152",
+                "cdCat02": "021"
+              },
+              "areaTables": "beef-cattle",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "fc2c4af52c637f36"
+        "configHash": "793b78f85d535fd3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:beef-breeding-cow-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "beef-japanese-cow-count",
+      "pageId": null,
+      "title": "肉用種のめす牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "010"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001884152",
+          "cdCat02": "010"
+        },
+        "ops": {
+          "areaTables": "beef-cattle"
+        },
+        "derived": true,
+        "configHash": "e1f3ce993fcd4ba6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:beef-japanese-cow-count",
           "kind": "ranking"
         }
       ],
@@ -5229,6 +5315,45 @@
       "themes": []
     },
     {
+      "metricKey": "chrysanthemum-potted-shipment",
+      "pageId": null,
+      "title": "鉢植えのきくの出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896230",
+          "cdCat02": "001",
+          "cdCat03": "003",
+          "cdCat04": "002"
+        },
+        "ops": {
+          "areaTables": "potted-flowers"
+        },
+        "derived": true,
+        "configHash": "61afeccaca979cd1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chrysanthemum-potted-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cinema-part-time-worker-rate",
       "pageId": null,
       "title": "映画館で働く人のうちパート・アルバイトの割合",
@@ -5356,6 +5481,45 @@
       "consumers": [
         {
           "pageId": "ranking:cinema-part-time-worker-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cineraria-potted-shipment",
+      "pageId": null,
+      "title": "シネラリア(鉢植え)の出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "006"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896230",
+          "cdCat02": "001",
+          "cdCat03": "003",
+          "cdCat04": "006"
+        },
+        "ops": {
+          "areaTables": "potted-flowers"
+        },
+        "derived": true,
+        "configHash": "e656843e50075d55"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cineraria-potted-shipment",
           "kind": "ranking"
         }
       ],
@@ -6863,6 +7027,41 @@
       "consumers": [
         {
           "pageId": "ranking:daikon-food-service-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dairy-calved-cow-count",
+      "pageId": null,
+      "title": "子を産んだことのある乳牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883914",
+          "filters": {
+            "cdCat02": "004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883914",
+          "cdCat02": "004"
+        },
+        "ops": {
+          "areaTables": "dairy-cattle"
+        },
+        "derived": true,
+        "configHash": "cdf906d4e037f34f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-calved-cow-count",
           "kind": "ranking"
         }
       ],
@@ -12134,6 +12333,41 @@
       "consumers": [
         {
           "pageId": "ranking:food-manufacturing-sulfur-oxide-emissions",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forage-oat-planted-area",
+      "pageId": null,
+      "title": "青刈りえん麦の作付面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002000142",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002000142",
+          "cdCat02": "1001"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-forage-oat"
+        },
+        "derived": true,
+        "configHash": "8839870edad5f9a1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forage-oat-planted-area",
           "kind": "ranking"
         }
       ],
@@ -17489,6 +17723,70 @@
           "years": [
             2010
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000378",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1948,
+            1949,
+            1950,
+            1951,
+            1952,
+            1953,
+            1954,
+            1955,
+            1956,
+            1957,
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            1978,
+            1979,
+            1980,
+            1981,
+            1982,
+            1983,
+            1984,
+            1985,
+            1986,
+            1987,
+            1988,
+            1989,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2011
+          ]
         }
       ],
       "recipe": {
@@ -17607,11 +17905,78 @@
                 "statsDataId": "0003050518",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1948,
+                1949,
+                1950,
+                1951,
+                1952,
+                1953,
+                1954,
+                1955,
+                1956,
+                1957,
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                1978,
+                1979,
+                1980,
+                1981,
+                1982,
+                1983,
+                1984,
+                1985,
+                1986,
+                1987,
+                1988,
+                1989,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0002000378",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-kidney-bean",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c84d66644d04fc07"
+        "configHash": "768d98482e91cf9b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21819,6 +22184,66 @@
       "themes": []
     },
     {
+      "metricKey": "paddy-sorghum-area",
+      "pageId": null,
+      "title": "田で作るソルゴーの面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883790",
+          "filters": {
+            "cdCat02": "009"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883854",
+          "filters": {
+            "cdCat02": "009"
+          },
+          "years": [
+            2017
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883790",
+          "cdCat02": "009"
+        },
+        "ops": {
+          "areaTables": "forage-crop-area-to-2016",
+          "supplements": [
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001883854",
+                "cdCat02": "009"
+              },
+              "areaTables": "forage-crop-area-to-2017",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e821a7236fb6573a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:paddy-sorghum-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pallet-shipment-value",
       "pageId": null,
       "title": "荷物用パレットの出荷額",
@@ -23949,6 +24374,36 @@
           "years": [
             2010
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000658",
+          "filters": {
+            "cdCat02": "1002"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1969,
+            1970,
+            1971,
+            1972,
+            1973,
+            1974,
+            1975,
+            1976,
+            1977,
+            2020
+          ]
         }
       ],
       "recipe": {
@@ -24095,11 +24550,44 @@
                 "statsDataId": "0003050538",
                 "cdCat01": "002"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1969,
+                1970,
+                1971,
+                1972,
+                1973,
+                1974,
+                1975,
+                1976,
+                1977,
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002000658",
+                "cdCat02": "1002"
+              },
+              "areaTables": "crop-harvest-rapeseed",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "1995a6a9218f295c"
+        "configHash": "b08587379171b4da"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -24713,6 +25201,41 @@
       "consumers": [
         {
           "pageId": "ranking:rural-settlement-green-tourism-activity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "rush-harvest-volume",
+      "pageId": null,
+      "title": "い草の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002000553",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002000553",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-rush"
+        },
+        "derived": true,
+        "configHash": "7bb77ab95aeb689c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rush-harvest-volume",
           "kind": "ranking"
         }
       ],

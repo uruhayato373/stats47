@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const broilerHoldings: MetricConfig = {
   "key": "broiler-holdings",
   "title": "ブロイラーの飼養戸数",
+  "subtitle": "畜産統計の調べ",
   "description": "肉用に育てる若鶏（ブロイラー）を飼養する飼養者の戸数。",
   "note": "調査年の2月1日現在。年間の出荷羽数が3,000羽以上の飼養者を対象にした調査。2024年の値では、飼養のない秋田・東京・神奈川・富山・石川・大阪は、順位に含まない。",
   "unit": "戸",

@@ -4137,6 +4137,41 @@
       "themes": []
     },
     {
+      "metricKey": "dairy-calf-only-farm-count",
+      "pageId": null,
+      "title": "育成中の乳牛だけを飼う農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883982",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883982",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "dairy-farms-by-size"
+        },
+        "derived": true,
+        "configHash": "4e665d8b07657450"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-calf-only-farm-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "data-broadcasting-participation-use-household-rate",
       "pageId": null,
       "title": "データ放送でクイズなどの番組に参加する世帯の割合",
@@ -18508,6 +18543,30 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "008"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2010,
+            2013
+          ]
         }
       ],
       "recipe": {
@@ -18562,11 +18621,38 @@
                 "statsDataId": "0003214405",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "008"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "feafcc0ffc063448"
+        "configHash": "53cbce643831f1df"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -24844,6 +24930,41 @@
       "consumers": [
         {
           "pageId": "ranking:tuna-fishery-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "ume-orchard-area",
+      "pageId": null,
+      "title": "梅の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883662",
+          "filters": {
+            "cdCat02": "015"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883662",
+          "cdCat02": "015"
+        },
+        "ops": {
+          "areaTables": "fruit-orchard-area"
+        },
+        "derived": true,
+        "configHash": "79ac0e3fe82a98fa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:ume-orchard-area",
           "kind": "ranking"
         }
       ],

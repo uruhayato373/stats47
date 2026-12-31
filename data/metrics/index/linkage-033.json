@@ -8000,6 +8000,33 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "014"
+          },
+          "years": [
+            1980,
+            1981,
+            1982,
+            1985,
+            1988,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001,
+            2010,
+            2013
+          ]
         }
       ],
       "recipe": {
@@ -8054,11 +8081,41 @@
                 "statsDataId": "0003214444",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1980,
+                1981,
+                1982,
+                1985,
+                1988,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001,
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "014"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "79fa75d6760b26dd"
+        "configHash": "9a019722ab61b839"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9580,6 +9637,18 @@
             "cdCat01": "100",
             "cdCat02": "190"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "009"
+          },
+          "years": [
+            2002
+          ]
         }
       ],
       "recipe": {
@@ -9589,8 +9658,27 @@
           "cdCat01": "100",
           "cdCat02": "190"
         },
-        "derived": false,
-        "configHash": "ad33a94327750be0"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "009"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3d64f31ae84efdf1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9614,6 +9702,23 @@
             "cdCat01": "110",
             "cdCat02": "170"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "009"
+          },
+          "years": [
+            1981,
+            1982,
+            1985,
+            1988,
+            1990,
+            1991
+          ]
         }
       ],
       "recipe": {
@@ -9623,14 +9728,75 @@
           "cdCat01": "110",
           "cdCat02": "170"
         },
-        "derived": false,
-        "configHash": "2c818a6504ec79ea"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1981,
+                1982,
+                1985,
+                1988,
+                1990,
+                1991
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "009"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "dc7b841de270cd38"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:gentian-cut-flower-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "gladiolus-bulb-grower-count",
+      "pageId": null,
+      "title": "グラジオラスの球根を栽培する農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896173",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896173",
+          "cdCat02": "001",
+          "cdCat03": "004"
+        },
+        "ops": {
+          "areaTables": "flower-bulbs"
+        },
+        "derived": true,
+        "configHash": "b8309f9f04135ce6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gladiolus-bulb-grower-count",
           "kind": "ranking"
         }
       ],
@@ -10803,6 +10969,41 @@
         },
         {
           "pageId": "ranking:home-visit-bathing-office-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "horse-slaughter-count",
+      "pageId": null,
+      "title": "馬のと畜頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882460",
+          "filters": {
+            "cdCat02": "030"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882460",
+          "cdCat02": "030"
+        },
+        "ops": {
+          "areaTables": "livestock-slaughter"
+        },
+        "derived": true,
+        "configHash": "9acfec215687fa46"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:horse-slaughter-count",
           "kind": "ranking"
         }
       ],

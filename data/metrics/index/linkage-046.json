@@ -2874,6 +2874,21 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001882460",
+          "filters": {
+            "cdCat02": "025"
+          },
+          "years": [
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -2991,11 +3006,29 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001882460",
+                "cdCat02": "025"
+              },
+              "areaTables": "livestock-slaughter",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "346d467667c0969d"
+        "configHash": "7bc1ee3f8d273286"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5512,6 +5545,41 @@
       "consumers": [
         {
           "pageId": "ranking:dairy-cow-agricultural-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "dairy-uncalved-heifer-count",
+      "pageId": null,
+      "title": "2歳以上で子を産んでいない乳牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883914",
+          "filters": {
+            "cdCat02": "007"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883914",
+          "cdCat02": "007"
+        },
+        "ops": {
+          "areaTables": "dairy-cattle"
+        },
+        "derived": true,
+        "configHash": "101c1283b9a4f566"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-uncalved-heifer-count",
           "kind": "ranking"
         }
       ],
@@ -14609,6 +14677,43 @@
       "consumers": [
         {
           "pageId": "ranking:light-oil-delivery-tax-grant-municipal",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "lily-bulb-shipment",
+      "pageId": null,
+      "title": "ゆりの球根の出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896173",
+          "filters": {
+            "cdCat02": "003",
+            "cdCat03": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896173",
+          "cdCat02": "003",
+          "cdCat03": "002"
+        },
+        "ops": {
+          "areaTables": "flower-bulbs"
+        },
+        "derived": true,
+        "configHash": "c071a257aac5062e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lily-bulb-shipment",
           "kind": "ranking"
         }
       ],

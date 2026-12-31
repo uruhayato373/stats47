@@ -386,6 +386,9 @@
                       }
                     ]
                   },
+                  "areaTables": {
+                    "type": "string"
+                  },
                   "areaRemap": {
                     "enum": [
                       "kakei-capital-city",
@@ -594,6 +597,9 @@
                               "additionalProperties": false
                             }
                           ]
+                        },
+                        "areaTables": {
+                          "type": "string"
                         },
                         "axisSum": {
                           "type": "object",

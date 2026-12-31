@@ -16,6 +16,27 @@ export const gerberaCutFlowerArea: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313730"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896096",
+        "cdCat02": "001",
+        "cdCat03": "002",
+        "cdCat04": "013",
+        "areaTables": "cut-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896096"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -27,7 +48,7 @@ export const gerberaCutFlowerArea: MetricConfig = {
   ],
   "years": {
     "from": 2002,
-    "to": 2002
+    "to": 2003
   },
   "yearFormat": "calendar",
   "visualization": {

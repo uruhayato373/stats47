@@ -1544,6 +1544,41 @@
       "themes": []
     },
     {
+      "metricKey": "barley-yield-per-10a",
+      "pageId": null,
+      "title": "大麦の10a当たり収量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999695",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999695",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-barley"
+        },
+        "derived": true,
+        "configHash": "f1cfc0f8a48c1dcb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:barley-yield-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bathhouse-soot-dust-emissions",
       "pageId": "ranking:bathhouse-soot-dust-emissions",
       "title": "浴場業から出るばいじんの量",
@@ -3090,6 +3125,45 @@
       "consumers": [
         {
           "pageId": "ranking:chinese-restaurant-establishments-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "chrysanthemum-cut-flower-grower-count",
+      "pageId": null,
+      "title": "きく(切り花)を栽培する農家の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896096",
+          "cdCat02": "001",
+          "cdCat03": "001",
+          "cdCat04": "002"
+        },
+        "ops": {
+          "areaTables": "cut-flowers"
+        },
+        "derived": true,
+        "configHash": "69b7222cc387da4f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:chrysanthemum-cut-flower-grower-count",
           "kind": "ranking"
         }
       ],
@@ -10042,6 +10116,41 @@
       "themes": []
     },
     {
+      "metricKey": "hassaku-orchard-area",
+      "pageId": null,
+      "title": "はっさくの栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883662",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883662",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaTables": "fruit-orchard-area"
+        },
+        "derived": true,
+        "configHash": "23030fb202ecdf61"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hassaku-orchard-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "health-checkup-heart-disease-history-rate",
       "pageId": "ranking:health-checkup-heart-disease-history-rate",
       "title": "心臓病の既往がある人の割合",
@@ -12308,6 +12417,29 @@
           "years": [
             2023
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "008"
+          },
+          "years": [
+            1999,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013
+          ]
         }
       ],
       "recipe": {
@@ -12347,11 +12479,37 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1999,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001884152",
+                "cdCat02": "008"
+              },
+              "areaTables": "beef-cattle",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "3897bc19f8ac9856"
+        "configHash": "9d864fed587f1dc6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18706,6 +18864,37 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "001"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001,
+            2005,
+            2006,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -18760,11 +18949,45 @@
                 "statsDataId": "0003214424",
                 "cdCat01": "001"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001,
+                2005,
+                2006,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "001"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "53560c68ec9748b3"
+        "configHash": "5e2548bc7d9e21af"
       },
       "dependencies": [],
       "normalizationDependencies": [],

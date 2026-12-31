@@ -1696,6 +1696,41 @@
       "themes": []
     },
     {
+      "metricKey": "broiler-count-distribution-survey",
+      "pageId": null,
+      "title": "ブロイラーの飼養羽数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882625",
+          "filters": {
+            "cdCat02": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882625",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaTables": "broiler-farms"
+        },
+        "derived": true,
+        "configHash": "0448eff6fa6547c5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:broiler-count-distribution-survey",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "building-cleaner-count",
       "pageId": "ranking:building-cleaner-count",
       "title": "ビル・建物の清掃員の人数",
@@ -8898,6 +8933,34 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "014"
+          },
+          "years": [
+            1980,
+            1981,
+            1982,
+            1985,
+            1988,
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001,
+            2010,
+            2013,
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -8930,17 +8993,83 @@
                 "cdCat01": "160",
                 "cdCat02": "560"
               }
+            },
+            {
+              "years": [
+                1980,
+                1981,
+                1982,
+                1985,
+                1988,
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001,
+                2010,
+                2013,
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "014"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "606c3c0a86e38641"
+        "configHash": "e44192d8b0cfa7db"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:foliage-plant-potted-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "forage-oat-harvest-volume",
+      "pageId": null,
+      "title": "青刈りえん麦の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0002000142",
+          "filters": {
+            "cdCat02": "1003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0002000142",
+          "cdCat02": "1003"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-forage-oat"
+        },
+        "derived": true,
+        "configHash": "d4c9c31407462477"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:forage-oat-harvest-volume",
           "kind": "ranking"
         }
       ],
@@ -25039,6 +25168,41 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-participation-rate-international-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wagyu-carcass-production",
+      "pageId": null,
+      "title": "和牛(枝肉)の生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882508",
+          "filters": {
+            "cdCat02": "004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882508",
+          "cdCat02": "004"
+        },
+        "ops": {
+          "areaTables": "carcass-production"
+        },
+        "derived": true,
+        "configHash": "aac99b0f01664c3a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wagyu-carcass-production",
           "kind": "ranking"
         }
       ],

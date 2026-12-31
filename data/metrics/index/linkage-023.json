@@ -1238,6 +1238,23 @@
             "cdCat01": "100",
             "cdCat02": "470"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "005"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997
+          ]
         }
       ],
       "recipe": {
@@ -1247,8 +1264,32 @@
           "cdCat01": "100",
           "cdCat02": "470"
         },
-        "derived": false,
-        "configHash": "848b27a6edbb32bd"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "005"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "c0a40a38935c0ecb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4281,6 +4322,41 @@
       "consumers": [
         {
           "pageId": "ranking:criminal-case-indictment-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "cultivated-land-levee-area",
+      "pageId": null,
+      "title": "田畑のけい畔の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883342",
+          "filters": {
+            "cdCat02": "003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883342",
+          "cdCat02": "003"
+        },
+        "ops": {
+          "areaTables": "farmland-levee-area"
+        },
+        "derived": true,
+        "configHash": "f72bcd8866b5b11b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:cultivated-land-levee-area",
           "kind": "ranking"
         }
       ],
@@ -22476,6 +22552,31 @@
             2003,
             2004
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "003"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2010,
+            2013
+          ]
         }
       ],
       "recipe": {
@@ -22517,11 +22618,39 @@
                 "cdCat01": "160",
                 "cdCat02": "120"
               }
+            },
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2010,
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "003"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "fd533aeefd3907c5"
+        "configHash": "abfc7fd93871a754"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -24475,6 +24604,41 @@
         },
         {
           "pageId": "ranking:vocational-school-education-cost-per-student",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "wagyu-cow-shipment-count",
+      "pageId": null,
+      "title": "めす和牛の出荷頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882091",
+          "filters": {
+            "cdCat02": "005"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882091",
+          "cdCat02": "005"
+        },
+        "ops": {
+          "areaTables": "livestock-shipments"
+        },
+        "derived": true,
+        "configHash": "8517fe17d232cb98"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:wagyu-cow-shipment-count",
           "kind": "ranking"
         }
       ],

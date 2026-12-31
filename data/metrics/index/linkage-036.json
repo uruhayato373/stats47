@@ -5182,6 +5182,26 @@
             "cdCat01": "160",
             "cdCat02": "510"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "003",
+            "cdCat04": "009"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1997,
+            1999,
+            2000,
+            2001
+          ]
         }
       ],
       "recipe": {
@@ -5191,8 +5211,35 @@
           "cdCat01": "160",
           "cdCat02": "510"
         },
-        "derived": false,
-        "configHash": "11dd14ff367f5c0c"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1997,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "003",
+                "cdCat04": "009"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b2b565fc0364e98f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12361,6 +12408,25 @@
             "cdCat01": "100",
             "cdCat02": "240"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "014"
+          },
+          "years": [
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1996,
+            1997,
+            1998
+          ]
         }
       ],
       "recipe": {
@@ -12370,8 +12436,34 @@
           "cdCat01": "100",
           "cdCat02": "240"
         },
-        "derived": false,
-        "configHash": "6662b89f4b6afc74"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1996,
+                1997,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "014"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5ccc8af5a41a2d34"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16246,6 +16338,41 @@
       "themes": []
     },
     {
+      "metricKey": "plum-orchard-area",
+      "pageId": null,
+      "title": "すももの栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883662",
+          "filters": {
+            "cdCat02": "013"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883662",
+          "cdCat02": "013"
+        },
+        "ops": {
+          "areaTables": "fruit-orchard-area"
+        },
+        "derived": true,
+        "configHash": "c72f6d85f8508f70"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:plum-orchard-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "pollution-complaints-source-road-count",
       "pageId": null,
       "title": "道路が発生源の公害苦情の件数",
@@ -19152,6 +19279,41 @@
       "themes": []
     },
     {
+      "metricKey": "rice-normal-yield-per-10a",
+      "pageId": null,
+      "title": "水稲の10a当たり平年収量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999241",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999241",
+          "cdCat02": "1002"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-paddy-rice"
+        },
+        "derived": true,
+        "configHash": "cc6feb2050d5349b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:rice-normal-yield-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "ritual-goods-tombstone-consumption-expenditure",
       "pageId": "ranking:ritual-goods-tombstone-consumption-expenditure",
       "title": "祭具・墓石消費支出額",
@@ -21119,6 +21281,56 @@
           "years": [
             2020
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000606",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1980,
+            1983,
+            1986,
+            1989,
+            1992,
+            1995,
+            1998,
+            2001,
+            2002,
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001883598",
+          "filters": {
+            "cdCat02": "001"
+          },
+          "years": [
+            1985,
+            1987,
+            1988,
+            1990,
+            1991,
+            1993,
+            1994,
+            1996,
+            1997,
+            1999,
+            2000
+          ]
         }
       ],
       "recipe": {
@@ -21329,11 +21541,67 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1980,
+                1983,
+                1986,
+                1989,
+                1992,
+                1995,
+                1998,
+                2001,
+                2002,
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0002000606",
+                "cdCat02": "1001"
+              },
+              "areaTables": "crop-harvest-soba",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1985,
+                1987,
+                1988,
+                1990,
+                1991,
+                1993,
+                1994,
+                1996,
+                1997,
+                1999,
+                2000
+              ],
+              "estatParams": {
+                "statsDataId": "0001883598",
+                "cdCat02": "001"
+              },
+              "areaTables": "soba-planted-area",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "3632db6e4f68b52d"
+        "configHash": "dc9e303fe56622c2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -24205,6 +24473,41 @@
       "consumers": [
         {
           "pageId": "ranking:university-count-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "upland-rice-harvest-volume",
+      "pageId": null,
+      "title": "陸稲の収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001999302",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001999302",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaTables": "crop-harvest-upland-rice"
+        },
+        "derived": true,
+        "configHash": "115c27564cfc1db5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:upland-rice-harvest-volume",
           "kind": "ranking"
         }
       ],

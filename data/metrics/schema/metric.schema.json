@@ -421,6 +421,9 @@
                 }
               ]
             },
+            "areaTables": {
+              "type": "string"
+            },
             "areaRemap": {
               "enum": [
                 "capital-city-code",
@@ -918,6 +921,9 @@
             }
           ]
         },
+        "areaTables": {
+          "type": "string"
+        },
         "areaRemap": {
           "enum": [
             "capital-city-code",
@@ -1145,6 +1151,9 @@
                         "additionalProperties": false
                       }
                     ]
+                  },
+                  "areaTables": {
+                    "type": "string"
                   },
                   "axisSum": {
                     "type": "object",

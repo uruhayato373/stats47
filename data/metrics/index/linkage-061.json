@@ -377,6 +377,28 @@
           "years": [
             2019
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001884152",
+          "filters": {
+            "cdCat02": "005"
+          },
+          "years": [
+            1987,
+            1988,
+            1989,
+            1991,
+            1992,
+            1993,
+            1994,
+            1996,
+            1997,
+            1998,
+            1999,
+            2001,
+            2002
+          ]
         }
       ],
       "recipe": {
@@ -503,11 +525,36 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                1987,
+                1988,
+                1989,
+                1991,
+                1992,
+                1993,
+                1994,
+                1996,
+                1997,
+                1998,
+                1999,
+                2001,
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0001884152",
+                "cdCat02": "005"
+              },
+              "areaTables": "beef-cattle",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "88409d7d94c7193a"
+        "configHash": "8fa042b2b93d2c65"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -961,6 +1008,20 @@
             "cdCat01": "100",
             "cdCat02": "550"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896230",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "001",
+            "cdCat04": "013"
+          },
+          "years": [
+            1991,
+            1994,
+            1997
+          ]
         }
       ],
       "recipe": {
@@ -970,8 +1031,29 @@
           "cdCat01": "100",
           "cdCat02": "550"
         },
-        "derived": false,
-        "configHash": "222f30adf7a2ca12"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1991,
+                1994,
+                1997
+              ],
+              "estatParams": {
+                "statsDataId": "0001896230",
+                "cdCat02": "001",
+                "cdCat03": "001",
+                "cdCat04": "013"
+              },
+              "areaTables": "potted-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "87faafd061aa893b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10285,6 +10367,18 @@
             "cdCat01": "110",
             "cdCat02": "230"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "013"
+          },
+          "years": [
+            2003
+          ]
         }
       ],
       "recipe": {
@@ -10294,8 +10388,27 @@
           "cdCat01": "110",
           "cdCat02": "230"
         },
-        "derived": false,
-        "configHash": "a748c2a90ea7f952"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "013"
+              },
+              "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "80df0ee76e2faea8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10418,6 +10531,41 @@
       "consumers": [
         {
           "pageId": "ranking:glaucoma-patient-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "goat-slaughter-count",
+      "pageId": null,
+      "title": "やぎのと畜頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001882460",
+          "filters": {
+            "cdCat02": "034"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001882460",
+          "cdCat02": "034"
+        },
+        "ops": {
+          "areaTables": "livestock-slaughter"
+        },
+        "derived": true,
+        "configHash": "4a60c7d5b054b35a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:goat-slaughter-count",
           "kind": "ranking"
         }
       ],
@@ -13582,6 +13730,47 @@
           "years": [
             2006
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002000378",
+          "filters": {
+            "cdCat02": "1002"
+          },
+          "years": [
+            1948,
+            1949,
+            1950,
+            1951,
+            1952,
+            1953,
+            1954,
+            1955,
+            1956,
+            1957,
+            1958,
+            1959,
+            1960,
+            1961,
+            1962,
+            1963,
+            1964,
+            1965,
+            1966,
+            1967,
+            1968,
+            1982,
+            1985,
+            1988,
+            1991,
+            1995,
+            1998,
+            2001,
+            2003,
+            2009,
+            2012,
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -13617,11 +13806,55 @@
                 "statsDataId": "0003008491",
                 "cdCat01": "002"
               }
+            },
+            {
+              "years": [
+                1948,
+                1949,
+                1950,
+                1951,
+                1952,
+                1953,
+                1954,
+                1955,
+                1956,
+                1957,
+                1958,
+                1959,
+                1960,
+                1961,
+                1962,
+                1963,
+                1964,
+                1965,
+                1966,
+                1967,
+                1968,
+                1982,
+                1985,
+                1988,
+                1991,
+                1995,
+                1998,
+                2001,
+                2003,
+                2009,
+                2012,
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0002000378",
+                "cdCat02": "1002"
+              },
+              "areaTables": "crop-harvest-kidney-bean",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "cf74d6c040792973"
+        "configHash": "f1d5d3af1c0fd81c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
