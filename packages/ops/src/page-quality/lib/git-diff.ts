@@ -6,6 +6,7 @@ function readGitPaths(args: string[]): string[] {
   const out = execFileSync("git", args, {
     cwd: PROJECT_ROOT,
     encoding: "utf-8",
+    maxBuffer: 64 * 1024 * 1024,
   });
   return out.split("\0").map((line) => line.trim()).filter(Boolean);
 }

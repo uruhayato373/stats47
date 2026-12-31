@@ -53,7 +53,7 @@ function listNodeTests() {
 }
 
 function changedSinceRemote() {
-  const git = (args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8" }).trim();
+  const git = (args) => execFileSync("git", args, { cwd: ROOT, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 }).trim();
   const base = git(["merge-base", "HEAD", "origin/develop"]);
   return git(["diff", "--name-only", base, "HEAD"]).split("\n").filter(Boolean);
 }

@@ -565,7 +565,9 @@ async function main() {
 
   // ★並列。1 つ落ちても他を止めない (まとめて出すのが本スクリプトの目的)。
   // Collect every failure while bounding local peak memory, including PR gates.
-  const concurrency = process.env.CI && !commitStatic ? gates.length : 2;
+  // CI は 8 本ずつ。指標が 1.9 万件になり 1 本が 0.5GB 近く使うので、72 本を同時に走らせると
+  // 実行機 (16GB) に途中で止められた (2026-12-31 run 52908033401、exit 143)。
+  const concurrency = process.env.CI && !commitStatic ? 8 : 2;
   const results = await runGates(gates, all, concurrency);
 
   const failed = [];
