@@ -13204,7 +13204,7 @@
     },
     {
       "metricKey": "ja-rice-sales-value",
-      "pageId": null,
+      "pageId": "ranking:ja-rice-sales-value",
       "title": "農協の米の販売取扱高",
       "sources": [
         {
@@ -13342,7 +13342,7 @@
     },
     {
       "metricKey": "japanese-instruction-students-elementary",
-      "pageId": null,
+      "pageId": "ranking:japanese-instruction-students-elementary",
       "title": "日本語の指導が必要な小学生数",
       "sources": [
         {
@@ -13387,7 +13387,7 @@
     },
     {
       "metricKey": "japanese-pear-agricultural-output-value",
-      "pageId": null,
+      "pageId": "ranking:japanese-pear-agricultural-output-value",
       "title": "日本なしの農業産出額",
       "sources": [
         {
@@ -13596,7 +13596,7 @@
     },
     {
       "metricKey": "japanese-pear-nijisseiki-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:japanese-pear-nijisseiki-shipment-volume",
       "title": "二十世紀(日本なし)の出荷量",
       "sources": [
         {
@@ -13730,7 +13730,7 @@
     },
     {
       "metricKey": "job-placements-aged-45-plus",
-      "pageId": null,
+      "pageId": "ranking:job-placements-aged-45-plus",
       "title": "中高年（45歳以上）の就職件数",
       "sources": [
         {
@@ -14169,7 +14169,7 @@
     },
     {
       "metricKey": "land-owner-name-address-change-registration-count",
-      "pageId": null,
+      "pageId": "ranking:land-owner-name-address-change-registration-count",
       "title": "土地の所有者の住所・氏名の変更登記の件数",
       "sources": [
         {
@@ -14211,7 +14211,7 @@
     },
     {
       "metricKey": "library-ramp-rate",
-      "pageId": null,
+      "pageId": "ranking:library-ramp-rate",
       "title": "スロープがある図書館の割合",
       "sources": [
         {
@@ -14335,7 +14335,7 @@
     },
     {
       "metricKey": "life-threatening-inpatient-rate",
-      "pageId": null,
+      "pageId": "ranking:life-threatening-inpatient-rate",
       "title": "生命の危険がある入院患者の割合",
       "sources": [
         {
@@ -14379,7 +14379,7 @@
     },
     {
       "metricKey": "limb-orthopedic-surgery-postoperative-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:limb-orthopedic-surgery-postoperative-length-of-stay",
       "title": "手足や体幹の骨・筋肉の手術の手術後の平均在院日数",
       "sources": [
         {
@@ -14477,7 +14477,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-beef-cattle-insured-amount",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-beef-cattle-insured-amount",
       "title": "肉用牛の死亡に備える家畜共済の補償の限度額",
       "sources": [
         {
@@ -14551,7 +14551,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-medical-case-count",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-medical-case-count",
       "title": "家畜共済の対象になった家畜の病気・けがの件数",
       "sources": [
         {
@@ -14614,7 +14614,7 @@
     },
     {
       "metricKey": "local-consumption-tax-revenue-prefecture",
-      "pageId": null,
+      "pageId": "ranking:local-consumption-tax-revenue-prefecture",
       "title": "地方消費税の収入額",
       "sources": [
         {
@@ -14652,7 +14652,7 @@
     },
     {
       "metricKey": "lumber-hikiwari-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:lumber-hikiwari-producer-establishment-count",
       "title": "製材の細い角材（ひき割類）の生産事業所数",
       "sources": [
         {
@@ -14900,7 +14900,7 @@
     },
     {
       "metricKey": "male-non-regular-employment-rate",
-      "pageId": null,
+      "pageId": "ranking:male-non-regular-employment-rate",
       "title": "男性の非正規雇用の割合",
       "sources": [
         {
@@ -15016,7 +15016,7 @@
     },
     {
       "metricKey": "male-regular-employee-income-5m-yen-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:male-regular-employee-income-5m-yen-plus-rate",
       "title": "年収500万円以上の男性正社員の割合",
       "sources": [
         {
@@ -15197,7 +15197,7 @@
     },
     {
       "metricKey": "manufactured-food-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:manufactured-food-seaborne-cargo",
       "title": "製造食品の海上出入貨物量",
       "sources": [
         {
@@ -15242,7 +15242,7 @@
     },
     {
       "metricKey": "medical-expense-per-day-outpatient",
-      "pageId": null,
+      "pageId": "ranking:medical-expense-per-day-outpatient",
       "title": "通院の1日当たり医療費",
       "sources": [
         {
@@ -15276,7 +15276,7 @@
     },
     {
       "metricKey": "metal-mold-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:metal-mold-manufacturing-industry-employee-count",
       "title": "金属用の金型と部品の製造業の従業者数",
       "sources": [
         {
@@ -15509,7 +15509,7 @@
     },
     {
       "metricKey": "metal-shelf-cabinet-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:metal-shelf-cabinet-producer-establishment-count",
       "title": "金属製の棚・戸棚の生産事業所数",
       "sources": [
         {
@@ -15757,7 +15757,7 @@
     },
     {
       "metricKey": "mitsuba-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:mitsuba-shipment-volume",
       "title": "みつばの出荷量",
       "sources": [
         {
@@ -15887,7 +15887,7 @@
     },
     {
       "metricKey": "mobile-only-internet-user-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-only-internet-user-rate",
       "title": "携帯端末だけでインターネットを使う人の割合",
       "sources": [
         {
@@ -16153,7 +16153,7 @@
     },
     {
       "metricKey": "monthly-rent-recent-movers",
-      "pageId": null,
+      "pageId": "ranking:monthly-rent-recent-movers",
       "title": "入居して間もない借家の家賃",
       "sources": [
         {
@@ -16216,7 +16216,7 @@
     },
     {
       "metricKey": "mounted-circuit-board-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:mounted-circuit-board-manufacturing-industry-employee-count",
       "title": "電子回路実装基板製造業の従業者数",
       "sources": [
         {
@@ -16449,7 +16449,7 @@
     },
     {
       "metricKey": "movie-theater-films-screened",
-      "pageId": null,
+      "pageId": "ranking:movie-theater-films-screened",
       "title": "映画館の年間公開本数",
       "sources": [
         {

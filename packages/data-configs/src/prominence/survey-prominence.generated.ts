@@ -827,7 +827,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "economic-census-basic": {
-    "categoryKey": "economy",
+    "categoryKey": "miningindustry",
     "representatives": [
       {
         "rankingKey": "number-of-establishments-economic-census-basic-survey",
@@ -963,6 +963,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "new-hire-count",
         "title": "入職者数",
         "readerLabel": "入職者数"
+      },
+      {
+        "rankingKey": "large-company-share-of-new-hires",
+        "title": "就職・転職した人のうち大企業に入った人の割合",
+        "readerLabel": "就職・転職した人のうち大企業に入った人の割合"
+      },
+      {
+        "rankingKey": "job-separation-count",
+        "title": "1年間に離職した人の数",
+        "readerLabel": "1年間に離職した人の数",
+        "subtitle": "男女計"
       }
     ]
   },
@@ -1049,6 +1060,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "municipal-farm-road-length",
+        "title": "市町村が管理する農道の延長距離",
+        "readerLabel": "市町村が管理する農道の延長距離"
+      },
+      {
         "rankingKey": "farm-road-average-bridge-length",
         "title": "農道の橋1本の平均の長さ",
         "readerLabel": "農道の橋1本の平均の長さ"
@@ -1057,11 +1073,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "farm-road-bridge-count",
         "title": "農道にかかる橋の数",
         "readerLabel": "農道にかかる橋の数"
-      },
-      {
-        "rankingKey": "farm-road-bridge-length",
-        "title": "農道の橋の延長距離",
-        "readerLabel": "農道の橋の延長距離"
       }
     ]
   },
@@ -1770,6 +1781,27 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "immigration-control-statistics": {
+    "categoryKey": "international",
+    "representatives": [
+      {
+        "rankingKey": "japanese-overseas-departures",
+        "title": "海外渡航した日本人の数",
+        "readerLabel": "海外渡航した日本人の数",
+        "subtitle": "全年齢"
+      },
+      {
+        "rankingKey": "japanese-overseas-departures-female",
+        "title": "海外渡航した日本人女性の数",
+        "readerLabel": "海外渡航した日本人女性の数"
+      },
+      {
+        "rankingKey": "japanese-overseas-departures-male",
+        "title": "海外渡航した日本人男性の数",
+        "readerLabel": "海外渡航した日本人男性の数"
+      }
+    ]
+  },
   "inbound-consumption-survey": {
     "categoryKey": "tourism",
     "representatives": [
@@ -1932,6 +1964,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "日本語指導が必要な児童生徒数",
         "readerLabel": "日本語指導が必要な児童生徒数",
         "subtitle": "外国籍・日本国籍の合計（公立学校）"
+      },
+      {
+        "rankingKey": "japanese-instruction-students-elementary",
+        "title": "日本語の指導が必要な小学生数",
+        "readerLabel": "日本語の指導が必要な小学生数"
+      },
+      {
+        "rankingKey": "japanese-instruction-students-high-school",
+        "title": "日本語の指導が必要な高校生数",
+        "readerLabel": "日本語の指導が必要な高校生数"
       }
     ]
   },
@@ -2161,6 +2203,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "cattle-slaughter-count",
         "title": "牛のと畜頭数",
         "readerLabel": "牛のと畜頭数"
+      }
+    ]
+  },
+  "livestock-mutual-aid-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "livestock-mutual-aid-beef-cattle-insured-head-count",
+        "title": "家畜共済に加入した肉用牛の頭数",
+        "readerLabel": "家畜共済に加入した肉用牛の頭数"
+      },
+      {
+        "rankingKey": "livestock-mutual-aid-dairy-cattle-insured-head-count",
+        "title": "家畜共済に加入した乳用牛の頭数",
+        "readerLabel": "家畜共済に加入した乳用牛の頭数"
+      },
+      {
+        "rankingKey": "livestock-mutual-aid-pig-insured-head-count",
+        "title": "家畜共済に加入した豚の頭数",
+        "readerLabel": "家畜共済に加入した豚の頭数"
       }
     ]
   },
@@ -2468,6 +2530,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "medical-benefit-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "late-stage-elderly-dental-medical-cost",
+        "title": "後期高齢者医療の歯科医療費の総額",
+        "readerLabel": "後期高齢者医療の歯科医療費の総額"
+      },
+      {
+        "rankingKey": "late-stage-elderly-inpatient-medical-cost",
+        "title": "後期高齢者医療の入院医療費の総額",
+        "readerLabel": "後期高齢者医療の入院医療費の総額"
+      },
+      {
+        "rankingKey": "late-stage-elderly-inpatient-mental-cost-share",
+        "title": "後期高齢者の入院医療費のうち精神と行動の病気の割合",
+        "readerLabel": "後期高齢者の入院医療費のうち精神と行動の病気の割合"
+      }
+    ]
+  },
   "medical-expenditure-trend": {
     "categoryKey": "socialsecurity",
     "representatives": [
@@ -2480,6 +2562,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "home-visit-nursing-medical-expense",
         "title": "訪問看護の医療費",
         "readerLabel": "訪問看護の医療費"
+      },
+      {
+        "rankingKey": "medical-expense-growth-rate",
+        "title": "医療費の前年度からの伸び率",
+        "readerLabel": "医療費の前年度からの伸び率"
       }
     ]
   },
@@ -3068,6 +3155,21 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "gasoline-sales-volume",
         "title": "ガソリン販売量",
         "readerLabel": "ガソリン販売量"
+      }
+    ]
+  },
+  "pharmaceutical-production-statistics": {
+    "categoryKey": "miningindustry",
+    "representatives": [
+      {
+        "rankingKey": "medical-device-production-value",
+        "title": "医療機器の生産金額",
+        "readerLabel": "医療機器の生産金額"
+      },
+      {
+        "rankingKey": "medical-device-factory-count",
+        "title": "医療機器の製造所数",
+        "readerLabel": "医療機器の製造所数"
       }
     ]
   },
@@ -3717,14 +3819,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "小学校の採用教員に占める30歳未満の割合"
       },
       {
-        "rankingKey": "elementary-school-hired-teacher-new-graduate-rate",
-        "title": "小学校の採用教員に占める新卒者の割合",
-        "readerLabel": "小学校の採用教員に占める新卒者の割合"
+        "rankingKey": "junior-high-school-hired-teacher-under-30-rate",
+        "title": "中学校の採用教員に占める30歳未満の割合",
+        "readerLabel": "中学校の採用教員に占める30歳未満の割合"
       },
       {
-        "rankingKey": "high-school-hired-teacher-under-30-rate",
-        "title": "高校の採用教員に占める30歳未満の割合",
-        "readerLabel": "高校の採用教員に占める30歳未満の割合"
+        "rankingKey": "kindergarten-hired-teacher-under-30-rate",
+        "title": "幼稚園の採用教員に占める30歳未満の割合",
+        "readerLabel": "幼稚園の採用教員に占める30歳未満の割合"
       }
     ]
   },
