@@ -5,7 +5,7 @@ import path from 'node:path';
 import test from 'node:test';
 import { require as requireTs } from 'tsx/cjs/api';
 import { PREFECTURES } from '../../../../area/mirror/prefectures.cjs';
-import { MANIFEST, METRICS, areaStep, assertConsistency, assertMatchesPublished, buildRiceRows, downloadSources } from '../ingest-rice-crop.mjs';
+import { MANIFEST, METRICS, areaStep, assertConsistency, assertMatchesPublished, buildRiceRows, downloadSources, ownYears } from '../ingest-rice-crop.mjs';
 import { assertRiceLayout, parseRiceWorkbook } from '../lib/parse-rice-crop.mjs';
 
 const { METRICS_REGISTRY } = requireTs('../../../../data-configs/src/registry.ts', import.meta.url);
@@ -18,7 +18,8 @@ const RANGE = { from: 2019, to: 2025 };
 test('指標定義は 3 指標とも 2019〜2025 年産・暦年・単位が取り込みの宣言と同じ', () => {
   for (const m of METRICS) {
     const c = METRICS_REGISTRY[m.key];
-    assert.deepEqual(c.years, RANGE);
+    // 2018 年より前は e-Stat の累年の表から足す (data-refresh)。この取り込みが作るのは 2019 年から
+    assert.deepEqual(ownYears(c), RANGE);
     assert.equal(c.yearFormat, 'calendar');
     assert.equal(c.unit, m.unit);
     assert.equal(c.source.kind, 'external');
