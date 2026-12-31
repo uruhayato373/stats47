@@ -269,9 +269,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "一般粉じん発生施設数"
       },
       {
-        "rankingKey": "air-inspection-dust-facility-count",
-        "title": "粉じんを出す施設がある工場への立入検査の件数",
-        "readerLabel": "粉じんを出す施設がある工場への立入検査の件数"
+        "rankingKey": "asbestos-removal-work-notification-count",
+        "title": "アスベスト（石綿）の除去などの作業の届出件数",
+        "readerLabel": "アスベスト（石綿）の除去などの作業の届出件数"
       }
     ]
   },
