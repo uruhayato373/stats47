@@ -3,12 +3,18 @@ import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, rmSync, writeFileSync, utimesSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
-import { fillApiKeys, registerItem } from '../credential-store.mjs';
+import { localAuthAllowed, fillApiKeys, registerItem } from '../credential-store.mjs';
 import { interruptedSources, resumeRecovered } from '../auth-cli.mjs';
 import { readAuthEvents } from '../auth-events.mjs';
 import { overviewRows } from '../auth-setup.mjs';
 import { scopedState } from '../sources.mjs';
 import { sharedAspPlan } from '../shared-asp.mjs';
+
+test('実機のログインは CI と GitHub Actions の両方で停止', () => {
+  assert.equal(localAuthAllowed({}), true);
+  assert.equal(localAuthAllowed({ CI: '1' }), false);
+  assert.equal(localAuthAllowed({ GITHUB_ACTIONS: 'true' }), false);
+});
 
 test('専用の登録は値を引数に渡さず、既存の設定を優先する', () => {
   registerItem('item', 'account', (cmd, args, options) => {

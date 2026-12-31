@@ -5,7 +5,7 @@ import { createInterface } from 'node:readline/promises';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { credentialServices, storedAccounts, registerItem, API_KEYS, envItem } from './credential-store.mjs';
+import { localAuthAllowed, credentialServices, storedAccounts, registerItem, API_KEYS, envItem } from './credential-store.mjs';
 import { runPreflight } from './session-preflight.mjs';
 import { STATE_LABELS } from './session-states.mjs';
 
@@ -41,7 +41,7 @@ async function main(args) {
     console.error('土木ノートの一覧を取得できません');
     return 2;
   }
-  if (process.platform !== 'darwin' || process.env.CI || process.env.GITHUB_ACTIONS) return 2;
+  if (process.platform !== 'darwin' || !localAuthAllowed()) return 2;
   const services = credentialServices();
   if (!args.length) {
     const tokens = storedAccounts(API_KEYS.map(envItem));
