@@ -1,6 +1,11 @@
 import { describe, expect, it } from "vitest";
 
-import { expectedCategoryMembers, findMissingCategoryMembers } from "../lib/category-membership";
+import {
+  expectedCategoryMembers,
+  findMissingCategoryMembers,
+  keepReleasedItems,
+  parseKnownRankingKeys,
+} from "../lib/category-membership";
 
 /**
  * カテゴリ一覧の所属漏れ検査の契約。
@@ -59,5 +64,25 @@ describe("findMissingCategoryMembers", () => {
       ["population", new Set(["b"])],
     ]);
     expect(findMissingCategoryMembers(items, actual)).toEqual([]);
+  });
+});
+
+describe("本番反映の前の指標", () => {
+  const source = 'export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([\n  "a",\n  "b",\n]);\n';
+
+  it("main の一覧の本文からキーだけを取り出す", () => {
+    expect([...parseKnownRankingKeys(source)]).toEqual(["a", "b"]);
+  });
+
+  it("main に無い指標は漏れに数えず、main にある指標の漏れは残す", () => {
+    const withNew = [...items, { rankingKey: "new", isActive: true, categoryKey: "economy" }];
+    const { items: kept, unreleased } = keepReleasedItems(withNew, new Set(["a", "b", "c", "d"]));
+    expect(unreleased).toBe(1);
+    const actual = new Map([["economy", new Set(["a"])], ["population", new Set(["b"])]]);
+    expect(findMissingCategoryMembers(kept, actual)).toEqual([{ categoryKey: "economy", rankingKey: "b" }]);
+  });
+
+  it("main を読めないときは絞り込まない (検査が黙って緩まない)", () => {
+    expect(keepReleasedItems(items, null)).toEqual({ items, unreleased: 0 });
   });
 });

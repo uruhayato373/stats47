@@ -69,7 +69,7 @@ export function buildSteps(root) {
   const sh = (name, ...args) => ['bash', join(root, 'scripts/scheduled', name), ...args];
   const node = (file, ...args) => [process.execPath, join(root, file), ...args];
   return {
-    'session-relogin': { label: '切れたセッションの入り直し (a8・kdp・note)', argv: node('packages/ops/src/measurement/relogin-expired.mjs') },
+    'session-relogin': { label: '切れたセッションの復旧と中断した取得の再開', argv: node('packages/ops/src/measurement/relogin-expired.mjs') },
     'session-preflight': { label: '保存済みセッションの事前確認', argv: sh('session-preflight.sh') },
     'auth-check': { label: '土曜の取得に要るログインの事前確認 (金曜)', argv: node('packages/ops/src/measurement/auth-cli.mjs', 'check') },
     'ig-pilot': { label: 'Instagram限定リールの公開・7日後の反応・国内流入', argv: node('packages/ops/src/sns/measure-ig-pilot.mjs', '--daily') },

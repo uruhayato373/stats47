@@ -23,6 +23,7 @@
 import { writeFileSync, mkdirSync, readFileSync, existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { fillApiKeys } from "../../../packages/ops/src/measurement/credential-store.mjs";
 import { datasetDir } from "../../../config/datasets.mjs";
 import { GOOGLEBOT_QUERY, GOOGLEBOT_UA_LIKE, aggregateGooglebot, unavailableGooglebot } from "../../../packages/ops/src/cloudflare/googlebot.mjs";
 import { collectHtml } from "../../../packages/ops/src/cloudflare/html-traffic.mjs";
@@ -289,6 +290,7 @@ async function fetchRouteCpu(accountTag, since, until) {
 
 async function main() {
   loadEnv();
+  fillApiKeys(["CLOUDFLARE_API_TOKEN"]);
   const opts = parseArgs();
   const today = new Date();
   today.setUTCDate(today.getUTCDate() - 1);

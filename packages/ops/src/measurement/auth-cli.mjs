@@ -22,7 +22,7 @@ import { readAuthEvents, recordAuthEvent } from './auth-events.mjs';
 import { LOCK_ENV, acquireAuthLock, waitForAuthLock } from './auth-lock.mjs';
 import { formatAuthComparison, formatAuthMetrics } from './auth-metrics.mjs';
 import { buildAuthStatus, formatAuthStatus, readAuthServices } from './auth-status.mjs';
-import { runResult } from './collect-run.mjs';
+import { readPending, runResult } from './collect-run.mjs';
 import { probeGscLogin } from './gsc-login-probe.mjs';
 import { errorState, refresh } from './refresh-session.mjs';
 import { SOURCES } from './sources.mjs';
@@ -138,6 +138,36 @@ export function recover({ root, plan, collect = true, resume = false, log = cons
   } finally { release(); }
 }
 
+/** 直近の取得でログインだけが原因だったものを抽出。投稿、期限だけの警告、古い回は再実行しない。 */
+export function interruptedSources(events, recovered, now = Date.now()) {
+  const retryable = new Set(['auth_required', 'session_missing', 'session_expired', 'verification_required', 'reports_auth_required']);
+  return WEEKLY_SOURCES.filter(source => {
+    if (!recovered.includes(source)) return false;
+    const mine = events.filter(e => e.source === source);
+    const last = mine.filter(e => e.kind === 'collect').at(-1);
+    const age = now - Date.parse(last?.at);
+    if (!last?.runId || !(age >= 0 && age < 7 * 86400000)) return false;
+    const same = mine.filter(e => e.runId === last.runId);
+    return !same.some(e => e.kind === 'auto-resume') && same.some(e => e.kind === 'collect' && retryable.has(e.outcome));
+  });
+}
+
+/** 呼出元が認証ロックを保持している間に、取得と保存だけを既存の復旧経路へ渡す。 */
+export function resumeRecovered(root, recovered, { events = readAuthEvents(root), pending = readPending(), execute = recover } = {}) {
+  const sources = interruptedSources(events, recovered);
+  if (!sources.length) return true;
+  if (pending) {
+    console.error('前回の記録が未反映のため取り直しを保留。npm run auth:recover -- --required で再開');
+    return false;
+  }
+  const plan = sources.map(source => {
+    const runId = events.filter(e => e.source === source && e.kind === 'collect').at(-1).runId;
+    recordAuthEvent(root, { source, kind: 'auto-resume', outcome: 'start', runId });
+    return { source, label: source, state: 'valid', login: false, collect: true, writes: false };
+  });
+  return execute({ root, plan, log: line => console.error(line) }).ok;
+}
+
 const USAGE = 'Usage: auth-cli.mjs status [--json|--metrics|--compare YYYY-MM-DD] | verify SOURCE... | check | recover SOURCE...|--required [--dry-run] [--no-collect]  (SOURCE: gsc | a8 | kdp | rakuten | note | x)';
 
 /** @param {string[]} argv */
@@ -166,7 +196,13 @@ async function main(argv) {
     const release = await waitForAuthLock(root, command === 'check' ? 15 * 60000 : 0);
     if (!release) { console.log('別の認証の処理が動いているので、確かめなかった'); return 1; }
     let results;
-    try { results = await checkSources(command === 'check' ? WEEKLY_SOURCES : sources, { root, relogin: command === 'check' }); } finally { release(); }
+    try {
+      results = await checkSources(command === 'check' ? WEEKLY_SOURCES : sources, { root, relogin: command === 'check' });
+      if (command === 'check') {
+        process.env[LOCK_ENV] = '1';
+        if (!resumeRecovered(root, results.filter(r => r.status === 'ok').map(r => r.source))) return 1;
+      }
+    } finally { release(); }
     for (const r of results) console.log(JSON.stringify(r));
     // 結果の通知は、続けて回る session-preflight.mjs がまとめて出す。check は確かめ終われば 0
     return command === 'check' || results.every((r) => r.status === 'ok') ? 0 : 1;

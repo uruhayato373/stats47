@@ -17,6 +17,7 @@ import { execFileSync, spawnSync } from 'node:child_process';
 import { existsSync, readFileSync, rmSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { fillApiKeys } from '../../../packages/ops/src/measurement/credential-store.mjs';
 import { config } from 'dotenv';
 import { SOURCES } from '../../../packages/ops/src/measurement/sources.mjs';
 import { recordSourceResult, recordStage } from '../../../packages/ops/src/measurement/collect-run.mjs';
@@ -34,6 +35,7 @@ if (unknown.length) throw new Error(`unknown_source: ${unknown.join(',')}`);
 const names = selected.length ? selected : Object.keys(SOURCES);
 
 config({ path: join(MAIN_ROOT, '.env.local'), quiet: true });
+fillApiKeys(['R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY']);
 const keyFile = join(MAIN_ROOT, '.local/authenticated-measurement/vault-key');
 if (!process.env.MEASUREMENT_VAULT_KEY && existsSync(keyFile)) process.env.MEASUREMENT_VAULT_KEY = readFileSync(keyFile, 'utf8').trim();
 for (const key of ['MEASUREMENT_VAULT_KEY', 'R2_S3_ENDPOINT', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY']) {

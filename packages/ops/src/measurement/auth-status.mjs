@@ -16,12 +16,12 @@ import { releaseFailMarks } from './fail-mark.mjs';
 import { runPreflight } from './session-preflight.mjs';
 import { RECORD_FILE as DAILY_RECORD } from '../daily-task/record.mjs';
 import { measurementClone, cloneBusy, readPending } from './collect-run.mjs';
-import { AUTH_STATES, MEASUREMENT_SCOPES, formatJst } from './session-states.mjs';
+import { AUTH_STATES, DAILY_RELOGIN, MEASUREMENT_SCOPES, formatJst } from './session-states.mjs';
 
 const require = createRequire(import.meta.url);
 const DAY_MS = 86400000;
 /** 切れたとき、資格情報で 1 回だけ自動で入り直せる取得元 (refresh-session.mjs を呼ぶ週次・毎朝の処理の対象) */
-export const AUTO_RELOGIN = new Set(['a8', 'kdp', 'note', 'rakuten']);
+export const AUTO_RELOGIN = new Set(DAILY_RELOGIN);
 /** 失敗のコード → 状態。ここに無いコード (report_incomplete など) は認証の問題ではない */
 const OUTCOME_STATES = {
   auth_required: 'rejected', session_missing: 'rejected', session_expired: 'rejected', no_credential: 'no_credential', auth_failed: 'auth_failed',
@@ -219,9 +219,9 @@ export function buildAuthStatus({ root, now = Date.now(), services = undefined, 
     const mark = marks.find((m) => own.some((s) => s.source === m.source));
     if (live) conflicts.push(...mismatches({ service, session: own[0], evidence, mark, events: mine }));
     const auto = service.sessions.some((id) => AUTO_RELOGIN.has(id));
-    // note で自動化しているのは売上のパスワードの再確認だけ。ログイン自体を拒否されたら本人しか直せない
-    const broken = current.state === 'expired' || (current.state === 'rejected' && service.id !== 'note');
-    const who = !live ? 'none' : service.status === 'paused' && current.state === 'unknown' ? 'none' : current.stale ? 'owner' : broken && auto ? 'auto' : AUTH_STATES[current.state].who;
+    // 期限間近はまだ送信しない。実際の失敗や本人確認待ちは自動処理に戻さない。
+    const canWaitForLogin = auto && ['expired', 'rejected', 'expiring'].includes(current.state);
+    const who = !live ? 'none' : service.status === 'paused' && current.state === 'unknown' ? 'none' : current.stale ? 'owner' : canWaitForLogin ? 'auto' : AUTH_STATES[current.state].who;
     const scopedOut = current.part?.job ? [current.part.job] : current.scope === 'revenue' ? service.jobs.filter((j) => j.includes(MEASUREMENT_SCOPES[service.measurement].revenue.jobs)) : service.jobs;
     const lastAuto = mine.filter((e) => e.kind === 'login' && e.by !== 'human' && e.by !== 'session').at(-1);
     const expiry = current.expiresAt ?? null;

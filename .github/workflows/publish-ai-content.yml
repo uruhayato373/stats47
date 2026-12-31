@@ -43,6 +43,7 @@ on:
 
 permissions:
   contents: write # 公開後に outbox を自動削除して commit-back するため
+  actions: write # 31 分後の 2 回目の消去 (purge-cdn.yml) を起動するため
 
 concurrency:
   group: publish-ai-content
@@ -143,6 +144,8 @@ jobs:
 
       - name: 🧹 Purge ISR + CDN (公開した ranking ページのみピンポイント)
         if: ${{ env.PUBLISHED != '' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           # URLS は配列で組む ("$URLS" 単一引数渡しは purge-cache の URL filter が 0 件になる — ARG_VECTOR_QUOTED)
           # ISR の保存版は revalidate (1 日) まで旧い解説を返すので、CDN より先に消す (2026-12-25 に 201 件の公開で残った)
@@ -152,6 +155,16 @@ jobs:
           echo "purge: ${URLS[*]}"
           npx tsx packages/r2-storage/src/scripts/purge-cache.ts --urls "${URLS[@]}" || true
           npx tsx packages/r2-storage/src/scripts/purge-worker-cache.ts --urls "${URLS[@]}"
+          # 各データセンターの手元の控え (regional cache) は、保存版の置き場に新しい版があるときだけ入れ替わる。
+          # 消したままだと旧い控えが最長 24 時間返り続けるので、ここで 1 回ずつ開いて新しい版を作らせる
+          # (2026-12-30 の公開で 23 ページのうち 12 ページに解説が出なかった)
+          for URL in "${URLS[@]}"; do
+            curl -sS -o /dev/null --max-time 60 -w "rerender: %{http_code} %header{x-nextjs-cache} $URL\n" "$URL?z=$GITHUB_RUN_ID" \
+              || echo "::warning::作り直しの要求に失敗: $URL"
+          done
+          # それまでに旧い控えを拾った Workers Cache (24 時間残る) を、控えが入れ替わったあとにもう一度消す
+          gh workflow run purge-cdn.yml --repo "$GITHUB_REPOSITORY" --ref develop -f urls="${URLS[*]}" -f delay_minutes=31 \
+            || echo "::warning::2 回目の消去を起動できなかった。31 分後に purge-cdn.yml を urls 指定で手動実行する"
 
       - name: 🧹 Remove published files from outbox (ephemeral)
         if: ${{ env.PUBLISHED != '' && success() }}
