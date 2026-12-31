@@ -88,8 +88,12 @@ describe("Workers Cache invalidation wiring", () => {
   });
 
   // 2026-12-16: 公開直後の消去だけだと、データセンターの控え (regional cache・最大 30 分) の旧版を Workers Cache が取り込み、
-  // 24 時間残った。控えの寿命より後にもう一度消すことを、記事を公開する 2 つの workflow に求める。
-  it.each([".github/workflows/blog-auto-publish.yml", ".github/workflows/publish-blog.yml"])(
+  // 24 時間残った。控えの寿命より後にもう一度消すことを、記事と解説を公開する 3 つの workflow に求める。
+  it.each([
+    ".github/workflows/blog-auto-publish.yml",
+    ".github/workflows/publish-blog.yml",
+    ".github/workflows/publish-ai-content.yml",
+  ])(
     "%s は控えの寿命 (30 分) の後に 2 回目の消去を起動する",
     (workflowPath) => {
       const workflow = readProjectFile(workflowPath);
@@ -99,6 +103,16 @@ describe("Workers Cache invalidation wiring", () => {
       expect(workflow).toMatch(/permissions:[\s\S]*?actions: write/);
     },
   );
+
+  // 2026-12-30: 保存版を消したままにすると、控えは入れ替える相手が無く旧版を返し続けた (23 ページ中 12 ページに解説が出ない)。
+  // 消去の後にページを開いて新しい保存版を作り、その後で 2 回目の消去を起動する順を求める。
+  it("解説の公開は、保存版の消去・ページの作り直し・2 回目の消去の順に行う", () => {
+    const workflow = readProjectFile(".github/workflows/publish-ai-content.yml");
+    const order = ["purge-isr-routes.ts --routes", "purge-worker-cache.ts --urls", '"$URL?z=$GITHUB_RUN_ID"', "gh workflow run purge-cdn.yml"]
+      .map((step) => workflow.indexOf(step));
+    expect(order.every((position) => position >= 0)).toBe(true);
+    expect(order).toEqual([...order].sort((a, b) => a - b));
+  });
 
   it("deploy workflowがpurge secretをWorkerへ設定する", () => {
     const workflow = readProjectFile(".github/workflows/deploy-workers.yml");
