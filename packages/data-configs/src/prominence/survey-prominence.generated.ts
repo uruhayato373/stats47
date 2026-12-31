@@ -570,11 +570,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "community-farming-bylaws-share",
-        "title": "規約や定款がある集落営農の割合",
-        "readerLabel": "規約や定款がある集落営農の割合"
-      },
-      {
         "rankingKey": "community-farming-contracted-work-area",
         "title": "集落営農が農作業を請け負う面積",
         "readerLabel": "集落営農が農作業を請け負う面積"
@@ -583,6 +578,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "community-farming-cooperative-corporation-count",
         "title": "農事組合法人の集落営農の数",
         "readerLabel": "農事組合法人の集落営農の数"
+      },
+      {
+        "rankingKey": "community-farming-count",
+        "title": "集落営農の数",
+        "readerLabel": "集落営農の数"
       }
     ]
   },
@@ -2297,9 +2297,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "牛乳のうちびん入りで作る割合"
       },
       {
-        "rankingKey": "dairy-plant-raw-milk-storage-capacity",
-        "title": "牛乳工場の生乳の貯蔵能力",
-        "readerLabel": "牛乳工場の生乳の貯蔵能力"
+        "rankingKey": "dairy-plant-count",
+        "title": "牛乳・乳製品の工場の数",
+        "readerLabel": "牛乳・乳製品の工場の数"
       }
     ]
   },
@@ -4163,14 +4163,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "木質バイオマスのエネルギー利用"
       },
       {
-        "rankingKey": "construction-waste-fuel-chip-share",
-        "title": "燃料用チップのうち建設廃材の割合",
-        "readerLabel": "燃料用チップのうち建設廃材の割合"
-      },
-      {
         "rankingKey": "construction-waste-fuel-chip-use",
         "title": "建設廃材から作った燃料チップの量",
         "readerLabel": "建設廃材から作った燃料チップの量"
+      },
+      {
+        "rankingKey": "domestic-wood-pellet-energy-use",
+        "title": "燃料に使う国産の木質ペレットの量",
+        "readerLabel": "燃料に使う国産の木質ペレットの量"
       }
     ]
   },
