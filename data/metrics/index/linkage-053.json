@@ -1372,7 +1372,7 @@
     },
     {
       "metricKey": "basement-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:basement-floor-area-starts",
       "title": "地下の着工床面積",
       "sources": [
         {
@@ -1451,7 +1451,7 @@
     },
     {
       "metricKey": "bedding-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:bedding-retail-goods-seller-count",
       "title": "寝具を売る店の数",
       "sources": [
         {
@@ -1491,7 +1491,7 @@
     },
     {
       "metricKey": "beef-grazing-cattle-count",
-      "pageId": null,
+      "pageId": "ranking:beef-grazing-cattle-count",
       "title": "放牧されている肉用牛の頭数",
       "sources": [
         {
@@ -1602,7 +1602,7 @@
     },
     {
       "metricKey": "below-minimum-floor-area-standard-ratio-private-rented",
-      "pageId": null,
+      "pageId": "ranking:below-minimum-floor-area-standard-ratio-private-rented",
       "title": "民間賃貸で最低限の広さに満たない住まいの世帯の割合",
       "sources": [
         {
@@ -1722,7 +1722,7 @@
     },
     {
       "metricKey": "bookbinding-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:bookbinding-establishment-count",
       "title": "製本業・印刷物加工業の事業所数",
       "sources": [
         {

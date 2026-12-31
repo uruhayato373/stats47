@@ -923,7 +923,7 @@
     },
     {
       "metricKey": "beef-grazing-farm-count",
-      "pageId": null,
+      "pageId": "ranking:beef-grazing-farm-count",
       "title": "放牧をしている肉用牛農家の戸数",
       "sources": [
         {
@@ -1076,7 +1076,7 @@
     },
     {
       "metricKey": "biscuit-dry-confectionery-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:biscuit-dry-confectionery-producer-establishment-count",
       "title": "ビスケット類・干菓子の生産事業所数",
       "sources": [
         {
@@ -1324,7 +1324,7 @@
     },
     {
       "metricKey": "boiler-sulfur-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:boiler-sulfur-oxide-emissions",
       "title": "ボイラーから出る硫黄酸化物の量",
       "sources": [
         {
@@ -1358,7 +1358,7 @@
     },
     {
       "metricKey": "bond-holdings-per-household",
-      "pageId": null,
+      "pageId": "ranking:bond-holdings-per-household",
       "title": "1世帯当たりの債券の保有額",
       "sources": [
         {
@@ -1676,7 +1676,7 @@
     },
     {
       "metricKey": "building-material-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:building-material-wholesale-establishments",
       "title": "建築材料の卸売事業所の数",
       "sources": [
         {
@@ -1990,7 +1990,7 @@
     },
     {
       "metricKey": "car-rental-leasing-industry-sales-per-worker",
-      "pageId": null,
+      "pageId": "ranking:car-rental-leasing-industry-sales-per-worker",
       "title": "レンタカー・カーリース業の従業者1人当たりの年間売上高",
       "sources": [
         {

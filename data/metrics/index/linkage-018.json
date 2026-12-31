@@ -2139,7 +2139,7 @@
     },
     {
       "metricKey": "bamboo-shoot-processing-shipment",
-      "pageId": null,
+      "pageId": "ranking:bamboo-shoot-processing-shipment",
       "title": "加工用に出荷されたたけのこの量",
       "sources": [
         {
@@ -2202,7 +2202,7 @@
     },
     {
       "metricKey": "barber-worker-count",
-      "pageId": null,
+      "pageId": "ranking:barber-worker-count",
       "title": "理容師の人数",
       "sources": [
         {
@@ -2313,7 +2313,7 @@
     },
     {
       "metricKey": "begonia-potted-shipment",
-      "pageId": null,
+      "pageId": "ranking:begonia-potted-shipment",
       "title": "鉢植えのベゴニア類の出荷量",
       "sources": [
         {
@@ -2447,7 +2447,7 @@
     },
     {
       "metricKey": "boys-trousers-price",
-      "pageId": null,
+      "pageId": "ranking:boys-trousers-price",
       "title": "男の子用ズボンの価格",
       "sources": [
         {
@@ -2486,7 +2486,7 @@
     },
     {
       "metricKey": "business-cooperative-revenue",
-      "pageId": null,
+      "pageId": "ranking:business-cooperative-revenue",
       "title": "事業協同組合の収入額",
       "sources": [
         {
@@ -2559,7 +2559,7 @@
     },
     {
       "metricKey": "call-center-workers",
-      "pageId": null,
+      "pageId": "ranking:call-center-workers",
       "title": "コールセンターで働く人の数",
       "sources": [
         {

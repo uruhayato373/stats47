@@ -1402,7 +1402,7 @@
     },
     {
       "metricKey": "barber-shop-workers",
-      "pageId": null,
+      "pageId": "ranking:barber-shop-workers",
       "title": "理容店で働く人の数",
       "sources": [
         {
@@ -1490,7 +1490,7 @@
     },
     {
       "metricKey": "below-minimum-floor-area-standard-ratio-rented",
-      "pageId": null,
+      "pageId": "ranking:below-minimum-floor-area-standard-ratio-rented",
       "title": "借家で最低限の広さに満たない住まいの世帯の割合",
       "sources": [
         {
@@ -1604,7 +1604,7 @@
     },
     {
       "metricKey": "beverage-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:beverage-wholesale-workers",
       "title": "飲料の卸売事業所で働く人の数",
       "sources": [
         {
@@ -1952,7 +1952,7 @@
     },
     {
       "metricKey": "bolt-and-nut-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:bolt-and-nut-producer-establishment-count",
       "title": "ボルト・ナットの生産事業所数",
       "sources": [
         {
@@ -2200,7 +2200,7 @@
     },
     {
       "metricKey": "bookstore-floor-area",
-      "pageId": null,
+      "pageId": "ranking:bookstore-floor-area",
       "title": "書店（新刊の本屋）の売場面積",
       "sources": [
         {
@@ -2261,7 +2261,7 @@
     },
     {
       "metricKey": "borrowed-cultivated-land-area",
-      "pageId": null,
+      "pageId": "ranking:borrowed-cultivated-land-area",
       "title": "借りて耕している耕地の面積",
       "sources": [
         {
@@ -2341,7 +2341,7 @@
     },
     {
       "metricKey": "car-dealer-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:car-dealer-store-establishments",
       "title": "自動車・バイク・カー用品の小売店の数",
       "sources": [
         {
@@ -2425,7 +2425,7 @@
     },
     {
       "metricKey": "car-rental-leasing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:car-rental-leasing-employee-count",
       "title": "レンタカー・カーリース業の従業者数",
       "sources": [
         {

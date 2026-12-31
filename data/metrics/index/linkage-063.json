@@ -785,7 +785,7 @@
     },
     {
       "metricKey": "bedridden-person-count",
-      "pageId": null,
+      "pageId": "ranking:bedridden-person-count",
       "title": "寝たきりの人の数（自宅で暮らす人）",
       "sources": [
         {
@@ -819,7 +819,7 @@
     },
     {
       "metricKey": "bicycle-parts-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:bicycle-parts-manufacturing-industry-employee-count",
       "title": "自転車と部品の製造業の従業者数",
       "sources": [
         {
@@ -1052,7 +1052,7 @@
     },
     {
       "metricKey": "bitter-melon-price",
-      "pageId": null,
+      "pageId": "ranking:bitter-melon-price",
       "title": "ゴーヤーの価格",
       "sources": [
         {
@@ -1091,7 +1091,7 @@
     },
     {
       "metricKey": "bonus-all-prefecture",
-      "pageId": null,
+      "pageId": "ranking:bonus-all-prefecture",
       "title": "都道府県職員（全職種） 期末・勤勉手当（ボーナス）",
       "sources": [
         {
@@ -1199,7 +1199,7 @@
     },
     {
       "metricKey": "breast-screening-workplace-share",
-      "pageId": null,
+      "pageId": "ranking:breast-screening-workplace-share",
       "title": "乳がん検診を勤め先の健診で受けた人の割合",
       "sources": [
         {
@@ -1327,7 +1327,7 @@
     },
     {
       "metricKey": "bushi-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:bushi-processing-plant-count",
       "title": "かつお節などの節製品をつくる加工場の数",
       "sources": [
         {

@@ -1311,7 +1311,7 @@
     },
     {
       "metricKey": "battery-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:battery-manufacturing-establishment-count",
       "title": "電池製造業の事業所数",
       "sources": [
         {
@@ -1345,7 +1345,7 @@
     },
     {
       "metricKey": "below-minimum-floor-area-standard-ratio-senior-member",
-      "pageId": null,
+      "pageId": "ranking:below-minimum-floor-area-standard-ratio-senior-member",
       "title": "高齢者のいる世帯で住まいが狭い割合",
       "sources": [
         {
@@ -1428,7 +1428,7 @@
     },
     {
       "metricKey": "borrowed-upland-share-of-farm-entity-land",
-      "pageId": null,
+      "pageId": "ranking:borrowed-upland-share-of-farm-entity-land",
       "title": "畑のうち借りている割合",
       "sources": [
         {
@@ -1472,7 +1472,7 @@
     },
     {
       "metricKey": "business-cooperative-establishment-registration-count",
-      "pageId": null,
+      "pageId": "ranking:business-cooperative-establishment-registration-count",
       "title": "中小企業の協同組合の設立登記の件数",
       "sources": [
         {
@@ -1665,7 +1665,7 @@
     },
     {
       "metricKey": "business-sales-representative-count",
-      "pageId": null,
+      "pageId": "ranking:business-sales-representative-count",
       "title": "営業職の人数",
       "sources": [
         {
@@ -1776,7 +1776,7 @@
     },
     {
       "metricKey": "butcher-workers",
-      "pageId": null,
+      "pageId": "ranking:butcher-workers",
       "title": "精肉店で働く人の数",
       "sources": [
         {
@@ -1837,7 +1837,7 @@
     },
     {
       "metricKey": "cake-100g-price",
-      "pageId": null,
+      "pageId": "ranking:cake-100g-price",
       "title": "ケーキの価格",
       "sources": [
         {
@@ -1875,7 +1875,7 @@
     },
     {
       "metricKey": "canned-mandarin-price",
-      "pageId": null,
+      "pageId": "ranking:canned-mandarin-price",
       "title": "みかん缶詰の価格",
       "sources": [
         {
@@ -1913,7 +1913,7 @@
     },
     {
       "metricKey": "car-ferry-port-calls",
-      "pageId": null,
+      "pageId": "ranking:car-ferry-port-calls",
       "title": "フェリーの入港隻数",
       "sources": [
         {
@@ -1960,7 +1960,7 @@
     },
     {
       "metricKey": "carbide-tool-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:carbide-tool-shipment-value",
       "title": "超硬工具の出荷額",
       "sources": [
         {

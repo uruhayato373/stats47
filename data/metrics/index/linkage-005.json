@@ -1583,7 +1583,7 @@
     },
     {
       "metricKey": "beer-case-special-sale-price",
-      "pageId": null,
+      "pageId": "ranking:beer-case-special-sale-price",
       "title": "ビール（24缶）の特売価格",
       "sources": [
         {
@@ -1623,7 +1623,7 @@
     },
     {
       "metricKey": "below-minimum-floor-area-standard-ratio-3-person",
-      "pageId": null,
+      "pageId": "ranking:below-minimum-floor-area-standard-ratio-3-person",
       "title": "三人暮らし世帯で住まいが狭い割合",
       "sources": [
         {
@@ -1767,7 +1767,7 @@
     },
     {
       "metricKey": "book-magazine-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:book-magazine-retail-goods-seller-count",
       "title": "新刊の書籍・雑誌を売る店の数",
       "sources": [
         {
@@ -1807,7 +1807,7 @@
     },
     {
       "metricKey": "bread-retail-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:bread-retail-store-floor-area",
       "title": "仕入れて売るパン屋の売場面積",
       "sources": [
         {
@@ -1868,7 +1868,7 @@
     },
     {
       "metricKey": "building-maintenance-workers",
-      "pageId": null,
+      "pageId": "ranking:building-maintenance-workers",
       "title": "ビルメンテナンス会社で働く人の数",
       "sources": [
         {
@@ -1906,7 +1906,7 @@
     },
     {
       "metricKey": "building-material-mineral-metal-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:building-material-mineral-metal-wholesale-sales",
       "title": "建築材料・鉱物・金属の卸売の年間販売額",
       "sources": [
         {
@@ -1990,7 +1990,7 @@
     },
     {
       "metricKey": "burglary-robbery-recognized-count",
-      "pageId": null,
+      "pageId": "ranking:burglary-robbery-recognized-count",
       "title": "侵入強盗の認知件数",
       "sources": [
         {
@@ -2026,7 +2026,7 @@
     },
     {
       "metricKey": "cable-tv-tuner-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:cable-tv-tuner-household-ownership-rate",
       "title": "ケーブルテレビ用のチューナーを持つ世帯の割合",
       "sources": [
         {

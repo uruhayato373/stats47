@@ -1378,7 +1378,7 @@
     },
     {
       "metricKey": "bags-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:bags-retail-item-sales",
       "title": "かばん・袋物の小売販売額",
       "sources": [
         {
@@ -1531,7 +1531,7 @@
     },
     {
       "metricKey": "beef-cattle-share-of-agricultural-output",
-      "pageId": null,
+      "pageId": "ranking:beef-cattle-share-of-agricultural-output",
       "title": "農業産出額に占める肉用牛の割合",
       "sources": [
         {
@@ -1847,7 +1847,7 @@
     },
     {
       "metricKey": "bok-choy-planted-area",
-      "pageId": null,
+      "pageId": "ranking:bok-choy-planted-area",
       "title": "ちんげんさいの作付面積",
       "sources": [
         {
@@ -1994,7 +1994,7 @@
     },
     {
       "metricKey": "bullying-detected-by-school-questionnaire-share",
-      "pageId": null,
+      "pageId": "ranking:bullying-detected-by-school-questionnaire-share",
       "title": "アンケートでいじめが見つかった割合",
       "sources": [
         {
@@ -2028,7 +2028,7 @@
     },
     {
       "metricKey": "car-dealer-sales-floor-area",
-      "pageId": null,
+      "pageId": "ranking:car-dealer-sales-floor-area",
       "title": "自動車・バイク・カー用品の小売店の売場面積",
       "sources": [
         {

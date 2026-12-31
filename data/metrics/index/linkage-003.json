@@ -857,7 +857,7 @@
     },
     {
       "metricKey": "batting-center-users",
-      "pageId": null,
+      "pageId": "ranking:batting-center-users",
       "title": "バッティングセンター・テニス練習場の利用者数",
       "sources": [
         {
@@ -1051,7 +1051,7 @@
     },
     {
       "metricKey": "bread-loaf-special-sale-price",
-      "pageId": null,
+      "pageId": "ranking:bread-loaf-special-sale-price",
       "title": "食パンの特売価格",
       "sources": [
         {
@@ -1091,7 +1091,7 @@
     },
     {
       "metricKey": "building-maintenance-employee-count",
-      "pageId": null,
+      "pageId": "ranking:building-maintenance-employee-count",
       "title": "建物の清掃・設備管理の請負業の従業者数",
       "sources": [
         {
@@ -1129,7 +1129,7 @@
     },
     {
       "metricKey": "bullying-resolved-share",
-      "pageId": null,
+      "pageId": "ranking:bullying-resolved-share",
       "title": "いじめの解消率",
       "sources": [
         {

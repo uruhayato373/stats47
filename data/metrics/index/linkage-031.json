@@ -1062,7 +1062,7 @@
     },
     {
       "metricKey": "barber-business-sales",
-      "pageId": null,
+      "pageId": "ranking:barber-business-sales",
       "title": "理容業の年間売上高",
       "sources": [
         {
@@ -1148,7 +1148,7 @@
     },
     {
       "metricKey": "boiler-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:boiler-manufacturing-industry-employee-count",
       "title": "ボイラ製造業の従業者数",
       "sources": [
         {
@@ -1645,7 +1645,7 @@
     },
     {
       "metricKey": "breeding-boar-count",
-      "pageId": null,
+      "pageId": "ranking:breeding-boar-count",
       "title": "種おす豚の頭数",
       "sources": [
         {
@@ -1871,7 +1871,7 @@
     },
     {
       "metricKey": "bus-first-section-fare-fee",
-      "pageId": null,
+      "pageId": "ranking:bus-first-section-fare-fee",
       "title": "バスの初乗り運賃",
       "sources": [
         {
@@ -1910,7 +1910,7 @@
     },
     {
       "metricKey": "cabbage-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:cabbage-wholesale-market-shipment-volume",
       "title": "キャベツの市場出荷量",
       "sources": [
         {

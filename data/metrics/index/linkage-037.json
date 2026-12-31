@@ -2577,7 +2577,7 @@
     },
     {
       "metricKey": "beverages-excluding-milk-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:beverages-excluding-milk-retail-item-sales",
       "title": "飲料（牛乳を除く）の小売販売額",
       "sources": [
         {
@@ -2863,7 +2863,7 @@
     },
     {
       "metricKey": "book-magazine-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:book-magazine-wholesale-workers",
       "title": "書籍・雑誌の卸売事業所で働く人の数",
       "sources": [
         {
