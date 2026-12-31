@@ -42,7 +42,7 @@
     },
     {
       "metricKey": "agriculture-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:agriculture-researcher-count",
       "title": "農業分野の公設試験場の研究職員数",
       "sources": [
         {
@@ -80,7 +80,7 @@
     },
     {
       "metricKey": "alcoholic-beverage-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:alcoholic-beverage-manufacturing-establishment-count",
       "title": "酒類製造業の事業所数",
       "sources": [
         {
@@ -114,7 +114,7 @@
     },
     {
       "metricKey": "annual-disposable-income-all-households",
-      "pageId": null,
+      "pageId": "ranking:annual-disposable-income-all-households",
       "title": "世帯の年間の手取り収入（可処分所得）",
       "sources": [
         {
@@ -442,7 +442,7 @@
     },
     {
       "metricKey": "asbestos-fireproof-covering-removal-notification-count",
-      "pageId": null,
+      "pageId": "ranking:asbestos-fireproof-covering-removal-notification-count",
       "title": "アスベスト（石綿）を含む耐火被覆材の除去などの作業の届出件数",
       "sources": [
         {
@@ -478,7 +478,7 @@
     },
     {
       "metricKey": "asbestos-insulation-removal-notification-count",
-      "pageId": null,
+      "pageId": "ranking:asbestos-insulation-removal-notification-count",
       "title": "アスベスト（石綿）を含む断熱材の除去などの作業の届出件数",
       "sources": [
         {
@@ -550,7 +550,7 @@
     },
     {
       "metricKey": "auto-recording-portable-player-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:auto-recording-portable-player-household-ownership-rate",
       "title": "自動録音ができる携帯プレイヤーを持つ世帯の割合",
       "sources": [
         {

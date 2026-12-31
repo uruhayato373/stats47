@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "agri-research-institute-planning-staff",
-      "pageId": null,
+      "pageId": "ranking:agri-research-institute-planning-staff",
       "title": "農林水産の試験研究機関の企画調整の職員数",
       "sources": [
         {
@@ -41,7 +41,7 @@
     },
     {
       "metricKey": "agricultural-service-employee-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-service-employee-count",
       "title": "農作業の請負などの農業サービス業の従業者数",
       "sources": [
         {
@@ -301,7 +301,7 @@
     },
     {
       "metricKey": "annual-remittance-paid",
-      "pageId": null,
+      "pageId": "ranking:annual-remittance-paid",
       "title": "世帯が1年に仕送りする額",
       "sources": [
         {
@@ -441,7 +441,7 @@
     },
     {
       "metricKey": "average-height-age-5-female",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-5-female",
       "title": "平均身長",
       "sources": [
         {
@@ -789,7 +789,7 @@
     },
     {
       "metricKey": "average-monthly-childcare-cost",
-      "pageId": null,
+      "pageId": "ranking:average-monthly-childcare-cost",
       "title": "1世帯あたりの1か月の育児費用",
       "sources": [
         {

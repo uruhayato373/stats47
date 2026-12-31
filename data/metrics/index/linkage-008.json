@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abandoned-farmland-household-count",
-      "pageId": null,
+      "pageId": "ranking:abandoned-farmland-household-count",
       "title": "耕作放棄地を持つ農家の数",
       "sources": [
         {
@@ -58,7 +58,7 @@
     },
     {
       "metricKey": "advertising-production-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:advertising-production-establishment-count",
       "title": "広告制作業の事業所数",
       "sources": [
         {
@@ -92,7 +92,7 @@
     },
     {
       "metricKey": "agricultural-machinery-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-machinery-part-producer-establishment-count",
       "title": "農業用機械の部分品の生産事業所数",
       "sources": [
         {
@@ -574,7 +574,7 @@
     },
     {
       "metricKey": "agriculture-forestry-fishery-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-fishery-worker-average-age",
       "title": "農林漁業の仕事をする人の平均年齢",
       "sources": [
         {
@@ -662,7 +662,7 @@
     },
     {
       "metricKey": "allergic-rhinitis-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:allergic-rhinitis-under-treatment-person-count",
       "title": "アレルギー性鼻炎で通院している人の数",
       "sources": [
         {
@@ -750,7 +750,7 @@
     },
     {
       "metricKey": "apparel-retail-employee-count",
-      "pageId": null,
+      "pageId": "ranking:apparel-retail-employee-count",
       "title": "衣服・身の回り品の小売店で働く人の数",
       "sources": [
         {
@@ -784,7 +784,7 @@
     },
     {
       "metricKey": "average-height-age-14-male",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-14-male",
       "title": "平均身長",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "absentee-owner-private-forest-share",
-      "pageId": null,
+      "pageId": "ranking:absentee-owner-private-forest-share",
       "title": "私有林のうち不在村者が持つ割合",
       "sources": [
         {
@@ -48,7 +48,7 @@
     },
     {
       "metricKey": "advertising-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:advertising-industry-employee-count",
       "title": "広告業の従業者数",
       "sources": [
         {
@@ -181,7 +181,7 @@
     },
     {
       "metricKey": "average-height-age-8-female",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-8-female",
       "title": "平均身長",
       "sources": [
         {
@@ -587,7 +587,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-13-female",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-13-female",
       "title": "平均座高",
       "sources": [
         {
@@ -929,7 +929,7 @@
     },
     {
       "metricKey": "average-weight-age-9-male",
-      "pageId": null,
+      "pageId": "ranking:average-weight-age-9-male",
       "title": "平均体重",
       "sources": [
         {
@@ -1277,7 +1277,7 @@
     },
     {
       "metricKey": "avg-age-police-prefecture",
-      "pageId": null,
+      "pageId": "ranking:avg-age-police-prefecture",
       "title": "警察職 平均年齢",
       "sources": [
         {

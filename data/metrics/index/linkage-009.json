@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "admitted-from-another-hospital-rate",
-      "pageId": null,
+      "pageId": "ranking:admitted-from-another-hospital-rate",
       "title": "別の病院から移ってきた入院患者の割合",
       "sources": [
         {
@@ -156,7 +156,7 @@
     },
     {
       "metricKey": "advertising-agency-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:advertising-agency-annual-sales",
       "title": "広告代理店の年間売上高",
       "sources": [
         {
@@ -190,7 +190,7 @@
     },
     {
       "metricKey": "advertising-industry-sales-per-worker",
-      "pageId": null,
+      "pageId": "ranking:advertising-industry-sales-per-worker",
       "title": "広告業の従業者1人当たりの年間売上高",
       "sources": [
         {
@@ -313,7 +313,7 @@
     },
     {
       "metricKey": "alstroemeria-cut-flower-shipment",
-      "pageId": null,
+      "pageId": "ranking:alstroemeria-cut-flower-shipment",
       "title": "アルストロメリア(切り花)の出荷量",
       "sources": [
         {
@@ -397,7 +397,7 @@
     },
     {
       "metricKey": "aluminum-machine-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:aluminum-machine-part-producer-establishment-count",
       "title": "アルミ製の機械部分品の生産事業所数",
       "sources": [
         {
@@ -645,7 +645,7 @@
     },
     {
       "metricKey": "aluminum-rolling-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:aluminum-rolling-manufacturing-industry-employee-count",
       "title": "アルミニウムの圧延・押出加工業の従業者数",
       "sources": [
         {
@@ -899,7 +899,7 @@
     },
     {
       "metricKey": "antispyware-software-household-rate",
-      "pageId": null,
+      "pageId": "ranking:antispyware-software-household-rate",
       "title": "スパイウェア対策ソフトを入れている世帯の割合",
       "sources": [
         {
@@ -1232,7 +1232,7 @@
     },
     {
       "metricKey": "arson-arrestee-count",
-      "pageId": null,
+      "pageId": "ranking:arson-arrestee-count",
       "title": "放火の検挙人員",
       "sources": [
         {
@@ -1691,7 +1691,7 @@
     },
     {
       "metricKey": "author-writer-count",
-      "pageId": null,
+      "pageId": "ranking:author-writer-count",
       "title": "作家・ライターの人数",
       "sources": [
         {
@@ -1802,7 +1802,7 @@
     },
     {
       "metricKey": "auto-maintenance-business-sales",
-      "pageId": null,
+      "pageId": "ranking:auto-maintenance-business-sales",
       "title": "自動車整備業の年間売上高",
       "sources": [
         {
@@ -1888,7 +1888,7 @@
     },
     {
       "metricKey": "auto-repair-shop-establishments",
-      "pageId": null,
+      "pageId": "ranking:auto-repair-shop-establishments",
       "title": "自動車整備工場の数",
       "sources": [
         {
@@ -1972,7 +1972,7 @@
     },
     {
       "metricKey": "autopsied-death-count",
-      "pageId": null,
+      "pageId": "ranking:autopsied-death-count",
       "title": "解剖が行われた死亡者数",
       "sources": [
         {
@@ -2232,7 +2232,7 @@
     },
     {
       "metricKey": "avg-salary-national-basis-all-prefecture",
-      "pageId": null,
+      "pageId": "ranking:avg-salary-national-basis-all-prefecture",
       "title": "都道府県職員（全職種） 平均給与月額（国比較ベース）",
       "sources": [
         {
@@ -2291,7 +2291,7 @@
     },
     {
       "metricKey": "bag-maker-workers",
-      "pageId": null,
+      "pageId": "ranking:bag-maker-workers",
       "title": "かばんの製造所で働く人の数",
       "sources": [
         {

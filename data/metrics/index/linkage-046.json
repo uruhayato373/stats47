@@ -233,7 +233,7 @@
     },
     {
       "metricKey": "accounting-clerk-count",
-      "pageId": null,
+      "pageId": "ranking:accounting-clerk-count",
       "title": "会計事務員の人数",
       "sources": [
         {
@@ -376,7 +376,7 @@
     },
     {
       "metricKey": "agriculture-forestry-corporation-land-area",
-      "pageId": null,
+      "pageId": "ranking:agriculture-forestry-corporation-land-area",
       "title": "農業・林業の法人が所有する土地の面積",
       "sources": [
         {
@@ -440,7 +440,7 @@
     },
     {
       "metricKey": "agriculture-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:agriculture-industry-employee-count",
       "title": "農業の従業者数",
       "sources": [
         {
@@ -474,7 +474,7 @@
     },
     {
       "metricKey": "alstroemeria-cut-flower-area",
-      "pageId": null,
+      "pageId": "ranking:alstroemeria-cut-flower-area",
       "title": "アルストロメリア(切り花)の作付面積",
       "sources": [
         {
@@ -581,7 +581,7 @@
     },
     {
       "metricKey": "aluminum-casting-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:aluminum-casting-producer-establishment-count",
       "title": "アルミニウム・アルミ合金の鋳物の生産事業所数",
       "sources": [
         {
@@ -1377,7 +1377,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-15-male",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-15-male",
       "title": "平均座高",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "accessory-sundry-store-sales",
-      "pageId": null,
+      "pageId": "ranking:accessory-sundry-store-sales",
       "title": "帽子・ネクタイなどの洋品雑貨の店の年間販売額",
       "sources": [
         {
@@ -366,7 +366,7 @@
     },
     {
       "metricKey": "aquaculture-employee-count",
-      "pageId": null,
+      "pageId": "ranking:aquaculture-employee-count",
       "title": "魚・貝・海藻などの養殖業の従業者数",
       "sources": [
         {
@@ -400,7 +400,7 @@
     },
     {
       "metricKey": "average-height-age-15-female",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-15-female",
       "title": "平均身長",
       "sources": [
         {
@@ -748,7 +748,7 @@
     },
     {
       "metricKey": "average-height-age-8-male",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-8-male",
       "title": "平均身長",
       "sources": [
         {
@@ -1096,7 +1096,7 @@
     },
     {
       "metricKey": "avg-salary-national-basis-police-prefecture",
-      "pageId": null,
+      "pageId": "ranking:avg-salary-national-basis-police-prefecture",
       "title": "国と同じ基準で比べた警察職の平均給与月額",
       "sources": [
         {
@@ -1155,7 +1155,7 @@
     },
     {
       "metricKey": "bag-pouch-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:bag-pouch-retail-goods-seller-count",
       "title": "かばん・袋物を売る店の数",
       "sources": [
         {

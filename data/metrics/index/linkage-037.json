@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "adoption-dissolution-notification-count",
-      "pageId": null,
+      "pageId": "ranking:adoption-dissolution-notification-count",
       "title": "養子離縁の届出件数",
       "sources": [
         {
@@ -47,7 +47,7 @@
     },
     {
       "metricKey": "advertising-industry-operating-expenses",
-      "pageId": null,
+      "pageId": "ranking:advertising-industry-operating-expenses",
       "title": "広告業の年間営業費用",
       "sources": [
         {
@@ -135,7 +135,7 @@
     },
     {
       "metricKey": "age-25-29-moved-out-of-prefecture-share",
-      "pageId": null,
+      "pageId": "ranking:age-25-29-moved-out-of-prefecture-share",
       "title": "25〜29歳の県外転出者の割合",
       "sources": [
         {
@@ -242,7 +242,7 @@
     },
     {
       "metricKey": "agri-research-institute-other-ministry-subsidies",
-      "pageId": null,
+      "pageId": "ranking:agri-research-institute-other-ministry-subsidies",
       "title": "試験研究機関への農水省以外の国の補助金",
       "sources": [
         {
@@ -310,7 +310,7 @@
     },
     {
       "metricKey": "agricultural-fishery-finance-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-fishery-finance-establishment-count",
       "title": "農協・漁協系などの農林水産業の金融機関の事業所数",
       "sources": [
         {
@@ -697,7 +697,7 @@
     },
     {
       "metricKey": "annual-tax-and-social-insurance-burden",
-      "pageId": null,
+      "pageId": "ranking:annual-tax-and-social-insurance-burden",
       "title": "世帯が1年に払う税金と社会保険料",
       "sources": [
         {
@@ -756,7 +756,7 @@
     },
     {
       "metricKey": "apple-fuji-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:apple-fuji-shipment-volume",
       "title": "ふじ(りんご)の出荷量",
       "sources": [
         {
@@ -948,7 +948,7 @@
     },
     {
       "metricKey": "automotive-engine-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:automotive-engine-part-producer-establishment-count",
       "title": "自動車エンジンの部分品の生産事業所数",
       "sources": [
         {
@@ -1196,7 +1196,7 @@
     },
     {
       "metricKey": "autumn-carrot-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:autumn-carrot-yield-per-10a",
       "title": "秋にんじんの10a当たり収量",
       "sources": [
         {
@@ -1278,7 +1278,7 @@
     },
     {
       "metricKey": "average-height-age-12-male",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-12-male",
       "title": "平均身長",
       "sources": [
         {
@@ -1626,7 +1626,7 @@
     },
     {
       "metricKey": "average-height-age-9-female",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-9-female",
       "title": "平均身長",
       "sources": [
         {
@@ -2194,7 +2194,7 @@
     },
     {
       "metricKey": "avg-base-salary-admin-prefecture",
-      "pageId": null,
+      "pageId": "ranking:avg-base-salary-admin-prefecture",
       "title": "一般行政職 平均給料月額",
       "sources": [
         {

@@ -236,7 +236,7 @@
     },
     {
       "metricKey": "airline-operator-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:airline-operator-establishment-count",
       "title": "航空運送業の事業所数",
       "sources": [
         {
@@ -270,7 +270,7 @@
     },
     {
       "metricKey": "all-night-retail-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:all-night-retail-establishment-count",
       "title": "24時間営業の小売店の数",
       "sources": [
         {
@@ -347,7 +347,7 @@
     },
     {
       "metricKey": "antique-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:antique-store-establishments",
       "title": "骨董品店の数",
       "sources": [
         {
@@ -408,7 +408,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-17-female",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-17-female",
       "title": "平均座高",
       "sources": [
         {
@@ -750,7 +750,7 @@
     },
     {
       "metricKey": "average-weight-age-14-female",
-      "pageId": null,
+      "pageId": "ranking:average-weight-age-14-female",
       "title": "平均体重",
       "sources": [
         {

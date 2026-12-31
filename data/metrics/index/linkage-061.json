@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abalone-fishery-output-value",
-      "pageId": null,
+      "pageId": "ranking:abalone-fishery-output-value",
       "title": "あわび類の漁業産出額",
       "sources": [
         {
@@ -101,7 +101,7 @@
     },
     {
       "metricKey": "agricultural-zone-paddy-area",
-      "pageId": null,
+      "pageId": "ranking:agricultural-zone-paddy-area",
       "title": "農業用に指定された区域の田の面積",
       "sources": [
         {
@@ -135,7 +135,7 @@
     },
     {
       "metricKey": "aircraft-and-parts-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:aircraft-and-parts-manufacturing-employee-count",
       "title": "航空機と部品の製造業の従業者数",
       "sources": [
         {
@@ -169,7 +169,7 @@
     },
     {
       "metricKey": "antique-store-sales",
-      "pageId": null,
+      "pageId": "ranking:antique-store-sales",
       "title": "骨董品店の年間販売額",
       "sources": [
         {
