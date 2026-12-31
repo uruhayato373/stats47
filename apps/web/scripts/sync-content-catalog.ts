@@ -351,6 +351,9 @@ async function run() {
         : page.kind === 'ranking'
           ? // 県ランキングは 1 ファイルの上限 (1 MiB) を超えるので、key の頭文字ごとに分ける。読む側は ranking-*.json を全部読む
             `ranking-${page.key[0]!}`
+          : page.kind === 'municipality-ranking'
+            ? // 市区町村ランキングも 2026-12-31 に約 3,000 件で上限を超えた。読む側は municipality-ranking-*.json を全部読む
+              `municipality-ranking-${page.key[0]!}`
           : page.kind === 'blog'
             ? // 記事も 2026-12-28 に約 3,900 本で上限を超えた。slug の頭文字ごとに分ける。読む側は blog-*.json を全部読む
               `blog-${page.key[0]!.toLowerCase()}`

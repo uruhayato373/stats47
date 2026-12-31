@@ -27,6 +27,22 @@ export const diversifiedFarmEntityShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926010"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072850",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1049"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-10",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072850"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -71,13 +87,44 @@ export const diversifiedFarmEntityShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003055032"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055032",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "091"
+          ],
+          "denominatorCodes": [
+            "047"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055032"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      2005,
       2010,
       2015,
       2020

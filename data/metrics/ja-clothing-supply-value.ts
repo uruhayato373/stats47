@@ -54,6 +54,10 @@ export const jaClothingSupplyValue: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003411034",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0410",
         "cdCat01": "160",
         "displayName": "農業協同組合及び同連合会一斉調査",

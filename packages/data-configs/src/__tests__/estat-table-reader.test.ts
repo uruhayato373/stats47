@@ -236,6 +236,31 @@ describe("verified table source selection (offline)", () => {
     network.mockImplementation(async () => new Response(JSON.stringify(meta("2025-01-01"))));
     await expect(withSnapshotReader(f.reader, () => fetchEstatData("", areaSource))).rejects.toThrow(/differs from snapshot/);
   });
+  it("areaAxis.yearOffset puts the previous-survey column in its own year, and is refused when the table has a time axis", async () => {
+    vi.stubEnv("ESTAT_SNAPSHOT_ONLY", "1");
+    // 時間軸の無い表の値には、この手前で調査年 (2020) が入る (fillMissingTimeFromSurveyDate)
+    const rows = PREFECTURES.map((p, i) => row("08", String(i + 1), { "@cat03": String(i + 1), "@time": "2020000000" }));
+    const stubMeta = (time: boolean) => vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ response: { GET_META_INFO: { METADATA_INF: { TABLE_INF: { UPDATED_DATE: "2024-11-27", SURVEY_DATE: "202001-202012" },
+      CLASS_INF: { CLASS_OBJ: [{ "@id": "cat03", CLASS: PREFECTURES.map((p, i) => ({ "@code": String(i + 1), "@name": p.name })) }, ...(time ? [{ "@id": "time" }] : [])] } } } } }))));
+    const areaSource = { ...source, areaAxis: { axis: "cat03" as const, scheme: "name" as const, yearOffset: -5 } };
+    stubMeta(false);
+    const previous = await withSnapshotReader(fixture(rows).reader, () => fetchEstatData("", areaSource));
+    expect(new Set(previous.values.map((v) => v["@time"]))).toEqual(new Set(["2015000000"]));
+    stubMeta(true);
+    await expect(withSnapshotReader(fixture(rows).reader, () => fetchEstatData("", areaSource))).rejects.toThrow(/yearOffset/);
+  });
+  it("県を別の順に並べて番号を振った表は、コードのままでは読めず、名前で県を決めれば正しい県に入る", async () => {
+    // 農業協同組合一斉調査の表の並び (15000 = 山梨県、18000 = 新潟県)
+    const areas = [["14000", "神奈川県"], ["15000", "山梨県"], ["18000", "新潟県"]];
+    const stub = (names: string[][]) => vi.stubGlobal("fetch", vi.fn(async () => new Response(JSON.stringify({ GET_STATS_DATA: { RESULT: { STATUS: 0 }, STATISTICAL_DATA: {
+      TABLE_INF: { "@id": table }, CLASS_INF: { CLASS_OBJ: [{ "@id": "area", CLASS: names.map(([code, name]) => ({ "@code": code, "@name": name })) }] },
+      DATA_INF: { VALUE: names.map(([code], i) => row("08", String(i), { "@area": code })) } } } }))));
+    stub(areas);
+    await expect(fetchEstatData("test", source, true)).rejects.toThrow("県コードと県名が食い違う (15000=山梨県・18000=新潟県");
+    expect((await fetchEstatData("test", source, true, false)).values).toHaveLength(3);
+    stub([["14000", "神奈川県"], ["15000", "都道府県_新潟"], ["48000", "北海道運輸局"]]);
+    expect((await fetchEstatData("test", source, true)).values).toHaveLength(3);
+  });
   it("areaAxis without a snapshot still needs live metadata; snapshot-only mode blocks it", async () => {
     vi.stubEnv("ESTAT_SNAPSHOT_ONLY", "1");
     const network = vi.fn(); vi.stubGlobal("fetch", network);

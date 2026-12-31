@@ -11,6 +11,7 @@ export const communityFarmingOperatorShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003369979",
+    "areaRemap": "single-prefecture-region",
     "axisRatio": {
       "axis": "cat01",
       "numeratorCodes": [

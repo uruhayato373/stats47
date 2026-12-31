@@ -806,6 +806,12 @@ describe('parseRecipe — 壊れた ops を部分採用しない', () => {
     });
   });
 
+  it('areaAxis の yearOffset は前回の年の値を選ぶので、宣言したらレシピに載せる', () => {
+    const base = { axis: 'cat01', scheme: 'name' };
+    expect(parseOpsOf({ areaAxis: { ...base, yearOffset: -5 } })?.areaAxis).toEqual({ ...base, yearOffset: -5 });
+    expect(parseOpsOf({ areaAxis: { ...base, yearOffset: 0 } })?.areaAxis).toEqual(base);
+  });
+
   it('areaAxis の compound-name は区切り・役割・分類コードが揃ったときだけ載せる', () => {
     const ok = { axis: 'cat01', scheme: 'compound-name', separator: '_', fields: ['time', 'area', 'areaName', 'class'], classCode: 'E' };
     expect(parseOpsOf({ areaAxis: ok })?.areaAxis).toEqual(ok);

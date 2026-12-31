@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:yakinori-price",
+      "kind": "municipality-ranking",
+      "key": "yakinori-price",
+      "title": "焼きのりの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/yakinori-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:yam-growing-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "yam-growing-farm-entity-count",
+      "title": "やまのいもを作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/yam-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:yarn-chemical-fiber-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "yarn-chemical-fiber-manufacturing-employee-count",
+      "title": "糸・化学繊維の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/yarn-chemical-fiber-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:yogurt-special-sale-price",
+      "kind": "municipality-ranking",
+      "key": "yogurt-special-sale-price",
+      "title": "ヨーグルトの特売価格の市区町村ランキング",
+      "href": "/municipalities/ranking/yogurt-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:young-population-ratio",
+      "kind": "municipality-ranking",
+      "key": "young-population-ratio",
+      "title": "15歳未満人口割合の市区町村ランキング",
+      "href": "/municipalities/ranking/young-population-ratio",
+      "published": true
+    }
+  ]
+}

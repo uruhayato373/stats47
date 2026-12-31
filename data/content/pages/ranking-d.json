@@ -266,6 +266,22 @@
       "published": true
     },
     {
+      "id": "ranking:dairy-cattle-farm-entity-count",
+      "kind": "ranking",
+      "key": "dairy-cattle-farm-entity-count",
+      "title": "乳牛を飼う農業経営体の数",
+      "href": "/ranking/dairy-cattle-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-cattle-head-count-census",
+      "kind": "ranking",
+      "key": "dairy-cattle-head-count-census",
+      "title": "農業経営体が飼う乳牛の頭数",
+      "href": "/ranking/dairy-cattle-head-count-census",
+      "published": false
+    },
+    {
       "id": "ranking:dairy-cattle-holdings",
       "kind": "ranking",
       "key": "dairy-cattle-holdings",
@@ -423,6 +439,14 @@
       "key": "dairy-heifer-calf-births",
       "title": "乳用種のめす子牛の出生頭数",
       "href": "/ranking/dairy-heifer-calf-births",
+      "published": false
+    },
+    {
+      "id": "ranking:dairy-helper-farm-entity-count",
+      "kind": "ranking",
+      "key": "dairy-helper-farm-entity-count",
+      "title": "酪農ヘルパーをする農業経営体の数",
+      "href": "/ranking/dairy-helper-farm-entity-count",
       "published": false
     },
     {
@@ -3210,6 +3234,14 @@
       "published": false
     },
     {
+      "id": "ranking:department-supermarket-employee-count",
+      "kind": "ranking",
+      "key": "department-supermarket-employee-count",
+      "title": "百貨店とスーパーで働く人の数",
+      "href": "/ranking/department-supermarket-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:department-supermarket-food-sales",
       "kind": "ranking",
       "key": "department-supermarket-food-sales",
@@ -3224,6 +3256,22 @@
       "title": "百貨店・スーパー販売額",
       "href": "/ranking/department-supermarket-sales",
       "published": true
+    },
+    {
+      "id": "ranking:department-supermarket-sales-floor-area",
+      "kind": "ranking",
+      "key": "department-supermarket-sales-floor-area",
+      "title": "百貨店とスーパーの売場面積",
+      "href": "/ranking/department-supermarket-sales-floor-area",
+      "published": false
+    },
+    {
+      "id": "ranking:department-supermarket-store-count",
+      "kind": "ranking",
+      "key": "department-supermarket-store-count",
+      "title": "百貨店とスーパーの店舗数",
+      "href": "/ranking/department-supermarket-store-count",
+      "published": false
     },
     {
       "id": "ranking:departures-abroad",

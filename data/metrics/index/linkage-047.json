@@ -3300,12 +3300,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0200"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "bdff78f8f141c263"
+        "configHash": "fa2b424982a49024"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3867,6 +3871,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072854",
+          "filters": {
+            "cdCat02": "1005"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168821",
           "filters": {
@@ -3909,6 +3920,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cereal-barley-farm-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cereal-barley-farm-entity-count",
           "kind": "ranking"
@@ -4261,6 +4276,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072860",
+          "filters": {
+            "cdCat02": "1022"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168882",
           "filters": {
@@ -4300,6 +4322,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:chestnut-cultivated-area-census",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:chestnut-cultivated-area-census",
           "kind": "ranking"
@@ -4924,12 +4950,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0650"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "76702205b0dcdf9e"
+        "configHash": "a9e768e433eb847f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5093,10 +5123,11 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "areaRemap": "single-prefecture-region"
         },
         "derived": true,
-        "configHash": "47b4be88c926c7eb"
+        "configHash": "40220229c4812c8c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5599,6 +5630,7 @@
           "cdCat02": "450"
         },
         "ops": {
+          "areaRemap": "single-prefecture-region",
           "supplements": [
             {
               "years": [
@@ -5624,7 +5656,7 @@
           ]
         },
         "derived": true,
-        "configHash": "532fe96a27e0555d"
+        "configHash": "0a2aa575cbb42f92"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6231,6 +6263,14 @@
           "filters": {
             "cdCat01": "E9421"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "360",
+            "cdCat02": "110"
+          }
         }
       ],
       "recipe": {
@@ -6254,6 +6294,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "municipality-ranking:digital-textbook-deployment-rate-elementary",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:digital-textbook-deployment-rate-elementary",
           "kind": "ranking"
         }
@@ -6270,6 +6314,14 @@
           "statsDataId": "0000010105",
           "filters": {
             "cdCat01": "E9423"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "360",
+            "cdCat02": "140"
           }
         }
       ],
@@ -6292,6 +6344,10 @@
         {
           "pageId": "blog:digital-textbook-deployment-rate-junior-high-middle-half-prefecture-gap",
           "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:digital-textbook-deployment-rate-high-school",
+          "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:digital-textbook-deployment-rate-high-school",
@@ -8036,6 +8092,59 @@
       "consumers": [
         {
           "pageId": "ranking:factory-manufacturing-retail-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farm-corporation-women-officer-share",
+      "pageId": null,
+      "title": "団体の農業経営体の役員・構成員に占める女性の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926077",
+          "filters": {}
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063423",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926077"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "006"
+            ],
+            "denominatorCodes": [
+              "002"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "032432c8750f45fb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:farm-corporation-women-officer-share",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:farm-corporation-women-officer-share",
           "kind": "ranking"
         }
       ],
@@ -11743,12 +11852,16 @@
                 "statsDataId": "0003411036",
                 "cdCat01": "150",
                 "cdCat02": "100"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "0f1d415021132213"
+        "configHash": "b73965a25e960dad"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11900,12 +12013,16 @@
                 "statsDataId": "0003388353",
                 "cdCat01": "120",
                 "cdCat02": "100"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "3d2af8f2f77ee02d"
+        "configHash": "c0e6484c5f179d8f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12033,12 +12150,16 @@
                 "statsDataId": "0003411035",
                 "cdCat01": "110",
                 "cdCat02": "110"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "6522d58f9366f9fe"
+        "configHash": "bee2503b55c7f608"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20536,6 +20657,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072871",
+          "filters": {
+            "cdCat02": "1014"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168848",
           "filters": {
@@ -20597,6 +20725,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:rice-harvest-contractor-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:rice-harvest-contractor-count",
           "kind": "ranking"
         }
@@ -20612,6 +20744,14 @@
           "role": "primary",
           "statsDataId": "0001926103",
           "filters": {}
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926103",
+          "filters": {},
+          "years": [
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -20638,10 +20778,40 @@
           "areaAxis": {
             "axis": "cat01",
             "scheme": "name"
-          }
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926103"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "axisRatio": {
+                "axis": "cat02",
+                "numeratorCodes": [
+                  "016",
+                  "017",
+                  "018",
+                  "019",
+                  "020",
+                  "021",
+                  "022"
+                ],
+                "denominatorCodes": [
+                  "012"
+                ]
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "a84263a7592dcf00"
+        "configHash": "0b00abd0f85fc883"
       },
       "dependencies": [],
       "normalizationDependencies": [],

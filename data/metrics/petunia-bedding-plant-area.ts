@@ -11,6 +11,7 @@ export const petuniaBeddingPlantArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313733",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "110",
     "cdCat02": "630",
     "displayName": "作物統計調査",

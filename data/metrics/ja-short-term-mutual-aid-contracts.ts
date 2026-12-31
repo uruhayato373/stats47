@@ -76,6 +76,10 @@ export const jaShortTermMutualAidContracts: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406395",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0130",
         "cdCat01": "100",
         "displayName": "農業協同組合及び同連合会一斉調査",

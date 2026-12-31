@@ -1194,6 +1194,22 @@
       "published": true
     },
     {
+      "id": "ranking:beef-cattle-farm-entity-count",
+      "kind": "ranking",
+      "key": "beef-cattle-farm-entity-count",
+      "title": "肉用牛を飼う農業経営体の数",
+      "href": "/ranking/beef-cattle-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:beef-cattle-head-count-census",
+      "kind": "ranking",
+      "key": "beef-cattle-head-count-census",
+      "title": "農業経営体が飼う肉用牛の頭数",
+      "href": "/ranking/beef-cattle-head-count-census",
+      "published": false
+    },
+    {
       "id": "ranking:beef-cattle-holdings",
       "kind": "ranking",
       "key": "beef-cattle-holdings",
@@ -3858,11 +3874,27 @@
       "published": true
     },
     {
+      "id": "ranking:broiler-shipment-head-count-census",
+      "kind": "ranking",
+      "key": "broiler-shipment-head-count-census",
+      "title": "農業経営体が出荷したブロイラーの羽数",
+      "href": "/ranking/broiler-shipment-head-count-census",
+      "published": false
+    },
+    {
       "id": "ranking:broiler-shipment-weight",
       "kind": "ranking",
       "key": "broiler-shipment-weight",
       "title": "ブロイラーの出荷量",
       "href": "/ranking/broiler-shipment-weight",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-shipping-farm-entity-count",
+      "kind": "ranking",
+      "key": "broiler-shipping-farm-entity-count",
+      "title": "ブロイラーを出荷した農業経営体の数",
+      "href": "/ranking/broiler-shipping-farm-entity-count",
       "published": false
     },
     {

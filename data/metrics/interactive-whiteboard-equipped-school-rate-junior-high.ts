@@ -17,6 +17,15 @@ export const interactiveWhiteboardEquippedSchoolRateJuniorHigh: MetricConfig = {
     "displayName": "学校における教育の情報化の実態等に関する調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003273183"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003273194",
+    "cdCat01": "180",
+    "cdCat02": "120",
+    "areaTables": "school-ict-municipal-2016",
+    "displayName": "学校における教育の情報化の実態等に関する調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003273194"
+  },
   "denominator": "none",
   "surveyId": "school-ict-environment-survey",
   "seriesEnd": {
@@ -24,7 +33,8 @@ export const interactiveWhiteboardEquippedSchoolRateJuniorHigh: MetricConfig = {
     "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
   },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2014,

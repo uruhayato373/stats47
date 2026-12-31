@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-30T08:30:00.662Z",
   "masterSurveyCount": 243,
   "ranking": {
-    "metrics": 19632,
-    "activeMetrics": 19463,
-    "applicableMetrics": 19353,
-    "activeApplicableMetrics": 19200,
+    "metrics": 19715,
+    "activeMetrics": 19546,
+    "applicableMetrics": 19436,
+    "activeApplicableMetrics": 19283,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 19353,
+    "resolved": 19436,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 19200,
+    "activeResolved": 19283,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -293,7 +293,7 @@
       "agricultural-price-statistics": 15,
       "agricultural-research-institute-survey": 78,
       "agricultural-structure-survey": 6,
-      "agriculture-forestry-census": 454,
+      "agriculture-forestry-census": 515,
       "agriculture-management-survey": 23,
       "air-pollutant-emission-survey": 108,
       "air-pollution-control-law-status": 56,
@@ -308,10 +308,10 @@
       "childcare-related-status-report": 2,
       "city-planning-survey": 20,
       "closed-school-facility-survey": 1,
-      "commercial-dynamics-survey": 13,
+      "commercial-dynamics-survey": 28,
       "commercial-statistics": 246,
       "communications-usage-trend-survey": 286,
-      "community-farming-survey": 60,
+      "community-farming-survey": 67,
       "comprehensive-living-conditions-survey": 211,
       "construction-orders-statistics": 101,
       "construction-work-statistics": 17,
@@ -8505,7 +8505,7 @@
     },
     {
       "surveyId": "agriculture-forestry-census",
-      "rankingCount": 454,
+      "rankingCount": 515,
       "themeKeys": [
         "agriculture-production",
         "forestry-timber",
@@ -9552,7 +9552,7 @@
     },
     {
       "surveyId": "commercial-dynamics-survey",
-      "rankingCount": 13,
+      "rankingCount": 28,
       "themeKeys": [
         "retail-commerce"
       ],
@@ -9581,7 +9581,7 @@
     },
     {
       "surveyId": "community-farming-survey",
-      "rankingCount": 60,
+      "rankingCount": 67,
       "themeKeys": [],
       "blogSlugs": []
     },

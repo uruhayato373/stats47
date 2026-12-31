@@ -11,6 +11,7 @@ export const wheatBarleyContractWorkArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003278798",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0050",
     "cdCat01": "120",
     "displayName": "農林業センサス",

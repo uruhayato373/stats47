@@ -77,6 +77,10 @@ export const jaLongTermMutualAidNewContracts: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406394",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0140",
         "cdCat01": "100",
         "cdCat02": "100",

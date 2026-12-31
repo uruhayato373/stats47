@@ -554,7 +554,11 @@
                 "statsDataId": "0003313726",
                 "cdCat01": "110",
                 "cdCat02": "280"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -566,12 +570,16 @@
                 "statsDataId": "0003313730",
                 "cdCat01": "110",
                 "cdCat02": "280"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "cd6605362a57e94d"
+        "configHash": "18c2faec47f95667"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4927,6 +4935,84 @@
       "themes": []
     },
     {
+      "metricKey": "contract-tree-planting-forestry-entity-count",
+      "pageId": null,
+      "title": "植林を請け負った林業経営体の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926094",
+          "filters": {
+            "cdCat02": "002"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063435",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926094",
+          "filters": {
+            "cdCat02": "016"
+          },
+          "years": [
+            2015
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926094",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926094",
+                "cdCat02": "016"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "91f7f7d8694dd2ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:contract-tree-planting-forestry-entity-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:contract-tree-planting-forestry-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "cpi-regional-difference-index-food-tokyo100",
       "pageId": "ranking:cpi-regional-difference-index-food-tokyo100",
       "title": "消費者物価地域差指数",
@@ -5355,6 +5441,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0004049635",
+          "filters": {
+            "cdCat02": "1016"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0002006792",
           "filters": {
@@ -5425,6 +5518,56 @@
           },
           "years": [
             2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002001471",
+          "filters": {
+            "cdCat02": "1016"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001886391",
+          "filters": {
+            "cdCat02": "016"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001874116",
+          "filters": {
+            "cdCat01": "016"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001782329",
+          "filters": {
+            "cdCat01": "015"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003322467",
+          "filters": {
+            "cdCat01": "015"
+          },
+          "years": [
+            2016
           ]
         }
       ],
@@ -5534,15 +5677,84 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002001471",
+                "cdCat02": "1016"
+              },
+              "areaTables": "agricultural-output-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001886391",
+                "cdCat02": "016"
+              },
+              "areaTables": "agricultural-output-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001874116",
+                "cdCat01": "016"
+              },
+              "areaTables": "agricultural-output-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001782329",
+                "cdCat01": "015"
+              },
+              "areaTables": "agricultural-output-municipal-2017",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003322467",
+                "cdCat01": "015"
+              },
+              "areaTables": "agricultural-output-municipal-2016",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "329256c6743fc82d"
+        "configHash": "4454e5bad3890501"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:dairy-cow-agricultural-output-value",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:dairy-cow-agricultural-output-value",
           "kind": "ranking"
@@ -12855,6 +13067,14 @@
             "cdCat01": "160",
             "cdCat02": "100"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "160",
+            "cdCat02": "100"
+          }
         }
       ],
       "recipe": {
@@ -12870,6 +13090,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:interactive-whiteboards-per-school-all",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:interactive-whiteboards-per-school-all",
           "kind": "ranking"
@@ -13128,12 +13352,16 @@
                 "statsDataId": "0003411041",
                 "cdCat01": "220",
                 "cdTab": "0360"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "fae77ac1db48502c"
+        "configHash": "9b97571b5bc07c70"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13171,10 +13399,14 @@
           "cdTab": "0140"
         },
         "ops": {
-          "valueScale": 0.1
+          "valueScale": 0.1,
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name"
+          }
         },
         "derived": true,
-        "configHash": "9d6d5d67c4b785e2"
+        "configHash": "7a040b757c13fc16"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13302,12 +13534,16 @@
                 "statsDataId": "0003406368",
                 "cdCat01": "100",
                 "cdTab": "0150"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "9fe5313011c180bb"
+        "configHash": "a0d88704273af16f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14227,6 +14463,259 @@
       "themes": []
     },
     {
+      "metricKey": "large-retail-accessory-sales",
+      "pageId": null,
+      "title": "百貨店・スーパーの靴やかばんなどの販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004037386",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "03021040",
+            "cdCat03": "01030100"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004026321",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "03021040",
+            "cdCat03": "01030100"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004017021",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "03021040",
+            "cdCat03": "01030100"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003419359",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "521400"
+          },
+          "years": [
+            2017,
+            2018,
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003199628",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "521400"
+          },
+          "years": [
+            2015,
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003139795",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "030060"
+          },
+          "years": [
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003140794",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "010050"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003141415",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "010050"
+          },
+          "years": [
+            2008,
+            2009,
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003142414",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "010050"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004037386",
+          "cdCat01": "0101300",
+          "cdCat02": "03021040",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual",
+          "supplements": [
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0004026321",
+                "cdCat01": "0101300",
+                "cdCat02": "03021040",
+                "cdCat03": "01030100"
+              },
+              "timeScope": "annual"
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0004017021",
+                "cdCat01": "0101300",
+                "cdCat02": "03021040",
+                "cdCat03": "01030100"
+              },
+              "timeScope": "annual"
+            },
+            {
+              "years": [
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003419359",
+                "cdCat01": "010",
+                "cdCat02": "521400"
+              },
+              "areaTables": "commercial-dynamics-2019",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2015,
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003199628",
+                "cdCat01": "010",
+                "cdCat02": "521400"
+              },
+              "areaTables": "commercial-dynamics-2016",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003139795",
+                "cdCat01": "010",
+                "cdCat02": "030060"
+              },
+              "areaTables": "commercial-dynamics-2014",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003140794",
+                "cdCat01": "010",
+                "cdCat02": "010050"
+              },
+              "areaTables": "commercial-dynamics-2011",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008,
+                2009,
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003141415",
+                "cdCat01": "010",
+                "cdCat02": "010050"
+              },
+              "areaTables": "commercial-dynamics-2010",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003142414",
+                "cdCat01": "010",
+                "cdCat02": "010050"
+              },
+              "areaTables": "commercial-dynamics-2009",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5c6296fd1c675918"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-retail-accessory-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-first-marriage-rate-husband",
       "pageId": null,
       "title": "40歳以上で初婚した夫の割合",
@@ -14740,8 +15229,11 @@
           "cdCat01": "100",
           "cdCat02": "260"
         },
-        "derived": false,
-        "configHash": "c9f550196fe37be2"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "baa571e39fe1910c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15779,12 +16271,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "1130"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "7146a5a990128832"
+        "configHash": "bd9c0474201cae7f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18217,6 +18713,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072903",
+          "filters": {
+            "cdCat02": "1008"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003196862",
           "filters": {
@@ -18273,16 +18776,24 @@
                 "cdCat01": "170",
                 "cdCat02": "120",
                 "cdTab": "0050"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "a74f210f95af3ea2"
+        "configHash": "78c9c00079aa1b93"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:prefectural-forest-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:prefectural-forest-area",
           "kind": "ranking"
@@ -20213,6 +20724,14 @@
             "cdCat01": "260",
             "cdCat02": "120"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "260",
+            "cdCat02": "120"
+          }
         }
       ],
       "recipe": {
@@ -20228,6 +20747,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:school-fiber-internet-connection-rate-junior-high",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:school-fiber-internet-connection-rate-junior-high",
           "kind": "ranking"
@@ -20963,10 +21486,11 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "areaRemap": "single-prefecture-region"
         },
         "derived": true,
-        "configHash": "f1948fd9fe45b7b4"
+        "configHash": "c33b042802ef5d9b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21168,7 +21692,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0870"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -21200,7 +21728,7 @@
           ]
         },
         "derived": true,
-        "configHash": "34f5892f75b88b70"
+        "configHash": "b789d494aead1faf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21222,6 +21750,13 @@
           "statsDataId": "0002116355",
           "filters": {
             "cdCat02": "1046"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002017433",
+          "filters": {
+            "cdCat02": "1088"
           }
         },
         {
@@ -21305,6 +21840,50 @@
           "years": [
             2007
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001931411",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "150"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425140",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "150"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803827",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "006"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289146",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "006"
+          },
+          "years": [
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -21373,7 +21952,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0790"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -21392,15 +21975,75 @@
                 "statsDataId": "0003012058",
                 "cdCat01": "01"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001931411",
+                "cdCat01": "150",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-fruit-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425140",
+                "cdCat01": "150",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-fruit-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803827",
+                "cdCat01": "001",
+                "cdCat02": "006"
+              },
+              "areaTables": "vegetables-fruit-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289146",
+                "cdCat01": "001",
+                "cdCat02": "006"
+              },
+              "areaTables": "vegetables-fruit-municipal-2017",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "710d82147ef5f2f7"
+        "configHash": "5e19212a35ea2dfd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:summer-autumn-tomato-planted-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:summer-autumn-tomato-planted-area",
           "kind": "ranking"

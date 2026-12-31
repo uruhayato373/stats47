@@ -11,6 +11,7 @@ export const japanesePearKosuiHarvestVolume: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "140",
     "cdCat02": "0470",
     "displayName": "作物統計調査",

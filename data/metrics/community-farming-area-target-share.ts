@@ -11,6 +11,7 @@ export const communityFarmingAreaTargetShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003369971",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0100",
     "cdCat02": "150",
     "axisRatio": {

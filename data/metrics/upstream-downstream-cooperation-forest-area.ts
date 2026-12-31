@@ -11,6 +11,7 @@ export const upstreamDownstreamCooperationForestArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279496",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0050",
     "cdCat01": "100",
     "displayName": "農林業センサス",

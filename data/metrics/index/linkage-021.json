@@ -939,12 +939,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "130",
                 "cdCat02": "0240"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "1cf503f6ea48dc4d"
+        "configHash": "8e058419fd26c318"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2099,6 +2103,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072861",
+          "filters": {
+            "cdCat02": "1005"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168883",
           "filters": {
@@ -2140,6 +2151,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:bedding-plant-farm-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:bedding-plant-farm-entity-count",
           "kind": "ranking"
@@ -3264,6 +3279,7 @@
           "cdCat02": "160"
         },
         "ops": {
+          "areaRemap": "single-prefecture-region",
           "supplements": [
             {
               "years": [
@@ -3292,7 +3308,7 @@
           ]
         },
         "derived": true,
-        "configHash": "472f1bd76e5450f2"
+        "configHash": "4636c7c4ce21a617"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5305,6 +5321,13 @@
           "filters": {
             "cdCat02": "002"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002072883",
+          "filters": {
+            "cdCat02": "1002"
+          }
         }
       ],
       "recipe": {
@@ -5325,6 +5348,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:corporate-farm-officer-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:corporate-farm-officer-count",
           "kind": "ranking"
@@ -5559,11 +5586,24 @@
           "filters": {}
         },
         {
+          "role": "city",
+          "statsDataId": "0002072851",
+          "filters": {}
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003156123",
           "filters": {},
           "years": [
             2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003156123",
+          "filters": {},
+          "years": [
+            2010
           ]
         }
       ],
@@ -5603,15 +5643,44 @@
                   "001"
                 ]
               }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003156123"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "axisRatio": {
+                "axis": "cat01",
+                "numeratorCodes": [
+                  "030"
+                ],
+                "denominatorCodes": [
+                  "029"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "e3bbff8f70fb58b6"
+        "configHash": "0d77a9e3e2a5d02e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cultivated-land-per-farm-entity",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cultivated-land-per-farm-entity",
           "kind": "ranking"
@@ -7434,6 +7503,128 @@
       "themes": [
         "manufacturing"
       ]
+    },
+    {
+      "metricKey": "farm-entity-processing-count",
+      "pageId": null,
+      "title": "農産物の加工をする農業経営体の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926058",
+          "filters": {
+            "cdCat02": "004"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063412",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003055050",
+          "filters": {
+            "cdCat01": "015"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003055050",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003168849",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2015
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926058",
+          "cdCat02": "004"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003055050",
+                "cdCat01": "015"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003055050",
+                "cdCat01": "004"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003168849",
+                "cdCat01": "004"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "09c7143cba6667ff"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:farm-entity-processing-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:farm-entity-processing-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "farmland-conversion-to-afforestation-area",
@@ -10073,12 +10264,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "1020"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "6789a0ae04e8b53d"
+        "configHash": "c8619bf5288febe0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10197,12 +10392,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "1020"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "06caedddb8cb0aa4"
+        "configHash": "59dcee52cbd57829"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14511,12 +14710,16 @@
                 "statsDataId": "0003411036",
                 "cdCat01": "160",
                 "cdCat02": "100"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "17d7b5623008559d"
+        "configHash": "97751dd6e3a00c81"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15367,10 +15570,6 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:large-new-dwelling-share",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:large-new-dwelling-share",
           "kind": "ranking"
@@ -19468,8 +19667,11 @@
           "cdCat01": "100",
           "cdCat02": "0750"
         },
-        "derived": false,
-        "configHash": "68d31cfe308fb8a1"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "93f6b8d86579d973"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -25925,6 +26127,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002017433",
+          "filters": {
+            "cdCat02": "1092"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003067623",
           "filters": {
@@ -25932,6 +26141,50 @@
           },
           "years": [
             2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001931411",
+          "filters": {
+            "cdTab": "03",
+            "cdCat01": "160"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425140",
+          "filters": {
+            "cdTab": "03",
+            "cdCat01": "160"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803827",
+          "filters": {
+            "cdCat01": "002",
+            "cdCat02": "007"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289146",
+          "filters": {
+            "cdCat01": "002",
+            "cdCat02": "007"
+          },
+          "years": [
+            2017
           ]
         }
       ],
@@ -25955,15 +26208,75 @@
                 "statsDataId": "0003067623",
                 "cdCat01": "003"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001931411",
+                "cdCat01": "160",
+                "cdTab": "03"
+              },
+              "areaTables": "vegetables-fruit-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425140",
+                "cdCat01": "160",
+                "cdTab": "03"
+              },
+              "areaTables": "vegetables-fruit-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803827",
+                "cdCat01": "002",
+                "cdCat02": "007"
+              },
+              "areaTables": "vegetables-fruit-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289146",
+                "cdCat01": "002",
+                "cdCat02": "007"
+              },
+              "areaTables": "vegetables-fruit-municipal-2017",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "fc283257bacf5dd0"
+        "configHash": "28d8d3d25e6e0775"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:winter-spring-bell-pepper-harvest-volume",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:winter-spring-bell-pepper-harvest-volume",
           "kind": "ranking"
@@ -25981,6 +26294,13 @@
           "statsDataId": "0002116352",
           "filters": {
             "cdCat02": "1010"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002017433",
+          "filters": {
+            "cdCat02": "1073"
           }
         },
         {
@@ -26064,6 +26384,50 @@
           "years": [
             2007
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001931411",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "100"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425140",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "100"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803827",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "001"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289146",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "001"
+          },
+          "years": [
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -26132,7 +26496,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0680"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -26151,15 +26519,75 @@
                 "statsDataId": "0003011979",
                 "cdCat01": "01"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001931411",
+                "cdCat01": "100",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-fruit-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425140",
+                "cdCat01": "100",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-fruit-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803827",
+                "cdCat01": "001",
+                "cdCat02": "001"
+              },
+              "areaTables": "vegetables-fruit-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289146",
+                "cdCat01": "001",
+                "cdCat02": "001"
+              },
+              "areaTables": "vegetables-fruit-municipal-2017",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c16ea8dbec57e0fc"
+        "configHash": "863c1b8b80f31d22"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:winter-spring-cucumber-planted-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:winter-spring-cucumber-planted-area",
           "kind": "ranking"

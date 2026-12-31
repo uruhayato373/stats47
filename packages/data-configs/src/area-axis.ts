@@ -45,6 +45,15 @@ export const PREFECTURES: ReadonlyArray<{ code: string; name: string; short: str
   }));
 
 const BY_FULL = new Map(PREFECTURES.map((p) => [p.name, p.code]));
+
+/**
+ * 地域軸のうち、県コード (NN000) と名前が食い違う行。県を農政局の順に並べて番号を振った表 (農業協同組合一斉調査は 15000 = 山梨県) や、
+ * 県コードが一律にずれた表 (学校教員統計 2013 年は 04000 = 北海道) をコードのまま読むと、値が別の県に入る。
+ */
+export function mismatchedPrefectureCodes(members: readonly { code: string; name: string }[]): string[] {
+  const shortByCode = new Map(PREFECTURES.map((p) => [p.code, p.short]));
+  return members.filter(({ code, name }) => shortByCode.has(code) && !name.includes(shortByCode.get(code)!)).map(({ code, name }) => `${code}=${name}`);
+}
 const BY_SHORT = new Map(PREFECTURES.map((p) => [p.short, p.code]));
 
 /**

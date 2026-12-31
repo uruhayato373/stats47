@@ -27,6 +27,22 @@ export const singleSectorFarmEntityShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926010"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072850",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1002"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-10",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072850"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -96,7 +112,8 @@ export const singleSectorFarmEntityShare: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

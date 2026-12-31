@@ -11,6 +11,7 @@ export const gypsophilaCutFlowerArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313726",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "110",
     "cdCat02": "200",
     "displayName": "作物統計調査",
@@ -33,6 +34,8 @@ export const gypsophilaCutFlowerArea: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313730"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {

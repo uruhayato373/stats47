@@ -200,11 +200,18 @@ describe('補完の地域写像と率の作り方', () => {
     expect(parseRecipe(JSON.parse(JSON.stringify(buildRecipe(city))))?.ops?.areaRemap).toBe('capital-city-code');
   });
 
-  it('県 1 つだけの地方の行 (北海道地方・沖縄地方) を県へ写し、県の行もある表では値が 2 重になるので止める', () => {
+  it('県 1 つだけの地方の行 (北海道地方・沖縄地方) を県へ写し、県の行に数値があればそちらを使う (値を 2 重にしない)', () => {
     const source = { kind: 'estat', statsDataId: '0003386384', areaRemap: 'single-prefecture-region' } as const;
     const rows = ['00042', '00043', '00057', '02000'].map((x) => v(x, '2016', x));
-    expect(remapPrimaryAreas(source, rows).map((x) => x['@area'])).toEqual(['01000', '00043', '47000', '02000']);
-    expect(() => remapSinglePrefectureRegions([...rows, v('01000', '2016', '1')])).toThrow('single-prefecture-region');
+    expect(remapPrimaryAreas(source, rows).map((x) => x['@area'])).toEqual(['00043', '02000', '01000', '47000']);
+    // 2016 年は県の行に数値がある。2017 年は県の行が「…」なので地方の行を使う
+    const mixed = [v('00042', '2016', '9'), v('01000', '2016', '1'), v('00042', '2017', '2'), v('01000', '2017', '…'), v('00057', '2017', '3')];
+    expect(remapSinglePrefectureRegions(mixed).map((x) => [x['@area'], x['@time'].slice(0, 4), x.$])).toEqual([['01000', '2016', '1'], ['01000', '2017', '2'], ['47000', '2017', '3']]);
+    // 経済産業局の管区・集落営農の全国農業地域も同じ。農林水産省の地域区分がある表では 00004 (東北など別の意味) に触らない
+    expect(remapSinglePrefectureRegions([v('90010', '2010', '1'), v('90090', '2010', '2')]).map((x) => x['@area'])).toEqual(['01000', '47000']);
+    expect(remapSinglePrefectureRegions([v('00004', '2010', '1'), v('00014', '2010', '2')]).map((x) => x['@area'])).toEqual(['01000', '47000']);
+    expect(remapSinglePrefectureRegions([v('N0002', '2003', '1'), v('47000', '2003', '2')]).map((x) => x['@area'])).toEqual(['47000', '01000']);
+    expect(remapSinglePrefectureRegions([v('00042', '2010', '1'), v('00004', '2010', '2')]).map((x) => x['@area'])).toEqual(['00004', '01000']);
     const plain = { ...cfg({}), supplementalSources: undefined, source: { kind: 'estat', statsDataId: '0003386384' } } as MetricConfig;
     expect(parseRecipe(JSON.parse(JSON.stringify(buildRecipe({ ...plain, source }))))?.ops?.areaRemap).toBe('single-prefecture-region');
   });

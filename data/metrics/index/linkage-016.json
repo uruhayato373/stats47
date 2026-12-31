@@ -1667,7 +1667,11 @@
                 "statsDataId": "0003323105",
                 "cdCat01": "0120",
                 "cdCat02": "100"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -1717,7 +1721,7 @@
           ]
         },
         "derived": true,
-        "configHash": "bc220120e3e8f9fb"
+        "configHash": "5dc681ed0f82c68a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2543,6 +2547,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072854",
+          "filters": {
+            "cdCat02": "1006"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168821",
           "filters": {
@@ -2585,6 +2596,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cereal-barley-planted-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cereal-barley-planted-area",
           "kind": "ranking"
@@ -5573,8 +5588,11 @@
           "cdCat01": "100",
           "cdCat02": "310"
         },
-        "derived": false,
-        "configHash": "30510b7df474a71e"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "e91f7793cb2b5dec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8487,6 +8505,59 @@
       "themes": []
     },
     {
+      "metricKey": "farm-women-member-share",
+      "pageId": null,
+      "title": "農業経営体の世帯員や役員に占める女性の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926044",
+          "filters": {}
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063404",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926044"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "006"
+            ],
+            "denominatorCodes": [
+              "002"
+            ]
+          },
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "70979dc6c9e876ed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:farm-women-member-share",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:farm-women-member-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "farmland-use-right-expiry-count",
       "pageId": null,
       "title": "貸し借りの期間が終わった農地の件数",
@@ -9649,6 +9720,7 @@
           "cdCat02": "320"
         },
         "ops": {
+          "areaRemap": "single-prefecture-region",
           "supplements": [
             {
               "years": [
@@ -9672,7 +9744,7 @@
           ]
         },
         "derived": true,
-        "configHash": "79520670264a11bb"
+        "configHash": "066a7c27dde9d796"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9714,10 +9786,11 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "areaRemap": "single-prefecture-region"
         },
         "derived": true,
-        "configHash": "8e1b49623d197271"
+        "configHash": "18aa98cfdda1bf00"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10224,6 +10297,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072860",
+          "filters": {
+            "cdCat02": "1007"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168882",
           "filters": {
@@ -10263,6 +10343,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:grape-farm-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:grape-farm-entity-count",
           "kind": "ranking"
@@ -12041,6 +12125,10 @@
                 "statsDataId": "0003410051",
                 "cdCat01": "100"
               },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
               "axisRatio": {
                 "axis": "cat02",
                 "numeratorCodes": [
@@ -12054,7 +12142,7 @@
           ]
         },
         "derived": true,
-        "configHash": "bff14555b0da6dbc"
+        "configHash": "0145a92149371d0a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12186,12 +12274,16 @@
                 "statsDataId": "0003388287",
                 "cdCat01": "180",
                 "cdTab": "0140"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "22e2951c55eac377"
+        "configHash": "d5f50ff8800394c3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -23288,6 +23380,14 @@
             "cdCat01": "380",
             "cdCat02": "170"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "380",
+            "cdCat02": "170"
+          }
         }
       ],
       "recipe": {
@@ -23303,6 +23403,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:school-cio-appointment-rate-special-needs",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:school-cio-appointment-rate-special-needs",
           "kind": "ranking"
@@ -25119,12 +25223,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "130",
                 "cdCat02": "1110"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "186e91825e16bb19"
+        "configHash": "f25175ab7737ab40"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -25238,6 +25346,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002017433",
+          "filters": {
+            "cdCat02": "1045"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003067579",
           "filters": {
@@ -25257,6 +25372,50 @@
           "years": [
             2003,
             2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001931363",
+          "filters": {
+            "cdTab": "04",
+            "cdCat01": "140"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425092",
+          "filters": {
+            "cdTab": "04",
+            "cdCat01": "140"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803779",
+          "filters": {
+            "cdCat01": "003",
+            "cdCat02": "005"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289102",
+          "filters": {
+            "cdCat01": "003",
+            "cdCat02": "005"
+          },
+          "years": [
+            2017
           ]
         }
       ],
@@ -25290,16 +25449,80 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0370"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001931363",
+                "cdCat01": "140",
+                "cdTab": "04"
+              },
+              "areaTables": "vegetables-leafy-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425092",
+                "cdCat01": "140",
+                "cdTab": "04"
+              },
+              "areaTables": "vegetables-leafy-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803779",
+                "cdCat01": "003",
+                "cdCat02": "005"
+              },
+              "areaTables": "vegetables-leafy-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289102",
+                "cdCat01": "003",
+                "cdCat02": "005"
+              },
+              "areaTables": "vegetables-leafy-municipal-2017",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "e23d37b172c6366e"
+        "configHash": "7b8d192f64be3636"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:summer-autumn-cabbage-shipment-volume",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:summer-autumn-cabbage-shipment-volume",
           "kind": "ranking"
@@ -25468,7 +25691,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "130",
                 "cdCat02": "0620"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -25491,7 +25718,7 @@
           ]
         },
         "derived": true,
-        "configHash": "8d2fb4afb48a8a38"
+        "configHash": "4a55c25e7b3db0d5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -25612,12 +25839,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "1040"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "b426cc80b5f450cb"
+        "configHash": "29785c356ac45206"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -27370,6 +27601,11 @@
           "filters": {}
         },
         {
+          "role": "city",
+          "statsDataId": "0002072907",
+          "filters": {}
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003196905",
           "filters": {
@@ -27426,6 +27662,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:upland-rural-settlement-share",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:upland-rural-settlement-share",
           "kind": "ranking"

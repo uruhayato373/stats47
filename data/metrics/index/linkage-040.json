@@ -1743,12 +1743,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0390"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "6a3654ceb1413889"
+        "configHash": "10b4552dcfe58fd2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2806,7 +2810,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0760"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -2896,7 +2904,7 @@
           ]
         },
         "derived": true,
-        "configHash": "013ae7d9f7d7ac86"
+        "configHash": "982bd5021ae5c895"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4421,6 +4429,84 @@
       "themes": []
     },
     {
+      "metricKey": "core-farm-worker-average-age-male",
+      "pageId": null,
+      "title": "男性の基幹的農業従事者の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926076",
+          "filters": {
+            "cdCat02": "005"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063422",
+          "filters": {
+            "cdCat02": "1005"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926076",
+          "filters": {
+            "cdCat02": "014"
+          },
+          "years": [
+            2015
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926076",
+          "cdCat02": "005"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926076",
+                "cdCat02": "014"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "661711658b076404"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:core-farm-worker-average-age-male",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:core-farm-worker-average-age-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-farmland-owner-count",
       "pageId": null,
       "title": "事業用の農地を所有する法人の数",
@@ -4470,7 +4556,11 @@
               "estatParams": {
                 "statsDataId": "0003013304",
                 "cdCat01": "016"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -4479,12 +4569,16 @@
               "estatParams": {
                 "statsDataId": "0003013414",
                 "cdCat01": "016"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "e5ee784abd548779"
+        "configHash": "f8696876572ce2ad"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -6195,6 +6289,259 @@
       "consumers": [
         {
           "pageId": "ranking:dental-medical-expense",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "department-supermarket-store-count",
+      "pageId": null,
+      "title": "百貨店とスーパーの店舗数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004037386",
+          "filters": {
+            "cdCat01": "0105200",
+            "cdCat02": "03010000",
+            "cdCat03": "01030100"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004026321",
+          "filters": {
+            "cdCat01": "0105200",
+            "cdCat02": "03010000",
+            "cdCat03": "01030100"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004017021",
+          "filters": {
+            "cdCat01": "0105200",
+            "cdCat02": "03010000",
+            "cdCat03": "01030100"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003419359",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "510000"
+          },
+          "years": [
+            2017,
+            2018,
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003199628",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "510000"
+          },
+          "years": [
+            2015,
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003139795",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "000000"
+          },
+          "years": [
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003140794",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "000000"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003141415",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "000000"
+          },
+          "years": [
+            2008,
+            2009,
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003142414",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "000000"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004037386",
+          "cdCat01": "0105200",
+          "cdCat02": "03010000",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual",
+          "supplements": [
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0004026321",
+                "cdCat01": "0105200",
+                "cdCat02": "03010000",
+                "cdCat03": "01030100"
+              },
+              "timeScope": "annual"
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0004017021",
+                "cdCat01": "0105200",
+                "cdCat02": "03010000",
+                "cdCat03": "01030100"
+              },
+              "timeScope": "annual"
+            },
+            {
+              "years": [
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003419359",
+                "cdCat01": "010",
+                "cdCat02": "510000"
+              },
+              "areaTables": "commercial-dynamics-2019",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2015,
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003199628",
+                "cdCat01": "010",
+                "cdCat02": "510000"
+              },
+              "areaTables": "commercial-dynamics-2016",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003139795",
+                "cdCat01": "010",
+                "cdCat02": "000000"
+              },
+              "areaTables": "commercial-dynamics-2014",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003140794",
+                "cdCat01": "010",
+                "cdCat02": "000000"
+              },
+              "areaTables": "commercial-dynamics-2011",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008,
+                2009,
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003141415",
+                "cdCat01": "010",
+                "cdCat02": "000000"
+              },
+              "areaTables": "commercial-dynamics-2010",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003142414",
+                "cdCat01": "010",
+                "cdCat02": "000000"
+              },
+              "areaTables": "commercial-dynamics-2009",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "914701773d9ab322"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:department-supermarket-store-count",
           "kind": "ranking"
         }
       ],
@@ -12972,12 +13319,16 @@
                 "statsDataId": "0003411041",
                 "cdCat01": "110",
                 "cdTab": "0360"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "e9071ba481d01197"
+        "configHash": "f6d164d83d883503"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13264,8 +13615,11 @@
           "cdCat01": "170",
           "cdCat02": "0500"
         },
-        "derived": false,
-        "configHash": "3dbf00187ae2433b"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "440ca67af209f009"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15510,12 +15864,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0450"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "5e115c3ad0a65a21"
+        "configHash": "80b77b838adf7028"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17494,6 +17852,102 @@
       "themes": []
     },
     {
+      "metricKey": "open-field-flower-planted-area",
+      "pageId": null,
+      "title": "露地で作る花や花木の面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003168821",
+          "filters": {
+            "cdCat01": "020"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063394",
+          "filters": {
+            "cdCat02": "1030"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003093387",
+          "filters": {
+            "cdCat01": "051"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003093387",
+          "filters": {
+            "cdCat01": "022"
+          },
+          "years": [
+            2010
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003168821",
+          "cdCat01": "020"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003093387",
+                "cdCat01": "051"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003093387",
+                "cdCat01": "022"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "6454712155f2573e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:open-field-flower-planted-area",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:open-field-flower-planted-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "other-citrus-orchard-area",
       "pageId": null,
       "title": "温州みかん以外のかんきつ類の栽培面積",
@@ -17554,12 +18008,16 @@
                 "statsDataId": "0003313865",
                 "cdCat01": "0290",
                 "cdTab": "0140"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "94e880d4bd7b3fd7"
+        "configHash": "0b2841476d69c7da"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21788,6 +22246,10 @@
                 "cdCat02": "00000200",
                 "cdCat03": "30"
               },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
               "axisRatio": {
                 "axis": "cat04",
                 "numeratorCodes": [
@@ -21837,7 +22299,7 @@
           ]
         },
         "derived": true,
-        "configHash": "d89f2d673aba4c5e"
+        "configHash": "400f35e32d5f5ad8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21859,6 +22321,13 @@
           "statsDataId": "0001931565",
           "filters": {
             "cdCat02": "007"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002072903",
+          "filters": {
+            "cdCat02": "1007"
           }
         },
         {
@@ -21918,16 +22387,24 @@
                 "cdCat01": "160",
                 "cdCat02": "120",
                 "cdTab": "0050"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "8fd400b6841a2d15"
+        "configHash": "95aef011cc0948c2"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:public-forest-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:public-forest-area",
           "kind": "ranking"
@@ -23556,6 +24033,14 @@
             "cdCat01": "320",
             "cdCat02": "170"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "320",
+            "cdCat02": "170"
+          }
         }
       ],
       "recipe": {
@@ -23571,6 +24056,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:school-affairs-support-system-adoption-rate-special-needs",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:school-affairs-support-system-adoption-rate-special-needs",
           "kind": "ranking"
@@ -25734,6 +26223,23 @@
           "filters": {
             "cdCat01": "005"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002072859",
+          "filters": {
+            "cdCat02": "1005"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002072859",
+          "filters": {
+            "cdCat02": "1005"
+          },
+          "years": [
+            2020
+          ]
         }
       ],
       "recipe": {
@@ -25742,12 +26248,33 @@
           "statsDataId": "0003168862",
           "cdCat01": "005"
         },
-        "derived": false,
-        "configHash": "450c1814b99e13f7"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002072859",
+                "cdCat02": "1005"
+              },
+              "areaTables": "agri-census-2020-19",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "06072ac16f479108"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:taro-growing-farm-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:taro-growing-farm-entity-count",
           "kind": "ranking"

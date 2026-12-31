@@ -11,6 +11,7 @@ export const forestStockPlantedShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279494",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0390",
     "cdCat01": "100",
     "axisRatio": {

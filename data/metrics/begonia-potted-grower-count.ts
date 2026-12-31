@@ -11,6 +11,7 @@ export const begoniaPottedGrowerCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313732",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "470",
     "displayName": "作物統計調査",

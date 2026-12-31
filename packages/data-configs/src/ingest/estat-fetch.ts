@@ -5,6 +5,8 @@ import type { SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
 import { fetchEstatAreaAxis } from "./area-axis-fetch.js";
 import { fetchEstatAreaTables } from "./area-tables.js";
+import { mismatchedPrefectureCodes } from "../area-axis.js";
+import { OFFSET_PREFECTURE_CODE_TABLES } from "./city-source.js";
 import { ESTAT_API, ESTAT_ENDPOINTS } from "../../../estat-api/src/ingest";
 import { executeWithRetry } from "../../../estat-api/src/core/utils/retry";
 
@@ -258,6 +260,8 @@ export async function fetchEstatData(
   appId: string,
   config: Extract<SourceConfig, { kind: "estat" }>,
   forceApi = false,
+  /** 地域軸のコードをそのまま県のコードとして使うか。名前で県を決める areaAxis (axis: area) だけが false を渡す */
+  usesAreaCodes = true,
 ): Promise<EstatFetchResult> {
   if (config.tabCombination && config.tabCombination.length > 0) {
     return fetchEstatCombination(appId, config, config.tabCombination);
@@ -348,6 +352,15 @@ export async function fetchEstatData(
     : rawValue
       ? [rawValue as EstatValue]
       : [];
+
+  if (usesAreaCodes && !OFFSET_PREFECTURE_CODE_TABLES.has(config.statsDataId)) {
+    const axes = [(stat.CLASS_INF as { CLASS_OBJ?: unknown } | undefined)?.CLASS_OBJ ?? []].flat() as Array<{ "@id": string; CLASS?: unknown }>;
+    const areas = [axes.find((axis) => axis["@id"] === "area")?.CLASS ?? []].flat() as Array<{ "@code": string; "@name": string }>;
+    const mismatched = mismatchedPrefectureCodes(areas.map((area) => ({ code: area["@code"], name: area["@name"] })));
+    if (mismatched.length > 0) {
+      throw new Error(`${config.statsDataId}: 県コードと県名が食い違う (${mismatched.slice(0, 3).join("・")} ほか)。areaAxis { axis: "area", scheme: "name" } で名前から県を決める`);
+    }
+  }
 
   // RESULT_INF: {TOTAL_NUMBER, FROM_NUMBER, TO_NUMBER, NEXT_KEY}
   // 分類軸の絞り忘れで数百万セルになる表があり、limit で静かに切られたまま配信されていた。

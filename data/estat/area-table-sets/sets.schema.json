@@ -28,7 +28,7 @@
             "required": ["axis", "codes"],
             "additionalProperties": false,
             "properties": {
-              "axis": { "type": "string", "pattern": "^cat0[1-9]$" },
+              "axis": { "type": "string", "pattern": "^(cat0[1-9]|time)$" },
               "codes": { "$ref": "#/definitions/yearCodes" },
               "byPrefecture": {
                 "type": "object",

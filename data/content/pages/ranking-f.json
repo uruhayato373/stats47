@@ -994,6 +994,30 @@
       "published": false
     },
     {
+      "id": "ranking:farm-corporation-60days-officer-count",
+      "kind": "ranking",
+      "key": "farm-corporation-60days-officer-count",
+      "title": "農業に年60日以上働く団体経営体の役員の数",
+      "href": "/ranking/farm-corporation-60days-officer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-corporation-officer-average-age",
+      "kind": "ranking",
+      "key": "farm-corporation-officer-average-age",
+      "title": "農業に年60日以上働く団体経営体の役員の平均年齢",
+      "href": "/ranking/farm-corporation-officer-average-age",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-corporation-women-officer-share",
+      "kind": "ranking",
+      "key": "farm-corporation-women-officer-share",
+      "title": "団体の農業経営体の役員・構成員に占める女性の割合",
+      "href": "/ranking/farm-corporation-women-officer-share",
+      "published": false
+    },
+    {
       "id": "ranking:farm-data-analysis-share",
       "kind": "ranking",
       "key": "farm-data-analysis-share",
@@ -1050,6 +1074,14 @@
       "published": false
     },
     {
+      "id": "ranking:farm-entity-agri-cooperative-corporation-count",
+      "kind": "ranking",
+      "key": "farm-entity-agri-cooperative-corporation-count",
+      "title": "農事組合法人の農業経営体の数",
+      "href": "/ranking/farm-entity-agri-cooperative-corporation-count",
+      "published": false
+    },
+    {
       "id": "ranking:farm-entity-cultivated-10ha-plus-share",
       "kind": "ranking",
       "key": "farm-entity-cultivated-10ha-plus-share",
@@ -1063,6 +1095,38 @@
       "key": "farm-entity-cultivated-under-1ha-share",
       "title": "耕地が1ha未満の農業経営体の割合",
       "href": "/ranking/farm-entity-cultivated-under-1ha-share",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-guesthouse-count",
+      "kind": "ranking",
+      "key": "farm-entity-guesthouse-count",
+      "title": "農家民宿を営む農業経営体の数",
+      "href": "/ranking/farm-entity-guesthouse-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-llc-count",
+      "kind": "ranking",
+      "key": "farm-entity-llc-count",
+      "title": "合同会社の農業経営体の数",
+      "href": "/ranking/farm-entity-llc-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-processing-count",
+      "kind": "ranking",
+      "key": "farm-entity-processing-count",
+      "title": "農産物の加工をする農業経営体の数",
+      "href": "/ranking/farm-entity-processing-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-restaurant-count",
+      "kind": "ranking",
+      "key": "farm-entity-restaurant-count",
+      "title": "農家レストランを営む農業経営体の数",
+      "href": "/ranking/farm-entity-restaurant-count",
       "published": false
     },
     {
@@ -1098,6 +1162,38 @@
       "published": false
     },
     {
+      "id": "ranking:farm-entity-stock-company-count",
+      "kind": "ranking",
+      "key": "farm-entity-stock-company-count",
+      "title": "株式会社の農業経営体の数",
+      "href": "/ranking/farm-entity-stock-company-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-tourist-farm-count",
+      "kind": "ranking",
+      "key": "farm-entity-tourist-farm-count",
+      "title": "観光農園を営む農業経営体の数",
+      "href": "/ranking/farm-entity-tourist-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-without-land-count",
+      "kind": "ranking",
+      "key": "farm-entity-without-land-count",
+      "title": "耕地を持たない農業経営体の数",
+      "href": "/ranking/farm-entity-without-land-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-entity-worker-average-age",
+      "kind": "ranking",
+      "key": "farm-entity-worker-average-age",
+      "title": "農業に年60日以上働く人の平均年齢",
+      "href": "/ranking/farm-entity-worker-average-age",
+      "published": false
+    },
+    {
       "id": "ranking:farm-expenditure-avg-propensity-to-consume",
       "kind": "ranking",
       "key": "farm-expenditure-avg-propensity-to-consume",
@@ -1127,6 +1223,14 @@
       "key": "farm-family-officer-60-days-count",
       "title": "農業に年60日以上働く農家世帯員と役員の数",
       "href": "/ranking/farm-family-officer-60-days-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-family-successor-share",
+      "kind": "ranking",
+      "key": "farm-family-successor-share",
+      "title": "親族の後継者を確保している農業経営体の割合",
+      "href": "/ranking/farm-family-successor-share",
       "published": false
     },
     {
@@ -1167,6 +1271,14 @@
       "key": "farm-fishery-wholesale-workers",
       "title": "農産物・水産物の卸売事業所で働く人の数",
       "href": "/ranking/farm-fishery-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-full-time-worker-share",
+      "kind": "ranking",
+      "key": "farm-full-time-worker-share",
+      "title": "年250日以上農業をする人の割合",
+      "href": "/ranking/farm-full-time-worker-share",
       "published": false
     },
     {
@@ -1223,6 +1335,14 @@
       "key": "farm-hiring-entity-count",
       "title": "人を雇う農業経営体の数",
       "href": "/ranking/farm-hiring-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-household-150days-worker-share",
+      "kind": "ranking",
+      "key": "farm-household-150days-worker-share",
+      "title": "自分の家の農業を年150日以上した世帯員の割合",
+      "href": "/ranking/farm-household-150days-worker-share",
       "published": false
     },
     {
@@ -1311,6 +1431,14 @@
       "key": "farm-household-with-under-65-full-time-worker-share",
       "title": "65歳未満の農業専従者がいる販売農家の割合",
       "href": "/ranking/farm-household-with-under-65-full-time-worker-share",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-household-worker-average-age",
+      "kind": "ranking",
+      "key": "farm-household-worker-average-age",
+      "title": "自分の家の農業をした世帯員の平均年齢",
+      "href": "/ranking/farm-household-worker-average-age",
       "published": false
     },
     {
@@ -1434,6 +1562,22 @@
       "published": false
     },
     {
+      "id": "ranking:farm-no-handover-within-5-years-share",
+      "kind": "ranking",
+      "key": "farm-no-handover-within-5-years-share",
+      "title": "5年以内に農業を引き継がない経営体の割合",
+      "href": "/ranking/farm-no-handover-within-5-years-share",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-no-sales-share",
+      "kind": "ranking",
+      "key": "farm-no-sales-share",
+      "title": "農産物を売らなかった農業経営体の割合",
+      "href": "/ranking/farm-no-sales-share",
+      "published": false
+    },
+    {
       "id": "ranking:farm-no-successor-share",
       "kind": "ranking",
       "key": "farm-no-successor-share",
@@ -1495,6 +1639,14 @@
       "key": "farm-own-direct-store-share",
       "title": "自前の直売所で売る農業経営体の割合",
       "href": "/ranking/farm-own-direct-store-share",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-permanent-employee-person-days",
+      "kind": "ranking",
+      "key": "farm-permanent-employee-person-days",
+      "title": "農業の常雇いが働いた延べ日数",
+      "href": "/ranking/farm-permanent-employee-person-days",
       "published": false
     },
     {
@@ -1986,6 +2138,14 @@
       "published": false
     },
     {
+      "id": "ranking:farm-temporary-employee-person-days",
+      "kind": "ranking",
+      "key": "farm-temporary-employee-person-days",
+      "title": "農業の臨時雇いが働いた延べ日数",
+      "href": "/ranking/farm-temporary-employee-person-days",
+      "published": false
+    },
+    {
       "id": "ranking:farm-temporary-worker-count",
       "kind": "ranking",
       "key": "farm-temporary-worker-count",
@@ -2023,6 +2183,14 @@
       "key": "farm-women-decision-making-share",
       "title": "女性が経営方針の決定に関わる個人農業経営体の割合",
       "href": "/ranking/farm-women-decision-making-share",
+      "published": false
+    },
+    {
+      "id": "ranking:farm-women-member-share",
+      "kind": "ranking",
+      "key": "farm-women-member-share",
+      "title": "農業経営体の世帯員や役員に占める女性の割合",
+      "href": "/ranking/farm-women-member-share",
       "published": false
     },
     {
@@ -12602,6 +12770,14 @@
       "published": false
     },
     {
+      "id": "ranking:forestry-own-forest-log-production-volume",
+      "kind": "ranking",
+      "key": "forestry-own-forest-log-production-volume",
+      "title": "自分の山から生産した丸太の量",
+      "href": "/ranking/forestry-own-forest-log-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:forestry-own-forest-thinning-entity-count",
       "kind": "ranking",
       "key": "forestry-own-forest-thinning-entity-count",
@@ -12642,6 +12818,14 @@
       "published": false
     },
     {
+      "id": "ranking:forestry-permanent-employee-person-days",
+      "kind": "ranking",
+      "key": "forestry-permanent-employee-person-days",
+      "title": "林業の常雇いが働いた延べ日数",
+      "href": "/ranking/forestry-permanent-employee-person-days",
+      "published": false
+    },
+    {
       "id": "ranking:forestry-regular-employee-count",
       "kind": "ranking",
       "key": "forestry-regular-employee-count",
@@ -12679,6 +12863,22 @@
       "key": "forestry-service-establishment-count",
       "title": "森林の手入れの請負などの林業サービス業の事業所数",
       "href": "/ranking/forestry-service-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-standing-tree-purchase-log-volume",
+      "kind": "ranking",
+      "key": "forestry-standing-tree-purchase-log-volume",
+      "title": "立ち木を買い取って生産した丸太の量",
+      "href": "/ranking/forestry-standing-tree-purchase-log-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:forestry-temporary-employee-person-days",
+      "kind": "ranking",
+      "key": "forestry-temporary-employee-person-days",
+      "title": "林業の臨時雇いが働いた延べ日数",
+      "href": "/ranking/forestry-temporary-employee-person-days",
       "published": false
     },
     {

@@ -1555,12 +1555,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "130",
                 "cdCat02": "0510"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "7d05b48d125e3bbc"
+        "configHash": "71f5ce3856ea9403"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9579,12 +9583,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "1100"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c5eb59b00f5508bb"
+        "configHash": "eeddd5c9edd7d8d4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9651,8 +9659,11 @@
           "cdCat01": "130",
           "cdCat02": "0890"
         },
-        "derived": false,
-        "configHash": "f1842606d076eb19"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "046ecdb0600d8c2b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10737,6 +10748,14 @@
             "cdCat01": "200",
             "cdCat02": "100"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "200",
+            "cdCat02": "100"
+          }
         }
       ],
       "recipe": {
@@ -10752,6 +10771,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:interactive-whiteboard-classroom-rate-all",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:interactive-whiteboard-classroom-rate-all",
           "kind": "ranking"
@@ -10949,12 +10972,16 @@
                 "statsDataId": "0003411041",
                 "cdCat01": "200",
                 "cdTab": "0360"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "de30452ca018972f"
+        "configHash": "15bc3f80103b7f63"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11810,7 +11837,11 @@
                 "statsDataId": "0003313726",
                 "cdCat01": "160",
                 "cdCat02": "240"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -11822,7 +11853,11 @@
                 "statsDataId": "0003313730",
                 "cdCat01": "160",
                 "cdCat02": "240"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -11855,7 +11890,7 @@
           ]
         },
         "derived": true,
-        "configHash": "6ecf046fd619184a"
+        "configHash": "2f701b93238f53c6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12910,6 +12945,7 @@
           "cdCat02": "620"
         },
         "ops": {
+          "areaRemap": "single-prefecture-region",
           "supplements": [
             {
               "years": [
@@ -12945,7 +12981,7 @@
           ]
         },
         "derived": true,
-        "configHash": "50c9fc2181a3d510"
+        "configHash": "18a1eb18c281e333"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15423,7 +15459,11 @@
                 "statsDataId": "0003313726",
                 "cdCat01": "110",
                 "cdCat02": "210"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -15435,7 +15475,11 @@
                 "statsDataId": "0003313730",
                 "cdCat01": "110",
                 "cdCat02": "210"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -15477,7 +15521,7 @@
           ]
         },
         "derived": true,
-        "configHash": "70d47bb40086353f"
+        "configHash": "365e2e4c0b990b17"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15915,6 +15959,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072860",
+          "filters": {
+            "cdCat02": "1013"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003168882",
           "filters": {
@@ -15954,6 +16005,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:peach-farm-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:peach-farm-entity-count",
           "kind": "ranking"
@@ -19766,8 +19821,11 @@
           "cdCat01": "120",
           "cdTab": "0350"
         },
-        "derived": false,
-        "configHash": "8686c34be3394556"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "d9677f836dc91a2a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20979,7 +21037,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0830"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -21011,7 +21073,7 @@
           ]
         },
         "derived": true,
-        "configHash": "d52c8528f346846b"
+        "configHash": "67f41a372b183e48"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21471,6 +21533,7 @@
           "cdCat02": "150"
         },
         "ops": {
+          "areaRemap": "single-prefecture-region",
           "supplements": [
             {
               "years": [
@@ -21498,7 +21561,7 @@
           ]
         },
         "derived": true,
-        "configHash": "a09adc831b48a5ec"
+        "configHash": "c020ffb01eaf52fb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -22259,7 +22322,11 @@
                 "statsDataId": "0003313726",
                 "cdCat01": "110",
                 "cdCat02": "140"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -22271,7 +22338,11 @@
                 "statsDataId": "0003313730",
                 "cdCat01": "110",
                 "cdCat02": "140"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -22318,7 +22389,7 @@
           ]
         },
         "derived": true,
-        "configHash": "cbcc2b0ce02f6f87"
+        "configHash": "bd6b580405f4bd7f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -22408,7 +22479,11 @@
                 "statsDataId": "0003313726",
                 "cdCat01": "160",
                 "cdCat02": "220"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -22420,7 +22495,11 @@
                 "statsDataId": "0003313730",
                 "cdCat01": "160",
                 "cdCat02": "220"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -22451,7 +22530,7 @@
           ]
         },
         "derived": true,
-        "configHash": "59f5c725b298e828"
+        "configHash": "2ae09e2991daa270"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -22871,7 +22950,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0810"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -22903,7 +22986,7 @@
           ]
         },
         "derived": true,
-        "configHash": "102f048691433a15"
+        "configHash": "531ae92368831846"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -23987,12 +24070,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0150"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c3d3cb148386957f"
+        "configHash": "00beec830f27b80c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -24753,6 +24840,23 @@
           "filters": {
             "cdCat01": "017"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002072859",
+          "filters": {
+            "cdCat02": "1017"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002072859",
+          "filters": {
+            "cdCat02": "1017"
+          },
+          "years": [
+            2020
+          ]
         }
       ],
       "recipe": {
@@ -24761,12 +24865,33 @@
           "statsDataId": "0003168862",
           "cdCat01": "017"
         },
-        "derived": false,
-        "configHash": "efa2c9796458e2f2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002072859",
+                "cdCat02": "1017"
+              },
+              "areaTables": "agri-census-2020-19",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5094e433255e40be"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:welsh-onion-growing-farm-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:welsh-onion-growing-farm-entity-count",
           "kind": "ranking"
@@ -24784,6 +24909,13 @@
           "statsDataId": "0001926054",
           "filters": {
             "cdCat02": "004"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002072870",
+          "filters": {
+            "cdCat02": "1004"
           }
         },
         {
@@ -24865,6 +24997,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:wheat-barley-contract-work-entity-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:wheat-barley-contract-work-entity-count",
           "kind": "ranking"

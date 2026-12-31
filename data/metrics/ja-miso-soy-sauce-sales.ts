@@ -94,6 +94,10 @@ export const jaMisoSoySauceSales: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406929",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "190",
         "cdTab": "0730",
         "displayName": "農業協同組合及び同連合会一斉調査",

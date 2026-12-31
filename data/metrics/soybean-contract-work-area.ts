@@ -11,6 +11,7 @@ export const soybeanContractWorkArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003278798",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0050",
     "cdCat01": "130",
     "displayName": "農林業センサス",

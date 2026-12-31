@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:quarrying-gravel-employee-count",
+      "kind": "municipality-ranking",
+      "key": "quarrying-gravel-employee-count",
+      "title": "採石業・砂・砂利・玉石採取業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/quarrying-gravel-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:quasi-household-members",
+      "kind": "municipality-ranking",
+      "key": "quasi-household-members",
+      "title": "準世帯人員の市区町村ランキング",
+      "href": "/municipalities/ranking/quasi-household-members",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:quasi-households",
+      "kind": "municipality-ranking",
+      "key": "quasi-households",
+      "title": "準世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/quasi-households",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:quasi-industrial-district-area",
+      "kind": "municipality-ranking",
+      "key": "quasi-industrial-district-area",
+      "title": "準工業地域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/quasi-industrial-district-area",
+      "published": true
+    }
+  ]
+}

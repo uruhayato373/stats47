@@ -77,6 +77,10 @@ export const jaLongTermMutualAidInForce: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406394",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0140",
         "cdCat01": "110",
         "cdCat02": "100",

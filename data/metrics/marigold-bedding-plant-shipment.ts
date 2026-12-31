@@ -11,6 +11,7 @@ export const marigoldBeddingPlantShipment: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313733",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "160",
     "cdCat02": "620",
     "displayName": "作物統計調査",

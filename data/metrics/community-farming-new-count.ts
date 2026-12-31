@@ -61,19 +61,45 @@ export const communityFarmingNewCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369951"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004046799",
+        "cdCat02": "1004",
+        "areaTables": "community-farming-prefecture-2024-status",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004046799"
+      },
+      "reason": "2024年の県の値は、県ごとに分かれた表か全国の表にある",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "2019年より後の県別の表は区分の組み方が変わり、同じ形では取り出せない"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2009,
-    "to": 2018
+    "years": [
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

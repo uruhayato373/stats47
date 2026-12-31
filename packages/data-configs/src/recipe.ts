@@ -108,7 +108,7 @@ export interface RecipeOps {
   sampleCount?: { cdTab: string; factor: number; minimum: number };
   /** 地域が area 軸ではなく cat 軸に入っている表の写像 */
   areaAxis?:
-    | { axis: EstatCategoryAxis | "area"; scheme: "seq-pref" | "name"; coverage?: "coastal" }
+    | { axis: EstatCategoryAxis | "area"; scheme: "seq-pref" | "name"; coverage?: "coastal"; yearOffset?: number }
     | { axis: EstatCategoryAxis; scheme: "seq-municipality" }
     | { axis: EstatCategoryAxis | "area"; scheme: "bureau" }
     | { axis: EstatCategoryAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string; yearOffset?: number };
@@ -282,9 +282,12 @@ function buildAreaAxisOp(areaAxis: NonNullable<EstatSource["areaAxis"]>): AreaAx
   }
   if (areaAxis.scheme === "seq-municipality") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
   if (areaAxis.scheme === "bureau") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
-  return areaAxis.coverage
-    ? { axis: areaAxis.axis, scheme: areaAxis.scheme, coverage: areaAxis.coverage }
-    : { axis: areaAxis.axis, scheme: areaAxis.scheme };
+  return {
+    axis: areaAxis.axis,
+    scheme: areaAxis.scheme,
+    ...(areaAxis.coverage ? { coverage: areaAxis.coverage } : {}),
+    ...(areaAxis.yearOffset ? { yearOffset: areaAxis.yearOffset } : {}),
+  };
 }
 
 const COMPOUND_FIELDS: ReadonlySet<string> = new Set<CompoundNameField>(["time", "year", "area", "areaName", "class", "className"]);
@@ -295,7 +298,7 @@ function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined
   if (!axis || axis === "tab") return undefined;
   if (scheme === "bureau") return buildAreaAxisOp({ axis, scheme });
   if (scheme === "seq-pref" || scheme === "name") {
-    return buildAreaAxisOp({ axis, scheme, coverage: value.coverage === "coastal" ? "coastal" : undefined });
+    return buildAreaAxisOp({ axis, scheme, coverage: value.coverage === "coastal" ? "coastal" : undefined, yearOffset: typeof value.yearOffset === "number" ? value.yearOffset : undefined });
   }
   if (axis === "area") return undefined;
   if (scheme === "compound-name") {

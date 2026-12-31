@@ -55,6 +55,8 @@ export const forestryManagementEntities: MetricConfig = {
         "displayName": "農林業センサス",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003278814"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },
     {

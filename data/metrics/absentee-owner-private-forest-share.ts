@@ -10,6 +10,7 @@ export const absenteeOwnerPrivateForestShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279495",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0050",
     "cdCat01": "100",
     "axisRatio": {

@@ -994,6 +994,14 @@
       "published": false
     },
     {
+      "id": "ranking:industrial-crop-growing-farm-entity-count",
+      "kind": "ranking",
+      "key": "industrial-crop-growing-farm-entity-count",
+      "title": "工芸作物を作る農業経営体の数",
+      "href": "/ranking/industrial-crop-growing-farm-entity-count",
+      "published": false
+    },
+    {
       "id": "ranking:industrial-crop-main-farm-entity-count",
       "kind": "ranking",
       "key": "industrial-crop-main-farm-entity-count",
@@ -1007,6 +1015,14 @@
       "key": "industrial-crop-output-national-share",
       "title": "工芸農作物の産出額の全国シェア",
       "href": "/ranking/industrial-crop-output-national-share",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-crop-planted-area-census",
+      "kind": "ranking",
+      "key": "industrial-crop-planted-area-census",
+      "title": "工芸作物の作付面積",
+      "href": "/ranking/industrial-crop-planted-area-census",
       "published": false
     },
     {

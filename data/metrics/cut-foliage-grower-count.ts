@@ -11,6 +11,7 @@ export const cutFoliageGrowerCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313730",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "300",
     "displayName": "作物統計調査",

@@ -11,6 +11,7 @@ export const petroleumFuelStorageCapacity: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003169780",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "030",
     "cdCat01": "160",
     "cdCat02": "100",

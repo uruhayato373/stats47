@@ -59,6 +59,10 @@ export const jaAssociateMemberCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003410051",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "100",
         "cdCat02": "170",
         "displayName": "農業協同組合及び同連合会一斉調査",

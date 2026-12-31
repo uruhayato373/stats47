@@ -930,6 +930,78 @@
       "published": false
     },
     {
+      "id": "ranking:large-retail-accessory-sales",
+      "kind": "ranking",
+      "key": "large-retail-accessory-sales",
+      "title": "百貨店・スーパーの靴やかばんなどの販売額",
+      "href": "/ranking/large-retail-accessory-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-department-store-count",
+      "kind": "ranking",
+      "key": "large-retail-department-store-count",
+      "title": "百貨店の店舗数",
+      "href": "/ranking/large-retail-department-store-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-department-store-employee-count",
+      "kind": "ranking",
+      "key": "large-retail-department-store-employee-count",
+      "title": "百貨店で働く人の数",
+      "href": "/ranking/large-retail-department-store-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-furniture-sales",
+      "kind": "ranking",
+      "key": "large-retail-furniture-sales",
+      "title": "百貨店・スーパーの家具の販売額",
+      "href": "/ranking/large-retail-furniture-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-gift-certificate-sales",
+      "kind": "ranking",
+      "key": "large-retail-gift-certificate-sales",
+      "title": "百貨店・スーパーの商品券の販売額",
+      "href": "/ranking/large-retail-gift-certificate-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-home-appliance-sales",
+      "kind": "ranking",
+      "key": "large-retail-home-appliance-sales",
+      "title": "百貨店・スーパーの家電の販売額",
+      "href": "/ranking/large-retail-home-appliance-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-household-goods-sales",
+      "kind": "ranking",
+      "key": "large-retail-household-goods-sales",
+      "title": "百貨店・スーパーの家庭用品の販売額",
+      "href": "/ranking/large-retail-household-goods-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-menswear-sales",
+      "kind": "ranking",
+      "key": "large-retail-menswear-sales",
+      "title": "百貨店・スーパーの紳士服の販売額",
+      "href": "/ranking/large-retail-menswear-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-restaurant-sales",
+      "kind": "ranking",
+      "key": "large-retail-restaurant-sales",
+      "title": "百貨店・スーパーの食堂・喫茶の売上",
+      "href": "/ranking/large-retail-restaurant-sales",
+      "published": false
+    },
+    {
       "id": "ranking:large-retail-store-count",
       "kind": "ranking",
       "key": "large-retail-store-count",
@@ -960,6 +1032,30 @@
       "title": "大型小売店数",
       "href": "/ranking/large-retail-stores-establishment-census",
       "published": true
+    },
+    {
+      "id": "ranking:large-retail-supermarket-count",
+      "kind": "ranking",
+      "key": "large-retail-supermarket-count",
+      "title": "大きなスーパーの店舗数",
+      "href": "/ranking/large-retail-supermarket-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-supermarket-employee-count",
+      "kind": "ranking",
+      "key": "large-retail-supermarket-employee-count",
+      "title": "大きなスーパーで働く人の数",
+      "href": "/ranking/large-retail-supermarket-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:large-retail-womenswear-sales",
+      "kind": "ranking",
+      "key": "large-retail-womenswear-sales",
+      "title": "百貨店・スーパーの婦人服・子供服の販売額",
+      "href": "/ranking/large-retail-womenswear-sales",
+      "published": false
     },
     {
       "id": "ranking:large-sales-floor-retail-share",
@@ -1498,6 +1594,22 @@
       "published": true
     },
     {
+      "id": "ranking:layer-hen-farm-entity-count",
+      "kind": "ranking",
+      "key": "layer-hen-farm-entity-count",
+      "title": "採卵鶏を飼う農業経営体の数",
+      "href": "/ranking/layer-hen-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:layer-hen-head-count-census",
+      "kind": "ranking",
+      "key": "layer-hen-head-count-census",
+      "title": "農業経営体が飼う採卵鶏の羽数",
+      "href": "/ranking/layer-hen-head-count-census",
+      "published": false
+    },
+    {
       "id": "ranking:layer-hen-manure-output",
       "kind": "ranking",
       "key": "layer-hen-manure-output",
@@ -1839,6 +1951,30 @@
       "key": "lemon-price",
       "title": "レモンの価格",
       "href": "/ranking/lemon-price",
+      "published": false
+    },
+    {
+      "id": "ranking:lent-orchard-area",
+      "kind": "ranking",
+      "key": "lent-orchard-area",
+      "title": "農業経営体が貸している樹園地の面積",
+      "href": "/ranking/lent-orchard-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lent-paddy-area",
+      "kind": "ranking",
+      "key": "lent-paddy-area",
+      "title": "農業経営体が貸している田の面積",
+      "href": "/ranking/lent-paddy-area",
+      "published": false
+    },
+    {
+      "id": "ranking:lent-upland-area",
+      "kind": "ranking",
+      "key": "lent-upland-area",
+      "title": "農業経営体が貸している畑の面積",
+      "href": "/ranking/lent-upland-area",
       "published": false
     },
     {
@@ -3703,6 +3839,14 @@
       "key": "livestock-share-of-agricultural-output",
       "title": "農業産出額に占める畜産の割合",
       "href": "/ranking/livestock-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "ranking:livestock-work-contractor-farm-entity-count",
+      "kind": "ranking",
+      "key": "livestock-work-contractor-farm-entity-count",
+      "title": "畜産の作業を請け負う農業経営体の数",
+      "href": "/ranking/livestock-work-contractor-farm-entity-count",
       "published": false
     },
     {

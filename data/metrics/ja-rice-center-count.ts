@@ -93,6 +93,10 @@ export const jaRiceCenterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406411",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "100",
         "cdCat02": "110",
         "displayName": "農業協同組合及び同連合会一斉調査",

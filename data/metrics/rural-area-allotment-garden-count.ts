@@ -11,6 +11,7 @@ export const ruralAreaAllotmentGardenCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279525",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0350",
     "cdCat01": "120",
     "displayName": "農林業センサス",

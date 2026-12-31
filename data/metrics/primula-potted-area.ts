@@ -11,6 +11,7 @@ export const primulaPottedArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313732",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "120",
     "cdCat02": "460",
     "displayName": "作物統計調査",

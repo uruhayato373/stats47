@@ -1962,7 +1962,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0350"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -1995,7 +1999,7 @@
           ]
         },
         "derived": true,
-        "configHash": "d1dd995b651a0220"
+        "configHash": "4fd012927557d9bd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3393,6 +3397,14 @@
             "cdCat01": "220",
             "cdCat02": "100"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "220",
+            "cdCat02": "100"
+          }
         }
       ],
       "recipe": {
@@ -3409,6 +3421,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:classroom-lan-coverage-rate-all",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:classroom-lan-coverage-rate-all",
           "kind": "ranking"
         }
@@ -3423,6 +3439,14 @@
         {
           "role": "primary",
           "statsDataId": "0003273183",
+          "filters": {
+            "cdCat01": "220",
+            "cdCat02": "170"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
           "filters": {
             "cdCat01": "220",
             "cdCat02": "170"
@@ -3443,6 +3467,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:classroom-lan-coverage-rate-special-needs",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:classroom-lan-coverage-rate-special-needs",
           "kind": "ranking"
         }
@@ -3457,6 +3485,14 @@
         {
           "role": "primary",
           "statsDataId": "0003273183",
+          "filters": {
+            "cdCat01": "240",
+            "cdCat02": "120"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
           "filters": {
             "cdCat01": "240",
             "cdCat02": "120"
@@ -3476,6 +3512,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:classroom-wireless-lan-coverage-rate-junior-high",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:classroom-wireless-lan-coverage-rate-junior-high",
           "kind": "ranking"
@@ -6509,6 +6549,14 @@
           "role": "primary",
           "statsDataId": "0001926070",
           "filters": {}
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926070",
+          "filters": {},
+          "years": [
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -6533,16 +6581,93 @@
           "areaAxis": {
             "axis": "cat01",
             "scheme": "name"
-          }
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926070"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "axisRatio": {
+                "axis": "cat02",
+                "numeratorCodes": [
+                  "011",
+                  "016"
+                ],
+                "denominatorCodes": [
+                  "011",
+                  "015",
+                  "016",
+                  "020"
+                ]
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "2b072b7b95e42ee4"
+        "configHash": "13923d675d41af22"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:farm-co-decision-maker-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "farm-corporation-officer-average-age",
+      "pageId": null,
+      "title": "農業に年60日以上働く団体経営体の役員の平均年齢",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926082",
+          "filters": {
+            "cdCat02": "004"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063426",
+          "filters": {
+            "cdCat02": "1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926082",
+          "cdCat02": "004"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          }
+        },
+        "derived": true,
+        "configHash": "b83a4255a523a06c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:farm-corporation-officer-average-age",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:farm-corporation-officer-average-age",
           "kind": "ranking"
         }
       ],
@@ -6813,6 +6938,14 @@
           "role": "primary",
           "statsDataId": "0001926070",
           "filters": {}
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926070",
+          "filters": {},
+          "years": [
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -6839,10 +6972,40 @@
           "areaAxis": {
             "axis": "cat01",
             "scheme": "name"
-          }
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926070"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "axisRatio": {
+                "axis": "cat02",
+                "numeratorCodes": [
+                  "012",
+                  "014",
+                  "016",
+                  "020"
+                ],
+                "denominatorCodes": [
+                  "011",
+                  "015",
+                  "016",
+                  "020"
+                ]
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "3ef872bbbf25aa74"
+        "configHash": "f3ac0151bb966ac8"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11673,12 +11836,16 @@
               "estatParams": {
                 "statsDataId": "0003406367",
                 "cdTab": "0150"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "e3a1454cad0bf4a7"
+        "configHash": "0ae6d5803c141063"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13500,12 +13667,16 @@
                 "statsDataId": "0003313861",
                 "cdCat01": "130",
                 "cdCat02": "0120"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "1ed5a6348038a1b7"
+        "configHash": "2f6e1b893841919c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -17574,6 +17745,7 @@
           "cdCat02": "460"
         },
         "ops": {
+          "areaRemap": "single-prefecture-region",
           "supplements": [
             {
               "years": [
@@ -17605,7 +17777,7 @@
           ]
         },
         "derived": true,
-        "configHash": "6af2835763c4b692"
+        "configHash": "0d0586fa7df077e5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -20158,6 +20330,14 @@
           "role": "primary",
           "statsDataId": "0001926069",
           "filters": {}
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926069",
+          "filters": {},
+          "years": [
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -20178,10 +20358,34 @@
           "areaAxis": {
             "axis": "cat01",
             "scheme": "name"
-          }
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926069"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "axisRatio": {
+                "axis": "cat02",
+                "numeratorCodes": [
+                  "017"
+                ],
+                "denominatorCodes": [
+                  "015"
+                ]
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "bcd0af6146d64cf6"
+        "configHash": "a8ef9733d2e5d3aa"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -22704,6 +22908,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002017433",
+          "filters": {
+            "cdCat02": "1016"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003067561",
           "filters": {
@@ -22723,6 +22934,50 @@
           "years": [
             2003,
             2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001931315",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "150"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425044",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "150"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803731",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "006"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289052",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "006"
+          },
+          "years": [
+            2017
           ]
         }
       ],
@@ -22756,16 +23011,80 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0190"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001931315",
+                "cdCat01": "150",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-root-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425044",
+                "cdCat01": "150",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-root-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803731",
+                "cdCat01": "001",
+                "cdCat02": "006"
+              },
+              "areaTables": "vegetables-root-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289052",
+                "cdCat01": "001",
+                "cdCat02": "006"
+              },
+              "areaTables": "vegetables-root-municipal-2017",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "19156f0b65a97ee0"
+        "configHash": "e6abf4e13ea651d4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:winter-carrot-planted-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:winter-carrot-planted-area",
           "kind": "ranking"

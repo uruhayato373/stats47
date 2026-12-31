@@ -3514,6 +3514,38 @@
       "published": true
     },
     {
+      "id": "ranking:top-buyer-food-industry-share",
+      "kind": "ranking",
+      "key": "top-buyer-food-industry-share",
+      "title": "食品メーカーや外食店が一番の出荷先の経営体の割合",
+      "href": "/ranking/top-buyer-food-industry-share",
+      "published": false
+    },
+    {
+      "id": "ranking:top-buyer-other-collector-share",
+      "kind": "ranking",
+      "key": "top-buyer-other-collector-share",
+      "title": "農協以外の集出荷団体が一番の出荷先の経営体の割合",
+      "href": "/ranking/top-buyer-other-collector-share",
+      "published": false
+    },
+    {
+      "id": "ranking:top-buyer-retailer-share",
+      "kind": "ranking",
+      "key": "top-buyer-retailer-share",
+      "title": "小売業者が一番の出荷先の農業経営体の割合",
+      "href": "/ranking/top-buyer-retailer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:top-buyer-wholesale-market-share",
+      "kind": "ranking",
+      "key": "top-buyer-wholesale-market-share",
+      "title": "卸売市場が一番の出荷先の農業経営体の割合",
+      "href": "/ranking/top-buyer-wholesale-market-share",
+      "published": false
+    },
+    {
       "id": "ranking:total-administrative-investment",
       "kind": "ranking",
       "key": "total-administrative-investment",

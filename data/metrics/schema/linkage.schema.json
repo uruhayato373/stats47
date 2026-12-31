@@ -269,6 +269,9 @@
                           "coverage": {
                             "type": "string",
                             "const": "coastal"
+                          },
+                          "yearOffset": {
+                            "type": "number"
                           }
                         },
                         "required": [
@@ -481,6 +484,9 @@
                                 "coverage": {
                                   "type": "string",
                                   "const": "coastal"
+                                },
+                                "yearOffset": {
+                                  "type": "number"
                                 }
                               },
                               "required": [

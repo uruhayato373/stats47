@@ -8098,6 +8098,14 @@
       "published": false
     },
     {
+      "id": "ranking:community-farming-buckwheat-sales-share",
+      "kind": "ranking",
+      "key": "community-farming-buckwheat-sales-share",
+      "title": "そばを生産・販売する集落営農の割合",
+      "href": "/ranking/community-farming-buckwheat-sales-share",
+      "published": false
+    },
+    {
       "id": "ranking:community-farming-bylaws-share",
       "kind": "ranking",
       "key": "community-farming-bylaws-share",
@@ -8111,6 +8119,14 @@
       "key": "community-farming-certified-farmer-share",
       "title": "認定農業者が参加する集落営農の割合",
       "href": "/ranking/community-farming-certified-farmer-share",
+      "published": false
+    },
+    {
+      "id": "ranking:community-farming-combine-harvester-use-share",
+      "kind": "ranking",
+      "key": "community-farming-combine-harvester-use-share",
+      "title": "コンバインを使う集落営農の割合",
+      "href": "/ranking/community-farming-combine-harvester-use-share",
       "published": false
     },
     {
@@ -8215,6 +8231,14 @@
       "key": "community-farming-hilly-area-share",
       "title": "中山間地域の交付金の対象地域にある集落営農の割合",
       "href": "/ranking/community-farming-hilly-area-share",
+      "published": false
+    },
+    {
+      "id": "ranking:community-farming-hiring-share",
+      "kind": "ranking",
+      "key": "community-farming-hiring-share",
+      "title": "年間を通して人を雇う集落営農の割合",
+      "href": "/ranking/community-farming-hiring-share",
       "published": false
     },
     {
@@ -8434,6 +8458,14 @@
       "published": false
     },
     {
+      "id": "ranking:community-farming-regional-plan-share",
+      "kind": "ranking",
+      "key": "community-farming-regional-plan-share",
+      "title": "地域計画で担い手とされた集落営農の割合",
+      "href": "/ranking/community-farming-regional-plan-share",
+      "published": false
+    },
+    {
       "id": "ranking:community-farming-rice-crop-share",
       "kind": "ranking",
       "key": "community-farming-rice-crop-share",
@@ -8447,6 +8479,14 @@
       "key": "community-farming-rice-sales-share",
       "title": "米を生産・販売する集落営農の割合",
       "href": "/ranking/community-farming-rice-sales-share",
+      "published": false
+    },
+    {
+      "id": "ranking:community-farming-rice-transplanter-use-share",
+      "kind": "ranking",
+      "key": "community-farming-rice-transplanter-use-share",
+      "title": "田植機を使う集落営農の割合",
+      "href": "/ranking/community-farming-rice-transplanter-use-share",
       "published": false
     },
     {
@@ -8506,6 +8546,14 @@
       "published": false
     },
     {
+      "id": "ranking:community-farming-tractor-use-share",
+      "kind": "ranking",
+      "key": "community-farming-tractor-use-share",
+      "title": "トラクターを使う集落営農の割合",
+      "href": "/ranking/community-farming-tractor-use-share",
+      "published": false
+    },
+    {
       "id": "ranking:community-farming-unified-accounting-share",
       "kind": "ranking",
       "key": "community-farming-unified-accounting-share",
@@ -8527,6 +8575,14 @@
       "key": "community-farming-vegetable-crop-share",
       "title": "野菜に取り組む集落営農の割合",
       "href": "/ranking/community-farming-vegetable-crop-share",
+      "published": false
+    },
+    {
+      "id": "ranking:community-farming-vegetable-sales-share",
+      "kind": "ranking",
+      "key": "community-farming-vegetable-sales-share",
+      "title": "野菜を生産・販売する集落営農の割合",
+      "href": "/ranking/community-farming-vegetable-sales-share",
       "published": false
     },
     {
@@ -11218,6 +11274,14 @@
       "published": false
     },
     {
+      "id": "ranking:contract-final-felling-forestry-entity-count",
+      "kind": "ranking",
+      "key": "contract-final-felling-forestry-entity-count",
+      "title": "主伐を請け負った林業経営体の数",
+      "href": "/ranking/contract-final-felling-forestry-entity-count",
+      "published": false
+    },
+    {
       "id": "ranking:contract-production-farm-entity-count",
       "kind": "ranking",
       "key": "contract-production-farm-entity-count",
@@ -11234,6 +11298,22 @@
       "published": false
     },
     {
+      "id": "ranking:contract-thinning-forestry-entity-count",
+      "kind": "ranking",
+      "key": "contract-thinning-forestry-entity-count",
+      "title": "間伐を請け負った林業経営体の数",
+      "href": "/ranking/contract-thinning-forestry-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:contract-tree-planting-forestry-entity-count",
+      "kind": "ranking",
+      "key": "contract-tree-planting-forestry-entity-count",
+      "title": "植林を請け負った林業経営体の数",
+      "href": "/ranking/contract-tree-planting-forestry-entity-count",
+      "published": false
+    },
+    {
       "id": "ranking:contract-trucking-employee-count",
       "kind": "ranking",
       "key": "contract-trucking-employee-count",
@@ -11247,6 +11327,14 @@
       "key": "contract-trucking-establishment-count",
       "title": "決まった荷主の荷物だけを運ぶトラック運送業の事業所数",
       "href": "/ranking/contract-trucking-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:contract-undergrowth-clearing-forestry-entity-count",
+      "kind": "ranking",
+      "key": "contract-undergrowth-clearing-forestry-entity-count",
+      "title": "下刈りを請け負った林業経営体の数",
+      "href": "/ranking/contract-undergrowth-clearing-forestry-entity-count",
       "published": false
     },
     {
@@ -11671,6 +11759,22 @@
       "key": "core-farm-worker-average-age",
       "title": "基幹的農業従事者の平均年齢",
       "href": "/ranking/core-farm-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "ranking:core-farm-worker-average-age-female",
+      "kind": "ranking",
+      "key": "core-farm-worker-average-age-female",
+      "title": "女性の基幹的農業従事者の平均年齢",
+      "href": "/ranking/core-farm-worker-average-age-female",
+      "published": false
+    },
+    {
+      "id": "ranking:core-farm-worker-average-age-male",
+      "kind": "ranking",
+      "key": "core-farm-worker-average-age-male",
+      "title": "男性の基幹的農業従事者の平均年齢",
+      "href": "/ranking/core-farm-worker-average-age-male",
       "published": false
     },
     {

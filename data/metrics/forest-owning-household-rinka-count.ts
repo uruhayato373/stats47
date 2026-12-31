@@ -19,6 +19,14 @@ export const forestOwningHouseholdRinkaCount: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926103"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072899",
+    "cdCat02": "1001",
+    "areaTables": "agri-census-2020-58",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072899"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -51,7 +59,8 @@ export const forestOwningHouseholdRinkaCount: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

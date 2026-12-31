@@ -1298,6 +1298,14 @@
       "published": false
     },
     {
+      "id": "ranking:pasture-only-field-area",
+      "kind": "ranking",
+      "key": "pasture-only-field-area",
+      "title": "牧草専用の畑の面積",
+      "href": "/ranking/pasture-only-field-area",
+      "published": false
+    },
+    {
       "id": "ranking:pasture-promotion-act-rights-transfer-area",
       "kind": "ranking",
       "key": "pasture-promotion-act-rights-transfer-area",
@@ -4279,6 +4287,22 @@
       "key": "pig-farm-count",
       "title": "豚の飼養戸数",
       "href": "/ranking/pig-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pig-farm-entity-count",
+      "kind": "ranking",
+      "key": "pig-farm-entity-count",
+      "title": "豚を飼う農業経営体の数",
+      "href": "/ranking/pig-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pig-head-count-census",
+      "kind": "ranking",
+      "key": "pig-head-count-census",
+      "title": "農業経営体が飼う豚の頭数",
+      "href": "/ranking/pig-head-count-census",
       "published": false
     },
     {

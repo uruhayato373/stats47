@@ -5954,6 +5954,14 @@
       "published": false
     },
     {
+      "id": "ranking:minor-cereal-growing-farm-entity-count",
+      "kind": "ranking",
+      "key": "minor-cereal-growing-farm-entity-count",
+      "title": "雑穀を作る農業経営体の数",
+      "href": "/ranking/minor-cereal-growing-farm-entity-count",
+      "published": false
+    },
+    {
       "id": "ranking:minor-cereal-planted-area",
       "kind": "ranking",
       "key": "minor-cereal-planted-area",
@@ -6263,6 +6271,14 @@
       "key": "mixed-goods-seaborne-cargo",
       "title": "混載などの取合せ品の海上出入貨物量",
       "href": "/ranking/mixed-goods-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:mixed-paddy-upland-settlement-share",
+      "kind": "ranking",
+      "key": "mixed-paddy-upland-settlement-share",
+      "title": "田と畑が半々の農業集落の割合",
+      "href": "/ranking/mixed-paddy-upland-settlement-share",
       "published": false
     },
     {
