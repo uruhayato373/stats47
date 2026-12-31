@@ -1260,7 +1260,7 @@
     },
     {
       "metricKey": "bar-soap-wholesale-goods-sales",
-      "pageId": null,
+      "pageId": "ranking:bar-soap-wholesale-goods-sales",
       "title": "石けんの卸売販売額",
       "sources": [
         {
@@ -1296,7 +1296,7 @@
     },
     {
       "metricKey": "bathroom-scale-price",
-      "pageId": null,
+      "pageId": "ranking:bathroom-scale-price",
       "title": "体重計の価格",
       "sources": [
         {
@@ -1335,7 +1335,7 @@
     },
     {
       "metricKey": "bedding-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:bedding-store-establishments",
       "title": "寝具店（ふとん店）の数",
       "sources": [
         {
@@ -1396,7 +1396,7 @@
     },
     {
       "metricKey": "billiard-hall-establishments",
-      "pageId": null,
+      "pageId": "ranking:billiard-hall-establishments",
       "title": "ビリヤード場の数",
       "sources": [
         {
@@ -1749,7 +1749,7 @@
     },
     {
       "metricKey": "bread-retail-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:bread-retail-store-establishments",
       "title": "仕入れて売るパン屋の数",
       "sources": [
         {
@@ -1810,7 +1810,7 @@
     },
     {
       "metricKey": "building-material-store-sales",
-      "pageId": null,
+      "pageId": "ranking:building-material-store-sales",
       "title": "建築材料の小売店の年間販売額",
       "sources": [
         {
@@ -1871,7 +1871,7 @@
     },
     {
       "metricKey": "building-works-contractor-count",
-      "pageId": null,
+      "pageId": "ranking:building-works-contractor-count",
       "title": "建築工事業の建設業者数",
       "sources": [
         {

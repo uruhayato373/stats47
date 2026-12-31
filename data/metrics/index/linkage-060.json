@@ -354,7 +354,7 @@
     },
     {
       "metricKey": "bag-snatching-recognized-count",
-      "pageId": null,
+      "pageId": "ranking:bag-snatching-recognized-count",
       "title": "ひったくりの認知件数",
       "sources": [
         {
@@ -390,7 +390,7 @@
     },
     {
       "metricKey": "bakery-baking-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:bakery-baking-store-establishments",
       "title": "店で焼いて売るパン屋の数",
       "sources": [
         {
@@ -451,7 +451,7 @@
     },
     {
       "metricKey": "bakery-baking-store-workers",
-      "pageId": null,
+      "pageId": "ranking:bakery-baking-store-workers",
       "title": "店で焼いて売るパン屋で働く人の数",
       "sources": [
         {
@@ -629,7 +629,7 @@
     },
     {
       "metricKey": "blended-rice-price",
-      "pageId": null,
+      "pageId": "ranking:blended-rice-price",
       "title": "ブレンド米の価格",
       "sources": [
         {
@@ -668,7 +668,7 @@
     },
     {
       "metricKey": "blood-immune-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:blood-immune-disease-average-length-of-stay",
       "title": "血液や免疫の病気の平均在院日数",
       "sources": [
         {
@@ -739,7 +739,7 @@
     },
     {
       "metricKey": "branch-establishment-share-accommodation-food",
-      "pageId": null,
+      "pageId": "ranking:branch-establishment-share-accommodation-food",
       "title": "宿泊業・飲食サービス業の事業所に占める支店・支所の割合",
       "sources": [
         {
@@ -788,7 +788,7 @@
     },
     {
       "metricKey": "broadcasting-employee-count",
-      "pageId": null,
+      "pageId": "ranking:broadcasting-employee-count",
       "title": "放送業の従業者数",
       "sources": [
         {
@@ -861,7 +861,7 @@
     },
     {
       "metricKey": "building-material-store-workers",
-      "pageId": null,
+      "pageId": "ranking:building-material-store-workers",
       "title": "建築材料の小売店で働く人の数",
       "sources": [
         {
@@ -922,7 +922,7 @@
     },
     {
       "metricKey": "bulb-cut-flower-shipment",
-      "pageId": null,
+      "pageId": "ranking:bulb-cut-flower-shipment",
       "title": "球根から育てる切り花の出荷量",
       "sources": [
         {
@@ -956,7 +956,7 @@
     },
     {
       "metricKey": "burglary-theft-arrestee-count",
-      "pageId": null,
+      "pageId": "ranking:burglary-theft-arrestee-count",
       "title": "侵入盗の検挙人員",
       "sources": [
         {
@@ -1073,7 +1073,7 @@
     },
     {
       "metricKey": "careless-download-avoidance-household-rate",
-      "pageId": null,
+      "pageId": "ranking:careless-download-avoidance-household-rate",
       "title": "むやみにダウンロードしない世帯の割合",
       "sources": [
         {

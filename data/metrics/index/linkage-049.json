@@ -1718,7 +1718,7 @@
     },
     {
       "metricKey": "bag-store-workers",
-      "pageId": null,
+      "pageId": "ranking:bag-store-workers",
       "title": "かばん・バッグの店で働く人の数",
       "sources": [
         {
@@ -1830,7 +1830,7 @@
     },
     {
       "metricKey": "bedding-store-workers",
-      "pageId": null,
+      "pageId": "ranking:bedding-store-workers",
       "title": "寝具店（ふとん店）で働く人の数",
       "sources": [
         {
@@ -1977,7 +1977,7 @@
     },
     {
       "metricKey": "beverage-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:beverage-retail-goods-seller-count",
       "title": "飲料（牛乳を除く）を売る店の数",
       "sources": [
         {
@@ -2013,7 +2013,7 @@
     },
     {
       "metricKey": "beverage-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:beverage-wholesale-sales",
       "title": "飲料の卸売の年間販売額",
       "sources": [
         {
@@ -2074,7 +2074,7 @@
     },
     {
       "metricKey": "bonito-and-frigate-mackerel-fishery-output-value",
-      "pageId": null,
+      "pageId": "ranking:bonito-and-frigate-mackerel-fishery-output-value",
       "title": "かつお類の漁業産出額",
       "sources": [
         {
@@ -2172,7 +2172,7 @@
     },
     {
       "metricKey": "book-magazine-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:book-magazine-wholesale-sales",
       "title": "書籍・雑誌の卸売の年間販売額",
       "sources": [
         {
@@ -2233,7 +2233,7 @@
     },
     {
       "metricKey": "borrowing-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:borrowing-farm-entity-count",
       "title": "耕地を借りている農業経営体の数",
       "sources": [
         {

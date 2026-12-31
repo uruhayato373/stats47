@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 388,
+    "count": 389,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 518,
+    "count": 536,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -180,7 +180,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 339,
+    "count": 447,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -224,7 +224,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 146,
+    "count": 198,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -271,7 +271,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 147,
+    "count": 272,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -318,7 +318,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 2179,
+    "count": 2231,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -363,7 +363,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 231,
+    "count": 265,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -452,7 +452,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "tourism",
     "categoryName": "運輸・観光",
-    "count": 53,
+    "count": 61,
     "representatives": [
       {
         "rankingKey": "room-utilization-rate",
@@ -496,7 +496,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 713,
+    "count": 743,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -545,7 +545,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 254,
+    "count": 259,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -593,7 +593,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 300,
+    "count": 329,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -640,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1155,
+    "count": 1173,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -703,7 +703,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 356,
+    "count": 360,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -748,7 +748,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "ict",
     "categoryName": "情報通信・科学技術",
-    "count": 35,
+    "count": 51,
     "representatives": [
       {
         "rankingKey": "public-phone-count",

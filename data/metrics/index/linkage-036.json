@@ -1842,7 +1842,7 @@
     },
     {
       "metricKey": "beef-shoulder-price",
-      "pageId": null,
+      "pageId": "ranking:beef-shoulder-price",
       "title": "牛肩肉の価格",
       "sources": [
         {
@@ -1881,7 +1881,7 @@
     },
     {
       "metricKey": "bell-pepper-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:bell-pepper-yield-per-10a",
       "title": "ピーマンの10a当たり収量",
       "sources": [
         {
@@ -2129,7 +2129,7 @@
     },
     {
       "metricKey": "cable-tv-internet-line-household-rate",
-      "pageId": null,
+      "pageId": "ranking:cable-tv-internet-line-household-rate",
       "title": "自宅のネット回線にケーブルテレビ回線を使う世帯の割合",
       "sources": [
         {
@@ -2163,7 +2163,7 @@
     },
     {
       "metricKey": "camera-watch-glasses-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:camera-watch-glasses-store-establishments",
       "title": "カメラ・時計・眼鏡の店の数",
       "sources": [
         {

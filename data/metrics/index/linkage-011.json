@@ -2811,7 +2811,7 @@
     },
     {
       "metricKey": "bottled-tea-500ml-price",
-      "pageId": null,
+      "pageId": "ranking:bottled-tea-500ml-price",
       "title": "茶飲料の価格",
       "sources": [
         {
@@ -2845,7 +2845,7 @@
     },
     {
       "metricKey": "breast-screening-municipal-share",
-      "pageId": null,
+      "pageId": "ranking:breast-screening-municipal-share",
       "title": "乳がん検診を市区町村の検診で受けた人の割合",
       "sources": [
         {
@@ -2938,7 +2938,7 @@
     },
     {
       "metricKey": "bullying-in-progress-share",
-      "pageId": null,
+      "pageId": "ranking:bullying-in-progress-share",
       "title": "解消に向けて取り組んでいるいじめの割合",
       "sources": [
         {

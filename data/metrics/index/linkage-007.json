@@ -1645,7 +1645,7 @@
     },
     {
       "metricKey": "bag-store-sales",
-      "pageId": null,
+      "pageId": "ranking:bag-store-sales",
       "title": "かばん・バッグの店の年間販売額",
       "sources": [
         {
@@ -1742,7 +1742,7 @@
     },
     {
       "metricKey": "bar-nightclub-sales",
-      "pageId": null,
+      "pageId": "ranking:bar-nightclub-sales",
       "title": "バー・スナック・ナイトクラブの年間売上高",
       "sources": [
         {
@@ -1828,7 +1828,7 @@
     },
     {
       "metricKey": "bluefin-tuna-fishery-output-value",
-      "pageId": null,
+      "pageId": "ranking:bluefin-tuna-fishery-output-value",
       "title": "くろまぐろの漁業産出額",
       "sources": [
         {
@@ -1926,7 +1926,7 @@
     },
     {
       "metricKey": "boat-building-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:boat-building-manufacturing-industry-employee-count",
       "title": "ボートなど舟艇の製造・修理業の従業者数",
       "sources": [
         {
@@ -2215,7 +2215,7 @@
     },
     {
       "metricKey": "bookstore-workers",
-      "pageId": null,
+      "pageId": "ranking:bookstore-workers",
       "title": "書店（新刊の本屋）で働く人の数",
       "sources": [
         {
@@ -2276,7 +2276,7 @@
     },
     {
       "metricKey": "building-material-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:building-material-retail-goods-seller-count",
       "title": "建築材料を売る店の数",
       "sources": [
         {
@@ -2312,7 +2312,7 @@
     },
     {
       "metricKey": "building-metal-product-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:building-metal-product-wholesale-sales",
       "title": "建築用金属製品の卸売の年間販売額",
       "sources": [
         {
@@ -2373,7 +2373,7 @@
     },
     {
       "metricKey": "burdock-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:burdock-shipment-volume",
       "title": "ごぼうの出荷量",
       "sources": [
         {
@@ -2921,7 +2921,7 @@
     },
     {
       "metricKey": "business-machinery-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:business-machinery-manufacturing-capital-investment",
       "title": "業務用機械製造業の設備投資額",
       "sources": [
         {
@@ -3154,7 +3154,7 @@
     },
     {
       "metricKey": "butcher-sales",
-      "pageId": null,
+      "pageId": "ranking:butcher-sales",
       "title": "精肉店の年間販売額",
       "sources": [
         {
@@ -3466,7 +3466,7 @@
     },
     {
       "metricKey": "cabbage-growing-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:cabbage-growing-farm-entity-count",
       "title": "キャベツを作る農業経営体の数",
       "sources": [
         {
@@ -3498,7 +3498,7 @@
     },
     {
       "metricKey": "calligraphy-school-establishments",
-      "pageId": null,
+      "pageId": "ranking:calligraphy-school-establishments",
       "title": "書道教室の数",
       "sources": [
         {
@@ -3604,7 +3604,7 @@
     },
     {
       "metricKey": "car-inspection-24m-fee",
-      "pageId": null,
+      "pageId": "ranking:car-inspection-24m-fee",
       "title": "自動車の24か月定期点検料",
       "sources": [
         {

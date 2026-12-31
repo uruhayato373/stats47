@@ -3020,7 +3020,7 @@
     },
     {
       "metricKey": "beauty-therapist-worker-count",
-      "pageId": null,
+      "pageId": "ranking:beauty-therapist-worker-count",
       "title": "エステやネイルなどの美容サービスの仕事をする人の人数",
       "sources": [
         {
@@ -3227,7 +3227,7 @@
     },
     {
       "metricKey": "bok-choy-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:bok-choy-yield-per-10a",
       "title": "ちんげんさいの10a当たり収量",
       "sources": [
         {
@@ -3859,7 +3859,7 @@
     },
     {
       "metricKey": "call-center-sales",
-      "pageId": null,
+      "pageId": "ranking:call-center-sales",
       "title": "コールセンターの年間売上高",
       "sources": [
         {
