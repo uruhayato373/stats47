@@ -579,9 +579,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "施工都道府県別・1件500万円以上"
       },
       {
-        "rankingKey": "building-works-contractor-completed-construction",
-        "title": "建築工事業の完成工事高",
-        "readerLabel": "建築工事業の完成工事高"
+        "rankingKey": "building-works-contractor-count",
+        "title": "建築工事業の建設業者数",
+        "readerLabel": "建築工事業の建設業者数"
       }
     ]
   },

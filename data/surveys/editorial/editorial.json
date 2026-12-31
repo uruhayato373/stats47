@@ -2527,6 +2527,10 @@
         {
           "question": "公共工事の請負契約件数が多い施工先の都道府県は？",
           "rankingKey": "public-construction-contract-count"
+        },
+        {
+          "question": "建築工事業の建設業者が多い都道府県は？",
+          "rankingKey": "building-works-contractor-count"
         }
       ],
       "caveats": [
@@ -4657,6 +4661,10 @@
         {
           "question": "生乳の生産量が多い都道府県は？",
           "rankingKey": "raw-milk-production"
+        },
+        {
+          "question": "牛乳をびん入りで作る割合が高い都道府県は？",
+          "rankingKey": "bottled-milk-share"
         }
       ],
       "caveats": [
