@@ -2130,6 +2130,38 @@
       "published": false
     },
     {
+      "id": "ranking:widowed-ratio-age-15-64-female",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-15-64-female",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-ratio-age-15-64-male",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-15-64-male",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-ratio-age-65-over-female",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-65-over-female",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:widowed-ratio-age-65-over-male",
+      "kind": "ranking",
+      "key": "widowed-ratio-age-65-over-male",
+      "title": "死別者割合",
+      "href": "/ranking/widowed-ratio-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:widowed-ratio-female-15-plus",
       "kind": "ranking",
       "key": "widowed-ratio-female-15-plus",
@@ -4146,12 +4178,44 @@
       "published": true
     },
     {
+      "id": "ranking:work-seekers-female",
+      "kind": "ranking",
+      "key": "work-seekers-female",
+      "title": "女性の就業希望者数",
+      "href": "/ranking/work-seekers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:work-seekers-male",
+      "kind": "ranking",
+      "key": "work-seekers-male",
+      "title": "男性の就業希望者数",
+      "href": "/ranking/work-seekers-male",
+      "published": false
+    },
+    {
       "id": "ranking:work-suspension-seekers",
       "kind": "ranking",
       "key": "work-suspension-seekers",
       "title": "就業休止希望者数",
       "href": "/ranking/work-suspension-seekers",
       "published": true
+    },
+    {
+      "id": "ranking:work-suspension-seekers-female",
+      "kind": "ranking",
+      "key": "work-suspension-seekers-female",
+      "title": "女性の就業休止希望者数",
+      "href": "/ranking/work-suspension-seekers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:work-suspension-seekers-male",
+      "kind": "ranking",
+      "key": "work-suspension-seekers-male",
+      "title": "男性の就業休止希望者数",
+      "href": "/ranking/work-suspension-seekers-male",
+      "published": false
     },
     {
       "id": "ranking:work-suspension-wish-rate",
@@ -4704,6 +4768,22 @@
       "title": "他県に常住している就業者数",
       "href": "/ranking/workers-living-in-other-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:workers-living-in-other-prefecture-female",
+      "kind": "ranking",
+      "key": "workers-living-in-other-prefecture-female",
+      "title": "女性の他県に常住している就業者数",
+      "href": "/ranking/workers-living-in-other-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:workers-living-in-other-prefecture-male",
+      "kind": "ranking",
+      "key": "workers-living-in-other-prefecture-male",
+      "title": "男性の他県に常住している就業者数",
+      "href": "/ranking/workers-living-in-other-prefecture-male",
+      "published": false
     },
     {
       "id": "ranking:workers-per-establishment-accommodation-food",

@@ -1801,6 +1801,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:car-rental-leasing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:car-rental-leasing-establishment-count",
           "kind": "ranking"
         }
@@ -2419,6 +2423,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:civil-engineering-work-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:civil-engineering-work-employee-count",
           "kind": "ranking"
@@ -3867,6 +3875,102 @@
       "themes": []
     },
     {
+      "metricKey": "death-accident-male-persons",
+      "pageId": null,
+      "title": "不慮の事故による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911001"
+        },
+        "derived": false,
+        "configHash": "2b66c761c5b7021a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:death-accident-male-persons",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-100-over-female",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A422102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A422102"
+        },
+        "derived": false,
+        "configHash": "4eda0cfacba85711"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-100-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-55-59-male",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A421201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A421201"
+        },
+        "derived": false,
+        "configHash": "b797299bd9729010"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-55-59-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dental-checkup-guidance-persons",
       "pageId": "ranking:dental-checkup-guidance-persons",
       "title": "歯科健診・保健指導延人員",
@@ -4070,6 +4174,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:domestic-handbag-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:domestic-handbag-price",
           "kind": "ranking"
         }
@@ -4182,6 +4290,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:dried-food-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:dried-food-retail-item-sales",
           "kind": "ranking"
@@ -5102,6 +5214,38 @@
       "themes": []
     },
     {
+      "metricKey": "employees-temporary-employment-male",
+      "pageId": null,
+      "title": "雇用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F240801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F240801"
+        },
+        "derived": false,
+        "configHash": "57287bf0826a15a3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-temporary-employment-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employment-rate",
       "pageId": "ranking:employment-rate",
       "title": "就職率",
@@ -5996,7 +6140,43 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:female-worker-share-transport-postal-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:female-worker-share-transport-postal-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-high-school-age-15-19-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910311"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910311"
+        },
+        "derived": false,
+        "configHash": "1460a97aa4de0fc1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-high-school-age-15-19-male",
           "kind": "ranking"
         }
       ],
@@ -7640,6 +7820,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:food-wrap-special-sale-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:food-wrap-special-sale-price",
           "kind": "ranking"
         }
@@ -8871,6 +9055,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:gas-supply-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:gas-supply-employee-count",
           "kind": "ranking"
         }
@@ -10008,6 +10196,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:homeownership-rate-income-5m-7m",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:homeownership-rate-income-5m-7m",
           "kind": "ranking"
         }
@@ -10151,6 +10343,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:imported-chicken-thigh-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:imported-chicken-thigh-price",
           "kind": "ranking"
         }
@@ -10255,6 +10451,38 @@
       "themes": []
     },
     {
+      "metricKey": "inflow-population-within-prefecture-female",
+      "pageId": null,
+      "title": "流入人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A610502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A610502"
+        },
+        "derived": false,
+        "configHash": "67590c8dbc54d822"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:inflow-population-within-prefecture-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "inland-water-transport-establishment-count",
       "pageId": null,
       "title": "港の中・川・湖の水運業の事業所数",
@@ -10317,6 +10545,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:instant-noodles-special-sale-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:instant-noodles-special-sale-price",
           "kind": "ranking"
@@ -10915,6 +11147,38 @@
       "themes": []
     },
     {
+      "metricKey": "job-leavers-female",
+      "pageId": null,
+      "title": "女性の離職者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F420302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F420302"
+        },
+        "derived": false,
+        "configHash": "9e0ffc046ab06eef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-leavers-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "job-leaving-reason-family-transfer-rate",
       "pageId": "ranking:job-leaving-reason-family-transfer-rate",
       "title": "家族の転勤や事業所の移転で仕事を辞めた人の割合",
@@ -11294,6 +11558,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:landscape-gardening-service-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:landscape-gardening-service-establishment-count",
           "kind": "ranking"
         }
@@ -11505,6 +11773,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:livestock-farming-industry-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:livestock-farming-industry-establishment-count",
           "kind": "ranking"
@@ -12529,6 +12801,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:marine-aquaculture-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:marine-aquaculture-establishment-count",
           "kind": "ranking"
         }
@@ -12680,6 +12956,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:measles-rubella-vaccination-phase1-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:measles-rubella-vaccination-phase1-count",
           "kind": "ranking"
@@ -13001,6 +13281,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:metalworking-machinery-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:metalworking-machinery-manufacturing-employee-count",
           "kind": "ranking"
@@ -13978,6 +14262,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:moved-out-to-other-prefecture-5y-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:moved-out-to-other-prefecture-5y-share",
           "kind": "ranking"
         }
@@ -14429,6 +14717,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-food-industrial-products",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-food-industrial-products",
           "kind": "ranking"
         }
@@ -14462,6 +14754,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-recreation-services",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-recreation-services",
           "kind": "ranking"
@@ -16573,6 +16869,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:prefab-rental-housing-starts",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:prefab-rental-housing-starts",
           "kind": "ranking"
         }
@@ -17019,6 +17319,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:private-rent-detached-house",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:private-rent-detached-house",
           "kind": "ranking"
@@ -19417,6 +19721,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:same-address-as-5-years-ago-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:same-address-as-5-years-ago-share",
           "kind": "ranking"
         }
@@ -19672,6 +19980,38 @@
       "themes": []
     },
     {
+      "metricKey": "scheduled-cash-earnings-age-25-29-female",
+      "pageId": null,
+      "title": "所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F620210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F620210"
+        },
+        "derived": false,
+        "configHash": "a0f32bbe4f739b35"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:scheduled-cash-earnings-age-25-29-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "second-residential-land-used-by-others-share",
       "pageId": null,
       "title": "自宅の敷地以外に持つ宅地のうち他の世帯や法人が使う割合",
@@ -19881,6 +20221,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:senior-member-households-child-distant-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:senior-member-households-child-distant-ratio",
           "kind": "ranking"
@@ -21100,6 +21444,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:sole-proprietor-share-living-amusement-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:sole-proprietor-share-living-amusement-establishments",
           "kind": "ranking"
         }
@@ -21169,6 +21517,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:souvenir-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:souvenir-retail-goods-seller-count",
           "kind": "ranking"
@@ -22476,6 +22828,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:sweet-bun-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:sweet-bun-price",
           "kind": "ranking"
         }
@@ -23020,6 +23376,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:three-person-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:three-person-household-ratio",
           "kind": "ranking"
         }
@@ -23249,6 +23609,38 @@
       "consumers": [
         {
           "pageId": "ranking:union-health-insurance-benefit-amount-treatment-dependents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "university-teachers-female",
+      "pageId": null,
+      "title": "大学教員数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E620202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E620202"
+        },
+        "derived": false,
+        "configHash": "6830c2c92b3bde06"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:university-teachers-female",
           "kind": "ranking"
         }
       ],
@@ -23719,6 +24111,38 @@
       "themes": []
     },
     {
+      "metricKey": "volunteer-participation-rate-disaster-age-15-over-female",
+      "pageId": null,
+      "title": "15歳以上・女性の災害に関係したボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G643902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G643902"
+        },
+        "derived": false,
+        "configHash": "c4d3b5593894d8c2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-disaster-age-15-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "volunteer-participation-rate-other",
       "pageId": null,
       "title": "その他のボランティア活動行動者率",
@@ -23745,6 +24169,38 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-participation-rate-other",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-other-age-15-over-male",
+      "pageId": null,
+      "title": "15歳以上・男性のその他のボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G644001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G644001"
+        },
+        "derived": false,
+        "configHash": "81ac1dc26b28dff9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-other-age-15-over-male",
           "kind": "ranking"
         }
       ],

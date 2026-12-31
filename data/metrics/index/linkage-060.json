@@ -160,6 +160,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:agricultural-machinery-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:agricultural-machinery-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -813,6 +817,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:broadcasting-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:broadcasting-employee-count",
           "kind": "ranking"
@@ -3089,6 +3097,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:clothing-repair-shop-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:clothing-repair-shop-establishments",
           "kind": "ranking"
         }
@@ -4115,6 +4127,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:crop-farming-industry-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:crop-farming-industry-employee-count",
           "kind": "ranking"
         }
@@ -4494,6 +4510,38 @@
       "themes": []
     },
     {
+      "metricKey": "deaths-age-40-44-male",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A420901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A420901"
+        },
+        "derived": false,
+        "configHash": "48c210533d2ebd30"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-40-44-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "debt-burden-current-expenditure-prefecture",
       "pageId": null,
       "title": "過去の約束に基づくその年度の支払額（債務負担行為）",
@@ -4792,6 +4840,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:detached-house-living-rate-child-under-3",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:detached-house-living-rate-child-under-3",
           "kind": "ranking"
         }
@@ -5021,6 +5073,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:detergent-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:detergent-retail-item-sales",
           "kind": "ranking"
@@ -6763,6 +6819,38 @@
       ]
     },
     {
+      "metricKey": "employed-mainly-working-female",
+      "pageId": null,
+      "title": "就業者数・主に仕事",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F110302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F110302"
+        },
+        "derived": false,
+        "configHash": "7a29aae4e235aab7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-mainly-working-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-male-age-50-54",
       "pageId": null,
       "title": "就業者数",
@@ -7217,6 +7305,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:far-from-6m-road-household-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:far-from-6m-road-household-ratio",
           "kind": "ranking"
@@ -7997,6 +8089,70 @@
       "themes": [
         "waste-recycling"
       ]
+    },
+    {
+      "metricKey": "final-education-population-all-graduates-age-30-39",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910130"
+        },
+        "derived": false,
+        "configHash": "8441a297f8706f20"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-all-graduates-age-30-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-junior-college-age-50-59-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910551"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910551"
+        },
+        "derived": false,
+        "configHash": "ac0bb94c5a0eefef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-junior-college-age-50-59-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "fire-damage-casualties-per-population",
@@ -11436,6 +11592,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:goods-rental-leasing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:goods-rental-leasing-employee-count",
           "kind": "ranking"
         }
@@ -13058,6 +13218,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:integrated-childcare-center-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:integrated-childcare-center-employee-count",
           "kind": "ranking"
         }
@@ -14090,6 +14254,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:labor-consultant-office-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:labor-consultant-office-workers",
           "kind": "ranking"
         }
@@ -14269,6 +14437,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:laundry-detergent-special-sale-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:laundry-detergent-special-sale-price",
           "kind": "ranking"
         }
@@ -14302,6 +14474,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:leaf-green-onion-1kg-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:leaf-green-onion-1kg-price",
           "kind": "ranking"
@@ -14619,6 +14795,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:managerial-worker-average-age",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:managerial-worker-average-age",
           "kind": "ranking"
@@ -15259,6 +15439,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:medical-device-supplies-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:medical-device-supplies-manufacturing-establishment-count",
           "kind": "ranking"
         }
@@ -15782,6 +15966,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:mother-and-children-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:mother-and-children-household-ratio",
           "kind": "ranking"
         }
@@ -15852,6 +16040,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:motorcycle-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:motorcycle-retail-item-sales",
           "kind": "ranking"
@@ -16614,6 +16806,38 @@
       "themes": []
     },
     {
+      "metricKey": "new-workers-male",
+      "pageId": null,
+      "title": "男性の新規就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F420401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F420401"
+        },
+        "derived": false,
+        "configHash": "340d4f40753df27b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-workers-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nhi-insured-persons",
       "pageId": "ranking:nhi-insured-persons",
       "title": "国民健康保険被保険者数",
@@ -16793,6 +17017,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:noodles-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:noodles-retail-item-sales",
           "kind": "ranking"
@@ -17130,6 +17358,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:office-machinery-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:office-machinery-manufacturing-employee-count",
           "kind": "ranking"
@@ -17949,6 +18181,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:paper-container-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:paper-container-manufacturing-establishment-count",
           "kind": "ranking"
         }
@@ -18273,6 +18509,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:pet-supplies-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:pet-supplies-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -18306,6 +18546,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:plastic-film-sheet-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:plastic-film-sheet-manufacturing-employee-count",
           "kind": "ranking"
@@ -19885,6 +20129,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:private-rent-floor-30-49sqm",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:private-rent-floor-30-49sqm",
           "kind": "ranking"
         }
@@ -21218,6 +21466,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:religious-article-maker-workers",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:religious-article-maker-workers",
           "kind": "ranking"
@@ -25478,6 +25730,10 @@
           "kind": "blog"
         },
         {
+          "pageId": "municipality-ranking:three-generation-household-members",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:three-generation-household-members",
           "kind": "ranking"
         },
@@ -25519,6 +25775,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:tobacco-smoking-goods-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:tobacco-smoking-goods-retail-goods-seller-count",
           "kind": "ranking"
@@ -26898,6 +27158,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:waste-management-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:waste-management-establishment-count",
           "kind": "ranking"
         }
@@ -27775,6 +28039,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:worker-dispatch-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:worker-dispatch-employee-count",
           "kind": "ranking"

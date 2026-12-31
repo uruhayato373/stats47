@@ -33,7 +33,7 @@ import { resolveEstatAppId } from "../../estat-api/src/ingest.js";
  *   - 計算系 metric (source.kind === "calculated") は本バッチでは対応しない (別 skill)
  *   - mlit / external source も別 fetcher 必要
  *   - 現状サポート source: estat (prefecture + city) / kakei-chousa (prefecture、estat 経路に写像)
- *   - city は社会・人口統計体系 (00000101xx/00000102xx) のみ対応 (prefToCityStatsDataId 参照)
+ *   - city の表の選び方は src/ingest/city-source.ts の cityEstatSource (専用の取得元・社会・人口統計体系の対応表・県と同じ表の順)
  *
  * 取得・整形・書き込みの本体は packages/data-configs/src/ingest/ にある。このファイルは CLI と再 export だけ。
  */

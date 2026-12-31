@@ -2018,6 +2018,22 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-graduates-entering-vocational-school-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-entering-vocational-school-female",
+      "title": "女性の高等学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/high-school-graduates-entering-vocational-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-graduates-entering-vocational-school-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-entering-vocational-school-male",
+      "title": "男性の高等学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/high-school-graduates-entering-vocational-school-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-graduates-family-business-employment-share",
       "kind": "ranking",
       "key": "high-school-graduates-family-business-employment-share",
@@ -2034,12 +2050,44 @@
       "published": false
     },
     {
+      "id": "ranking:high-school-graduates-hired-within-prefecture-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-hired-within-prefecture-female",
+      "title": "女性の高等学校卒業者の就職者のうち県内就職者数",
+      "href": "/ranking/high-school-graduates-hired-within-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-graduates-hired-within-prefecture-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-hired-within-prefecture-male",
+      "title": "男性の高等学校卒業者の就職者のうち県内就職者数",
+      "href": "/ranking/high-school-graduates-hired-within-prefecture-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-graduates-homemaker-overseas-or-undecided",
       "kind": "ranking",
       "key": "high-school-graduates-homemaker-overseas-or-undecided",
       "title": "高等学校卒業者のうち家事手伝い・外国の大学入学者・進路未定者数",
       "href": "/ranking/high-school-graduates-homemaker-overseas-or-undecided",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-graduates-homemaker-overseas-or-undecided-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-homemaker-overseas-or-undecided-female",
+      "title": "女性の高等学校卒業者のうち家事手伝い・外国の大学入学者・進路未定者数",
+      "href": "/ranking/high-school-graduates-homemaker-overseas-or-undecided-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-graduates-homemaker-overseas-or-undecided-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-homemaker-overseas-or-undecided-male",
+      "title": "男性の高等学校卒業者のうち家事手伝い・外国の大学入学者・進路未定者数",
+      "href": "/ranking/high-school-graduates-homemaker-overseas-or-undecided-male",
+      "published": false
     },
     {
       "id": "ranking:high-school-graduates-job-ratio",
@@ -2152,6 +2200,22 @@
       "title": "高等学校卒業者の進学希望者数",
       "href": "/ranking/high-school-graduates-wishing-to-advance-new-graduates",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-graduates-wishing-to-advance-new-graduates-female",
+      "kind": "ranking",
+      "key": "high-school-graduates-wishing-to-advance-new-graduates-female",
+      "title": "高等学校卒業者の進学希望者数",
+      "href": "/ranking/high-school-graduates-wishing-to-advance-new-graduates-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-graduates-wishing-to-advance-new-graduates-male",
+      "kind": "ranking",
+      "key": "high-school-graduates-wishing-to-advance-new-graduates-male",
+      "title": "高等学校卒業者の進学希望者数",
+      "href": "/ranking/high-school-graduates-wishing-to-advance-new-graduates-male",
+      "published": false
     },
     {
       "id": "ranking:high-school-hired-teacher-former-temporary-teacher-rate",
@@ -2410,12 +2474,44 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-students-correspondence-female",
+      "kind": "ranking",
+      "key": "high-school-students-correspondence-female",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-correspondence-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-students-correspondence-male",
+      "kind": "ranking",
+      "key": "high-school-students-correspondence-male",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-correspondence-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-students-daytime-course",
       "kind": "ranking",
       "key": "high-school-students-daytime-course",
       "title": "高等学校生徒数",
       "href": "/ranking/high-school-students-daytime-course",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-students-daytime-course-female",
+      "kind": "ranking",
+      "key": "high-school-students-daytime-course-female",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-daytime-course-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-students-daytime-course-male",
+      "kind": "ranking",
+      "key": "high-school-students-daytime-course-male",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-daytime-course-male",
+      "published": false
     },
     {
       "id": "ranking:high-school-students-female",
@@ -2450,6 +2546,22 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-students-part-time-course-female",
+      "kind": "ranking",
+      "key": "high-school-students-part-time-course-female",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-part-time-course-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-students-part-time-course-male",
+      "kind": "ranking",
+      "key": "high-school-students-part-time-course-male",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-part-time-course-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-students-per-teacher",
       "kind": "ranking",
       "key": "high-school-students-per-teacher",
@@ -2466,12 +2578,44 @@
       "published": true
     },
     {
+      "id": "ranking:high-school-students-private-female",
+      "kind": "ranking",
+      "key": "high-school-students-private-female",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-private-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-students-private-male",
+      "kind": "ranking",
+      "key": "high-school-students-private-male",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-private-male",
+      "published": false
+    },
+    {
       "id": "ranking:high-school-students-public",
       "kind": "ranking",
       "key": "high-school-students-public",
       "title": "高等学校生徒数",
       "href": "/ranking/high-school-students-public",
       "published": true
+    },
+    {
+      "id": "ranking:high-school-students-public-female",
+      "kind": "ranking",
+      "key": "high-school-students-public-female",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:high-school-students-public-male",
+      "kind": "ranking",
+      "key": "high-school-students-public-male",
+      "title": "高等学校生徒数",
+      "href": "/ranking/high-school-students-public-male",
+      "published": false
     },
     {
       "id": "ranking:high-school-students-schoolwork-time",
@@ -3016,6 +3160,30 @@
       "title": "趣味・娯楽の平均時間",
       "href": "/ranking/hobby-leisure-avg-time-unemployed-male",
       "published": true
+    },
+    {
+      "id": "ranking:hobby-leisure-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "hobby-leisure-participation-rate-age-15-over",
+      "title": "趣味・娯楽行動者率",
+      "href": "/ranking/hobby-leisure-participation-rate-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-leisure-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "hobby-leisure-participation-rate-age-15-over-female",
+      "title": "趣味・娯楽行動者率",
+      "href": "/ranking/hobby-leisure-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-leisure-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "hobby-leisure-participation-rate-age-15-over-male",
+      "title": "趣味・娯楽行動者率",
+      "href": "/ranking/hobby-leisure-participation-rate-age-15-over-male",
+      "published": false
     },
     {
       "id": "ranking:hobby-participation-rate-art-appreciation",

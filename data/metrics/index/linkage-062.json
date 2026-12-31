@@ -475,6 +475,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:agriculture-forestry-employed-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:agriculture-forestry-employed-ratio",
           "kind": "ranking"
         }
@@ -537,6 +541,38 @@
       "themes": []
     },
     {
+      "metricKey": "agriculture-forestry-fishery-workers-upto2005-male",
+      "pageId": null,
+      "title": "農林漁業作業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F260501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F260501"
+        },
+        "derived": false,
+        "configHash": "23d22d538400fdd8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:agriculture-forestry-fishery-workers-upto2005-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "akitakomachi-rice-5kg-price",
       "pageId": "ranking:akitakomachi-rice-5kg-price",
       "title": "あきたこまち（米）の価格",
@@ -563,6 +599,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:akitakomachi-rice-5kg-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:akitakomachi-rice-5kg-price",
           "kind": "ranking"
@@ -2395,6 +2435,38 @@
       "themes": []
     },
     {
+      "metricKey": "average-time-sleep-age-10-over-female",
+      "pageId": null,
+      "title": "睡眠の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M1102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M1102"
+        },
+        "derived": false,
+        "configHash": "7578775a3b601d05"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-sleep-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "avg-salary-all-prefecture",
       "pageId": "ranking:avg-salary-all-prefecture",
       "title": "全職種 平均給与月額",
@@ -2843,6 +2915,38 @@
       "themes": []
     },
     {
+      "metricKey": "births-age-20-24",
+      "pageId": null,
+      "title": "出生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A410203"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A410203"
+        },
+        "derived": false,
+        "configHash": "858124a90047f352"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:births-age-20-24",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "boys-school-uniform-consumption-quantity",
       "pageId": "ranking:boys-school-uniform-consumption-quantity",
       "title": "男子用学校制服購入数量",
@@ -2914,6 +3018,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:buddhist-organization-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:buddhist-organization-employee-count",
           "kind": "ranking"
@@ -5588,6 +5696,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:commute-under-15min-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:commute-under-15min-household-ratio",
           "kind": "ranking"
         }
@@ -5742,6 +5854,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cooking-oil-1500g-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cooking-oil-1500g-price",
           "kind": "ranking"
@@ -5957,6 +6073,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:cyclamen-pot-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:cyclamen-pot-price",
           "kind": "ranking"
         }
@@ -6055,6 +6175,38 @@
       "consumers": [
         {
           "pageId": "ranking:dead-livestock-facility-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-0-4-male",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A420101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A420101"
+        },
+        "derived": false,
+        "configHash": "30f060cb5a557d18"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-0-4-male",
           "kind": "ranking"
         }
       ],
@@ -6852,6 +7004,38 @@
       "themes": []
     },
     {
+      "metricKey": "education-attainment-university-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910601"
+        },
+        "derived": false,
+        "configHash": "dc30f2dce518cc97"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:education-attainment-university-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "education-board-subsidized-social-education-groups",
       "pageId": null,
       "title": "教育委員会が補助した社会教育関係団体の数",
@@ -7132,6 +7316,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-households-child-nearby-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:elderly-households-child-nearby-ratio",
           "kind": "ranking"
@@ -7606,6 +7794,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:electrical-equipment-repair-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:electrical-equipment-repair-employee-count",
           "kind": "ranking"
         }
@@ -7851,6 +8043,70 @@
       "themes": []
     },
     {
+      "metricKey": "employed-persons-finance-insurance-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232502"
+        },
+        "derived": false,
+        "configHash": "308ba0af25e572e0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-finance-insurance-upto2005-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-real-estate-upto2005-male",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232601"
+        },
+        "derived": false,
+        "configHash": "6ad942e74c8c51f8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-real-estate-upto2005-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employment-income-share-of-household-income",
       "pageId": null,
       "title": "世帯の収入に占める給料の割合",
@@ -7918,6 +8174,38 @@
       "consumers": [
         {
           "pageId": "ranking:employment-income-share-of-household-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "enrolled-students-university-graduate-school-female",
+      "pageId": null,
+      "title": "在学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E920502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E920502"
+        },
+        "derived": false,
+        "configHash": "1b777c279fe9bc94"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:enrolled-students-university-graduate-school-female",
           "kind": "ranking"
         }
       ],
@@ -9059,6 +9347,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:foreign-resident-birth-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:foreign-resident-birth-count",
           "kind": "ranking"
@@ -10672,6 +10964,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:home-appliance-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:home-appliance-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -10789,6 +11085,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:homeownership-rate-income-15m-plus",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:homeownership-rate-income-15m-plus",
           "kind": "ranking"
         }
@@ -10867,6 +11167,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:homeownership-rate-senior-member",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:homeownership-rate-senior-member",
           "kind": "ranking"
@@ -11333,6 +11637,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:industrial-machinery-leasing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:industrial-machinery-leasing-establishment-count",
           "kind": "ranking"
         }
@@ -11460,6 +11768,38 @@
       "consumers": [
         {
           "pageId": "ranking:interactive-whiteboard-classroom-rate-special-needs",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "internet-usage-rate-10plus-female",
+      "pageId": null,
+      "title": "インターネットの利用行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G700002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G700002"
+        },
+        "derived": false,
+        "configHash": "040b859ed3ae4d79"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:internet-usage-rate-10plus-female",
           "kind": "ranking"
         }
       ],
@@ -14039,6 +14379,38 @@
       "themes": []
     },
     {
+      "metricKey": "married-ratio-age-65-over-female",
+      "pageId": null,
+      "title": "有配偶者割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A161104"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A161104"
+        },
+        "derived": false,
+        "configHash": "190b6372c48df2f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:married-ratio-age-65-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "mattress-pad-price",
       "pageId": "ranking:mattress-pad-price",
       "title": "敷きパッドの価格",
@@ -14353,6 +14725,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:monthly-rent-head-age-45-54",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:monthly-rent-head-age-45-54",
           "kind": "ranking"
@@ -14909,6 +15285,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-medicines-health-supplements",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-medicines-health-supplements",
           "kind": "ranking"
         }
@@ -14942,6 +15322,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-public-housing-rent",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-public-housing-rent",
           "kind": "ranking"
@@ -15364,6 +15748,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:non-refrigerated-warehousing-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:non-refrigerated-warehousing-establishment-count",
           "kind": "ranking"
@@ -15937,6 +16325,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:osteoporosis-screening-detailed-exam-rate",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:osteoporosis-screening-detailed-exam-rate",
           "kind": "ranking"
         }
@@ -16322,6 +16714,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:painting-contractor-workers",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:painting-contractor-workers",
           "kind": "ranking"
@@ -17504,6 +17900,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:private-rent-floor-70-99sqm",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:private-rent-floor-70-99sqm",
           "kind": "ranking"
@@ -20092,6 +20492,38 @@
       "themes": []
     },
     {
+      "metricKey": "scheduled-cash-earnings-male-upto2019",
+      "pageId": null,
+      "title": "所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F620201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F620201"
+        },
+        "derived": false,
+        "configHash": "3b077e9079f20f73"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:scheduled-cash-earnings-male-upto2019",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "school-cio-appointment-rate-junior-high",
       "pageId": null,
       "title": "学校の情報化責任者（学校CIO）の設置率",
@@ -21018,6 +21450,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:software-industry-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:software-industry-establishment-count",
           "kind": "ranking"
         }
@@ -21126,6 +21562,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:sole-proprietor-share-construction-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:sole-proprietor-share-construction-establishments",
           "kind": "ranking"
@@ -23343,6 +23783,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:underwear-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:underwear-retail-item-sales",
           "kind": "ranking"
         }
@@ -23862,6 +24306,70 @@
       "themes": [
         "community-participation"
       ]
+    },
+    {
+      "metricKey": "volunteer-participation-rate-disaster-age-10-over-male",
+      "pageId": null,
+      "title": "10歳以上・男性の災害に関係したボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G642601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G642601"
+        },
+        "derived": false,
+        "configHash": "1e3792b2fa3f34d9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-disaster-age-10-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-safe-living-age-15-over-male",
+      "pageId": null,
+      "title": "15歳以上・男性の安全な生活のためのボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G643701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G643701"
+        },
+        "derived": false,
+        "configHash": "63714208f35be18b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-safe-living-age-15-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "waste-paper-wholesale-workers",

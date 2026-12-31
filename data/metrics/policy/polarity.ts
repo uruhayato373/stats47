@@ -1,5 +1,6 @@
 import { ESTAT_OLD_TABLE_POLARITY } from "./polarity-estat-old-tables";
 import { ESTAT_SURVEY_GAP_POLARITY } from "./polarity-estat-survey-gaps";
+import { SSDS_BREAKDOWN_POLARITY } from "./polarity-ssds-breakdowns";
 
 /**
  * metric の極性 (値が高いほど良いか悪いか) の SSOT (2026-07-31 新設)。
@@ -45,6 +46,7 @@ export const METRIC_POLARITY: Readonly<Record<string, PolarityEntry>> = {
   // e-Stat の公開済み調査の漏れを補った指標 (2026-12-30)。1 ファイルを 1MiB 以下に保つため別のファイルに置く
   ...ESTAT_OLD_TABLE_POLARITY,
   ...ESTAT_SURVEY_GAP_POLARITY,
+  ...SSDS_BREAKDOWN_POLARITY,
   // 2026-12-26 震度観測の回数。
   "day-count-max-temperature-40c-plus": { polarity: "neutral", evidence: "気候の特徴で、良し悪しではない。" },
   "earthquake-count-seismic-intensity-1-plus": { polarity: "higher-is-worse", evidence: "地震の揺れを観測した回数で、多いほど揺れを受ける機会が多い" },

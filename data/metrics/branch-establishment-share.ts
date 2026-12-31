@@ -27,9 +27,7 @@ export const branchEstablishmentShare: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "economic-census-basic",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2024,
     "to": 2024

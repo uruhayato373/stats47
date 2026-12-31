@@ -722,6 +722,22 @@
       "published": true
     },
     {
+      "id": "ranking:kindergarten-enrolled-children-public-female",
+      "kind": "ranking",
+      "key": "kindergarten-enrolled-children-public-female",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrolled-children-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-enrolled-children-public-male",
+      "kind": "ranking",
+      "key": "kindergarten-enrolled-children-public-male",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-enrolled-children-public-male",
+      "published": false
+    },
+    {
       "id": "ranking:kindergarten-enrollment-city",
       "kind": "ranking",
       "key": "kindergarten-enrollment-city",
@@ -842,6 +858,54 @@
       "published": false
     },
     {
+      "id": "ranking:kindergarten-pupils-age-3",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-age-3",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-age-3",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-age-4",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-age-4",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-age-4",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-age-5",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-age-5",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-age-5",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-public-age-3",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-public-age-3",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-public-age-3",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-public-age-4",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-public-age-4",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-public-age-4",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-pupils-public-age-5",
+      "kind": "ranking",
+      "key": "kindergarten-pupils-public-age-5",
+      "title": "幼稚園在園者数",
+      "href": "/ranking/kindergarten-pupils-public-age-5",
+      "published": false
+    },
+    {
       "id": "ranking:kindergarten-students-per-teacher",
       "kind": "ranking",
       "key": "kindergarten-students-per-teacher",
@@ -927,6 +991,14 @@
       "key": "kindergarten-teachers-teaching-assistant-female",
       "title": "幼稚園教員数（教育補助員）",
       "href": "/ranking/kindergarten-teachers-teaching-assistant-female",
+      "published": false
+    },
+    {
+      "id": "ranking:kindergarten-teachers-teaching-assistant-male",
+      "kind": "ranking",
+      "key": "kindergarten-teachers-teaching-assistant-male",
+      "title": "幼稚園教員数",
+      "href": "/ranking/kindergarten-teachers-teaching-assistant-male",
       "published": false
     },
     {

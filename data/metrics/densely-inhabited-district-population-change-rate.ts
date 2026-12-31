@@ -18,9 +18,7 @@ export const denselyInhabitedDistrictPopulationChangeRate: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "census",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2025,
     "to": 2025

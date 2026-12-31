@@ -90,12 +90,44 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-clerks-female",
+      "kind": "ranking",
+      "key": "occupation-clerks-female",
+      "title": "事務職",
+      "href": "/ranking/occupation-clerks-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-clerks-male",
+      "kind": "ranking",
+      "key": "occupation-clerks-male",
+      "title": "事務職",
+      "href": "/ranking/occupation-clerks-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-company-executive-workers",
       "kind": "ranking",
       "key": "occupation-company-executive-workers",
       "title": "職業別就業者数",
       "href": "/ranking/occupation-company-executive-workers",
       "published": true
+    },
+    {
+      "id": "ranking:occupation-company-officers-female",
+      "kind": "ranking",
+      "key": "occupation-company-officers-female",
+      "title": "会社団体役員",
+      "href": "/ranking/occupation-company-officers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-company-officers-male",
+      "kind": "ranking",
+      "key": "occupation-company-officers-male",
+      "title": "会社団体役員",
+      "href": "/ranking/occupation-company-officers-male",
+      "published": false
     },
     {
       "id": "ranking:occupation-engineer-workers",
@@ -106,12 +138,76 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-engineers-female",
+      "kind": "ranking",
+      "key": "occupation-engineers-female",
+      "title": "技術者",
+      "href": "/ranking/occupation-engineers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-engineers-male",
+      "kind": "ranking",
+      "key": "occupation-engineers-male",
+      "title": "技術者",
+      "href": "/ranking/occupation-engineers-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-factory-owner-workers",
       "kind": "ranking",
       "key": "occupation-factory-owner-workers",
       "title": "職業別就業者数",
       "href": "/ranking/occupation-factory-owner-workers",
       "published": true
+    },
+    {
+      "id": "ranking:occupation-factory-owners-female",
+      "kind": "ranking",
+      "key": "occupation-factory-owners-female",
+      "title": "工場主",
+      "href": "/ranking/occupation-factory-owners-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-factory-owners-male",
+      "kind": "ranking",
+      "key": "occupation-factory-owners-male",
+      "title": "工場主",
+      "href": "/ranking/occupation-factory-owners-male",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-farm-forestry-fishery-employees-female",
+      "kind": "ranking",
+      "key": "occupation-farm-forestry-fishery-employees-female",
+      "title": "農林漁業雇用者",
+      "href": "/ranking/occupation-farm-forestry-fishery-employees-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-farm-forestry-fishery-employees-male",
+      "kind": "ranking",
+      "key": "occupation-farm-forestry-fishery-employees-male",
+      "title": "農林漁業雇用者",
+      "href": "/ranking/occupation-farm-forestry-fishery-employees-male",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-farmers-foresters-fishers-female",
+      "kind": "ranking",
+      "key": "occupation-farmers-foresters-fishers-female",
+      "title": "農林漁業者",
+      "href": "/ranking/occupation-farmers-foresters-fishers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-farmers-foresters-fishers-male",
+      "kind": "ranking",
+      "key": "occupation-farmers-foresters-fishers-male",
+      "title": "農林漁業者",
+      "href": "/ranking/occupation-farmers-foresters-fishers-male",
+      "published": false
     },
     {
       "id": "ranking:occupation-group-agriculture-workers-scheduled-earnings",
@@ -274,6 +370,22 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-laborers-female",
+      "kind": "ranking",
+      "key": "occupation-laborers-female",
+      "title": "労務作業者",
+      "href": "/ranking/occupation-laborers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-laborers-male",
+      "kind": "ranking",
+      "key": "occupation-laborers-male",
+      "title": "労務作業者",
+      "href": "/ranking/occupation-laborers-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-manager-workers",
       "kind": "ranking",
       "key": "occupation-manager-workers",
@@ -282,12 +394,44 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-managers-female",
+      "kind": "ranking",
+      "key": "occupation-managers-female",
+      "title": "管理職",
+      "href": "/ranking/occupation-managers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-managers-male",
+      "kind": "ranking",
+      "key": "occupation-managers-male",
+      "title": "管理職",
+      "href": "/ranking/occupation-managers-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-manual-labor-workers",
       "kind": "ranking",
       "key": "occupation-manual-labor-workers",
       "title": "職業別就業者数",
       "href": "/ranking/occupation-manual-labor-workers",
       "published": true
+    },
+    {
+      "id": "ranking:occupation-personal-service-female",
+      "kind": "ranking",
+      "key": "occupation-personal-service-female",
+      "title": "個人サービス人",
+      "href": "/ranking/occupation-personal-service-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-personal-service-male",
+      "kind": "ranking",
+      "key": "occupation-personal-service-male",
+      "title": "個人サービス人",
+      "href": "/ranking/occupation-personal-service-male",
+      "published": false
     },
     {
       "id": "ranking:occupation-personal-service-workers",
@@ -306,12 +450,60 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-professionals-female",
+      "kind": "ranking",
+      "key": "occupation-professionals-female",
+      "title": "専門職業者",
+      "href": "/ranking/occupation-professionals-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-professionals-male",
+      "kind": "ranking",
+      "key": "occupation-professionals-male",
+      "title": "専門職業者",
+      "href": "/ranking/occupation-professionals-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-sales-workers",
       "kind": "ranking",
       "key": "occupation-sales-workers",
       "title": "職業別就業者数",
       "href": "/ranking/occupation-sales-workers",
       "published": true
+    },
+    {
+      "id": "ranking:occupation-salespersons-female",
+      "kind": "ranking",
+      "key": "occupation-salespersons-female",
+      "title": "販売人",
+      "href": "/ranking/occupation-salespersons-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-salespersons-male",
+      "kind": "ranking",
+      "key": "occupation-salespersons-male",
+      "title": "販売人",
+      "href": "/ranking/occupation-salespersons-male",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-security-female",
+      "kind": "ranking",
+      "key": "occupation-security-female",
+      "title": "保安職",
+      "href": "/ranking/occupation-security-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-security-male",
+      "kind": "ranking",
+      "key": "occupation-security-male",
+      "title": "保安職",
+      "href": "/ranking/occupation-security-male",
+      "published": false
     },
     {
       "id": "ranking:occupation-security-workers",
@@ -330,12 +522,44 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-service-other-owners-female",
+      "kind": "ranking",
+      "key": "occupation-service-other-owners-female",
+      "title": "サービス・その他の事業主",
+      "href": "/ranking/occupation-service-other-owners-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-service-other-owners-male",
+      "kind": "ranking",
+      "key": "occupation-service-other-owners-male",
+      "title": "サービス・その他の事業主",
+      "href": "/ranking/occupation-service-other-owners-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-shop-owner-workers",
       "kind": "ranking",
       "key": "occupation-shop-owner-workers",
       "title": "職業別就業者数",
       "href": "/ranking/occupation-shop-owner-workers",
       "published": true
+    },
+    {
+      "id": "ranking:occupation-shop-owners-female",
+      "kind": "ranking",
+      "key": "occupation-shop-owners-female",
+      "title": "商店主",
+      "href": "/ranking/occupation-shop-owners-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-shop-owners-male",
+      "kind": "ranking",
+      "key": "occupation-shop-owners-male",
+      "title": "商店主",
+      "href": "/ranking/occupation-shop-owners-male",
+      "published": false
     },
     {
       "id": "ranking:occupation-skilled-workers",
@@ -346,6 +570,22 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-skilled-workers-female",
+      "kind": "ranking",
+      "key": "occupation-skilled-workers-female",
+      "title": "技能者",
+      "href": "/ranking/occupation-skilled-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-skilled-workers-male",
+      "kind": "ranking",
+      "key": "occupation-skilled-workers-male",
+      "title": "技能者",
+      "href": "/ranking/occupation-skilled-workers-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-teacher-clergy-workers",
       "kind": "ranking",
       "key": "occupation-teacher-clergy-workers",
@@ -354,12 +594,44 @@
       "published": true
     },
     {
+      "id": "ranking:occupation-teachers-clergy-female",
+      "kind": "ranking",
+      "key": "occupation-teachers-clergy-female",
+      "title": "教員・宗教家",
+      "href": "/ranking/occupation-teachers-clergy-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-teachers-clergy-male",
+      "kind": "ranking",
+      "key": "occupation-teachers-clergy-male",
+      "title": "教員・宗教家",
+      "href": "/ranking/occupation-teachers-clergy-male",
+      "published": false
+    },
+    {
       "id": "ranking:occupation-writer-artist-entertainer-workers",
       "kind": "ranking",
       "key": "occupation-writer-artist-entertainer-workers",
       "title": "職業別就業者数",
       "href": "/ranking/occupation-writer-artist-entertainer-workers",
       "published": true
+    },
+    {
+      "id": "ranking:occupation-writers-artists-entertainers-female",
+      "kind": "ranking",
+      "key": "occupation-writers-artists-entertainers-female",
+      "title": "文筆家・芸術家・芸能家",
+      "href": "/ranking/occupation-writers-artists-entertainers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:occupation-writers-artists-entertainers-male",
+      "kind": "ranking",
+      "key": "occupation-writers-artists-entertainers-male",
+      "title": "文筆家・芸術家・芸能家",
+      "href": "/ranking/occupation-writers-artists-entertainers-male",
+      "published": false
     },
     {
       "id": "ranking:occupational-accident-frequency-rate",
@@ -792,6 +1064,30 @@
       "title": "老年人口指数",
       "href": "/ranking/old-population-index",
       "published": true
+    },
+    {
+      "id": "ranking:older-workers-active-job-seekers-age-55-over",
+      "kind": "ranking",
+      "key": "older-workers-active-job-seekers-age-55-over",
+      "title": "中高年齢者有効求職者数",
+      "href": "/ranking/older-workers-active-job-seekers-age-55-over",
+      "published": false
+    },
+    {
+      "id": "ranking:older-workers-job-placements-age-55-over",
+      "kind": "ranking",
+      "key": "older-workers-job-placements-age-55-over",
+      "title": "中高年齢者就職件数",
+      "href": "/ranking/older-workers-job-placements-age-55-over",
+      "published": false
+    },
+    {
+      "id": "ranking:older-workers-new-job-applications-age-55-over",
+      "kind": "ranking",
+      "key": "older-workers-new-job-applications-age-55-over",
+      "title": "中高年齢者新規求職申込件数",
+      "href": "/ranking/older-workers-new-job-applications-age-55-over",
+      "published": false
     },
     {
       "id": "ranking:olive-flounder-fishery-output-value",
@@ -3962,6 +4258,22 @@
       "published": true
     },
     {
+      "id": "ranking:outflow-commuter-student-population-female",
+      "kind": "ranking",
+      "key": "outflow-commuter-student-population-female",
+      "title": "他県で従業・通学している人口・女性の流出人口",
+      "href": "/ranking/outflow-commuter-student-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:outflow-commuter-student-population-male",
+      "kind": "ranking",
+      "key": "outflow-commuter-student-population-male",
+      "title": "他県で従業・通学している人口・男性の流出人口",
+      "href": "/ranking/outflow-commuter-student-population-male",
+      "published": false
+    },
+    {
       "id": "ranking:outflow-population-ratio",
       "kind": "ranking",
       "key": "outflow-population-ratio",
@@ -3976,6 +4288,22 @@
       "title": "県内他市区町村への流出人口",
       "href": "/ranking/outflow-population-within-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:outflow-population-within-prefecture-female",
+      "kind": "ranking",
+      "key": "outflow-population-within-prefecture-female",
+      "title": "県内他市区町村で従業・通学している人口・女性の流出人口",
+      "href": "/ranking/outflow-population-within-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:outflow-population-within-prefecture-male",
+      "kind": "ranking",
+      "key": "outflow-population-within-prefecture-male",
+      "title": "県内他市区町村で従業・通学している人口・男性の流出人口",
+      "href": "/ranking/outflow-population-within-prefecture-male",
+      "published": false
     },
     {
       "id": "ranking:outmigrant-reason-family-job-rate",
@@ -4256,6 +4584,54 @@
       "title": "海外旅行の年間行動者率",
       "href": "/ranking/overseas-travel-annual-participation-rate-15plus",
       "published": true
+    },
+    {
+      "id": "ranking:overseas-travel-participation-rate-age-10-over-male",
+      "kind": "ranking",
+      "key": "overseas-travel-participation-rate-age-10-over-male",
+      "title": "海外旅行行動者率",
+      "href": "/ranking/overseas-travel-participation-rate-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:overseas-travel-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "overseas-travel-participation-rate-age-15-over-female",
+      "title": "海外旅行行動者率",
+      "href": "/ranking/overseas-travel-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:overseas-travel-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "overseas-travel-participation-rate-age-15-over-male",
+      "title": "海外旅行行動者率",
+      "href": "/ranking/overseas-travel-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:overtime-hours-worked-female-upto2019",
+      "kind": "ranking",
+      "key": "overtime-hours-worked-female-upto2019",
+      "title": "超過実労働時間数",
+      "href": "/ranking/overtime-hours-worked-female-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:overtime-hours-worked-male",
+      "kind": "ranking",
+      "key": "overtime-hours-worked-male",
+      "title": "超過実労働時間数",
+      "href": "/ranking/overtime-hours-worked-male",
+      "published": false
+    },
+    {
+      "id": "ranking:overtime-hours-worked-male-upto2019",
+      "kind": "ranking",
+      "key": "overtime-hours-worked-male-upto2019",
+      "title": "超過実労働時間数",
+      "href": "/ranking/overtime-hours-worked-male-upto2019",
+      "published": false
     },
     {
       "id": "ranking:overtime-pay-admin-prefecture",

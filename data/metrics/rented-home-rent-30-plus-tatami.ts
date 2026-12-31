@@ -35,9 +35,7 @@ export const rentedHomeRent30PlusTatami: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2018,

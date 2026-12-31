@@ -906,6 +906,22 @@
       "published": true
     },
     {
+      "id": "ranking:family-workers-female",
+      "kind": "ranking",
+      "key": "family-workers-female",
+      "title": "家族従業者数",
+      "href": "/ranking/family-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:family-workers-male",
+      "kind": "ranking",
+      "key": "family-workers-male",
+      "title": "家族従業者数",
+      "href": "/ranking/family-workers-male",
+      "published": false
+    },
+    {
       "id": "ranking:famous-water-count",
       "kind": "ranking",
       "key": "famous-water-count",
@@ -4130,6 +4146,694 @@
       "published": true
     },
     {
+      "id": "ranking:final-education-population-all-graduates-age-15-19",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-15-19",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-15-19-female",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-15-19-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-15-19-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-15-19-male",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-15-19-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-15-19-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-20-29",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-20-29",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-20-29",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-20-29-female",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-20-29-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-20-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-20-29-male",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-20-29-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-20-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-30-39",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-30-39",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-30-39",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-30-39-female",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-30-39-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-30-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-30-39-male",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-30-39-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-30-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-40-49",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-40-49",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-40-49-female",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-40-49-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-40-49-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-40-49-male",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-40-49-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-40-49-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-50-59",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-50-59",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-50-59-female",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-50-59-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-50-59-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-50-59-male",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-50-59-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-50-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-60-over",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-60-over",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-60-over",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-60-over-female",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-60-over-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-60-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-all-graduates-age-60-over-male",
+      "kind": "ranking",
+      "key": "final-education-population-all-graduates-age-60-over-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-all-graduates-age-60-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-15-19",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-15-19",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-15-19-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-15-19-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-15-19-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-15-19-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-15-19-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-15-19-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-20-29",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-20-29",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-20-29",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-20-29-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-20-29-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-20-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-20-29-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-20-29-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-20-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-30-39",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-30-39",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-30-39",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-30-39-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-30-39-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-30-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-30-39-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-30-39-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-30-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-40-49",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-40-49",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-40-49-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-40-49-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-40-49-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-40-49-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-40-49-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-40-49-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-50-59",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-50-59",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-50-59-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-50-59-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-50-59-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-50-59-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-50-59-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-50-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-60-over",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-60-over",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-60-over",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-60-over-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-60-over-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-60-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-age-60-over-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-age-60-over-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-age-60-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-female",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-compulsory-male",
+      "kind": "ranking",
+      "key": "final-education-population-compulsory-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-compulsory-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-15-19",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-15-19",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-15-19",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-15-19-female",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-15-19-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-15-19-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-15-19-male",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-15-19-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-15-19-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-20-29",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-20-29",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-20-29",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-20-29-female",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-20-29-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-20-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-20-29-male",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-20-29-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-20-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-30-39",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-30-39",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-30-39",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-30-39-female",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-30-39-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-30-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-30-39-male",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-30-39-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-30-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-40-49",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-40-49",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-40-49-female",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-40-49-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-40-49-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-40-49-male",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-40-49-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-40-49-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-50-59",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-50-59",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-50-59-female",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-50-59-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-50-59-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-50-59-male",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-50-59-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-50-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-60-over",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-60-over",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-60-over",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-60-over-female",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-60-over-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-60-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-high-school-age-60-over-male",
+      "kind": "ranking",
+      "key": "final-education-population-high-school-age-60-over-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-high-school-age-60-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-20-29",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-20-29",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-20-29",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-20-29-female",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-20-29-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-20-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-20-29-male",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-20-29-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-20-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-30-39",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-30-39",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-30-39",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-30-39-female",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-30-39-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-30-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-30-39-male",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-30-39-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-30-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-40-49",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-40-49",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-40-49-female",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-40-49-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-40-49-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-40-49-male",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-40-49-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-40-49-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-50-59",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-50-59",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-50-59-female",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-50-59-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-50-59-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-50-59-male",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-50-59-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-50-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-60-over",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-60-over",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-60-over",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-60-over-female",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-60-over-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-60-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-junior-college-age-60-over-male",
+      "kind": "ranking",
+      "key": "final-education-population-junior-college-age-60-over-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-junior-college-age-60-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-20-29",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-20-29",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-20-29",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-20-29-female",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-20-29-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-20-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-20-29-male",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-20-29-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-20-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-30-39",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-30-39",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-30-39",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-30-39-female",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-30-39-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-30-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-30-39-male",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-30-39-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-30-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-40-49",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-40-49",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-40-49",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-40-49-female",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-40-49-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-40-49-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-40-49-male",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-40-49-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-40-49-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-50-59",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-50-59",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-50-59",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-50-59-female",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-50-59-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-50-59-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-50-59-male",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-50-59-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-50-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-60-over",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-60-over",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-60-over",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-60-over-female",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-60-over-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-60-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:final-education-population-university-age-60-over-male",
+      "kind": "ranking",
+      "key": "final-education-population-university-age-60-over-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/final-education-population-university-age-60-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:final-education-university-graduate-school-ratio",
       "kind": "ranking",
       "key": "final-education-university-graduate-school-ratio",
@@ -4376,6 +5080,14 @@
       "title": "防火水槽数",
       "href": "/ranking/fire-cistern-count",
       "published": true
+    },
+    {
+      "id": "ranking:fire-corps-and-branch-count",
+      "kind": "ranking",
+      "key": "fire-corps-and-branch-count",
+      "title": "消防団・分団数",
+      "href": "/ranking/fire-corps-and-branch-count",
+      "published": false
     },
     {
       "id": "ranking:fire-damage-amount",
@@ -4856,6 +5568,14 @@
       "title": "消防費",
       "href": "/ranking/firefighting-expenses-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:firefighting-personnel-count",
+      "kind": "ranking",
+      "key": "firefighting-personnel-count",
+      "title": "消防職員数",
+      "href": "/ranking/firefighting-personnel-count",
+      "published": false
     },
     {
       "id": "ranking:fireproof-wooden-dwellings",
@@ -10258,6 +10978,22 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-population-brazil-female",
+      "kind": "ranking",
+      "key": "foreign-population-brazil-female",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-population-brazil-female",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-population-brazil-male",
+      "kind": "ranking",
+      "key": "foreign-population-brazil-male",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-population-brazil-male",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-population-cambodia",
       "kind": "ranking",
       "key": "foreign-population-cambodia",
@@ -10418,6 +11154,22 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-population-philippines-female",
+      "kind": "ranking",
+      "key": "foreign-population-philippines-female",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-population-philippines-female",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-population-philippines-male",
+      "kind": "ranking",
+      "key": "foreign-population-philippines-male",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-population-philippines-male",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-population-russia",
       "kind": "ranking",
       "key": "foreign-population-russia",
@@ -10482,6 +11234,22 @@
       "published": false
     },
     {
+      "id": "ranking:foreign-population-usa-female",
+      "kind": "ranking",
+      "key": "foreign-population-usa-female",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-population-usa-female",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-population-usa-male",
+      "kind": "ranking",
+      "key": "foreign-population-usa-male",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-population-usa-male",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-population-uzbekistan",
       "kind": "ranking",
       "key": "foreign-population-uzbekistan",
@@ -10538,11 +11306,35 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-resident-count-china-female",
+      "kind": "ranking",
+      "key": "foreign-resident-count-china-female",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-resident-count-china-female",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-resident-count-china-male",
+      "kind": "ranking",
+      "key": "foreign-resident-count-china-male",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-resident-count-china-male",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-resident-count-china-per-100k",
       "kind": "ranking",
       "key": "foreign-resident-count-china-per-100k",
       "title": "外国人人口",
       "href": "/ranking/foreign-resident-count-china-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-resident-count-female",
+      "kind": "ranking",
+      "key": "foreign-resident-count-female",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-resident-count-female",
       "published": false
     },
     {
@@ -10554,11 +11346,35 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-resident-count-korea-female",
+      "kind": "ranking",
+      "key": "foreign-resident-count-korea-female",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-resident-count-korea-female",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-resident-count-korea-male",
+      "kind": "ranking",
+      "key": "foreign-resident-count-korea-male",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-resident-count-korea-male",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-resident-count-korea-per-100k",
       "kind": "ranking",
       "key": "foreign-resident-count-korea-per-100k",
       "title": "外国人人口",
       "href": "/ranking/foreign-resident-count-korea-per-100k",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-resident-count-male",
+      "kind": "ranking",
+      "key": "foreign-resident-count-male",
+      "title": "外国人人口",
+      "href": "/ranking/foreign-resident-count-male",
       "published": false
     },
     {

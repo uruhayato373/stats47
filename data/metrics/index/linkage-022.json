@@ -90,6 +90,38 @@
       "themes": []
     },
     {
+      "metricKey": "additional-work-seekers-job-hunting-male",
+      "pageId": null,
+      "title": "追加就業希望者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F410301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F410301"
+        },
+        "derived": false,
+        "configHash": "9517cb8490cd3eef"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:additional-work-seekers-job-hunting-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "admission-game-fees-group-consumption-expenditure",
       "pageId": "ranking:admission-game-fees-group-consumption-expenditure",
       "title": "入場・観覧・ゲーム代消費支出額",
@@ -777,6 +809,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:amusement-game-hall-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:amusement-game-hall-employee-count",
           "kind": "ranking"
@@ -1769,6 +1805,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:banking-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:banking-establishment-count",
           "kind": "ranking"
         }
@@ -2031,6 +2071,38 @@
       "themes": []
     },
     {
+      "metricKey": "births-age-45-49",
+      "pageId": null,
+      "title": "出生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A410208"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A410208"
+        },
+        "derived": false,
+        "configHash": "762c2d6257281399"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:births-age-45-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bitter-gourd-planted-area",
       "pageId": null,
       "title": "にがうり（ゴーヤー）の作付面積",
@@ -2187,6 +2259,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:bread-baked-in-store-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:bread-baked-in-store-retail-item-sales",
           "kind": "ranking"
@@ -3626,6 +3702,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:commercial-broadcasting-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:commercial-broadcasting-employee-count",
           "kind": "ranking"
         }
@@ -3894,6 +3974,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:commute-time-60min-plus-male-worker-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:commute-time-60min-plus-male-worker-share",
           "kind": "ranking"
         }
@@ -4044,6 +4128,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:consolidated-freight-forwarding-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:consolidated-freight-forwarding-establishment-count",
           "kind": "ranking"
         }
@@ -4157,6 +4245,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:construction-mining-machinery-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:construction-mining-machinery-manufacturing-employee-count",
           "kind": "ranking"
@@ -4766,6 +4858,38 @@
       "themes": []
     },
     {
+      "metricKey": "deaths-infectious-parasitic-diseases-male",
+      "pageId": null,
+      "title": "男性の感染症及び寄生虫症による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911201"
+        },
+        "derived": false,
+        "configHash": "10dbc30bcb323ef0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-infectious-parasitic-diseases-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dementia-ward-bed-count",
       "pageId": "ranking:dementia-ward-bed-count",
       "title": "認知症病棟の病床数",
@@ -5305,6 +5429,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:dwellings-per-row-house-building",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:dwellings-per-row-house-building",
           "kind": "ranking"
         }
@@ -5388,6 +5516,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:dyeing-factory-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:dyeing-factory-establishments",
           "kind": "ranking"
@@ -5519,6 +5651,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:elderly-couple-households-child-distant-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:elderly-couple-households-child-distant-ratio",
           "kind": "ranking"
         }
@@ -5575,6 +5711,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-household-detail",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:elderly-household-detail",
           "kind": "ranking"
@@ -5757,6 +5897,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:elderly-unemployment-rate",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:elderly-unemployment-rate",
           "kind": "ranking"
         }
@@ -5790,6 +5934,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:electric-measuring-instrument-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:electric-measuring-instrument-manufacturing-employee-count",
           "kind": "ranking"
@@ -6091,6 +6239,38 @@
       "themes": []
     },
     {
+      "metricKey": "employed-persons-forestry-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F231602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F231602"
+        },
+        "derived": false,
+        "configHash": "bce34699d20f2242"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-forestry-upto2005-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-male-age-75-79",
       "pageId": null,
       "title": "就業者数",
@@ -6238,6 +6418,38 @@
         },
         {
           "pageId": "ranking:employed-persons-on-leave",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employees-continuous-employment-male",
+      "pageId": null,
+      "title": "雇用者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F240701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F240701"
+        },
+        "derived": false,
+        "configHash": "3d282b23e02281a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employees-continuous-employment-male",
           "kind": "ranking"
         }
       ],
@@ -8824,6 +9036,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:gasoline-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:gasoline-retail-item-sales",
           "kind": "ranking"
         }
@@ -10193,6 +10409,38 @@
       "themes": []
     },
     {
+      "metricKey": "high-school-graduates-hired-within-prefecture-female",
+      "pageId": null,
+      "title": "女性の高等学校卒業者の就職者のうち県内就職者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E460412"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E460412"
+        },
+        "derived": false,
+        "configHash": "6ca926ea83a481d5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-graduates-hired-within-prefecture-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-office-staff",
       "pageId": null,
       "title": "高校の事務職員の数",
@@ -10637,6 +10885,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:hotel-inn-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:hotel-inn-workers",
           "kind": "ranking"
         }
@@ -10879,6 +11131,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:household-with-children-under-18-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:household-with-children-under-18-ratio",
           "kind": "ranking"
@@ -11953,6 +12209,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:japanese-clothing-accessory-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:japanese-clothing-accessory-manufacturing-employee-count",
           "kind": "ranking"
@@ -13342,6 +13602,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:labor-consultant-office-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:labor-consultant-office-establishments",
           "kind": "ranking"
         }
@@ -13735,6 +13999,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:lodging-industry-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:lodging-industry-employee-count",
           "kind": "ranking"
@@ -15826,6 +16094,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:municipal-waste-disposal-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:municipal-waste-disposal-establishment-count",
           "kind": "ranking"
         }
@@ -15934,6 +16206,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-excl-food-energy",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-excl-food-energy",
           "kind": "ranking"
@@ -17504,6 +17780,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:park-amusement-park-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:park-amusement-park-establishment-count",
           "kind": "ranking"
         }
@@ -17804,6 +18084,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:plate-making-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:plate-making-employee-count",
           "kind": "ranking"
         }
@@ -17837,6 +18121,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:political-organization-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:political-organization-employee-count",
           "kind": "ranking"
@@ -18245,6 +18533,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:pork-loin-100g-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:pork-loin-100g-price",
           "kind": "ranking"
         }
@@ -18353,6 +18645,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:power-distribution-equipment-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:power-distribution-equipment-manufacturing-establishment-count",
           "kind": "ranking"
@@ -20842,6 +21138,38 @@
       "consumers": [
         {
           "pageId": "ranking:secondary-emergency-orthopedics-hospital-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "secondary-industry-workers-female",
+      "pageId": null,
+      "title": "女性の第2次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F221102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F221102"
+        },
+        "derived": false,
+        "configHash": "41dfec37fcc4ad5c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-industry-workers-female",
           "kind": "ranking"
         }
       ],
@@ -23505,6 +23833,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:tofu-fish-paste-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:tofu-fish-paste-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -23908,6 +24240,38 @@
       "themes": []
     },
     {
+      "metricKey": "volunteer-participation-rate-elderly-age-15-over-male",
+      "pageId": null,
+      "title": "15歳以上・男性の高齢者を対象としたボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G643201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G643201"
+        },
+        "derived": false,
+        "configHash": "fcf2b579f747afb2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-elderly-age-15-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "welfare-facility-human-rights-consultation-count",
       "pageId": null,
       "title": "社会福祉施設に関する人権相談件数",
@@ -24125,6 +24489,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:wheelchair-width-corridor-dwelling-rate",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:wheelchair-width-corridor-dwelling-rate",
           "kind": "ranking"
@@ -24713,6 +25081,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:workers-from-other-prefecture-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:workers-from-other-prefecture-share",
           "kind": "ranking"
         }
@@ -24811,6 +25183,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:workers-per-establishment-medical-welfare",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:workers-per-establishment-medical-welfare",
           "kind": "ranking"

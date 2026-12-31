@@ -1522,6 +1522,22 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-activity-international-cooperation-15plus-female",
+      "kind": "ranking",
+      "key": "volunteer-activity-international-cooperation-15plus-female",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-international-cooperation-15plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-activity-international-cooperation-15plus-male",
+      "kind": "ranking",
+      "key": "volunteer-activity-international-cooperation-15plus-male",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-activity-international-cooperation-15plus-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-annual-days-community-building",
       "kind": "ranking",
       "key": "volunteer-annual-days-community-building",
@@ -1594,11 +1610,67 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-age-15-over-female",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-age-15-over-male",
+      "title": "ボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-participation-rate-children",
       "kind": "ranking",
       "key": "volunteer-participation-rate-children",
       "title": "子供を対象としたボランティア活動行動者率",
       "href": "/ranking/volunteer-participation-rate-children",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-10-over-female",
+      "title": "10歳以上・女性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-10-over-male",
+      "title": "10歳以上・男性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-15-over",
+      "title": "15歳以上の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-15-over-female",
+      "title": "15歳以上・女性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-children-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-children-age-15-over-male",
+      "title": "15歳以上・男性の子供を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-children-age-15-over-male",
       "published": false
     },
     {
@@ -1610,11 +1682,91 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-participation-rate-community-building-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-10-over-female",
+      "title": "10歳以上・女性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-10-over-male",
+      "title": "10歳以上・男性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-15-over",
+      "title": "15歳以上のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-15-over-female",
+      "title": "15歳以上・女性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-community-building-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-community-building-age-15-over-male",
+      "title": "15歳以上・男性のまちづくりのためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-community-building-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-participation-rate-disability",
       "kind": "ranking",
       "key": "volunteer-participation-rate-disability",
       "title": "障害者を対象としたボランティア活動行動者率",
       "href": "/ranking/volunteer-participation-rate-disability",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-10-over-female",
+      "title": "10歳以上・女性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-10-over-male",
+      "title": "10歳以上・男性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-15-over",
+      "title": "15歳以上の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-15-over-female",
+      "title": "15歳以上・女性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disabled-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disabled-age-15-over-male",
+      "title": "15歳以上・男性の障害者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disabled-age-15-over-male",
       "published": false
     },
     {
@@ -1626,11 +1778,91 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-participation-rate-disaster-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-10-over-female",
+      "title": "10歳以上・女性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-10-over-male",
+      "title": "10歳以上・男性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-15-over",
+      "title": "15歳以上の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-15-over-female",
+      "title": "15歳以上・女性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-disaster-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-disaster-age-15-over-male",
+      "title": "15歳以上・男性の災害に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-disaster-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-participation-rate-elderly",
       "kind": "ranking",
       "key": "volunteer-participation-rate-elderly",
       "title": "高齢者を対象としたボランティア活動行動者率",
       "href": "/ranking/volunteer-participation-rate-elderly",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-10-over-female",
+      "title": "10歳以上・女性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-10-over-male",
+      "title": "10歳以上・男性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-15-over",
+      "title": "15歳以上の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-15-over-female",
+      "title": "15歳以上・女性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-elderly-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-elderly-age-15-over-male",
+      "title": "15歳以上・男性の高齢者を対象としたボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-elderly-age-15-over-male",
       "published": false
     },
     {
@@ -1650,6 +1882,46 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-10-over-female",
+      "title": "10歳以上・女性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-10-over-male",
+      "title": "10歳以上・男性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-15-over",
+      "title": "15歳以上の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-15-over-female",
+      "title": "15歳以上・女性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-health-medical-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-health-medical-age-15-over-male",
+      "title": "15歳以上・男性の健康や医療サービスに関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-health-medical-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-participation-rate-international",
       "kind": "ranking",
       "key": "volunteer-participation-rate-international",
@@ -1658,11 +1930,147 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-participation-rate-international-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-international-female",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-international-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-international-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-international-male",
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-international-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-10-over-female",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-10-over-male",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-15-over",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-15-over-female",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-nature-environment-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-nature-environment-age-15-over-male",
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-nature-environment-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-participation-rate-other",
       "kind": "ranking",
       "key": "volunteer-participation-rate-other",
       "title": "その他のボランティア活動行動者率",
       "href": "/ranking/volunteer-participation-rate-other",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-10-over-female",
+      "title": "10歳以上・女性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-10-over-male",
+      "title": "10歳以上・男性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-15-over",
+      "title": "15歳以上のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-15-over-female",
+      "title": "15歳以上・女性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-other-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-other-age-15-over-male",
+      "title": "15歳以上・男性のその他のボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-other-age-15-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-10-over-female",
+      "title": "10歳以上・女性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-10-over-male",
+      "title": "10歳以上・男性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-15-over",
+      "title": "15歳以上の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-15-over-female",
+      "title": "15歳以上・女性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-safe-living-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-safe-living-age-15-over-male",
+      "title": "15歳以上・男性の安全な生活のためのボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-safe-living-age-15-over-male",
       "published": false
     },
     {
@@ -1679,6 +2087,46 @@
       "key": "volunteer-participation-rate-sports-culture",
       "title": "スポーツ・文化・芸術・学術に関係したボランティア活動行動者率",
       "href": "/ranking/volunteer-participation-rate-sports-culture",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-10-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-10-over-female",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-10-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-10-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-10-over-male",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-10-over-male",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-15-over",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-15-over",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-15-over-female",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-15-over-female",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-participation-rate-sports-culture-age-15-over-male",
+      "kind": "ranking",
+      "key": "volunteer-participation-rate-sports-culture-age-15-over-male",
+      "title": "スポーツ・文化・芸術に関係したボランティア活動行動者率",
+      "href": "/ranking/volunteer-participation-rate-sports-culture-age-15-over-male",
       "published": false
     },
     {

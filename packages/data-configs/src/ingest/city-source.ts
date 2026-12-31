@@ -1,5 +1,5 @@
 import { isCityAreaCode, isPrefectureAreaCode, NATIONAL_AREA_CODE, PREFECTURE_CAPITAL_CITIES, prefectureAreaCodeOf, to2DigitPrefCode } from "@stats47/area";
-import { prefToCityStatsDataId } from "../ssds/entity-source";
+import { isSsdsTable, prefToCityStatsDataId } from "../ssds/entity-source";
 import type { AreaAxisMember } from "../area-axis.js";
 import type { AreaRemap, KakeiChousaSource, MetricConfig, SourceConfig } from "../types.js";
 import { catalogAxisMembers, fetchAxisMembers } from "./area-axis-fetch.js";
@@ -214,7 +214,9 @@ export async function fetchPrefectureRowsAllYears(
 }
 
 /**
- * 市区町村の取り出し条件 (citySource か、県の社会・人口統計体系の表に対応する市区町村の表)。取れない表なら null。
+ * 市区町村の取り出し条件。citySource があればそれ、社会・人口統計体系なら県の表に対応する市区町村の表、
+ * ほかの調査は県と市区町村の行を 1 枚に持つ表が多いので、市区町村を対象に含む指標なら県と同じ表。取れない表なら null。
+ * 地域を写し替えて県の値にしている表 (areaRemap・areaAxis) の市区町村の行は、そのままでは読めないので対象にしない。
  * 台帳の行のキーに使う。cdCat01 の引き直しは取得時に行うので、ここでは引き直す前の条件を返す。
  */
 export function cityEstatSource(
@@ -223,7 +225,9 @@ export function cityEstatSource(
 ): Extract<SourceConfig, { kind: "estat" }> | null {
   if (config.citySource) return config.citySource;
   const cityStatsDataId = prefToCityStatsDataId(src.statsDataId);
-  return cityStatsDataId ? { ...src, statsDataId: cityStatsDataId } : null;
+  if (cityStatsDataId) return { ...src, statsDataId: cityStatsDataId };
+  const sameTable = config.source.kind === "estat" && config.entities.includes("city") && !isSsdsTable(src.statsDataId) && !src.areaRemap && !src.areaAxis;
+  return sameTable ? src : null;
 }
 
 /**

@@ -59,9 +59,7 @@ export const longEstablishedEstablishmentShare: MetricConfig = {
     "lastYear": 2014,
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い (この項目を公表した経済センサス‐基礎調査の表)"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2009,

@@ -144,6 +144,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:accessory-maker-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:accessory-maker-workers",
           "kind": "ranking"
         }
@@ -944,6 +948,38 @@
       "consumers": [
         {
           "pageId": "ranking:average-height-age-17-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-time-hobbies-age-15-over-male",
+      "pageId": null,
+      "title": "趣味・娯楽の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M350100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M350100"
+        },
+        "derived": false,
+        "configHash": "93e6936f91124ab4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-hobbies-age-15-over-male",
           "kind": "ranking"
         }
       ],
@@ -3244,6 +3280,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:childrens-clothing-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:childrens-clothing-retail-item-sales",
           "kind": "ranking"
         }
@@ -4375,6 +4415,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:cooperative-finance-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:cooperative-finance-employee-count",
           "kind": "ranking"
         }
@@ -4683,6 +4727,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:credit-card-installment-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:credit-card-installment-establishment-count",
           "kind": "ranking"
@@ -5917,6 +5965,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:detergent-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:detergent-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -6040,6 +6092,70 @@
         },
         {
           "pageId": "ranking:divorce-rate-per-1000",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "domestic-travel-participation-rate-age-10-over",
+      "pageId": null,
+      "title": "国内旅行行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6606"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6606"
+        },
+        "derived": false,
+        "configHash": "aeffa4d78b1425c4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-travel-participation-rate-age-10-over",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "domestic-travel-participation-rate-age-15-over-female",
+      "pageId": null,
+      "title": "国内旅行行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G661602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G661602"
+        },
+        "derived": false,
+        "configHash": "58676e824e0ec5f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-travel-participation-rate-age-15-over-female",
           "kind": "ranking"
         }
       ],
@@ -7179,6 +7295,38 @@
       "themes": []
     },
     {
+      "metricKey": "elementary-school-pupils-public-female",
+      "pageId": null,
+      "title": "小学校児童数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2501025"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2501025"
+        },
+        "derived": false,
+        "configHash": "6abf174e33674eed"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-pupils-public-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "elementary5-fitness-score-female",
       "pageId": "ranking:elementary5-fitness-score-female",
       "title": "小学5年女子の体力合計点",
@@ -7399,6 +7547,38 @@
       "themes": [
         "sports-participation"
       ]
+    },
+    {
+      "metricKey": "employed-besides-school-female",
+      "pageId": null,
+      "title": "就業者数・通学のかたわら仕事",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F110502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F110502"
+        },
+        "derived": false,
+        "configHash": "262c17a6eb0384fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-besides-school-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "employed-persons-female-age-55-59",
@@ -10191,6 +10371,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:general-construction-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:general-construction-establishment-count",
           "kind": "ranking"
         }
@@ -10224,6 +10408,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:general-machinery-repair-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:general-machinery-repair-employee-count",
           "kind": "ranking"
@@ -11448,6 +11636,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:industrial-plastic-product-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:industrial-plastic-product-manufacturing-employee-count",
           "kind": "ranking"
@@ -12776,6 +12968,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:laptop-pc-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:laptop-pc-price",
           "kind": "ranking"
@@ -14267,6 +14463,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:median-commute-time",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:median-commute-time",
           "kind": "ranking"
@@ -16104,6 +16304,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:narrow-road-under-4m-dwelling-rate",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:narrow-road-under-4m-dwelling-rate",
           "kind": "ranking"
         }
@@ -16690,6 +16894,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:newly-opened-share-medical-welfare-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:newly-opened-share-medical-welfare-establishments",
           "kind": "ranking"
@@ -19319,6 +19527,38 @@
       "themes": []
     },
     {
+      "metricKey": "pneumonia-deaths-female",
+      "pageId": null,
+      "title": "肺炎による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911502"
+        },
+        "derived": false,
+        "configHash": "03bf313761e2da4c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:pneumonia-deaths-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "political-organization-establishment-count",
       "pageId": null,
       "title": "政治団体の事業所数",
@@ -19345,6 +19585,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:political-organization-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:political-organization-establishment-count",
           "kind": "ranking"
@@ -19598,6 +19842,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:port-transport-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:port-transport-employee-count",
           "kind": "ranking"
@@ -24647,6 +24895,38 @@
       "themes": []
     },
     {
+      "metricKey": "secondary-industry-workers-age-65-over-male",
+      "pageId": null,
+      "title": "65歳以上・男性の第2次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F221301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F221301"
+        },
+        "derived": false,
+        "configHash": "9514147e0edb28f5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:secondary-industry-workers-age-65-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "security-workers-from2010",
       "pageId": "ranking:security-workers-from2010",
       "title": "保安職業従事者数",
@@ -25065,6 +25345,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:service-worker-average-age",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:service-worker-average-age",
           "kind": "ranking"
@@ -25857,6 +26141,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:silviculture-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:silviculture-employee-count",
           "kind": "ranking"
         }
@@ -25961,6 +26249,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:single-65-plus-spacious-housing-share",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:single-65-plus-spacious-housing-share",
           "kind": "ranking"
@@ -27400,6 +27692,38 @@
       "themes": []
     },
     {
+      "metricKey": "tertiary-industry-workers-age-15-64-female",
+      "pageId": null,
+      "title": "15～64歳・女性の第3次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F222202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F222202"
+        },
+        "derived": false,
+        "configHash": "a1f32d015eca74b2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tertiary-industry-workers-age-15-64-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "textile-machinery-manufacturing-employee-count",
       "pageId": null,
       "title": "繊維機械製造業の従業者数",
@@ -27426,6 +27750,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:textile-machinery-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:textile-machinery-manufacturing-employee-count",
           "kind": "ranking"
@@ -27721,6 +28049,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:transcription-copy-service-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:transcription-copy-service-employee-count",
           "kind": "ranking"
@@ -28463,6 +28795,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:value-added-per-worker-information-communication-census",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:value-added-per-worker-information-communication-census",
           "kind": "ranking"
         }
@@ -28496,6 +28832,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:veterinary-practice-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:veterinary-practice-establishment-count",
           "kind": "ranking"
@@ -28645,6 +28985,38 @@
       "themes": []
     },
     {
+      "metricKey": "volunteer-participation-rate-community-building-age-15-over-female",
+      "pageId": null,
+      "title": "15歳以上・女性のまちづくりのためのボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G643602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G643602"
+        },
+        "derived": false,
+        "configHash": "029dd76a4f3187dd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-community-building-age-15-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "waste-disposal-act-suspect-received-count",
       "pageId": null,
       "title": "廃棄物処理法違反で検察が受理した人員",
@@ -28715,6 +29087,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:watches-glasses-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:watches-glasses-retail-item-sales",
           "kind": "ranking"

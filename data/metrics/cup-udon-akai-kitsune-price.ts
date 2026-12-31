@@ -22,9 +22,7 @@ export const cupUdonAkaiKitsunePrice: MetricConfig = {
     "lastYear": 1997,
     "reason": "e-Stat のデータベースに、この品目・規格の1997年より後の県別の表が見当たらない（全国物価統計調査は2007年の調査が最後）"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 1997,
     "to": 1997

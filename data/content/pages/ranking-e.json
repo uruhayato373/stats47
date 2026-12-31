@@ -274,12 +274,44 @@
       "published": true
     },
     {
+      "id": "ranking:education-attainment-graduates-total-female",
+      "kind": "ranking",
+      "key": "education-attainment-graduates-total-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-graduates-total-female",
+      "published": false
+    },
+    {
+      "id": "ranking:education-attainment-graduates-total-male",
+      "kind": "ranking",
+      "key": "education-attainment-graduates-total-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-graduates-total-male",
+      "published": false
+    },
+    {
       "id": "ranking:education-attainment-high-school",
       "kind": "ranking",
       "key": "education-attainment-high-school",
       "title": "最終学歴人口",
       "href": "/ranking/education-attainment-high-school",
       "published": true
+    },
+    {
+      "id": "ranking:education-attainment-high-school-female",
+      "kind": "ranking",
+      "key": "education-attainment-high-school-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-high-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:education-attainment-high-school-male",
+      "kind": "ranking",
+      "key": "education-attainment-high-school-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-high-school-male",
+      "published": false
     },
     {
       "id": "ranking:education-attainment-junior-college",
@@ -290,12 +322,44 @@
       "published": true
     },
     {
+      "id": "ranking:education-attainment-junior-college-female",
+      "kind": "ranking",
+      "key": "education-attainment-junior-college-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-junior-college-female",
+      "published": false
+    },
+    {
+      "id": "ranking:education-attainment-junior-college-male",
+      "kind": "ranking",
+      "key": "education-attainment-junior-college-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-junior-college-male",
+      "published": false
+    },
+    {
       "id": "ranking:education-attainment-university",
       "kind": "ranking",
       "key": "education-attainment-university",
       "title": "最終学歴人口",
       "href": "/ranking/education-attainment-university",
       "published": true
+    },
+    {
+      "id": "ranking:education-attainment-university-female",
+      "kind": "ranking",
+      "key": "education-attainment-university-female",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-university-female",
+      "published": false
+    },
+    {
+      "id": "ranking:education-attainment-university-male",
+      "kind": "ranking",
+      "key": "education-attainment-university-male",
+      "title": "最終学歴人口",
+      "href": "/ranking/education-attainment-university-male",
+      "published": false
     },
     {
       "id": "ranking:education-board-civic-class-count",
@@ -1512,6 +1576,22 @@
       "title": "高齢単身世帯数（60歳以上の者1人）",
       "href": "/ranking/elderly-single-person-households",
       "published": true
+    },
+    {
+      "id": "ranking:elderly-single-person-households-female",
+      "kind": "ranking",
+      "key": "elderly-single-person-households-female",
+      "title": "60歳以上の者1人・女性の高齢単身世帯数",
+      "href": "/ranking/elderly-single-person-households-female",
+      "published": false
+    },
+    {
+      "id": "ranking:elderly-single-person-households-male",
+      "kind": "ranking",
+      "key": "elderly-single-person-households-male",
+      "title": "60歳以上の者1人・男性の高齢単身世帯数",
+      "href": "/ranking/elderly-single-person-households-male",
+      "published": false
     },
     {
       "id": "ranking:elderly-single-private-rental-rate",
@@ -3090,6 +3170,22 @@
       "published": true
     },
     {
+      "id": "ranking:elementary-school-pupils-public-female",
+      "kind": "ranking",
+      "key": "elementary-school-pupils-public-female",
+      "title": "小学校児童数",
+      "href": "/ranking/elementary-school-pupils-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:elementary-school-pupils-public-male",
+      "kind": "ranking",
+      "key": "elementary-school-pupils-public-male",
+      "title": "小学校児童数",
+      "href": "/ranking/elementary-school-pupils-public-male",
+      "published": false
+    },
+    {
       "id": "ranking:elementary-school-pupils-single-grade-public",
       "kind": "ranking",
       "key": "elementary-school-pupils-single-grade-public",
@@ -3466,6 +3562,70 @@
       "published": true
     },
     {
+      "id": "ranking:employed-absent-from-work-female",
+      "kind": "ranking",
+      "key": "employed-absent-from-work-female",
+      "title": "就業者数・休業者",
+      "href": "/ranking/employed-absent-from-work-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-absent-from-work-male",
+      "kind": "ranking",
+      "key": "employed-absent-from-work-male",
+      "title": "就業者数・休業者",
+      "href": "/ranking/employed-absent-from-work-male",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-besides-housework-female",
+      "kind": "ranking",
+      "key": "employed-besides-housework-female",
+      "title": "就業者数・家事のほか仕事",
+      "href": "/ranking/employed-besides-housework-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-besides-housework-male",
+      "kind": "ranking",
+      "key": "employed-besides-housework-male",
+      "title": "就業者数・家事のほか仕事",
+      "href": "/ranking/employed-besides-housework-male",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-besides-school-female",
+      "kind": "ranking",
+      "key": "employed-besides-school-female",
+      "title": "就業者数・通学のかたわら仕事",
+      "href": "/ranking/employed-besides-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-besides-school-male",
+      "kind": "ranking",
+      "key": "employed-besides-school-male",
+      "title": "就業者数・通学のかたわら仕事",
+      "href": "/ranking/employed-besides-school-male",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-mainly-working-female",
+      "kind": "ranking",
+      "key": "employed-mainly-working-female",
+      "title": "就業者数・主に仕事",
+      "href": "/ranking/employed-mainly-working-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-mainly-working-male",
+      "kind": "ranking",
+      "key": "employed-mainly-working-male",
+      "title": "就業者数・主に仕事",
+      "href": "/ranking/employed-mainly-working-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-outside-the-prefecture",
       "kind": "ranking",
       "key": "employed-outside-the-prefecture",
@@ -3674,6 +3834,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-agriculture-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-agriculture-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-agriculture-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-agriculture-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-agriculture-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-agriculture-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-by-workplace-agriculture-upto2005",
       "kind": "ranking",
       "key": "employed-persons-by-workplace-agriculture-upto2005",
@@ -3850,12 +4026,44 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-construction-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-construction-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-construction-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-construction-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-construction-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-construction-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-eating-lodging-upto2005",
       "kind": "ranking",
       "key": "employed-persons-eating-lodging-upto2005",
       "title": "就業者数（飲食店、宿泊業）",
       "href": "/ranking/employed-persons-eating-lodging-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-eating-lodging-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-eating-lodging-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-eating-lodging-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-eating-lodging-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-eating-lodging-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-eating-lodging-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-education-learning-support-from2010",
@@ -3872,6 +4080,22 @@
       "title": "就業者数（教育、学習支援業）",
       "href": "/ranking/employed-persons-education-learning-support-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-education-learning-support-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-education-learning-support-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-education-learning-support-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-education-learning-support-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-education-learning-support-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-education-learning-support-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-female",
@@ -4026,6 +4250,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-finance-insurance-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-finance-insurance-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-finance-insurance-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-finance-insurance-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-finance-insurance-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-finance-insurance-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-fishery-from2010",
       "kind": "ranking",
       "key": "employed-persons-fishery-from2010",
@@ -4042,12 +4282,44 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-fishery-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-fishery-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-fishery-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-fishery-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-fishery-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-fishery-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-forestry-upto2005",
       "kind": "ranking",
       "key": "employed-persons-forestry-upto2005",
       "title": "就業者数（林業）",
       "href": "/ranking/employed-persons-forestry-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-forestry-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-forestry-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-forestry-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-forestry-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-forestry-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-forestry-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-information-communication-from2010",
@@ -4064,6 +4336,22 @@
       "title": "就業者数（情報通信業）",
       "href": "/ranking/employed-persons-information-communication-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-information-communication-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-information-communication-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-information-communication-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-information-communication-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-information-communication-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-information-communication-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-living-related-entertainment-from2010",
@@ -4234,6 +4522,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-manufacturing-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-manufacturing-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-manufacturing-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-manufacturing-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-manufacturing-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-manufacturing-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-medical-welfare-from2010",
       "kind": "ranking",
       "key": "employed-persons-medical-welfare-from2010",
@@ -4250,6 +4554,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-medical-welfare-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-medical-welfare-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-medical-welfare-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-medical-welfare-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-medical-welfare-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-medical-welfare-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-mining-quarrying-from2010",
       "kind": "ranking",
       "key": "employed-persons-mining-quarrying-from2010",
@@ -4264,6 +4584,22 @@
       "title": "就業者数（鉱業）",
       "href": "/ranking/employed-persons-mining-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-mining-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-mining-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-mining-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-mining-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-mining-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-mining-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-on-leave",
@@ -4290,6 +4626,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-public-administration-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-public-administration-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-public-administration-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-public-administration-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-public-administration-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-public-administration-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-real-estate-leasing-from2010",
       "kind": "ranking",
       "key": "employed-persons-real-estate-leasing-from2010",
@@ -4304,6 +4656,22 @@
       "title": "就業者数（不動産業）",
       "href": "/ranking/employed-persons-real-estate-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-real-estate-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-real-estate-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-real-estate-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-real-estate-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-real-estate-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-real-estate-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-scientific-research-professional-from2010",
@@ -4330,12 +4698,44 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-services-nec-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-services-nec-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-services-nec-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-services-nec-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-services-nec-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-services-nec-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-services-upto2005",
       "kind": "ranking",
       "key": "employed-persons-services-upto2005",
       "title": "就業者数（サービス事業）",
       "href": "/ranking/employed-persons-services-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-services-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-services-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-services-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-services-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-services-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-services-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-transport-postal-from2010",
@@ -4354,6 +4754,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-transport-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-transport-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-transport-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-transport-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-transport-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-transport-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-unclassifiable-from2010",
       "kind": "ranking",
       "key": "employed-persons-unclassifiable-from2010",
@@ -4370,6 +4786,22 @@
       "published": true
     },
     {
+      "id": "ranking:employed-persons-unclassifiable-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-unclassifiable-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-unclassifiable-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-unclassifiable-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-unclassifiable-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-unclassifiable-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:employed-persons-utilities-from2010",
       "kind": "ranking",
       "key": "employed-persons-utilities-from2010",
@@ -4384,6 +4816,22 @@
       "title": "就業者数（電気・ガス・熱供給・水道業）",
       "href": "/ranking/employed-persons-utilities-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-utilities-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-utilities-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-utilities-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-utilities-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-utilities-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-utilities-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-while-studying",
@@ -4408,6 +4856,22 @@
       "title": "就業者数（卸売・小売業）",
       "href": "/ranking/employed-persons-wholesale-retail-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:employed-persons-wholesale-retail-upto2005-female",
+      "kind": "ranking",
+      "key": "employed-persons-wholesale-retail-upto2005-female",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-wholesale-retail-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employed-persons-wholesale-retail-upto2005-male",
+      "kind": "ranking",
+      "key": "employed-persons-wholesale-retail-upto2005-male",
+      "title": "就業者数",
+      "href": "/ranking/employed-persons-wholesale-retail-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:employed-persons-with-housework",
@@ -4594,6 +5058,22 @@
       "published": true
     },
     {
+      "id": "ranking:employees-continuous-employment-female",
+      "kind": "ranking",
+      "key": "employees-continuous-employment-female",
+      "title": "雇用者数",
+      "href": "/ranking/employees-continuous-employment-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-continuous-employment-male",
+      "kind": "ranking",
+      "key": "employees-continuous-employment-male",
+      "title": "雇用者数",
+      "href": "/ranking/employees-continuous-employment-male",
+      "published": false
+    },
+    {
       "id": "ranking:employees-economic-census-basic",
       "kind": "ranking",
       "key": "employees-economic-census-basic",
@@ -4658,6 +5138,14 @@
       "published": true
     },
     {
+      "id": "ranking:employees-female-census-upto2005",
+      "kind": "ranking",
+      "key": "employees-female-census-upto2005",
+      "title": "雇用者数",
+      "href": "/ranking/employees-female-census-upto2005",
+      "published": false
+    },
+    {
       "id": "ranking:employees-finance-insurance",
       "kind": "ranking",
       "key": "employees-finance-insurance",
@@ -4688,6 +5176,14 @@
       "title": "従業者数",
       "href": "/ranking/employees-local-government",
       "published": true
+    },
+    {
+      "id": "ranking:employees-male-census-upto2005",
+      "kind": "ranking",
+      "key": "employees-male-census-upto2005",
+      "title": "雇用者数",
+      "href": "/ranking/employees-male-census-upto2005",
+      "published": false
     },
     {
       "id": "ranking:employees-manufacturing",
@@ -4986,6 +5482,22 @@
       "published": true
     },
     {
+      "id": "ranking:employees-temporary-employment-female",
+      "kind": "ranking",
+      "key": "employees-temporary-employment-female",
+      "title": "雇用者数",
+      "href": "/ranking/employees-temporary-employment-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employees-temporary-employment-male",
+      "kind": "ranking",
+      "key": "employees-temporary-employment-male",
+      "title": "雇用者数",
+      "href": "/ranking/employees-temporary-employment-male",
+      "published": false
+    },
+    {
       "id": "ranking:employees-transport-postal",
       "kind": "ranking",
       "key": "employees-transport-postal",
@@ -5072,6 +5584,22 @@
       "title": "雇人のある業主数",
       "href": "/ranking/employers-with-employees",
       "published": true
+    },
+    {
+      "id": "ranking:employers-with-employees-female",
+      "kind": "ranking",
+      "key": "employers-with-employees-female",
+      "title": "女性の雇人のある業主数",
+      "href": "/ranking/employers-with-employees-female",
+      "published": false
+    },
+    {
+      "id": "ranking:employers-with-employees-male",
+      "kind": "ranking",
+      "key": "employers-with-employees-male",
+      "title": "男性の雇人のある業主数",
+      "href": "/ranking/employers-with-employees-male",
+      "published": false
     },
     {
       "id": "ranking:employment-agency-sales",
@@ -5506,6 +6034,22 @@
       "published": false
     },
     {
+      "id": "ranking:enrolled-in-school-population-female",
+      "kind": "ranking",
+      "key": "enrolled-in-school-population-female",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-in-school-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:enrolled-in-school-population-male",
+      "kind": "ranking",
+      "key": "enrolled-in-school-population-male",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-in-school-population-male",
+      "published": false
+    },
+    {
       "id": "ranking:enrolled-in-school-share-age-15-19",
       "kind": "ranking",
       "key": "enrolled-in-school-share-age-15-19",
@@ -5530,12 +6074,44 @@
       "published": true
     },
     {
+      "id": "ranking:enrolled-students-elementary-school-junior-high-school-female",
+      "kind": "ranking",
+      "key": "enrolled-students-elementary-school-junior-high-school-female",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-elementary-school-junior-high-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:enrolled-students-elementary-school-junior-high-school-male",
+      "kind": "ranking",
+      "key": "enrolled-students-elementary-school-junior-high-school-male",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-elementary-school-junior-high-school-male",
+      "published": false
+    },
+    {
       "id": "ranking:enrolled-students-high-school",
       "kind": "ranking",
       "key": "enrolled-students-high-school",
       "title": "在学者数",
       "href": "/ranking/enrolled-students-high-school",
       "published": true
+    },
+    {
+      "id": "ranking:enrolled-students-high-school-female",
+      "kind": "ranking",
+      "key": "enrolled-students-high-school-female",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-high-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:enrolled-students-high-school-male",
+      "kind": "ranking",
+      "key": "enrolled-students-high-school-male",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-high-school-male",
+      "published": false
     },
     {
       "id": "ranking:enrolled-students-junior-college-technical-college",
@@ -5546,12 +6122,44 @@
       "published": true
     },
     {
+      "id": "ranking:enrolled-students-junior-college-technical-college-female",
+      "kind": "ranking",
+      "key": "enrolled-students-junior-college-technical-college-female",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-junior-college-technical-college-female",
+      "published": false
+    },
+    {
+      "id": "ranking:enrolled-students-junior-college-technical-college-male",
+      "kind": "ranking",
+      "key": "enrolled-students-junior-college-technical-college-male",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-junior-college-technical-college-male",
+      "published": false
+    },
+    {
       "id": "ranking:enrolled-students-university-graduate-school",
       "kind": "ranking",
       "key": "enrolled-students-university-graduate-school",
       "title": "在学者数",
       "href": "/ranking/enrolled-students-university-graduate-school",
       "published": true
+    },
+    {
+      "id": "ranking:enrolled-students-university-graduate-school-female",
+      "kind": "ranking",
+      "key": "enrolled-students-university-graduate-school-female",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-university-graduate-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:enrolled-students-university-graduate-school-male",
+      "kind": "ranking",
+      "key": "enrolled-students-university-graduate-school-male",
+      "title": "在学者数",
+      "href": "/ranking/enrolled-students-university-graduate-school-male",
+      "published": false
     },
     {
       "id": "ranking:enterprise-net-value-added-all-industries",

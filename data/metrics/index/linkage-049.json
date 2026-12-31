@@ -2005,6 +2005,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:beverage-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:beverage-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -4661,6 +4665,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:commute-mode-car-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:commute-mode-car-share",
           "kind": "ranking"
         }
@@ -6006,6 +6014,38 @@
       "themes": []
     },
     {
+      "metricKey": "dual-income-households-child-under-18",
+      "pageId": null,
+      "title": "共働き世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F150103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F150103"
+        },
+        "derived": false,
+        "configHash": "25ff8eaf06061558"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dual-income-households-child-under-18",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "duvet-cover-price",
       "pageId": "ranking:duvet-cover-price",
       "title": "掛け布団カバーの価格",
@@ -6201,6 +6241,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:elderly-75plus-far-from-transit-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:elderly-75plus-far-from-transit-household-ratio",
           "kind": "ranking"
         }
@@ -6246,6 +6290,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-single-households-child-distant-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:elderly-single-households-child-distant-ratio",
           "kind": "ranking"
@@ -7045,6 +7093,38 @@
       "themes": []
     },
     {
+      "metricKey": "employed-persons-information-communication-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232202"
+        },
+        "derived": false,
+        "configHash": "862c256cdddf1027"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-information-communication-upto2005-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-living-related-entertainment-from2010",
       "pageId": "ranking:employed-persons-living-related-entertainment-from2010",
       "title": "就業者数（生活関連サービス業、娯楽業）",
@@ -7109,6 +7189,38 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-public-administration-upto2005",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employers-with-employees-female",
+      "pageId": null,
+      "title": "女性の雇人のある業主数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F240302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F240302"
+        },
+        "derived": false,
+        "configHash": "91096c807a2e4303"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employers-with-employees-female",
           "kind": "ranking"
         }
       ],
@@ -8198,6 +8310,38 @@
       "consumers": [
         {
           "pageId": "ranking:farmland-use-right-owner-cultivation-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-high-school-age-60-over-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910461"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910461"
+        },
+        "derived": false,
+        "configHash": "36f8aeb854a86093"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-high-school-age-60-over-male",
           "kind": "ranking"
         }
       ],
@@ -10198,6 +10342,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:foreign-population-sri-lanka",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:foreign-population-sri-lanka",
           "kind": "ranking"
@@ -12396,6 +12544,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:homeownership-rate-elderly-couple",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:homeownership-rate-elderly-couple",
           "kind": "ranking"
         }
@@ -13101,6 +13253,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:information-service-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:information-service-employee-count",
           "kind": "ranking"
@@ -13964,6 +14120,38 @@
       "themes": []
     },
     {
+      "metricKey": "junior-college-graduates-male",
+      "pageId": null,
+      "title": "男性の短期大学卒業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E650101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E650101"
+        },
+        "derived": false,
+        "configHash": "6443fbae7ff8aa4d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-graduates-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-high-school-returnee-students",
       "pageId": "ranking:junior-high-school-returnee-students",
       "title": "中学校帰国生徒数",
@@ -14358,6 +14546,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:lacquerware-maker-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:lacquerware-maker-establishments",
           "kind": "ranking"
@@ -16899,6 +17091,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:midwifery-nursing-service-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:midwifery-nursing-service-establishment-count",
           "kind": "ranking"
         }
@@ -17707,6 +17903,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-electricity-gas-water",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-electricity-gas-water",
           "kind": "ranking"
         }
@@ -17740,6 +17940,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-fresh-food",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-fresh-food",
           "kind": "ranking"
@@ -17819,6 +18023,38 @@
       "consumers": [
         {
           "pageId": "ranking:necktie-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "never-attended-school-population-female",
+      "pageId": null,
+      "title": "未就学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E930102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E930102"
+        },
+        "derived": false,
+        "configHash": "5e8db33af408b1fd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:never-attended-school-population-female",
           "kind": "ranking"
         }
       ],
@@ -17978,6 +18214,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:never-married-ratio-female-65-plus",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:never-married-ratio-female-65-plus",
           "kind": "ranking"
@@ -20370,6 +20610,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:photo-print-digital-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:photo-print-digital-price",
           "kind": "ranking"
         }
@@ -21329,6 +21573,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:pork-thigh-100g-special-sale-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:pork-thigh-100g-special-sale-price",
           "kind": "ranking"
@@ -24644,6 +24892,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:small-business-finance-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:small-business-finance-employee-count",
           "kind": "ranking"
         }
@@ -27304,6 +27556,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:tobacco-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:tobacco-retail-item-sales",
           "kind": "ranking"

@@ -21,9 +21,7 @@ export const fishingGuideOperatorCount: MetricConfig = {
     "lastYear": 2003,
     "reason": "e-Stat のデータベースに、この項目の2003年より後の都道府県別の表が無い"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2003,
     "to": 2003

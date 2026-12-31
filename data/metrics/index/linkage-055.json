@@ -972,6 +972,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:auxiliary-finance-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:auxiliary-finance-employee-count",
           "kind": "ranking"
         }
@@ -5219,6 +5223,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:community-hall-within-500m-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:community-hall-within-500m-household-ratio",
           "kind": "ranking"
         }
@@ -5366,6 +5374,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:convenience-store-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:convenience-store-employee-count",
           "kind": "ranking"
@@ -5658,6 +5670,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cosmetics-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cosmetics-manufacturing-employee-count",
           "kind": "ranking"
@@ -6433,6 +6449,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:dairy-products-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:dairy-products-retail-item-sales",
           "kind": "ranking"
         }
@@ -6470,6 +6490,38 @@
       "consumers": [
         {
           "pageId": "ranking:daytime-nighttime-population-ratio-age-20-24",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-10-14-female",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A420302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A420302"
+        },
+        "derived": false,
+        "configHash": "77dfe2d2b2e54be9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-10-14-female",
           "kind": "ranking"
         }
       ],
@@ -6891,6 +6943,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:disability-welfare-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:disability-welfare-establishment-count",
           "kind": "ranking"
         }
@@ -7000,6 +7056,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:dress-shirt-italy-france-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:dress-shirt-italy-france-price",
           "kind": "ranking"
@@ -7341,6 +7401,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:dvd-software-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:dvd-software-price",
           "kind": "ranking"
@@ -7933,6 +7997,38 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-female-age-85plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-medical-welfare-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232802"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232802"
+        },
+        "derived": false,
+        "configHash": "5970923229477d1d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-medical-welfare-upto2005-female",
           "kind": "ranking"
         }
       ],
@@ -9580,6 +9676,10 @@
         {
           "pageId": "blog:five-year-residence-same-address-rank-shift-prefecture-gap",
           "kind": "blog"
+        },
+        {
+          "pageId": "municipality-ranking:five-year-residence-other-prefecture",
+          "kind": "municipality-ranking"
         },
         {
           "pageId": "ranking:five-year-residence-other-prefecture",
@@ -11234,6 +11334,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:general-rental-leasing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:general-rental-leasing-employee-count",
           "kind": "ranking"
         }
@@ -11901,6 +12005,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:heavy-oil-wholesale-goods-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:heavy-oil-wholesale-goods-sales",
           "kind": "ranking"
@@ -15375,6 +15483,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:made-on-site-confectionery-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:made-on-site-confectionery-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -17019,6 +17131,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:musical-instrument-maker-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:musical-instrument-maker-workers",
           "kind": "ranking"
         }
@@ -18067,6 +18183,38 @@
       "themes": []
     },
     {
+      "metricKey": "non-workers-other-count-female",
+      "pageId": null,
+      "title": "女性の無業者数・その他",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F120802"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F120802"
+        },
+        "derived": false,
+        "configHash": "cc44a304fec3fb17"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-workers-other-count-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nonferrous-metal-wholesale-workers",
       "pageId": null,
       "title": "非鉄金属の卸売事業所で働く人の数",
@@ -18693,6 +18841,70 @@
       "themes": [
         "labor-wages"
       ]
+    },
+    {
+      "metricKey": "occupation-farm-forestry-fishery-employees-male",
+      "pageId": null,
+      "title": "農林漁業雇用者",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F130201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F130201"
+        },
+        "derived": false,
+        "configHash": "27961b7ce97b327f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:occupation-farm-forestry-fishery-employees-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-laborers-male",
+      "pageId": null,
+      "title": "労務作業者",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F131501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F131501"
+        },
+        "derived": false,
+        "configHash": "65b84fd4d8abd0df"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:occupation-laborers-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "online-shopping-reason-anytime-rate",
@@ -19918,6 +20130,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:plasma-tv-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:plasma-tv-price",
           "kind": "ranking"
         }
@@ -20294,7 +20510,43 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:pre-1981-wooden-dwelling-rate",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:pre-1981-wooden-dwelling-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-workers-age-15-64-male",
+      "pageId": null,
+      "title": "15～64歳・男性の第1次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F220201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F220201"
+        },
+        "derived": false,
+        "configHash": "a1f35fc45a8f32cf"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-industry-workers-age-15-64-male",
           "kind": "ranking"
         }
       ],
@@ -22328,6 +22580,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:secondhand-goods-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:secondhand-goods-retail-item-sales",
           "kind": "ranking"
         }
@@ -22449,6 +22705,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:seedlings-seeds-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:seedlings-seeds-retail-item-sales",
           "kind": "ranking"
@@ -22671,6 +22931,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:shipping-agent-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:shipping-agent-employee-count",
           "kind": "ranking"
@@ -23804,6 +24068,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:structural-metal-product-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:structural-metal-product-manufacturing-establishment-count",
           "kind": "ranking"
         }
@@ -24618,6 +24886,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:tofu-fish-paste-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:tofu-fish-paste-retail-item-sales",
           "kind": "ranking"
         }
@@ -25370,6 +25642,38 @@
       "themes": []
     },
     {
+      "metricKey": "university-students-national-male",
+      "pageId": null,
+      "title": "大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630211"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630211"
+        },
+        "derived": false,
+        "configHash": "027db5d4515fea3f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:university-students-national-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "unmarried-ratio-female-25-29",
       "pageId": "ranking:unmarried-ratio-female-25-29",
       "title": "未婚者割合",
@@ -26070,6 +26374,70 @@
         },
         {
           "pageId": "ranking:voluntary-car-insurance-rate-vehicle",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-nature-environment-age-10-over-female",
+      "pageId": null,
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G642502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G642502"
+        },
+        "derived": false,
+        "configHash": "8a49acdaedcef871"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-nature-environment-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-nature-environment-age-15-over",
+      "pageId": null,
+      "title": "自然や環境をまもるためのボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6438"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6438"
+        },
+        "derived": false,
+        "configHash": "94f91ca6741c77f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-nature-environment-age-15-over",
           "kind": "ranking"
         }
       ],
@@ -26834,6 +27202,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:womens-clothing-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:womens-clothing-retail-item-sales",
           "kind": "ranking"
         }
@@ -26968,6 +27340,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:yogurt-special-sale-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:yogurt-special-sale-price",
           "kind": "ranking"

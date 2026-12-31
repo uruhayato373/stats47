@@ -3666,6 +3666,14 @@
       "published": false
     },
     {
+      "id": "ranking:physical-disability-certificates-age-18-over",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-age-18-over",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-age-18-over",
+      "published": false
+    },
+    {
       "id": "ranking:physical-disability-certificates-hearing-balance",
       "kind": "ranking",
       "key": "physical-disability-certificates-hearing-balance",
@@ -3674,12 +3682,44 @@
       "published": true
     },
     {
+      "id": "ranking:physical-disability-certificates-hearing-balance-age-18-over",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-hearing-balance-age-18-over",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-hearing-balance-age-18-over",
+      "published": false
+    },
+    {
+      "id": "ranking:physical-disability-certificates-hearing-balance-age-under-18",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-hearing-balance-age-under-18",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-hearing-balance-age-under-18",
+      "published": false
+    },
+    {
       "id": "ranking:physical-disability-certificates-internal",
       "kind": "ranking",
       "key": "physical-disability-certificates-internal",
       "title": "身体障害者手帳交付数",
       "href": "/ranking/physical-disability-certificates-internal",
       "published": true
+    },
+    {
+      "id": "ranking:physical-disability-certificates-internal-age-18-over",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-internal-age-18-over",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-internal-age-18-over",
+      "published": false
+    },
+    {
+      "id": "ranking:physical-disability-certificates-internal-age-under-18",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-internal-age-under-18",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-internal-age-under-18",
+      "published": false
     },
     {
       "id": "ranking:physical-disability-certificates-issued",
@@ -3706,6 +3746,38 @@
       "published": true
     },
     {
+      "id": "ranking:physical-disability-certificates-limb-age-18-over",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-limb-age-18-over",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-limb-age-18-over",
+      "published": false
+    },
+    {
+      "id": "ranking:physical-disability-certificates-limb-age-under-18",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-limb-age-under-18",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-limb-age-under-18",
+      "published": false
+    },
+    {
+      "id": "ranking:physical-disability-certificates-speech-chewing-age-18-over",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-speech-chewing-age-18-over",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-speech-chewing-age-18-over",
+      "published": false
+    },
+    {
+      "id": "ranking:physical-disability-certificates-speech-chewing-age-under-18",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-speech-chewing-age-under-18",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-speech-chewing-age-under-18",
+      "published": false
+    },
+    {
       "id": "ranking:physical-disability-certificates-speech-mastication",
       "kind": "ranking",
       "key": "physical-disability-certificates-speech-mastication",
@@ -3728,6 +3800,22 @@
       "title": "身体障害者手帳交付数",
       "href": "/ranking/physical-disability-certificates-visual",
       "published": true
+    },
+    {
+      "id": "ranking:physical-disability-certificates-visual-age-18-over",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-visual-age-18-over",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-visual-age-18-over",
+      "published": false
+    },
+    {
+      "id": "ranking:physical-disability-certificates-visual-age-under-18",
+      "kind": "ranking",
+      "key": "physical-disability-certificates-visual-age-under-18",
+      "title": "身体障害者手帳交付数",
+      "href": "/ranking/physical-disability-certificates-visual-age-under-18",
+      "published": false
     },
     {
       "id": "ranking:physical-disability-participation-facility-count",
@@ -4975,6 +5063,22 @@
       "key": "pneumonia-death-rate",
       "title": "肺炎による死亡者数",
       "href": "/ranking/pneumonia-death-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:pneumonia-deaths-female",
+      "kind": "ranking",
+      "key": "pneumonia-deaths-female",
+      "title": "肺炎による死亡者数",
+      "href": "/ranking/pneumonia-deaths-female",
+      "published": false
+    },
+    {
+      "id": "ranking:pneumonia-deaths-male",
+      "kind": "ranking",
+      "key": "pneumonia-deaths-male",
+      "title": "肺炎による死亡者数",
+      "href": "/ranking/pneumonia-deaths-male",
       "published": false
     },
     {
@@ -7218,6 +7322,22 @@
       "published": true
     },
     {
+      "id": "ranking:population-not-working-or-studying-female",
+      "kind": "ranking",
+      "key": "population-not-working-or-studying-female",
+      "title": "女性の従業も通学もしていない人口",
+      "href": "/ranking/population-not-working-or-studying-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-not-working-or-studying-male",
+      "kind": "ranking",
+      "key": "population-not-working-or-studying-male",
+      "title": "男性の従業も通学もしていない人口",
+      "href": "/ranking/population-not-working-or-studying-male",
+      "published": false
+    },
+    {
       "id": "ranking:population-weighted-density",
       "kind": "ranking",
       "key": "population-weighted-density",
@@ -7232,6 +7352,22 @@
       "title": "自市区町村で従業・通学している人口",
       "href": "/ranking/population-working-studying-in-own-municipality",
       "published": true
+    },
+    {
+      "id": "ranking:population-working-studying-in-own-municipality-female",
+      "kind": "ranking",
+      "key": "population-working-studying-in-own-municipality-female",
+      "title": "女性の自市区町村で従業・通学している人口",
+      "href": "/ranking/population-working-studying-in-own-municipality-female",
+      "published": false
+    },
+    {
+      "id": "ranking:population-working-studying-in-own-municipality-male",
+      "kind": "ranking",
+      "key": "population-working-studying-in-own-municipality-male",
+      "title": "男性の自市区町村で従業・通学している人口",
+      "href": "/ranking/population-working-studying-in-own-municipality-male",
+      "published": false
     },
     {
       "id": "ranking:pork-belly-domestic-price",
@@ -9554,11 +9690,75 @@
       "published": true
     },
     {
+      "id": "ranking:primary-industry-workers-age-15-64",
+      "kind": "ranking",
+      "key": "primary-industry-workers-age-15-64",
+      "title": "15～64歳の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-age-15-64",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-age-15-64-female",
+      "kind": "ranking",
+      "key": "primary-industry-workers-age-15-64-female",
+      "title": "15～64歳・女性の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-age-15-64-male",
+      "kind": "ranking",
+      "key": "primary-industry-workers-age-15-64-male",
+      "title": "15～64歳・男性の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-age-65-over",
+      "kind": "ranking",
+      "key": "primary-industry-workers-age-65-over",
+      "title": "65歳以上の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-age-65-over",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-age-65-over-female",
+      "kind": "ranking",
+      "key": "primary-industry-workers-age-65-over-female",
+      "title": "65歳以上・女性の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-age-65-over-male",
+      "kind": "ranking",
+      "key": "primary-industry-workers-age-65-over-male",
+      "title": "65歳以上・男性の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:primary-industry-workers-aged-65-plus-share",
       "kind": "ranking",
       "key": "primary-industry-workers-aged-65-plus-share",
       "title": "農林漁業で働く人に占める65歳以上の割合",
       "href": "/ranking/primary-industry-workers-aged-65-plus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-female",
+      "kind": "ranking",
+      "key": "primary-industry-workers-female",
+      "title": "女性の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:primary-industry-workers-male",
+      "kind": "ranking",
+      "key": "primary-industry-workers-male",
+      "title": "男性の第1次産業就業者数",
+      "href": "/ranking/primary-industry-workers-male",
       "published": false
     },
     {
@@ -11746,6 +11946,22 @@
       "published": true
     },
     {
+      "id": "ranking:production-process-laborers-upto2005-female",
+      "kind": "ranking",
+      "key": "production-process-laborers-upto2005-female",
+      "title": "生産工程・労務作業者数",
+      "href": "/ranking/production-process-laborers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:production-process-laborers-upto2005-male",
+      "kind": "ranking",
+      "key": "production-process-laborers-upto2005-male",
+      "title": "生産工程・労務作業者数",
+      "href": "/ranking/production-process-laborers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:production-process-worker-rate",
       "kind": "ranking",
       "key": "production-process-worker-rate",
@@ -11872,6 +12088,22 @@
       "title": "専門的・技術的職業従事者数",
       "href": "/ranking/professional-technical-workers-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:professional-technical-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "professional-technical-workers-upto2005-female",
+      "title": "専門的・技術的職業従事者数",
+      "href": "/ranking/professional-technical-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:professional-technical-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "professional-technical-workers-upto2005-male",
+      "title": "専門的・技術的職業従事者数",
+      "href": "/ranking/professional-technical-workers-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:professional-telework-rate",

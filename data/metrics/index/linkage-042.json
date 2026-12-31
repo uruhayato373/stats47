@@ -68,6 +68,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:abrasive-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:abrasive-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -1888,6 +1892,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:average-age-male",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:average-age-male",
           "kind": "ranking"
@@ -5255,6 +5263,38 @@
       "themes": []
     },
     {
+      "metricKey": "death-accident-female",
+      "pageId": null,
+      "title": "不慮の事故による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911002"
+        },
+        "derived": false,
+        "configHash": "f24b84b2d75d5341"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:death-accident-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "delicatessen-bento-store-workers",
       "pageId": null,
       "title": "弁当・惣菜など料理品の小売店で働く人の数",
@@ -6415,6 +6455,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:elderly-single-households-child-nearby-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:elderly-single-households-child-nearby-ratio",
           "kind": "ranking"
         }
@@ -6830,6 +6874,38 @@
       "consumers": [
         {
           "pageId": "ranking:employed-persons-female-age-65-69",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-wholesale-retail-upto2005-male",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232401"
+        },
+        "derived": false,
+        "configHash": "e93e14897407434a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-wholesale-retail-upto2005-male",
           "kind": "ranking"
         }
       ],
@@ -7838,6 +7914,70 @@
       "themes": []
     },
     {
+      "metricKey": "final-education-population-junior-college-age-30-39",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910530"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910530"
+        },
+        "derived": false,
+        "configHash": "3d0d182b5cd90244"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-junior-college-age-30-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-junior-college-age-40-49",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910540"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910540"
+        },
+        "derived": false,
+        "configHash": "aca5950a99357b45"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-junior-college-age-40-49",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-pump-vehicle-count",
       "pageId": "ranking:fire-pump-vehicle-count",
       "title": "消防ポンプ自動車等現有数",
@@ -8307,6 +8447,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:five-or-more-person-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:five-or-more-person-household-ratio",
           "kind": "ranking"
         }
@@ -8537,6 +8681,38 @@
       "consumers": [
         {
           "pageId": "ranking:food-retail-stores-establishment-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "foreign-population-brazil-male",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A170701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A170701"
+        },
+        "derived": false,
+        "configHash": "382bf89377043630"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-population-brazil-male",
           "kind": "ranking"
         }
       ],
@@ -8946,6 +9122,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:general-machinery-repair-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:general-machinery-repair-establishment-count",
           "kind": "ranking"
@@ -17903,6 +18083,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:newly-opened-share-wholesale-retail-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:newly-opened-share-wholesale-retail-establishments",
           "kind": "ranking"
         }
@@ -18737,6 +18921,38 @@
       "themes": []
     },
     {
+      "metricKey": "nursery-school-completers",
+      "pageId": null,
+      "title": "保育所等修了者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J2508"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J2508"
+        },
+        "derived": false,
+        "configHash": "74cef86b9ebbeed4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nursery-school-completers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nursing-university-entrants",
       "pageId": null,
       "title": "看護系大学の入学者数",
@@ -18826,6 +19042,70 @@
         },
         {
           "pageId": "ranking:occupation-agriculture-forestry-fishery-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-professionals-female",
+      "pageId": null,
+      "title": "専門職業者",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F130702"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F130702"
+        },
+        "derived": false,
+        "configHash": "3ff15d168d97784d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:occupation-professionals-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-security-female",
+      "pageId": null,
+      "title": "保安職",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F131702"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F131702"
+        },
+        "derived": false,
+        "configHash": "1f7f88dd7f5e65be"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:occupation-security-female",
           "kind": "ranking"
         }
       ],
@@ -20352,6 +20632,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:port-transport-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:port-transport-establishment-count",
           "kind": "ranking"
         }
@@ -20436,6 +20720,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:precious-metal-jewelry-maker-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:precious-metal-jewelry-maker-establishments",
           "kind": "ranking"
         }
@@ -20501,6 +20789,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:pringles-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:pringles-price",
           "kind": "ranking"
@@ -23667,6 +23959,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:seven-or-more-person-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:seven-or-more-person-household-ratio",
           "kind": "ranking"
         }
@@ -25136,6 +25432,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:specialist-construction-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:specialist-construction-employee-count",
           "kind": "ranking"
@@ -27215,6 +27515,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:transcription-copy-service-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:transcription-copy-service-establishment-count",
           "kind": "ranking"
         }
@@ -27250,6 +27554,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:used-truck-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:used-truck-retail-item-sales",
           "kind": "ranking"
@@ -27291,6 +27599,38 @@
       "consumers": [
         {
           "pageId": "ranking:video-recorder-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-elderly-age-10-over-male",
+      "pageId": null,
+      "title": "10歳以上・男性の高齢者を対象としたボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G641901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G641901"
+        },
+        "derived": false,
+        "configHash": "5d16b33026b14dcb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-elderly-age-10-over-male",
           "kind": "ranking"
         }
       ],

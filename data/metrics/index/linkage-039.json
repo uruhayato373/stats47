@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "above-guided-housing-standard-households-single-under-65",
+      "pageId": null,
+      "title": "誘導居住水準以上の主世帯数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010108",
+          "filters": {
+            "cdCat01": "H3721"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010108",
+          "cdCat01": "H3721"
+        },
+        "derived": false,
+        "configHash": "7992116a73899f91"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:above-guided-housing-standard-households-single-under-65",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "active-job-opening-ratio",
       "pageId": "ranking:active-job-opening-ratio",
       "title": "有効求人倍率",
@@ -1206,6 +1238,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:auto-parts-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:auto-parts-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -1328,6 +1364,70 @@
         },
         {
           "pageId": "ranking:average-length-of-stay",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-time-housework-age-10-over-female",
+      "pageId": null,
+      "title": "家事の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M2402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M2402"
+        },
+        "derived": false,
+        "configHash": "78afe2aa6263c879"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-housework-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-time-nursing-care-age-10-over-female",
+      "pageId": null,
+      "title": "介護・看護の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M2502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M2502"
+        },
+        "derived": false,
+        "configHash": "8ca455e7a55cb0ac"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-nursing-care-age-10-over-female",
           "kind": "ranking"
         }
       ],
@@ -2004,6 +2104,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:below-minimum-floor-area-standard-ratio-public-rented",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:below-minimum-floor-area-standard-ratio-public-rented",
           "kind": "ranking"
@@ -4029,6 +4133,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:civil-and-building-general-contractor-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:civil-and-building-general-contractor-establishment-count",
           "kind": "ranking"
         }
@@ -4727,6 +4835,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:commute-time-60min-plus-worker-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:commute-time-60min-plus-worker-share",
           "kind": "ranking"
         }
@@ -4760,6 +4872,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:compact-digital-camera-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:compact-digital-camera-price",
           "kind": "ranking"
@@ -5631,6 +5747,38 @@
       "themes": []
     },
     {
+      "metricKey": "deaths-age-85-89-female",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A421802"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A421802"
+        },
+        "derived": false,
+        "configHash": "b4a36a2ac76f6dfd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-85-89-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deer-carcass-intake-weight",
       "pageId": null,
       "title": "食肉処理施設に運び込んだシカの重さ",
@@ -6229,6 +6377,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:detached-house-living-rate-elderly-couple",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:detached-house-living-rate-elderly-couple",
           "kind": "ranking"
         }
@@ -6702,6 +6854,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-households-child-distant-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:elderly-households-child-distant-ratio",
           "kind": "ranking"
@@ -7295,6 +7451,38 @@
       ]
     },
     {
+      "metricKey": "employed-persons-construction-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F231902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F231902"
+        },
+        "derived": false,
+        "configHash": "0200870ab8438201"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-construction-upto2005-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employed-persons-finance-insurance-upto2005",
       "pageId": "ranking:employed-persons-finance-insurance-upto2005",
       "title": "就業者数（金融・保険業）",
@@ -7469,6 +7657,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:employment-worker-dispatch-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:employment-worker-dispatch-establishment-count",
           "kind": "ranking"
@@ -8725,6 +8917,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:female-worker-share-manufacturing-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:female-worker-share-manufacturing-establishments",
           "kind": "ranking"
         }
@@ -8814,6 +9010,38 @@
       "consumers": [
         {
           "pageId": "ranking:fever-symptom-person-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-all-graduates-age-20-29-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910121"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910121"
+        },
+        "derived": false,
+        "configHash": "69e0d645218afb86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-all-graduates-age-20-29-male",
           "kind": "ranking"
         }
       ],
@@ -9265,6 +9493,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:fishing-guide-operator-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:fishing-guide-operator-count",
           "kind": "ranking"
@@ -10293,6 +10525,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:furniture-maker-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:furniture-maker-establishments",
           "kind": "ranking"
@@ -14826,6 +15062,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:long-established-establishment-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:long-established-establishment-share",
           "kind": "ranking"
         }
@@ -16219,6 +16459,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-durable-goods",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-durable-goods",
           "kind": "ranking"
         }
@@ -16252,6 +16496,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-public-services",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-public-services",
           "kind": "ranking"
@@ -18202,6 +18450,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:packing-service-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:packing-service-employee-count",
           "kind": "ranking"
@@ -21471,6 +21723,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:road-freight-transport-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:road-freight-transport-employee-count",
           "kind": "ranking"
         }
@@ -23312,6 +23568,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:specialty-restaurant-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:specialty-restaurant-establishments",
           "kind": "ranking"
@@ -25915,6 +26175,38 @@
       "themes": []
     },
     {
+      "metricKey": "travel-day-trip-participation-rate-age-15-over-female",
+      "pageId": null,
+      "title": "旅行・行楽行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G661002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G661002"
+        },
+        "derived": false,
+        "configHash": "f93c094c5b08bb67"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:travel-day-trip-participation-rate-age-15-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "travel-participation-rate-day-trip-female",
       "pageId": null,
       "title": "行楽行動者率",
@@ -26814,6 +27106,70 @@
       ]
     },
     {
+      "metricKey": "volunteer-participation-rate-elderly-age-15-over",
+      "pageId": null,
+      "title": "15歳以上の高齢者を対象としたボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6432"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6432"
+        },
+        "derived": false,
+        "configHash": "636e691466023c5f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-elderly-age-15-over",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-health-medical-age-10-over-female",
+      "pageId": null,
+      "title": "10歳以上・女性の健康や医療サービスに関係したボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G641802"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G641802"
+        },
+        "derived": false,
+        "configHash": "792399d274c44ee5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-health-medical-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "wheat-barley-output-national-share",
       "pageId": null,
       "title": "麦類の産出額の全国シェア",
@@ -27381,6 +27737,38 @@
       "consumers": [
         {
           "pageId": "ranking:womens-clothing-store-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "work-seekers-male",
+      "pageId": null,
+      "title": "男性の就業希望者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F410701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F410701"
+        },
+        "derived": false,
+        "configHash": "28c49d78d4fb4983"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:work-seekers-male",
           "kind": "ranking"
         }
       ],

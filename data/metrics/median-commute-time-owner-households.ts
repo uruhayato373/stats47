@@ -68,9 +68,7 @@ export const medianCommuteTimeOwnerHouseholds: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2003,

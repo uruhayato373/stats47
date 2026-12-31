@@ -29,9 +29,7 @@ export const elderlyHouseholdDetail: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "entities": [
-    "prefecture",
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2018,

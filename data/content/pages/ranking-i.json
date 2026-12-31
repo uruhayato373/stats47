@@ -2442,6 +2442,22 @@
       "published": true
     },
     {
+      "id": "ranking:inflow-population-from-other-prefectures-female",
+      "kind": "ranking",
+      "key": "inflow-population-from-other-prefectures-female",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-from-other-prefectures-female",
+      "published": false
+    },
+    {
+      "id": "ranking:inflow-population-from-other-prefectures-male",
+      "kind": "ranking",
+      "key": "inflow-population-from-other-prefectures-male",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-from-other-prefectures-male",
+      "published": false
+    },
+    {
       "id": "ranking:inflow-population-ratio",
       "kind": "ranking",
       "key": "inflow-population-ratio",
@@ -2456,6 +2472,22 @@
       "title": "流入人口",
       "href": "/ranking/inflow-population-within-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:inflow-population-within-prefecture-female",
+      "kind": "ranking",
+      "key": "inflow-population-within-prefecture-female",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-within-prefecture-female",
+      "published": false
+    },
+    {
+      "id": "ranking:inflow-population-within-prefecture-male",
+      "kind": "ranking",
+      "key": "inflow-population-within-prefecture-male",
+      "title": "流入人口",
+      "href": "/ranking/inflow-population-within-prefecture-male",
+      "published": false
     },
     {
       "id": "ranking:influenza-cumulative-reports-per-sentinel",
@@ -4280,6 +4312,22 @@
       "title": "インターネットの利用行動者率",
       "href": "/ranking/internet-usage-rate-10plus",
       "published": true
+    },
+    {
+      "id": "ranking:internet-usage-rate-10plus-female",
+      "kind": "ranking",
+      "key": "internet-usage-rate-10plus-female",
+      "title": "インターネットの利用行動者率",
+      "href": "/ranking/internet-usage-rate-10plus-female",
+      "published": false
+    },
+    {
+      "id": "ranking:internet-usage-rate-10plus-male",
+      "kind": "ranking",
+      "key": "internet-usage-rate-10plus-male",
+      "title": "インターネットの利用行動者率",
+      "href": "/ranking/internet-usage-rate-10plus-male",
+      "published": false
     },
     {
       "id": "ranking:internet-usage-rate-6plus",

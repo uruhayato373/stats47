@@ -38,9 +38,7 @@ export const salmon100gPrice: MetricConfig = {
     "lastYear": 2007,
     "reason": "全国物価統計調査は2007年の調査を最後に終わり、小売物価統計調査に統合された"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       1997,

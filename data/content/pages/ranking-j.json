@@ -1954,12 +1954,44 @@
       "published": true
     },
     {
+      "id": "ranking:job-change-seekers-female",
+      "kind": "ranking",
+      "key": "job-change-seekers-female",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-female",
+      "published": false
+    },
+    {
       "id": "ranking:job-change-seekers-job-hunting",
       "kind": "ranking",
       "key": "job-change-seekers-job-hunting",
       "title": "転職希望者数",
       "href": "/ranking/job-change-seekers-job-hunting",
       "published": true
+    },
+    {
+      "id": "ranking:job-change-seekers-job-hunting-female",
+      "kind": "ranking",
+      "key": "job-change-seekers-job-hunting-female",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-job-hunting-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-seekers-job-hunting-male",
+      "kind": "ranking",
+      "key": "job-change-seekers-job-hunting-male",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-job-hunting-male",
+      "published": false
+    },
+    {
+      "id": "ranking:job-change-seekers-male",
+      "kind": "ranking",
+      "key": "job-change-seekers-male",
+      "title": "転職希望者数",
+      "href": "/ranking/job-change-seekers-male",
+      "published": false
     },
     {
       "id": "ranking:job-change-wish-rate",
@@ -2066,12 +2098,44 @@
       "published": true
     },
     {
+      "id": "ranking:job-changers-employment-structure-survey-female",
+      "kind": "ranking",
+      "key": "job-changers-employment-structure-survey-female",
+      "title": "女性の転職者数",
+      "href": "/ranking/job-changers-employment-structure-survey-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-changers-employment-structure-survey-male",
+      "kind": "ranking",
+      "key": "job-changers-employment-structure-survey-male",
+      "title": "男性の転職者数",
+      "href": "/ranking/job-changers-employment-structure-survey-male",
+      "published": false
+    },
+    {
       "id": "ranking:job-leavers",
       "kind": "ranking",
       "key": "job-leavers",
       "title": "離職者数",
       "href": "/ranking/job-leavers",
       "published": true
+    },
+    {
+      "id": "ranking:job-leavers-female",
+      "kind": "ranking",
+      "key": "job-leavers-female",
+      "title": "女性の離職者数",
+      "href": "/ranking/job-leavers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-leavers-male",
+      "kind": "ranking",
+      "key": "job-leavers-male",
+      "title": "男性の離職者数",
+      "href": "/ranking/job-leavers-male",
+      "published": false
     },
     {
       "id": "ranking:job-leaving-reason-bankruptcy-layoff-rate",
@@ -2200,6 +2264,22 @@
       "title": "就職件数（一般）",
       "href": "/ranking/job-placements-general-annual-total",
       "published": true
+    },
+    {
+      "id": "ranking:job-placements-general-annual-total-female",
+      "kind": "ranking",
+      "key": "job-placements-general-annual-total-female",
+      "title": "就職件数",
+      "href": "/ranking/job-placements-general-annual-total-female",
+      "published": false
+    },
+    {
+      "id": "ranking:job-placements-general-annual-total-male",
+      "kind": "ranking",
+      "key": "job-placements-general-annual-total-male",
+      "title": "就職件数",
+      "href": "/ranking/job-placements-general-annual-total-male",
+      "published": false
     },
     {
       "id": "ranking:job-separation-count",
@@ -2626,6 +2706,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-college-and-university-entrants-female",
+      "kind": "ranking",
+      "key": "junior-college-and-university-entrants-female",
+      "title": "女性の短期大学・大学入学者数",
+      "href": "/ranking/junior-college-and-university-entrants-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-and-university-entrants-male",
+      "kind": "ranking",
+      "key": "junior-college-and-university-entrants-male",
+      "title": "男性の短期大学・大学入学者数",
+      "href": "/ranking/junior-college-and-university-entrants-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-capacity-index",
       "kind": "ranking",
       "key": "junior-college-capacity-index",
@@ -2674,12 +2770,28 @@
       "published": true
     },
     {
+      "id": "ranking:junior-college-entrants-female",
+      "kind": "ranking",
+      "key": "junior-college-entrants-female",
+      "title": "女性の短期大学入学者数",
+      "href": "/ranking/junior-college-entrants-female",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-entrants-from-in-prefecture-high-school",
       "kind": "ranking",
       "key": "junior-college-entrants-from-in-prefecture-high-school",
       "title": "当該県の高校出身者である短期大学入学者数",
       "href": "/ranking/junior-college-entrants-from-in-prefecture-high-school",
       "published": true
+    },
+    {
+      "id": "ranking:junior-college-entrants-male",
+      "kind": "ranking",
+      "key": "junior-college-entrants-male",
+      "title": "男性の短期大学入学者数",
+      "href": "/ranking/junior-college-entrants-male",
+      "published": false
     },
     {
       "id": "ranking:junior-college-graduate-share-female",
@@ -2706,12 +2818,36 @@
       "published": true
     },
     {
+      "id": "ranking:junior-college-graduates-advancing-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-advancing-female",
+      "title": "女性の短期大学卒業者のうち進学者数",
+      "href": "/ranking/junior-college-graduates-advancing-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-advancing-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-advancing-male",
+      "title": "男性の短期大学卒業者のうち進学者数",
+      "href": "/ranking/junior-college-graduates-advancing-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-graduates-employed",
       "kind": "ranking",
       "key": "junior-college-graduates-employed",
       "title": "短期大学卒業者のうち就職者数",
       "href": "/ranking/junior-college-graduates-employed",
       "published": true
+    },
+    {
+      "id": "ranking:junior-college-graduates-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-female",
+      "title": "女性の短期大学卒業者数",
+      "href": "/ranking/junior-college-graduates-female",
+      "published": false
     },
     {
       "id": "ranking:junior-college-graduates-further-study-rate",
@@ -2722,12 +2858,52 @@
       "published": false
     },
     {
+      "id": "ranking:junior-college-graduates-hired-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-hired-female",
+      "title": "女性の短期大学卒業者のうち就職者数",
+      "href": "/ranking/junior-college-graduates-hired-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-hired-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-hired-male",
+      "title": "男性の短期大学卒業者のうち就職者数",
+      "href": "/ranking/junior-college-graduates-hired-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-graduates-homemaker-or-undecided",
       "kind": "ranking",
       "key": "junior-college-graduates-homemaker-or-undecided",
       "title": "短期大学卒業者のうち家事手伝い・進路未定者数",
       "href": "/ranking/junior-college-graduates-homemaker-or-undecided",
       "published": true
+    },
+    {
+      "id": "ranking:junior-college-graduates-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-male",
+      "title": "男性の短期大学卒業者数",
+      "href": "/ranking/junior-college-graduates-male",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-undecided-female",
+      "kind": "ranking",
+      "key": "junior-college-graduates-undecided-female",
+      "title": "女性の短期大学卒業者のうち家事手伝い・進路未定者数",
+      "href": "/ranking/junior-college-graduates-undecided-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-graduates-undecided-male",
+      "kind": "ranking",
+      "key": "junior-college-graduates-undecided-male",
+      "title": "男性の短期大学卒業者のうち家事手伝い・進路未定者数",
+      "href": "/ranking/junior-college-graduates-undecided-male",
+      "published": false
     },
     {
       "id": "ranking:junior-college-new-graduates-unemployment-rate",
@@ -2770,6 +2946,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-college-students-private-female",
+      "kind": "ranking",
+      "key": "junior-college-students-private-female",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-private-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-students-private-male",
+      "kind": "ranking",
+      "key": "junior-college-students-private-male",
+      "title": "短期大学学生数",
+      "href": "/ranking/junior-college-students-private-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-students-public",
       "kind": "ranking",
       "key": "junior-college-students-public",
@@ -2784,6 +2976,22 @@
       "title": "短期大学教員数",
       "href": "/ranking/junior-college-teachers",
       "published": true
+    },
+    {
+      "id": "ranking:junior-college-teachers-female",
+      "kind": "ranking",
+      "key": "junior-college-teachers-female",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-college-teachers-male",
+      "kind": "ranking",
+      "key": "junior-college-teachers-male",
+      "title": "短期大学教員数",
+      "href": "/ranking/junior-college-teachers-male",
+      "published": false
     },
     {
       "id": "ranking:junior-college-teachers-private",
@@ -2951,6 +3159,30 @@
       "key": "junior-high-graduates-to-technical-college-share",
       "title": "中学卒業後に高専へ進む人の割合",
       "href": "/ranking/junior-high-graduates-to-technical-college-share",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-new-graduates-employed",
+      "kind": "ranking",
+      "key": "junior-high-new-graduates-employed",
+      "title": "新規学卒者就職者数",
+      "href": "/ranking/junior-high-new-graduates-employed",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-new-graduates-job-openings",
+      "kind": "ranking",
+      "key": "junior-high-new-graduates-job-openings",
+      "title": "新規学卒者求人数",
+      "href": "/ranking/junior-high-new-graduates-job-openings",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-new-graduates-job-seekers",
+      "kind": "ranking",
+      "key": "junior-high-new-graduates-job-seekers",
+      "title": "新規学卒者求職者数",
+      "href": "/ranking/junior-high-new-graduates-job-seekers",
       "published": false
     },
     {
@@ -3330,6 +3562,22 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-graduates-employed-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-employed-female",
+      "title": "女性の中学校卒業者のうち就職者数",
+      "href": "/ranking/junior-high-school-graduates-employed-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-employed-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-employed-male",
+      "title": "男性の中学校卒業者のうち就職者数",
+      "href": "/ranking/junior-high-school-graduates-employed-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-graduates-entering-vocational-school",
       "kind": "ranking",
       "key": "junior-high-school-graduates-entering-vocational-school",
@@ -3338,12 +3586,44 @@
       "published": true
     },
     {
+      "id": "ranking:junior-high-school-graduates-entering-vocational-school-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-entering-vocational-school-female",
+      "title": "女性の中学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/junior-high-school-graduates-entering-vocational-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-entering-vocational-school-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-entering-vocational-school-male",
+      "title": "男性の中学校卒業者のうち専修学校等入学者数",
+      "href": "/ranking/junior-high-school-graduates-entering-vocational-school-male",
+      "published": false
+    },
+    {
       "id": "ranking:junior-high-school-graduates-wishing-to-advance",
       "kind": "ranking",
       "key": "junior-high-school-graduates-wishing-to-advance",
       "title": "中学校卒業者の進学希望者数",
       "href": "/ranking/junior-high-school-graduates-wishing-to-advance",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-wishing-to-advance-female",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-wishing-to-advance-female",
+      "title": "女性の中学校卒業者の進学希望者数",
+      "href": "/ranking/junior-high-school-graduates-wishing-to-advance-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-graduates-wishing-to-advance-male",
+      "kind": "ranking",
+      "key": "junior-high-school-graduates-wishing-to-advance-male",
+      "title": "男性の中学校卒業者の進学希望者数",
+      "href": "/ranking/junior-high-school-graduates-wishing-to-advance-male",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-gymnasium-count",
@@ -3680,6 +3960,22 @@
       "title": "中学校生徒数",
       "href": "/ranking/junior-high-school-students-public",
       "published": true
+    },
+    {
+      "id": "ranking:junior-high-school-students-public-female",
+      "kind": "ranking",
+      "key": "junior-high-school-students-public-female",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:junior-high-school-students-public-male",
+      "kind": "ranking",
+      "key": "junior-high-school-students-public-male",
+      "title": "中学校生徒数",
+      "href": "/ranking/junior-high-school-students-public-male",
+      "published": false
     },
     {
       "id": "ranking:junior-high-school-students-single-grade-public",

@@ -19,9 +19,7 @@ export const prefabRcHousingStarts: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0003114543"
   },
   "surveyId": "housing-starts-statistics",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2011,
     "to": 2024

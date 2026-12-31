@@ -22,9 +22,7 @@ export const detergentRetailGoodsSellerCount: MetricConfig = {
     "lastYear": 2014,
     "reason": "e-Stat のデータベースに、2014年より後の商業統計調査の県別の表が無い"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2014,
     "to": 2014

@@ -74,6 +74,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:advertising-industry-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:advertising-industry-employee-count",
           "kind": "ranking"
         }
@@ -928,6 +932,38 @@
       "themes": []
     },
     {
+      "metricKey": "average-time-primary-activities-age-10-over-male",
+      "pageId": null,
+      "title": "1次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M1001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M1001"
+        },
+        "derived": false,
+        "configHash": "731728980d16266b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-primary-activities-age-10-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-weight-age-9-male",
       "pageId": "ranking:average-weight-age-9-male",
       "title": "平均体重",
@@ -1443,6 +1479,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:bedding-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:bedding-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -1631,6 +1671,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:below-minimum-floor-area-standard-ratio-private-rented",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:below-minimum-floor-area-standard-ratio-private-rented",
           "kind": "ranking"
         }
@@ -1703,6 +1747,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:bookbinding-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:bookbinding-establishment-count",
           "kind": "ranking"
@@ -2060,6 +2108,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:carpet-curtain-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:carpet-curtain-retail-item-sales",
           "kind": "ranking"
@@ -3141,6 +3193,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:chocolate-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:chocolate-price",
           "kind": "ranking"
@@ -5113,6 +5169,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:desktop-pc-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:desktop-pc-price",
           "kind": "ranking"
         }
@@ -6687,6 +6747,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:farm-machinery-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:farm-machinery-retail-item-sales",
           "kind": "ranking"
         }
@@ -7728,6 +7792,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:fishing-guide-boat-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:fishing-guide-boat-count",
           "kind": "ranking"
         }
@@ -7847,6 +7915,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:fittings-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:fittings-retail-item-sales",
           "kind": "ranking"
@@ -8135,6 +8207,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:foreign-population-australia",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:foreign-population-australia",
           "kind": "ranking"
@@ -8978,6 +9054,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:gasoline-full-service-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:gasoline-full-service-price",
           "kind": "ranking"
         }
@@ -9260,6 +9340,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:heavy-oil-wholesale-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:heavy-oil-wholesale-goods-seller-count",
           "kind": "ranking"
@@ -12091,6 +12175,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:labor-force-participation-rate",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:labor-force-participation-rate",
           "kind": "ranking"
         }
@@ -12601,6 +12689,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:liquid-seasoning-210g-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:liquid-seasoning-210g-price",
           "kind": "ranking"
         }
@@ -12822,6 +12914,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:management-consulting-holding-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:management-consulting-holding-employee-count",
           "kind": "ranking"
@@ -14776,6 +14872,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-personal-care-goods",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-personal-care-goods",
           "kind": "ranking"
         }
@@ -14809,6 +14909,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-transport",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-transport",
           "kind": "ranking"
@@ -15262,6 +15366,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:never-married-ratio-female-50-54",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:never-married-ratio-female-50-54",
           "kind": "ranking"
@@ -15953,6 +16061,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:other-services-employed-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:other-services-employed-ratio",
           "kind": "ranking"
         }
@@ -15994,6 +16106,70 @@
         },
         {
           "pageId": "ranking:overseas-travel-annual-participation-rate-15plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "overseas-travel-participation-rate-age-10-over-male",
+      "pageId": null,
+      "title": "海外旅行行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G660501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G660501"
+        },
+        "derived": false,
+        "configHash": "687c984d51fd4666"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:overseas-travel-participation-rate-age-10-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "overtime-hours-worked-female-upto2019",
+      "pageId": null,
+      "title": "超過実労働時間数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F610202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F610202"
+        },
+        "derived": false,
+        "configHash": "689e76a04c6c8923"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:overtime-hours-worked-female-upto2019",
           "kind": "ranking"
         }
       ],
@@ -16610,6 +16786,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:potting-soil-14l-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:potting-soil-14l-price",
           "kind": "ranking"
@@ -17716,6 +17896,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:real-estate-sales-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:real-estate-sales-employee-count",
           "kind": "ranking"
         }
@@ -17844,6 +18028,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:rented-home-monthly-rent",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:rented-home-monthly-rent",
           "kind": "ranking"
@@ -21027,6 +21215,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:telecom-installation-work-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:telecom-installation-work-establishment-count",
           "kind": "ranking"
         }
@@ -21961,6 +22153,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:underwear-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:underwear-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -22044,6 +22240,38 @@
       "consumers": [
         {
           "pageId": "ranking:union-health-insurance-insured-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "university-graduate-count-male",
+      "pageId": null,
+      "title": "男性の大学卒業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E650201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E650201"
+        },
+        "derived": false,
+        "configHash": "f125a85d85834472"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:university-graduate-count-male",
           "kind": "ranking"
         }
       ],
@@ -22191,6 +22419,70 @@
         },
         {
           "pageId": "ranking:volunteer-activity-annual-participation-rate-15plus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-disabled-age-10-over-female",
+      "pageId": null,
+      "title": "10歳以上・女性の障害者を対象としたボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G642002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G642002"
+        },
+        "derived": false,
+        "configHash": "0d9a478b9d5806e4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-disabled-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-disaster-age-10-over-female",
+      "pageId": null,
+      "title": "10歳以上・女性の災害に関係したボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G642602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G642602"
+        },
+        "derived": false,
+        "configHash": "01e5d08d512f2cca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-disaster-age-10-over-female",
           "kind": "ranking"
         }
       ],
@@ -23389,6 +23681,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:workers-per-establishment-construction",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:workers-per-establishment-construction",
           "kind": "ranking"

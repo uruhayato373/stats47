@@ -2,7 +2,7 @@ import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
 import type { MetricConfig } from '../../packages/data-configs/src/types';
 
 export const fiveYearResidenceSameAddress: MetricConfig = {
-  entities: ['prefecture'],
+  entities: ['prefecture', 'city'],
   yearFormat: 'calendar',
   display: {
     conversionFactor: 1,

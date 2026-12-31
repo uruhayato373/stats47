@@ -292,6 +292,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:age-20-24-male-moved-out-of-prefecture-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:age-20-24-male-moved-out-of-prefecture-share",
           "kind": "ranking"
         }
@@ -788,6 +792,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:auto-parts-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:auto-parts-retail-item-sales",
           "kind": "ranking"
@@ -1598,6 +1606,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:bar-soap-wholesale-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:bar-soap-wholesale-goods-seller-count",
           "kind": "ranking"
@@ -4588,6 +4600,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:data-processing-service-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:data-processing-service-establishment-count",
           "kind": "ranking"
         }
@@ -4621,6 +4637,70 @@
       "consumers": [
         {
           "pageId": "ranking:death-count-age-0-4",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-40-44-female",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A420902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A420902"
+        },
+        "derived": false,
+        "configHash": "d2756bf052eefb5b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-40-44-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-digestive-diseases-male",
+      "pageId": null,
+      "title": "男性の消化器系の疾患による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911701"
+        },
+        "derived": false,
+        "configHash": "53070ffe7fc49dbd"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-digestive-diseases-male",
           "kind": "ranking"
         }
       ],
@@ -5039,6 +5119,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:dried-food-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:dried-food-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -5378,6 +5462,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:electronic-component-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:electronic-component-manufacturing-employee-count",
           "kind": "ranking"
@@ -6129,6 +6217,70 @@
       "themes": [
         "local-economy"
       ]
+    },
+    {
+      "metricKey": "employed-persons-agriculture-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F231502"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F231502"
+        },
+        "derived": false,
+        "configHash": "3f30d076800abd65"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-agriculture-upto2005-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "employed-persons-transport-upto2005-female",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232302"
+        },
+        "derived": false,
+        "configHash": "f8fd8f5d271136b6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-transport-upto2005-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "fabricated-metal-manufacturing-capital-investment",
@@ -7726,6 +7878,70 @@
       "themes": []
     },
     {
+      "metricKey": "final-education-population-junior-college-age-20-29-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910521"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910521"
+        },
+        "derived": false,
+        "configHash": "3f5a6ed9f62b23ca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-junior-college-age-20-29-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-university-age-40-49-female",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910642"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910642"
+        },
+        "derived": false,
+        "configHash": "e3da3383d15ff288"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-university-age-40-49-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "financial-agency-employee-count",
       "pageId": null,
       "title": "銀行などの金融代理業の従業者数",
@@ -7752,6 +7968,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:financial-agency-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:financial-agency-employee-count",
           "kind": "ranking"
@@ -9771,6 +9991,38 @@
       "themes": []
     },
     {
+      "metricKey": "general-workers-age-55-over-upto2019",
+      "pageId": null,
+      "title": "一般労働者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F341202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F341202"
+        },
+        "derived": false,
+        "configHash": "a06a0f09ce89e906"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:general-workers-age-55-over-upto2019",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gizzard-shad-fishery-output-value",
       "pageId": null,
       "title": "このしろの漁業産出額",
@@ -10970,6 +11222,70 @@
       "consumers": [
         {
           "pageId": "ranking:high-elevation-500m-rural-settlement-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "high-school-graduates-hired-within-prefecture-male",
+      "pageId": null,
+      "title": "男性の高等学校卒業者の就職者のうち県内就職者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E460411"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E460411"
+        },
+        "derived": false,
+        "configHash": "109bbc319f8bedde"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-graduates-hired-within-prefecture-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "high-school-students-part-time-course-female",
+      "pageId": null,
+      "title": "高等学校生徒数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E450122"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E450122"
+        },
+        "derived": false,
+        "configHash": "b7d83d95ac0758b2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-students-part-time-course-female",
           "kind": "ranking"
         }
       ],
@@ -14004,6 +14320,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:liquid-hair-styling-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:liquid-hair-styling-price",
           "kind": "ranking"
         }
@@ -16160,6 +16480,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-fruit",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-fruit",
           "kind": "ranking"
         }
@@ -16476,6 +16800,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:non-residential-property-leasing-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:non-residential-property-leasing-establishment-count",
           "kind": "ranking"
@@ -16896,6 +17224,38 @@
       "consumers": [
         {
           "pageId": "ranking:other-salted-dried-fish-consumption-expenditure",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "overtime-hours-worked-male",
+      "pageId": null,
+      "title": "超過実労働時間数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F610205"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F610205"
+        },
+        "derived": false,
+        "configHash": "9cb9950325d15908"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:overtime-hours-worked-male",
           "kind": "ranking"
         }
       ],
@@ -18060,6 +18420,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:precious-metal-jewelry-maker-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:precious-metal-jewelry-maker-workers",
           "kind": "ranking"
         }
@@ -18313,6 +18677,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:prescription-drug-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:prescription-drug-retail-goods-seller-count",
           "kind": "ranking"
@@ -19878,6 +20246,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:rented-home-rent-30-plus-tatami",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:rented-home-rent-30-plus-tatami",
           "kind": "ranking"
         }
@@ -20128,6 +20500,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:rubber-belt-hose-industrial-rubber-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:rubber-belt-hose-industrial-rubber-manufacturing-establishment-count",
           "kind": "ranking"
@@ -20568,6 +20944,38 @@
       "consumers": [
         {
           "pageId": "ranking:safety-protective-equipment-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "scheduled-cash-earnings-age-55-59-male",
+      "pageId": null,
+      "title": "所定内給与額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F620213"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F620213"
+        },
+        "derived": false,
+        "configHash": "1d41bff956bd0282"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:scheduled-cash-earnings-age-55-59-male",
           "kind": "ranking"
         }
       ],
@@ -21682,6 +22090,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:soba-udon-shop-workers",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:soba-udon-shop-workers",
           "kind": "ranking"
@@ -24569,6 +24981,70 @@
       "themes": []
     },
     {
+      "metricKey": "volunteer-participation-rate-children-age-15-over-female",
+      "pageId": null,
+      "title": "15歳以上・女性の子供を対象としたボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G643402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G643402"
+        },
+        "derived": false,
+        "configHash": "07ad0cf07817fa23"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-children-age-15-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-international-female",
+      "pageId": null,
+      "title": "国際協力に関係したボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G642802"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G642802"
+        },
+        "derived": false,
+        "configHash": "57048a133be8e9bc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-international-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "washi-paper-maker-workers",
       "pageId": null,
       "title": "手すき和紙の工房で働く人の数",
@@ -25772,6 +26248,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:workers-per-establishment-manufacturing",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:workers-per-establishment-manufacturing",
           "kind": "ranking"

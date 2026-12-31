@@ -1874,11 +1874,75 @@
       "published": true
     },
     {
+      "id": "ranking:tertiary-industry-workers-age-15-64",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-15-64",
+      "title": "15～64歳の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-15-64",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-15-64-female",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-15-64-female",
+      "title": "15～64歳・女性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-15-64-male",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-15-64-male",
+      "title": "15～64歳・男性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-65-over",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-65-over",
+      "title": "65歳以上の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-65-over",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-65-over-female",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-65-over-female",
+      "title": "65歳以上・女性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-age-65-over-male",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-age-65-over-male",
+      "title": "65歳以上・男性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:tertiary-industry-workers-aged-65-plus-share",
       "kind": "ranking",
       "key": "tertiary-industry-workers-aged-65-plus-share",
       "title": "サービス関連の仕事で働く人に占める65歳以上の割合",
       "href": "/ranking/tertiary-industry-workers-aged-65-plus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-female",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-female",
+      "title": "女性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:tertiary-industry-workers-male",
+      "kind": "ranking",
+      "key": "tertiary-industry-workers-male",
+      "title": "男性の第3次産業就業者数",
+      "href": "/ranking/tertiary-industry-workers-male",
       "published": false
     },
     {
@@ -4626,6 +4690,22 @@
       "published": true
     },
     {
+      "id": "ranking:transport-communication-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "transport-communication-workers-upto2005-female",
+      "title": "運輸・通信従事者数",
+      "href": "/ranking/transport-communication-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:transport-communication-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "transport-communication-workers-upto2005-male",
+      "title": "運輸・通信従事者数",
+      "href": "/ranking/transport-communication-workers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:transport-container-seaborne-cargo",
       "kind": "ranking",
       "key": "transport-container-seaborne-cargo",
@@ -4994,6 +5074,22 @@
       "published": false
     },
     {
+      "id": "ranking:travel-day-trip-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "travel-day-trip-participation-rate-age-15-over-female",
+      "title": "旅行・行楽行動者率",
+      "href": "/ranking/travel-day-trip-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-day-trip-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "travel-day-trip-participation-rate-age-15-over-male",
+      "title": "旅行・行楽行動者率",
+      "href": "/ranking/travel-day-trip-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:travel-excluding-commute-avg-time-female",
       "kind": "ranking",
       "key": "travel-excluding-commute-avg-time-female",
@@ -5080,6 +5176,30 @@
       "title": "旅行・行楽の年間行動者率",
       "href": "/ranking/travel-leisure-annual-participation-rate-15plus",
       "published": true
+    },
+    {
+      "id": "ranking:travel-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "travel-participation-rate-age-15-over",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-participation-rate-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "travel-participation-rate-age-15-over-female",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:travel-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "travel-participation-rate-age-15-over-male",
+      "title": "旅行行動者率",
+      "href": "/ranking/travel-participation-rate-age-15-over-male",
+      "published": false
     },
     {
       "id": "ranking:travel-participation-rate-day-trip",

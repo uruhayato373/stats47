@@ -90,9 +90,7 @@ export const latePregnancyNotificationRate: MetricConfig = {
   ],
   "denominator": "none",
   "surveyId": "regional-health-promotion-report",
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2020,
     "to": 2022

@@ -1296,6 +1296,38 @@
       "themes": []
     },
     {
+      "metricKey": "average-time-nursing-care-not-employed-male",
+      "pageId": null,
+      "title": "介護・看護の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M250102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M250102"
+        },
+        "derived": false,
+        "configHash": "dbc638fa0ee75439"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-nursing-care-not-employed-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "average-weight-age-17-male",
       "pageId": "ranking:average-weight-age-17-male",
       "title": "平均体重",
@@ -2303,6 +2335,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:building-material-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:building-material-retail-goods-seller-count",
           "kind": "ranking"
@@ -3630,6 +3666,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:car-inspection-24m-fee",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:car-inspection-24m-fee",
           "kind": "ranking"
         }
@@ -4056,6 +4096,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:chicken-breast-100g-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:chicken-breast-100g-price",
           "kind": "ranking"
@@ -5696,6 +5740,102 @@
       "themes": []
     },
     {
+      "metricKey": "deaths-age-15-19-male",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A420401"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A420401"
+        },
+        "derived": false,
+        "configHash": "27517d4e34e64f5d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-15-19-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-75-79",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A4216"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A4216"
+        },
+        "derived": false,
+        "configHash": "e7008ee677b33b01"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-75-79",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-95-99-female",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A422002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A422002"
+        },
+        "derived": false,
+        "configHash": "0a98e04b969cf77c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-95-99-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-cerebral-infarction-per-100k",
       "pageId": "ranking:deaths-cerebral-infarction-per-100k",
       "title": "脳梗塞による死亡者数",
@@ -6197,6 +6337,38 @@
         },
         {
           "pageId": "ranking:deaths-tuberculosis",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-tuberculosis-male",
+      "pageId": null,
+      "title": "男性の結核による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911301"
+        },
+        "derived": false,
+        "configHash": "d10f641ae5cc6189"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-tuberculosis-male",
           "kind": "ranking"
         }
       ],
@@ -7038,6 +7210,38 @@
       "themes": []
     },
     {
+      "metricKey": "employed-persons-information-communication-upto2005-male",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F232201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F232201"
+        },
+        "derived": false,
+        "configHash": "79a687233e38910c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-information-communication-upto2005-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employee-ratio-100-299-employee-establishments-private",
       "pageId": "ranking:employee-ratio-100-299-employee-establishments-private",
       "title": "100〜299人事業所の従業者割合",
@@ -7861,6 +8065,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:farm-fishery-and-other-worker-household-share",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:farm-fishery-and-other-worker-household-share",
           "kind": "ranking"
@@ -9663,6 +9871,38 @@
       ]
     },
     {
+      "metricKey": "foreign-population-brazil-female",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A170702"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A170702"
+        },
+        "derived": false,
+        "configHash": "e4ad2d300509193b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-population-brazil-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "foreign-population-thailand",
       "pageId": "ranking:foreign-population-thailand",
       "title": "外国人人口",
@@ -10643,6 +10883,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:forestry-service-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:forestry-service-employee-count",
           "kind": "ranking"
@@ -12328,6 +12572,38 @@
       "themes": []
     },
     {
+      "metricKey": "high-school-graduates-entering-vocational-school-male",
+      "pageId": null,
+      "title": "男性の高等学校卒業者のうち専修学校等入学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E460301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E460301"
+        },
+        "derived": false,
+        "configHash": "51f465add9781e86"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-graduates-entering-vocational-school-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "high-school-graduates-out-of-prefecture-jobs-in-tokyo-share",
       "pageId": null,
       "title": "高卒で県外に就職する人が東京都へ行く割合",
@@ -12535,6 +12811,38 @@
       "consumers": [
         {
           "pageId": "ranking:high-school-graduates-out-of-prefecture-jobs-in-tokyo-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "high-school-students-correspondence-male",
+      "pageId": null,
+      "title": "高等学校生徒数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E452001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E452001"
+        },
+        "derived": false,
+        "configHash": "296ded2381a6dcd4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-students-correspondence-male",
           "kind": "ranking"
         }
       ],
@@ -14431,6 +14739,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:imported-tv-14-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:imported-tv-14-price",
           "kind": "ranking"
@@ -18183,6 +18495,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:measurement-certification-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:measurement-certification-establishment-count",
           "kind": "ranking"
         }
@@ -18279,6 +18595,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:menswear-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:menswear-retail-goods-seller-count",
           "kind": "ranking"
@@ -18494,6 +18814,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:musical-instruments-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:musical-instruments-retail-item-sales",
           "kind": "ranking"
@@ -18820,6 +19144,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-confectionery",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-confectionery",
           "kind": "ranking"
         }
@@ -18885,6 +19213,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-energy",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-energy",
           "kind": "ranking"
@@ -19350,6 +19682,38 @@
       "themes": []
     },
     {
+      "metricKey": "non-workers-seeking-work-male",
+      "pageId": null,
+      "title": "男性の非就業希望者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F410801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F410801"
+        },
+        "derived": false,
+        "configHash": "afd3c43b0c26f684"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-workers-seeking-work-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nonferrous-casting-establishment-count",
       "pageId": null,
       "title": "非鉄金属の鋳物・鍛造品などの製造業の事業所数",
@@ -19764,6 +20128,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:opened-before-1985-share-living-amusement-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:opened-before-1985-share-living-amusement-establishments",
           "kind": "ranking"
@@ -22568,6 +22936,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:quarrying-gravel-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:quarrying-gravel-employee-count",
           "kind": "ranking"
         }
@@ -24953,6 +25325,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:social-education-facility-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:social-education-facility-establishment-count",
           "kind": "ranking"
         }
@@ -25443,6 +25819,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:sports-facility-business-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:sports-facility-business-establishment-count",
           "kind": "ranking"
@@ -26903,6 +27283,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:transport-facility-provider-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:transport-facility-provider-employee-count",
           "kind": "ranking"

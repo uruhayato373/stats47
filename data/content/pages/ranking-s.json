@@ -250,6 +250,22 @@
       "published": true
     },
     {
+      "id": "ranking:sales-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "sales-workers-upto2005-female",
+      "title": "販売従事者数",
+      "href": "/ranking/sales-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:sales-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "sales-workers-upto2005-male",
+      "title": "販売従事者数",
+      "href": "/ranking/sales-workers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:salmon-100g-price",
       "kind": "ranking",
       "key": "salmon-100g-price",
@@ -1136,6 +1152,110 @@
       "title": "風致公園数",
       "href": "/ranking/scenic-park-count",
       "published": true
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-25-29-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-25-29-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-25-29-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-25-29-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-25-29-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-25-29-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-35-39-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-35-39-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-35-39-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-35-39-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-35-39-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-35-39-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-age-55-59-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-age-55-59-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-age-55-59-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-female-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-female-upto2019",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-female-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-male-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-male-upto2019",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-male-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-10-99-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-10-99-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-10-99-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-10-99-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-10-99-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-10-99-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-100-999-female",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-100-999-female",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-100-999-female",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-cash-earnings-size-100-999-male",
+      "kind": "ranking",
+      "key": "scheduled-cash-earnings-size-100-999-male",
+      "title": "所定内給与額",
+      "href": "/ranking/scheduled-cash-earnings-size-100-999-male",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-hours-worked-female-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-hours-worked-female-upto2019",
+      "title": "所定内実労働時間数",
+      "href": "/ranking/scheduled-hours-worked-female-upto2019",
+      "published": false
+    },
+    {
+      "id": "ranking:scheduled-hours-worked-male-upto2019",
+      "kind": "ranking",
+      "key": "scheduled-hours-worked-male-upto2019",
+      "title": "所定内実労働時間数",
+      "href": "/ranking/scheduled-hours-worked-male-upto2019",
+      "published": false
     },
     {
       "id": "ranking:scheduled-salary-male",
@@ -2578,11 +2698,75 @@
       "published": true
     },
     {
+      "id": "ranking:secondary-industry-workers-age-15-64",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-15-64",
+      "title": "15～64歳の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-15-64",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-15-64-female",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-15-64-female",
+      "title": "15～64歳・女性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-15-64-male",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-15-64-male",
+      "title": "15～64歳・男性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-65-over",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-65-over",
+      "title": "65歳以上の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-65-over",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-65-over-female",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-65-over-female",
+      "title": "65歳以上・女性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-age-65-over-male",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-age-65-over-male",
+      "title": "65歳以上・男性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:secondary-industry-workers-aged-65-plus-share",
       "kind": "ranking",
       "key": "secondary-industry-workers-aged-65-plus-share",
       "title": "鉱業・建設業・製造業で働く人に占める65歳以上の割合",
       "href": "/ranking/secondary-industry-workers-aged-65-plus-share",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-female",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-female",
+      "title": "女性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:secondary-industry-workers-male",
+      "kind": "ranking",
+      "key": "secondary-industry-workers-male",
+      "title": "男性の第2次産業就業者数",
+      "href": "/ranking/secondary-industry-workers-male",
       "published": false
     },
     {
@@ -2826,6 +3010,22 @@
       "published": true
     },
     {
+      "id": "ranking:security-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "security-workers-upto2005-female",
+      "title": "保安職業従事者数",
+      "href": "/ranking/security-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:security-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "security-workers-upto2005-male",
+      "title": "保安職業従事者数",
+      "href": "/ranking/security-workers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:seed-seedling-retail-goods-seller-count",
       "kind": "ranking",
       "key": "seed-seedling-retail-goods-seller-count",
@@ -2938,6 +3138,22 @@
       "published": true
     },
     {
+      "id": "ranking:self-employed-and-family-workers-female",
+      "kind": "ranking",
+      "key": "self-employed-and-family-workers-female",
+      "title": "女性の自営業主及び家族従業者数",
+      "href": "/ranking/self-employed-and-family-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-employed-and-family-workers-male",
+      "kind": "ranking",
+      "key": "self-employed-and-family-workers-male",
+      "title": "男性の自営業主及び家族従業者数",
+      "href": "/ranking/self-employed-and-family-workers-male",
+      "published": false
+    },
+    {
       "id": "ranking:self-employed-continuous-business-years",
       "kind": "ranking",
       "key": "self-employed-continuous-business-years",
@@ -2952,6 +3168,22 @@
       "title": "自営業主数",
       "href": "/ranking/self-employed-count",
       "published": true
+    },
+    {
+      "id": "ranking:self-employed-count-female",
+      "kind": "ranking",
+      "key": "self-employed-count-female",
+      "title": "女性の自営業主数",
+      "href": "/ranking/self-employed-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-employed-count-male",
+      "kind": "ranking",
+      "key": "self-employed-count-male",
+      "title": "男性の自営業主数",
+      "href": "/ranking/self-employed-count-male",
+      "published": false
     },
     {
       "id": "ranking:self-employed-household-birth-rate",
@@ -3000,6 +3232,22 @@
       "title": "雇人のない業主数",
       "href": "/ranking/self-employed-without-employees",
       "published": true
+    },
+    {
+      "id": "ranking:self-employed-without-employees-female",
+      "kind": "ranking",
+      "key": "self-employed-without-employees-female",
+      "title": "女性の雇人のない業主数",
+      "href": "/ranking/self-employed-without-employees-female",
+      "published": false
+    },
+    {
+      "id": "ranking:self-employed-without-employees-male",
+      "kind": "ranking",
+      "key": "self-employed-without-employees-male",
+      "title": "男性の雇人のない業主数",
+      "href": "/ranking/self-employed-without-employees-male",
+      "published": false
     },
     {
       "id": "ranking:self-employed-worker-share",
@@ -3952,6 +4200,22 @@
       "title": "サービス職業従事者数",
       "href": "/ranking/service-workers-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:service-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "service-workers-upto2005-female",
+      "title": "サービス職業従事者数",
+      "href": "/ranking/service-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:service-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "service-workers-upto2005-male",
+      "title": "サービス職業従事者数",
+      "href": "/ranking/service-workers-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:sesame-dressing-price",
@@ -9146,6 +9410,22 @@
       "published": true
     },
     {
+      "id": "ranking:special-needs-school-teachers-public-female",
+      "kind": "ranking",
+      "key": "special-needs-school-teachers-public-female",
+      "title": "特別支援学校教員数",
+      "href": "/ranking/special-needs-school-teachers-public-female",
+      "published": false
+    },
+    {
+      "id": "ranking:special-needs-school-teachers-public-male",
+      "kind": "ranking",
+      "key": "special-needs-school-teachers-public-male",
+      "title": "特別支援学校教員数",
+      "href": "/ranking/special-needs-school-teachers-public-male",
+      "published": false
+    },
+    {
       "id": "ranking:special-needs-school-welfare-facility-residents-share",
       "kind": "ranking",
       "key": "special-needs-school-welfare-facility-residents-share",
@@ -12856,6 +13136,22 @@
       "title": "65歳以上の自殺者数",
       "href": "/ranking/suicide-count-65plus",
       "published": true
+    },
+    {
+      "id": "ranking:suicide-count-female",
+      "kind": "ranking",
+      "key": "suicide-count-female",
+      "title": "自殺者数",
+      "href": "/ranking/suicide-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:suicide-count-male",
+      "kind": "ranking",
+      "key": "suicide-count-male",
+      "title": "自殺者数",
+      "href": "/ranking/suicide-count-male",
+      "published": false
     },
     {
       "id": "ranking:suicide-rate-per-100k",

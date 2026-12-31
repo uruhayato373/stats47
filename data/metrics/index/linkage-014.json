@@ -759,6 +759,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:assembly-hall-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:assembly-hall-establishment-count",
           "kind": "ranking"
         }
@@ -3601,6 +3605,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:cloakroom-storage-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:cloakroom-storage-workers",
           "kind": "ranking"
         }
@@ -4863,6 +4871,70 @@
       "themes": []
     },
     {
+      "metricKey": "deaths-age-90-94-male",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A421901"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A421901"
+        },
+        "derived": false,
+        "configHash": "581ec2b8e1ca6a7b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-90-94-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-cerebrovascular-disease-female",
+      "pageId": null,
+      "title": "脳血管疾患による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I910602"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I910602"
+        },
+        "derived": false,
+        "configHash": "4dac73a7e663d5f4"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-cerebrovascular-disease-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "deaths-respiratory-diseases",
       "pageId": "ranking:deaths-respiratory-diseases",
       "title": "呼吸器系の疾患による死亡者数",
@@ -5775,6 +5847,38 @@
       "themes": []
     },
     {
+      "metricKey": "employed-persons-mining-upto2005-male",
+      "pageId": null,
+      "title": "就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F231801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F231801"
+        },
+        "derived": false,
+        "configHash": "c063c4949683f497"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:employed-persons-mining-upto2005-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "employees-census",
       "pageId": "ranking:employees-census",
       "title": "雇用者数",
@@ -6530,7 +6634,107 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:female-worker-share-education-support-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:female-worker-share-education-support-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-compulsory-age-30-39",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910230"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910230"
+        },
+        "derived": false,
+        "configHash": "ee3dcdc0b19da0c3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-compulsory-age-30-39",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-high-school-age-60-over",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910460"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910460"
+        },
+        "derived": false,
+        "configHash": "20b2f819ddc1153a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-high-school-age-60-over",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-university-age-50-59-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910651"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910651"
+        },
+        "derived": false,
+        "configHash": "55abd197aed615ec"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-university-age-50-59-male",
           "kind": "ranking"
         }
       ],
@@ -7208,6 +7412,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:fishery-employed-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:fishery-employed-ratio",
           "kind": "ranking"
@@ -11634,6 +11842,70 @@
       "themes": []
     },
     {
+      "metricKey": "job-placements-general-annual-total-male",
+      "pageId": null,
+      "title": "就職件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F310501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F310501"
+        },
+        "derived": false,
+        "configHash": "639381c77745967c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:job-placements-general-annual-total-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-students-private-male",
+      "pageId": null,
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630131"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630131"
+        },
+        "derived": false,
+        "configHash": "aadc1f99df18cd3e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students-private-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-high-club-per100-baseball-soft",
       "pageId": "ranking:junior-high-club-per100-baseball-soft",
       "title": "中学部活動 100人あたり部員数",
@@ -12804,6 +13076,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:kerosene-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:kerosene-retail-goods-seller-count",
           "kind": "ranking"
@@ -14218,6 +14494,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:light-cargo-transport-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:light-cargo-transport-employee-count",
           "kind": "ranking"
         }
@@ -14774,6 +15054,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:male-unemployment-rate",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:male-unemployment-rate",
           "kind": "ranking"
@@ -15352,6 +15636,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:monthly-rent-head-age-65-plus",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:monthly-rent-head-age-65-plus",
           "kind": "ranking"
         }
@@ -15787,6 +16075,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-underwear",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-underwear",
           "kind": "ranking"
         }
@@ -15833,6 +16125,38 @@
       "themes": []
     },
     {
+      "metricKey": "never-married-ratio-age-15-64-female",
+      "pageId": null,
+      "title": "未婚者割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A161003"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A161003"
+        },
+        "derived": false,
+        "configHash": "d84de4246b5129c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:never-married-ratio-age-15-64-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "non-residential-property-leasing-employee-count",
       "pageId": null,
       "title": "貸事務所・土地賃貸などの不動産賃貸業の従業者数",
@@ -15859,6 +16183,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:non-residential-property-leasing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:non-residential-property-leasing-employee-count",
           "kind": "ranking"
@@ -16674,6 +17002,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:oyakodon-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:oyakodon-price",
           "kind": "ranking"
         }
@@ -16973,6 +17305,38 @@
       "consumers": [
         {
           "pageId": "ranking:pharmacy-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-certificates-visual-age-18-over",
+      "pageId": null,
+      "title": "身体障害者手帳交付数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J120101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J120101"
+        },
+        "derived": false,
+        "configHash": "6ed9bc89cde44d62"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-certificates-visual-age-18-over",
           "kind": "ranking"
         }
       ],
@@ -19800,6 +20164,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:rent-free-rented-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:rent-free-rented-share",
           "kind": "ranking"
         }
@@ -21410,6 +21778,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:single-65-plus-below-minimum-floor-area-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:single-65-plus-below-minimum-floor-area-share",
           "kind": "ranking"
         }
@@ -21605,6 +21977,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:specialist-construction-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:specialist-construction-establishment-count",
           "kind": "ranking"
@@ -22774,6 +23150,38 @@
       "themes": []
     },
     {
+      "metricKey": "travel-day-trip-participation-rate-age-15-over-male",
+      "pageId": null,
+      "title": "旅行・行楽行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G661001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G661001"
+        },
+        "derived": false,
+        "configHash": "0dcb7adba1fdde50"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:travel-day-trip-participation-rate-age-15-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "travel-participation-rate-homecoming",
       "pageId": "ranking:travel-participation-rate-homecoming",
       "title": "帰省・訪問などの旅行の行動者率",
@@ -23428,6 +23836,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:used-books-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:used-books-retail-item-sales",
           "kind": "ranking"
         }
@@ -23524,6 +23936,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:used-electric-appliance-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:used-electric-appliance-retail-goods-seller-count",
           "kind": "ranking"
@@ -23651,6 +24067,38 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-participation-rate-international",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-safe-living-age-15-over",
+      "pageId": null,
+      "title": "15歳以上の安全な生活のためのボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6437"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6437"
+        },
+        "derived": false,
+        "configHash": "1c0234b57ad1b39e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-safe-living-age-15-over",
           "kind": "ranking"
         }
       ],
@@ -24595,6 +25043,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:womenswear-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:womenswear-retail-goods-seller-count",
           "kind": "ranking"

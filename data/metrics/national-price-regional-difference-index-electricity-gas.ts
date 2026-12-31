@@ -37,9 +37,7 @@ export const nationalPriceRegionalDifferenceIndexElectricityGas: MetricConfig = 
     "lastYear": 2002,
     "reason": "2007年の調査ではこの区分が表章されていない（全国物価統計調査は2007年の調査が最後）"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "years": [
       1997,

@@ -1173,6 +1173,13 @@ export const DATASETS = [
       { field: "notes.$keys", to: "municipalities.housing-survey-expansion", key: "keys[]" },
     ],
   }),
+  d("municipalities.survey-expansion", "data/municipalities/catalog/survey-expansion.json", "ledger", "data", "data", "経済センサス・商業統計・国勢調査・住宅・土地統計調査など、社会・人口統計体系以外の調査から足す市区町村指標 (足した回ごとの束と公開の状態・値が入らず待つ指標と理由・0 を除いて順位を付ける指標)。読み込みは packages/data-configs/src/geo-scope/municipality-survey-expansion.ts", {
+    schema: "config/schema/municipalities.survey-expansion.schema.json",
+    refs: [
+      { field: "batches.*.metricKeys[]", to: "registry:metrics" },
+      { field: "positiveOnlyKeys[]", to: "registry:metrics" },
+    ],
+  }),
   d("municipalities.prefecture-ranking", "data/municipalities/catalog/prefecture-ranking.json", "ledger", "data", "data", "県名×市区町村ランキング (/municipalities/ranking/<指標>/<県コード>) を作る指標の選定と段階 (約 100 指標ずつ出す。外した指標の理由を excluded に持つ)。読み込みは packages/data-configs/src/geo-scope/municipality-prefecture-ranking.ts", {
     schema: "config/schema/municipalities.prefecture-ranking.schema.json",
     refs: [

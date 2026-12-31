@@ -2506,6 +2506,22 @@
       "published": false
     },
     {
+      "id": "ranking:never-attended-school-population-female",
+      "kind": "ranking",
+      "key": "never-attended-school-population-female",
+      "title": "未就学者数",
+      "href": "/ranking/never-attended-school-population-female",
+      "published": false
+    },
+    {
+      "id": "ranking:never-attended-school-population-male",
+      "kind": "ranking",
+      "key": "never-attended-school-population-male",
+      "title": "未就学者数",
+      "href": "/ranking/never-attended-school-population-male",
+      "published": false
+    },
+    {
       "id": "ranking:never-married-population-female",
       "kind": "ranking",
       "key": "never-married-population-female",
@@ -2759,6 +2775,22 @@
       "key": "never-married-population-male-age-85plus",
       "title": "未婚人口",
       "href": "/ranking/never-married-population-male-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-ratio-age-15-64-female",
+      "kind": "ranking",
+      "key": "never-married-ratio-age-15-64-female",
+      "title": "未婚者割合",
+      "href": "/ranking/never-married-ratio-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:never-married-ratio-age-15-64-male",
+      "kind": "ranking",
+      "key": "never-married-ratio-age-15-64-male",
+      "title": "未婚者割合",
+      "href": "/ranking/never-married-ratio-age-15-64-male",
       "published": false
     },
     {
@@ -3242,6 +3274,22 @@
       "published": true
     },
     {
+      "id": "ranking:new-job-applications-general-female",
+      "kind": "ranking",
+      "key": "new-job-applications-general-female",
+      "title": "新規求職申込件数",
+      "href": "/ranking/new-job-applications-general-female",
+      "published": false
+    },
+    {
+      "id": "ranking:new-job-applications-general-male",
+      "kind": "ranking",
+      "key": "new-job-applications-general-male",
+      "title": "新規求職申込件数",
+      "href": "/ranking/new-job-applications-general-male",
+      "published": false
+    },
+    {
       "id": "ranking:new-job-reason-better-conditions-rate",
       "kind": "ranking",
       "key": "new-job-reason-better-conditions-rate",
@@ -3400,6 +3448,22 @@
       "title": "新規就業者数",
       "href": "/ranking/new-workers",
       "published": true
+    },
+    {
+      "id": "ranking:new-workers-female",
+      "kind": "ranking",
+      "key": "new-workers-female",
+      "title": "女性の新規就業者数",
+      "href": "/ranking/new-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:new-workers-male",
+      "kind": "ranking",
+      "key": "new-workers-male",
+      "title": "男性の新規就業者数",
+      "href": "/ranking/new-workers-male",
+      "published": false
     },
     {
       "id": "ranking:newly-opened-share-accommodation-food-establishments",
@@ -4162,6 +4226,22 @@
       "published": true
     },
     {
+      "id": "ranking:non-enrolled-children-kindergarten-female",
+      "kind": "ranking",
+      "key": "non-enrolled-children-kindergarten-female",
+      "title": "未就学者数",
+      "href": "/ranking/non-enrolled-children-kindergarten-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-enrolled-children-kindergarten-male",
+      "kind": "ranking",
+      "key": "non-enrolled-children-kindergarten-male",
+      "title": "未就学者数",
+      "href": "/ranking/non-enrolled-children-kindergarten-male",
+      "published": false
+    },
+    {
       "id": "ranking:non-enrolled-children-nursery",
       "kind": "ranking",
       "key": "non-enrolled-children-nursery",
@@ -4170,12 +4250,44 @@
       "published": true
     },
     {
+      "id": "ranking:non-enrolled-children-nursery-female",
+      "kind": "ranking",
+      "key": "non-enrolled-children-nursery-female",
+      "title": "未就学者数",
+      "href": "/ranking/non-enrolled-children-nursery-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-enrolled-children-nursery-male",
+      "kind": "ranking",
+      "key": "non-enrolled-children-nursery-male",
+      "title": "未就学者数",
+      "href": "/ranking/non-enrolled-children-nursery-male",
+      "published": false
+    },
+    {
       "id": "ranking:non-enrolled-children-other",
       "kind": "ranking",
       "key": "non-enrolled-children-other",
       "title": "未就学者数",
       "href": "/ranking/non-enrolled-children-other",
       "published": true
+    },
+    {
+      "id": "ranking:non-enrolled-children-other-female",
+      "kind": "ranking",
+      "key": "non-enrolled-children-other-female",
+      "title": "未就学者数",
+      "href": "/ranking/non-enrolled-children-other-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-enrolled-children-other-male",
+      "kind": "ranking",
+      "key": "non-enrolled-children-other-male",
+      "title": "未就学者数",
+      "href": "/ranking/non-enrolled-children-other-male",
+      "published": false
     },
     {
       "id": "ranking:non-family-relationship-worry-person-count",
@@ -4618,6 +4730,22 @@
       "published": true
     },
     {
+      "id": "ranking:non-workers-attending-school-female",
+      "kind": "ranking",
+      "key": "non-workers-attending-school-female",
+      "title": "女性の無業者数・通学している者",
+      "href": "/ranking/non-workers-attending-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-workers-attending-school-male",
+      "kind": "ranking",
+      "key": "non-workers-attending-school-male",
+      "title": "男性の無業者数・通学している者",
+      "href": "/ranking/non-workers-attending-school-male",
+      "published": false
+    },
+    {
       "id": "ranking:non-workers-count",
       "kind": "ranking",
       "key": "non-workers-count",
@@ -4650,6 +4778,22 @@
       "published": true
     },
     {
+      "id": "ranking:non-workers-housework-female",
+      "kind": "ranking",
+      "key": "non-workers-housework-female",
+      "title": "女性の無業者数・家事をしている者",
+      "href": "/ranking/non-workers-housework-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-workers-housework-male",
+      "kind": "ranking",
+      "key": "non-workers-housework-male",
+      "title": "男性の無業者数・家事をしている者",
+      "href": "/ranking/non-workers-housework-male",
+      "published": false
+    },
+    {
       "id": "ranking:non-workers-other-count",
       "kind": "ranking",
       "key": "non-workers-other-count",
@@ -4658,12 +4802,44 @@
       "published": true
     },
     {
+      "id": "ranking:non-workers-other-count-female",
+      "kind": "ranking",
+      "key": "non-workers-other-count-female",
+      "title": "女性の無業者数・その他",
+      "href": "/ranking/non-workers-other-count-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-workers-other-count-male",
+      "kind": "ranking",
+      "key": "non-workers-other-count-male",
+      "title": "男性の無業者数・その他",
+      "href": "/ranking/non-workers-other-count-male",
+      "published": false
+    },
+    {
       "id": "ranking:non-workers-seeking-work",
       "kind": "ranking",
       "key": "non-workers-seeking-work",
       "title": "非就業希望者数",
       "href": "/ranking/non-workers-seeking-work",
       "published": true
+    },
+    {
+      "id": "ranking:non-workers-seeking-work-female",
+      "kind": "ranking",
+      "key": "non-workers-seeking-work-female",
+      "title": "女性の非就業希望者数",
+      "href": "/ranking/non-workers-seeking-work-female",
+      "published": false
+    },
+    {
+      "id": "ranking:non-workers-seeking-work-male",
+      "kind": "ranking",
+      "key": "non-workers-seeking-work-male",
+      "title": "男性の非就業希望者数",
+      "href": "/ranking/non-workers-seeking-work-male",
+      "published": false
     },
     {
       "id": "ranking:non-working-households",
@@ -5167,6 +5343,54 @@
       "key": "norimaki-dish-price",
       "title": "のり巻きの価格",
       "href": "/ranking/norimaki-dish-price",
+      "published": false
+    },
+    {
+      "id": "ranking:not-in-labor-force-housework-female",
+      "kind": "ranking",
+      "key": "not-in-labor-force-housework-female",
+      "title": "非労働力人口・家事",
+      "href": "/ranking/not-in-labor-force-housework-female",
+      "published": false
+    },
+    {
+      "id": "ranking:not-in-labor-force-housework-male",
+      "kind": "ranking",
+      "key": "not-in-labor-force-housework-male",
+      "title": "非労働力人口・家事",
+      "href": "/ranking/not-in-labor-force-housework-male",
+      "published": false
+    },
+    {
+      "id": "ranking:not-in-labor-force-other-female",
+      "kind": "ranking",
+      "key": "not-in-labor-force-other-female",
+      "title": "非労働力人口・その他",
+      "href": "/ranking/not-in-labor-force-other-female",
+      "published": false
+    },
+    {
+      "id": "ranking:not-in-labor-force-other-male",
+      "kind": "ranking",
+      "key": "not-in-labor-force-other-male",
+      "title": "非労働力人口・その他",
+      "href": "/ranking/not-in-labor-force-other-male",
+      "published": false
+    },
+    {
+      "id": "ranking:not-in-labor-force-school-female",
+      "kind": "ranking",
+      "key": "not-in-labor-force-school-female",
+      "title": "非労働力人口・通学",
+      "href": "/ranking/not-in-labor-force-school-female",
+      "published": false
+    },
+    {
+      "id": "ranking:not-in-labor-force-school-male",
+      "kind": "ranking",
+      "key": "not-in-labor-force-school-male",
+      "title": "非労働力人口・通学",
+      "href": "/ranking/not-in-labor-force-school-male",
       "published": false
     },
     {
@@ -5751,6 +5975,38 @@
       "key": "nursery-school-attendance-age-5",
       "title": "保育園・保育所に通う5歳児の割合",
       "href": "/ranking/nursery-school-attendance-age-5",
+      "published": false
+    },
+    {
+      "id": "ranking:nursery-school-children-age-3",
+      "kind": "ranking",
+      "key": "nursery-school-children-age-3",
+      "title": "保育所在所児数",
+      "href": "/ranking/nursery-school-children-age-3",
+      "published": false
+    },
+    {
+      "id": "ranking:nursery-school-children-age-4",
+      "kind": "ranking",
+      "key": "nursery-school-children-age-4",
+      "title": "保育所在所児数",
+      "href": "/ranking/nursery-school-children-age-4",
+      "published": false
+    },
+    {
+      "id": "ranking:nursery-school-children-age-5",
+      "kind": "ranking",
+      "key": "nursery-school-children-age-5",
+      "title": "保育所在所児数",
+      "href": "/ranking/nursery-school-children-age-5",
+      "published": false
+    },
+    {
+      "id": "ranking:nursery-school-completers",
+      "kind": "ranking",
+      "key": "nursery-school-completers",
+      "title": "保育所等修了者数",
+      "href": "/ranking/nursery-school-completers",
       "published": false
     },
     {

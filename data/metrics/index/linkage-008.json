@@ -84,6 +84,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:advertising-production-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:advertising-production-establishment-count",
           "kind": "ranking"
         }
@@ -654,6 +658,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:agriculture-forestry-fishery-worker-average-age",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:agriculture-forestry-fishery-worker-average-age",
           "kind": "ranking"
         }
@@ -775,6 +783,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:apparel-retail-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:apparel-retail-employee-count",
           "kind": "ranking"
@@ -1393,6 +1405,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:bags-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:bags-retail-item-sales",
           "kind": "ranking"
@@ -3081,6 +3097,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:civil-architectural-service-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:civil-architectural-service-establishment-count",
           "kind": "ranking"
         }
@@ -4374,6 +4394,102 @@
       "themes": []
     },
     {
+      "metricKey": "deaths-age-35-39-male",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A420801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A420801"
+        },
+        "derived": false,
+        "configHash": "4c7a03f223fd03e9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-35-39-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-40-44",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A4209"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A4209"
+        },
+        "derived": false,
+        "configHash": "e926c51a3d1a4e61"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-40-44",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-age-90-94-female",
+      "pageId": null,
+      "title": "死亡数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A421902"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A421902"
+        },
+        "derived": false,
+        "configHash": "2fa9667b685ad810"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-age-90-94-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dental-checkup-guidance-person-days-pregnant",
       "pageId": "ranking:dental-checkup-guidance-person-days-pregnant",
       "title": "歯科健診・保健指導延人員",
@@ -4644,6 +4760,70 @@
       "consumers": [
         {
           "pageId": "ranking:divorced-population-female-age-55-59",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "divorced-ratio-age-65-over-female",
+      "pageId": null,
+      "title": "離別者割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A161304"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A161304"
+        },
+        "derived": false,
+        "configHash": "0dd10268ab5aec6b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:divorced-ratio-age-65-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "domestic-travel-participation-rate-age-15-over-male",
+      "pageId": null,
+      "title": "国内旅行行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G661601"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G661601"
+        },
+        "derived": false,
+        "configHash": "9d65eaddc45c53ca"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-travel-participation-rate-age-15-over-male",
           "kind": "ranking"
         }
       ],
@@ -6729,6 +6909,70 @@
       "themes": []
     },
     {
+      "metricKey": "final-education-population-compulsory-age-20-29-female",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910222"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910222"
+        },
+        "derived": false,
+        "configHash": "4a6350b1abb777d2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-compulsory-age-20-29-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-high-school-age-15-19",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910310"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910310"
+        },
+        "derived": false,
+        "configHash": "b463da0348a1a6b8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-high-school-age-15-19",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fishery-cooperative-run-entity-count",
       "pageId": null,
       "title": "漁業協同組合が自ら漁業を営む経営体数",
@@ -7363,6 +7607,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:flood-damaged-business-worker-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:flood-damaged-business-worker-count",
           "kind": "ranking"
@@ -9437,6 +9685,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:general-supermarket-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:general-supermarket-employee-count",
           "kind": "ranking"
         }
@@ -10547,6 +10799,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:home-based-worker-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:home-based-worker-share",
           "kind": "ranking"
         }
@@ -11128,6 +11384,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:imported-shiitake-100g-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:imported-shiitake-100g-price",
           "kind": "ranking"
@@ -15461,6 +15721,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:medical-industry-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:medical-industry-employee-count",
           "kind": "ranking"
         }
@@ -16471,6 +16735,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:newly-opened-share-information-communication-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:newly-opened-share-information-communication-establishments",
           "kind": "ranking"
@@ -17624,6 +17892,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:parking-business-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:parking-business-workers",
           "kind": "ranking"
         }
@@ -17739,6 +18011,38 @@
         },
         {
           "pageId": "ranking:paved-road-length-general-prefectural-road",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "physical-disability-certificates-limb-age-under-18",
+      "pageId": null,
+      "title": "身体障害者手帳交付数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J120402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J120402"
+        },
+        "derived": false,
+        "configHash": "6fa358730c063ac8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:physical-disability-certificates-limb-age-under-18",
           "kind": "ranking"
         }
       ],
@@ -19031,6 +19335,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:professional-worker-average-age",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:professional-worker-average-age",
           "kind": "ranking"
         }
@@ -19548,6 +19856,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:purchased-confectionery-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:purchased-confectionery-retail-goods-seller-count",
           "kind": "ranking"
@@ -21729,6 +22041,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:semiconductor-equipment-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:semiconductor-equipment-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -23243,6 +23559,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:sole-proprietor-share-professional-technical-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:sole-proprietor-share-professional-technical-establishments",
           "kind": "ranking"
         }
@@ -24003,6 +24323,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:stamped-metal-product-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:stamped-metal-product-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -24705,6 +25029,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:sugar-wholesale-goods-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:sugar-wholesale-goods-sales",
           "kind": "ranking"

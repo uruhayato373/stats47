@@ -429,6 +429,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:antique-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:antique-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -2205,6 +2209,38 @@
       "themes": []
     },
     {
+      "metricKey": "births-age-15-19",
+      "pageId": null,
+      "title": "出生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A410202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A410202"
+        },
+        "derived": false,
+        "configHash": "b96f89b06c87560b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:births-age-15-19",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bookbinding-manufacturing-industry-employee-count",
       "pageId": null,
       "title": "製本業の従業者数",
@@ -2963,6 +2999,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cafe-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cafe-establishments",
           "kind": "ranking"
@@ -5273,6 +5313,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:cosmetics-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:cosmetics-retail-item-sales",
           "kind": "ranking"
         }
@@ -6251,6 +6295,38 @@
       "themes": []
     },
     {
+      "metricKey": "domestic-travel-participation-rate-age-15-over",
+      "pageId": null,
+      "title": "国内旅行行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6616"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6616"
+        },
+        "derived": false,
+        "configHash": "f3d2af882f17352b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:domestic-travel-participation-rate-age-15-over",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "drug-cosmetics-store-sales",
       "pageId": null,
       "title": "ドラッグストア・薬店・化粧品店の年間販売額",
@@ -6519,6 +6595,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:electricity-supply-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:electricity-supply-employee-count",
           "kind": "ranking"
         }
@@ -6777,6 +6857,38 @@
       "consumers": [
         {
           "pageId": "ranking:elementary-school-maternity-leave-substitute-staff",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "elementary-school-pupils-public-male",
+      "pageId": null,
+      "title": "小学校児童数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E2501024"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E2501024"
+        },
+        "derived": false,
+        "configHash": "8320fab7e957c972"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:elementary-school-pupils-public-male",
           "kind": "ranking"
         }
       ],
@@ -7730,7 +7842,43 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:fertilizer-feed-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:fertilizer-feed-retail-goods-seller-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-compulsory-age-30-39-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910231"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910231"
+        },
+        "derived": false,
+        "configHash": "7384aec17493b216"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-compulsory-age-30-39-male",
           "kind": "ranking"
         }
       ],
@@ -8952,6 +9100,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:food-retail-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:food-retail-employee-count",
           "kind": "ranking"
         }
@@ -8987,6 +9139,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:footwear-excluding-shoes-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:footwear-excluding-shoes-retail-item-sales",
           "kind": "ranking"
@@ -10624,6 +10780,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:hardware-retail-item-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:hardware-retail-item-sales",
           "kind": "ranking"
         }
@@ -12106,6 +12266,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:housekeeping-service-fee",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:housekeeping-service-fee",
           "kind": "ranking"
         }
@@ -12866,6 +13030,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:imported-broccoli-1kg-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:imported-broccoli-1kg-price",
           "kind": "ranking"
@@ -14399,6 +14567,38 @@
       "themes": []
     },
     {
+      "metricKey": "junior-high-new-graduates-job-openings",
+      "pageId": null,
+      "title": "新規学卒者求人数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F3311"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F3311"
+        },
+        "derived": false,
+        "configHash": "3d4087ab877b0238"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-high-new-graduates-job-openings",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "junior-high-school-students-bullying-disapproval-rate",
       "pageId": "ranking:junior-high-school-students-bullying-disapproval-rate",
       "title": "いじめはいけないと思う中学生の割合",
@@ -15119,7 +15319,43 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:large-new-dwelling-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:large-new-dwelling-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "learning-research-participation-rate-age-15-over-female",
+      "pageId": null,
+      "title": "学習・研究行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G670102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G670102"
+        },
+        "derived": false,
+        "configHash": "d40b7c1bf1e73308"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:learning-research-participation-rate-age-15-over-female",
           "kind": "ranking"
         }
       ],
@@ -15236,6 +15472,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:life-insurance-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:life-insurance-establishment-count",
           "kind": "ranking"
@@ -17547,6 +17787,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-meat",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-meat",
           "kind": "ranking"
         }
@@ -17580,6 +17824,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-personal-effects",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-personal-effects",
           "kind": "ranking"
@@ -18536,6 +18784,38 @@
         },
         {
           "pageId": "ranking:occupation-professional-workers",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "occupation-shop-owners-female",
+      "pageId": null,
+      "title": "商店主",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F130402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F130402"
+        },
+        "derived": false,
+        "configHash": "307e08b9c4cc3536"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:occupation-shop-owners-female",
           "kind": "ranking"
         }
       ],
@@ -21101,6 +21381,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:propane-gas-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:propane-gas-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -22079,6 +22363,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:real-estate-sales-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:real-estate-sales-establishment-count",
           "kind": "ranking"
         }
@@ -22259,6 +22547,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:religious-goods-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:religious-goods-retail-goods-seller-count",
           "kind": "ranking"
@@ -22615,6 +22907,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:school-education-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:school-education-employee-count",
           "kind": "ranking"
         }
@@ -22860,6 +23156,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:shoe-wholesale-goods-sales",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:shoe-wholesale-goods-sales",
           "kind": "ranking"
         }
@@ -23102,6 +23402,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:soba-udon-shop-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:soba-udon-shop-establishments",
           "kind": "ranking"
@@ -23514,6 +23818,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:sports-leisure-goods-rental-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:sports-leisure-goods-rental-employee-count",
           "kind": "ranking"
@@ -24748,6 +25056,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:toy-entertainment-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:toy-entertainment-retail-goods-seller-count",
           "kind": "ranking"

@@ -22,9 +22,7 @@ export const floodAboveFloorInundatedHouseholdCount: MetricConfig = {
     "lastYear": 2014,
     "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
   },
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture", "city"],
   "years": {
     "from": 2006,
     "to": 2014

@@ -465,6 +465,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:age-65-plus-moved-in-from-other-prefecture-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:age-65-plus-moved-in-from-other-prefecture-share",
           "kind": "ranking"
         }
@@ -591,6 +595,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:alcoholic-beverage-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:alcoholic-beverage-manufacturing-employee-count",
           "kind": "ranking"
@@ -1067,6 +1075,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:average-age",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:average-age",
           "kind": "ranking"
         }
@@ -1410,6 +1422,38 @@
       "consumers": [
         {
           "pageId": "ranking:average-sitting-height-age-7-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-time-childcare-not-employed-male",
+      "pageId": null,
+      "title": "育児の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M260102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M260102"
+        },
+        "derived": false,
+        "configHash": "c6a3804da7b86b8e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-childcare-not-employed-male",
           "kind": "ranking"
         }
       ],
@@ -2040,6 +2084,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:bookbinding-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:bookbinding-employee-count",
           "kind": "ranking"
         }
@@ -2185,6 +2233,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:broadcasting-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:broadcasting-establishment-count",
           "kind": "ranking"
@@ -4347,6 +4399,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:childrens-clothing-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:childrens-clothing-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -6436,6 +6492,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:crt-tv-14-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:crt-tv-14-price",
           "kind": "ranking"
         }
@@ -6591,6 +6651,38 @@
       "consumers": [
         {
           "pageId": "ranking:daytime-nighttime-population-ratio-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-respiratory-diseases-female",
+      "pageId": null,
+      "title": "女性の呼吸器系の疾患による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I911402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I911402"
+        },
+        "derived": false,
+        "configHash": "ebca69b6db0e4bd5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-respiratory-diseases-female",
           "kind": "ranking"
         }
       ],
@@ -9421,6 +9513,38 @@
       "themes": []
     },
     {
+      "metricKey": "final-education-population-compulsory-age-15-19",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910210"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910210"
+        },
+        "derived": false,
+        "configHash": "aa70e226e552136d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-compulsory-age-15-19",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fisheries-expense-prefecture",
       "pageId": null,
       "title": "水産業費",
@@ -10973,6 +11097,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:foreign-population-mongolia",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:foreign-population-mongolia",
           "kind": "ranking"
         }
@@ -11743,6 +11871,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:furniture-maker-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:furniture-maker-workers",
           "kind": "ranking"
         }
@@ -12149,6 +12281,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:general-industrial-machinery-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:general-industrial-machinery-manufacturing-employee-count",
           "kind": "ranking"
@@ -14116,6 +14252,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:internet-service-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:internet-service-employee-count",
           "kind": "ranking"
@@ -16408,6 +16548,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:lodging-and-boarding-single-residents",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:lodging-and-boarding-single-residents",
           "kind": "ranking"
         }
@@ -16672,6 +16816,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:measuring-instrument-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:measuring-instrument-manufacturing-establishment-count",
           "kind": "ranking"
@@ -17094,6 +17242,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:metalworking-machinery-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:metalworking-machinery-manufacturing-establishment-count",
           "kind": "ranking"
         }
@@ -17211,6 +17363,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:monthly-rent-2-room-dwelling",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:monthly-rent-2-room-dwelling",
           "kind": "ranking"
@@ -17667,6 +17823,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-automobile-costs",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-automobile-costs",
           "kind": "ranking"
         }
@@ -17701,6 +17861,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-beverages",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-beverages",
           "kind": "ranking"
         }
@@ -17734,6 +17898,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-medical-supplies",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:national-price-regional-difference-index-medical-supplies",
           "kind": "ranking"
@@ -18331,6 +18499,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:new-passenger-car-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:new-passenger-car-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -18916,6 +19088,38 @@
       "themes": []
     },
     {
+      "metricKey": "nursery-school-children-age-5",
+      "pageId": null,
+      "title": "保育所在所児数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J250603"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010110",
+          "cdCat01": "J250603"
+        },
+        "derived": false,
+        "configHash": "300f7eba5239f6b5"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nursery-school-children-age-5",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "nursery-within-500m-young-child-household-ratio",
       "pageId": null,
       "title": "保育所まで500m未満の子育て世帯の割合",
@@ -19338,6 +19542,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:out-of-prefecture-schooling-share",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:out-of-prefecture-schooling-share",
           "kind": "ranking"
@@ -20289,6 +20497,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:post-office-industry-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:post-office-industry-employee-count",
           "kind": "ranking"
         }
@@ -20359,6 +20571,38 @@
       "consumers": [
         {
           "pageId": "ranking:primary-industry-employees-establishment-enterprise-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "primary-industry-workers-male",
+      "pageId": null,
+      "title": "男性の第1次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F220101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F220101"
+        },
+        "derived": false,
+        "configHash": "7a1d8693c5414f98"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:primary-industry-workers-male",
           "kind": "ranking"
         }
       ],
@@ -20672,6 +20916,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:property-management-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:property-management-employee-count",
           "kind": "ranking"
@@ -21177,6 +21425,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:refrigerated-warehousing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:refrigerated-warehousing-employee-count",
           "kind": "ranking"
         }
@@ -21453,6 +21705,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:rented-home-rent-18-to-24-tatami",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:rented-home-rent-18-to-24-tatami",
           "kind": "ranking"
@@ -22718,6 +22974,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:semiconductor-equipment-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:semiconductor-equipment-manufacturing-establishment-count",
           "kind": "ranking"
         }
@@ -23477,6 +23737,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:sole-proprietor-share-wholesale-retail-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:sole-proprietor-share-wholesale-retail-establishments",
           "kind": "ranking"
         }
@@ -24223,6 +24487,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:sugar-wholesale-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:sugar-wholesale-goods-seller-count",
           "kind": "ranking"
         }
@@ -24659,6 +24927,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:tatami-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:tatami-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -24991,6 +25263,38 @@
       "themes": []
     },
     {
+      "metricKey": "tertiary-industry-workers-female",
+      "pageId": null,
+      "title": "女性の第3次産業就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F222102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F222102"
+        },
+        "derived": false,
+        "configHash": "747c57de9a2c9c21"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tertiary-industry-workers-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "toilet-paper-price",
       "pageId": "ranking:toilet-paper-price",
       "title": "トイレットペーパーの価格",
@@ -25311,7 +25615,43 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:travel-agency-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:travel-agency-employee-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "travel-participation-rate-age-15-over",
+      "pageId": null,
+      "title": "旅行行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G6611"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G6611"
+        },
+        "derived": false,
+        "configHash": "0478921b2eda0ae8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:travel-participation-rate-age-15-over",
           "kind": "ranking"
         }
       ],
@@ -25522,6 +25862,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:university-graduate-share-male",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:university-graduate-share-male",
           "kind": "ranking"
         }
@@ -25659,6 +26003,38 @@
       "themes": []
     },
     {
+      "metricKey": "usual-workers-mainly-working-female",
+      "pageId": null,
+      "title": "女性の有業者数・仕事が主な者",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F120302"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F120302"
+        },
+        "derived": false,
+        "configHash": "ba3367fb2f500e7c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:usual-workers-mainly-working-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "volunteer-participation-rate-health",
       "pageId": null,
       "title": "健康や医療サービスに関係したボランティア活動行動者率",
@@ -25685,6 +26061,38 @@
       "consumers": [
         {
           "pageId": "ranking:volunteer-participation-rate-health",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-health-medical-age-10-over-male",
+      "pageId": null,
+      "title": "10歳以上・男性の健康や医療サービスに関係したボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G641801"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G641801"
+        },
+        "derived": false,
+        "configHash": "5251fdade58679e2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-health-medical-age-10-over-male",
           "kind": "ranking"
         }
       ],

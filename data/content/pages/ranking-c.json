@@ -4642,6 +4642,14 @@
       "published": true
     },
     {
+      "id": "ranking:child-welfare-facility-staff-full-time",
+      "kind": "ranking",
+      "key": "child-welfare-facility-staff-full-time",
+      "title": "児童福祉施設等従事者数",
+      "href": "/ranking/child-welfare-facility-staff-full-time",
+      "published": false
+    },
+    {
       "id": "ranking:child-welfare-facility-staff-per-100k",
       "kind": "ranking",
       "key": "child-welfare-facility-staff-per-100k",
@@ -6080,6 +6088,22 @@
       "title": "事務従事者数",
       "href": "/ranking/clerical-workers-upto2005",
       "published": true
+    },
+    {
+      "id": "ranking:clerical-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "clerical-workers-upto2005-female",
+      "title": "事務従事者数",
+      "href": "/ranking/clerical-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:clerical-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "clerical-workers-upto2005-male",
+      "title": "事務従事者数",
+      "href": "/ranking/clerical-workers-upto2005-male",
+      "published": false
     },
     {
       "id": "ranking:clinic-bed-count",
@@ -7546,6 +7570,14 @@
       "published": true
     },
     {
+      "id": "ranking:commercial-farms-by-cultivated-area-10ha-over",
+      "kind": "ranking",
+      "key": "commercial-farms-by-cultivated-area-10ha-over",
+      "title": "経営耕地面積規模別農家数",
+      "href": "/ranking/commercial-farms-by-cultivated-area-10ha-over",
+      "published": false
+    },
+    {
       "id": "ranking:commercial-photography-establishments",
       "kind": "ranking",
       "key": "commercial-photography-establishments",
@@ -8754,6 +8786,22 @@
       "published": true
     },
     {
+      "id": "ranking:commuters-from-other-municipalities-female",
+      "kind": "ranking",
+      "key": "commuters-from-other-municipalities-female",
+      "title": "女性の他市区町村からの通勤者数",
+      "href": "/ranking/commuters-from-other-municipalities-female",
+      "published": false
+    },
+    {
+      "id": "ranking:commuters-from-other-municipalities-male",
+      "kind": "ranking",
+      "key": "commuters-from-other-municipalities-male",
+      "title": "男性の他市区町村からの通勤者数",
+      "href": "/ranking/commuters-from-other-municipalities-male",
+      "published": false
+    },
+    {
       "id": "ranking:commuters-to-other-municipalities",
       "kind": "ranking",
       "key": "commuters-to-other-municipalities",
@@ -9248,6 +9296,22 @@
       "title": "役員数",
       "href": "/ranking/company-executives",
       "published": true
+    },
+    {
+      "id": "ranking:company-executives-female",
+      "kind": "ranking",
+      "key": "company-executives-female",
+      "title": "女性の役員数",
+      "href": "/ranking/company-executives-female",
+      "published": false
+    },
+    {
+      "id": "ranking:company-executives-male",
+      "kind": "ranking",
+      "key": "company-executives-male",
+      "title": "男性の役員数",
+      "href": "/ranking/company-executives-male",
+      "published": false
     },
     {
       "id": "ranking:company-farm-entity-count",
@@ -10962,6 +11026,22 @@
       "published": true
     },
     {
+      "id": "ranking:continuing-non-workers-female",
+      "kind": "ranking",
+      "key": "continuing-non-workers-female",
+      "title": "女性の継続非就業者数",
+      "href": "/ranking/continuing-non-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:continuing-non-workers-male",
+      "kind": "ranking",
+      "key": "continuing-non-workers-male",
+      "title": "男性の継続非就業者数",
+      "href": "/ranking/continuing-non-workers-male",
+      "published": false
+    },
+    {
       "id": "ranking:continuing-work-seekers",
       "kind": "ranking",
       "key": "continuing-work-seekers",
@@ -10970,12 +11050,44 @@
       "published": true
     },
     {
+      "id": "ranking:continuing-work-seekers-female",
+      "kind": "ranking",
+      "key": "continuing-work-seekers-female",
+      "title": "女性の継続就業希望者数",
+      "href": "/ranking/continuing-work-seekers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:continuing-work-seekers-male",
+      "kind": "ranking",
+      "key": "continuing-work-seekers-male",
+      "title": "男性の継続就業希望者数",
+      "href": "/ranking/continuing-work-seekers-male",
+      "published": false
+    },
+    {
       "id": "ranking:continuing-workers",
       "kind": "ranking",
       "key": "continuing-workers",
       "title": "継続就業者数",
       "href": "/ranking/continuing-workers",
       "published": true
+    },
+    {
+      "id": "ranking:continuing-workers-female",
+      "kind": "ranking",
+      "key": "continuing-workers-female",
+      "title": "女性の継続就業者数",
+      "href": "/ranking/continuing-workers-female",
+      "published": false
+    },
+    {
+      "id": "ranking:continuing-workers-male",
+      "kind": "ranking",
+      "key": "continuing-workers-male",
+      "title": "男性の継続就業者数",
+      "href": "/ranking/continuing-workers-male",
+      "published": false
     },
     {
       "id": "ranking:continuous-employment-years-nonregular",

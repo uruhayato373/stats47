@@ -102,6 +102,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:age-20-24-female-moved-out-of-prefecture-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:age-20-24-female-moved-out-of-prefecture-share",
           "kind": "ranking"
         }
@@ -2842,6 +2846,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:below-minimum-floor-area-standard-ratio-child-10-17",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:below-minimum-floor-area-standard-ratio-child-10-17",
           "kind": "ranking"
         }
@@ -4354,6 +4362,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:chinese-umbrella-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:chinese-umbrella-price",
           "kind": "ranking"
         }
@@ -4426,6 +4438,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:coastal-shipping-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:coastal-shipping-employee-count",
           "kind": "ranking"
@@ -4717,6 +4733,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:company-housing-household-ratio",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:company-housing-household-ratio",
           "kind": "ranking"
         }
@@ -4972,6 +4992,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:crematory-cemetery-management-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:crematory-cemetery-management-employee-count",
           "kind": "ranking"
@@ -6631,6 +6655,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:dual-earner-households-with-child-under-18",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:dual-earner-households-with-child-under-18",
           "kind": "ranking"
         }
@@ -6856,6 +6884,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-single-households-without-child-ratio",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:elderly-single-households-without-child-ratio",
           "kind": "ranking"
@@ -7513,6 +7545,38 @@
       "consumers": [
         {
           "pageId": "ranking:female-general-worker-annual-bonus",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-high-school-age-30-39",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910330"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910330"
+        },
+        "derived": false,
+        "configHash": "a99f9349e8daad5e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-high-school-age-30-39",
           "kind": "ranking"
         }
       ],
@@ -13016,6 +13080,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:livestock-farming-industry-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:livestock-farming-industry-employee-count",
           "kind": "ranking"
         }
@@ -13942,6 +14010,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:masonry-tile-contractor-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:masonry-tile-contractor-establishments",
           "kind": "ranking"
         }
@@ -14204,6 +14276,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:metal-coating-heat-treatment-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:metal-coating-heat-treatment-employee-count",
           "kind": "ranking"
@@ -15243,6 +15319,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-water-sewerage",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-water-sewerage",
           "kind": "ranking"
         }
@@ -15432,7 +15512,43 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:new-establishment-share-census",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:new-establishment-share-census",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "new-workers-female",
+      "pageId": null,
+      "title": "女性の新規就業者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010106",
+          "filters": {
+            "cdCat01": "F420402"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010106",
+          "cdCat01": "F420402"
+        },
+        "derived": false,
+        "configHash": "3772b9a76c5b9460"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:new-workers-female",
           "kind": "ranking"
         }
       ],
@@ -15473,6 +15589,38 @@
         },
         {
           "pageId": "ranking:non-consumption-expenditure-worker-households",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "non-enrolled-children-nursery-male",
+      "pageId": null,
+      "title": "未就学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E930301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E930301"
+        },
+        "derived": false,
+        "configHash": "48213a3371538bc0"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:non-enrolled-children-nursery-male",
           "kind": "ranking"
         }
       ],
@@ -16817,6 +16965,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:plastic-compound-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:plastic-compound-manufacturing-employee-count",
           "kind": "ranking"
         }
@@ -17489,6 +17641,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:public-bath-workers",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:public-bath-workers",
           "kind": "ranking"
@@ -18821,6 +18977,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:rolled-steel-manufacturing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:rolled-steel-manufacturing-employee-count",
           "kind": "ranking"
@@ -21452,6 +21612,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:stereo-md-system-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:stereo-md-system-price",
           "kind": "ranking"
         }
@@ -23464,6 +23628,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:value-added-per-worker-living-amusement-census",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:value-added-per-worker-living-amusement-census",
           "kind": "ranking"

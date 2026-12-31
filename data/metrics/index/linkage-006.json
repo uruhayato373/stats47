@@ -79,6 +79,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:accountant-tax-office-workers",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:accountant-tax-office-workers",
           "kind": "ranking"
         }
@@ -673,6 +677,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:amusement-game-hall-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:amusement-game-hall-establishment-count",
           "kind": "ranking"
@@ -1921,6 +1929,38 @@
       "themes": []
     },
     {
+      "metricKey": "average-time-childcare-age-15-over-male",
+      "pageId": null,
+      "title": "育児の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M260100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M260100"
+        },
+        "derived": false,
+        "configHash": "35ea34df51bc5dcc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-childcare-age-15-over-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "bag-snatching-arrestee-count",
       "pageId": "ranking:bag-snatching-arrestee-count",
       "title": "ひったくりの検挙人員",
@@ -2727,6 +2767,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:canned-pineapple-domestic-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:canned-pineapple-domestic-price",
           "kind": "ranking"
         }
@@ -2966,6 +3010,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:cement-product-manufacturing-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:cement-product-manufacturing-establishment-count",
           "kind": "ranking"
@@ -5191,6 +5239,70 @@
       "themes": []
     },
     {
+      "metricKey": "day-time-population-male",
+      "pageId": null,
+      "title": "男性の昼間人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A610701"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A610701"
+        },
+        "derived": false,
+        "configHash": "bdd59e5415ec7e87"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:day-time-population-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "deaths-heart-disease-excl-hypertensive-male",
+      "pageId": null,
+      "title": "心疾患による死亡者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I910501"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I910501"
+        },
+        "derived": false,
+        "configHash": "3b685cfffa86b5dc"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:deaths-heart-disease-excl-hypertensive-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "delivery-hospital-count",
       "pageId": "ranking:delivery-hospital-count",
       "title": "分娩取扱病院数",
@@ -5887,6 +5999,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:domestic-shiitake-100g-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:domestic-shiitake-100g-price",
           "kind": "ranking"
         }
@@ -6042,6 +6158,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:elderly-care-welfare-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:elderly-care-welfare-establishment-count",
           "kind": "ranking"
@@ -7331,6 +7451,38 @@
       "themes": []
     },
     {
+      "metricKey": "enrolled-students-elementary-school-junior-high-school-male",
+      "pageId": null,
+      "title": "在学者数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E920201"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E920201"
+        },
+        "derived": false,
+        "configHash": "65fa34eb9e713908"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:enrolled-students-elementary-school-junior-high-school-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "entrusted-employee-share",
       "pageId": null,
       "title": "嘱託で働く人の割合",
@@ -7790,6 +7942,38 @@
       "consumers": [
         {
           "pageId": "ranking:filipino-guest-nights",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "final-education-population-high-school-age-40-49",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910340"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910340"
+        },
+        "derived": false,
+        "configHash": "f447e66c4102dd57"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-high-school-age-40-49",
           "kind": "ranking"
         }
       ],
@@ -8833,6 +9017,38 @@
       "themes": []
     },
     {
+      "metricKey": "foreign-resident-count-korea-female",
+      "pageId": null,
+      "title": "外国人人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A170102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A170102"
+        },
+        "derived": false,
+        "configHash": "f7ab45beb3196a99"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:foreign-resident-count-korea-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "forestry-cooperative-planned-final-felling-area",
       "pageId": null,
       "title": "森林組合の森林経営計画の主伐面積",
@@ -9368,6 +9584,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:fresh-fish-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:fresh-fish-retail-goods-seller-count",
           "kind": "ranking"
@@ -10456,6 +10676,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:general-restaurant-workers",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:general-restaurant-workers",
           "kind": "ranking"
@@ -13572,6 +13796,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:kimono-fabric-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:kimono-fabric-retail-goods-seller-count",
           "kind": "ranking"
         }
@@ -14618,6 +14846,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:lpg-wholesale-goods-sales",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:lpg-wholesale-goods-sales",
           "kind": "ranking"
@@ -16612,6 +16844,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:meeting-guided-floor-area-standard-ratio-all",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:meeting-guided-floor-area-standard-ratio-all",
           "kind": "ranking"
         }
@@ -17162,6 +17398,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:national-price-regional-difference-index-household-durables",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:national-price-regional-difference-index-household-durables",
           "kind": "ranking"
         }
@@ -17351,6 +17591,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:newspaper-publishing-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:newspaper-publishing-employee-count",
           "kind": "ranking"
@@ -18987,6 +19231,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:park-amusement-park-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:park-amusement-park-employee-count",
           "kind": "ranking"
         }
@@ -19931,6 +20179,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:pouch-handbag-maker-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:pouch-handbag-maker-establishments",
           "kind": "ranking"
@@ -21531,6 +21783,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:pump-compressor-wholesale-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:pump-compressor-wholesale-goods-seller-count",
           "kind": "ranking"
@@ -23464,6 +23720,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:self-employed-only-household-share",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:self-employed-only-household-share",
           "kind": "ranking"
         }
@@ -23787,6 +24047,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:small-new-dwelling-share",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:small-new-dwelling-share",
           "kind": "ranking"
@@ -24352,6 +24616,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:sole-proprietor-share-accommodation-food-establishments",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:sole-proprietor-share-accommodation-food-establishments",
           "kind": "ranking"
@@ -27475,6 +27743,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:vocational-education-support-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:vocational-education-support-employee-count",
           "kind": "ranking"
         }
@@ -28155,6 +28427,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:womens-wool-kimono-price",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:womens-wool-kimono-price",
           "kind": "ranking"

@@ -1530,6 +1530,30 @@
       "published": true
     },
     {
+      "id": "ranking:learning-research-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "learning-research-participation-rate-age-15-over",
+      "title": "学習・研究行動者率",
+      "href": "/ranking/learning-research-participation-rate-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:learning-research-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "learning-research-participation-rate-age-15-over-female",
+      "title": "学習・研究行動者率",
+      "href": "/ranking/learning-research-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:learning-research-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "learning-research-participation-rate-age-15-over-male",
+      "title": "学習・研究行動者率",
+      "href": "/ranking/learning-research-participation-rate-age-15-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:leased-car-fleet-count",
       "kind": "ranking",
       "key": "leased-car-fleet-count",
@@ -4528,6 +4552,22 @@
       "title": "2500ｇ未満の出生数",
       "href": "/ranking/low-birth-weight-births-under-2500g",
       "published": true
+    },
+    {
+      "id": "ranking:low-birth-weight-births-under-2500g-female",
+      "kind": "ranking",
+      "key": "low-birth-weight-births-under-2500g-female",
+      "title": "女性の2500ｇ未満の出生数",
+      "href": "/ranking/low-birth-weight-births-under-2500g-female",
+      "published": false
+    },
+    {
+      "id": "ranking:low-birth-weight-births-under-2500g-male",
+      "kind": "ranking",
+      "key": "low-birth-weight-births-under-2500g-male",
+      "title": "男性の2500ｇ未満の出生数",
+      "href": "/ranking/low-birth-weight-births-under-2500g-male",
+      "published": false
     },
     {
       "id": "ranking:low-birth-weight-rate",

@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "社会・人口統計体系以外の調査の市区町村指標の拡充",
+  "description": "data/municipalities/catalog/survey-expansion.json の形状契約。経済センサス・商業統計・国勢調査・住宅・土地統計調査・全国物価統計調査などの表から足す市区町村指標を、足した回ごとの束で持つ。判定の基準 (2026-12-31 に e-Stat の実測で確かめた): 最新の年に現行の市区町村 150 以上で 0 でない値があり、値の種類が 25 以上。最新の年が古いことと、県の値で足りることは外す理由にしない。status が candidate の束は R2 に cities.json がまだ無く、公開すると空のページになるので公開集合に入れない。data-refresh.yml の snapshot_scope=city-values で値を入れ、R2 の値を確かめてから published にする。値が入らなかった指標は candidateKeys に理由と一緒に残す。positiveOnlyKeys は 0 の割合が 50% 以上の指標で、0 を除いて順位を付ける。市区町村テーマは 1 つ 60 件までなので、ここの指標はテーマに載せなくてよい (調査のページと検索から届く)。読み込み口 packages/data-configs/src/geo-scope/municipality-survey-expansion.ts。",
+  "type": "object",
+  "required": ["batches", "candidateKeys", "positiveOnlyKeys"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": { "type": "string" },
+    "batches": {
+      "type": "object",
+      "propertyNames": { "pattern": "^[a-z][a-z0-9-]*$" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["status", "metricKeys"],
+        "additionalProperties": false,
+        "properties": {
+          "status": { "type": "string", "enum": ["candidate", "published"] },
+          "reason": { "type": "string", "minLength": 1 },
+          "metricKeys": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/definitions/metricKey" } }
+        },
+        "if": { "properties": { "status": { "const": "candidate" } } },
+        "then": { "required": ["reason"] }
+      }
+    },
+    "candidateKeys": { "type": "object", "propertyNames": { "pattern": "^[a-z0-9][a-z0-9-]*$" }, "additionalProperties": { "type": "string", "minLength": 1 } },
+    "positiveOnlyKeys": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/definitions/metricKey" } }
+  },
+  "definitions": { "metricKey": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$" } }
+}

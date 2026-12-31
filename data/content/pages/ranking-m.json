@@ -1402,6 +1402,22 @@
       "published": true
     },
     {
+      "id": "ranking:managerial-workers-upto2005-female",
+      "kind": "ranking",
+      "key": "managerial-workers-upto2005-female",
+      "title": "管理的職業従事者数",
+      "href": "/ranking/managerial-workers-upto2005-female",
+      "published": false
+    },
+    {
+      "id": "ranking:managerial-workers-upto2005-male",
+      "kind": "ranking",
+      "key": "managerial-workers-upto2005-male",
+      "title": "管理的職業従事者数",
+      "href": "/ranking/managerial-workers-upto2005-male",
+      "published": false
+    },
+    {
       "id": "ranking:mandarin-agricultural-output-value",
       "kind": "ranking",
       "key": "mandarin-agricultural-output-value",
@@ -2586,6 +2602,38 @@
       "published": false
     },
     {
+      "id": "ranking:married-ratio-age-15-64-female",
+      "kind": "ranking",
+      "key": "married-ratio-age-15-64-female",
+      "title": "有配偶者割合",
+      "href": "/ranking/married-ratio-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "ranking:married-ratio-age-15-64-male",
+      "kind": "ranking",
+      "key": "married-ratio-age-15-64-male",
+      "title": "有配偶者割合",
+      "href": "/ranking/married-ratio-age-15-64-male",
+      "published": false
+    },
+    {
+      "id": "ranking:married-ratio-age-65-over-female",
+      "kind": "ranking",
+      "key": "married-ratio-age-65-over-female",
+      "title": "有配偶者割合",
+      "href": "/ranking/married-ratio-age-65-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:married-ratio-age-65-over-male",
+      "kind": "ranking",
+      "key": "married-ratio-age-65-over-male",
+      "title": "有配偶者割合",
+      "href": "/ranking/married-ratio-age-65-over-male",
+      "published": false
+    },
+    {
       "id": "ranking:married-ratio-female-15-plus",
       "kind": "ranking",
       "key": "married-ratio-female-15-plus",
@@ -3272,6 +3320,30 @@
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "href": "/ranking/media-avg-time-unemployed-male",
       "published": true
+    },
+    {
+      "id": "ranking:media-participation-rate-age-15-over",
+      "kind": "ranking",
+      "key": "media-participation-rate-age-15-over",
+      "title": "テレビ・ラジオ・新聞・雑誌行動者率",
+      "href": "/ranking/media-participation-rate-age-15-over",
+      "published": false
+    },
+    {
+      "id": "ranking:media-participation-rate-age-15-over-female",
+      "kind": "ranking",
+      "key": "media-participation-rate-age-15-over-female",
+      "title": "テレビ・ラジオ・新聞・雑誌行動者率",
+      "href": "/ranking/media-participation-rate-age-15-over-female",
+      "published": false
+    },
+    {
+      "id": "ranking:media-participation-rate-age-15-over-male",
+      "kind": "ranking",
+      "key": "media-participation-rate-age-15-over-male",
+      "title": "テレビ・ラジオ・新聞・雑誌行動者率",
+      "href": "/ranking/media-participation-rate-age-15-over-male",
+      "published": false
     },
     {
       "id": "ranking:media-production-employees",
@@ -6512,6 +6584,22 @@
       "title": "月間有効求職者数（一般）",
       "href": "/ranking/monthly-active-job-seekers-general-annual-total",
       "published": true
+    },
+    {
+      "id": "ranking:monthly-active-job-seekers-general-annual-total-female",
+      "kind": "ranking",
+      "key": "monthly-active-job-seekers-general-annual-total-female",
+      "title": "月間有効求職者数",
+      "href": "/ranking/monthly-active-job-seekers-general-annual-total-female",
+      "published": false
+    },
+    {
+      "id": "ranking:monthly-active-job-seekers-general-annual-total-male",
+      "kind": "ranking",
+      "key": "monthly-active-job-seekers-general-annual-total-male",
+      "title": "月間有効求職者数",
+      "href": "/ranking/monthly-active-job-seekers-general-annual-total-male",
+      "published": false
     },
     {
       "id": "ranking:monthly-average-actual-working-hours-female",

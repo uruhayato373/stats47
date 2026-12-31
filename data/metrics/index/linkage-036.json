@@ -570,6 +570,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:assembly-hall-employee-count",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:assembly-hall-employee-count",
           "kind": "ranking"
         }
@@ -1835,6 +1839,70 @@
       "consumers": [
         {
           "pageId": "ranking:average-sitting-height-age-8-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-time-primary-activities-age-10-over-female",
+      "pageId": null,
+      "title": "1次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M1002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M1002"
+        },
+        "derived": false,
+        "configHash": "bb9e0a171aeff618"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-primary-activities-age-10-over-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "average-time-secondary-activities-not-employed-male",
+      "pageId": null,
+      "title": "2次活動の平均時間",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010113",
+          "filters": {
+            "cdCat01": "M200102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010113",
+          "cdCat01": "M200102"
+        },
+        "derived": false,
+        "configHash": "a80412fb223880a8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-time-secondary-activities-not-employed-male",
           "kind": "ranking"
         }
       ],
@@ -3787,6 +3855,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:clothing-repair-shop-workers",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:clothing-repair-shop-workers",
           "kind": "ranking"
@@ -6702,6 +6774,38 @@
       "themes": []
     },
     {
+      "metricKey": "final-education-population-all-graduates-age-30-39-male",
+      "pageId": null,
+      "title": "最終学歴人口",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E910131"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E910131"
+        },
+        "derived": false,
+        "configHash": "93f75c2e03b5e7ad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:final-education-population-all-graduates-age-30-39-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "fire-insurance-fireproof-wood-premium-fee",
       "pageId": null,
       "title": "防火木造住宅の火災保険料",
@@ -6982,6 +7086,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:fishery-industry-establishment-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:fishery-industry-establishment-count",
           "kind": "ranking"
@@ -9043,6 +9151,38 @@
       "themes": []
     },
     {
+      "metricKey": "high-school-students-private-male",
+      "pageId": null,
+      "title": "高等学校生徒数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E451301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E451301"
+        },
+        "derived": false,
+        "configHash": "36d82ba5475604fa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:high-school-students-private-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "home-center-sales",
       "pageId": "ranking:home-center-sales",
       "title": "ホームセンター販売額",
@@ -9444,6 +9584,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:households-all-members-commuting-share",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:households-all-members-commuting-share",
           "kind": "ranking"
@@ -10294,6 +10438,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:inland-aquaculture-employee-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:inland-aquaculture-employee-count",
           "kind": "ranking"
@@ -11509,6 +11657,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:judicial-scrivener-office-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:judicial-scrivener-office-establishments",
           "kind": "ranking"
         }
@@ -11551,6 +11703,38 @@
         },
         {
           "pageId": "ranking:junior-college-students",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "junior-college-students-private-female",
+      "pageId": null,
+      "title": "短期大学学生数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010105",
+          "filters": {
+            "cdCat01": "E630132"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010105",
+          "cdCat01": "E630132"
+        },
+        "derived": false,
+        "configHash": "45a7c212b30da78d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:junior-college-students-private-female",
           "kind": "ranking"
         }
       ],
@@ -12154,6 +12338,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:liquor-retail-goods-seller-count",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:liquor-retail-goods-seller-count",
           "kind": "ranking"
@@ -14182,6 +14370,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:monthly-rent-head-age-25-34",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:monthly-rent-head-age-25-34",
           "kind": "ranking"
@@ -16479,6 +16671,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:pre-1981-rented-dwelling-rate",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:pre-1981-rented-dwelling-rate",
           "kind": "ranking"
@@ -22444,6 +22640,10 @@
       ],
       "consumers": [
         {
+          "pageId": "municipality-ranking:taxi-operator-establishments",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:taxi-operator-establishments",
           "kind": "ranking"
         }
@@ -24267,7 +24467,43 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:vitamin-supplement-drug-price",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:vitamin-supplement-drug-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "volunteer-participation-rate-elderly-age-15-over-female",
+      "pageId": null,
+      "title": "15歳以上・女性の高齢者を対象としたボランティア活動行動者率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010107",
+          "filters": {
+            "cdCat01": "G643202"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010107",
+          "cdCat01": "G643202"
+        },
+        "derived": false,
+        "configHash": "d611c70e9a2e8779"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:volunteer-participation-rate-elderly-age-15-over-female",
           "kind": "ranking"
         }
       ],
@@ -25083,6 +25319,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:workers-per-establishment-transport-postal",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:workers-per-establishment-transport-postal",
           "kind": "ranking"
