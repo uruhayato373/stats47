@@ -19,6 +19,9 @@ export function isIntentionallyNonIndexableResource(rawUrl) {
   // ランキングのダウンロード (CSV・JSON・KML・GeoJSON)。robots.txt で取得を許し、X-Robots-Tag: noindex を返す
   // (2026-10-16)。拡張子が無いので下の判定に掛からず、是正キューに「sitemap に無い未登録」として 917 件溜まった。
   if (/^\/api\/ranking\/[^/]+\/download$/.test(pathname)) return true;
+  // 地図の描画データ (TopoJSON)。robots.txt で取得を許し、X-Robots-Tag: noindex を返す。sitemap には載せない
+  if (/^\/api\/geo\/history\/.+\.topojson$/.test(pathname) || /^\/api\/mf-topo\/[^/]+$/.test(pathname)) return true;
+  if (pathname === "/manifest.webmanifest") return true;
   return /\.(?:avif|gif|ico|jpe?g|json|m3u8|m4a|mp3|mp4|png|svg|webm|webp|woff2?)$/i.test(
     pathname,
   );

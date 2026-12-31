@@ -76,6 +76,18 @@ describe('R2 を中継する API の失敗の返し方', () => {
     expect(fetchMock.mock.calls[0][1]).toEqual({ next: { revalidate: 86400 } });
   });
 
+  it('地図の境界データは 200 のまま検索結果から外す', async () => {
+    reads.topology.mockResolvedValueOnce({ type: 'Topology' });
+    fetchMock.mockResolvedValueOnce(new Response('{"type":"Topology"}'));
+    for (const code of ['28', 'prefecture']) {
+      const response = await mfTopo(request(), params({ code }));
+      expect(response.status).toBe(200);
+      expect(response.headers.get('X-Robots-Tag')).toBe('noindex');
+      expect(response.headers.get('Cache-Control')).not.toContain('no-store');
+      expect(await response.json()).toEqual({ type: 'Topology' });
+    }
+  });
+
   it.each([
     ['指標の読み取り失敗', () => err(failure)],
     ['最新年の欠落', () => ok({})],
