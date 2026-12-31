@@ -56,16 +56,18 @@ jobs:
         env:
           INPUT_METRIC: ${{ inputs.metric }}
         run: |
+          # 鍵の一覧はファイルで渡す。Linux は引数・環境変数 1 つを 128KB までしか受けず、約 1.2 万件 (465KB) だと次の段が起動できない
           if [ -n "$INPUT_METRIC" ]; then
-            KEYS="$INPUT_METRIC"
+            printf '%s' "$INPUT_METRIC" > "$RUNNER_TEMP/metric-keys.txt"
           else
-            KEYS=$(node packages/ops/src/ci/plan-metric-ingest.mjs origin/main HEAD)
+            node packages/ops/src/ci/plan-metric-ingest.mjs origin/main HEAD > "$RUNNER_TEMP/metric-keys.txt"
           fi
-          echo "候補: ${KEYS:-(なし)}"
-          echo "keys=$KEYS" >> "$GITHUB_OUTPUT"
+          COUNT=$(tr ',' '\n' < "$RUNNER_TEMP/metric-keys.txt" | grep -c . || true)
+          echo "候補: ${COUNT} 件"
+          echo "count=$COUNT" >> "$GITHUB_OUTPUT"
 
       - name: 🟢 Setup Node.js
-        if: steps.changed.outputs.keys != ''
+        if: steps.changed.outputs.count != '0'
         uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
         with:
           node-version: "22"
@@ -73,7 +75,7 @@ jobs:
 
       - name: 📦 Restore node_modules cache
         id: node-modules-cache
-        if: steps.changed.outputs.keys != ''
+        if: steps.changed.outputs.count != '0'
         uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: |
@@ -83,21 +85,20 @@ jobs:
           key: node-modules-${{ runner.os }}-node20-${{ hashFiles('package-lock.json') }}
 
       - name: 📦 Install dependencies
-        if: steps.changed.outputs.keys != '' && steps.node-modules-cache.outputs.cache-hit != 'true'
+        if: steps.changed.outputs.count != '0' && steps.node-modules-cache.outputs.cache-hit != 'true'
         run: npm ci
 
       - name: 🆕 Ingest new metrics via data-refresh (develop のコード)
-        if: steps.changed.outputs.keys != ''
+        if: steps.changed.outputs.count != '0'
         env:
           GH_TOKEN: ${{ github.token }}
-          KEYS: ${{ steps.changed.outputs.keys }}
         run: |
           set -o pipefail
-          npx tsx packages/ops/src/ci/ingest-new-metrics.mjs run --keys "$KEYS" | tee /tmp/ingest-new-metrics.log
+          npx tsx packages/ops/src/ci/ingest-new-metrics.mjs run --keys-file "$RUNNER_TEMP/metric-keys.txt" | tee /tmp/ingest-new-metrics.log
           # pipe の終了コードは pipefail で tsx の終了コードになる (取り込めなかった指標が残れば赤)
 
       - name: 📝 Summary
-        if: always() && steps.changed.outputs.keys != ''
+        if: always() && steps.changed.outputs.count != '0'
         run: |
           {
             echo "### 新しい指標のリリース前の取り込み"

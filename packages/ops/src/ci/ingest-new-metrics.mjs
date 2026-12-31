@@ -22,6 +22,8 @@
  * - 起動の前に、r2-write を使う workflow の待ち (pending) の run が無くなるまで待つ。待っている run があるときに起動すると、
  *   その run (デプロイなど) を取り消してしまう。待ち枠が空かないまま上限を過ぎたら、取り消さずに残りを次の機会に回す。
  *
+ * 鍵の一覧は --keys-file でも渡せる。Linux は引数・環境変数 1 つを 128KB までしか受けず、約 1.2 万件 (465KB) だと起動できない。
+ *
  * 使い方 (registry を読むので tsx で動かす):
  *   npx tsx packages/ops/src/ci/ingest-new-metrics.mjs plan --keys a,b        # 取り込める指標と外す理由を JSON で出す
  *   npx tsx packages/ops/src/ci/ingest-new-metrics.mjs assert-new --keys a,b  # 1 件でも外れたら exit 1 (data-refresh の入口)
@@ -72,12 +74,31 @@ export async function ineligibleReason(key, lookup) {
 export async function partitionNewMetrics(keys, lookup) {
   const eligible = [];
   const skipped = [];
-  for (const key of [...new Set(keys)].sort()) {
-    const reason = await ineligibleReason(key, lookup);
+  const unique = [...new Set(keys)].sort();
+  const reasons = await mapConcurrent(unique, (key) => ineligibleReason(key, lookup));
+  for (const [index, key] of unique.entries()) {
+    const reason = reasons[index];
     if (reason) skipped.push({ key, reason });
     else eligible.push(key);
   }
   return { eligible, skipped };
+}
+
+/** R2 への HEAD を並べて送る本数。1.2 万件を 1 件ずつ確かめると 20 分ほどかかる */
+const CHECK_CONCURRENCY = 20;
+
+/** 順番を保ったまま、決めた本数ずつ並べて処理する。1 件でも投げたら全体を止める */
+export async function mapConcurrent(items, fn, concurrency = CHECK_CONCURRENCY) {
+  const results = new Array(items.length);
+  let next = 0;
+  const worker = async () => {
+    while (next < items.length) {
+      const index = next++;
+      results[index] = await fn(items[index]);
+    }
+  };
+  await Promise.all(Array.from({ length: Math.min(concurrency, items.length) }, worker));
+  return results;
 }
 
 export function chunkKeys(keys, size = MAX_KEYS_PER_RUN) {
@@ -131,8 +152,9 @@ export async function runNewMetricIngest(keys, { hasStoredValues, dispatch, wait
     }
     // 前の run (失敗・取り消し) が観測値だけ上げた指標は、次の run で「新しい指標」に当たらず assert-new で止まる。束から外して報告する
     const pending = [];
-    for (const key of item.keys) {
-      if (await hasStoredValues(key)) result.storedByFailedRun.push(key);
+    const stored = await mapConcurrent(item.keys, hasStoredValues);
+    for (const [index, key] of item.keys.entries()) {
+      if (stored[index]) result.storedByFailedRun.push(key);
       else pending.push(key);
     }
     if (pending.length === 0) continue;
@@ -228,8 +250,9 @@ async function waitDataRefresh(runId, repo) {
 }
 
 function parseKeys(argv) {
-  const index = argv.indexOf("--keys");
-  const raw = index >= 0 ? argv[index + 1] ?? "" : "";
+  const valueOf = (flag) => (argv.includes(flag) ? argv[argv.indexOf(flag) + 1] ?? "" : "");
+  const file = valueOf("--keys-file");
+  const raw = file ? readFileSync(file, "utf8") : valueOf("--keys");
   return raw.split(",").map((key) => key.trim()).filter(Boolean);
 }
 

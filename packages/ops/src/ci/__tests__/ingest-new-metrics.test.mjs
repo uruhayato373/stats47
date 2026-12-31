@@ -9,6 +9,7 @@ import {
   chunkKeys,
   dataRefreshDispatchArgs,
   hasStoredValuesOnR2,
+  mapConcurrent,
   partitionNewMetrics,
   r2WriteWorkflowPaths,
   runNewMetricIngest,
@@ -194,4 +195,19 @@ test("data-refresh は develop のコード・都道府県ランキングの範�
   const fields = Object.fromEntries(args.flatMap((arg, i) => (args[i - 1] === "-f" ? [arg.split("=")] : [])));
   assert.deepEqual(args.slice(0, 7), ["workflow", "run", "data-refresh.yml", "--repo", "owner/repo", "--ref", "develop"]);
   assert.deepEqual(fields, { metric: "a,b", snapshot_scope: "ranking", dry_run: "false", source_ref: "develop" });
+});
+
+test("並べて確かめても鍵と結果の対応を崩さず、1 件でも判定できなければ全体を止める", async () => {
+  const items = Array.from({ length: 53 }, (_, index) => index);
+  let running = 0;
+  let peak = 0;
+  const doubled = await mapConcurrent(items, async (item) => {
+    peak = Math.max(peak, ++running);
+    await new Promise((resolve) => setTimeout(resolve, (53 - item) % 7));
+    running--;
+    return item * 2;
+  }, 5);
+  assert.deepEqual(doubled, items.map((item) => item * 2));
+  assert.equal(peak, 5);
+  await assert.rejects(mapConcurrent(items, async (item) => { if (item === 9) throw new Error("HTTP 500"); }), /HTTP 500/);
 });

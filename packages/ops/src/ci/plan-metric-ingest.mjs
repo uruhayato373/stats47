@@ -71,7 +71,7 @@ export function isExternalMetric(file, read = (path) => readFileSync(path, "utf8
 }
 
 function runGit(args, cwd) {
-  return execFileSync("git", args, { cwd, encoding: "utf8" });
+  return execFileSync("git", args, { cwd, encoding: "utf8", maxBuffer: 64 * 1024 * 1024 });
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

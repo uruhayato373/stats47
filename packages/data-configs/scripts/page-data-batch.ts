@@ -1,3 +1,4 @@
+import { readFileSync } from "node:fs";
 import { resolveEstatAppId } from "../../estat-api/src/ingest.js";
 /**
  * page-data-batch — TS-config 駆動の e-Stat → R2 直行バッチ
@@ -13,6 +14,7 @@ import { resolveEstatAppId } from "../../estat-api/src/ingest.js";
  *   tsx packages/data-configs/scripts/page-data-batch.ts --select-only      # JSON の選択結果のみ (取得・書込なし)
  *   tsx packages/data-configs/scripts/page-data-batch.ts --all              # 明示したときだけ全有効指標
  *   tsx packages/data-configs/scripts/page-data-batch.ts --metric <key>     # 単一
+ *   tsx packages/data-configs/scripts/page-data-batch.ts --metric-file <path> # key をカンマ区切りで書いたファイル (引数は Linux で 128KB まで)
  *   tsx packages/data-configs/scripts/page-data-batch.ts --kind city        # entity 限定 (city 出力)
  *   tsx packages/data-configs/scripts/page-data-batch.ts --since 2024-01    # 更新が古いものだけ
  *   tsx packages/data-configs/scripts/page-data-batch.ts --dry-run          # fetch + 形状検証 (書かない)
@@ -64,9 +66,11 @@ export function parseBatchArgs(argv = process.argv.slice(2)): Args {
   };
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
-    if (a === "--metric") {
-      out.metric = argv[++i];
-      if (!out.metric?.trim() || out.metric.startsWith("--")) throw new Error("--metric requires keys");
+    if (a === "--metric" || a === "--metric-file") {
+      const value = argv[++i];
+      if (!value?.trim() || value.startsWith("--")) throw new Error(`${a} requires keys`);
+      out.metric = a === "--metric" ? value : readFileSync(value, "utf8").trim();
+      if (!out.metric) throw new Error(`${a} requires keys`);
     }
     else if (a === "--all") out.all = true;
     else if (a === "--select-only") out.selectOnly = true;

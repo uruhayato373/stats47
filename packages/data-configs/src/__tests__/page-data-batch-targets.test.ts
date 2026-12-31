@@ -1,3 +1,6 @@
+import { mkdtempSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 
 import { filterActiveRefreshTargets, hasNothingToPublish, isIngestableCityCode, parseBatchArgs } from "../../scripts/page-data-batch";
@@ -61,6 +64,10 @@ describe("page-data-batch の取得モード", () => {
     expect(parseBatchArgs([])).toMatchObject({ all: false, selectOnly: false, dryRun: false });
     expect(parseBatchArgs(["--all"]).all).toBe(true);
     expect(parseBatchArgs(["--select-only", "--metric", "a,b"])).toMatchObject({ all: false, selectOnly: true, metric: "a,b" });
+    // デプロイの後の取り込みは 1.2 万件の鍵を渡す。引数だと Linux の上限 (128KB) を超えて起動できない
+    const file = join(mkdtempSync(join(tmpdir(), "metric-keys-")), "keys.txt");
+    writeFileSync(file, "a,b\n");
+    expect(parseBatchArgs(["--select-only", "--metric-file", file])).toMatchObject({ selectOnly: true, metric: "a,b" });
   });
   it("曖昧な取得モード・空の指標指定・誤記は停止する", () => {
     for (const args of [["--all", "--metric", "a"], ["--select-only", "--all"], ["--select-only", "--kind", "city"], ["--metric", ""], ["--metric"], ["--alll"]]) {

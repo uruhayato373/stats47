@@ -22,7 +22,7 @@ on:
   workflow_call:
     inputs:
       ranking_image_keys:
-        description: 'ranking OGP の対象キーのカンマ区切り (呼び元で検証済み・最大500件)。空なら未公開で画像の無いキー、それも無ければ KNOWN の欠落分を最大50件'
+        description: 'ranking OGP の対象キーのカンマ区切り (呼び元で検証済み・最大500件)。空なら未公開で画像の無いキー、それも無ければ KNOWN の欠落分を最大500件'
         required: false
         type: string
         default: ''
