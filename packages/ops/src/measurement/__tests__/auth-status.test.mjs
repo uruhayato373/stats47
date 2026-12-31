@@ -386,9 +386,17 @@ test('状態を読むだけでは失敗の印を消さない', () => withRoot((r
   assert.match(readFileSync(join(REPO, 'packages/ops/src/measurement/session-preflight.mjs'), 'utf8'), /release: args\.includes\('--write'\)/);
 }));
 
-test('note はログイン自体を拒否されたら本人へ渡す (自動で直せるのは売上の再確認だけ)。KDP は次の自動処理が 1 回試す', () => {
+test('note と KDP の期限切れは自動で復旧し、本人対応の通知に含めない', () => {
   const status = build({ events: ['note', 'kdp'].map((source) => ({ source, kind: 'verify', outcome: 'session_expired', at: '2026-12-17T01:00:00.000Z' })) });
-  assert.deepEqual(['note', 'kdp'].map((id) => [row(status, id).state, row(status, id).who]), [['rejected', 'owner'], ['rejected', 'auto']]);
+  assert.deepEqual(['note', 'kdp'].map((id) => [row(status, id).state, row(status, id).who]), [['rejected', 'auto'], ['rejected', 'auto']]);
+  assert.equal(planAuthNotices(status, {}, NOW).items.some(s => ['note', 'kdp'].includes(s.id)), false);
+});
+
+test('X の期限間近は通知せず、本人確認待ちでは通知する', () => {
+  const status = build({ preflight: { sources: [session('x', 'expiring')] } });
+  assert.equal(row(status, 'x').who, 'auto');
+  const stopped = build({ events: [{ source: 'x', kind: 'login', outcome: 'human_2fa', at: '2026-12-17T01:00:00.000Z' }] });
+  assert.ok(planAuthNotices(stopped, {}, NOW).items.some(s => s.id === 'x'));
 });
 
 test('Slack の案: 反映の停止が解けたことも 1 回だけ出す', () => {

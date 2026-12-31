@@ -3,6 +3,8 @@
  * 状態のまとめ (auth-status.mjs)・管理画面 /ops/auth が同じ語を使う。
  * 管理画面 apps/admin もこれを import するので、node の API (fs・child_process) と相対 URL の解決を持たない。
  */
+/** 毎朝の復旧対象と管理画面・通知で共通。売上の再確認が短時間で切れる note は最後。 */
+export const DAILY_RELOGIN = ['a8', 'kdp', 'rakuten', 'x', 'moshimo', 'note'];
 export const PREFLIGHT_DIR = '.local/session-preflight';
 export const PREFLIGHT_FILE = `${PREFLIGHT_DIR}/latest.json`;
 
