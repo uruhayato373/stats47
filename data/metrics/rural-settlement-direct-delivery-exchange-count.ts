@@ -11,6 +11,7 @@ export const ruralSettlementDirectDeliveryExchangeCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279524",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0080",
     "cdCat01": "140",
     "displayName": "農林業センサス",

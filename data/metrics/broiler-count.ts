@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const broilerCount: MetricConfig = {
   "key": "broiler-count",
   "title": "ブロイラーの飼養羽数",
+  "subtitle": "畜産統計の調べ",
   "description": "肉用に育てる若鶏（ブロイラー）の飼養羽数。",
   "note": "調査年の2月1日現在。年間の出荷羽数が3,000羽以上の飼養者を対象にした調査。2024年の値では、飼養のない秋田・東京・神奈川・富山・石川・大阪と、値が公表されない栃木・埼玉・滋賀・奈良は、順位に含まない。",
   "unit": "千羽",

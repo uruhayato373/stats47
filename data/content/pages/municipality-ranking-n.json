@@ -1,0 +1,1533 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:naked-barley-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "naked-barley-farm-entity-count",
+      "title": "はだか麦を作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/naked-barley-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:naked-barley-harvest-volume",
+      "kind": "municipality-ranking",
+      "key": "naked-barley-harvest-volume",
+      "title": "はだか麦の収穫量の市区町村ランキング",
+      "href": "/municipalities/ranking/naked-barley-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:naked-barley-planted-area",
+      "kind": "municipality-ranking",
+      "key": "naked-barley-planted-area",
+      "title": "はだか麦の作付面積の市区町村ランキング",
+      "href": "/municipalities/ranking/naked-barley-planted-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:naked-barley-yield-per-10a",
+      "kind": "municipality-ranking",
+      "key": "naked-barley-yield-per-10a",
+      "title": "はだか麦の10a当たり収量の市区町村ランキング",
+      "href": "/municipalities/ranking/naked-barley-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:napa-cabbage-growing-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "napa-cabbage-growing-farm-entity-count",
+      "title": "はくさいを作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/napa-cabbage-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:narrow-road-under-4m-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "narrow-road-under-4m-dwelling-rate",
+      "title": "幅4m未満の道路にしか面していない住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/narrow-road-under-4m-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-forest-share",
+      "kind": "municipality-ranking",
+      "key": "national-forest-share",
+      "title": "森林のうち国有林の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/national-forest-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-benefit-count",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-benefit-count",
+      "title": "国民健康保険給付件数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-benefit-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-benefits",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-benefits",
+      "title": "国民健康保険給付金額の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-benefits",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-consultation-rate",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-consultation-rate",
+      "title": "国民健康保険被保険者受診率の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-consultation-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-medical-cost-count-treatment",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-medical-cost-count-treatment",
+      "title": "国民健康保険医療費件数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-medical-cost-count-treatment",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-medical-cost-treatment",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-medical-cost-treatment",
+      "title": "国民健康保険医療費金額の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-medical-cost-treatment",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-health-insurance-treatment-cost-per-insured",
+      "kind": "municipality-ranking",
+      "key": "national-health-insurance-treatment-cost-per-insured",
+      "title": "国民健康保険被保険者1人当たり診療費の市区町村ランキング",
+      "href": "/municipalities/ranking/national-health-insurance-treatment-cost-per-insured",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-agricultural-marine-products",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-agricultural-marine-products",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-agricultural-marine-products",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-alcoholic-drinks",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-alcoholic-drinks",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-alcoholic-drinks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-automobile-costs",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-automobile-costs",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-automobile-costs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-bedding",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-bedding",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-bedding",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-beverages",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-beverages",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-beverages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-books-printed",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-books-printed",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-books-printed",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-cereals",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-cereals",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-cereals",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-clothing",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-clothing",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-clothing",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-clothing-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-clothing-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-clothing-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-confectionery",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-confectionery",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-confectionery",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-dairy-eggs",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-dairy-eggs",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-dairy-eggs",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-domestic-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-domestic-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-domestic-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-durable-goods",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-durable-goods",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-durable-goods",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-eating-out",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-eating-out",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-eating-out",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-electricity-gas",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-electricity-gas",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-electricity-gas",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-electricity-gas-water",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-electricity-gas-water",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-electricity-gas-water",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-energy",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-energy",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-energy",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-excl-food-energy",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-excl-food-energy",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-excl-food-energy",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-fabric-thread",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-fabric-thread",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-fabric-thread",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-fish-seafood",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-fish-seafood",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-fish-seafood",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-food-industrial-products",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-food-industrial-products",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-food-industrial-products",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-footwear",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-footwear",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-footwear",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-fresh-fish-seafood",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-fresh-fish-seafood",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-fresh-fish-seafood",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-fresh-food",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-fresh-food",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-fresh-food",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-fresh-vegetables",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-fresh-vegetables",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-fresh-vegetables",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-fruit",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-fruit",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-fruit",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-gas",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-gas",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-gas",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-general-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-general-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-general-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-goods",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-goods",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-goods",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-household-consumables",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-household-consumables",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-household-consumables",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-household-durables",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-household-durables",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-household-durables",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-household-utensils",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-household-utensils",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-household-utensils",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-housing-repair",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-housing-repair",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-housing-repair",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-industrial-products",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-industrial-products",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-industrial-products",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-interior-furnishings",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-interior-furnishings",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-interior-furnishings",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-meat",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-meat",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-meat",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-medical-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-medical-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-medical-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-medical-supplies",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-medical-supplies",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-medical-supplies",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-medicines-health-supplements",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-medicines-health-supplements",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-medicines-health-supplements",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-non-durable-goods",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-non-durable-goods",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-non-durable-goods",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-oils-seasonings",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-oils-seasonings",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-oils-seasonings",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-personal-care-goods",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-personal-care-goods",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-personal-care-goods",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-personal-care-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-personal-care-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-personal-care-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-personal-effects",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-personal-effects",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-personal-effects",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-petroleum-products",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-petroleum-products",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-petroleum-products",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-prepared-food",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-prepared-food",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-prepared-food",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-public-housing-rent",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-public-housing-rent",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-public-housing-rent",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-public-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-public-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-public-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-public-utility-charges",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-public-utility-charges",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-public-utility-charges",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-recreation-durables",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-recreation-durables",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-recreation-durables",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-recreation-goods",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-recreation-goods",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-recreation-goods",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-recreation-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-recreation-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-recreation-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-rent",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-rent",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-rent",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-rice",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-rice",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-rice",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-semi-durable-goods",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-semi-durable-goods",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-semi-durable-goods",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-services",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-services",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-services",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-shirts-sweaters-underwear",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-shirts-sweaters-underwear",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-shirts-sweaters-underwear",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-textile-products",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-textile-products",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-textile-products",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-transport",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-transport",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-transport",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-tuition",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-tuition",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-tuition",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-tutorial-fees",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-tutorial-fees",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-tutorial-fees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-underwear",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-underwear",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-underwear",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-vegetables-seaweed",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-vegetables-seaweed",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-vegetables-seaweed",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-price-regional-difference-index-water-sewerage",
+      "kind": "municipality-ranking",
+      "key": "national-price-regional-difference-index-water-sewerage",
+      "title": "全国物価地域差指数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-price-regional-difference-index-water-sewerage",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:national-treasury-disbursements-municipal",
+      "kind": "municipality-ranking",
+      "key": "national-treasury-disbursements-municipal",
+      "title": "国庫支出金の市区町村ランキング",
+      "href": "/municipalities/ranking/national-treasury-disbursements-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:natural-science-institute-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "natural-science-institute-establishment-count",
+      "title": "自然科学の研究所の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/natural-science-institute-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nearest-large-hospital-outside-prefecture-share",
+      "kind": "municipality-ranking",
+      "key": "nearest-large-hospital-outside-prefecture-share",
+      "title": "最寄りの大きな病院が県外にある人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/nearest-large-hospital-outside-prefecture-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:neighborhood-commercial-district-area",
+      "kind": "municipality-ranking",
+      "key": "neighborhood-commercial-district-area",
+      "title": "近隣商業地域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/neighborhood-commercial-district-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:neonatal-deaths",
+      "kind": "municipality-ranking",
+      "key": "neonatal-deaths",
+      "title": "新生児死亡数の市区町村ランキング",
+      "href": "/municipalities/ranking/neonatal-deaths",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-0-14",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-0-14",
+      "title": "転入超過数（0〜14歳）の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-0-14",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20s",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20s",
+      "title": "転入超過数（20〜29歳）の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20s",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20s-female",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20s-female",
+      "title": "転入超過数（20〜29歳・女性）の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20s-female",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20s-male",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20s-male",
+      "title": "転入超過数（20〜29歳・男性）の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20s-male",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-30s",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-30s",
+      "title": "転入超過数（30〜39歳）の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-30s",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-65-plus",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-65-plus",
+      "title": "転入超過数（65歳以上）の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-65-plus",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:never-attended-school-population",
+      "kind": "municipality-ranking",
+      "key": "never-attended-school-population",
+      "title": "未就学の15歳以上人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-attended-school-population",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-ratio-female-50-54",
+      "kind": "municipality-ranking",
+      "key": "never-married-ratio-female-50-54",
+      "title": "未婚者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-ratio-female-50-54",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-ratio-female-65-plus",
+      "kind": "municipality-ranking",
+      "key": "never-married-ratio-female-65-plus",
+      "title": "未婚者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-ratio-female-65-plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-ratio-male-50-54",
+      "kind": "municipality-ranking",
+      "key": "never-married-ratio-male-50-54",
+      "title": "未婚者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-ratio-male-50-54",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-ratio-male-65-plus",
+      "kind": "municipality-ranking",
+      "key": "never-married-ratio-male-65-plus",
+      "title": "未婚者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-ratio-male-65-plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:new-books-magazines-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "new-books-magazines-retail-item-sales",
+      "title": "新刊の書籍・雑誌の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/new-books-magazines-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:new-condo-starts",
+      "kind": "municipality-ranking",
+      "key": "new-condo-starts",
+      "title": "着工新設分譲住宅数の市区町村ランキング",
+      "href": "/municipalities/ranking/new-condo-starts",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:new-establishment-share-census",
+      "kind": "municipality-ranking",
+      "key": "new-establishment-share-census",
+      "title": "新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/new-establishment-share-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:new-housing-floor-area",
+      "kind": "municipality-ranking",
+      "key": "new-housing-floor-area",
+      "title": "着工新設住宅床面積の市区町村ランキング",
+      "href": "/municipalities/ranking/new-housing-floor-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:new-housing-starts",
+      "kind": "municipality-ranking",
+      "key": "new-housing-starts",
+      "title": "着工新設住宅戸数の市区町村ランキング",
+      "href": "/municipalities/ranking/new-housing-starts",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:new-owner-occupied-starts",
+      "kind": "municipality-ranking",
+      "key": "new-owner-occupied-starts",
+      "title": "着工新設持家数の市区町村ランキング",
+      "href": "/municipalities/ranking/new-owner-occupied-starts",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:new-passenger-car-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "new-passenger-car-retail-goods-seller-count",
+      "title": "新車の乗用車を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/new-passenger-car-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:new-passenger-car-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "new-passenger-car-retail-item-sales",
+      "title": "新車の乗用車の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/new-passenger-car-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:new-rental-starts",
+      "kind": "municipality-ranking",
+      "key": "new-rental-starts",
+      "title": "着工新設貸家数の市区町村ランキング",
+      "href": "/municipalities/ranking/new-rental-starts",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:new-truck-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "new-truck-retail-goods-seller-count",
+      "title": "新車のトラックを売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/new-truck-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:new-truck-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "new-truck-retail-item-sales",
+      "title": "新車のトラックの小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/new-truck-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-accommodation-food-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-accommodation-food-establishments",
+      "title": "宿泊業・飲食サービス業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-accommodation-food-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-construction-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-construction-establishments",
+      "title": "建設業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-construction-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-education-support-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-education-support-establishments",
+      "title": "教育・学習支援業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-education-support-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-information-communication-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-information-communication-establishments",
+      "title": "情報通信業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-information-communication-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-living-amusement-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-living-amusement-establishments",
+      "title": "生活関連サービス業・娯楽業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-living-amusement-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-manufacturing-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-manufacturing-establishments",
+      "title": "製造業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-manufacturing-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-medical-welfare-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-medical-welfare-establishments",
+      "title": "医療・福祉の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-medical-welfare-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-other-services-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-other-services-establishments",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-other-services-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-professional-technical-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-professional-technical-establishments",
+      "title": "学術研究・専門・技術サービス業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-professional-technical-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-real-estate-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-real-estate-establishments",
+      "title": "不動産業・物品賃貸業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-real-estate-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-transport-postal-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-transport-postal-establishments",
+      "title": "運輸業・郵便業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-transport-postal-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newly-opened-share-wholesale-retail-establishments",
+      "kind": "municipality-ranking",
+      "key": "newly-opened-share-wholesale-retail-establishments",
+      "title": "卸売業・小売業の事業所のうち新しくできた事業所の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/newly-opened-share-wholesale-retail-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newspaper-publishing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "newspaper-publishing-employee-count",
+      "title": "新聞の発行業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/newspaper-publishing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newspaper-publishing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "newspaper-publishing-establishment-count",
+      "title": "新聞の発行業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/newspaper-publishing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newspaper-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "newspaper-retail-goods-seller-count",
+      "title": "新聞を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/newspaper-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newspaper-single-copy-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "newspaper-single-copy-retail-item-sales",
+      "title": "新聞の一部売りの小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/newspaper-single-copy-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:newspaper-subscription-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "newspaper-subscription-retail-item-sales",
+      "title": "定期購読の新聞の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/newspaper-subscription-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nhi-insured-persons",
+      "kind": "municipality-ranking",
+      "key": "nhi-insured-persons",
+      "title": "国民健康保険被保険者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nhi-insured-persons",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:night-soil-treatment-volume",
+      "kind": "municipality-ranking",
+      "key": "night-soil-treatment-volume",
+      "title": "し尿処理量の市区町村ランキング",
+      "href": "/municipalities/ranking/night-soil-treatment-volume",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:no-road-access-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "no-road-access-dwelling-rate",
+      "title": "敷地が道路に接していない住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/no-road-access-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-agri-worker-households-head-mainly-employee",
+      "kind": "municipality-ranking",
+      "key": "non-agri-worker-households-head-mainly-employee",
+      "title": "非農林漁業就業者世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agri-worker-households-head-mainly-employee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-agri-worker-households-nonagri-employee",
+      "kind": "municipality-ranking",
+      "key": "non-agri-worker-households-nonagri-employee",
+      "title": "非農林漁業就業者世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agri-worker-households-nonagri-employee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-agri-worker-households-nonagri-owner",
+      "kind": "municipality-ranking",
+      "key": "non-agri-worker-households-nonagri-owner",
+      "title": "非農林漁業就業者世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agri-worker-households-nonagri-owner",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-agri-worker-households-nonagri-owner-employee",
+      "kind": "municipality-ranking",
+      "key": "non-agri-worker-households-nonagri-owner-employee",
+      "title": "非農林漁業就業者世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agri-worker-households-nonagri-owner-employee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-agricultural-income",
+      "kind": "municipality-ranking",
+      "key": "non-agricultural-income",
+      "title": "農外所得の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agricultural-income",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-agriculture-excl-public-private-employees",
+      "kind": "municipality-ranking",
+      "key": "non-agriculture-excl-public-private-employees",
+      "title": "従業者数（民営・非農林漁業（公務を除く））の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agriculture-excl-public-private-employees",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-agriculture-excl-public-private-establishments",
+      "kind": "municipality-ranking",
+      "key": "non-agriculture-excl-public-private-establishments",
+      "title": "事業所数（民営・非農林漁業（公務を除く））の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agriculture-excl-public-private-establishments",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-agriculture-excl-public-private-sales",
+      "kind": "municipality-ranking",
+      "key": "non-agriculture-excl-public-private-sales",
+      "title": "売上金額（民営・非農林漁業（公務を除く））の市区町村ランキング",
+      "href": "/municipalities/ranking/non-agriculture-excl-public-private-sales",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-consumption-expenditure-worker-households",
+      "kind": "municipality-ranking",
+      "key": "non-consumption-expenditure-worker-households",
+      "title": "非消費支出の市区町村ランキング",
+      "href": "/municipalities/ranking/non-consumption-expenditure-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-consumption-expenditure-worker-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "non-consumption-expenditure-worker-households-kakei",
+      "title": "非消費支出の市区町村ランキング",
+      "href": "/municipalities/ranking/non-consumption-expenditure-worker-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-consumption-expenditure-worker-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "non-consumption-expenditure-worker-households-national-survey",
+      "title": "非消費支出の市区町村ランキング",
+      "href": "/municipalities/ranking/non-consumption-expenditure-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-flush-toilet-population-city",
+      "kind": "municipality-ranking",
+      "key": "non-flush-toilet-population-city",
+      "title": "非水洗化人口の市区町村ランキング",
+      "href": "/municipalities/ranking/non-flush-toilet-population-city",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-labor-force-housework",
+      "kind": "municipality-ranking",
+      "key": "non-labor-force-housework",
+      "title": "非労働力人口（家事）の市区町村ランキング",
+      "href": "/municipalities/ranking/non-labor-force-housework",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-labor-force-other",
+      "kind": "municipality-ranking",
+      "key": "non-labor-force-other",
+      "title": "非労働力人口（その他）の市区町村ランキング",
+      "href": "/municipalities/ranking/non-labor-force-other",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-labor-force-population",
+      "kind": "municipality-ranking",
+      "key": "non-labor-force-population",
+      "title": "非労働力人口（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/non-labor-force-population",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-labor-force-population-female",
+      "kind": "municipality-ranking",
+      "key": "non-labor-force-population-female",
+      "title": "非労働力人口（女）の市区町村ランキング",
+      "href": "/municipalities/ranking/non-labor-force-population-female",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-labor-force-population-male",
+      "kind": "municipality-ranking",
+      "key": "non-labor-force-population-male",
+      "title": "非労働力人口（男）の市区町村ランキング",
+      "href": "/municipalities/ranking/non-labor-force-population-male",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-labor-force-studying",
+      "kind": "municipality-ranking",
+      "key": "non-labor-force-studying",
+      "title": "非労働力人口（通学）の市区町村ランキング",
+      "href": "/municipalities/ranking/non-labor-force-studying",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-national-forest-area",
+      "kind": "municipality-ranking",
+      "key": "non-national-forest-area",
+      "title": "民有林の面積の市区町村ランキング",
+      "href": "/municipalities/ranking/non-national-forest-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-nuclear-family-households",
+      "kind": "municipality-ranking",
+      "key": "non-nuclear-family-households",
+      "title": "核家族以外の世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-nuclear-family-households",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-refrigerated-warehousing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "non-refrigerated-warehousing-employee-count",
+      "title": "倉庫業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-refrigerated-warehousing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-refrigerated-warehousing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "non-refrigerated-warehousing-establishment-count",
+      "title": "倉庫業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-refrigerated-warehousing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-residential-property-leasing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "non-residential-property-leasing-employee-count",
+      "title": "貸事務所・土地賃貸などの不動産賃貸業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-residential-property-leasing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-residential-property-leasing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "non-residential-property-leasing-establishment-count",
+      "title": "貸事務所・土地賃貸などの不動産賃貸業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-residential-property-leasing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-store-retailer-count",
+      "kind": "municipality-ranking",
+      "key": "non-store-retailer-count",
+      "title": "無店舗小売店数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-store-retailer-count",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-wooden-building-contractor-establishments",
+      "kind": "municipality-ranking",
+      "key": "non-wooden-building-contractor-establishments",
+      "title": "ビルなど木造以外の建築工事業者の数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-wooden-building-contractor-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-wooden-building-contractor-workers",
+      "kind": "municipality-ranking",
+      "key": "non-wooden-building-contractor-workers",
+      "title": "ビルなど木造以外の建築工事業者で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-wooden-building-contractor-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-wooden-dwellings",
+      "kind": "municipality-ranking",
+      "key": "non-wooden-dwellings",
+      "title": "非木造住宅数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-wooden-dwellings",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:non-working-households",
+      "kind": "municipality-ranking",
+      "key": "non-working-households",
+      "title": "非就業者世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-working-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nondeposit-credit-employee-count",
+      "kind": "municipality-ranking",
+      "key": "nondeposit-credit-employee-count",
+      "title": "貸金業・クレジットカード会社などの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nondeposit-credit-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nondeposit-credit-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "nondeposit-credit-establishment-count",
+      "title": "貸金業・クレジットカード会社などの数の市区町村ランキング",
+      "href": "/municipalities/ranking/nondeposit-credit-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-casting-employee-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-casting-employee-count",
+      "title": "非鉄金属の鋳物・鍛造品などの製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-casting-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-rolling-employee-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-rolling-employee-count",
+      "title": "アルミニウムや銅など非鉄金属の圧延・押出加工業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-rolling-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-secondary-refining-employee-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-secondary-refining-employee-count",
+      "title": "再生地金や合金をつくる非鉄金属の製錬業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-secondary-refining-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonlife-insurance-employee-count",
+      "kind": "municipality-ranking",
+      "key": "nonlife-insurance-employee-count",
+      "title": "損害保険業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonlife-insurance-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonlife-insurance-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "nonlife-insurance-establishment-count",
+      "title": "損害保険業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonlife-insurance-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:noodle-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "noodle-retail-goods-seller-count",
+      "title": "麺類を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/noodle-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:noodles-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "noodles-retail-item-sales",
+      "title": "麺類の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/noodles-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:norimaki-bento-price",
+      "kind": "municipality-ranking",
+      "key": "norimaki-bento-price",
+      "title": "のり巻きの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/norimaki-bento-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:norimaki-dish-price",
+      "kind": "municipality-ranking",
+      "key": "norimaki-dish-price",
+      "title": "のり巻きの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/norimaki-dish-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nuclear-family-household-count",
+      "kind": "municipality-ranking",
+      "key": "nuclear-family-household-count",
+      "title": "核家族世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/nuclear-family-household-count",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nuclear-family-households-ratio",
+      "kind": "municipality-ranking",
+      "key": "nuclear-family-households-ratio",
+      "title": "核家族世帯割合の市区町村ランキング",
+      "href": "/municipalities/ranking/nuclear-family-households-ratio",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nuclear-family-households-with-65plus",
+      "kind": "municipality-ranking",
+      "key": "nuclear-family-households-with-65plus",
+      "title": "65歳以上の世帯員のいる核家族世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/nuclear-family-households-with-65plus",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-commercial-employees-wholesale-retail",
+      "kind": "municipality-ranking",
+      "key": "number-of-commercial-employees-wholesale-retail",
+      "title": "商業従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-commercial-employees-wholesale-retail",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-agriculture-forestry",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-agriculture-forestry",
+      "title": "事業所数（農業、林業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-agriculture-forestry",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-agriculture-forestry-fisheries",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-agriculture-forestry-fisheries",
+      "title": "事業所数（農林漁業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-agriculture-forestry-fisheries",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-construction",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-construction",
+      "title": "事業所数（建設業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-construction",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-economic-census-basic-survey",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-economic-census-basic-survey",
+      "title": "事業所数（経済センサス基礎調査）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-economic-census-basic-survey",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-education-learning-support",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-education-learning-support",
+      "title": "事業所数（教育、学習支援業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-education-learning-support",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-establishment-corporate-statistics",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-establishment-corporate-statistics",
+      "title": "事業所数（事業所・企業統計調査）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-establishment-corporate-statistics",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-finance-insurance",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-finance-insurance",
+      "title": "事業所数（金融業、保険業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-finance-insurance",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-fisheries",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-fisheries",
+      "title": "事業所数（漁業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-fisheries",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-information-communication",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-information-communication",
+      "title": "事業所数（情報通信業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-information-communication",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-manufacturing",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-manufacturing",
+      "title": "事業所数（製造業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-manufacturing",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-medical-welfare",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-medical-welfare",
+      "title": "事業所数（医療、福祉）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-medical-welfare",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-mining-quarrying-gravel-extraction",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-mining-quarrying-gravel-extraction",
+      "title": "事業所数（鉱業、採石業、砂利採取業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-mining-quarrying-gravel-extraction",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-real-estate-leasing",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-real-estate-leasing",
+      "title": "事業所数（不動産業、物品賃貸業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-real-estate-leasing",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-transport-post",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-transport-post",
+      "title": "事業所数（運輸業、郵便業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-transport-post",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:number-of-establishments-wholesale-retail",
+      "kind": "municipality-ranking",
+      "key": "number-of-establishments-wholesale-retail",
+      "title": "事業所数（卸売業、小売業）の市区町村ランキング",
+      "href": "/municipalities/ranking/number-of-establishments-wholesale-retail",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nursery-enrolled-children",
+      "kind": "municipality-ranking",
+      "key": "nursery-enrolled-children",
+      "title": "保育所等在所児数の市区町村ランキング",
+      "href": "/municipalities/ranking/nursery-enrolled-children",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nursery-facility-count",
+      "kind": "municipality-ranking",
+      "key": "nursery-facility-count",
+      "title": "保育所等数の市区町村ランキング",
+      "href": "/municipalities/ranking/nursery-facility-count",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nursery-type-ece-center-enrolled-children",
+      "kind": "municipality-ranking",
+      "key": "nursery-type-ece-center-enrolled-children",
+      "title": "認定こども園在所児数（保育所型）の市区町村ランキング",
+      "href": "/municipalities/ranking/nursery-type-ece-center-enrolled-children",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nursery-waiting-children-rate",
+      "kind": "municipality-ranking",
+      "key": "nursery-waiting-children-rate",
+      "title": "保育所等利用待機児童率の市区町村ランキング",
+      "href": "/municipalities/ranking/nursery-waiting-children-rate",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nursery-within-500m-young-child-household-ratio",
+      "kind": "municipality-ranking",
+      "key": "nursery-within-500m-young-child-household-ratio",
+      "title": "保育所まで500m未満の子育て世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/nursery-within-500m-young-child-household-ratio",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:nursing-welfare-facilities-basic-tabulation-6510-per",
+      "kind": "municipality-ranking",
+      "key": "nursing-welfare-facilities-basic-tabulation-6510-per",
+      "title": "介護老人福祉施設（基本票）の市区町村ランキング",
+      "href": "/municipalities/ranking/nursing-welfare-facilities-basic-tabulation-6510-per",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nursing-welfare-facilities-detailed-tabulation-6510-per",
+      "kind": "municipality-ranking",
+      "key": "nursing-welfare-facilities-detailed-tabulation-6510-per",
+      "title": "介護老人福祉施設（詳細票）の市区町村ランキング",
+      "href": "/municipalities/ranking/nursing-welfare-facilities-detailed-tabulation-6510-per",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nursing-welfare-facility-count-per-100k-65plus",
+      "kind": "municipality-ranking",
+      "key": "nursing-welfare-facility-count-per-100k-65plus",
+      "title": "介護老人福祉施設数（65歳以上人口10万人当たり）の市区町村ランキング",
+      "href": "/municipalities/ranking/nursing-welfare-facility-count-per-100k-65plus",
+      "published": true
+    }
+  ]
+}

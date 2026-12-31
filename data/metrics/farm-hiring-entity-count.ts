@@ -19,6 +19,14 @@ export const farmHiringEntityCount: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926050"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072868",
+    "cdCat02": "1001",
+    "areaTables": "agri-census-2020-28",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072868"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -65,7 +73,8 @@ export const farmHiringEntityCount: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

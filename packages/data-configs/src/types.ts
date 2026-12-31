@@ -168,16 +168,27 @@ export interface EstatSource {
          * その 8 県ちょうどが欠けることを許す (それ以外の欠けは従来どおり fail)。未指定は 47 県。
          */
         coverage?: 'coastal';
+        /**
+         * 時間軸の無い表の調査年に足す年数。農林業センサスの表は「令和２年_…」「平成27年_…」のように
+         * 前回の値を別の項目として並べるので、前回の項目を選ぶときに `-5` を書いて前回の年にする。
+         * 時間軸のある表に書くと取り込みを失敗させる。
+         */
+        yearOffset?: number;
       }
     | { axis: EstatCategoryAxis; scheme: 'seq-municipality' }
     | { axis: EstatCategoryAxis | 'area'; scheme: 'bureau' }
     | CompoundNameAreaAxis;
   /**
+   * 1 県 1 枚に分かれた表の束 (台帳 `estat.area-table-sets` の名前)。`statsDataId` には束の中の 1 枚 (出典リンクに使う) を書く。
+   * 地域と年は台帳が決めるので、`areaAxis` とは同時に使わない。
+   */
+  areaTables?: string;
+  /**
    * 市区町村コード 5 桁の表から、県庁所在市 (東京は特別区部) の値を都道府県の値として採る (小売物価統計の都市別の表)。
    * 県全体の値ではないので、`note` に県庁所在市の値であることを書く。家計調査は `kakei-chousa` を使う。
    *
    * `single-prefecture-region`: 北海道と沖縄県の行が無く「北海道地方」「沖縄地方」の行だけがある表 (農地の権利移動・借賃等調査) で、
-   * 県 1 つだけの地方の行を県の値として採る。県の行がある表には使わない。
+   * 県 1 つだけの地方の行を県の値として採る。経済産業局の管区・集落営農実態調査の全国農業地域・土地基本調査の北海道ブロックも同じ。年や品目によって県の行もある表では、県の行の数値を優先する。
    *
    * `prefecture-code-offset-2`: 県コードが一律に 2 つずれた表 (工業統計調査 2017〜2020 年の産業編。03000 = 北海道、49000 = 沖縄) を正しいコードへ戻す。
    */
@@ -353,7 +364,7 @@ export type CalculationFormula =
  */
 export type EstatSupplementSource = Pick<
   EstatSource,
-  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'areaTables' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
 >;
 
 /**

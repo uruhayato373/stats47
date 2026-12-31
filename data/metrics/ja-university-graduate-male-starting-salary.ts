@@ -11,6 +11,10 @@ export const jaUniversityGraduateMaleStartingSalary: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003388314",
+    "areaAxis": {
+      "axis": "area",
+      "scheme": "name"
+    },
     "valueScale": 0.1,
     "cdTab": "0140",
     "cdCat01": "100",

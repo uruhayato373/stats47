@@ -19,6 +19,14 @@ export const fruitMainFarmEntityCount: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926009"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072849",
+    "cdCat02": "1008",
+    "areaTables": "agri-census-2020-09",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072849"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -47,13 +55,36 @@ export const fruitMainFarmEntityCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003055031"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055031",
+        "cdCat01": "024",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055031"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      2005,
       2010,
       2015,
       2020

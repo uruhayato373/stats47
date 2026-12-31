@@ -20,14 +20,101 @@ export const kidneyBeanHarvestVolume: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004046421"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1948,
+        1949,
+        1950,
+        1951,
+        1952,
+        1953,
+        1954,
+        1955,
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1966,
+        1967,
+        1968,
+        1982,
+        1985,
+        1988,
+        1991,
+        1995,
+        1998,
+        2001,
+        2003,
+        2006,
+        2009,
+        2012,
+        2015,
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002000378",
+        "cdCat02": "1003",
+        "areaTables": "crop-harvest-kidney-bean",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002000378"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      1948,
+      1949,
+      1950,
+      1951,
+      1952,
+      1953,
+      1954,
+      1955,
+      1956,
+      1957,
+      1958,
+      1959,
+      1960,
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1966,
+      1967,
+      1968,
+      1982,
+      1985,
+      1988,
+      1991,
+      1995,
+      1998,
+      2001,
+      2003,
+      2006,
+      2009,
+      2012,
+      2015,
+      2018,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

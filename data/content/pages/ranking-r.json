@@ -4090,6 +4090,14 @@
       "published": false
     },
     {
+      "id": "ranking:rice-crop-situation-index",
+      "kind": "ranking",
+      "key": "rice-crop-situation-index",
+      "title": "水稲の作況指数",
+      "href": "/ranking/rice-crop-situation-index",
+      "published": false
+    },
+    {
       "id": "ranking:rice-crop-yield-index",
       "kind": "ranking",
       "key": "rice-crop-yield-index",
@@ -4431,6 +4439,14 @@
       "key": "rice-mutual-aid-yield-loss",
       "title": "水稲共済の対象になった被害で減った収穫量",
       "href": "/ranking/rice-mutual-aid-yield-loss",
+      "published": false
+    },
+    {
+      "id": "ranking:rice-normal-yield-per-10a",
+      "kind": "ranking",
+      "key": "rice-normal-yield-per-10a",
+      "title": "水稲の10a当たり平年収量",
+      "href": "/ranking/rice-normal-yield-per-10a",
       "published": false
     },
     {
@@ -5730,6 +5746,14 @@
       "published": false
     },
     {
+      "id": "ranking:rural-settlement-beautification-activity-count",
+      "kind": "ranking",
+      "key": "rural-settlement-beautification-activity-count",
+      "title": "環境美化の活動をする農業集落の数",
+      "href": "/ranking/rural-settlement-beautification-activity-count",
+      "published": false
+    },
+    {
       "id": "ranking:rural-settlement-bus-stop-walk-15min-share",
       "kind": "ranking",
       "key": "rural-settlement-bus-stop-walk-15min-share",
@@ -5783,6 +5807,14 @@
       "key": "rural-settlement-environment-care-activity-share",
       "title": "環境美化の活動をする農業集落の割合",
       "href": "/ranking/rural-settlement-environment-care-activity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rural-settlement-event-activity-count",
+      "kind": "ranking",
+      "key": "rural-settlement-event-activity-count",
+      "title": "祭りやイベントを開く農業集落の数",
+      "href": "/ranking/rural-settlement-event-activity-count",
       "published": false
     },
     {
@@ -5871,6 +5903,14 @@
       "key": "rural-settlement-local-event-activity-share",
       "title": "イベントを開く農業集落の割合",
       "href": "/ranking/rural-settlement-local-event-activity-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rural-settlement-low-farmland-share",
+      "kind": "ranking",
+      "key": "rural-settlement-low-farmland-share",
+      "title": "耕地が少ない農業集落の割合",
+      "href": "/ranking/rural-settlement-low-farmland-share",
       "published": false
     },
     {
@@ -6183,6 +6223,30 @@
       "key": "rural-settlement-without-community-function-share",
       "title": "集落としての活動がない農業集落の割合",
       "href": "/ranking/rural-settlement-without-community-function-share",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-harvest-volume",
+      "kind": "ranking",
+      "key": "rush-harvest-volume",
+      "title": "い草の収穫量",
+      "href": "/ranking/rush-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-planted-area",
+      "kind": "ranking",
+      "key": "rush-planted-area",
+      "title": "い草の作付面積",
+      "href": "/ranking/rush-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:rush-yield-per-10a",
+      "kind": "ranking",
+      "key": "rush-yield-per-10a",
+      "title": "い草の10a当たり収量",
+      "href": "/ranking/rush-yield-per-10a",
       "published": false
     },
     {

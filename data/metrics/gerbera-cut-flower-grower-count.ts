@@ -11,11 +11,37 @@ export const gerberaCutFlowerGrowerCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313730",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "230",
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313730"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1991,
+        1992,
+        1993,
+        1994,
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896096",
+        "cdCat02": "001",
+        "cdCat03": "001",
+        "cdCat04": "013",
+        "areaTables": "cut-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896096"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -26,8 +52,16 @@ export const gerberaCutFlowerGrowerCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2002,
-    "to": 2004
+    "years": [
+      1991,
+      1992,
+      1993,
+      1994,
+      1997,
+      2002,
+      2003,
+      2004
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

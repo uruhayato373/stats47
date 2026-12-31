@@ -94,6 +94,10 @@ export const jaNewGraduateHireCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003411037",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "110",
         "cdCat03": "110",
         "axisSum": {

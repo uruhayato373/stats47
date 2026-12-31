@@ -7,7 +7,7 @@
       "key": "game-arcade-establishments",
       "title": "ゲームセンターの数",
       "href": "/ranking/game-arcade-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-arcade-sales",
@@ -15,7 +15,7 @@
       "key": "game-arcade-sales",
       "title": "ゲームセンターの年間売上高",
       "href": "/ranking/game-arcade-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-arcade-workers",
@@ -23,7 +23,7 @@
       "key": "game-arcade-workers",
       "title": "ゲームセンターで働く人の数",
       "href": "/ranking/game-arcade-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-console-consumption-expenditure",
@@ -47,7 +47,7 @@
       "key": "game-console-internet-household-ownership-rate",
       "title": "ネット接続ができる家庭用ゲーム機を持つ世帯の割合",
       "href": "/ranking/game-console-internet-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-console-internet-user-rate",
@@ -55,7 +55,7 @@
       "key": "game-console-internet-user-rate",
       "title": "家庭用ゲーム機でインターネットを使う人の割合",
       "href": "/ranking/game-console-internet-user-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-capacity",
@@ -63,7 +63,7 @@
       "key": "game-facility-capacity",
       "title": "ジビエ処理施設の年間処理能力",
       "href": "/ranking/game-facility-capacity",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-floor-area",
@@ -71,7 +71,7 @@
       "key": "game-facility-floor-area",
       "title": "ジビエ処理施設の平均施設面積",
       "href": "/ranking/game-facility-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-meat-sales-value",
@@ -79,7 +79,7 @@
       "key": "game-facility-meat-sales-value",
       "title": "ジビエの食肉の販売金額",
       "href": "/ranking/game-facility-meat-sales-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-non-meat-sales-value",
@@ -87,7 +87,7 @@
       "key": "game-facility-non-meat-sales-value",
       "title": "ジビエの食肉以外の販売金額",
       "href": "/ranking/game-facility-non-meat-sales-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-operating-days",
@@ -95,7 +95,7 @@
       "key": "game-facility-operating-days",
       "title": "ジビエ処理施設の年間稼働日数",
       "href": "/ranking/game-facility-operating-days",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-revenue-per-facility",
@@ -103,7 +103,7 @@
       "key": "game-facility-revenue-per-facility",
       "title": "ジビエ処理施設1か所当たりの販売収入",
       "href": "/ranking/game-facility-revenue-per-facility",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-total-value",
@@ -111,7 +111,7 @@
       "key": "game-facility-total-value",
       "title": "ジビエの処理で得た金額",
       "href": "/ranking/game-facility-total-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-venison-sales-value",
@@ -119,7 +119,7 @@
       "key": "game-facility-venison-sales-value",
       "title": "シカ肉の販売金額",
       "href": "/ranking/game-facility-venison-sales-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-waste-cost-per-facility",
@@ -127,7 +127,7 @@
       "key": "game-facility-waste-cost-per-facility",
       "title": "ジビエ処理施設の廃棄物処理費",
       "href": "/ranking/game-facility-waste-cost-per-facility",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-waste-cost-per-ton",
@@ -135,7 +135,7 @@
       "key": "game-facility-waste-cost-per-ton",
       "title": "ジビエ処理の廃棄物1t当たりの処理費",
       "href": "/ranking/game-facility-waste-cost-per-ton",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-waste-per-facility",
@@ -143,7 +143,7 @@
       "key": "game-facility-waste-per-facility",
       "title": "ジビエ処理施設1か所当たりの廃棄物の量",
       "href": "/ranking/game-facility-waste-per-facility",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-waste-volume",
@@ -151,7 +151,7 @@
       "key": "game-facility-waste-volume",
       "title": "ジビエ処理施設の廃棄物の量",
       "href": "/ranking/game-facility-waste-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-wild-boar-meat-sales-value",
@@ -159,7 +159,7 @@
       "key": "game-facility-wild-boar-meat-sales-value",
       "title": "イノシシ肉の販売金額",
       "href": "/ranking/game-facility-wild-boar-meat-sales-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-facility-workers-per-facility",
@@ -167,7 +167,7 @@
       "key": "game-facility-workers-per-facility",
       "title": "ジビエ処理施設1か所当たりの作業者数",
       "href": "/ranking/game-facility-workers-per-facility",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-goods-retail-goods-seller-count",
@@ -175,7 +175,7 @@
       "key": "game-goods-retail-goods-seller-count",
       "title": "ゲーム機・ゲームソフト類を売る店の数",
       "href": "/ranking/game-goods-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-goods-retail-item-sales",
@@ -183,7 +183,7 @@
       "key": "game-goods-retail-item-sales",
       "title": "ゲーム機・ゲームソフト類の小売販売額",
       "href": "/ranking/game-goods-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-gun-capture-share",
@@ -191,7 +191,7 @@
       "key": "game-gun-capture-share",
       "title": "解体した野生鳥獣のうち銃で捕った割合",
       "href": "/ranking/game-gun-capture-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-home-consumption-volume",
@@ -199,7 +199,7 @@
       "key": "game-meat-home-consumption-volume",
       "title": "自家消費に回されたジビエの量",
       "href": "/ranking/game-meat-home-consumption-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-processing-facility-count",
@@ -207,7 +207,7 @@
       "key": "game-meat-processing-facility-count",
       "title": "野生鳥獣の食肉処理施設の数",
       "href": "/ranking/game-meat-processing-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-sales-share-to-direct",
@@ -215,7 +215,7 @@
       "key": "game-meat-sales-share-to-direct",
       "title": "ジビエの食肉販売に占める消費者向けの割合",
       "href": "/ranking/game-meat-sales-share-to-direct",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-sales-share-to-processor",
@@ -223,7 +223,7 @@
       "key": "game-meat-sales-share-to-processor",
       "title": "ジビエの食肉販売に占める加工品の製造業者向けの割合",
       "href": "/ranking/game-meat-sales-share-to-processor",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-sales-share-to-restaurant",
@@ -231,7 +231,7 @@
       "key": "game-meat-sales-share-to-restaurant",
       "title": "ジビエの食肉販売に占める外食や宿泊施設向けの割合",
       "href": "/ranking/game-meat-sales-share-to-restaurant",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-sales-share-to-retail",
@@ -239,7 +239,7 @@
       "key": "game-meat-sales-share-to-retail",
       "title": "ジビエの食肉販売に占める小売業者向けの割合",
       "href": "/ranking/game-meat-sales-share-to-retail",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-sales-share-to-wholesale",
@@ -247,7 +247,7 @@
       "key": "game-meat-sales-share-to-wholesale",
       "title": "ジビエの食肉販売に占める卸売業者向けの割合",
       "href": "/ranking/game-meat-sales-share-to-wholesale",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-sales-volume",
@@ -255,7 +255,7 @@
       "key": "game-meat-sales-volume",
       "title": "食肉として販売されたジビエの量",
       "href": "/ranking/game-meat-sales-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-meat-utilization",
@@ -271,7 +271,7 @@
       "key": "game-meat-utilization-per-facility",
       "title": "1施設当たりのジビエ利用量",
       "href": "/ranking/game-meat-utilization-per-facility",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-pet-food-facility-count",
@@ -279,7 +279,7 @@
       "key": "game-pet-food-facility-count",
       "title": "ジビエのペットフードを販売する施設の数",
       "href": "/ranking/game-pet-food-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-pet-food-volume",
@@ -287,7 +287,7 @@
       "key": "game-pet-food-volume",
       "title": "ペットフード向けに販売されたジビエの量",
       "href": "/ranking/game-pet-food-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-processing-contract-fee",
@@ -295,7 +295,7 @@
       "key": "game-processing-contract-fee",
       "title": "ジビエの解体処理を請け負った金額",
       "href": "/ranking/game-processing-contract-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-processing-contract-unit-price",
@@ -303,7 +303,7 @@
       "key": "game-processing-contract-unit-price",
       "title": "ジビエの解体処理の請負価格",
       "href": "/ranking/game-processing-contract-unit-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-processing-contract-volume",
@@ -311,7 +311,7 @@
       "key": "game-processing-contract-volume",
       "title": "ジビエの解体処理を請け負った量",
       "href": "/ranking/game-processing-contract-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-software-company-workers",
@@ -319,7 +319,7 @@
       "key": "game-software-company-workers",
       "title": "ゲームソフト会社で働く人の数",
       "href": "/ranking/game-software-company-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-software-consumption-expenditure",
@@ -335,7 +335,7 @@
       "key": "game-trap-capture-share",
       "title": "解体した野生鳥獣のうちわなで捕った割合",
       "href": "/ranking/game-trap-capture-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:game-tv-internet-user-rate",
@@ -343,7 +343,7 @@
       "key": "game-tv-internet-user-rate",
       "title": "ゲーム機やテレビでインターネットを使う人の割合",
       "href": "/ranking/game-tv-internet-user-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garbage-collection-establishments",
@@ -351,7 +351,7 @@
       "key": "garbage-collection-establishments",
       "title": "ごみの収集運搬業者の数",
       "href": "/ranking/garbage-collection-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garbage-collection-population",
@@ -367,7 +367,7 @@
       "key": "garbage-collection-sales",
       "title": "ごみの収集運搬業者の年間売上高",
       "href": "/ranking/garbage-collection-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garbage-collection-workers",
@@ -375,7 +375,7 @@
       "key": "garbage-collection-workers",
       "title": "ごみの収集運搬業者で働く人の数",
       "href": "/ranking/garbage-collection-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garbage-final-disposal",
@@ -407,7 +407,7 @@
       "key": "garden-equipped-detached-house-rate",
       "title": "庭のある一戸建ての割合",
       "href": "/ranking/garden-equipped-detached-house-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garden-hose-price",
@@ -415,7 +415,7 @@
       "key": "garden-hose-price",
       "title": "散水ホースの価格",
       "href": "/ranking/garden-hose-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garden-maintenance-consumption-expenditure",
@@ -447,7 +447,7 @@
       "key": "gardener-landscaper-count",
       "title": "植木職人・造園師の人数",
       "href": "/ranking/gardener-landscaper-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gardening-supplies-consumption-expenditure",
@@ -471,7 +471,7 @@
       "key": "garland-chrysanthemum-planted-area",
       "title": "しゅんぎくの作付面積",
       "href": "/ranking/garland-chrysanthemum-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garland-chrysanthemum-shipment-volume",
@@ -479,7 +479,7 @@
       "key": "garland-chrysanthemum-shipment-volume",
       "title": "しゅんぎくの出荷量",
       "href": "/ranking/garland-chrysanthemum-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garland-chrysanthemum-wholesale-market-shipment-volume",
@@ -487,7 +487,7 @@
       "key": "garland-chrysanthemum-wholesale-market-shipment-volume",
       "title": "しゅんぎくの市場出荷量",
       "href": "/ranking/garland-chrysanthemum-wholesale-market-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garland-chrysanthemum-yield-per-10a",
@@ -495,7 +495,7 @@
       "key": "garland-chrysanthemum-yield-per-10a",
       "title": "しゅんぎくの10a当たり収量",
       "href": "/ranking/garland-chrysanthemum-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garlic-harvest-volume",
@@ -511,7 +511,7 @@
       "key": "garlic-planted-area",
       "title": "にんにくの作付面積",
       "href": "/ranking/garlic-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garlic-shipment-volume",
@@ -519,7 +519,7 @@
       "key": "garlic-shipment-volume",
       "title": "にんにくの出荷量",
       "href": "/ranking/garlic-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garlic-wholesale-market-shipment-volume",
@@ -527,7 +527,7 @@
       "key": "garlic-wholesale-market-shipment-volume",
       "title": "にんにくの市場出荷量",
       "href": "/ranking/garlic-wholesale-market-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:garlic-yield-per-10a",
@@ -535,7 +535,7 @@
       "key": "garlic-yield-per-10a",
       "title": "にんにくの10a当たり収量",
       "href": "/ranking/garlic-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-cartridge-price",
@@ -543,7 +543,7 @@
       "key": "gas-cartridge-price",
       "title": "カセットガスボンベの価格",
       "href": "/ranking/gas-cartridge-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-consumption-expenditure",
@@ -567,7 +567,7 @@
       "key": "gas-engine-facility-count",
       "title": "ばい煙を出すガスエンジンの数",
       "href": "/ranking/gas-engine-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-engine-nitrogen-oxide-emissions",
@@ -575,7 +575,7 @@
       "key": "gas-engine-nitrogen-oxide-emissions",
       "title": "ガスエンジンから出る窒素酸化物の量",
       "href": "/ranking/gas-engine-nitrogen-oxide-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-generator-heating-furnace-facility-count",
@@ -583,7 +583,7 @@
       "key": "gas-generator-heating-furnace-facility-count",
       "title": "ばい煙を出すガス発生炉とガス加熱炉の数",
       "href": "/ranking/gas-generator-heating-furnace-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-oil-appliance-manufacturing-industry-employee-count",
@@ -591,7 +591,7 @@
       "key": "gas-oil-appliance-manufacturing-industry-employee-count",
       "title": "ガス機器・石油機器製造業の従業者数",
       "href": "/ranking/gas-oil-appliance-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-oil-appliance-part-producer-establishment-count",
@@ -599,7 +599,7 @@
       "key": "gas-oil-appliance-part-producer-establishment-count",
       "title": "ガス機器・石油機器の部分品の生産事業所数",
       "href": "/ranking/gas-oil-appliance-part-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-station-count",
@@ -623,7 +623,7 @@
       "key": "gas-station-retail-sales",
       "title": "ガソリンスタンドの年間販売額",
       "href": "/ranking/gas-station-retail-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-station-retail-workers",
@@ -631,7 +631,7 @@
       "key": "gas-station-retail-workers",
       "title": "ガソリンスタンドで働く人の数",
       "href": "/ranking/gas-station-retail-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-stove-household-ownership-rate",
@@ -639,7 +639,7 @@
       "key": "gas-stove-household-ownership-rate",
       "title": "ガスストーブの普及率",
       "href": "/ranking/gas-stove-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-stove-price",
@@ -655,7 +655,7 @@
       "key": "gas-supply-employee-count",
       "title": "都市ガス業の従業者数",
       "href": "/ranking/gas-supply-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-supply-establishment-count",
@@ -663,7 +663,7 @@
       "key": "gas-supply-establishment-count",
       "title": "都市ガス業の事業所数",
       "href": "/ranking/gas-supply-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-turbine-facility-count",
@@ -671,7 +671,7 @@
       "key": "gas-turbine-facility-count",
       "title": "ばい煙を出すガスタービンの数",
       "href": "/ranking/gas-turbine-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-turbine-nitrogen-oxide-emissions",
@@ -679,7 +679,7 @@
       "key": "gas-turbine-nitrogen-oxide-emissions",
       "title": "ガスタービンから出る窒素酸化物の量",
       "href": "/ranking/gas-turbine-nitrogen-oxide-emissions",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-utility-smoke-facility-count",
@@ -687,7 +687,7 @@
       "key": "gas-utility-smoke-facility-count",
       "title": "ガス業のばい煙発生施設の数",
       "href": "/ranking/gas-utility-smoke-facility-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gas-water-heater-price",
@@ -719,7 +719,7 @@
       "key": "gasoline-full-service-price",
       "title": "ガソリンの価格",
       "href": "/ranking/gasoline-full-service-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-premium-price",
@@ -727,7 +727,7 @@
       "key": "gasoline-premium-price",
       "title": "プレミアムガソリンの価格",
       "href": "/ranking/gasoline-premium-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-retail-goods-seller-count",
@@ -735,7 +735,7 @@
       "key": "gasoline-retail-goods-seller-count",
       "title": "ガソリンを売る店の数",
       "href": "/ranking/gasoline-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-retail-item-sales",
@@ -743,7 +743,7 @@
       "key": "gasoline-retail-item-sales",
       "title": "ガソリンの小売販売額",
       "href": "/ranking/gasoline-retail-item-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-sales-volume",
@@ -759,7 +759,7 @@
       "key": "gasoline-seaborne-cargo",
       "title": "ガソリンなどの揮発油の海上出入貨物量",
       "href": "/ranking/gasoline-seaborne-cargo",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-self-service-price",
@@ -767,7 +767,7 @@
       "key": "gasoline-self-service-price",
       "title": "ガソリンの価格",
       "href": "/ranking/gasoline-self-service-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-storage-capacity",
@@ -775,7 +775,7 @@
       "key": "gasoline-storage-capacity",
       "title": "ガソリンの貯油タンクの容量",
       "href": "/ranking/gasoline-storage-capacity",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-wholesale-goods-sales",
@@ -783,7 +783,7 @@
       "key": "gasoline-wholesale-goods-sales",
       "title": "ガソリンの卸売販売額",
       "href": "/ranking/gasoline-wholesale-goods-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gasoline-wholesale-goods-seller-count",
@@ -791,7 +791,7 @@
       "key": "gasoline-wholesale-goods-seller-count",
       "title": "ガソリンを扱う卸売事業所の数",
       "href": "/ranking/gasoline-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gastritis-average-length-of-stay",
@@ -799,7 +799,7 @@
       "key": "gastritis-average-length-of-stay",
       "title": "胃炎・十二指腸炎の平均在院日数",
       "href": "/ranking/gastritis-average-length-of-stay",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gateball-croquet-court-count-private",
@@ -847,7 +847,7 @@
       "key": "gear-producer-establishment-count",
       "title": "歯車の生産事業所数",
       "href": "/ranking/gear-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gelatin-adhesive-manufacturing-industry-employee-count",
@@ -855,7 +855,7 @@
       "key": "gelatin-adhesive-manufacturing-industry-employee-count",
       "title": "ゼラチン・接着剤製造業の従業者数",
       "href": "/ranking/gelatin-adhesive-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gender-wage-gap",
@@ -871,7 +871,7 @@
       "key": "general-affairs-department-staff-count-prefecture",
       "title": "総務担当の職員数",
       "href": "/ranking/general-affairs-department-staff-count-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-affairs-expense-municipal",
@@ -895,7 +895,7 @@
       "key": "general-affairs-personnel-clerk-count",
       "title": "庶務・人事の事務員の人数",
       "href": "/ranking/general-affairs-personnel-clerk-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-agri-cooperative-count",
@@ -903,7 +903,7 @@
       "key": "general-agri-cooperative-count",
       "title": "総合農協の数",
       "href": "/ranking/general-agri-cooperative-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-bed-average-length-of-stay",
@@ -927,7 +927,7 @@
       "key": "general-bed-treatment-rate",
       "title": "一般病床の入院受療率",
       "href": "/ranking/general-bed-treatment-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-clerk-count",
@@ -935,7 +935,7 @@
       "key": "general-clerk-count",
       "title": "一般事務員の人数",
       "href": "/ranking/general-clerk-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-clinic-assistant-nurse-count",
@@ -1383,7 +1383,7 @@
       "key": "general-construction-contractor-completed-construction",
       "title": "総合工事業（土木・建築の全般）の完成工事高",
       "href": "/ranking/general-construction-contractor-completed-construction",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-construction-contractor-count",
@@ -1391,7 +1391,7 @@
       "key": "general-construction-contractor-count",
       "title": "総合工事業（土木・建築の全般）の建設業者数",
       "href": "/ranking/general-construction-contractor-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-construction-contractor-value-added",
@@ -1399,7 +1399,7 @@
       "key": "general-construction-contractor-value-added",
       "title": "総合工事業（土木・建築の全般）の付加価値額",
       "href": "/ranking/general-construction-contractor-value-added",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-construction-contractor-worker-count",
@@ -1407,7 +1407,7 @@
       "key": "general-construction-contractor-worker-count",
       "title": "総合工事業（土木・建築の全般）の業者で働く人の数",
       "href": "/ranking/general-construction-contractor-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-construction-employee-count",
@@ -1415,7 +1415,7 @@
       "key": "general-construction-employee-count",
       "title": "土木・建築などの総合工事業の従業者数",
       "href": "/ranking/general-construction-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-construction-establishment-count",
@@ -1423,7 +1423,7 @@
       "key": "general-construction-establishment-count",
       "title": "土木・建築などの総合工事業の事業所数",
       "href": "/ranking/general-construction-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-dining-out-group-consumption-expenditure",
@@ -1447,7 +1447,7 @@
       "key": "general-engine-part-producer-establishment-count",
       "title": "自動車・船舶用以外のエンジンの部分品の生産事業所数",
       "href": "/ranking/general-engine-part-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-engine-wholesale-goods-sales",
@@ -1455,7 +1455,7 @@
       "key": "general-engine-wholesale-goods-sales",
       "title": "汎用エンジンの卸売販売額",
       "href": "/ranking/general-engine-wholesale-goods-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-engine-wholesale-goods-seller-count",
@@ -1463,7 +1463,7 @@
       "key": "general-engine-wholesale-goods-seller-count",
       "title": "汎用エンジンを扱う卸売事業所の数",
       "href": "/ranking/general-engine-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-food-store-establishments",
@@ -1471,7 +1471,7 @@
       "key": "general-food-store-establishments",
       "title": "食料品スーパーなど総合的な食料品店の数",
       "href": "/ranking/general-food-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-food-store-floor-area",
@@ -1479,7 +1479,7 @@
       "key": "general-food-store-floor-area",
       "title": "食料品スーパーなど総合的な食料品店の売場面積",
       "href": "/ranking/general-food-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-food-store-sales",
@@ -1487,7 +1487,7 @@
       "key": "general-food-store-sales",
       "title": "食料品スーパーなど総合的な食料品店の年間販売額",
       "href": "/ranking/general-food-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-food-store-workers",
@@ -1495,7 +1495,7 @@
       "key": "general-food-store-workers",
       "title": "食料品スーパーなど総合的な食料品店で働く人の数",
       "href": "/ranking/general-food-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-funds-prefecture",
@@ -1519,7 +1519,7 @@
       "key": "general-goods-leasing-revenue",
       "title": "いろいろな品をまとめて貸すレンタル・リース業の収入額",
       "href": "/ranking/general-goods-leasing-revenue",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-hospital-assistant-nurse-count",
@@ -2207,7 +2207,7 @@
       "key": "general-incorporated-association-dissolution-registration-count",
       "title": "一般社団法人の解散登記の件数",
       "href": "/ranking/general-incorporated-association-dissolution-registration-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-incorporated-association-establishment-registration-count",
@@ -2215,7 +2215,7 @@
       "key": "general-incorporated-association-establishment-registration-count",
       "title": "一般社団法人の設立登記の件数",
       "href": "/ranking/general-incorporated-association-establishment-registration-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-incorporated-foundation-establishment-registration-count",
@@ -2223,7 +2223,7 @@
       "key": "general-incorporated-foundation-establishment-registration-count",
       "title": "一般財団法人の設立登記の件数",
       "href": "/ranking/general-incorporated-foundation-establishment-registration-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-industrial-machine-lease-contract-amount",
@@ -2231,7 +2231,7 @@
       "key": "general-industrial-machine-lease-contract-amount",
       "title": "工場で使う産業機械のリース契約高",
       "href": "/ranking/general-industrial-machine-lease-contract-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-industrial-machine-rental-sales",
@@ -2239,7 +2239,7 @@
       "key": "general-industrial-machine-rental-sales",
       "title": "工場で使う産業機械のレンタル売上高",
       "href": "/ranking/general-industrial-machine-rental-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-industrial-machinery-manufacturing-employee-count",
@@ -2247,7 +2247,7 @@
       "key": "general-industrial-machinery-manufacturing-employee-count",
       "title": "エレベータ・運搬設備・冷凍機などの製造業の従業者数",
       "href": "/ranking/general-industrial-machinery-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-industrial-machinery-manufacturing-establishment-count",
@@ -2255,7 +2255,7 @@
       "key": "general-industrial-machinery-manufacturing-establishment-count",
       "title": "エレベータ・運搬設備・冷凍機などの製造業の事業所数",
       "href": "/ranking/general-industrial-machinery-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-establishments",
@@ -2263,7 +2263,7 @@
       "key": "general-leasing-establishments",
       "title": "総合リース会社の数",
       "href": "/ranking/general-leasing-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industrial-machine-lease-contract-amount",
@@ -2271,7 +2271,7 @@
       "key": "general-leasing-industrial-machine-lease-contract-amount",
       "title": "総合リース業が扱う産業用機械のリース契約高",
       "href": "/ranking/general-leasing-industrial-machine-lease-contract-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industrial-machine-rental-sales",
@@ -2279,7 +2279,7 @@
       "key": "general-leasing-industrial-machine-rental-sales",
       "title": "総合リース業が扱う産業用機械のレンタル売上高",
       "href": "/ranking/general-leasing-industrial-machine-rental-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industry-female-worker-rate",
@@ -2287,7 +2287,7 @@
       "key": "general-leasing-industry-female-worker-rate",
       "title": "総合リース・レンタル業で働く人のうち女性の割合",
       "href": "/ranking/general-leasing-industry-female-worker-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industry-operating-expenses",
@@ -2295,7 +2295,7 @@
       "key": "general-leasing-industry-operating-expenses",
       "title": "総合リース・レンタル業の年間営業費用",
       "href": "/ranking/general-leasing-industry-operating-expenses",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industry-part-time-worker-rate",
@@ -2303,7 +2303,7 @@
       "key": "general-leasing-industry-part-time-worker-rate",
       "title": "総合リース・レンタル業で働く人のうちパート・アルバイトの割合",
       "href": "/ranking/general-leasing-industry-part-time-worker-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industry-sales-per-establishment",
@@ -2311,7 +2311,7 @@
       "key": "general-leasing-industry-sales-per-establishment",
       "title": "総合リース・レンタル業の1事業所当たりの年間売上高",
       "href": "/ranking/general-leasing-industry-sales-per-establishment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-industry-sales-per-worker",
@@ -2319,7 +2319,7 @@
       "key": "general-leasing-industry-sales-per-worker",
       "title": "総合リース・レンタル業の従業者1人当たりの年間売上高",
       "href": "/ranking/general-leasing-industry-sales-per-worker",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-lease-contract-amount",
@@ -2327,7 +2327,7 @@
       "key": "general-leasing-lease-contract-amount",
       "title": "総合リース業のリース契約高",
       "href": "/ranking/general-leasing-lease-contract-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-office-equipment-lease-contract-amount",
@@ -2335,7 +2335,7 @@
       "key": "general-leasing-office-equipment-lease-contract-amount",
       "title": "総合リース業が扱う事務用機器のリース契約高",
       "href": "/ranking/general-leasing-office-equipment-lease-contract-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-office-equipment-rental-sales",
@@ -2343,7 +2343,7 @@
       "key": "general-leasing-office-equipment-rental-sales",
       "title": "総合リース業が扱う事務用機器のレンタル売上高",
       "href": "/ranking/general-leasing-office-equipment-rental-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-rental-sales",
@@ -2351,7 +2351,7 @@
       "key": "general-leasing-rental-sales",
       "title": "総合リース・レンタル業のレンタル売上高",
       "href": "/ranking/general-leasing-rental-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-sales",
@@ -2359,7 +2359,7 @@
       "key": "general-leasing-sales",
       "title": "総合リース会社の年間売上高",
       "href": "/ranking/general-leasing-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-vehicle-lease-contract-amount",
@@ -2367,7 +2367,7 @@
       "key": "general-leasing-vehicle-lease-contract-amount",
       "title": "総合リース業が扱う自動車のリース契約高",
       "href": "/ranking/general-leasing-vehicle-lease-contract-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-vehicle-rental-sales",
@@ -2375,7 +2375,7 @@
       "key": "general-leasing-vehicle-rental-sales",
       "title": "総合リース業が扱う自動車のレンタル売上高",
       "href": "/ranking/general-leasing-vehicle-rental-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-leasing-workers",
@@ -2383,7 +2383,7 @@
       "key": "general-leasing-workers",
       "title": "総合リース会社で働く人の数",
       "href": "/ranking/general-leasing-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-assembler-count",
@@ -2391,7 +2391,7 @@
       "key": "general-machinery-assembler-count",
       "title": "産業機械などの組み立ての仕事をする人の人数",
       "href": "/ranking/general-machinery-assembler-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-manufacturing-capital-investment",
@@ -2399,7 +2399,7 @@
       "key": "general-machinery-manufacturing-capital-investment",
       "title": "はん用機械製造業の設備投資額",
       "href": "/ranking/general-machinery-manufacturing-capital-investment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-manufacturing-cash-wages",
@@ -2407,7 +2407,7 @@
       "key": "general-machinery-manufacturing-cash-wages",
       "title": "はん用機械製造業の現金給与総額",
       "href": "/ranking/general-machinery-manufacturing-cash-wages",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-manufacturing-employee-count",
@@ -2431,7 +2431,7 @@
       "key": "general-machinery-manufacturing-raw-material-cost",
       "title": "はん用機械製造業の原材料使用額",
       "href": "/ranking/general-machinery-manufacturing-raw-material-cost",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-manufacturing-shipment-amount",
@@ -2455,7 +2455,7 @@
       "key": "general-machinery-repair-employee-count",
       "title": "機械の修理業（電気機器を除く）の従業者数",
       "href": "/ranking/general-machinery-repair-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-repair-establishment-count",
@@ -2463,7 +2463,7 @@
       "key": "general-machinery-repair-establishment-count",
       "title": "機械の修理業（電気機器を除く）の事業所数",
       "href": "/ranking/general-machinery-repair-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-machinery-repair-sales",
@@ -2471,7 +2471,7 @@
       "key": "general-machinery-repair-sales",
       "title": "一般機械の修理の年間売上高",
       "href": "/ranking/general-machinery-repair-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-management-expense-prefecture",
@@ -2479,7 +2479,7 @@
       "key": "general-management-expense-prefecture",
       "title": "総務管理費",
       "href": "/ranking/general-management-expense-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-retail-annual-sales",
@@ -2487,7 +2487,7 @@
       "key": "general-merchandise-retail-annual-sales",
       "title": "百貨店・総合スーパーなど総合小売店の年間販売額",
       "href": "/ranking/general-merchandise-retail-annual-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-retail-employee-count",
@@ -2495,7 +2495,7 @@
       "key": "general-merchandise-retail-employee-count",
       "title": "百貨店・スーパー・コンビニなど総合小売店で働く人の数",
       "href": "/ranking/general-merchandise-retail-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-retail-floor-area",
@@ -2519,7 +2519,7 @@
       "key": "general-merchandise-supermarket-annual-sales",
       "title": "総合スーパーの年間商品販売額",
       "href": "/ranking/general-merchandise-supermarket-annual-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-supermarket-sales-floor-area",
@@ -2527,7 +2527,7 @@
       "key": "general-merchandise-supermarket-sales-floor-area",
       "title": "総合スーパーの売場面積",
       "href": "/ranking/general-merchandise-supermarket-sales-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-wholesale-establishments",
@@ -2535,7 +2535,7 @@
       "key": "general-merchandise-wholesale-establishments",
       "title": "総合商社などさまざまな商品の卸売事業所の数",
       "href": "/ranking/general-merchandise-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-wholesale-sales",
@@ -2543,7 +2543,7 @@
       "key": "general-merchandise-wholesale-sales",
       "title": "総合商社などさまざまな商品の卸売の年間販売額",
       "href": "/ranking/general-merchandise-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-merchandise-wholesale-workers",
@@ -2551,7 +2551,7 @@
       "key": "general-merchandise-wholesale-workers",
       "title": "総合商社などさまざまな商品の卸売事業所で働く人の数",
       "href": "/ranking/general-merchandise-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-museum-count",
@@ -2559,7 +2559,7 @@
       "key": "general-museum-count",
       "title": "総合博物館の数",
       "href": "/ranking/general-museum-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-passport-issuance-count",
@@ -2663,7 +2663,7 @@
       "key": "general-rental-leasing-employee-count",
       "title": "いろいろな品をまとめて貸すレンタル・リース業の従業者数",
       "href": "/ranking/general-rental-leasing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-rental-leasing-establishment-count",
@@ -2671,7 +2671,7 @@
       "key": "general-rental-leasing-establishment-count",
       "title": "いろいろな品をまとめて貸すレンタル・リース業の事業所数",
       "href": "/ranking/general-rental-leasing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-restaurant-establishments",
@@ -2679,7 +2679,7 @@
       "key": "general-restaurant-establishments",
       "title": "食堂・レストラン（専門料理店を除く）の数",
       "href": "/ranking/general-restaurant-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-restaurant-workers",
@@ -2687,7 +2687,7 @@
       "key": "general-restaurant-workers",
       "title": "食堂・レストラン（専門料理店を除く）で働く人の数",
       "href": "/ranking/general-restaurant-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-revenue-municipal",
@@ -2711,7 +2711,7 @@
       "key": "general-sports-facility-establishments",
       "title": "屋内練習場・プールなどのスポーツ施設（体育館やゴルフ場などを除く）の数",
       "href": "/ranking/general-sports-facility-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-sports-facility-sales",
@@ -2719,7 +2719,7 @@
       "key": "general-sports-facility-sales",
       "title": "屋内練習場・プールなどのスポーツ施設（体育館やゴルフ場などを除く）の年間売上高",
       "href": "/ranking/general-sports-facility-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-sports-facility-workers",
@@ -2727,7 +2727,7 @@
       "key": "general-sports-facility-workers",
       "title": "屋内練習場・プールなどのスポーツ施設（体育館やゴルフ場などを除く）で働く人の数",
       "href": "/ranking/general-sports-facility-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-supermarket-employee-count",
@@ -2735,7 +2735,7 @@
       "key": "general-supermarket-employee-count",
       "title": "総合スーパーの従業者数",
       "href": "/ranking/general-supermarket-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-supermarkets",
@@ -2751,7 +2751,7 @@
       "key": "general-trucking-establishment-count",
       "title": "トラック運送業の事業所数",
       "href": "/ranking/general-trucking-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-valve-cock-producer-establishment-count",
@@ -2759,7 +2759,7 @@
       "key": "general-valve-cock-producer-establishment-count",
       "title": "一般用のバルブ・コックの生産事業所数",
       "href": "/ranking/general-valve-cock-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-ward-bed-count",
@@ -2783,7 +2783,7 @@
       "key": "general-waste-disposal-sales",
       "title": "一般廃棄物（家庭ごみなど）の処理業の年間売上高",
       "href": "/ranking/general-waste-disposal-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-annual-bonus",
@@ -2791,7 +2791,7 @@
       "key": "general-worker-annual-bonus",
       "title": "フルタイムで働く人の年間賞与",
       "href": "/ranking/general-worker-annual-bonus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-contractual-cash-earnings",
@@ -2799,7 +2799,7 @@
       "key": "general-worker-contractual-cash-earnings",
       "title": "フルタイムで働く人の月給（残業代を含む）",
       "href": "/ranking/general-worker-contractual-cash-earnings",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings",
@@ -2807,7 +2807,7 @@
       "key": "general-worker-scheduled-earnings",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-19-or-younger",
@@ -2815,7 +2815,7 @@
       "key": "general-worker-scheduled-earnings-age-19-or-younger",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-19-or-younger",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-20-24",
@@ -2823,7 +2823,7 @@
       "key": "general-worker-scheduled-earnings-age-20-24",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-20-24",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-25-29",
@@ -2831,7 +2831,7 @@
       "key": "general-worker-scheduled-earnings-age-25-29",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-25-29",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-30-34",
@@ -2839,7 +2839,7 @@
       "key": "general-worker-scheduled-earnings-age-30-34",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-30-34",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-35-39",
@@ -2847,7 +2847,7 @@
       "key": "general-worker-scheduled-earnings-age-35-39",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-35-39",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-40-44",
@@ -2855,7 +2855,7 @@
       "key": "general-worker-scheduled-earnings-age-40-44",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-40-44",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-45-49",
@@ -2863,7 +2863,7 @@
       "key": "general-worker-scheduled-earnings-age-45-49",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-45-49",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-50-54",
@@ -2871,7 +2871,7 @@
       "key": "general-worker-scheduled-earnings-age-50-54",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-50-54",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-55-59",
@@ -2879,7 +2879,7 @@
       "key": "general-worker-scheduled-earnings-age-55-59",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-55-59",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-60-64",
@@ -2887,7 +2887,7 @@
       "key": "general-worker-scheduled-earnings-age-60-64",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-60-64",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-65-69",
@@ -2895,7 +2895,7 @@
       "key": "general-worker-scheduled-earnings-age-65-69",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-65-69",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-worker-scheduled-earnings-age-70-plus",
@@ -2903,7 +2903,7 @@
       "key": "general-worker-scheduled-earnings-age-70-plus",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "href": "/ranking/general-worker-scheduled-earnings-age-70-plus",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-workers-age-45-over-upto2019",
@@ -2911,7 +2911,7 @@
       "key": "general-workers-age-45-over-upto2019",
       "title": "一般労働者数",
       "href": "/ranking/general-workers-age-45-over-upto2019",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-workers-age-55-over-upto2019",
@@ -2919,7 +2919,7 @@
       "key": "general-workers-age-55-over-upto2019",
       "title": "一般労働者数",
       "href": "/ranking/general-workers-age-55-over-upto2019",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:general-workers-age-65-over-upto2019",
@@ -2927,7 +2927,7 @@
       "key": "general-workers-age-65-over-upto2019",
       "title": "一般労働者数",
       "href": "/ranking/general-workers-age-65-over-upto2019",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:generator-motor-manufacturing-industry-employee-count",
@@ -2935,7 +2935,7 @@
       "key": "generator-motor-manufacturing-industry-employee-count",
       "title": "発電機・電動機製造業の従業者数",
       "href": "/ranking/generator-motor-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:generic-drug-dispensing-share",
@@ -2951,7 +2951,7 @@
       "key": "genitourinary-disease-average-length-of-stay",
       "title": "腎臓・尿路・生殖器の病気の平均在院日数",
       "href": "/ranking/genitourinary-disease-average-length-of-stay",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:genitourinary-disease-death-count",
@@ -2967,7 +2967,7 @@
       "key": "gentian-cut-flower-area",
       "title": "りんどう(切り花)の作付面積",
       "href": "/ranking/gentian-cut-flower-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gentian-cut-flower-grower-count",
@@ -2975,7 +2975,7 @@
       "key": "gentian-cut-flower-grower-count",
       "title": "りんどう(切り花)を栽培する農家の数",
       "href": "/ranking/gentian-cut-flower-grower-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gentian-cut-flower-shipment",
@@ -2983,7 +2983,7 @@
       "key": "gentian-cut-flower-shipment",
       "title": "りんどう(切り花)の出荷量",
       "href": "/ranking/gentian-cut-flower-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:geothermal-power-plant-count",
@@ -2999,7 +2999,7 @@
       "key": "gerbera-cut-flower-area",
       "title": "ガーベラ(切り花)の作付面積",
       "href": "/ranking/gerbera-cut-flower-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gerbera-cut-flower-grower-count",
@@ -3007,7 +3007,7 @@
       "key": "gerbera-cut-flower-grower-count",
       "title": "ガーベラ(切り花)を栽培する農家の数",
       "href": "/ranking/gerbera-cut-flower-grower-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gerbera-cut-flower-shipment",
@@ -3015,7 +3015,7 @@
       "key": "gerbera-cut-flower-shipment",
       "title": "ガーベラ(切り花)の出荷量",
       "href": "/ranking/gerbera-cut-flower-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:geriatric-health-facility-assistant-nurse-count",
@@ -3047,7 +3047,7 @@
       "key": "geriatric-health-facility-employees",
       "title": "介護老人保健施設の従業者数",
       "href": "/ranking/geriatric-health-facility-employees",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:geriatric-health-facility-nurse-count",
@@ -3087,7 +3087,7 @@
       "key": "german-guest-nights",
       "title": "ドイツからの延べ宿泊者数",
       "href": "/ranking/german-guest-nights",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gi-product-count",
@@ -3111,7 +3111,7 @@
       "key": "gillnet-fishery-output-value",
       "title": "刺網(流し網を除く)の漁業産出額",
       "href": "/ranking/gillnet-fishery-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ginger-harvest-volume",
@@ -3127,7 +3127,7 @@
       "key": "ginger-planted-area",
       "title": "しょうがの作付面積",
       "href": "/ranking/ginger-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ginger-pork-set-eating-out-price",
@@ -3151,7 +3151,7 @@
       "key": "ginger-shipment-volume",
       "title": "しょうがの出荷量",
       "href": "/ranking/ginger-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ginger-wholesale-market-shipment-volume",
@@ -3159,7 +3159,7 @@
       "key": "ginger-wholesale-market-shipment-volume",
       "title": "しょうがの市場出荷量",
       "href": "/ranking/ginger-wholesale-market-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ginger-yield-per-10a",
@@ -3167,7 +3167,7 @@
       "key": "ginger-yield-per-10a",
       "title": "しょうがの10a当たり収量",
       "href": "/ranking/ginger-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gini-coefficient-disposable-income",
@@ -3191,7 +3191,7 @@
       "key": "gini-coefficient-financial-debt",
       "title": "借金の偏り（負債のジニ係数）",
       "href": "/ranking/gini-coefficient-financial-debt",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gini-coefficient-housing-land-assets",
@@ -3199,7 +3199,7 @@
       "key": "gini-coefficient-housing-land-assets",
       "title": "住宅・土地の資産格差（ジニ係数）",
       "href": "/ranking/gini-coefficient-housing-land-assets",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gini-coefficient-market-income",
@@ -3207,7 +3207,7 @@
       "key": "gini-coefficient-market-income",
       "title": "税や年金で調整する前の所得格差（市場所得のジニ係数）",
       "href": "/ranking/gini-coefficient-market-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gini-coefficient-net-worth",
@@ -3215,7 +3215,7 @@
       "key": "gini-coefficient-net-worth",
       "title": "資産の格差（純資産のジニ係数）",
       "href": "/ranking/gini-coefficient-net-worth",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gini-coefficient-primary-income",
@@ -3223,7 +3223,7 @@
       "key": "gini-coefficient-primary-income",
       "title": "働きと資産で得る所得の格差（第一次所得のジニ係数）",
       "href": "/ranking/gini-coefficient-primary-income",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:girls-fall-winter-skirt-price",
@@ -3231,7 +3231,7 @@
       "key": "girls-fall-winter-skirt-price",
       "title": "女の子用の秋冬物スカートの価格",
       "href": "/ranking/girls-fall-winter-skirt-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:girls-junior-high-uniform-price",
@@ -3263,7 +3263,7 @@
       "key": "girls-skirt-price",
       "title": "女の子用スカートの価格",
       "href": "/ranking/girls-skirt-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:girls-tights-price",
@@ -3271,7 +3271,7 @@
       "key": "girls-tights-price",
       "title": "女の子用タイツの価格",
       "href": "/ranking/girls-tights-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:given-name-change-notification-count",
@@ -3279,7 +3279,7 @@
       "key": "given-name-change-notification-count",
       "title": "下の名前を変える届出の件数",
       "href": "/ranking/given-name-change-notification-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gizzard-shad-fishery-output-value",
@@ -3287,7 +3287,23 @@
       "key": "gizzard-shad-fishery-output-value",
       "title": "このしろの漁業産出額",
       "href": "/ranking/gizzard-shad-fishery-output-value",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:gladiolus-bulb-grower-count",
+      "kind": "ranking",
+      "key": "gladiolus-bulb-grower-count",
+      "title": "グラジオラスの球根を栽培する農家の数",
+      "href": "/ranking/gladiolus-bulb-grower-count",
+      "published": true
+    },
+    {
+      "id": "ranking:gladiolus-bulb-shipment",
+      "kind": "ranking",
+      "key": "gladiolus-bulb-shipment",
+      "title": "グラジオラスの球根の出荷量",
+      "href": "/ranking/gladiolus-bulb-shipment",
+      "published": true
     },
     {
       "id": "ranking:glass-fiber-manufacturing-industry-employee-count",
@@ -3295,7 +3311,7 @@
       "key": "glass-fiber-manufacturing-industry-employee-count",
       "title": "ガラス繊維と製品の製造業の従業者数",
       "href": "/ranking/glass-fiber-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:glass-manufacturing-employee-count",
@@ -3303,7 +3319,7 @@
       "key": "glass-manufacturing-employee-count",
       "title": "ガラス・ガラス製品製造業の従業者数",
       "href": "/ranking/glass-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:glass-manufacturing-establishment-count",
@@ -3311,7 +3327,7 @@
       "key": "glass-manufacturing-establishment-count",
       "title": "ガラス・ガラス製品製造業の事業所数",
       "href": "/ranking/glass-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:glass-seaborne-cargo",
@@ -3319,7 +3335,7 @@
       "key": "glass-seaborne-cargo",
       "title": "ガラス類の海上出入貨物量",
       "href": "/ranking/glass-seaborne-cargo",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:glaucoma-patient-count",
@@ -3327,7 +3343,7 @@
       "key": "glaucoma-patient-count",
       "title": "緑内障の患者数",
       "href": "/ranking/glaucoma-patient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:glomerular-tubulointerstitial-disease-death-count",
@@ -3359,7 +3375,7 @@
       "key": "glutinous-rice-price",
       "title": "もち米の価格",
       "href": "/ranking/glutinous-rice-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:go-shogi-salon-establishments",
@@ -3367,7 +3383,7 @@
       "key": "go-shogi-salon-establishments",
       "title": "囲碁・将棋の道場の数",
       "href": "/ranking/go-shogi-salon-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:go-shogi-salon-sales",
@@ -3375,7 +3391,7 @@
       "key": "go-shogi-salon-sales",
       "title": "囲碁・将棋の道場の年間売上高",
       "href": "/ranking/go-shogi-salon-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:go-shogi-salon-workers",
@@ -3383,7 +3399,23 @@
       "key": "go-shogi-salon-workers",
       "title": "囲碁・将棋の道場で働く人の数",
       "href": "/ranking/go-shogi-salon-workers",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:goat-shipment-count",
+      "kind": "ranking",
+      "key": "goat-shipment-count",
+      "title": "やぎの出荷頭数",
+      "href": "/ranking/goat-shipment-count",
+      "published": true
+    },
+    {
+      "id": "ranking:goat-slaughter-count",
+      "kind": "ranking",
+      "key": "goat-slaughter-count",
+      "title": "やぎのと畜頭数",
+      "href": "/ranking/goat-slaughter-count",
+      "published": true
     },
     {
       "id": "ranking:gold-ring-k18-price",
@@ -3391,7 +3423,7 @@
       "key": "gold-ring-k18-price",
       "title": "金の指輪の価格",
       "href": "/ranking/gold-ring-k18-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-ball-price",
@@ -3399,7 +3431,7 @@
       "key": "golf-ball-price",
       "title": "ゴルフボールの価格",
       "href": "/ranking/golf-ball-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-club-membership-household-ownership-rate",
@@ -3407,7 +3439,7 @@
       "key": "golf-club-membership-household-ownership-rate",
       "title": "ゴルフ場などの会員権を持つ世帯の割合",
       "href": "/ranking/golf-club-membership-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-course-business-sales",
@@ -3415,7 +3447,7 @@
       "key": "golf-course-business-sales",
       "title": "ゴルフ場の年間売上高",
       "href": "/ranking/golf-course-business-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-course-business-workers",
@@ -3423,7 +3455,7 @@
       "key": "golf-course-business-workers",
       "title": "ゴルフ場で働く人の数",
       "href": "/ranking/golf-course-business-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-course-count-private",
@@ -3463,7 +3495,7 @@
       "key": "golf-course-use-tax-revenue",
       "title": "ゴルフ場利用税の収入額",
       "href": "/ranking/golf-course-use-tax-revenue",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-course-users",
@@ -3471,7 +3503,7 @@
       "key": "golf-course-users",
       "title": "ゴルフ場の利用者数",
       "href": "/ranking/golf-course-users",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-driving-range-count-private",
@@ -3511,7 +3543,7 @@
       "key": "golf-equipment-household-ownership-rate",
       "title": "ゴルフ用具を持つ世帯の割合",
       "href": "/ranking/golf-equipment-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-green-fee-consumption-expenditure",
@@ -3535,7 +3567,7 @@
       "key": "golf-range-ball-fee",
       "title": "ゴルフ練習場のボール代",
       "href": "/ranking/golf-range-ball-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-range-business-sales",
@@ -3543,7 +3575,7 @@
       "key": "golf-range-business-sales",
       "title": "ゴルフ練習場の年間売上高",
       "href": "/ranking/golf-range-business-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-range-business-workers",
@@ -3551,7 +3583,7 @@
       "key": "golf-range-business-workers",
       "title": "ゴルフ練習場で働く人の数",
       "href": "/ranking/golf-range-business-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-range-entrance-fee",
@@ -3559,7 +3591,7 @@
       "key": "golf-range-entrance-fee",
       "title": "ゴルフ練習場の入場料",
       "href": "/ranking/golf-range-entrance-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:golf-range-users",
@@ -3567,7 +3599,7 @@
       "key": "golf-range-users",
       "title": "ゴルフ練習場の利用者数",
       "href": "/ranking/golf-range-users",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:good-self-rated-health-rate-6plus",
@@ -3591,7 +3623,7 @@
       "key": "goods-rental-industry-sales",
       "title": "物品のレンタル・リース業の年間売上高",
       "href": "/ranking/goods-rental-industry-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:goods-rental-leasing-employee-count",
@@ -3599,7 +3631,7 @@
       "key": "goods-rental-leasing-employee-count",
       "title": "物品のレンタル・リース業の従業者数",
       "href": "/ranking/goods-rental-leasing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:goods-rental-leasing-establishment-count",
@@ -3607,7 +3639,7 @@
       "key": "goods-rental-leasing-establishment-count",
       "title": "物品のレンタル・リース業の事業所数",
       "href": "/ranking/goods-rental-leasing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:goods-services-expense-municipal",
@@ -3639,7 +3671,7 @@
       "key": "gout-under-treatment-person-count",
       "title": "痛風で通院している人の数",
       "href": "/ranking/gout-under-treatment-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-final-consumption-expenditure-nominal-h17",
@@ -3679,7 +3711,7 @@
       "key": "government-loan-bond-balance-prefecture",
       "title": "国の予算貸付などの借入残高",
       "href": "/ranking/government-loan-bond-balance-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:government-managed-health-insurance-benefit-amount-dependents",
@@ -3719,7 +3751,7 @@
       "key": "government-manager-worker-count",
       "title": "議員・首長や管理職の公務員の人数",
       "href": "/ranking/government-manager-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-civic-class-count",
@@ -3727,7 +3759,7 @@
       "key": "governor-mayor-office-civic-class-count",
       "title": "知事や市町村長の部局が開いた市民意識や社会のつながりの講座数",
       "href": "/ranking/governor-mayor-office-civic-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-class-count",
@@ -3735,7 +3767,7 @@
       "key": "governor-mayor-office-class-count",
       "title": "知事や市町村長の部局の学級・講座数",
       "href": "/ranking/governor-mayor-office-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-class-participants",
@@ -3743,7 +3775,7 @@
       "key": "governor-mayor-office-class-participants",
       "title": "知事や市町村長の部局の学級・講座の受講者数",
       "href": "/ranking/governor-mayor-office-class-participants",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-class-venue-facilities",
@@ -3751,7 +3783,7 @@
       "key": "governor-mayor-office-class-venue-facilities",
       "title": "知事や市町村長の部局が講座を開いた体育施設などの数",
       "href": "/ranking/governor-mayor-office-class-venue-facilities",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-culture-class-count",
@@ -3759,7 +3791,7 @@
       "key": "governor-mayor-office-culture-class-count",
       "title": "知事や市町村長の部局が開いた教養の講座数",
       "href": "/ranking/governor-mayor-office-culture-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-hobby-class-count",
@@ -3767,7 +3799,7 @@
       "key": "governor-mayor-office-hobby-class-count",
       "title": "知事や市町村長の部局が開いた趣味・けいこごとの講座数",
       "href": "/ranking/governor-mayor-office-hobby-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-home-education-class-count",
@@ -3775,7 +3807,7 @@
       "key": "governor-mayor-office-home-education-class-count",
       "title": "知事や市町村長の部局が開いた家庭教育・家庭生活の講座数",
       "href": "/ranking/governor-mayor-office-home-education-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-leader-training-class-count",
@@ -3783,7 +3815,7 @@
       "key": "governor-mayor-office-leader-training-class-count",
       "title": "知事や市町村長の部局が開いた指導者養成の講座数",
       "href": "/ranking/governor-mayor-office-leader-training-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-leader-training-participants",
@@ -3791,7 +3823,7 @@
       "key": "governor-mayor-office-leader-training-participants",
       "title": "知事や市町村長の部局の指導者研修の参加者数",
       "href": "/ranking/governor-mayor-office-leader-training-participants",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-meeting-participants",
@@ -3799,7 +3831,7 @@
       "key": "governor-mayor-office-meeting-participants",
       "title": "知事や市町村長の部局が主催する集会や行事の参加者数",
       "href": "/ranking/governor-mayor-office-meeting-participants",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-sports-class-count",
@@ -3807,7 +3839,7 @@
       "key": "governor-mayor-office-sports-class-count",
       "title": "知事や市町村長の部局が開いた体育・レクリエーションの講座数",
       "href": "/ranking/governor-mayor-office-sports-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-mayor-office-vocational-class-count",
@@ -3815,7 +3847,7 @@
       "key": "governor-mayor-office-vocational-class-count",
       "title": "知事や市町村長の部局が開いた仕事の知識や技術の講座数",
       "href": "/ranking/governor-mayor-office-vocational-class-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-office-lifelong-learning-cultural-hall-expenditure",
@@ -3823,7 +3855,7 @@
       "key": "governor-office-lifelong-learning-cultural-hall-expenditure",
       "title": "知事部局の文化会館費",
       "href": "/ranking/governor-office-lifelong-learning-cultural-hall-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-office-lifelong-learning-other-facility-expenditure",
@@ -3831,7 +3863,7 @@
       "key": "governor-office-lifelong-learning-other-facility-expenditure",
       "title": "知事部局の体育施設や文化会館など以外の生涯学習施設費",
       "href": "/ranking/governor-office-lifelong-learning-other-facility-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-office-lifelong-learning-sports-expenditure",
@@ -3839,7 +3871,7 @@
       "key": "governor-office-lifelong-learning-sports-expenditure",
       "title": "知事部局の体育施設費",
       "href": "/ranking/governor-office-lifelong-learning-sports-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-office-lifelong-learning-total-expenditure",
@@ -3847,7 +3879,7 @@
       "key": "governor-office-lifelong-learning-total-expenditure",
       "title": "知事部局の生涯学習関連費",
       "href": "/ranking/governor-office-lifelong-learning-total-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-office-lifelong-learning-women-facility-expenditure",
@@ -3855,7 +3887,7 @@
       "key": "governor-office-lifelong-learning-women-facility-expenditure",
       "title": "知事部局の女性関連施設費",
       "href": "/ranking/governor-office-lifelong-learning-women-facility-expenditure",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:governor-salary-prefecture",
@@ -3887,7 +3919,7 @@
       "key": "goza-rush-mat-price",
       "title": "上敷きござの価格",
       "href": "/ranking/goza-rush-mat-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gpp-agriculture",
@@ -3951,7 +3983,7 @@
       "key": "graduate-school-female-student-share",
       "title": "大学院生に占める女性の割合",
       "href": "/ranking/graduate-school-female-student-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:graduate-school-students",
@@ -3959,7 +3991,7 @@
       "key": "graduate-school-students",
       "title": "大学院生の数",
       "href": "/ranking/graduate-school-students",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grain-bean-wholesale-establishments",
@@ -3967,7 +3999,7 @@
       "key": "grain-bean-wholesale-establishments",
       "title": "雑穀・豆の卸売事業所の数",
       "href": "/ranking/grain-bean-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grain-bean-wholesale-sales",
@@ -3975,7 +4007,7 @@
       "key": "grain-bean-wholesale-sales",
       "title": "雑穀・豆の卸売の年間販売額",
       "href": "/ranking/grain-bean-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grain-bean-wholesale-workers",
@@ -3983,7 +4015,7 @@
       "key": "grain-bean-wholesale-workers",
       "title": "雑穀・豆の卸売事業所で働く人の数",
       "href": "/ranking/grain-bean-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grain-milling-employee-count",
@@ -3991,7 +4023,7 @@
       "key": "grain-milling-employee-count",
       "title": "精米・製粉業の従業者数",
       "href": "/ranking/grain-milling-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grain-milling-establishment-count",
@@ -3999,7 +4031,7 @@
       "key": "grain-milling-establishment-count",
       "title": "精米・製粉業の事業所数",
       "href": "/ranking/grain-milling-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grain-potato-bean-main-farm-entity-count",
@@ -4007,7 +4039,7 @@
       "key": "grain-potato-bean-main-farm-entity-count",
       "title": "雑穀・いも・豆づくりが稼ぎ頭の農業経営体の数",
       "href": "/ranking/grain-potato-bean-main-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:granola-cereal-price",
@@ -4023,7 +4055,7 @@
       "key": "grant-to-municipalities-prefecture",
       "title": "市町村への補助金",
       "href": "/ranking/grant-to-municipalities-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grant-to-private-bodies-prefecture",
@@ -4031,7 +4063,7 @@
       "key": "grant-to-private-bodies-prefecture",
       "title": "市町村以外への補助金",
       "href": "/ranking/grant-to-private-bodies-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-agricultural-output-value",
@@ -4039,7 +4071,7 @@
       "key": "grape-agricultural-output-value",
       "title": "ぶどうの農業産出額",
       "href": "/ranking/grape-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-bearing-tree-area",
@@ -4047,7 +4079,7 @@
       "key": "grape-bearing-tree-area",
       "title": "ぶどうの結果樹面積",
       "href": "/ranking/grape-bearing-tree-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-campbell-early-bearing-tree-area",
@@ -4055,7 +4087,7 @@
       "key": "grape-campbell-early-bearing-tree-area",
       "title": "キャンベルアーリー(ぶどう)の結果樹面積",
       "href": "/ranking/grape-campbell-early-bearing-tree-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-campbell-early-harvest-volume",
@@ -4063,7 +4095,7 @@
       "key": "grape-campbell-early-harvest-volume",
       "title": "キャンベルアーリー(ぶどう)の収穫量",
       "href": "/ranking/grape-campbell-early-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-campbell-early-shipment-volume",
@@ -4071,7 +4103,7 @@
       "key": "grape-campbell-early-shipment-volume",
       "title": "キャンベルアーリー(ぶどう)の出荷量",
       "href": "/ranking/grape-campbell-early-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-campbell-early-yield-per-10a",
@@ -4079,7 +4111,7 @@
       "key": "grape-campbell-early-yield-per-10a",
       "title": "キャンベルアーリー(ぶどう)の10a当たり収量",
       "href": "/ranking/grape-campbell-early-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-consumption-expenditure",
@@ -4103,7 +4135,7 @@
       "key": "grape-delaware-bearing-tree-area",
       "title": "デラウェア(ぶどう)の結果樹面積",
       "href": "/ranking/grape-delaware-bearing-tree-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-delaware-harvest-volume",
@@ -4111,7 +4143,7 @@
       "key": "grape-delaware-harvest-volume",
       "title": "デラウェア(ぶどう)の収穫量",
       "href": "/ranking/grape-delaware-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-delaware-shipment-volume",
@@ -4119,7 +4151,7 @@
       "key": "grape-delaware-shipment-volume",
       "title": "デラウェア(ぶどう)の出荷量",
       "href": "/ranking/grape-delaware-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-delaware-yield-per-10a",
@@ -4127,7 +4159,7 @@
       "key": "grape-delaware-yield-per-10a",
       "title": "デラウェア(ぶどう)の10a当たり収量",
       "href": "/ranking/grape-delaware-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-farm-entity-count",
@@ -4135,7 +4167,7 @@
       "key": "grape-farm-entity-count",
       "title": "ぶどうを栽培する農業経営体の数",
       "href": "/ranking/grape-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-harvest-volume",
@@ -4151,7 +4183,7 @@
       "key": "grape-kyoho-bearing-tree-area",
       "title": "巨峰の結果樹面積",
       "href": "/ranking/grape-kyoho-bearing-tree-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-kyoho-harvest-volume",
@@ -4159,7 +4191,7 @@
       "key": "grape-kyoho-harvest-volume",
       "title": "巨峰の収穫量",
       "href": "/ranking/grape-kyoho-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-kyoho-shipment-volume",
@@ -4167,7 +4199,7 @@
       "key": "grape-kyoho-shipment-volume",
       "title": "巨峰の出荷量",
       "href": "/ranking/grape-kyoho-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-kyoho-yield-per-10a",
@@ -4175,7 +4207,7 @@
       "key": "grape-kyoho-yield-per-10a",
       "title": "巨峰の10a当たり収量",
       "href": "/ranking/grape-kyoho-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-muscat-bailey-a-bearing-tree-area",
@@ -4183,7 +4215,7 @@
       "key": "grape-muscat-bailey-a-bearing-tree-area",
       "title": "マスカット・ベーリーA(ぶどう)の結果樹面積",
       "href": "/ranking/grape-muscat-bailey-a-bearing-tree-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-muscat-bailey-a-harvest-volume",
@@ -4191,7 +4223,7 @@
       "key": "grape-muscat-bailey-a-harvest-volume",
       "title": "マスカット・ベーリーA(ぶどう)の収穫量",
       "href": "/ranking/grape-muscat-bailey-a-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-muscat-bailey-a-shipment-volume",
@@ -4199,7 +4231,7 @@
       "key": "grape-muscat-bailey-a-shipment-volume",
       "title": "マスカット・ベーリーA(ぶどう)の出荷量",
       "href": "/ranking/grape-muscat-bailey-a-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-muscat-bailey-a-yield-per-10a",
@@ -4207,7 +4239,15 @@
       "key": "grape-muscat-bailey-a-yield-per-10a",
       "title": "マスカット・ベーリーA(ぶどう)の10a当たり収量",
       "href": "/ranking/grape-muscat-bailey-a-yield-per-10a",
-      "published": false
+      "published": true
+    },
+    {
+      "id": "ranking:grape-orchard-area",
+      "kind": "ranking",
+      "key": "grape-orchard-area",
+      "title": "ぶどうの栽培面積",
+      "href": "/ranking/grape-orchard-area",
+      "published": true
     },
     {
       "id": "ranking:grape-pione-bearing-tree-area",
@@ -4215,7 +4255,7 @@
       "key": "grape-pione-bearing-tree-area",
       "title": "ピオーネ(ぶどう)の結果樹面積",
       "href": "/ranking/grape-pione-bearing-tree-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-pione-harvest-volume",
@@ -4223,7 +4263,7 @@
       "key": "grape-pione-harvest-volume",
       "title": "ピオーネ(ぶどう)の収穫量",
       "href": "/ranking/grape-pione-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-pione-shipment-volume",
@@ -4231,7 +4271,7 @@
       "key": "grape-pione-shipment-volume",
       "title": "ピオーネ(ぶどう)の出荷量",
       "href": "/ranking/grape-pione-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-pione-yield-per-10a",
@@ -4239,7 +4279,7 @@
       "key": "grape-pione-yield-per-10a",
       "title": "ピオーネ(ぶどう)の10a当たり収量",
       "href": "/ranking/grape-pione-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-shipment-volume",
@@ -4247,7 +4287,7 @@
       "key": "grape-shipment-volume",
       "title": "ぶどうの出荷量",
       "href": "/ranking/grape-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grape-yield-per-10a",
@@ -4255,7 +4295,7 @@
       "key": "grape-yield-per-10a",
       "title": "ぶどうの10a当たり収量",
       "href": "/ranking/grape-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grapefruit-price",
@@ -4263,7 +4303,7 @@
       "key": "grapefruit-price",
       "title": "グレープフルーツの価格",
       "href": "/ranking/grapefruit-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:graphic-design-sales",
@@ -4271,7 +4311,7 @@
       "key": "graphic-design-sales",
       "title": "グラフィックデザインの年間売上高",
       "href": "/ranking/graphic-design-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:graphic-design-worker-count",
@@ -4279,7 +4319,7 @@
       "key": "graphic-design-worker-count",
       "title": "グラフィックデザインの仕事をする人の数",
       "href": "/ranking/graphic-design-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grassland-area-non-forest",
@@ -4295,7 +4335,7 @@
       "key": "gravel-sand-seaborne-cargo",
       "title": "砂利・砂の海上出入貨物量",
       "href": "/ranking/gravel-sand-seaborne-cargo",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gravure-printed-matter-producer-establishment-count",
@@ -4303,7 +4343,7 @@
       "key": "gravure-printed-matter-producer-establishment-count",
       "title": "グラビアなど凹版の印刷物の生産事業所数",
       "href": "/ranking/gravure-printed-matter-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gray-hair-dye-price",
@@ -4319,7 +4359,7 @@
       "key": "grazing-land-outside-farmland-area",
       "title": "山林や原野を放牧や採草に使う面積",
       "href": "/ranking/grazing-land-outside-farmland-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:grazing-land-outside-farmland-farm-count",
@@ -4327,7 +4367,7 @@
       "key": "grazing-land-outside-farmland-farm-count",
       "title": "山林や原野を放牧や採草に使う農業経営体の数",
       "href": "/ranking/grazing-land-outside-farmland-farm-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-bean-harvest-volume",
@@ -4343,7 +4383,7 @@
       "key": "green-bean-planted-area",
       "title": "さやいんげんの作付面積",
       "href": "/ranking/green-bean-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-bean-price",
@@ -4359,7 +4399,7 @@
       "key": "green-bean-shipment-volume",
       "title": "さやいんげんの出荷量",
       "href": "/ranking/green-bean-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-bean-yield-per-10a",
@@ -4367,7 +4407,7 @@
       "key": "green-bean-yield-per-10a",
       "title": "さやいんげんの10a当たり収量",
       "href": "/ranking/green-bean-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-beans-consumption-expenditure",
@@ -4386,12 +4426,20 @@
       "published": true
     },
     {
+      "id": "ranking:green-manure-oat-planted-area",
+      "kind": "ranking",
+      "key": "green-manure-oat-planted-area",
+      "title": "緑肥用えん麦の作付面積",
+      "href": "/ranking/green-manure-oat-planted-area",
+      "published": true
+    },
+    {
       "id": "ranking:green-onion-farm-gate-price",
       "kind": "ranking",
       "key": "green-onion-farm-gate-price",
       "title": "ねぎの農家の販売価格",
       "href": "/ranking/green-onion-farm-gate-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-onion-food-service-shipment",
@@ -4399,7 +4447,7 @@
       "key": "green-onion-food-service-shipment",
       "title": "業務用のねぎの出荷量",
       "href": "/ranking/green-onion-food-service-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-onion-harvest-volume",
@@ -4415,7 +4463,7 @@
       "key": "green-onion-planted-area",
       "title": "ねぎの作付面積",
       "href": "/ranking/green-onion-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-onion-processing-shipment",
@@ -4423,7 +4471,7 @@
       "key": "green-onion-processing-shipment",
       "title": "加工に回るねぎの出荷量",
       "href": "/ranking/green-onion-processing-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-onion-shipment-volume",
@@ -4431,7 +4479,7 @@
       "key": "green-onion-shipment-volume",
       "title": "ねぎの出荷量",
       "href": "/ranking/green-onion-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-onion-yield-per-10a",
@@ -4439,7 +4487,7 @@
       "key": "green-onion-yield-per-10a",
       "title": "ねぎの10a当たり収量",
       "href": "/ranking/green-onion-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pea-harvest-volume",
@@ -4455,7 +4503,7 @@
       "key": "green-pea-planted-area",
       "title": "グリーンピースの作付面積",
       "href": "/ranking/green-pea-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pea-shipment-volume",
@@ -4463,7 +4511,7 @@
       "key": "green-pea-shipment-volume",
       "title": "グリーンピースの出荷量",
       "href": "/ranking/green-pea-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pea-wholesale-market-shipment-volume",
@@ -4471,7 +4519,7 @@
       "key": "green-pea-wholesale-market-shipment-volume",
       "title": "グリーンピースの市場出荷量",
       "href": "/ranking/green-pea-wholesale-market-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pea-yield-per-10a",
@@ -4479,7 +4527,7 @@
       "key": "green-pea-yield-per-10a",
       "title": "グリーンピースの10a当たり収量",
       "href": "/ranking/green-pea-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pepper-agricultural-output-value",
@@ -4487,7 +4535,7 @@
       "key": "green-pepper-agricultural-output-value",
       "title": "ピーマンの農業産出額",
       "href": "/ranking/green-pepper-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pepper-consumption-expenditure",
@@ -4511,7 +4559,7 @@
       "key": "green-pepper-growing-farm-entity-count",
       "title": "ピーマンを作る農業経営体の数",
       "href": "/ranking/green-pepper-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-pepper-price",
@@ -4527,7 +4575,7 @@
       "key": "green-pepper-wholesale-market-shipment-volume",
       "title": "ピーマンの市場出荷量",
       "href": "/ranking/green-pepper-wholesale-market-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-tea-consumption-expenditure",
@@ -4551,7 +4599,7 @@
       "key": "green-tea-finished-producer-establishment-count",
       "title": "緑茶（仕上茶）の生産事業所数",
       "href": "/ranking/green-tea-finished-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:green-tea-finished-shipment-value",
@@ -4559,7 +4607,7 @@
       "key": "green-tea-finished-shipment-value",
       "title": "緑茶（仕上茶）の出荷額",
       "href": "/ranking/green-tea-finished-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-establishments",
@@ -4567,7 +4615,7 @@
       "key": "greengrocer-establishments",
       "title": "八百屋の数",
       "href": "/ranking/greengrocer-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-floor-area",
@@ -4575,7 +4623,7 @@
       "key": "greengrocer-floor-area",
       "title": "八百屋の売場面積",
       "href": "/ranking/greengrocer-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-fruit-store-establishments",
@@ -4583,7 +4631,7 @@
       "key": "greengrocer-fruit-store-establishments",
       "title": "八百屋・果物店の数",
       "href": "/ranking/greengrocer-fruit-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-fruit-store-floor-area",
@@ -4591,7 +4639,7 @@
       "key": "greengrocer-fruit-store-floor-area",
       "title": "八百屋・果物店の売場面積",
       "href": "/ranking/greengrocer-fruit-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-fruit-store-sales",
@@ -4599,7 +4647,7 @@
       "key": "greengrocer-fruit-store-sales",
       "title": "八百屋・果物店の年間販売額",
       "href": "/ranking/greengrocer-fruit-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-fruit-store-workers",
@@ -4607,7 +4655,7 @@
       "key": "greengrocer-fruit-store-workers",
       "title": "八百屋・果物店で働く人の数",
       "href": "/ranking/greengrocer-fruit-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-sales",
@@ -4615,7 +4663,7 @@
       "key": "greengrocer-sales",
       "title": "八百屋の年間販売額",
       "href": "/ranking/greengrocer-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greengrocer-workers",
@@ -4623,7 +4671,7 @@
       "key": "greengrocer-workers",
       "title": "八百屋で働く人の数",
       "href": "/ranking/greengrocer-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-damaged-share",
@@ -4631,7 +4679,7 @@
       "key": "greenhouse-damaged-share",
       "title": "被害を受けた園芸施設の棟数の割合",
       "href": "/ranking/greenhouse-damaged-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-flower-planted-area",
@@ -4639,7 +4687,7 @@
       "key": "greenhouse-flower-planted-area",
       "title": "ハウスで作る花や花木の面積",
       "href": "/ranking/greenhouse-flower-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-fruit-cultivated-area",
@@ -4647,7 +4695,7 @@
       "key": "greenhouse-fruit-cultivated-area",
       "title": "ハウスで栽培する果樹の面積",
       "href": "/ranking/greenhouse-fruit-cultivated-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-fruit-farm-entity-count",
@@ -4655,7 +4703,7 @@
       "key": "greenhouse-fruit-farm-entity-count",
       "title": "ハウスで果樹を栽培する農業経営体の数",
       "href": "/ranking/greenhouse-fruit-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-gas-calculated-emissions",
@@ -4679,7 +4727,7 @@
       "key": "greenhouse-installation-glass-area",
       "title": "ガラス温室の設置面積",
       "href": "/ranking/greenhouse-installation-glass-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-installation-glass-farm-count",
@@ -4687,7 +4735,7 @@
       "key": "greenhouse-installation-glass-farm-count",
       "title": "ガラス温室のある農家の戸数",
       "href": "/ranking/greenhouse-installation-glass-farm-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-installation-glass-house-count",
@@ -4695,7 +4743,7 @@
       "key": "greenhouse-installation-glass-house-count",
       "title": "ガラス温室の設置棟数",
       "href": "/ranking/greenhouse-installation-glass-house-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-installation-plastic-area",
@@ -4703,7 +4751,7 @@
       "key": "greenhouse-installation-plastic-area",
       "title": "ビニールハウスなどの設置面積",
       "href": "/ranking/greenhouse-installation-plastic-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-installation-plastic-farm-count",
@@ -4711,7 +4759,7 @@
       "key": "greenhouse-installation-plastic-farm-count",
       "title": "ビニールハウスなどのある農家の戸数",
       "href": "/ranking/greenhouse-installation-plastic-farm-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-installation-plastic-house-count",
@@ -4719,7 +4767,7 @@
       "key": "greenhouse-installation-plastic-house-count",
       "title": "ビニールハウスなどの設置棟数",
       "href": "/ranking/greenhouse-installation-plastic-house-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-installation-total-house-count",
@@ -4727,7 +4775,7 @@
       "key": "greenhouse-installation-total-house-count",
       "title": "園芸用のハウス・温室の設置棟数",
       "href": "/ranking/greenhouse-installation-total-house-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-area",
@@ -4735,7 +4783,7 @@
       "key": "greenhouse-insurance-area",
       "title": "園芸施設共済に加入した施設の面積",
       "href": "/ranking/greenhouse-insurance-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-area-per-greenhouse",
@@ -4743,7 +4791,7 @@
       "key": "greenhouse-insurance-area-per-greenhouse",
       "title": "ハウス・温室1棟当たりの面積",
       "href": "/ranking/greenhouse-insurance-area-per-greenhouse",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-area-per-household",
@@ -4751,7 +4799,7 @@
       "key": "greenhouse-insurance-area-per-household",
       "title": "1戸当たりのハウス・温室の面積",
       "href": "/ranking/greenhouse-insurance-area-per-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-coverage-amount",
@@ -4759,7 +4807,7 @@
       "key": "greenhouse-insurance-coverage-amount",
       "title": "園芸施設共済の補償額",
       "href": "/ranking/greenhouse-insurance-coverage-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-coverage-per-area",
@@ -4767,7 +4815,7 @@
       "key": "greenhouse-insurance-coverage-per-area",
       "title": "ハウス・温室1a当たりの共済の補償額",
       "href": "/ranking/greenhouse-insurance-coverage-per-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-coverage-per-household",
@@ -4775,7 +4823,7 @@
       "key": "greenhouse-insurance-coverage-per-household",
       "title": "園芸施設共済の1戸当たり補償額",
       "href": "/ranking/greenhouse-insurance-coverage-per-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-crop-payout",
@@ -4783,7 +4831,7 @@
       "key": "greenhouse-insurance-crop-payout",
       "title": "園芸施設内の農作物の支払共済金",
       "href": "/ranking/greenhouse-insurance-crop-payout",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-damage-value",
@@ -4791,7 +4839,7 @@
       "key": "greenhouse-insurance-damage-value",
       "title": "園芸施設の被害額",
       "href": "/ranking/greenhouse-insurance-damage-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-damaged-greenhouse-count",
@@ -4799,7 +4847,7 @@
       "key": "greenhouse-insurance-damaged-greenhouse-count",
       "title": "園芸施設の被害棟数",
       "href": "/ranking/greenhouse-insurance-damaged-greenhouse-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-damaged-household-count",
@@ -4807,7 +4855,7 @@
       "key": "greenhouse-insurance-damaged-household-count",
       "title": "園芸施設の被害を受けた戸数",
       "href": "/ranking/greenhouse-insurance-damaged-household-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-glass-area",
@@ -4815,7 +4863,7 @@
       "key": "greenhouse-insurance-glass-area",
       "title": "ガラス温室の共済加入面積",
       "href": "/ranking/greenhouse-insurance-glass-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-glass-count",
@@ -4823,7 +4871,7 @@
       "key": "greenhouse-insurance-glass-count",
       "title": "ガラス温室の共済加入棟数",
       "href": "/ranking/greenhouse-insurance-glass-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-greenhouse-count",
@@ -4831,7 +4879,7 @@
       "key": "greenhouse-insurance-greenhouse-count",
       "title": "園芸施設共済に加入した施設の棟数",
       "href": "/ranking/greenhouse-insurance-greenhouse-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-greenhouses-per-household",
@@ -4839,7 +4887,7 @@
       "key": "greenhouse-insurance-greenhouses-per-household",
       "title": "1戸当たりのハウス・温室の棟数",
       "href": "/ranking/greenhouse-insurance-greenhouses-per-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-household-count",
@@ -4847,7 +4895,7 @@
       "key": "greenhouse-insurance-household-count",
       "title": "園芸施設共済の加入戸数",
       "href": "/ranking/greenhouse-insurance-household-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-insured-value",
@@ -4855,7 +4903,7 @@
       "key": "greenhouse-insurance-insured-value",
       "title": "共済に加入した園芸施設の評価額",
       "href": "/ranking/greenhouse-insurance-insured-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-loss-ratio",
@@ -4863,7 +4911,7 @@
       "key": "greenhouse-insurance-loss-ratio",
       "title": "園芸施設共済の補償額に対する支払額の割合",
       "href": "/ranking/greenhouse-insurance-loss-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-member-premium-amount",
@@ -4871,7 +4919,7 @@
       "key": "greenhouse-insurance-member-premium-amount",
       "title": "園芸施設共済の農家負担の掛金",
       "href": "/ranking/greenhouse-insurance-member-premium-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-member-premium-per-area",
@@ -4879,7 +4927,7 @@
       "key": "greenhouse-insurance-member-premium-per-area",
       "title": "ハウス・温室1a当たりの共済掛金",
       "href": "/ranking/greenhouse-insurance-member-premium-per-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-national-premium-amount",
@@ -4887,7 +4935,7 @@
       "key": "greenhouse-insurance-national-premium-amount",
       "title": "園芸施設共済の掛金の国庫負担額",
       "href": "/ranking/greenhouse-insurance-national-premium-amount",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-payout",
@@ -4895,7 +4943,7 @@
       "key": "greenhouse-insurance-payout",
       "title": "園芸施設共済の支払共済金",
       "href": "/ranking/greenhouse-insurance-payout",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-payout-per-area",
@@ -4903,7 +4951,7 @@
       "key": "greenhouse-insurance-payout-per-area",
       "title": "ハウス・温室1a当たりの支払共済金",
       "href": "/ranking/greenhouse-insurance-payout-per-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-payout-per-household",
@@ -4911,7 +4959,7 @@
       "key": "greenhouse-insurance-payout-per-household",
       "title": "園芸施設共済の1戸当たり支払額",
       "href": "/ranking/greenhouse-insurance-payout-per-household",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-pipe-house-area",
@@ -4919,7 +4967,7 @@
       "key": "greenhouse-insurance-pipe-house-area",
       "title": "パイプハウスの共済加入面積",
       "href": "/ranking/greenhouse-insurance-pipe-house-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-pipe-house-count",
@@ -4927,7 +4975,7 @@
       "key": "greenhouse-insurance-pipe-house-count",
       "title": "パイプハウスの共済加入棟数",
       "href": "/ranking/greenhouse-insurance-pipe-house-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-premium",
@@ -4935,7 +4983,7 @@
       "key": "greenhouse-insurance-premium",
       "title": "園芸施設共済の掛金の総額",
       "href": "/ranking/greenhouse-insurance-premium",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-rain-shelter-area",
@@ -4943,7 +4991,7 @@
       "key": "greenhouse-insurance-rain-shelter-area",
       "title": "雨よけ施設の共済加入面積",
       "href": "/ranking/greenhouse-insurance-rain-shelter-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-rain-shelter-count",
@@ -4951,7 +4999,7 @@
       "key": "greenhouse-insurance-rain-shelter-count",
       "title": "雨よけ施設の共済加入棟数",
       "href": "/ranking/greenhouse-insurance-rain-shelter-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-steel-house-area",
@@ -4959,7 +5007,7 @@
       "key": "greenhouse-insurance-steel-house-area",
       "title": "鉄骨ハウスの共済加入面積",
       "href": "/ranking/greenhouse-insurance-steel-house-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-insurance-steel-house-count",
@@ -4967,7 +5015,7 @@
       "key": "greenhouse-insurance-steel-house-count",
       "title": "鉄骨ハウスの共済加入棟数",
       "href": "/ranking/greenhouse-insurance-steel-house-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-vegetable-cooperative-corporation-count",
@@ -4975,7 +5023,7 @@
       "key": "greenhouse-vegetable-cooperative-corporation-count",
       "title": "施設野菜の農事組合法人の数",
       "href": "/ranking/greenhouse-vegetable-cooperative-corporation-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-vegetable-farm-entity-count",
@@ -4983,7 +5031,7 @@
       "key": "greenhouse-vegetable-farm-entity-count",
       "title": "ハウスや温室で野菜を作る農業経営体の数",
       "href": "/ranking/greenhouse-vegetable-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-vegetable-main-farm-entity-count",
@@ -4991,7 +5039,7 @@
       "key": "greenhouse-vegetable-main-farm-entity-count",
       "title": "ハウスなどの野菜づくりが稼ぎ頭の農業経営体の数",
       "href": "/ranking/greenhouse-vegetable-main-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenhouse-vegetable-planted-area",
@@ -4999,7 +5047,7 @@
       "key": "greenhouse-vegetable-planted-area",
       "title": "施設野菜の作付面積",
       "href": "/ranking/greenhouse-vegetable-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:greenway-area",
@@ -5031,7 +5079,7 @@
       "key": "grinding-wheel-manufacturing-industry-employee-count",
       "title": "研削砥石製造業の従業者数",
       "href": "/ranking/grinding-wheel-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gross-capital-formation-nominal-h17",
@@ -5759,7 +5807,7 @@
       "key": "ground-mineral-product-producer-establishment-count",
       "title": "鉱物・土石の粉砕などの処理品の生産事業所数",
       "href": "/ranking/ground-mineral-product-producer-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:ground-mineral-product-shipment-value",
@@ -5767,7 +5815,7 @@
       "key": "ground-mineral-product-shipment-value",
       "title": "鉱物・土石の粉砕などの処理品の出荷額",
       "href": "/ranking/ground-mineral-product-shipment-value",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:group-farm-entity-count",
@@ -5775,7 +5823,7 @@
       "key": "group-farm-entity-count",
       "title": "団体で営む農業経営体の数",
       "href": "/ranking/group-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:growing-care-unit-bed-count",
@@ -5783,7 +5831,7 @@
       "key": "growing-care-unit-bed-count",
       "title": "新生児の回復治療室（GCU）の病床数",
       "href": "/ranking/growing-care-unit-bed-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:guard-fence-installation-expenditure-prefecture",
@@ -5791,7 +5839,7 @@
       "key": "guard-fence-installation-expenditure-prefecture",
       "title": "防護柵の設置費",
       "href": "/ranking/guard-fence-installation-expenditure-prefecture",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gum-swelling-symptom-person-count",
@@ -5799,7 +5847,7 @@
       "key": "gum-swelling-symptom-person-count",
       "title": "歯ぐきの腫れや出血の自覚症状がある人の数",
       "href": "/ranking/gum-swelling-symptom-person-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gummy-candy-price",
@@ -5831,7 +5879,7 @@
       "key": "gyoseishoshi-office-sales",
       "title": "行政書士の事務所の年間売上高",
       "href": "/ranking/gyoseishoshi-office-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gyoza-eating-out-price",
@@ -5855,7 +5903,7 @@
       "key": "gypsophila-cut-flower-area",
       "title": "宿根かすみそう(切り花)の作付面積",
       "href": "/ranking/gypsophila-cut-flower-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gypsophila-cut-flower-grower-count",
@@ -5863,7 +5911,7 @@
       "key": "gypsophila-cut-flower-grower-count",
       "title": "宿根かすみそう(切り花)を栽培する農家の数",
       "href": "/ranking/gypsophila-cut-flower-grower-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gypsophila-cut-flower-shipment",
@@ -5871,7 +5919,7 @@
       "key": "gypsophila-cut-flower-shipment",
       "title": "宿根かすみそう(切り花)の出荷量",
       "href": "/ranking/gypsophila-cut-flower-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gypsum-product-manufacturing-industry-employee-count",
@@ -5879,7 +5927,7 @@
       "key": "gypsum-product-manufacturing-industry-employee-count",
       "title": "石こう製品製造業の従業者数",
       "href": "/ranking/gypsum-product-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:gyudon-eating-out-price",

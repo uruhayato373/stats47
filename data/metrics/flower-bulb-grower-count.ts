@@ -11,11 +11,37 @@ export const flowerBulbGrowerCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313731",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "320",
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313731"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896173",
+        "cdCat02": "001",
+        "cdCat03": "001",
+        "areaTables": "flower-bulbs",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896173"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)。1999〜2001年は値が前後の年の10分の1で単位が合わないので入れない",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -26,8 +52,17 @@ export const flowerBulbGrowerCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2002,
-    "to": 2004
+    "years": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1997,
+      2002,
+      2003,
+      2004
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

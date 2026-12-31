@@ -73,6 +73,31 @@ export const konjacPotatoCultivatedArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003008517"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1958,
+        1968,
+        1969,
+        1970,
+        1994,
+        1997,
+        2000,
+        2003,
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002000500",
+        "cdCat02": "1001",
+        "areaTables": "crop-harvest-konjac",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002000500"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -80,10 +105,19 @@ export const konjacPotatoCultivatedArea: MetricConfig = {
   ],
   "years": {
     "years": [
+      1958,
+      1968,
+      1969,
+      1970,
+      1994,
+      1997,
+      2000,
+      2003,
       2006,
       2009,
       2012,
       2015,
+      2018,
       2024
     ]
   },

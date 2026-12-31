@@ -77,6 +77,10 @@ export const jaTotalAssets: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003388271",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "810",
         "cdTab": "0140",
         "displayName": "農業協同組合及び同連合会一斉調査",

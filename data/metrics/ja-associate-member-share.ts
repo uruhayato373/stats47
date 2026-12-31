@@ -75,6 +75,10 @@ export const jaAssociateMemberShare: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003410051",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "100",
         "axisRatio": {
           "axis": "cat02",

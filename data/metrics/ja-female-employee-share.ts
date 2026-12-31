@@ -100,6 +100,10 @@ export const jaFemaleEmployeeShare: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406362",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "axisRatio": {
           "axis": "cat01",
           "numeratorCodes": [

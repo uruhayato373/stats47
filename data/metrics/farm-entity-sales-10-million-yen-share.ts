@@ -33,6 +33,28 @@ export const farmEntitySales10MillionYenShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926008"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072848",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1008",
+        "1009",
+        "1010",
+        "1011",
+        "1012",
+        "1013",
+        "1014"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-08",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072848"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -94,7 +116,8 @@ export const farmEntitySales10MillionYenShare: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

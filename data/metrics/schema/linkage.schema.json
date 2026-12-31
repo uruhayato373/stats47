@@ -269,6 +269,9 @@
                           "coverage": {
                             "type": "string",
                             "const": "coastal"
+                          },
+                          "yearOffset": {
+                            "type": "number"
                           }
                         },
                         "required": [
@@ -386,6 +389,9 @@
                       }
                     ]
                   },
+                  "areaTables": {
+                    "type": "string"
+                  },
                   "areaRemap": {
                     "enum": [
                       "kakei-capital-city",
@@ -478,6 +484,9 @@
                                 "coverage": {
                                   "type": "string",
                                   "const": "coastal"
+                                },
+                                "yearOffset": {
+                                  "type": "number"
                                 }
                               },
                               "required": [
@@ -594,6 +603,9 @@
                               "additionalProperties": false
                             }
                           ]
+                        },
+                        "areaTables": {
+                          "type": "string"
                         },
                         "axisSum": {
                           "type": "object",

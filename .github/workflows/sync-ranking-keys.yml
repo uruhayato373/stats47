@@ -240,7 +240,19 @@ jobs:
               echo "release PR ${RELEASE_PRS} が開いているため ${DEFER_BRANCH} へ退避した" >> "$GITHUB_STEP_SUMMARY"
               exit 0
             fi
-            git pull --rebase --autostash origin develop
+            # 生成のあいだに develop へ指標の定義が入ると、同じ生成物どうしが衝突する (2026-12-31 に束 1 本の記録が落ちた)。
+            # 生成物は手で混ぜられないので、キーはこの実行のもの、ほかは develop のものから始めて KNOWN から作り直す。
+            RECORDED=$(git rev-parse HEAD)
+            if ! git pull --rebase --autostash origin develop; then
+              git checkout "$RECORDED" -- "${KEY_FILES[@]}"
+              git checkout origin/develop -- "${DERIVED_FILES[@]}"
+              (cd apps/web && NODE_OPTIONS='--conditions react-server' npx tsx scripts/generate-ranking-prominence.ts)
+              node .claude/scripts/estat/build-expansion-queue.mjs
+              NODE_OPTIONS='--conditions react-server' npm run content:sync -- --from-r2
+              npm run metrics:build-index
+              git add "${KEY_FILES[@]}" "${DERIVED_FILES[@]}"
+              GIT_EDITOR=true git rebase --continue
+            fi
             git push origin develop
             # 退避の PR の後始末。記録は push 済みなので、ここの失敗では run を赤にしない
             STALE_DEFERRED=$(gh pr list --head "$DEFER_BRANCH" --base develop --state open --json number --jq '.[].number' || true)

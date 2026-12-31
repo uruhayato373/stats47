@@ -11,6 +11,7 @@ export const ruralSettlementNewcomerShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279552",
+    "areaRemap": "single-prefecture-region",
     "axisRatio": {
       "axis": "cat01",
       "numeratorCodes": [

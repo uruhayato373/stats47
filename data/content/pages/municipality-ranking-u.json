@@ -1,0 +1,333 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:underwear-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "underwear-manufacturing-employee-count",
+      "title": "下着類製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/underwear-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:underwear-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "underwear-retail-goods-seller-count",
+      "title": "下着を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/underwear-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:underwear-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "underwear-retail-item-sales",
+      "title": "下着の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/underwear-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unemployed-persons",
+      "kind": "municipality-ranking",
+      "key": "unemployed-persons",
+      "title": "完全失業者数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/unemployed-persons",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:unemployed-persons-female",
+      "kind": "municipality-ranking",
+      "key": "unemployed-persons-female",
+      "title": "完全失業者数（女）の市区町村ランキング",
+      "href": "/municipalities/ranking/unemployed-persons-female",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:unemployed-persons-male",
+      "kind": "municipality-ranking",
+      "key": "unemployed-persons-male",
+      "title": "完全失業者数（男）の市区町村ランキング",
+      "href": "/municipalities/ranking/unemployed-persons-male",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:unemployment-rate",
+      "kind": "municipality-ranking",
+      "key": "unemployment-rate",
+      "title": "完全失業率の市区町村ランキング",
+      "href": "/municipalities/ranking/unemployment-rate",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:unemployment-relief-expenditure-municipal-finance",
+      "kind": "municipality-ranking",
+      "key": "unemployment-relief-expenditure-municipal-finance",
+      "title": "失業対策事業費の市区町村ランキング",
+      "href": "/municipalities/ranking/unemployment-relief-expenditure-municipal-finance",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:uninhabited-land-share",
+      "kind": "municipality-ranking",
+      "key": "uninhabited-land-share",
+      "title": "人が住んでいない土地の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/uninhabited-land-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:university-graduate-share-age-25-29",
+      "kind": "municipality-ranking",
+      "key": "university-graduate-share-age-25-29",
+      "title": "20代後半の大学・大学院卒の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/university-graduate-share-age-25-29",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:university-graduate-share-female",
+      "kind": "municipality-ranking",
+      "key": "university-graduate-share-female",
+      "title": "大学・大学院を卒業した女性の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/university-graduate-share-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:university-graduate-share-male",
+      "kind": "municipality-ranking",
+      "key": "university-graduate-share-male",
+      "title": "大学・大学院を卒業した男性の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/university-graduate-share-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:unoccupied-dwellings",
+      "kind": "municipality-ranking",
+      "key": "unoccupied-dwellings",
+      "title": "居住世帯なし住宅数の市区町村ランキング",
+      "href": "/municipalities/ranking/unoccupied-dwellings",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:upland-rural-settlement-share",
+      "kind": "municipality-ranking",
+      "key": "upland-rural-settlement-share",
+      "title": "畑が中心の農業集落の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/upland-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ur-corporation-rented-dwellings",
+      "kind": "municipality-ranking",
+      "key": "ur-corporation-rented-dwellings",
+      "title": "UR・公社の借家数の市区町村ランキング",
+      "href": "/municipalities/ranking/ur-corporation-rented-dwellings",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:ur-corporation-rented-housing-ratio",
+      "kind": "municipality-ranking",
+      "key": "ur-corporation-rented-housing-ratio",
+      "title": "UR・公社の賃貸住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/ur-corporation-rented-housing-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ur-rented-home-monthly-rent",
+      "kind": "municipality-ranking",
+      "key": "ur-rented-home-monthly-rent",
+      "title": "UR・公社の賃貸住宅の1か月の家賃の市区町村ランキング",
+      "href": "/municipalities/ranking/ur-rented-home-monthly-rent",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:urban-planning-area",
+      "kind": "municipality-ranking",
+      "key": "urban-planning-area",
+      "title": "都市計画区域指定面積の市区町村ランキング",
+      "href": "/municipalities/ranking/urban-planning-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:urbanization-area",
+      "kind": "municipality-ranking",
+      "key": "urbanization-area",
+      "title": "市街化区域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/urbanization-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:urbanization-control-area-city",
+      "kind": "municipality-ranking",
+      "key": "urbanization-control-area-city",
+      "title": "市街化調整区域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/urbanization-control-area-city",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:urbanization-promotion-area-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "urbanization-promotion-area-dwelling-rate",
+      "title": "市街化区域にある住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/urbanization-promotion-area-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:urbanization-promotion-area-population-ratio",
+      "kind": "municipality-ranking",
+      "key": "urbanization-promotion-area-population-ratio",
+      "title": "市街化区域に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/urbanization-promotion-area-population-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:usage-fees-municipal",
+      "kind": "municipality-ranking",
+      "key": "usage-fees-municipal",
+      "title": "使用料の市区町村ランキング",
+      "href": "/municipalities/ranking/usage-fees-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:use-district-area",
+      "kind": "municipality-ranking",
+      "key": "use-district-area",
+      "title": "用途地域面積の市区町村ランキング",
+      "href": "/municipalities/ranking/use-district-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:used-book-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "used-book-retail-goods-seller-count",
+      "title": "古本を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/used-book-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-books-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "used-books-retail-item-sales",
+      "title": "古本の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/used-books-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-electric-appliance-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "used-electric-appliance-retail-goods-seller-count",
+      "title": "中古の電気製品を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/used-electric-appliance-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-electronics-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "used-electronics-retail-item-sales",
+      "title": "中古の電気製品の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/used-electronics-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-passenger-car-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "used-passenger-car-retail-goods-seller-count",
+      "title": "中古の乗用車を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/used-passenger-car-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-passenger-car-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "used-passenger-car-retail-item-sales",
+      "title": "中古の乗用車の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/used-passenger-car-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-truck-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "used-truck-retail-goods-seller-count",
+      "title": "中古のトラックを売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/used-truck-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:used-truck-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "used-truck-retail-item-sales",
+      "title": "中古のトラックの小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/used-truck-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:utilities-expenditure-all-households",
+      "kind": "municipality-ranking",
+      "key": "utilities-expenditure-all-households",
+      "title": "光熱・水道費の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-expenditure-all-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:utilities-expenditure-multi-person-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "utilities-expenditure-multi-person-households-kakei",
+      "title": "光熱・水道費の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-expenditure-multi-person-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:utilities-expenditure-multi-person-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "utilities-expenditure-multi-person-households-national-survey",
+      "title": "光熱・水道費の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-expenditure-multi-person-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:utilities-expenditure-worker-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "utilities-expenditure-worker-households-kakei",
+      "title": "光熱・水道費の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-expenditure-worker-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:utilities-expenditure-worker-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "utilities-expenditure-worker-households-national-survey",
+      "title": "光熱・水道費の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-expenditure-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:utilities-private-employees",
+      "kind": "municipality-ranking",
+      "key": "utilities-private-employees",
+      "title": "従業者数（民営・電気・ガス・熱供給・水道業）の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-private-employees",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:utilities-private-establishments",
+      "kind": "municipality-ranking",
+      "key": "utilities-private-establishments",
+      "title": "事業所数（民営・電気・ガス・熱供給・水道業）の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-private-establishments",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:utilities-private-net-value-added",
+      "kind": "municipality-ranking",
+      "key": "utilities-private-net-value-added",
+      "title": "業種別の純付加価値額（民営・電気・ガス・熱供給・水道業）の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-private-net-value-added",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:utilities-worker-households",
+      "kind": "municipality-ranking",
+      "key": "utilities-worker-households",
+      "title": "光熱・水道の市区町村ランキング",
+      "href": "/municipalities/ranking/utilities-worker-households",
+      "published": false
+    }
+  ]
+}

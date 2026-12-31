@@ -31,6 +31,8 @@ export const roseCutFlowerShipment: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313726"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -47,7 +49,51 @@ export const roseCutFlowerShipment: MetricConfig = {
         "displayName": "作物統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003313730"
       },
+      "areaRemap": "single-prefecture-region",
+      "entities": ["prefecture"],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1985,
+        1988,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1995,
+        1996,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001,
+        2010,
+        2013,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896096",
+        "cdCat02": "001",
+        "cdCat03": "003",
+        "cdCat04": "007",
+        "areaTables": "cut-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896096"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -59,10 +105,34 @@ export const roseCutFlowerShipment: MetricConfig = {
   ],
   "years": {
     "years": [
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1985,
+      1988,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995,
+      1996,
+      1997,
+      1998,
+      1999,
+      2000,
+      2001,
       2002,
       2003,
       2004,
       2007,
+      2010,
+      2013,
+      2016,
       2019
     ]
   },

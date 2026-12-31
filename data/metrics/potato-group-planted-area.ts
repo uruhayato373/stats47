@@ -21,6 +21,14 @@ export const potatoGroupPlantedArea: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001930858"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072854",
+    "cdCat02": "1010",
+    "areaTables": "agri-census-2020-14",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072854"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
@@ -40,7 +48,8 @@ export const potatoGroupPlantedArea: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

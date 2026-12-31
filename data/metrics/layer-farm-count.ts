@@ -150,6 +150,27 @@ export const layerFarmCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001923948"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1998,
+        1999,
+        2000,
+        2001,
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001884438",
+        "cdCat02": "002",
+        "areaTables": "layers",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001884438"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)。1997年以前は小さな飼養者まで数え、対象が違うので入れない",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -157,6 +178,11 @@ export const layerFarmCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1998,
+      1999,
+      2000,
+      2001,
+      2002,
       2003,
       2004,
       2006,

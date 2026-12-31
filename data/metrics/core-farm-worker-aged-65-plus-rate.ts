@@ -34,8 +34,29 @@ export const coreFarmWorkerAged65PlusRate: MetricConfig = {
     "displayName": "農林水産省「2025年農林業センサス」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072881",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1012",
+        "1013",
+        "1014",
+        "1015",
+        "1016"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-41",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072881"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

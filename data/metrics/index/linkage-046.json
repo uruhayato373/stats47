@@ -554,7 +554,11 @@
                 "statsDataId": "0003313726",
                 "cdCat01": "110",
                 "cdCat02": "280"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -566,12 +570,16 @@
                 "statsDataId": "0003313730",
                 "cdCat01": "110",
                 "cdCat02": "280"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "cd6605362a57e94d"
+        "configHash": "18c2faec47f95667"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2874,6 +2882,21 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001882460",
+          "filters": {
+            "cdCat02": "025"
+          },
+          "years": [
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015
+          ]
         }
       ],
       "recipe": {
@@ -2991,11 +3014,29 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001882460",
+                "cdCat02": "025"
+              },
+              "areaTables": "livestock-slaughter",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "346d467667c0969d"
+        "configHash": "7bc1ee3f8d273286"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -3131,7 +3172,7 @@
     },
     {
       "metricKey": "casting-die-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:casting-die-shipment-value",
       "title": "鋳造用金型の出荷額",
       "sources": [
         {
@@ -3379,7 +3420,7 @@
     },
     {
       "metricKey": "certified-childcare-center-hired-teacher-under-30-rate",
-      "pageId": null,
+      "pageId": "ranking:certified-childcare-center-hired-teacher-under-30-rate",
       "title": "こども園の採用教員に占める30歳未満の割合",
       "sources": [
         {
@@ -3427,7 +3468,7 @@
     },
     {
       "metricKey": "certified-childcare-center-teacher-leaver-under-30-rate",
-      "pageId": null,
+      "pageId": "ranking:certified-childcare-center-teacher-leaver-under-30-rate",
       "title": "こども園の離職教員に占める30歳未満の割合",
       "sources": [
         {
@@ -3475,7 +3516,7 @@
     },
     {
       "metricKey": "certified-farmer-wheat-barley-count",
-      "pageId": null,
+      "pageId": "ranking:certified-farmer-wheat-barley-count",
       "title": "麦類中心の認定農業者の数",
       "sources": [
         {
@@ -3609,7 +3650,7 @@
     },
     {
       "metricKey": "child-atopic-dermatitis-rate-high-school",
-      "pageId": null,
+      "pageId": "ranking:child-atopic-dermatitis-rate-high-school",
       "title": "アトピー性皮膚炎の子どもの割合",
       "sources": [
         {
@@ -3701,7 +3742,7 @@
     },
     {
       "metricKey": "child-malocclusion-rate-kindergarten",
-      "pageId": null,
+      "pageId": "ranking:child-malocclusion-rate-kindergarten",
       "title": "歯並びやかみ合わせに異常がある子どもの割合",
       "sources": [
         {
@@ -3793,7 +3834,7 @@
     },
     {
       "metricKey": "child-treated-caries-rate-kindergarten",
-      "pageId": null,
+      "pageId": "ranking:child-treated-caries-rate-kindergarten",
       "title": "むし歯の治療を終えた子どもの割合",
       "sources": [
         {
@@ -4219,7 +4260,7 @@
     },
     {
       "metricKey": "coated-copper-wire-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:coated-copper-wire-producer-establishment-count",
       "title": "銅被覆線の生産事業所数",
       "sources": [
         {
@@ -4467,7 +4508,7 @@
     },
     {
       "metricKey": "commercial-corporate-registration-case-count",
-      "pageId": null,
+      "pageId": "ranking:commercial-corporate-registration-case-count",
       "title": "商業・法人登記の件数",
       "sources": [
         {
@@ -4509,7 +4550,7 @@
     },
     {
       "metricKey": "company-100-999-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:company-100-999-annual-bonus",
       "title": "フルタイムで働く人の年間賞与",
       "sources": [
         {
@@ -4549,7 +4590,7 @@
     },
     {
       "metricKey": "compound-feed-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:compound-feed-shipment-value",
       "title": "配合飼料の出荷額",
       "sources": [
         {
@@ -4797,7 +4838,7 @@
     },
     {
       "metricKey": "construction-smoke-facility-count",
-      "pageId": null,
+      "pageId": "ranking:construction-smoke-facility-count",
       "title": "建設業のばい煙発生施設の数",
       "sources": [
         {
@@ -4831,7 +4872,7 @@
     },
     {
       "metricKey": "continuing-work-seekers-female",
-      "pageId": null,
+      "pageId": "ranking:continuing-work-seekers-female",
       "title": "女性の継続就業希望者数",
       "sources": [
         {
@@ -4863,7 +4904,7 @@
     },
     {
       "metricKey": "continuing-workers-female",
-      "pageId": null,
+      "pageId": "ranking:continuing-workers-female",
       "title": "女性の継続就業者数",
       "sources": [
         {
@@ -4888,6 +4929,84 @@
       "consumers": [
         {
           "pageId": "ranking:continuing-workers-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "contract-tree-planting-forestry-entity-count",
+      "pageId": "ranking:contract-tree-planting-forestry-entity-count",
+      "title": "植林を請け負った林業経営体の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001926094",
+          "filters": {
+            "cdCat02": "002"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002063435",
+          "filters": {
+            "cdCat02": "1002"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001926094",
+          "filters": {
+            "cdCat02": "016"
+          },
+          "years": [
+            2015
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001926094",
+          "cdCat02": "002"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0001926094",
+                "cdCat02": "016"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "91f7f7d8694dd2ab"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "municipality-ranking:contract-tree-planting-forestry-entity-count",
+          "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "ranking:contract-tree-planting-forestry-entity-count",
           "kind": "ranking"
         }
       ],
@@ -4927,7 +5046,7 @@
     },
     {
       "metricKey": "culture-center-student-count",
-      "pageId": null,
+      "pageId": "ranking:culture-center-student-count",
       "title": "カルチャーセンターの受講者数",
       "sources": [
         {
@@ -5276,7 +5395,7 @@
     },
     {
       "metricKey": "daily-steps-female-20plus",
-      "pageId": null,
+      "pageId": "ranking:daily-steps-female-20plus",
       "title": "女性の1日の平均歩数",
       "sources": [
         {
@@ -5310,7 +5429,7 @@
     },
     {
       "metricKey": "dairy-cow-agricultural-output-value",
-      "pageId": null,
+      "pageId": "ranking:dairy-cow-agricultural-output-value",
       "title": "乳牛の農業産出額",
       "sources": [
         {
@@ -5319,6 +5438,13 @@
           "filters": {
             "cdCat02": "1001",
             "cdCat03": "1012"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0004049635",
+          "filters": {
+            "cdCat02": "1016"
           }
         },
         {
@@ -5392,6 +5518,56 @@
           },
           "years": [
             2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002001471",
+          "filters": {
+            "cdCat02": "1016"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001886391",
+          "filters": {
+            "cdCat02": "016"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001874116",
+          "filters": {
+            "cdCat01": "016"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001782329",
+          "filters": {
+            "cdCat01": "015"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003322467",
+          "filters": {
+            "cdCat01": "015"
+          },
+          "years": [
+            2016
           ]
         }
       ],
@@ -5501,15 +5677,84 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002001471",
+                "cdCat02": "1016"
+              },
+              "areaTables": "agricultural-output-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001886391",
+                "cdCat02": "016"
+              },
+              "areaTables": "agricultural-output-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001874116",
+                "cdCat01": "016"
+              },
+              "areaTables": "agricultural-output-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0001782329",
+                "cdCat01": "015"
+              },
+              "areaTables": "agricultural-output-municipal-2017",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003322467",
+                "cdCat01": "015"
+              },
+              "areaTables": "agricultural-output-municipal-2016",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "329256c6743fc82d"
+        "configHash": "4454e5bad3890501"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:dairy-cow-agricultural-output-value",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:dairy-cow-agricultural-output-value",
           "kind": "ranking"
@@ -5518,8 +5763,43 @@
       "themes": []
     },
     {
+      "metricKey": "dairy-uncalved-heifer-count",
+      "pageId": "ranking:dairy-uncalved-heifer-count",
+      "title": "2歳以上で子を産んでいない乳牛の頭数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001883914",
+          "filters": {
+            "cdCat02": "007"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001883914",
+          "cdCat02": "007"
+        },
+        "ops": {
+          "areaTables": "dairy-cattle"
+        },
+        "derived": true,
+        "configHash": "101c1283b9a4f566"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:dairy-uncalved-heifer-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "delicatessen-bento-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:delicatessen-bento-store-floor-area",
       "title": "弁当・惣菜など料理品の小売店の売場面積",
       "sources": [
         {
@@ -5580,7 +5860,7 @@
     },
     {
       "metricKey": "demolition-works-contractor-completed-construction",
-      "pageId": null,
+      "pageId": "ranking:demolition-works-contractor-completed-construction",
       "title": "解体・はつり工事業の完成工事高",
       "sources": [
         {
@@ -5622,7 +5902,7 @@
     },
     {
       "metricKey": "dental-on-call-rotation-rate",
-      "pageId": null,
+      "pageId": "ranking:dental-on-call-rotation-rate",
       "title": "歯の休日当番医を引き受ける歯科診療所の割合",
       "sources": [
         {
@@ -5703,7 +5983,7 @@
     },
     {
       "metricKey": "department-store-format-employee-count",
-      "pageId": null,
+      "pageId": "ranking:department-store-format-employee-count",
       "title": "百貨店の従業者数",
       "sources": [
         {
@@ -5739,7 +6019,7 @@
     },
     {
       "metricKey": "department-store-gms-workers",
-      "pageId": null,
+      "pageId": "ranking:department-store-gms-workers",
       "title": "百貨店・総合スーパーで働く人の数",
       "sources": [
         {
@@ -5863,7 +6143,7 @@
     },
     {
       "metricKey": "disaster-inundated-above-floor-building-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-inundated-above-floor-building-count",
       "title": "災害による床上浸水の棟数",
       "sources": [
         {
@@ -5901,7 +6181,7 @@
     },
     {
       "metricKey": "disaster-national-subsidy-granted-amount",
-      "pageId": null,
+      "pageId": "ranking:disaster-national-subsidy-granted-amount",
       "title": "災害復旧の国庫負担金の交付決定額",
       "sources": [
         {
@@ -5943,7 +6223,7 @@
     },
     {
       "metricKey": "disaster-road-emergency-work-site-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-road-emergency-work-site-count",
       "title": "道路と橋の災害応急工事の箇所数",
       "sources": [
         {
@@ -6171,7 +6451,7 @@
     },
     {
       "metricKey": "ear-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:ear-disease-average-length-of-stay",
       "title": "耳の病気の平均在院日数",
       "sources": [
         {
@@ -6314,7 +6594,7 @@
     },
     {
       "metricKey": "education-assistance-cost-prefecture",
-      "pageId": null,
+      "pageId": "ranking:education-assistance-cost-prefecture",
       "title": "教育分野の扶助費",
       "sources": [
         {
@@ -6689,7 +6969,7 @@
     },
     {
       "metricKey": "elderly-couple-households-child-nearby-ratio",
-      "pageId": null,
+      "pageId": "ranking:elderly-couple-households-child-nearby-ratio",
       "title": "高齢夫婦世帯で子が近くに住む割合",
       "sources": [
         {
@@ -6861,7 +7141,7 @@
     },
     {
       "metricKey": "electrical-works-contractor-completed-construction",
-      "pageId": null,
+      "pageId": "ranking:electrical-works-contractor-completed-construction",
       "title": "電気工事業の完成工事高",
       "sources": [
         {
@@ -6903,7 +7183,7 @@
     },
     {
       "metricKey": "electrical-works-contractor-worker-count",
-      "pageId": null,
+      "pageId": "ranking:electrical-works-contractor-worker-count",
       "title": "電気工事業の業者で働く人の数",
       "sources": [
         {
@@ -6941,7 +7221,7 @@
     },
     {
       "metricKey": "elementary-pupils-schoolwork-time",
-      "pageId": null,
+      "pageId": "ranking:elementary-pupils-schoolwork-time",
       "title": "小学生の学業時間",
       "sources": [
         {
@@ -7094,7 +7374,7 @@
     },
     {
       "metricKey": "employed-absent-from-work-female",
-      "pageId": null,
+      "pageId": "ranking:employed-absent-from-work-female",
       "title": "就業者数・休業者",
       "sources": [
         {
@@ -7126,7 +7406,7 @@
     },
     {
       "metricKey": "employed-persons-manufacturing-upto2005-female",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-manufacturing-upto2005-female",
       "title": "就業者数",
       "sources": [
         {
@@ -7158,7 +7438,7 @@
     },
     {
       "metricKey": "employed-persons-real-estate-upto2005-female",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-real-estate-upto2005-female",
       "title": "就業者数",
       "sources": [
         {
@@ -7190,7 +7470,7 @@
     },
     {
       "metricKey": "employed-persons-utilities-upto2005-female",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-utilities-upto2005-female",
       "title": "就業者数",
       "sources": [
         {
@@ -7257,7 +7537,7 @@
     },
     {
       "metricKey": "factories-with-resale-income-count",
-      "pageId": null,
+      "pageId": "ranking:factories-with-resale-income-count",
       "title": "仕入れた品を売った収入がある工場の数",
       "sources": [
         {
@@ -7542,7 +7822,7 @@
     },
     {
       "metricKey": "family-coercion-human-rights-consultation-count",
-      "pageId": null,
+      "pageId": "ranking:family-coercion-human-rights-consultation-count",
       "title": "家族間の強制・強要の人権相談件数",
       "sources": [
         {
@@ -7589,7 +7869,7 @@
     },
     {
       "metricKey": "farm-machinery-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:farm-machinery-wholesale-establishments",
       "title": "農業機械の卸売事業所の数",
       "sources": [
         {
@@ -7650,7 +7930,7 @@
     },
     {
       "metricKey": "feature-phone-individual-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:feature-phone-individual-ownership-rate",
       "title": "スマートフォン以外の携帯電話を持つ人の割合",
       "sources": [
         {
@@ -7721,7 +8001,7 @@
     },
     {
       "metricKey": "female-employment-rate-age-30-34",
-      "pageId": null,
+      "pageId": "ranking:female-employment-rate-age-30-34",
       "title": "30〜34歳の女性のうち働いている人の割合",
       "sources": [
         {
@@ -7874,7 +8154,7 @@
     },
     {
       "metricKey": "female-worker-share-retail",
-      "pageId": null,
+      "pageId": "ranking:female-worker-share-retail",
       "title": "小売業で働く人に占める女性の割合",
       "sources": [
         {
@@ -7989,7 +8269,7 @@
     },
     {
       "metricKey": "field-wasabi-leaf-stalk-shipment",
-      "pageId": null,
+      "pageId": "ranking:field-wasabi-leaf-stalk-shipment",
       "title": "畑わさびの葉や茎の出荷量",
       "sources": [
         {
@@ -8054,7 +8334,7 @@
     },
     {
       "metricKey": "final-education-population-all-graduates-age-50-59",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-all-graduates-age-50-59",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -8086,7 +8366,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-20-29-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-20-29-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -8118,7 +8398,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-30-39-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-30-39-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -8239,7 +8519,7 @@
     },
     {
       "metricKey": "fishery-method-catch-longline",
-      "pageId": null,
+      "pageId": "ranking:fishery-method-catch-longline",
       "title": "はえ縄漁業の漁獲量",
       "sources": [
         {
@@ -8366,7 +8646,7 @@
     },
     {
       "metricKey": "fishery-vessel-10t-or-more-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-vessel-10t-or-more-count",
       "title": "10トン以上の動力漁船の隻数",
       "sources": [
         {
@@ -8459,7 +8739,7 @@
     },
     {
       "metricKey": "fishing-boat-port-calls",
-      "pageId": null,
+      "pageId": "ranking:fishing-boat-port-calls",
       "title": "漁船の入港隻数",
       "sources": [
         {
@@ -8602,7 +8882,7 @@
     },
     {
       "metricKey": "flower-output-national-share",
-      "pageId": null,
+      "pageId": "ranking:flower-output-national-share",
       "title": "花きの産出額の全国シェア",
       "sources": [
         {
@@ -8713,7 +8993,7 @@
     },
     {
       "metricKey": "food-drink-wholesale-group-workers",
-      "pageId": null,
+      "pageId": "ranking:food-drink-wholesale-group-workers",
       "title": "飲食料品の卸売事業所で働く人の数",
       "sources": [
         {
@@ -8797,7 +9077,7 @@
     },
     {
       "metricKey": "food-machinery-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:food-machinery-manufacturing-industry-employee-count",
       "title": "食品機械製造業の従業者数",
       "sources": [
         {
@@ -9051,7 +9331,7 @@
     },
     {
       "metricKey": "food-poisoning-campylobacter-patient-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-campylobacter-patient-count",
       "title": "カンピロバクターによる食中毒の患者数",
       "sources": [
         {
@@ -9313,7 +9593,7 @@
     },
     {
       "metricKey": "foreign-visitor-korean-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-korean-share",
       "title": "訪日外国人の訪問者のうち韓国の人の割合",
       "sources": [
         {
@@ -9355,7 +9635,7 @@
     },
     {
       "metricKey": "forestry-cooperative-nonresident-owned-forest-share",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-nonresident-owned-forest-share",
       "title": "森林組合員の私有林のうち地区外の人が持つ割合",
       "sources": [
         {
@@ -9549,7 +9829,7 @@
     },
     {
       "metricKey": "forestry-cooperative-personnel-cost",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-personnel-cost",
       "title": "森林組合の役員や専従職員の人件費",
       "sources": [
         {
@@ -9682,7 +9962,7 @@
     },
     {
       "metricKey": "game-goods-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:game-goods-retail-item-sales",
       "title": "ゲーム機・ゲームソフト類の小売販売額",
       "sources": [
         {
@@ -9722,7 +10002,7 @@
     },
     {
       "metricKey": "gas-oil-appliance-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:gas-oil-appliance-manufacturing-industry-employee-count",
       "title": "ガス機器・石油機器製造業の従業者数",
       "sources": [
         {
@@ -10229,7 +10509,7 @@
     },
     {
       "metricKey": "golf-course-business-sales",
-      "pageId": null,
+      "pageId": "ranking:golf-course-business-sales",
       "title": "ゴルフ場の年間売上高",
       "sources": [
         {
@@ -10576,7 +10856,7 @@
     },
     {
       "metricKey": "grape-agricultural-output-value",
-      "pageId": null,
+      "pageId": "ranking:grape-agricultural-output-value",
       "title": "ぶどうの農業産出額",
       "sources": [
         {
@@ -10785,7 +11065,7 @@
     },
     {
       "metricKey": "grape-pione-bearing-tree-area",
-      "pageId": null,
+      "pageId": "ranking:grape-pione-bearing-tree-area",
       "title": "ピオーネ(ぶどう)の結果樹面積",
       "sources": [
         {
@@ -11275,7 +11555,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed-in-medical-welfare-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed-in-medical-welfare-share",
       "title": "高卒で就職した人のうち医療・福祉に就く割合",
       "sources": [
         {
@@ -11488,7 +11768,7 @@
     },
     {
       "metricKey": "high-school-hired-teacher-private-sector-rate",
-      "pageId": null,
+      "pageId": "ranking:high-school-hired-teacher-private-sector-rate",
       "title": "高校の採用教員に占める民間企業出身者の割合",
       "sources": [
         {
@@ -11601,7 +11881,7 @@
     },
     {
       "metricKey": "high-school-students-daytime-course-female",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-daytime-course-female",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -11633,7 +11913,7 @@
     },
     {
       "metricKey": "hobby-annual-days-home-movie",
-      "pageId": null,
+      "pageId": "ranking:hobby-annual-days-home-movie",
       "title": "自宅などで映画を見る人の映画鑑賞の年間日数",
       "sources": [
         {
@@ -11700,7 +11980,7 @@
     },
     {
       "metricKey": "hobby-annual-days-manga",
-      "pageId": null,
+      "pageId": "ranking:hobby-annual-days-manga",
       "title": "マンガを読む人の読書の年間日数",
       "sources": [
         {
@@ -11966,7 +12246,7 @@
     },
     {
       "metricKey": "holiday-work-allowance-admin-prefecture",
-      "pageId": null,
+      "pageId": "ranking:holiday-work-allowance-admin-prefecture",
       "title": "一般行政職 休日勤務手当",
       "sources": [
         {
@@ -12025,7 +12305,7 @@
     },
     {
       "metricKey": "home-appliance-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:home-appliance-wholesale-sales",
       "title": "家電の卸売の年間販売額",
       "sources": [
         {
@@ -12086,7 +12366,7 @@
     },
     {
       "metricKey": "horse-mackerel-and-scad-fishery-output-value",
-      "pageId": null,
+      "pageId": "ranking:horse-mackerel-and-scad-fishery-output-value",
       "title": "あじ類の漁業産出額",
       "sources": [
         {
@@ -12184,7 +12464,7 @@
     },
     {
       "metricKey": "hospital-certified-psychologist-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-certified-psychologist-count",
       "title": "病院で働く公認心理師の数",
       "sources": [
         {
@@ -12383,7 +12663,7 @@
     },
     {
       "metricKey": "households-net-worth-100m-plus-ratio",
-      "pageId": null,
+      "pageId": "ranking:households-net-worth-100m-plus-ratio",
       "title": "資産1億円以上の世帯の割合",
       "sources": [
         {
@@ -12464,7 +12744,7 @@
     },
     {
       "metricKey": "husband-remarriage-rate",
-      "pageId": null,
+      "pageId": "ranking:husband-remarriage-rate",
       "title": "再婚の夫の割合",
       "sources": [
         {
@@ -12510,7 +12790,7 @@
     },
     {
       "metricKey": "industrial-machinery-inspector-count",
-      "pageId": null,
+      "pageId": "ranking:industrial-machinery-inspector-count",
       "title": "産業機械などの検査の仕事をする人の人数",
       "sources": [
         {
@@ -12621,7 +12901,7 @@
     },
     {
       "metricKey": "industry-finance-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:industry-finance-annual-bonus",
       "title": "金融業・保険業の年間賞与",
       "sources": [
         {
@@ -12661,7 +12941,7 @@
     },
     {
       "metricKey": "industry-mining-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:industry-mining-expense-prefecture",
       "title": "工鉱業費",
       "sources": [
         {
@@ -12699,7 +12979,7 @@
     },
     {
       "metricKey": "industry-utilities-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:industry-utilities-annual-bonus",
       "title": "電気・ガス・熱供給・水道業の年間賞与",
       "sources": [
         {
@@ -12739,7 +13019,7 @@
     },
     {
       "metricKey": "inland-water-transport-employee-count",
-      "pageId": null,
+      "pageId": "ranking:inland-water-transport-employee-count",
       "title": "港の中・川・湖の水運業の従業者数",
       "sources": [
         {
@@ -12777,12 +13057,20 @@
     },
     {
       "metricKey": "interactive-whiteboards-per-school-all",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboards-per-school-all",
       "title": "1学校当たりの電子黒板の整備台数",
       "sources": [
         {
           "role": "primary",
           "statsDataId": "0003273183",
+          "filters": {
+            "cdCat01": "160",
+            "cdCat02": "100"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
           "filters": {
             "cdCat01": "160",
             "cdCat02": "100"
@@ -12803,6 +13091,10 @@
       "normalizationDependencies": [],
       "consumers": [
         {
+          "pageId": "municipality-ranking:interactive-whiteboards-per-school-all",
+          "kind": "municipality-ranking"
+        },
+        {
           "pageId": "ranking:interactive-whiteboards-per-school-all",
           "kind": "ranking"
         }
@@ -12811,7 +13103,7 @@
     },
     {
       "metricKey": "internet-service-industry-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:internet-service-industry-annual-sales",
       "title": "サイト運営などのネットサービス業の年間売上高",
       "sources": [
         {
@@ -12945,7 +13237,7 @@
     },
     {
       "metricKey": "ja-egg-sales-value",
-      "pageId": null,
+      "pageId": "ranking:ja-egg-sales-value",
       "title": "農協の鶏卵の販売取扱高",
       "sources": [
         {
@@ -13060,12 +13352,16 @@
                 "statsDataId": "0003411041",
                 "cdCat01": "220",
                 "cdTab": "0360"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "fae77ac1db48502c"
+        "configHash": "9b97571b5bc07c70"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13079,7 +13375,7 @@
     },
     {
       "metricKey": "ja-high-school-graduate-male-starting-salary",
-      "pageId": null,
+      "pageId": "ranking:ja-high-school-graduate-male-starting-salary",
       "title": "農協に採用された高卒男性の初任給",
       "sources": [
         {
@@ -13103,10 +13399,14 @@
           "cdTab": "0140"
         },
         "ops": {
-          "valueScale": 0.1
+          "valueScale": 0.1,
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "name"
+          }
         },
         "derived": true,
-        "configHash": "9d6d5d67c4b785e2"
+        "configHash": "7a040b757c13fc16"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13120,7 +13420,7 @@
     },
     {
       "metricKey": "ja-producer-group-count",
-      "pageId": null,
+      "pageId": "ranking:ja-producer-group-count",
       "title": "農協の生産部会・生産組織の数",
       "sources": [
         {
@@ -13234,12 +13534,16 @@
                 "statsDataId": "0003406368",
                 "cdCat01": "100",
                 "cdTab": "0150"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
               }
             }
           ]
         },
         "derived": true,
-        "configHash": "9fe5313011c180bb"
+        "configHash": "a0d88704273af16f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13370,7 +13674,7 @@
     },
     {
       "metricKey": "jewelry-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:jewelry-wholesale-sales",
       "title": "ジュエリーの卸売の年間販売額",
       "sources": [
         {
@@ -13466,7 +13770,7 @@
     },
     {
       "metricKey": "job-change-wish-reason-temporary-job-rate",
-      "pageId": null,
+      "pageId": "ranking:job-change-wish-reason-temporary-job-rate",
       "title": "一時的な仕事だから転職したい人の割合",
       "sources": [
         {
@@ -13609,7 +13913,7 @@
     },
     {
       "metricKey": "job-wish-reason-health-rate",
-      "pageId": null,
+      "pageId": "ranking:job-wish-reason-health-rate",
       "title": "健康を保つために働きたい人の割合",
       "sources": [
         {
@@ -13712,7 +14016,7 @@
     },
     {
       "metricKey": "job-wisher-professional-preference-rate",
-      "pageId": null,
+      "pageId": "ranking:job-wisher-professional-preference-rate",
       "title": "専門・技術職を希望する人の割合",
       "sources": [
         {
@@ -13817,7 +14121,7 @@
     },
     {
       "metricKey": "junior-college-graduates-advancing-female",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduates-advancing-female",
       "title": "女性の短期大学卒業者のうち進学者数",
       "sources": [
         {
@@ -13881,7 +14185,7 @@
     },
     {
       "metricKey": "kei-car-ownership-per-1000-households",
-      "pageId": null,
+      "pageId": "ranking:kei-car-ownership-per-1000-households",
       "title": "1000世帯当たりの軽自動車の保有台数",
       "sources": [
         {
@@ -14084,7 +14388,7 @@
     },
     {
       "metricKey": "labor-relations-commission-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:labor-relations-commission-expense-prefecture",
       "title": "労働委員会費",
       "sources": [
         {
@@ -14122,7 +14426,7 @@
     },
     {
       "metricKey": "lactic-acid-drink-price",
-      "pageId": null,
+      "pageId": "ranking:lactic-acid-drink-price",
       "title": "乳酸菌飲料の価格",
       "sources": [
         {
@@ -14159,8 +14463,261 @@
       "themes": []
     },
     {
+      "metricKey": "large-retail-accessory-sales",
+      "pageId": "ranking:large-retail-accessory-sales",
+      "title": "百貨店・スーパーの靴やかばんなどの販売額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004037386",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "03021040",
+            "cdCat03": "01030100"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004026321",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "03021040",
+            "cdCat03": "01030100"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004017021",
+          "filters": {
+            "cdCat01": "0101300",
+            "cdCat02": "03021040",
+            "cdCat03": "01030100"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003419359",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "521400"
+          },
+          "years": [
+            2017,
+            2018,
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003199628",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "521400"
+          },
+          "years": [
+            2015,
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003139795",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "030060"
+          },
+          "years": [
+            2012,
+            2013,
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003140794",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "010050"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003141415",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "010050"
+          },
+          "years": [
+            2008,
+            2009,
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003142414",
+          "filters": {
+            "cdCat01": "010",
+            "cdCat02": "010050"
+          },
+          "years": [
+            2007
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004037386",
+          "cdCat01": "0101300",
+          "cdCat02": "03021040",
+          "cdCat03": "01030100"
+        },
+        "ops": {
+          "timeScope": "annual",
+          "supplements": [
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0004026321",
+                "cdCat01": "0101300",
+                "cdCat02": "03021040",
+                "cdCat03": "01030100"
+              },
+              "timeScope": "annual"
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0004017021",
+                "cdCat01": "0101300",
+                "cdCat02": "03021040",
+                "cdCat03": "01030100"
+              },
+              "timeScope": "annual"
+            },
+            {
+              "years": [
+                2017,
+                2018,
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003419359",
+                "cdCat01": "010",
+                "cdCat02": "521400"
+              },
+              "areaTables": "commercial-dynamics-2019",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2015,
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003199628",
+                "cdCat01": "010",
+                "cdCat02": "521400"
+              },
+              "areaTables": "commercial-dynamics-2016",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2012,
+                2013,
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003139795",
+                "cdCat01": "010",
+                "cdCat02": "030060"
+              },
+              "areaTables": "commercial-dynamics-2014",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003140794",
+                "cdCat01": "010",
+                "cdCat02": "010050"
+              },
+              "areaTables": "commercial-dynamics-2011",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008,
+                2009,
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003141415",
+                "cdCat01": "010",
+                "cdCat02": "010050"
+              },
+              "areaTables": "commercial-dynamics-2010",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003142414",
+                "cdCat01": "010",
+                "cdCat02": "010050"
+              },
+              "areaTables": "commercial-dynamics-2009",
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5c6296fd1c675918"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:large-retail-accessory-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "late-first-marriage-rate-husband",
-      "pageId": null,
+      "pageId": "ranking:late-first-marriage-rate-husband",
       "title": "40歳以上で初婚した夫の割合",
       "sources": [
         {
@@ -14213,7 +14770,7 @@
     },
     {
       "metricKey": "lcd-television-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:lcd-television-household-ownership-rate",
       "title": "液晶テレビの普及率",
       "sources": [
         {
@@ -14251,7 +14808,7 @@
     },
     {
       "metricKey": "letterpress-printed-matter-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:letterpress-printed-matter-shipment-value",
       "title": "凸版の印刷物の出荷額",
       "sources": [
         {
@@ -14474,7 +15031,7 @@
     },
     {
       "metricKey": "library-material-exhibition-count",
-      "pageId": null,
+      "pageId": "ranking:library-material-exhibition-count",
       "title": "図書館の資料展示会の件数",
       "sources": [
         {
@@ -14615,8 +15172,45 @@
       "themes": []
     },
     {
+      "metricKey": "lily-bulb-shipment",
+      "pageId": "ranking:lily-bulb-shipment",
+      "title": "ゆりの球根の出荷量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001896173",
+          "filters": {
+            "cdCat02": "003",
+            "cdCat03": "002"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001896173",
+          "cdCat02": "003",
+          "cdCat03": "002"
+        },
+        "ops": {
+          "areaTables": "flower-bulbs"
+        },
+        "derived": true,
+        "configHash": "c071a257aac5062e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:lily-bulb-shipment",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "lily-cut-flower-grower-count",
-      "pageId": null,
+      "pageId": "ranking:lily-cut-flower-grower-count",
       "title": "ゆり(切り花)を栽培する農家の数",
       "sources": [
         {
@@ -14635,8 +15229,11 @@
           "cdCat01": "100",
           "cdCat02": "260"
         },
-        "derived": false,
-        "configHash": "c9f550196fe37be2"
+        "ops": {
+          "areaRemap": "single-prefecture-region"
+        },
+        "derived": true,
+        "configHash": "baa571e39fe1910c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14650,7 +15247,7 @@
     },
     {
       "metricKey": "liquor-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:liquor-wholesale-establishments",
       "title": "酒類の卸売事業所の数",
       "sources": [
         {
@@ -14789,7 +15386,7 @@
     },
     {
       "metricKey": "love-sex-worry-person-count",
-      "pageId": null,
+      "pageId": "ranking:love-sex-worry-person-count",
       "title": "恋愛や性のことの悩みやストレスがある人の数",
       "sources": [
         {
@@ -14916,7 +15513,7 @@
     },
     {
       "metricKey": "machine-design-industry-sales-per-establishment",
-      "pageId": null,
+      "pageId": "ranking:machine-design-industry-sales-per-establishment",
       "title": "機械設計業の1事業所当たりの年間売上高",
       "sources": [
         {
@@ -15087,7 +15684,7 @@
     },
     {
       "metricKey": "male-first-job-non-regular-rate",
-      "pageId": null,
+      "pageId": "ranking:male-first-job-non-regular-rate",
       "title": "初めての仕事が非正規だった男性の割合",
       "sources": [
         {
@@ -15174,7 +15771,7 @@
     },
     {
       "metricKey": "married-female-homemaker-rate",
-      "pageId": null,
+      "pageId": "ranking:married-female-homemaker-rate",
       "title": "結婚している女性のうち仕事をせず家事をしている人の割合",
       "sources": [
         {
@@ -15357,7 +15954,7 @@
     },
     {
       "metricKey": "mean-age-of-household-head-private-rented",
-      "pageId": null,
+      "pageId": "ranking:mean-age-of-household-head-private-rented",
       "title": "民間賃貸に住む世帯の家計を支える人の平均年齢",
       "sources": [
         {
@@ -15422,7 +16019,7 @@
     },
     {
       "metricKey": "measurement-certification-industry-sales-per-worker",
-      "pageId": null,
+      "pageId": "ranking:measurement-certification-industry-sales-per-worker",
       "title": "計量証明・環境測定業の従業者1人当たりの年間売上高",
       "sources": [
         {
@@ -15508,7 +16105,7 @@
     },
     {
       "metricKey": "meat-dairy-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:meat-dairy-manufacturing-establishment-count",
       "title": "食肉加工品・乳製品など畜産食料品の製造業の事業所数",
       "sources": [
         {
@@ -15546,7 +16143,7 @@
     },
     {
       "metricKey": "melon-planted-area",
-      "pageId": null,
+      "pageId": "ranking:melon-planted-area",
       "title": "メロンの作付面積",
       "sources": [
         {
@@ -15674,12 +16271,16 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "1130"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "7146a5a990128832"
+        "configHash": "bd9c0474201cae7f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15693,7 +16294,7 @@
     },
     {
       "metricKey": "mobile-phishing-anxiety-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-phishing-anxiety-rate",
       "title": "スマホでのフィッシング詐欺が不安な人の割合",
       "sources": [
         {
@@ -15733,7 +16334,7 @@
     },
     {
       "metricKey": "monthly-spending-car-maintenance-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-car-maintenance-nsfie",
       "title": "ガソリン代など自動車の維持費の支出額",
       "sources": [
         {
@@ -15804,7 +16405,7 @@
     },
     {
       "metricKey": "monthly-spending-recreation-durables-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-recreation-durables-nsfie",
       "title": "テレビやパソコンなどの娯楽用の耐久財への支出額",
       "sources": [
         {
@@ -15875,7 +16476,7 @@
     },
     {
       "metricKey": "mountain-foot-terrain-rural-settlement-share",
-      "pageId": null,
+      "pageId": "ranking:mountain-foot-terrain-rural-settlement-share",
       "title": "山のすそ野にある農業集落の割合",
       "sources": [
         {
@@ -18112,6 +18713,13 @@
           }
         },
         {
+          "role": "city",
+          "statsDataId": "0002072903",
+          "filters": {
+            "cdCat02": "1008"
+          }
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0003196862",
           "filters": {
@@ -18168,16 +18776,24 @@
                 "cdCat01": "170",
                 "cdCat02": "120",
                 "cdTab": "0050"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "a74f210f95af3ea2"
+        "configHash": "78c9c00079aa1b93"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:prefectural-forest-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:prefectural-forest-area",
           "kind": "ranking"
@@ -20108,6 +20724,14 @@
             "cdCat01": "260",
             "cdCat02": "120"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003273194",
+          "filters": {
+            "cdCat01": "260",
+            "cdCat02": "120"
+          }
         }
       ],
       "recipe": {
@@ -20123,6 +20747,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:school-fiber-internet-connection-rate-junior-high",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:school-fiber-internet-connection-rate-junior-high",
           "kind": "ranking"
@@ -20858,10 +21486,11 @@
             "denominatorCodes": [
               "100"
             ]
-          }
+          },
+          "areaRemap": "single-prefecture-region"
         },
         "derived": true,
-        "configHash": "f1948fd9fe45b7b4"
+        "configHash": "c33b042802ef5d9b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21063,7 +21692,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "170",
                 "cdCat02": "0870"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -21095,7 +21728,7 @@
           ]
         },
         "derived": true,
-        "configHash": "34f5892f75b88b70"
+        "configHash": "b789d494aead1faf"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -21117,6 +21750,13 @@
           "statsDataId": "0002116355",
           "filters": {
             "cdCat02": "1046"
+          }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0002017433",
+          "filters": {
+            "cdCat02": "1088"
           }
         },
         {
@@ -21200,6 +21840,50 @@
           "years": [
             2007
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001931411",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "150"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425140",
+          "filters": {
+            "cdTab": "01",
+            "cdCat01": "150"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803827",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "006"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289146",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "006"
+          },
+          "years": [
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -21268,7 +21952,11 @@
                 "statsDataId": "0003316718",
                 "cdCat01": "290",
                 "cdCat02": "0790"
-              }
+              },
+              "areaRemap": "single-prefecture-region",
+              "entities": [
+                "prefecture"
+              ]
             },
             {
               "years": [
@@ -21287,15 +21975,75 @@
                 "statsDataId": "0003012058",
                 "cdCat01": "01"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001931411",
+                "cdCat01": "150",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-fruit-municipal-2020",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425140",
+                "cdCat01": "150",
+                "cdTab": "01"
+              },
+              "areaTables": "vegetables-fruit-municipal-2019",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803827",
+                "cdCat01": "001",
+                "cdCat02": "006"
+              },
+              "areaTables": "vegetables-fruit-municipal-2018",
+              "entities": [
+                "city"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289146",
+                "cdCat01": "001",
+                "cdCat02": "006"
+              },
+              "areaTables": "vegetables-fruit-municipal-2017",
+              "entities": [
+                "city"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "710d82147ef5f2f7"
+        "configHash": "5e19212a35ea2dfd"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:summer-autumn-tomato-planted-area",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:summer-autumn-tomato-planted-area",
           "kind": "ranking"

@@ -76,6 +76,10 @@ export const jaProducerGroupCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406368",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0150",
         "cdCat01": "100",
         "displayName": "農業協同組合及び同連合会一斉調査",

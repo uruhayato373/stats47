@@ -92,6 +92,10 @@ export const jaFemaleEmployeeMonthlySalary: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406385",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0530",
         "cdCat01": "100",
         "cdCat02": "140",

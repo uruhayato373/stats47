@@ -94,6 +94,10 @@ export const jaDepositBalance: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003375326",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "230",
         "cdTab": "0140",
         "displayName": "農業協同組合及び同連合会一斉調査",

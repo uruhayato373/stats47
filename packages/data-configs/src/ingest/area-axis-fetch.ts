@@ -86,7 +86,7 @@ export async function fetchEstatAreaAxis(
   areaAxis: NonNullable<Extract<SourceConfig, { kind: "estat" }>["areaAxis"]>,
 ): Promise<EstatFetchResult> {
   // 対象軸は pin せずに取得する (pin すると 1 県分しか返らない)。写しがあれば写しから読む
-  const fetched = await fetchEstatData(appId, { ...config, areaAxis: undefined });
+  const fetched = await fetchEstatData(appId, { ...config, areaAxis: undefined }, false, areaAxis.axis !== "area");
   const snapshotSource = fetched.sources.find((source) => source.kind === "estat-table-snapshot");
   const { members, surveyYear, hasTimeAxis } = snapshotSource?.catalogVersion
     ? await catalogAxisMembers(config.statsDataId, areaAxis.axis, snapshotSource.catalogVersion)
@@ -117,6 +117,10 @@ export async function fetchEstatAreaAxis(
     );
   }
 
+  const yearOffset = "yearOffset" in areaAxis ? (areaAxis.yearOffset ?? 0) : 0;
+  if (yearOffset && hasTimeAxis) {
+    throw new Error(`areaAxis.yearOffset は時間軸の無い表だけに書ける (statsDataId=${config.statsDataId})`);
+  }
   const attr = `@${areaAxis.axis}` as const;
 
   const values: EstatValue[] = [];
@@ -128,7 +132,7 @@ export async function fetchEstatAreaAxis(
     values.push({
       ...v,
       "@area": areaCode,
-      "@time": v["@time"] ?? `${surveyYear}000000`,
+      "@time": yearOffset ? `${Number((v["@time"] ?? surveyYear)!.slice(0, 4)) + yearOffset}000000` : (v["@time"] ?? `${surveyYear}000000`),
     });
   }
 

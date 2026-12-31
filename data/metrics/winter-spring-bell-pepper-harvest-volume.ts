@@ -19,6 +19,14 @@ export const winterSpringBellPepperHarvestVolume: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0002116356"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002017433",
+    "cdCat02": "1092",
+    "areaTables": "vegetables-municipal-2021",
+    "displayName": "作物統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002017433"
+  },
   "denominator": "none",
   "surveyId": "crop-statistics",
   "supplementalSources": [
@@ -34,14 +42,92 @@ export const winterSpringBellPepperHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003067623"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001931411",
+        "cdTab": "03",
+        "cdCat01": "160",
+        "areaTables": "vegetables-fruit-municipal-2020",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001931411"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003425140",
+        "cdTab": "03",
+        "cdCat01": "160",
+        "areaTables": "vegetables-fruit-municipal-2019",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003425140"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001803827",
+        "cdCat01": "002",
+        "cdCat02": "007",
+        "areaTables": "vegetables-fruit-municipal-2018",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001803827"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003289146",
+        "cdCat01": "002",
+        "cdCat02": "007",
+        "areaTables": "vegetables-fruit-municipal-2017",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003289146"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
       2010,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
       2022
     ]
   },

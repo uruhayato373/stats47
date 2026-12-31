@@ -178,6 +178,14 @@
       "published": false
     },
     {
+      "id": "ranking:paddy-field-levee-area",
+      "kind": "ranking",
+      "key": "paddy-field-levee-area",
+      "title": "田のけい畔の面積",
+      "href": "/ranking/paddy-field-levee-area",
+      "published": false
+    },
+    {
       "id": "ranking:paddy-field-loss-area",
       "kind": "ranking",
       "key": "paddy-field-loss-area",
@@ -218,11 +226,35 @@
       "published": false
     },
     {
+      "id": "ranking:paddy-forage-corn-area",
+      "kind": "ranking",
+      "key": "paddy-forage-corn-area",
+      "title": "田で作る青刈りとうもろこしの面積",
+      "href": "/ranking/paddy-forage-corn-area",
+      "published": false
+    },
+    {
+      "id": "ranking:paddy-pasture-grass-area",
+      "kind": "ranking",
+      "key": "paddy-pasture-grass-area",
+      "title": "田で作る牧草の面積",
+      "href": "/ranking/paddy-pasture-grass-area",
+      "published": false
+    },
+    {
       "id": "ranking:paddy-rural-settlement-share",
       "kind": "ranking",
       "key": "paddy-rural-settlement-share",
       "title": "田が中心の農業集落の割合",
       "href": "/ranking/paddy-rural-settlement-share",
+      "published": false
+    },
+    {
+      "id": "ranking:paddy-sorghum-area",
+      "kind": "ranking",
+      "key": "paddy-sorghum-area",
+      "title": "田で作るソルゴーの面積",
+      "href": "/ranking/paddy-sorghum-area",
       "published": false
     },
     {
@@ -1266,6 +1298,14 @@
       "published": false
     },
     {
+      "id": "ranking:pasture-only-field-area",
+      "kind": "ranking",
+      "key": "pasture-only-field-area",
+      "title": "牧草専用の畑の面積",
+      "href": "/ranking/pasture-only-field-area",
+      "published": false
+    },
+    {
       "id": "ranking:pasture-promotion-act-rights-transfer-area",
       "kind": "ranking",
       "key": "pasture-promotion-act-rights-transfer-area",
@@ -1935,6 +1975,14 @@
       "key": "peach-kawanakajima-yield-per-10a",
       "title": "川中島白桃の10a当たり収量",
       "href": "/ranking/peach-kawanakajima-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:peach-orchard-area",
+      "kind": "ranking",
+      "key": "peach-orchard-area",
+      "title": "桃の栽培面積",
+      "href": "/ranking/peach-orchard-area",
       "published": false
     },
     {
@@ -2751,6 +2799,14 @@
       "key": "persimmon-nishimurawase-yield-per-10a",
       "title": "西村早生(柿)の10a当たり収量",
       "href": "/ranking/persimmon-nishimurawase-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:persimmon-orchard-area",
+      "kind": "ranking",
+      "key": "persimmon-orchard-area",
+      "title": "柿の栽培面積",
+      "href": "/ranking/persimmon-orchard-area",
       "published": false
     },
     {
@@ -4234,6 +4290,22 @@
       "published": false
     },
     {
+      "id": "ranking:pig-farm-entity-count",
+      "kind": "ranking",
+      "key": "pig-farm-entity-count",
+      "title": "豚を飼う農業経営体の数",
+      "href": "/ranking/pig-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pig-head-count-census",
+      "kind": "ranking",
+      "key": "pig-head-count-census",
+      "title": "農業経営体が飼う豚の頭数",
+      "href": "/ranking/pig-head-count-census",
+      "published": false
+    },
+    {
       "id": "ranking:pig-iron-casting-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "pig-iron-casting-manufacturing-industry-employee-count",
@@ -4888,6 +4960,14 @@
       "title": "すもも（プラム）の収穫量",
       "href": "/ranking/plum-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:plum-orchard-area",
+      "kind": "ranking",
+      "key": "plum-orchard-area",
+      "title": "すももの栽培面積",
+      "href": "/ranking/plum-orchard-area",
+      "published": false
     },
     {
       "id": "ranking:plum-shipment-volume",
@@ -7376,6 +7456,14 @@
       "title": "国産豚バラ肉の価格",
       "href": "/ranking/pork-belly-domestic-price",
       "published": true
+    },
+    {
+      "id": "ranking:pork-carcass-production",
+      "kind": "ranking",
+      "key": "pork-carcass-production",
+      "title": "豚肉(枝肉)の生産量",
+      "href": "/ranking/pork-carcass-production",
+      "published": false
     },
     {
       "id": "ranking:pork-consumption-expenditure",

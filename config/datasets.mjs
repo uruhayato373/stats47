@@ -966,6 +966,8 @@ export const DATASETS = [
       { field: "tables[].metricKeys[]", to: "registry:metrics" },
     ] }),
   d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
+  d("estat.area-table-sets", "data/estat/area-table-sets/sets.json", "ledger", "data", "data", "1 県 1 枚に分かれた e-Stat の表の束。県コードと表番号、年のコードと西暦の対応 (沖縄だけ違う束を含む)、市区町村の名前の軸の対応を持つ。指標は source.areaTables で束の名前を指す", { schema: "data/estat/area-table-sets/sets.schema.json" }),
+  d("estat.area-table-sets-schema", "data/estat/area-table-sets/sets.schema.json", "schema", "data", "data", "上の束の JSON Schema"),
   d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),
   d("estat.ssds-level-exceptions-schema", "data/estat/ssds-level-exceptions/decisions.schema.json", "schema", "data", "data", "上の判断の JSON Schema"),
   d("estat.ssds-city-coverage", "data/estat/ssds-city-coverage/decisions.json", "ledger", "data", "data", "社会・人口統計体系の市区町村 22 表のうち公開指標と対応しない項目の採否 (候補・統合先・保留理由と見直す条件)。npm run estat:ssds-cities が、未分類と、公開済みになったのに残っている行を止める", { schema: "data/estat/ssds-city-coverage/decisions.schema.json", refs: [

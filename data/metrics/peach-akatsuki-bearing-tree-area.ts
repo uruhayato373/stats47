@@ -11,6 +11,7 @@ export const peachAkatsukiBearingTreeArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "0750",
     "displayName": "作物統計調査",

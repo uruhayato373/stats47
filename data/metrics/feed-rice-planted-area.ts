@@ -20,10 +20,19 @@ export const feedRicePlantedArea: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926017"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072855",
+    "cdCat02": "1006",
+    "areaTables": "agri-census-2020-15",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072855"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

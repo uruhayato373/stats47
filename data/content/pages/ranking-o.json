@@ -1610,6 +1610,14 @@
       "published": false
     },
     {
+      "id": "ranking:open-field-flower-planted-area",
+      "kind": "ranking",
+      "key": "open-field-flower-planted-area",
+      "title": "露地で作る花や花木の面積",
+      "href": "/ranking/open-field-flower-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:open-field-vegetable-farm-entity-count",
       "kind": "ranking",
       "key": "open-field-vegetable-farm-entity-count",
@@ -2287,6 +2295,22 @@
       "key": "organic-vegetable-farm-entity-count",
       "title": "有機農業で野菜を作る農業経営体の数",
       "href": "/ranking/organic-vegetable-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ornamental-cabbage-bedding-plant-area",
+      "kind": "ranking",
+      "key": "ornamental-cabbage-bedding-plant-area",
+      "title": "はぼたん(花壇用の苗)の作付面積",
+      "href": "/ranking/ornamental-cabbage-bedding-plant-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ornamental-cabbage-bedding-plant-shipment",
+      "kind": "ranking",
+      "key": "ornamental-cabbage-bedding-plant-shipment",
+      "title": "はぼたん(花壇用の苗)の出荷量",
+      "href": "/ranking/ornamental-cabbage-bedding-plant-shipment",
       "published": false
     },
     {

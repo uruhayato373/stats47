@@ -64,6 +64,8 @@ export interface SupplementOp {
   years: number[];
   estatParams: EstatQueryParams;
   areaAxis?: AreaAxisOp;
+  /** 補完の値を 1 県 1 枚の表の束から取る (`SupplementalSource.source.areaTables`) */
+  areaTables?: string;
   /** 補完の表で同じ軸のコードを合算する (`SupplementalSource.source.axisSum`)。コードは整列した正準形 */
   axisSum?: { axis: EstatAxis; codes: string[] };
   /** 補完の表から率を作る軸 (`SupplementalSource.source.axisRatio`)。コードは整列した正準形 */
@@ -106,10 +108,12 @@ export interface RecipeOps {
   sampleCount?: { cdTab: string; factor: number; minimum: number };
   /** 地域が area 軸ではなく cat 軸に入っている表の写像 */
   areaAxis?:
-    | { axis: EstatCategoryAxis | "area"; scheme: "seq-pref" | "name"; coverage?: "coastal" }
+    | { axis: EstatCategoryAxis | "area"; scheme: "seq-pref" | "name"; coverage?: "coastal"; yearOffset?: number }
     | { axis: EstatCategoryAxis; scheme: "seq-municipality" }
     | { axis: EstatCategoryAxis | "area"; scheme: "bureau" }
     | { axis: EstatCategoryAxis; scheme: "compound-name"; separator: string; fields: readonly CompoundNameField[]; classCode: string; yearOffset?: number };
+  /** 1 県 1 枚の表の束 (`EstatSource.areaTables`)。1 回のクエリでは全県の値が取れない */
+  areaTables?: string;
   /** 県庁所在市 → 都道府県 写像 (家計調査の地域コードか、市区町村コード 5 桁)。`single-prefecture-region` は県 1 つだけの地方の行を県へ写し、`prefecture-code-offset-2` は 2 つずれた県コードを戻す */
   areaRemap?: AreaRemap;
   /**
@@ -278,9 +282,12 @@ function buildAreaAxisOp(areaAxis: NonNullable<EstatSource["areaAxis"]>): AreaAx
   }
   if (areaAxis.scheme === "seq-municipality") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
   if (areaAxis.scheme === "bureau") return { axis: areaAxis.axis, scheme: areaAxis.scheme };
-  return areaAxis.coverage
-    ? { axis: areaAxis.axis, scheme: areaAxis.scheme, coverage: areaAxis.coverage }
-    : { axis: areaAxis.axis, scheme: areaAxis.scheme };
+  return {
+    axis: areaAxis.axis,
+    scheme: areaAxis.scheme,
+    ...(areaAxis.coverage ? { coverage: areaAxis.coverage } : {}),
+    ...(areaAxis.yearOffset ? { yearOffset: areaAxis.yearOffset } : {}),
+  };
 }
 
 const COMPOUND_FIELDS: ReadonlySet<string> = new Set<CompoundNameField>(["time", "year", "area", "areaName", "class", "className"]);
@@ -291,7 +298,7 @@ function parseAreaAxisOp(value: Record<string, unknown>): AreaAxisOp | undefined
   if (!axis || axis === "tab") return undefined;
   if (scheme === "bureau") return buildAreaAxisOp({ axis, scheme });
   if (scheme === "seq-pref" || scheme === "name") {
-    return buildAreaAxisOp({ axis, scheme, coverage: value.coverage === "coastal" ? "coastal" : undefined });
+    return buildAreaAxisOp({ axis, scheme, coverage: value.coverage === "coastal" ? "coastal" : undefined, yearOffset: typeof value.yearOffset === "number" ? value.yearOffset : undefined });
   }
   if (axis === "area") return undefined;
   if (scheme === "compound-name") {
@@ -389,6 +396,7 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
       ops.valueScale = s.valueScale;
     }
     if (s.areaAxis) ops.areaAxis = buildAreaAxisOp(s.areaAxis);
+    if (s.areaTables) ops.areaTables = s.areaTables;
     if (s.areaRemap) ops.areaRemap = s.areaRemap;
     if (s.sampleCount) {
       ops.sampleCount = { cdTab: s.sampleCount.cdTab, factor: s.sampleCount.factor, minimum: s.sampleCount.minimum };
@@ -427,6 +435,7 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
       const years = [...sup.years].sort((a, b) => a - b);
       const op: SupplementOp = { years, estatParams };
       if (src.areaAxis) op.areaAxis = buildAreaAxisOp(src.areaAxis);
+      if (src.areaTables) op.areaTables = src.areaTables;
       if (src.axisSum) op.axisSum = { axis: src.axisSum.axis, codes: [...src.axisSum.codes].sort() };
       const ratio = src.axisRatio;
       if (ratio) op.axisRatio = { axis: ratio.axis, numeratorCodes: [...ratio.numeratorCodes].sort(), denominatorCodes: [...ratio.denominatorCodes].sort() };
@@ -590,6 +599,9 @@ function parseOps(value: unknown): RecipeOps | undefined {
     if (areaAxis) ops.areaAxis = areaAxis;
   }
 
+  const areaTables = optString(value.areaTables);
+  if (areaTables) ops.areaTables = areaTables;
+
   if (isAreaRemap(value.areaRemap)) ops.areaRemap = value.areaRemap;
 
   if (isRecord(value.sampleCount)) {
@@ -607,6 +619,8 @@ function parseOps(value: unknown): RecipeOps | undefined {
       const areaAxis = isRecord(sup.areaAxis) ? parseAreaAxisOp(sup.areaAxis) : undefined;
       const op: SupplementOp = { years, estatParams };
       if (areaAxis) op.areaAxis = areaAxis;
+      const supplementTables = optString(sup.areaTables);
+      if (supplementTables) op.areaTables = supplementTables;
       if (isRecord(sup.axisSum)) {
         const axis = parseAxis(sup.axisSum.axis);
         const codes = parseCodeList(sup.axisSum.codes);

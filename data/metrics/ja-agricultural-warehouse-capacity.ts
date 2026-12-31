@@ -11,6 +11,10 @@ export const jaAgriculturalWarehouseCapacity: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003388343",
+    "areaAxis": {
+      "axis": "area",
+      "scheme": "name"
+    },
     "cdCat01": "110",
     "cdCat02": "100",
     "displayName": "農業協同組合及び同連合会一斉調査",

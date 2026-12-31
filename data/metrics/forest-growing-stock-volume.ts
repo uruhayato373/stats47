@@ -11,6 +11,7 @@ export const forestGrowingStockVolume: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279494",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0390",
     "cdCat01": "100",
     "cdCat02": "100",

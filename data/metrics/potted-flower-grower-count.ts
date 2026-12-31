@@ -11,11 +11,40 @@ export const pottedFlowerGrowerCount: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313732",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "100",
     "cdCat02": "430",
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313732"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1997,
+        2005,
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896230",
+        "cdCat02": "001",
+        "cdCat03": "001",
+        "cdCat04": "001",
+        "areaTables": "potted-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896230"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)。1999〜2001年は値が前後の年の10分の1で単位が合わないので入れない",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -26,8 +55,19 @@ export const pottedFlowerGrowerCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2002,
-    "to": 2004
+    "years": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1997,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

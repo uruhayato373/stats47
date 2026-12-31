@@ -51,6 +51,42 @@ export const peanutYieldPer10a: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003008492"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
+        1964,
+        1965,
+        1968,
+        1982,
+        1985,
+        1988,
+        1991,
+        1995,
+        1998,
+        2001,
+        2003,
+        2009,
+        2012,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002000439",
+        "cdCat02": "1002",
+        "areaTables": "crop-harvest-peanut",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002000439"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -58,7 +94,27 @@ export const peanutYieldPer10a: MetricConfig = {
   ],
   "years": {
     "years": [
+      1958,
+      1959,
+      1960,
+      1961,
+      1962,
+      1963,
+      1964,
+      1965,
+      1968,
+      1982,
+      1985,
+      1988,
+      1991,
+      1995,
+      1998,
+      2001,
+      2003,
       2006,
+      2009,
+      2012,
+      2015,
       2018,
       2024
     ]

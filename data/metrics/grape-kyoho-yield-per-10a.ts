@@ -11,6 +11,7 @@ export const grapeKyohoYieldPer10a: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313861",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "130",
     "cdCat02": "0940",
     "displayName": "作物統計調査",

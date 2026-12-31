@@ -11,6 +11,7 @@ export const communityFarmingJointShippingShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003408333",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "1210",
     "axisRatio": {
       "axis": "cat01",

@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 389,
+    "count": 675,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 536,
+    "count": 1122,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -180,7 +180,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 447,
+    "count": 2043,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -208,23 +208,24 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "マグロ類漁獲量が最も多い県は？"
       },
       {
+        "rankingKey": "raw-milk-production",
+        "title": "生乳生産量",
+        "readerLabel": "生乳生産量",
+        "subtitle": "年間の生乳生産量（出荷・未出荷を含む）",
+        "hook": "生乳生産量が最も多い県は？"
+      },
+      {
         "rankingKey": "food-self-sufficiency-rate-calorie",
         "title": "食料自給率（カロリーベース）",
         "readerLabel": "食料自給率（カロリーベース）",
         "hook": "食料自給率（カロリーベース）が最も高い県は？"
-      },
-      {
-        "rankingKey": "roundwood-sugi-production-volume",
-        "title": "すぎの素材生産量",
-        "readerLabel": "すぎの素材生産量",
-        "hook": "すぎの素材生産量が最も多い県は？"
       }
     ]
   },
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 198,
+    "count": 689,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -260,18 +261,17 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "食料品製造業の製造品出荷額等が最も多い県は？"
       },
       {
-        "rankingKey": "food-manufacturing-employees",
-        "title": "食料品製造業の従業者数",
-        "readerLabel": "食料品製造業の従業者数",
-        "subtitle": "中分類09・個人経営を除く全規模・再集計参考値",
-        "hook": "食料品製造業の従業者数が最も多い県は？"
+        "rankingKey": "factory-foundation-registration-count",
+        "title": "工場財団の登記の件数",
+        "readerLabel": "工場財団の登記の件数",
+        "hook": "工場財団の登記の件数が最も多い県は？"
       }
     ]
   },
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 272,
+    "count": 931,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -318,7 +318,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 2231,
+    "count": 2669,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -363,7 +363,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 265,
+    "count": 627,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -408,7 +408,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "energy",
     "categoryName": "エネルギー・水",
-    "count": 24,
+    "count": 70,
     "representatives": [
       {
         "rankingKey": "final-disposal-site-remaining-capacity",
@@ -452,7 +452,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "tourism",
     "categoryName": "運輸・観光",
-    "count": 61,
+    "count": 117,
     "representatives": [
       {
         "rankingKey": "room-utilization-rate",
@@ -496,7 +496,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 743,
+    "count": 1539,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -545,7 +545,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 259,
+    "count": 406,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -593,7 +593,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 329,
+    "count": 585,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -640,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1173,
+    "count": 1760,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -689,7 +689,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "international",
     "categoryName": "国際",
-    "count": 7,
+    "count": 28,
     "representatives": [
       {
         "rankingKey": "resident-foreigner-china",
@@ -697,13 +697,44 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "在留外国人数（中国）",
         "subtitle": "中国出身",
         "hook": "在留外国人数（中国）が最も多い県は？"
+      },
+      {
+        "rankingKey": "japanese-overseas-departures",
+        "title": "海外渡航した日本人の数",
+        "readerLabel": "海外渡航した日本人の数",
+        "subtitle": "全年齢",
+        "hook": "海外渡航した日本人の数が最も多い県は？"
+      },
+      {
+        "rankingKey": "japanese-overseas-departures-female",
+        "title": "海外渡航した日本人女性の数",
+        "readerLabel": "海外渡航した日本人女性の数",
+        "hook": "海外渡航した日本人女性の数が最も多い県は？"
+      },
+      {
+        "rankingKey": "japanese-overseas-departures-male",
+        "title": "海外渡航した日本人男性の数",
+        "readerLabel": "海外渡航した日本人男性の数",
+        "hook": "海外渡航した日本人男性の数が最も多い県は？"
+      },
+      {
+        "rankingKey": "japanese-overseas-departures-female-share",
+        "title": "日本人の海外渡航者に占める女性の割合",
+        "readerLabel": "日本人の海外渡航者に占める女性の割合",
+        "hook": "日本人の海外渡航者に占める女性の割合が最も高い県は？"
+      },
+      {
+        "rankingKey": "international-divorce-rate",
+        "title": "国際離婚の割合",
+        "readerLabel": "国際離婚の割合",
+        "hook": "国際離婚の割合が最も高い県は？"
       }
     ]
   },
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 360,
+    "count": 454,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -748,7 +779,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "ict",
     "categoryName": "情報通信・科学技術",
-    "count": 51,
+    "count": 227,
     "representatives": [
       {
         "rankingKey": "public-phone-count",
@@ -898,14 +929,14 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "fishery-species-catch-mackerel",
   "fishery-species-catch-snow-crab",
   "fishery-species-catch-tuna",
+  "raw-milk-production",
   "food-self-sufficiency-rate-calorie",
-  "roundwood-sugi-production-volume",
   "manufacturing-shipment-amount",
   "manufacturing-employees",
   "manufacturing-industry-added-value",
   "food-manufacturing-establishments",
   "food-manufacturing-shipment-amount",
-  "food-manufacturing-employees",
+  "factory-foundation-registration-count",
   "annual-sales-amount",
   "manufacturing-establishments",
   "public-bath-count",
@@ -961,6 +992,11 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "general-hospital-count",
   "nhi-insured-persons",
   "resident-foreigner-china",
+  "japanese-overseas-departures",
+  "japanese-overseas-departures-female",
+  "japanese-overseas-departures-male",
+  "japanese-overseas-departures-female-share",
+  "international-divorce-rate",
   "road-expressway-length",
   "main-road-paving-rate",
   "port-cargo-export",
@@ -997,7 +1033,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "average-weight-high-school-second-grade-female": 0.705,
   "average-weight-high-school-second-grade-male": 0.48,
   "avg-height-high-school-2nd-male": 1,
-  "beef-cattle-count": 0.6313,
+  "beef-cattle-count": 0.8313,
   "beef-consumption-quantity": 0.8841,
   "certified-childcare-center-count-per-100k-0-5": 0.6725,
   "chicken-consumption-expenditure": 0.775,
@@ -1013,7 +1049,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "cultivated-land-area-ratio": 0.55,
   "culture-recreation-expenditure-ratio-multi-person-households": 0.775,
   "current-savings-balance-multi-person-households": 0.3251,
-  "dairy-cattle-count": 0.7046,
+  "dairy-cattle-count": 0.8313,
   "education-expenditure-ratio-multi-person-households": 0.7188,
   "elderly-couple-only-household-ratio": 0.5529,
   "employee-ratio-10-29-employee-establishments-private": 0.4762,
@@ -1034,7 +1070,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "heatstroke-emergency-transports-per-100k": 0.28,
   "households": 0.6788,
   "kindergarten-count-per-100k-3-5": 0.6487,
-  "layer-hen-count": 0.575,
+  "layer-hen-count": 0.775,
   "library-count-per-million": 0.6675,
   "life-expectancy-0-female": 0.49,
   "life-expectancy-0-male": 0.6162,
@@ -1050,10 +1086,10 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "owner-occupied-housing-ratio": 0.785,
   "per-capita-prefectural-income-h27": 0.635,
   "pharmacy-sunday-opening-registered-per-100k": 0.3438,
-  "pig-count": 0.6313,
+  "pig-count": 0.8313,
   "population-density-per-km2-total-area": 0.8313,
   "residential-land-price-change-rate": 0.55,
-  "rice-harvest-volume": 0.6487,
+  "rice-harvest-volume": 0.7188,
   "road-traffic-congestion": 0.5375,
   "room-utilization-rate": 0.8164,
   "sake-consumption-expenditure": 0.6625,

@@ -93,6 +93,10 @@ export const jaPurchasingEmployeeCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003411035",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "180",
         "cdCat02": "100",
         "displayName": "農業協同組合及び同連合会一斉調査",

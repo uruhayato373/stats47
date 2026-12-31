@@ -11,6 +11,7 @@ export const communityFarmingVegetableCropShare: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003369976",
+    "areaRemap": "single-prefecture-region",
     "axisRatio": {
       "axis": "cat01",
       "numeratorCodes": [

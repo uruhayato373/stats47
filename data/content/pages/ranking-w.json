@@ -26,6 +26,30 @@
       "published": false
     },
     {
+      "id": "ranking:wagyu-carcass-production",
+      "kind": "ranking",
+      "key": "wagyu-carcass-production",
+      "title": "和牛(枝肉)の生産量",
+      "href": "/ranking/wagyu-carcass-production",
+      "published": false
+    },
+    {
+      "id": "ranking:wagyu-cow-shipment-count",
+      "kind": "ranking",
+      "key": "wagyu-cow-shipment-count",
+      "title": "めす和牛の出荷頭数",
+      "href": "/ranking/wagyu-cow-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wagyu-cow-slaughter-count",
+      "kind": "ranking",
+      "key": "wagyu-cow-slaughter-count",
+      "title": "めす和牛のと畜頭数",
+      "href": "/ranking/wagyu-cow-slaughter-count",
+      "published": false
+    },
+    {
       "id": "ranking:wagyu-shipment-count",
       "kind": "ranking",
       "key": "wagyu-shipment-count",
@@ -40,6 +64,22 @@
       "title": "和牛のと畜頭数",
       "href": "/ranking/wagyu-slaughter-count",
       "published": true
+    },
+    {
+      "id": "ranking:wagyu-steer-shipment-count",
+      "kind": "ranking",
+      "key": "wagyu-steer-shipment-count",
+      "title": "去勢和牛の出荷頭数",
+      "href": "/ranking/wagyu-steer-shipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:wagyu-steer-slaughter-count",
+      "kind": "ranking",
+      "key": "wagyu-steer-slaughter-count",
+      "title": "去勢和牛のと畜頭数",
+      "href": "/ranking/wagyu-steer-slaughter-count",
+      "published": false
     },
     {
       "id": "ranking:waiter-attendant-count",
@@ -1487,6 +1527,14 @@
       "key": "wheat-barley-seaborne-cargo",
       "title": "麦の海上出入貨物量",
       "href": "/ranking/wheat-barley-seaborne-cargo",
+      "published": false
+    },
+    {
+      "id": "ranking:wheat-crop-situation-index",
+      "kind": "ranking",
+      "key": "wheat-crop-situation-index",
+      "title": "小麦の作況指数",
+      "href": "/ranking/wheat-crop-situation-index",
       "published": false
     },
     {

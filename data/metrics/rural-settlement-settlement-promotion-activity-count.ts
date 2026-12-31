@@ -19,10 +19,19 @@ export const ruralSettlementSettlementPromotionActivityCount: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001931624"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072918",
+    "cdCat02": "1002",
+    "areaTables": "agri-census-2020-78",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072918"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

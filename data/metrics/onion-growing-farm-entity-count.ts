@@ -15,18 +15,44 @@ export const onionGrowingFarmEntityCount: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003168862"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072859",
+    "cdCat02": "1019",
+    "areaTables": "agri-census-2020-19",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072859"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002072859",
+        "cdCat02": "1019",
+        "areaTables": "agri-census-2020-19",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002072859"
+      },
+      "reason": "2020年の県の値は、市町村別統計の県の計の行にある。県の表が無い1県は値なし",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
-  "seriesEnd": {
-    "lastYear": 2015,
-    "reason": "2020年の品目別の値は農業地域類型別の表にだけあり、県名が「青森県_計」の形で今の取り込みでは読めない"
-  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "from": 2015,
-    "to": 2015
+    "years": [
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

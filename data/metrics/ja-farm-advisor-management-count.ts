@@ -76,6 +76,10 @@ export const jaFarmAdvisorManagementCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003411036",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "160",
         "cdCat02": "100",
         "displayName": "農業協同組合及び同連合会一斉調査",

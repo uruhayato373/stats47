@@ -170,6 +170,10 @@
         {
           "question": "日本人旅行者が1人1回当たりに使う金額が大きい都道府県は？",
           "rankingKey": "domestic-travel-spending-per-visitor-by-destination"
+        },
+        {
+          "question": "日帰り旅行で訪れた人が多い都道府県は？",
+          "rankingKey": "day-trip-domestic-traveler-count-by-destination"
         }
       ],
       "caveats": [
@@ -4665,6 +4669,10 @@
         {
           "question": "牛乳をびん入りで作る割合が高い都道府県は？",
           "rankingKey": "bottled-milk-share"
+        },
+        {
+          "question": "牛乳・乳製品の工場が多い都道府県は？",
+          "rankingKey": "dairy-plant-count"
         }
       ],
       "caveats": [
@@ -5354,6 +5362,10 @@
         {
           "question": "解体されたシカが多いのはどこ？",
           "rankingKey": "deer-processed-count"
+        },
+        {
+          "question": "食肉処理施設に運び込まれるシカの量が多い都道府県は？",
+          "rankingKey": "deer-carcass-intake-weight"
         }
       ],
       "caveats": [
@@ -5402,6 +5414,14 @@
         {
           "question": "燃料用の木材チップの使用量が多い都道府県は？",
           "rankingKey": "woody-biomass-chip-use"
+        },
+        {
+          "question": "建設廃材から作った燃料チップが多い都道府県は？",
+          "rankingKey": "construction-waste-fuel-chip-use"
+        },
+        {
+          "question": "国産の木質ペレットを燃料に多く使う都道府県は？",
+          "rankingKey": "domestic-wood-pellet-energy-use"
         }
       ],
       "caveats": [

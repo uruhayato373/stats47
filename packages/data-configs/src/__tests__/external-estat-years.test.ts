@@ -42,4 +42,17 @@ describe('外の出典の指標に e-Stat の過去の年を足す', () => {
     expect(result.status).toBe('fail');
     expect(result.message).toMatch(/主出典の年が無い/);
   });
+
+  it('市区町村だけの補完は、県の過去の年を足すものとして数えない', () => {
+    const cityOnly = { ...withEstatYears, supplementalSources: withEstatYears.supplementalSources!.map((s) => ({ ...s, entities: ['city'] })) } as unknown as MetricConfig;
+    expect(addsEstatYearsToExternal(cityOnly)).toBe(false);
+  });
+
+  it('市区町村の出典を別に持つ指標でも、県の過去の年を足す (年だけ宣言して値が入らない状態にしない)', async () => {
+    vi.stubEnv('R2_PUBLIC_FETCH_URL', 'https://r2.example');
+    vi.stubGlobal('fetch', async () => new Response(JSON.stringify({ rows: [{ areaCode: '01000', yearCode: '2005', value: 1 }] }), { status: 200 }));
+    const both = { ...withEstatYears, entities: ['prefecture', 'city'], citySource: { kind: 'estat', statsDataId: '0000000002' } } as unknown as MetricConfig;
+    const result = await processOne(both, 'APP', true);
+    expect(result.message).toMatch(/主出典の年が無い/);
+  });
 });

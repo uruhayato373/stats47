@@ -27,10 +27,27 @@ export const forestryFamilyOfficerFemaleShare: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926089"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072892",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1011"
+      ],
+      "denominatorCodes": [
+        "1003"
+      ]
+    },
+    "areaTables": "agri-census-2020-52",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072892"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

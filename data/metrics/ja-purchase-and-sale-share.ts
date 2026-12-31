@@ -88,6 +88,10 @@ export const jaPurchaseAndSaleShare: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003411041",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "100",
         "axisRatio": {
           "axis": "tab",

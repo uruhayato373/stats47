@@ -11,6 +11,7 @@ export const corporateOfficeSiteAssetValue: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003186354",
+    "areaRemap": "single-prefecture-region",
     "valueScale": 10,
     "cdCat01": "120",
     "displayName": "法人土地・建物基本調査",

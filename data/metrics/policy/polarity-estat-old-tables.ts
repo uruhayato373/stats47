@@ -6,6 +6,7 @@ import type { PolarityEntry } from "./polarity";
  */
 const DIRECTED: Readonly<Record<string, PolarityEntry>> = {
   "farm-no-successor-share": { polarity: "higher-is-worse", evidence: "農業を引き継ぐ人が決まっていない経営体の割合であるため" },
+  "farm-family-successor-share": { polarity: "higher-is-better", evidence: "農業を引き継ぐ親族が決まっている経営体の割合であるため" },
   "farm-household-live-in-successor-share": { polarity: "higher-is-better", evidence: "農業の後継ぎがいる農家の割合であるため" },
   "farm-household-abandoned-farmland-area": { polarity: "higher-is-worse", evidence: "耕作されずに放置された農地が広いことを示すため" },
   "non-farm-household-abandoned-farmland-area": { polarity: "higher-is-worse", evidence: "耕作されずに放置された農地が広いことを示すため" },

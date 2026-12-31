@@ -34,6 +34,10 @@ export const publicElementarySchoolTeacherTeacherTrainingProgramRate: MetricConf
       "source": {
         "kind": "estat",
         "statsDataId": "0003107935",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat02": "00000200",
         "cdCat03": "30",
         "axisRatio": {

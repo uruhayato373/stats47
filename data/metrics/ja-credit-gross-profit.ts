@@ -94,6 +94,10 @@ export const jaCreditGrossProfit: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003388286",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdCat01": "330",
         "cdTab": "0140",
         "displayName": "農業協同組合及び同連合会一斉調査",

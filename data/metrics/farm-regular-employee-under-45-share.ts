@@ -32,10 +32,32 @@ export const farmRegularEmployeeUnder45Share: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926052"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072869",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1002",
+        "1003",
+        "1004",
+        "1005",
+        "1006",
+        "1007"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-29",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072869"
+  },
   "denominator": "none",
   "surveyId": "agriculture-forestry-census",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2020,

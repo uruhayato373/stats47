@@ -111,7 +111,7 @@
       "key": "above-guided-housing-standard-households-single-65-over",
       "title": "誘導居住水準以上の主世帯数",
       "href": "/ranking/above-guided-housing-standard-households-single-65-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:above-guided-housing-standard-households-single-under-65",
@@ -119,7 +119,7 @@
       "key": "above-guided-housing-standard-households-single-under-65",
       "title": "誘導居住水準以上の主世帯数",
       "href": "/ranking/above-guided-housing-standard-households-single-under-65",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:above-minimum-housing-standard-households-single-65-over",
@@ -127,7 +127,7 @@
       "key": "above-minimum-housing-standard-households-single-65-over",
       "title": "最低居住水準以上の主世帯数",
       "href": "/ranking/above-minimum-housing-standard-households-single-65-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:above-minimum-housing-standard-households-single-under-65",
@@ -135,7 +135,7 @@
       "key": "above-minimum-housing-standard-households-single-under-65",
       "title": "最低居住水準以上の主世帯数",
       "href": "/ranking/above-minimum-housing-standard-households-single-under-65",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:abrasive-manufacturing-employee-count",
@@ -655,7 +655,7 @@
       "key": "additional-work-seekers-female",
       "title": "追加就業希望者数",
       "href": "/ranking/additional-work-seekers-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:additional-work-seekers-job-hunting",
@@ -671,7 +671,7 @@
       "key": "additional-work-seekers-job-hunting-female",
       "title": "追加就業希望者数",
       "href": "/ranking/additional-work-seekers-job-hunting-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:additional-work-seekers-job-hunting-male",
@@ -679,7 +679,7 @@
       "key": "additional-work-seekers-job-hunting-male",
       "title": "追加就業希望者数",
       "href": "/ranking/additional-work-seekers-job-hunting-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:additional-work-seekers-male",
@@ -687,7 +687,7 @@
       "key": "additional-work-seekers-male",
       "title": "追加就業希望者数",
       "href": "/ranking/additional-work-seekers-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:adhesive-bandage-price",
@@ -1791,7 +1791,7 @@
       "key": "agricultural-working-population-female",
       "title": "女性・販売農家の農業就業人口",
       "href": "/ranking/agricultural-working-population-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:agricultural-working-population-male",
@@ -1799,7 +1799,7 @@
       "key": "agricultural-working-population-male",
       "title": "男性・販売農家の農業就業人口",
       "href": "/ranking/agricultural-working-population-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:agricultural-zone-farmland-area",
@@ -2031,7 +2031,7 @@
       "key": "agriculture-forestry-fishery-workers-upto2005-female",
       "title": "農林漁業作業者数",
       "href": "/ranking/agriculture-forestry-fishery-workers-upto2005-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:agriculture-forestry-fishery-workers-upto2005-male",
@@ -2039,7 +2039,7 @@
       "key": "agriculture-forestry-fishery-workers-upto2005-male",
       "title": "農林漁業作業者数",
       "href": "/ranking/agriculture-forestry-fishery-workers-upto2005-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:agriculture-forestry-private-employees",
@@ -3583,6 +3583,14 @@
       "key": "apple-jonagold-yield-per-10a",
       "title": "ジョナゴールド(りんご)の10a当たり収量",
       "href": "/ranking/apple-jonagold-yield-per-10a",
+      "published": true
+    },
+    {
+      "id": "ranking:apple-orchard-area",
+      "kind": "ranking",
+      "key": "apple-orchard-area",
+      "title": "りんごの栽培面積",
+      "href": "/ranking/apple-orchard-area",
       "published": true
     },
     {
@@ -5743,7 +5751,7 @@
       "key": "average-time-childcare-age-10-over-male",
       "title": "育児の平均時間",
       "href": "/ranking/average-time-childcare-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-childcare-age-15-over-female",
@@ -5751,7 +5759,7 @@
       "key": "average-time-childcare-age-15-over-female",
       "title": "育児の平均時間",
       "href": "/ranking/average-time-childcare-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-childcare-age-15-over-male",
@@ -5759,7 +5767,7 @@
       "key": "average-time-childcare-age-15-over-male",
       "title": "育児の平均時間",
       "href": "/ranking/average-time-childcare-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-childcare-not-employed-male",
@@ -5767,7 +5775,7 @@
       "key": "average-time-childcare-not-employed-male",
       "title": "育児の平均時間",
       "href": "/ranking/average-time-childcare-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-commuting-age-15-over-female",
@@ -5775,7 +5783,7 @@
       "key": "average-time-commuting-age-15-over-female",
       "title": "通勤・通学の平均時間",
       "href": "/ranking/average-time-commuting-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-commuting-age-15-over-male",
@@ -5783,7 +5791,7 @@
       "key": "average-time-commuting-age-15-over-male",
       "title": "通勤・通学の平均時間",
       "href": "/ranking/average-time-commuting-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-hobbies-age-15-over-female",
@@ -5791,7 +5799,7 @@
       "key": "average-time-hobbies-age-15-over-female",
       "title": "趣味・娯楽の平均時間",
       "href": "/ranking/average-time-hobbies-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-hobbies-age-15-over-male",
@@ -5799,7 +5807,7 @@
       "key": "average-time-hobbies-age-15-over-male",
       "title": "趣味・娯楽の平均時間",
       "href": "/ranking/average-time-hobbies-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-hobbies-not-employed-female",
@@ -5807,7 +5815,7 @@
       "key": "average-time-hobbies-not-employed-female",
       "title": "趣味・娯楽の平均時間",
       "href": "/ranking/average-time-hobbies-not-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-hobbies-not-employed-male",
@@ -5815,7 +5823,7 @@
       "key": "average-time-hobbies-not-employed-male",
       "title": "趣味・娯楽の平均時間",
       "href": "/ranking/average-time-hobbies-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-housework-age-10-over-female",
@@ -5823,7 +5831,7 @@
       "key": "average-time-housework-age-10-over-female",
       "title": "家事の平均時間",
       "href": "/ranking/average-time-housework-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-housework-age-10-over-male",
@@ -5831,7 +5839,7 @@
       "key": "average-time-housework-age-10-over-male",
       "title": "家事の平均時間",
       "href": "/ranking/average-time-housework-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-meals-age-10-over-female",
@@ -5839,7 +5847,7 @@
       "key": "average-time-meals-age-10-over-female",
       "title": "食事の平均時間",
       "href": "/ranking/average-time-meals-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-meals-age-10-over-male",
@@ -5847,7 +5855,7 @@
       "key": "average-time-meals-age-10-over-male",
       "title": "食事の平均時間",
       "href": "/ranking/average-time-meals-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-media-age-15-over-female",
@@ -5855,7 +5863,7 @@
       "key": "average-time-media-age-15-over-female",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "href": "/ranking/average-time-media-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-media-age-15-over-male",
@@ -5863,7 +5871,7 @@
       "key": "average-time-media-age-15-over-male",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "href": "/ranking/average-time-media-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-media-not-employed-female",
@@ -5871,7 +5879,7 @@
       "key": "average-time-media-not-employed-female",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "href": "/ranking/average-time-media-not-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-media-not-employed-male",
@@ -5879,7 +5887,7 @@
       "key": "average-time-media-not-employed-male",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "href": "/ranking/average-time-media-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-medical-care-age-15-over-female",
@@ -5887,7 +5895,7 @@
       "key": "average-time-medical-care-age-15-over-female",
       "title": "受診・療養の平均時間",
       "href": "/ranking/average-time-medical-care-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-medical-care-age-15-over-male",
@@ -5895,7 +5903,7 @@
       "key": "average-time-medical-care-age-15-over-male",
       "title": "受診・療養の平均時間",
       "href": "/ranking/average-time-medical-care-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-medical-care-employed-female",
@@ -5903,7 +5911,7 @@
       "key": "average-time-medical-care-employed-female",
       "title": "受診・療養の平均時間",
       "href": "/ranking/average-time-medical-care-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-moving-excluding-commuting-age-15-over-female",
@@ -5911,7 +5919,7 @@
       "key": "average-time-moving-excluding-commuting-age-15-over-female",
       "title": "移動の平均時間",
       "href": "/ranking/average-time-moving-excluding-commuting-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-moving-excluding-commuting-age-15-over-male",
@@ -5919,7 +5927,7 @@
       "key": "average-time-moving-excluding-commuting-age-15-over-male",
       "title": "移動の平均時間",
       "href": "/ranking/average-time-moving-excluding-commuting-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-nursing-care-age-10-over-female",
@@ -5927,7 +5935,7 @@
       "key": "average-time-nursing-care-age-10-over-female",
       "title": "介護・看護の平均時間",
       "href": "/ranking/average-time-nursing-care-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-nursing-care-not-employed-female",
@@ -5935,7 +5943,7 @@
       "key": "average-time-nursing-care-not-employed-female",
       "title": "介護・看護の平均時間",
       "href": "/ranking/average-time-nursing-care-not-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-nursing-care-not-employed-male",
@@ -5943,7 +5951,7 @@
       "key": "average-time-nursing-care-not-employed-male",
       "title": "介護・看護の平均時間",
       "href": "/ranking/average-time-nursing-care-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-personal-care-age-15-over-female",
@@ -5951,7 +5959,7 @@
       "key": "average-time-personal-care-age-15-over-female",
       "title": "身の回りの用事の平均時間",
       "href": "/ranking/average-time-personal-care-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-personal-care-age-15-over-male",
@@ -5959,7 +5967,7 @@
       "key": "average-time-personal-care-age-15-over-male",
       "title": "身の回りの用事の平均時間",
       "href": "/ranking/average-time-personal-care-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-primary-activities-age-10-over-female",
@@ -5967,7 +5975,7 @@
       "key": "average-time-primary-activities-age-10-over-female",
       "title": "1次活動の平均時間",
       "href": "/ranking/average-time-primary-activities-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-primary-activities-age-10-over-male",
@@ -5975,7 +5983,7 @@
       "key": "average-time-primary-activities-age-10-over-male",
       "title": "1次活動の平均時間",
       "href": "/ranking/average-time-primary-activities-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-primary-activities-age-15-over-female",
@@ -5983,7 +5991,7 @@
       "key": "average-time-primary-activities-age-15-over-female",
       "title": "1次活動の平均時間",
       "href": "/ranking/average-time-primary-activities-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-primary-activities-age-15-over-male",
@@ -5991,7 +5999,7 @@
       "key": "average-time-primary-activities-age-15-over-male",
       "title": "1次活動の平均時間",
       "href": "/ranking/average-time-primary-activities-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-rest-relaxation-age-10-over-female",
@@ -5999,7 +6007,7 @@
       "key": "average-time-rest-relaxation-age-10-over-female",
       "title": "休養・くつろぎの平均時間",
       "href": "/ranking/average-time-rest-relaxation-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-rest-relaxation-age-10-over-male",
@@ -6007,7 +6015,7 @@
       "key": "average-time-rest-relaxation-age-10-over-male",
       "title": "休養・くつろぎの平均時間",
       "href": "/ranking/average-time-rest-relaxation-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-schoolwork-age-15-over-female",
@@ -6015,7 +6023,7 @@
       "key": "average-time-schoolwork-age-15-over-female",
       "title": "学業の平均時間",
       "href": "/ranking/average-time-schoolwork-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-schoolwork-age-15-over-male",
@@ -6023,7 +6031,7 @@
       "key": "average-time-schoolwork-age-15-over-male",
       "title": "学業の平均時間",
       "href": "/ranking/average-time-schoolwork-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-secondary-activities-age-15-over-female",
@@ -6031,7 +6039,7 @@
       "key": "average-time-secondary-activities-age-15-over-female",
       "title": "2次活動の平均時間",
       "href": "/ranking/average-time-secondary-activities-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-secondary-activities-age-15-over-male",
@@ -6039,7 +6047,7 @@
       "key": "average-time-secondary-activities-age-15-over-male",
       "title": "2次活動の平均時間",
       "href": "/ranking/average-time-secondary-activities-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-secondary-activities-not-employed-female",
@@ -6047,7 +6055,7 @@
       "key": "average-time-secondary-activities-not-employed-female",
       "title": "2次活動の平均時間",
       "href": "/ranking/average-time-secondary-activities-not-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-secondary-activities-not-employed-male",
@@ -6055,7 +6063,7 @@
       "key": "average-time-secondary-activities-not-employed-male",
       "title": "2次活動の平均時間",
       "href": "/ranking/average-time-secondary-activities-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-self-development-age-15-over-female",
@@ -6063,7 +6071,7 @@
       "key": "average-time-self-development-age-15-over-female",
       "title": "学習・自己啓発・訓練の平均時間",
       "href": "/ranking/average-time-self-development-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-self-development-age-15-over-male",
@@ -6071,7 +6079,7 @@
       "key": "average-time-self-development-age-15-over-male",
       "title": "学習・自己啓発・訓練の平均時間",
       "href": "/ranking/average-time-self-development-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-self-development-employed-female",
@@ -6079,7 +6087,7 @@
       "key": "average-time-self-development-employed-female",
       "title": "学習・自己啓発・訓練の平均時間",
       "href": "/ranking/average-time-self-development-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-shopping-age-10-over-male",
@@ -6087,7 +6095,7 @@
       "key": "average-time-shopping-age-10-over-male",
       "title": "買い物の平均時間",
       "href": "/ranking/average-time-shopping-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-shopping-age-15-over-female",
@@ -6095,7 +6103,7 @@
       "key": "average-time-shopping-age-15-over-female",
       "title": "買い物の平均時間",
       "href": "/ranking/average-time-shopping-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-shopping-age-15-over-male",
@@ -6103,7 +6111,7 @@
       "key": "average-time-shopping-age-15-over-male",
       "title": "買い物の平均時間",
       "href": "/ranking/average-time-shopping-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-sleep-age-10-over-female",
@@ -6111,7 +6119,7 @@
       "key": "average-time-sleep-age-10-over-female",
       "title": "睡眠の平均時間",
       "href": "/ranking/average-time-sleep-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-sleep-age-10-over-male",
@@ -6119,7 +6127,7 @@
       "key": "average-time-sleep-age-10-over-male",
       "title": "睡眠の平均時間",
       "href": "/ranking/average-time-sleep-age-10-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-socializing-age-15-over-female",
@@ -6127,7 +6135,7 @@
       "key": "average-time-socializing-age-15-over-female",
       "title": "交際・付き合いの平均時間",
       "href": "/ranking/average-time-socializing-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-socializing-age-15-over-male",
@@ -6135,7 +6143,7 @@
       "key": "average-time-socializing-age-15-over-male",
       "title": "交際・付き合いの平均時間",
       "href": "/ranking/average-time-socializing-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-sports-age-10-over-female",
@@ -6143,7 +6151,7 @@
       "key": "average-time-sports-age-10-over-female",
       "title": "スポーツの平均時間",
       "href": "/ranking/average-time-sports-age-10-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-sports-age-15-over-female",
@@ -6151,7 +6159,7 @@
       "key": "average-time-sports-age-15-over-female",
       "title": "スポーツの平均時間",
       "href": "/ranking/average-time-sports-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-sports-age-15-over-male",
@@ -6159,7 +6167,7 @@
       "key": "average-time-sports-age-15-over-male",
       "title": "スポーツの平均時間",
       "href": "/ranking/average-time-sports-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-sports-employed-female",
@@ -6167,7 +6175,7 @@
       "key": "average-time-sports-employed-female",
       "title": "スポーツの平均時間",
       "href": "/ranking/average-time-sports-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-tertiary-activities-age-15-over-female",
@@ -6175,7 +6183,7 @@
       "key": "average-time-tertiary-activities-age-15-over-female",
       "title": "3次活動の平均時間",
       "href": "/ranking/average-time-tertiary-activities-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-tertiary-activities-age-15-over-male",
@@ -6183,7 +6191,7 @@
       "key": "average-time-tertiary-activities-age-15-over-male",
       "title": "3次活動の平均時間",
       "href": "/ranking/average-time-tertiary-activities-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-tertiary-activities-not-employed-female",
@@ -6191,7 +6199,7 @@
       "key": "average-time-tertiary-activities-not-employed-female",
       "title": "3次活動の平均時間",
       "href": "/ranking/average-time-tertiary-activities-not-employed-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-tertiary-activities-not-employed-male",
@@ -6199,7 +6207,7 @@
       "key": "average-time-tertiary-activities-not-employed-male",
       "title": "3次活動の平均時間",
       "href": "/ranking/average-time-tertiary-activities-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-volunteer-social-activities-not-employed-male",
@@ -6207,7 +6215,7 @@
       "key": "average-time-volunteer-social-activities-not-employed-male",
       "title": "ボランティア活動・社会参加活動の平均時間",
       "href": "/ranking/average-time-volunteer-social-activities-not-employed-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-work-age-15-over-female",
@@ -6215,7 +6223,7 @@
       "key": "average-time-work-age-15-over-female",
       "title": "仕事の平均時間",
       "href": "/ranking/average-time-work-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-time-work-age-15-over-male",
@@ -6223,7 +6231,7 @@
       "key": "average-time-work-age-15-over-male",
       "title": "仕事の平均時間",
       "href": "/ranking/average-time-work-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:average-weekly-working-hours",

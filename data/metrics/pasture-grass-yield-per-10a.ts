@@ -82,6 +82,23 @@ export const pastureGrassYieldPer10a: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003050350"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001999959",
+        "cdCat02": "1002",
+        "areaTables": "crop-harvest-pasture-grass",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001999959"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -93,6 +110,7 @@ export const pastureGrassYieldPer10a: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2008,
       2009,
       2010,

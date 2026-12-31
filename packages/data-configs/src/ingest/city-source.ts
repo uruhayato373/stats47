@@ -103,28 +103,51 @@ const CAPITAL_CITY_CODES = new Set(
   }),
 );
 
+/** 値の行がどの地域・年・項目のものか (値と単位は含めない) */
+const valueIdentity = (v: EstatValue): string =>
+  JSON.stringify(Object.entries(v).filter(([key]) => key.startsWith("@") && key !== "@unit").sort(([a], [b]) => a.localeCompare(b)));
+
 /**
  * 市区町村コード 5 桁の地域を、県庁所在市なら都道府県コード (NN000) へ写す (消費者物価指数・小売物価統計など)。
  * 全国・地方・都市階級 (00xxx) と、県庁所在市ではない市は捨てる。
  */
 export function remapCapitalCityCodes(values: EstatValue[]): EstatValue[] {
   const toPrefecture = (v: EstatValue): EstatValue => ({ ...v, "@area": prefectureAreaCodeOf(v["@area"]) });
-  const identity = (v: EstatValue): string =>
-    JSON.stringify(Object.entries(v).filter(([key]) => key.startsWith("@") && key !== "@unit").sort(([a], [b]) => a.localeCompare(b)));
   const current = values.filter((v) => CAPITAL_CITY_CODES.has(v["@area"])).map(toPrefecture);
-  const covered = new Set(current.map(identity));
-  const former = values.filter((v) => FORMER_CAPITAL_CITY_CODES.has(v["@area"])).map(toPrefecture).filter((v) => !covered.has(identity(v)));
+  const covered = new Set(current.map(valueIdentity));
+  const former = values.filter((v) => FORMER_CAPITAL_CITY_CODES.has(v["@area"])).map(toPrefecture).filter((v) => !covered.has(valueIdentity(v)));
   return [...current, ...former];
 }
 
-/** 県が 1 つだけの地方の行 → 県 (北海道地方・沖縄地方) */
-const SINGLE_PREFECTURE_REGIONS = new Map([["00042", "01000"], ["00057", "47000"]]);
+/**
+ * 県が 1 つだけの地方の行 → 県。区分ごとに [北海道, 沖縄]。上から順に、行がある最初の区分だけを使う
+ * (農林水産省の地域区分・経済産業局の管区・集落営農実態調査の全国農業地域・土地基本調査のブロック。表の地域の名前で 2026-12-31 に確認)。
+ * 土地基本調査は北海道だけがブロックの行で、沖縄県は県の行がある
+ */
+const SINGLE_PREFECTURE_REGION_CODES: readonly (readonly [string, string | null])[] = [["00042", "00057"], ["90010", "90090"], ["00004", "00014"], ["N0002", null]];
 
-/** 北海道・沖縄の県の行が無い表で、県 1 つだけの地方の行を県へ写す。県の行もある表に使うと値が 2 重になるので止める */
+/**
+ * 北海道・沖縄の値が地方の行にしか無い表で、県 1 つだけの地方の行を県へ写す。
+ * 年や品目によって県の行もある表 (作物統計など) では、同じ項目の県の行に数値があればそれを使い、地方の行は捨てる (値を 2 重にしない)。
+ */
 export function remapSinglePrefectureRegions(values: EstatValue[]): EstatValue[] {
-  const prefectures = new Set(SINGLE_PREFECTURE_REGIONS.values());
-  if (values.some((v) => prefectures.has(v["@area"]))) throw new Error("single-prefecture-region: 北海道か沖縄県の行がある表には使えない");
-  return values.map((v) => ({ ...v, "@area": SINGLE_PREFECTURE_REGIONS.get(v["@area"]) ?? v["@area"] }));
+  const areas = new Set(values.map((v) => v["@area"]));
+  const codes = SINGLE_PREFECTURE_REGION_CODES.find((pair) => pair.some((code) => code !== null && areas.has(code)));
+  if (!codes) return values;
+  const regions = new Map([[codes[0], "01000"], ...(codes[1] === null ? [] : [[codes[1], "47000"] as const])]);
+  const prefectures = new Set(regions.values());
+  const hasNumber = (v: EstatValue): boolean => String(v.$ ?? "").trim() !== "" && Number.isFinite(Number(v.$));
+  const own = new Set(values.filter((v) => prefectures.has(v["@area"]) && hasNumber(v)).map(valueIdentity));
+  const fromRegion = values.flatMap((v) => {
+    const area = regions.get(v["@area"]);
+    const mapped = area ? { ...v, "@area": area } : null;
+    return mapped && !own.has(valueIdentity(mapped)) ? [mapped] : [];
+  });
+  const covered = new Set(fromRegion.map(valueIdentity));
+  return [
+    ...values.filter((v) => !regions.has(v["@area"]) && !(prefectures.has(v["@area"]) && covered.has(valueIdentity(v)))),
+    ...fromRegion,
+  ];
 }
 
 /**

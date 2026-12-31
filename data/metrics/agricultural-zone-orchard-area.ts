@@ -11,6 +11,7 @@ export const agriculturalZoneOrchardArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003279488",
+    "areaRemap": "single-prefecture-region",
     "cdTab": "0050",
     "cdCat01": "280",
     "displayName": "農林業センサス",

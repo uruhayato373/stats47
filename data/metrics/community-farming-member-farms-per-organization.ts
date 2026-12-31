@@ -83,6 +83,24 @@ export const communityFarmingMemberFarmsPerOrganization: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369983"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004046818",
+        "cdCat02": "1001",
+        "cdCat03": "1004",
+        "areaTables": "community-farming-prefecture-2024-average",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004046818"
+      },
+      "reason": "2024年の県の値は、県ごとに分かれた表か全国の表にある",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -99,7 +117,8 @@ export const communityFarmingMemberFarmsPerOrganization: MetricConfig = {
       2016,
       2017,
       2019,
-      2020
+      2020,
+      2024
     ]
   },
   "yearFormat": "calendar",

@@ -16,8 +16,18 @@ export const interactiveWhiteboardClassroomRateElementary: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003273194",
+    "cdCat01": "200",
+    "cdCat02": "110",
+    "areaTables": "school-ict-municipal-2016",
+    "displayName": "学校における教育の情報化の実態等に関する調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003273194"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "fiscal",

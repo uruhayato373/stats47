@@ -92,6 +92,10 @@ export const jaEmployeeAverageAge: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003406385",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
         "cdTab": "0540",
         "cdCat01": "100",
         "cdCat02": "120",

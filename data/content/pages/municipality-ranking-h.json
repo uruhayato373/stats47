@@ -1,0 +1,701 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:haberdashery-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "haberdashery-retail-goods-seller-count",
+      "title": "帽子・ネクタイなどの洋品雑貨を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/haberdashery-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:habitable-area",
+      "kind": "municipality-ranking",
+      "key": "habitable-area",
+      "title": "可住地面積の市区町村ランキング",
+      "href": "/municipalities/ranking/habitable-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:habitable-area-ratio",
+      "kind": "municipality-ranking",
+      "key": "habitable-area-ratio",
+      "title": "可住地面積割合の市区町村ランキング",
+      "href": "/municipalities/ranking/habitable-area-ratio",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:hamburg-steak-dish-price",
+      "kind": "municipality-ranking",
+      "key": "hamburg-steak-dish-price",
+      "title": "ハンバーグ（外食）の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/hamburg-steak-dish-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:handrail-equipped-dwelling-rate",
+      "kind": "municipality-ranking",
+      "key": "handrail-equipped-dwelling-rate",
+      "title": "手すりのある住宅の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/handrail-equipped-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hardware-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "hardware-retail-goods-seller-count",
+      "title": "金物を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/hardware-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hardware-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "hardware-retail-item-sales",
+      "title": "金物の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/hardware-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:head-employment-income-worker-households",
+      "kind": "municipality-ranking",
+      "key": "head-employment-income-worker-households",
+      "title": "世帯主の勤め先収入の市区町村ランキング",
+      "href": "/municipalities/ranking/head-employment-income-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-consultation-facility-employee-count",
+      "kind": "municipality-ranking",
+      "key": "health-consultation-facility-employee-count",
+      "title": "健康相談施設で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/health-consultation-facility-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-consultation-facility-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "health-consultation-facility-establishment-count",
+      "title": "健康相談施設の数の市区町村ランキング",
+      "href": "/municipalities/ranking/health-consultation-facility-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:health-physical-education-expense-municipal",
+      "kind": "municipality-ranking",
+      "key": "health-physical-education-expense-municipal",
+      "title": "保健体育費の市区町村ランキング",
+      "href": "/municipalities/ranking/health-physical-education-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:healthcare-cost-all-households",
+      "kind": "municipality-ranking",
+      "key": "healthcare-cost-all-households",
+      "title": "保健医療費（全世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/healthcare-cost-all-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:healthcare-expenditure-multi-person-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "healthcare-expenditure-multi-person-households-kakei",
+      "title": "保健医療費の市区町村ランキング",
+      "href": "/municipalities/ranking/healthcare-expenditure-multi-person-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:healthcare-expenditure-multi-person-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "healthcare-expenditure-multi-person-households-national-survey",
+      "title": "保健医療費の市区町村ランキング",
+      "href": "/municipalities/ranking/healthcare-expenditure-multi-person-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:healthcare-expenditure-worker-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "healthcare-expenditure-worker-households-kakei",
+      "title": "保健医療費の市区町村ランキング",
+      "href": "/municipalities/ranking/healthcare-expenditure-worker-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:healthcare-expenditure-worker-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "healthcare-expenditure-worker-households-national-survey",
+      "title": "保健医療費の市区町村ランキング",
+      "href": "/municipalities/ranking/healthcare-expenditure-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:healthcare-worker-households",
+      "kind": "municipality-ranking",
+      "key": "healthcare-worker-households",
+      "title": "保健医療の市区町村ランキング",
+      "href": "/municipalities/ranking/healthcare-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:heating-plumbing-equipment-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "heating-plumbing-equipment-manufacturing-employee-count",
+      "title": "暖房・調理装置と配管部品の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/heating-plumbing-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:heavy-oil-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "heavy-oil-retail-goods-seller-count",
+      "title": "重油を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/heavy-oil-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:heavy-oil-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "heavy-oil-retail-item-sales",
+      "title": "重油の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/heavy-oil-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:heavy-oil-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "heavy-oil-wholesale-goods-sales",
+      "title": "重油の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/heavy-oil-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:heavy-oil-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "heavy-oil-wholesale-goods-seller-count",
+      "title": "重油を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/heavy-oil-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hen-eggs-pack-special-sale-price",
+      "kind": "municipality-ranking",
+      "key": "hen-eggs-pack-special-sale-price",
+      "title": "鶏卵の特売価格の市区町村ランキング",
+      "href": "/municipalities/ranking/hen-eggs-pack-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hepatitis-virus-screening-rate",
+      "kind": "municipality-ranking",
+      "key": "hepatitis-virus-screening-rate",
+      "title": "40歳の肝炎ウイルス検診の受診率の市区町村ランキング",
+      "href": "/municipalities/ranking/hepatitis-virus-screening-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:high-elevation-population-share",
+      "kind": "municipality-ranking",
+      "key": "high-elevation-population-share",
+      "title": "標高300m以上の土地に住む人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/high-elevation-population-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:high-school-count",
+      "kind": "municipality-ranking",
+      "key": "high-school-count",
+      "title": "高等学校数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-count",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:high-school-count-per-100km2-habitable",
+      "kind": "municipality-ranking",
+      "key": "high-school-count-per-100km2-habitable",
+      "title": "高等学校数（可住地面積100km²当たり）の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-count-per-100km2-habitable",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:high-school-employee-count",
+      "kind": "municipality-ranking",
+      "key": "high-school-employee-count",
+      "title": "高校・中等教育学校（公立を除く）で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:high-school-expense-municipal",
+      "kind": "municipality-ranking",
+      "key": "high-school-expense-municipal",
+      "title": "高等学校費の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:high-school-over-5km-teen-share",
+      "kind": "municipality-ranking",
+      "key": "high-school-over-5km-teen-share",
+      "title": "高校まで5km超に住む15〜19歳の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-over-5km-teen-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:high-school-students",
+      "kind": "municipality-ranking",
+      "key": "high-school-students",
+      "title": "高等学校生徒数の市区町村ランキング",
+      "href": "/municipalities/ranking/high-school-students",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:higher-education-employee-count",
+      "kind": "municipality-ranking",
+      "key": "higher-education-employee-count",
+      "title": "大学・短大・高専などで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/higher-education-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:highlighter-pen-price",
+      "kind": "municipality-ranking",
+      "key": "highlighter-pen-price",
+      "title": "蛍光ペンの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/highlighter-pen-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:home-appliance-manufacturing-employee-count",
+      "kind": "municipality-ranking",
+      "key": "home-appliance-manufacturing-employee-count",
+      "title": "家電製品の製造業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/home-appliance-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:home-based-worker-share",
+      "kind": "municipality-ranking",
+      "key": "home-based-worker-share",
+      "title": "自宅で働く就業者の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/home-based-worker-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:home-center-employee-count",
+      "kind": "municipality-ranking",
+      "key": "home-center-employee-count",
+      "title": "ホームセンターの従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/home-center-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:home-fax-phone-price",
+      "kind": "municipality-ranking",
+      "key": "home-fax-phone-price",
+      "title": "家庭用ファクス付き電話機の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/home-fax-phone-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-couple-only",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-couple-only",
+      "title": "夫婦のみの世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-couple-only",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-couple-with-children",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-couple-with-children",
+      "title": "夫婦と子供の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-couple-with-children",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-elderly-couple",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-elderly-couple",
+      "title": "高齢夫婦世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-elderly-couple",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-income-10m-15m",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-income-10m-15m",
+      "title": "年収1000万〜1500万円の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-income-10m-15m",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-income-15m-plus",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-income-15m-plus",
+      "title": "年収1500万円以上の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-income-15m-plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-income-3m-5m",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-income-3m-5m",
+      "title": "年収300万〜500万円の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-income-3m-5m",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-income-5m-7m",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-income-5m-7m",
+      "title": "年収500万〜700万円の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-income-5m-7m",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-income-7m-10m",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-income-7m-10m",
+      "title": "年収700万〜1000万円の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-income-7m-10m",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-income-under-3m",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-income-under-3m",
+      "title": "年収300万円未満の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-income-under-3m",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-senior-member",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-senior-member",
+      "title": "高齢者のいる世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-senior-member",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:homeownership-rate-single-parent",
+      "kind": "municipality-ranking",
+      "key": "homeownership-rate-single-parent",
+      "title": "ひとり親と子供の世帯の持ち家率の市区町村ランキング",
+      "href": "/municipalities/ranking/homeownership-rate-single-parent",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hospital-bed-count-city",
+      "kind": "municipality-ranking",
+      "key": "hospital-bed-count-city",
+      "title": "病院病床数の市区町村ランキング",
+      "href": "/municipalities/ranking/hospital-bed-count-city",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:hospital-count-city",
+      "kind": "municipality-ranking",
+      "key": "hospital-count-city",
+      "title": "病院数の市区町村ランキング",
+      "href": "/municipalities/ranking/hospital-count-city",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:hospital-long-term-inpatient-residents",
+      "kind": "municipality-ranking",
+      "key": "hospital-long-term-inpatient-residents",
+      "title": "病院・療養所に長期入院している人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/hospital-long-term-inpatient-residents",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hospitals-with-long-term-care-beds",
+      "kind": "municipality-ranking",
+      "key": "hospitals-with-long-term-care-beds",
+      "title": "療養病床を有する病院数の市区町村ランキング",
+      "href": "/municipalities/ranking/hospitals-with-long-term-care-beds",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:hotel-charge-weekday-price",
+      "kind": "municipality-ranking",
+      "key": "hotel-charge-weekday-price",
+      "title": "宿泊料（平日）の市区町村ランキング",
+      "href": "/municipalities/ranking/hotel-charge-weekday-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hotel-inn-workers",
+      "kind": "municipality-ranking",
+      "key": "hotel-inn-workers",
+      "title": "旅館・ホテルで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/hotel-inn-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:house-cleaning-service-fee",
+      "kind": "municipality-ranking",
+      "key": "house-cleaning-service-fee",
+      "title": "室内クリーニング代の市区町村ランキング",
+      "href": "/municipalities/ranking/house-cleaning-service-fee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-head-income-annual-income",
+      "kind": "municipality-ranking",
+      "key": "household-head-income-annual-income",
+      "title": "世帯主収入の市区町村ランキング",
+      "href": "/municipalities/ranking/household-head-income-annual-income",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-income-by-type",
+      "kind": "municipality-ranking",
+      "key": "household-income-by-type",
+      "title": "年間収入階級別主世帯数（総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/household-income-by-type",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-members-outside-dwellings",
+      "kind": "municipality-ranking",
+      "key": "household-members-outside-dwellings",
+      "title": "住宅以外の建物に居住の世帯人員の市区町村ランキング",
+      "href": "/municipalities/ranking/household-members-outside-dwellings",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:household-sundries-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "household-sundries-retail-goods-seller-count",
+      "title": "荒物（台所・掃除の日用雑貨）を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/household-sundries-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-with-children-under-18-ratio",
+      "kind": "municipality-ranking",
+      "key": "household-with-children-under-18-ratio",
+      "title": "子供(18歳未満)がいる世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/household-with-children-under-18-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-with-children-under-6-ratio",
+      "kind": "municipality-ranking",
+      "key": "household-with-children-under-6-ratio",
+      "title": "未就学の子(6歳未満)がいる世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/household-with-children-under-6-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-with-members-75plus-ratio",
+      "kind": "municipality-ranking",
+      "key": "household-with-members-75plus-ratio",
+      "title": "後期高齢者(75歳以上)がいる世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/household-with-members-75plus-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:household-with-members-85plus-ratio",
+      "kind": "municipality-ranking",
+      "key": "household-with-members-85plus-ratio",
+      "title": "超高齢者(85歳以上)がいる世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/household-with-members-85plus-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households",
+      "kind": "municipality-ranking",
+      "key": "households",
+      "title": "世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:households-all-members-commuting-share",
+      "kind": "municipality-ranking",
+      "key": "households-all-members-commuting-share",
+      "title": "全員が通勤・通学する世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/households-all-members-commuting-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-agricultural-income",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-agricultural-income",
+      "title": "農業収入が主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-agricultural-income",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-non-agricultural-business-income",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-non-agricultural-business-income",
+      "title": "農業収入以外の事業収入が主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-non-agricultural-business-income",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-other-income",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-other-income",
+      "title": "その他の収入が主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-other-income",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-pension",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-pension",
+      "title": "恩給・年金が主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-pension",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-remittances",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-remittances",
+      "title": "仕送りが主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-remittances",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-sideline-income",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-sideline-income",
+      "title": "内職収入が主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-sideline-income",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-mainly-wages",
+      "kind": "municipality-ranking",
+      "key": "households-mainly-wages",
+      "title": "賃金・給料が主な世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-mainly-wages",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-with-3plus-commuters-share",
+      "kind": "municipality-ranking",
+      "key": "households-with-3plus-commuters-share",
+      "title": "通勤・通学する人が3人以上いる世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/households-with-3plus-commuters-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:households-with-non-relatives",
+      "kind": "municipality-ranking",
+      "key": "households-with-non-relatives",
+      "title": "非親族を含む世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/households-with-non-relatives",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:housekeeping-service-fee",
+      "kind": "municipality-ranking",
+      "key": "housekeeping-service-fee",
+      "title": "家事代行料の市区町村ランキング",
+      "href": "/municipalities/ranking/housekeeping-service-fee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:housing-cost-all-households",
+      "kind": "municipality-ranking",
+      "key": "housing-cost-all-households",
+      "title": "住居費（全世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-cost-all-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:housing-expenditure-multi-person-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "housing-expenditure-multi-person-households-kakei",
+      "title": "住居費の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-expenditure-multi-person-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:housing-expenditure-multi-person-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "housing-expenditure-multi-person-households-national-survey",
+      "title": "住居費の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-expenditure-multi-person-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:housing-expenditure-worker-households-kakei",
+      "kind": "municipality-ranking",
+      "key": "housing-expenditure-worker-households-kakei",
+      "title": "住居費の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-expenditure-worker-households-kakei",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:housing-expenditure-worker-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "housing-expenditure-worker-households-national-survey",
+      "title": "住居費の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-expenditure-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:housing-expense-municipal",
+      "kind": "municipality-ranking",
+      "key": "housing-expense-municipal",
+      "title": "住宅費の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-expense-municipal",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:housing-floor-area",
+      "kind": "municipality-ranking",
+      "key": "housing-floor-area",
+      "title": "1住宅当たり延べ面積の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-floor-area",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:housing-worker-households",
+      "kind": "municipality-ranking",
+      "key": "housing-worker-households",
+      "title": "住居の市区町村ランキング",
+      "href": "/municipalities/ranking/housing-worker-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hpv-vaccination-third-dose-count",
+      "kind": "municipality-ranking",
+      "key": "hpv-vaccination-third-dose-count",
+      "title": "HPVワクチンの3回目を接種した女性の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/hpv-vaccination-third-dose-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:humanities-social-science-institute-employee-count",
+      "kind": "municipality-ranking",
+      "key": "humanities-social-science-institute-employee-count",
+      "title": "人文・社会科学の研究所の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/humanities-social-science-institute-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hybrid-electric-car-ownership-multi-person-households",
+      "kind": "municipality-ranking",
+      "key": "hybrid-electric-car-ownership-multi-person-households",
+      "title": "ハイブリッド・電気自動車（国産）所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/hybrid-electric-car-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:hyogu-mounting-shop-workers",
+      "kind": "municipality-ranking",
+      "key": "hyogu-mounting-shop-workers",
+      "title": "ふすま・掛け軸などの表具店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/hyogu-mounting-shop-workers",
+      "published": false
+    }
+  ]
+}

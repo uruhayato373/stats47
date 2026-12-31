@@ -11,11 +11,43 @@ export const begoniaPottedArea: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003313732",
+    "areaRemap": "single-prefecture-region",
     "cdCat01": "120",
     "cdCat02": "470",
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313732"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1980,
+        1981,
+        1982,
+        1985,
+        1988,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001896230",
+        "cdCat02": "001",
+        "cdCat03": "002",
+        "cdCat04": "005",
+        "areaTables": "potted-flowers",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001896230"
+      },
+      "reason": "県ごとに分かれた累年の表から、主出典の表に無い年を補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -26,8 +58,20 @@ export const begoniaPottedArea: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
-    "to": 2004
+    "years": [
+      1980,
+      1981,
+      1982,
+      1985,
+      1988,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1997,
+      2004
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

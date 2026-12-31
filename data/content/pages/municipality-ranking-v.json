@@ -1,0 +1,293 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "id": "municipality-ranking:vacant-houses-city",
+      "kind": "municipality-ranking",
+      "key": "vacant-houses-city",
+      "title": "空き家数の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-houses-city",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:vacant-housing-rate-excluding-rental-sale-secondary",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-rate-excluding-rental-sale-secondary",
+      "title": "賃貸・売却用及び二次的住宅を除く空き家率の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-rate-excluding-rental-sale-secondary",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:vacant-housing-rate-for-rent",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-rate-for-rent",
+      "title": "賃貸用の空き家率の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-rate-for-rent",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:vacant-housing-ratio",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-ratio",
+      "title": "空き家比率の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-ratio",
+      "published": true
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-accommodation-food-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-accommodation-food-census",
+      "title": "宿泊業・飲食サービス業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-accommodation-food-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-all-industries-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-all-industries-census",
+      "title": "働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-all-industries-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-construction-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-construction-census",
+      "title": "建設業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-construction-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-finance-insurance-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-finance-insurance-census",
+      "title": "金融業・保険業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-finance-insurance-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-information-communication-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-information-communication-census",
+      "title": "情報通信業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-information-communication-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-living-amusement-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-living-amusement-census",
+      "title": "生活関連サービス業・娯楽業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-living-amusement-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-manufacturing-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-manufacturing-census",
+      "title": "製造業で働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-manufacturing-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-medical-welfare-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-medical-welfare-census",
+      "title": "医療・福祉の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-medical-welfare-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-other-services-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-other-services-census",
+      "title": "廃棄物処理・警備・人材派遣などのサービス業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-other-services-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-professional-technical-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-professional-technical-census",
+      "title": "学術研究・専門・技術サービス業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-professional-technical-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-real-estate-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-real-estate-census",
+      "title": "不動産業・物品賃貸業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-real-estate-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-transport-postal-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-transport-postal-census",
+      "title": "運輸業・郵便業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-transport-postal-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:value-added-per-worker-wholesale-retail-census",
+      "kind": "municipality-ranking",
+      "key": "value-added-per-worker-wholesale-retail-census",
+      "title": "卸売業・小売業の働く人1人当たりの付加価値額の市区町村ランキング",
+      "href": "/municipalities/ranking/value-added-per-worker-wholesale-retail-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vcr-ownership-all-households",
+      "kind": "municipality-ranking",
+      "key": "vcr-ownership-all-households",
+      "title": "ビデオテープレコーダ所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/vcr-ownership-all-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetable-contract-work-entity-count",
+      "kind": "municipality-ranking",
+      "key": "vegetable-contract-work-entity-count",
+      "title": "野菜づくりの作業を請け負う農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-contract-work-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetable-growing-farm-entity-count",
+      "kind": "municipality-ranking",
+      "key": "vegetable-growing-farm-entity-count",
+      "title": "野菜を作る農業経営体の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetable-main-farm-entity-share",
+      "kind": "municipality-ranking",
+      "key": "vegetable-main-farm-entity-share",
+      "title": "野菜づくりが稼ぎ頭の農業経営体の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-main-farm-entity-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetable-retail-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "vegetable-retail-goods-seller-count",
+      "title": "野菜を売る店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetable-share-of-agricultural-output",
+      "kind": "municipality-ranking",
+      "key": "vegetable-share-of-agricultural-output",
+      "title": "農業産出額に占める野菜の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetable-share-of-agricultural-output",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vegetables-retail-item-sales",
+      "kind": "municipality-ranking",
+      "key": "vegetables-retail-item-sales",
+      "title": "野菜の小売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/vegetables-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:veterinary-practice-employee-count",
+      "kind": "municipality-ranking",
+      "key": "veterinary-practice-employee-count",
+      "title": "動物病院などの獣医業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/veterinary-practice-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:veterinary-practice-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "veterinary-practice-establishment-count",
+      "title": "動物病院などの獣医業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/veterinary-practice-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-camera-ownership-multi-person-households",
+      "kind": "municipality-ranking",
+      "key": "video-camera-ownership-multi-person-households",
+      "title": "ビデオカメラ所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/video-camera-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-production-distribution-employee-count",
+      "kind": "municipality-ranking",
+      "key": "video-production-distribution-employee-count",
+      "title": "映画・テレビ番組などの映像制作・配給業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/video-production-distribution-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-production-distribution-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "video-production-distribution-establishment-count",
+      "title": "映画・テレビ番組などの映像制作・配給業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/video-production-distribution-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-rental-fee",
+      "kind": "municipality-ranking",
+      "key": "video-rental-fee",
+      "title": "ビデオソフトのレンタル料の市区町村ランキング",
+      "href": "/municipalities/ranking/video-rental-fee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-tape-price",
+      "kind": "municipality-ranking",
+      "key": "video-tape-price",
+      "title": "ビデオテープの価格の市区町村ランキング",
+      "href": "/municipalities/ranking/video-tape-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vitamin-supplement-drug-price",
+      "kind": "municipality-ranking",
+      "key": "vitamin-supplement-drug-price",
+      "title": "ビタミン剤の価格の市区町村ランキング",
+      "href": "/municipalities/ranking/vitamin-supplement-drug-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vocational-education-support-employee-count",
+      "kind": "municipality-ranking",
+      "key": "vocational-education-support-employee-count",
+      "title": "職業訓練校などの職業・教育支援施設（民営）で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vocational-education-support-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vocational-education-support-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "vocational-education-support-establishment-count",
+      "title": "職業訓練校などの職業・教育支援施設（民営）の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vocational-education-support-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vocational-school-employee-count",
+      "kind": "municipality-ranking",
+      "key": "vocational-school-employee-count",
+      "title": "専修学校・各種学校（公立を除く）で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vocational-school-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vocational-school-tuition-fee",
+      "kind": "municipality-ranking",
+      "key": "vocational-school-tuition-fee",
+      "title": "専門学校の授業料の市区町村ランキング",
+      "href": "/municipalities/ranking/vocational-school-tuition-fee",
+      "published": false
+    }
+  ]
+}
