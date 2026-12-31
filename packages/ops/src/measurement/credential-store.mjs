@@ -53,8 +53,13 @@ export function registerItem(item, account, exec = execFileSync) {
   exec('/usr/bin/security', ['add-generic-password', '-U', '-s', item, '-a', account, '-w'], { stdio: 'inherit' });
 }
 
+/** 実際のログインとキーチェーンは手元の端末だけで使う。 */
+export function localAuthAllowed(env = process.env) {
+  return !env.CI && !env.GITHUB_ACTIONS;
+}
+
 export function fillApiKeys(keys, { env = process.env, read = readSecret, platform = process.platform } = {}) {
-  if (platform !== 'darwin' || env.CI || env.GITHUB_ACTIONS) return;
+  if (platform !== 'darwin' || !localAuthAllowed(env)) return;
   for (const key of keys) {
     if (env[key] || !API_KEYS.includes(key)) continue;
     const value = read(envItem(key))?.password;

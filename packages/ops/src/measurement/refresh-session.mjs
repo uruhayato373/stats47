@@ -42,7 +42,7 @@ import { LOCK_ENV, waitForAuthLock } from './auth-lock.mjs';
 import { parseNoteSales } from './report-parsers.mjs';
 import { sharedAspPlan } from './shared-asp.mjs';
 import { scopedState } from './sources.mjs';
-import { readCredential, totpCode } from './credential-store.mjs';
+import { localAuthAllowed, readCredential, totpCode } from './credential-store.mjs';
 import { recordAuthEvent } from './auth-events.mjs';
 import { ACCEPTED_LOGIN_ID } from './session-states.mjs';
 import { failMarkPath, writeFailMark } from './fail-mark.mjs';
@@ -428,7 +428,7 @@ export async function refresh(source, options) {
 }
 
 async function refreshSource(source, { root, headed, waitHuman, verifyOnly = false, chromiumImpl = null, readCredentialImpl = readCredential }) {
-  if (!Object.hasOwn(LOGIN, source) || process.env.GITHUB_ACTIONS === 'true' && !chromiumImpl) {
+  if (!Object.hasOwn(LOGIN, source) || (!chromiumImpl && !localAuthAllowed())) {
     return { source, status: 'blocked', reason: 'この環境ではログインできない' };
   }
   const chromium = chromiumImpl ?? (await import('playwright')).chromium;
