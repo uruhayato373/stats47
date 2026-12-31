@@ -1,0 +1,584 @@
+{
+  "statsDataId": "0003173120",
+  "title": "施設の管理費等の状況",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 17,
+      "sampleValues": [
+        {
+          "code": "178000",
+          "name": "年間所要経常経費_計(A)",
+          "unit": "千円"
+        },
+        {
+          "code": "178100",
+          "name": "年間所要経常経費_人件費",
+          "unit": "千円"
+        },
+        {
+          "code": "178200",
+          "name": "年間所要経常経費_物件費",
+          "unit": "千円"
+        },
+        {
+          "code": "178300",
+          "name": "年間所要経常経費_物件費_うち委託料(ア)",
+          "unit": "千円"
+        },
+        {
+          "code": "178400",
+          "name": "年間所要経常経費_物件費_うち委託料(ア)_(ア)のうち指定管理者に対するもの",
+          "unit": "千円"
+        },
+        {
+          "code": "178500",
+          "name": "年間所要経常経費_維持補修費",
+          "unit": "千円"
+        },
+        {
+          "code": "178600",
+          "name": "年間所要経常経費_その他",
+          "unit": "千円"
+        },
+        {
+          "code": "178700",
+          "name": "年間所要経常経費_計(A)の財源内訳_国庫支出金",
+          "unit": "千円"
+        },
+        {
+          "code": "178800",
+          "name": "年間所要経常経費_計(A)の財源内訳_使用料・手数料",
+          "unit": "千円"
+        },
+        {
+          "code": "178900",
+          "name": "年間所要経常経費_計(A)の財源内訳_その他の特定財源",
+          "unit": "千円"
+        },
+        {
+          "code": "179000",
+          "name": "年間所要経常経費_計(A)の財源内訳_一般財源等",
+          "unit": "千円"
+        },
+        {
+          "code": "179030",
+          "name": "施設の数",
+          "unit": null
+        },
+        {
+          "code": "179060",
+          "name": "施設の規模",
+          "unit": "人・m2"
+        },
+        {
+          "code": "179100",
+          "name": "職員数(翌年度4月1日現在)_計",
+          "unit": "人"
+        },
+        {
+          "code": "179200",
+          "name": "職員数(翌年度4月1日現在)_一般職員",
+          "unit": "人"
+        },
+        {
+          "code": "179300",
+          "name": "職員数(翌年度4月1日現在)_教員・保育士・医師・看護師",
+          "unit": "人"
+        },
+        {
+          "code": "179400",
+          "name": "職員数(翌年度4月1日現在)_臨時職員",
+          "unit": "人"
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "施設区分",
+      "valueCount": 16,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "全日制高等学校",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "公営住宅等",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "救護施設",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "児童自立支援施設(旧教護院)",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "知的障害児施設(旧精神薄弱児施設)",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "知的障害者更生施設(旧精神薄弱児更生施設)",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "養護老人ホーム",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "肢体不自由者更生施設",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "職業能力開発校等",
+          "unit": null
+        },
+        {
+          "code": "280",
+          "name": "県民会館",
+          "unit": null
+        },
+        {
+          "code": "370",
+          "name": "図書館",
+          "unit": null
+        },
+        {
+          "code": "380",
+          "name": "博物館",
+          "unit": null
+        },
+        {
+          "code": "390",
+          "name": "体育館",
+          "unit": null
+        },
+        {
+          "code": "400",
+          "name": "陸上競技場",
+          "unit": null
+        },
+        {
+          "code": "410",
+          "name": "野球場",
+          "unit": null
+        },
+        {
+          "code": "420",
+          "name": "公園",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "団体名（都道府県分）",
+      "valueCount": 48,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年度次)",
+      "valueCount": 29,
+      "sampleValues": [
+        {
+          "code": "2017000000",
+          "name": "2017年度",
+          "unit": null
+        },
+        {
+          "code": "2016100000",
+          "name": "2016年度",
+          "unit": null
+        },
+        {
+          "code": "2015100000",
+          "name": "2015年度",
+          "unit": null
+        },
+        {
+          "code": "2014100000",
+          "name": "2014年度",
+          "unit": null
+        },
+        {
+          "code": "2013100000",
+          "name": "2013年度",
+          "unit": null
+        },
+        {
+          "code": "2012100000",
+          "name": "2012年度",
+          "unit": null
+        },
+        {
+          "code": "2011100000",
+          "name": "2011年度",
+          "unit": null
+        },
+        {
+          "code": "2010100000",
+          "name": "2010年度",
+          "unit": null
+        },
+        {
+          "code": "2009100000",
+          "name": "2009年度",
+          "unit": null
+        },
+        {
+          "code": "2008100000",
+          "name": "2008年度",
+          "unit": null
+        },
+        {
+          "code": "2007100000",
+          "name": "2007年度",
+          "unit": null
+        },
+        {
+          "code": "2006100000",
+          "name": "2006年度",
+          "unit": null
+        },
+        {
+          "code": "2005100000",
+          "name": "2005年度",
+          "unit": null
+        },
+        {
+          "code": "2004100000",
+          "name": "2004年度",
+          "unit": null
+        },
+        {
+          "code": "2003100000",
+          "name": "2003年度",
+          "unit": null
+        },
+        {
+          "code": "2002100000",
+          "name": "2002年度",
+          "unit": null
+        },
+        {
+          "code": "2001100000",
+          "name": "2001年度",
+          "unit": null
+        },
+        {
+          "code": "2000100000",
+          "name": "2000年度",
+          "unit": null
+        },
+        {
+          "code": "1999100000",
+          "name": "1999年度",
+          "unit": null
+        },
+        {
+          "code": "1998100000",
+          "name": "1998年度",
+          "unit": null
+        },
+        {
+          "code": "1997100000",
+          "name": "1997年度",
+          "unit": null
+        },
+        {
+          "code": "1996100000",
+          "name": "1996年度",
+          "unit": null
+        },
+        {
+          "code": "1995100000",
+          "name": "1995年度",
+          "unit": null
+        },
+        {
+          "code": "1994100000",
+          "name": "1994年度",
+          "unit": null
+        },
+        {
+          "code": "1993100000",
+          "name": "1993年度",
+          "unit": null
+        },
+        {
+          "code": "1992100000",
+          "name": "1992年度",
+          "unit": null
+        },
+        {
+          "code": "1991100000",
+          "name": "1991年度",
+          "unit": null
+        },
+        {
+          "code": "1990100000",
+          "name": "1990年度",
+          "unit": null
+        },
+        {
+          "code": "1989100000",
+          "name": "1989年度",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

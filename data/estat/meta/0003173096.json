@@ -1,0 +1,591 @@
+{
+  "statsDataId": "0003173096",
+  "title": "資金収支の状況",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "100100",
+          "name": "金額",
+          "unit": "千円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "四半期・整理期",
+      "valueCount": 6,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "第1・四半期(当年4月～6月)",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "第2・四半期(当年7月～9月)",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "第3・四半期(当年10月～12月)",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "第4・四半期(翌年1月～3月)",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "出納整理期(翌年4月～5月)",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "資金収支",
+      "valueCount": 26,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "前期末残高(A)",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "収入_合計(B)=(a)-(b)+(c)+(d)",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "収入_歳入_小計(1～8)(a)",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "収入_歳入_1.地方税",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "収入_歳入_2.地方消費税清算金",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "収入_歳入_3.地方特例交付金、地方交付税及び地方譲与税",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "収入_歳入_4.国庫支出金等",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "収入_歳入_6.地方債（起債前借を含む。）",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "収入_歳入_7.公営事業会計からの繰入れ",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "収入_歳入_8.その他",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "収入_歳入のうち普通会計内の会計間繰入れ(b)",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "収入_歳計現金貸付金回収金又は他会計借入金(c)",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "収入_一時借入金等借入額(d)",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "収入_一時借入金借入額(d)",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "支出_合計(C)=(e)-(f)+(g)+(h)+(i)",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "支出_歳出(e)",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "支出_(e)のうち地方消費税清算金",
+          "unit": null
+        },
+        {
+          "code": "280",
+          "name": "支出_(e)のうち普通会計内の会計間繰出し(f)",
+          "unit": null
+        },
+        {
+          "code": "290",
+          "name": "支出_歳計現金貸付金又は他会計借入金返済金(g)",
+          "unit": null
+        },
+        {
+          "code": "300",
+          "name": "支出_歳計剰余金処分としての積立金(h)",
+          "unit": null
+        },
+        {
+          "code": "310",
+          "name": "支出・一時借入金等返済額(i)",
+          "unit": null
+        },
+        {
+          "code": "330",
+          "name": "前年度又は翌年度に係る収支_収入(D)",
+          "unit": null
+        },
+        {
+          "code": "340",
+          "name": "前年度又は翌年度に係る収支_支出(E)",
+          "unit": null
+        },
+        {
+          "code": "360",
+          "name": "一時借入金等現在高(F)",
+          "unit": null
+        },
+        {
+          "code": "380",
+          "name": "一時借入金等現在高(F)の内訳_財政融資資金・旧郵政公社資金",
+          "unit": null
+        },
+        {
+          "code": "390",
+          "name": "一時借入金等現在高(F)の内訳_その他",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "団体名（都道府県分）",
+      "valueCount": 48,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸(年度次)",
+      "valueCount": 29,
+      "sampleValues": [
+        {
+          "code": "2017000000",
+          "name": "2017年度",
+          "unit": null
+        },
+        {
+          "code": "2016100000",
+          "name": "2016年度",
+          "unit": null
+        },
+        {
+          "code": "2015100000",
+          "name": "2015年度",
+          "unit": null
+        },
+        {
+          "code": "2014100000",
+          "name": "2014年度",
+          "unit": null
+        },
+        {
+          "code": "2013100000",
+          "name": "2013年度",
+          "unit": null
+        },
+        {
+          "code": "2012100000",
+          "name": "2012年度",
+          "unit": null
+        },
+        {
+          "code": "2011100000",
+          "name": "2011年度",
+          "unit": null
+        },
+        {
+          "code": "2010100000",
+          "name": "2010年度",
+          "unit": null
+        },
+        {
+          "code": "2009100000",
+          "name": "2009年度",
+          "unit": null
+        },
+        {
+          "code": "2008100000",
+          "name": "2008年度",
+          "unit": null
+        },
+        {
+          "code": "2007100000",
+          "name": "2007年度",
+          "unit": null
+        },
+        {
+          "code": "2006100000",
+          "name": "2006年度",
+          "unit": null
+        },
+        {
+          "code": "2005100000",
+          "name": "2005年度",
+          "unit": null
+        },
+        {
+          "code": "2004100000",
+          "name": "2004年度",
+          "unit": null
+        },
+        {
+          "code": "2003100000",
+          "name": "2003年度",
+          "unit": null
+        },
+        {
+          "code": "2002100000",
+          "name": "2002年度",
+          "unit": null
+        },
+        {
+          "code": "2001100000",
+          "name": "2001年度",
+          "unit": null
+        },
+        {
+          "code": "2000100000",
+          "name": "2000年度",
+          "unit": null
+        },
+        {
+          "code": "1999100000",
+          "name": "1999年度",
+          "unit": null
+        },
+        {
+          "code": "1998100000",
+          "name": "1998年度",
+          "unit": null
+        },
+        {
+          "code": "1997100000",
+          "name": "1997年度",
+          "unit": null
+        },
+        {
+          "code": "1996100000",
+          "name": "1996年度",
+          "unit": null
+        },
+        {
+          "code": "1995100000",
+          "name": "1995年度",
+          "unit": null
+        },
+        {
+          "code": "1994100000",
+          "name": "1994年度",
+          "unit": null
+        },
+        {
+          "code": "1993100000",
+          "name": "1993年度",
+          "unit": null
+        },
+        {
+          "code": "1992100000",
+          "name": "1992年度",
+          "unit": null
+        },
+        {
+          "code": "1991100000",
+          "name": "1991年度",
+          "unit": null
+        },
+        {
+          "code": "1990100000",
+          "name": "1990年度",
+          "unit": null
+        },
+        {
+          "code": "1989100000",
+          "name": "1989年度",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

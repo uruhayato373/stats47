@@ -1,0 +1,664 @@
+{
+  "statsDataId": "0003235408",
+  "title": "漁業産出額 確報",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "10",
+          "name": "産出額",
+          "unit": "100万円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "(E019-27-008)漁業種類",
+      "valueCount": 44,
+      "sampleValues": [
+        {
+          "code": "020",
+          "name": "計",
+          "unit": null
+        },
+        {
+          "code": "030",
+          "name": "底びき網_遠洋底びき網",
+          "unit": null
+        },
+        {
+          "code": "060",
+          "name": "底びき網_以西底びき網",
+          "unit": null
+        },
+        {
+          "code": "070",
+          "name": "底びき網_沖合底びき網_１そうびき",
+          "unit": null
+        },
+        {
+          "code": "080",
+          "name": "底びき網_沖合底びき網_２そうびき",
+          "unit": null
+        },
+        {
+          "code": "090",
+          "name": "底びき網_小型底びき網_縦びき１種",
+          "unit": null
+        },
+        {
+          "code": "100",
+          "name": "底びき網_小型底びき網_縦びきその他",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "底びき網_小型底びき網_横びき",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "船びき網_ひき回し網",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "船びき網_ひき寄せ網",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "地びき網",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "まき網_大中型１そうまき網_遠洋かつお・まぐろ",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "まき網_大中型１そうまき網_近海かつお・まぐろ",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "まき網_大中型１そうまき網_その他",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "まき網_大中型２そうまき網",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "まき網_中・小型まき網_１そうまき巾着網",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "まき網_中・小型まき網_２そうまき巾着網",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "まき網_中・小型まき網_その他",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "刺網_さけ・ます流し網",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "刺網_かじき等流し網",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "刺網_その他",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "敷網_さんま棒受網",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "敷網_その他",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "定置網_大型定置網",
+          "unit": null
+        },
+        {
+          "code": "280",
+          "name": "定置網_さけ定置網",
+          "unit": null
+        },
+        {
+          "code": "290",
+          "name": "定置網_小型定置網",
+          "unit": null
+        },
+        {
+          "code": "300",
+          "name": "その他の網漁業",
+          "unit": null
+        },
+        {
+          "code": "320",
+          "name": "はえ縄_まぐろはえ縄_遠洋まぐろはえ縄",
+          "unit": null
+        },
+        {
+          "code": "330",
+          "name": "はえ縄_まぐろはえ縄_近海まぐろはえ縄",
+          "unit": null
+        },
+        {
+          "code": "340",
+          "name": "はえ縄_まぐろはえ縄_沿岸まぐろはえ縄",
+          "unit": null
+        },
+        {
+          "code": "360",
+          "name": "はえ縄_その他",
+          "unit": null
+        },
+        {
+          "code": "370",
+          "name": "はえ縄以外の釣_かつお一本釣_遠洋かつお一本釣",
+          "unit": null
+        },
+        {
+          "code": "380",
+          "name": "はえ縄以外の釣_かつお一本釣_近海かつお一本釣",
+          "unit": null
+        },
+        {
+          "code": "390",
+          "name": "はえ縄以外の釣_かつお一本釣_沿岸かつお一本釣",
+          "unit": null
+        },
+        {
+          "code": "400",
+          "name": "はえ縄以外の釣_いか釣_遠洋いか釣",
+          "unit": null
+        },
+        {
+          "code": "410",
+          "name": "はえ縄以外の釣_いか釣_近海いか釣",
+          "unit": null
+        },
+        {
+          "code": "420",
+          "name": "はえ縄以外の釣_いか釣_沿岸いか釣",
+          "unit": null
+        },
+        {
+          "code": "430",
+          "name": "はえ縄以外の釣_さば釣",
+          "unit": null
+        },
+        {
+          "code": "440",
+          "name": "はえ縄以外の釣_ひき縄釣",
+          "unit": null
+        },
+        {
+          "code": "450",
+          "name": "はえ縄以外の釣_その他の釣",
+          "unit": null
+        },
+        {
+          "code": "460",
+          "name": "潜水器漁業",
+          "unit": null
+        },
+        {
+          "code": "470",
+          "name": "採貝",
+          "unit": null
+        },
+        {
+          "code": "480",
+          "name": "採藻",
+          "unit": null
+        },
+        {
+          "code": "490",
+          "name": "その他の漁業",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "(E019-27-3)都道府県・支庁・大海区",
+      "valueCount": 77,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        },
+        {
+          "code": "N0002",
+          "name": "北海道太平洋北区",
+          "unit": null
+        },
+        {
+          "code": "N0003",
+          "name": "太平洋北区",
+          "unit": null
+        },
+        {
+          "code": "N0004",
+          "name": "太平洋中区",
+          "unit": null
+        },
+        {
+          "code": "N0005",
+          "name": "太平洋南区",
+          "unit": null
+        },
+        {
+          "code": "N0006",
+          "name": "北海道日本海北区",
+          "unit": null
+        },
+        {
+          "code": "N0007",
+          "name": "日本海北区",
+          "unit": null
+        },
+        {
+          "code": "N0008",
+          "name": "日本海西区",
+          "unit": null
+        },
+        {
+          "code": "N0009",
+          "name": "東シナ海区",
+          "unit": null
+        },
+        {
+          "code": "N0010",
+          "name": "瀬戸内海区",
+          "unit": null
+        },
+        {
+          "code": "B0101",
+          "name": "宗谷",
+          "unit": null
+        },
+        {
+          "code": "B0102",
+          "name": "網走",
+          "unit": null
+        },
+        {
+          "code": "B0103",
+          "name": "根室",
+          "unit": null
+        },
+        {
+          "code": "B0104",
+          "name": "釧路",
+          "unit": null
+        },
+        {
+          "code": "B0105",
+          "name": "十勝",
+          "unit": null
+        },
+        {
+          "code": "B0106",
+          "name": "日高",
+          "unit": null
+        },
+        {
+          "code": "B0107",
+          "name": "胆振",
+          "unit": null
+        },
+        {
+          "code": "B0108",
+          "name": "渡島",
+          "unit": null
+        },
+        {
+          "code": "B0109",
+          "name": "留萌",
+          "unit": null
+        },
+        {
+          "code": "B0110",
+          "name": "石狩",
+          "unit": null
+        },
+        {
+          "code": "B0111",
+          "name": "後志",
+          "unit": null
+        },
+        {
+          "code": "B0112",
+          "name": "檜山",
+          "unit": null
+        },
+        {
+          "code": "N0011",
+          "name": "青森(太北)",
+          "unit": null
+        },
+        {
+          "code": "N0012",
+          "name": "青森(日北)",
+          "unit": null
+        },
+        {
+          "code": "N0013",
+          "name": "兵庫(日西)",
+          "unit": null
+        },
+        {
+          "code": "N0014",
+          "name": "兵庫(瀬戸)",
+          "unit": null
+        },
+        {
+          "code": "N0015",
+          "name": "和歌山(太南)",
+          "unit": null
+        },
+        {
+          "code": "N0016",
+          "name": "和歌山(瀬戸)",
+          "unit": null
+        },
+        {
+          "code": "N0017",
+          "name": "山口(東シ)",
+          "unit": null
+        },
+        {
+          "code": "N0018",
+          "name": "山口(瀬戸)",
+          "unit": null
+        },
+        {
+          "code": "N0019",
+          "name": "徳島(太南)",
+          "unit": null
+        },
+        {
+          "code": "N0020",
+          "name": "徳島(瀬戸)",
+          "unit": null
+        },
+        {
+          "code": "N0021",
+          "name": "愛媛(太南)",
+          "unit": null
+        },
+        {
+          "code": "N0022",
+          "name": "愛媛(瀬戸)",
+          "unit": null
+        },
+        {
+          "code": "N0023",
+          "name": "福岡(東シ)",
+          "unit": null
+        },
+        {
+          "code": "N0024",
+          "name": "福岡(瀬戸)",
+          "unit": null
+        },
+        {
+          "code": "N0025",
+          "name": "大分(太南)",
+          "unit": null
+        },
+        {
+          "code": "N0026",
+          "name": "大分(瀬戸)",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "(E019-27-2)年次",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "2006000000",
+          "name": "2006年",
+          "unit": null
+        },
+        {
+          "code": "2005000000",
+          "name": "2005年",
+          "unit": null
+        },
+        {
+          "code": "2004000000",
+          "name": "2004年",
+          "unit": null
+        },
+        {
+          "code": "2003000000",
+          "name": "2003年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

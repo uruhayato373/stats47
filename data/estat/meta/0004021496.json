@@ -1,0 +1,656 @@
+{
+  "statsDataId": "0004021496",
+  "title": "借家の家賃 世帯の型(34区分)別住宅の１か月当たり家賃(高齢夫婦のいる世帯、65歳以上の者のみの世帯―特掲)(借家に居住する主世帯)－全国、都道府県、21大都市",
+  "dimensions": [
+    {
+      "id": "tab",
+      "name": "表章項目",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "41-2023",
+          "name": "住宅の１か月当たり家賃",
+          "unit": "円"
+        }
+      ]
+    },
+    {
+      "id": "cat01",
+      "name": "世帯の型",
+      "valueCount": 50,
+      "sampleValues": [
+        {
+          "code": "0",
+          "name": "総数",
+          "unit": null
+        },
+        {
+          "code": "1",
+          "name": "１人世帯",
+          "unit": null
+        },
+        {
+          "code": "11",
+          "name": "65歳未満の単身",
+          "unit": null
+        },
+        {
+          "code": "111",
+          "name": "30歳未満の単身",
+          "unit": null
+        },
+        {
+          "code": "112",
+          "name": "30～64歳の単身",
+          "unit": null
+        },
+        {
+          "code": "12",
+          "name": "65歳以上の単身",
+          "unit": null
+        },
+        {
+          "code": "121",
+          "name": "うち75歳以上の単身",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "２人世帯",
+          "unit": null
+        },
+        {
+          "code": "21",
+          "name": "夫婦のみ",
+          "unit": null
+        },
+        {
+          "code": "211",
+          "name": "高齢夫婦",
+          "unit": null
+        },
+        {
+          "code": "212",
+          "name": "その他（夫婦のみ）",
+          "unit": null
+        },
+        {
+          "code": "22",
+          "name": "その他（２人世帯）",
+          "unit": null
+        },
+        {
+          "code": "2R2",
+          "name": "（再掲）65歳以上の者のみの世帯（２人世帯）",
+          "unit": null
+        },
+        {
+          "code": "3",
+          "name": "３人世帯",
+          "unit": null
+        },
+        {
+          "code": "31",
+          "name": "夫婦と３歳未満の者（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "32",
+          "name": "夫婦と３～５歳の者（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "33",
+          "name": "夫婦と６～９歳の者（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "34",
+          "name": "夫婦と10～17歳の者（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "35",
+          "name": "夫婦と18～24歳の者（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "36",
+          "name": "夫婦と25歳以上の者（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "37",
+          "name": "その他（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "3R1",
+          "name": "（再掲）高齢夫婦のいる世帯（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "3R2",
+          "name": "（再掲）65歳以上の者のみの世帯（３人世帯）",
+          "unit": null
+        },
+        {
+          "code": "4",
+          "name": "４人世帯",
+          "unit": null
+        },
+        {
+          "code": "41",
+          "name": "夫婦と３歳未満の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "42",
+          "name": "夫婦と３～５歳の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "43",
+          "name": "夫婦と６～９歳の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "44",
+          "name": "夫婦と10～17歳の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "45",
+          "name": "夫婦と18～24歳の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "46",
+          "name": "夫婦と25歳以上の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "47",
+          "name": "夫婦と18歳未満及び65歳以上の者（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "48",
+          "name": "その他（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "4R1",
+          "name": "（再掲）高齢夫婦のいる世帯（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "4R2",
+          "name": "（再掲）65歳以上の者のみの世帯（４人世帯）",
+          "unit": null
+        },
+        {
+          "code": "5",
+          "name": "５人世帯",
+          "unit": null
+        },
+        {
+          "code": "51",
+          "name": "夫婦と６歳未満の者（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "52",
+          "name": "夫婦と６～９歳の者（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "53",
+          "name": "夫婦と10～17歳の者（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "54",
+          "name": "夫婦と18～24歳の者（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "55",
+          "name": "夫婦と25歳以上の者（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "56",
+          "name": "夫婦と18歳未満及び65歳以上の者（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "57",
+          "name": "その他（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "5R1",
+          "name": "（再掲）高齢夫婦のいる世帯（５人世帯）",
+          "unit": null
+        },
+        {
+          "code": "6",
+          "name": "６人以上の世帯",
+          "unit": null
+        },
+        {
+          "code": "61",
+          "name": "夫婦と18歳未満の者（６人以上の世帯）",
+          "unit": null
+        },
+        {
+          "code": "62",
+          "name": "夫婦と18～24歳の者（６人以上の世帯）",
+          "unit": null
+        },
+        {
+          "code": "63",
+          "name": "夫婦と25歳以上の者（６人以上の世帯）",
+          "unit": null
+        },
+        {
+          "code": "64",
+          "name": "夫婦と18歳未満及び65歳以上の者（６人以上の世帯）",
+          "unit": null
+        },
+        {
+          "code": "65",
+          "name": "その他（６人以上の世帯）",
+          "unit": null
+        },
+        {
+          "code": "6R1",
+          "name": "（再掲）高齢夫婦のいる世帯（６人以上の世帯）",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "住宅の家賃の平均",
+      "valueCount": 2,
+      "sampleValues": [
+        {
+          "code": "1",
+          "name": "家賃０円を含む",
+          "unit": null
+        },
+        {
+          "code": "2",
+          "name": "家賃０円を含まない",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "全国、都道府県、21大都市",
+      "valueCount": 69,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "01100",
+          "name": "札幌市",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "04100",
+          "name": "仙台市",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "11100",
+          "name": "さいたま市",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "12100",
+          "name": "千葉市",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "13100",
+          "name": "特別区部",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "14100",
+          "name": "横浜市",
+          "unit": null
+        },
+        {
+          "code": "14130",
+          "name": "川崎市",
+          "unit": null
+        },
+        {
+          "code": "14150",
+          "name": "相模原市",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "15100",
+          "name": "新潟市",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "22100",
+          "name": "静岡市",
+          "unit": null
+        },
+        {
+          "code": "22130",
+          "name": "浜松市",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "23100",
+          "name": "名古屋市",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "26100",
+          "name": "京都市",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "27100",
+          "name": "大阪市",
+          "unit": null
+        },
+        {
+          "code": "27140",
+          "name": "堺市",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "28100",
+          "name": "神戸市",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "33100",
+          "name": "岡山市",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "34100",
+          "name": "広島市",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "40100",
+          "name": "北九州市",
+          "unit": null
+        },
+        {
+          "code": "40130",
+          "name": "福岡市",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "43100",
+          "name": "熊本市",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "47000",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸",
+      "valueCount": 1,
+      "sampleValues": [
+        {
+          "code": "2023000000",
+          "name": "2023年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

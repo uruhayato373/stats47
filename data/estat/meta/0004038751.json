@@ -1,0 +1,330 @@
+{
+  "statsDataId": "0004038751",
+  "title": "第１部　都道府県別統計表 購買事業 購買品品目別供給・取扱高 購買事業合計",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(NOUKYOU1-23-2-004)地域・1組合当たり",
+      "valueCount": 58,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "1002",
+          "name": "１組合当たり",
+          "unit": null
+        },
+        {
+          "code": "1003",
+          "name": "地域_北海道",
+          "unit": null
+        },
+        {
+          "code": "1004",
+          "name": "地域_東北",
+          "unit": null
+        },
+        {
+          "code": "1005",
+          "name": "地域_関東",
+          "unit": null
+        },
+        {
+          "code": "1006",
+          "name": "地域_北陸",
+          "unit": null
+        },
+        {
+          "code": "1007",
+          "name": "地域_東海",
+          "unit": null
+        },
+        {
+          "code": "1008",
+          "name": "地域_近畿",
+          "unit": null
+        },
+        {
+          "code": "1009",
+          "name": "地域_中国・四国",
+          "unit": null
+        },
+        {
+          "code": "1010",
+          "name": "地域_九州",
+          "unit": null
+        },
+        {
+          "code": "1011",
+          "name": "地域_沖縄",
+          "unit": null
+        },
+        {
+          "code": "1012",
+          "name": "都道府県_北海道",
+          "unit": null
+        },
+        {
+          "code": "1013",
+          "name": "都道府県_青森",
+          "unit": null
+        },
+        {
+          "code": "1014",
+          "name": "都道府県_岩手",
+          "unit": null
+        },
+        {
+          "code": "1015",
+          "name": "都道府県_宮城",
+          "unit": null
+        },
+        {
+          "code": "1016",
+          "name": "都道府県_秋田",
+          "unit": null
+        },
+        {
+          "code": "1017",
+          "name": "都道府県_山形",
+          "unit": null
+        },
+        {
+          "code": "1018",
+          "name": "都道府県_福島",
+          "unit": null
+        },
+        {
+          "code": "1019",
+          "name": "都道府県_茨城",
+          "unit": null
+        },
+        {
+          "code": "1020",
+          "name": "都道府県_栃木",
+          "unit": null
+        },
+        {
+          "code": "1021",
+          "name": "都道府県_群馬",
+          "unit": null
+        },
+        {
+          "code": "1022",
+          "name": "都道府県_埼玉",
+          "unit": null
+        },
+        {
+          "code": "1023",
+          "name": "都道府県_千葉",
+          "unit": null
+        },
+        {
+          "code": "1024",
+          "name": "都道府県_東京",
+          "unit": null
+        },
+        {
+          "code": "1025",
+          "name": "都道府県_神奈川",
+          "unit": null
+        },
+        {
+          "code": "1026",
+          "name": "都道府県_山梨",
+          "unit": null
+        },
+        {
+          "code": "1027",
+          "name": "都道府県_長野",
+          "unit": null
+        },
+        {
+          "code": "1028",
+          "name": "都道府県_静岡",
+          "unit": null
+        },
+        {
+          "code": "1029",
+          "name": "都道府県_新潟",
+          "unit": null
+        },
+        {
+          "code": "1030",
+          "name": "都道府県_富山",
+          "unit": null
+        },
+        {
+          "code": "1031",
+          "name": "都道府県_石川",
+          "unit": null
+        },
+        {
+          "code": "1032",
+          "name": "都道府県_福井",
+          "unit": null
+        },
+        {
+          "code": "1033",
+          "name": "都道府県_岐阜",
+          "unit": null
+        },
+        {
+          "code": "1034",
+          "name": "都道府県_愛知",
+          "unit": null
+        },
+        {
+          "code": "1035",
+          "name": "都道府県_三重",
+          "unit": null
+        },
+        {
+          "code": "1036",
+          "name": "都道府県_滋賀",
+          "unit": null
+        },
+        {
+          "code": "1037",
+          "name": "都道府県_京都",
+          "unit": null
+        },
+        {
+          "code": "1038",
+          "name": "都道府県_大阪",
+          "unit": null
+        },
+        {
+          "code": "1039",
+          "name": "都道府県_兵庫",
+          "unit": null
+        },
+        {
+          "code": "1040",
+          "name": "都道府県_奈良",
+          "unit": null
+        },
+        {
+          "code": "1041",
+          "name": "都道府県_和歌山",
+          "unit": null
+        },
+        {
+          "code": "1042",
+          "name": "都道府県_鳥取",
+          "unit": null
+        },
+        {
+          "code": "1043",
+          "name": "都道府県_島根",
+          "unit": null
+        },
+        {
+          "code": "1044",
+          "name": "都道府県_岡山",
+          "unit": null
+        },
+        {
+          "code": "1045",
+          "name": "都道府県_広島",
+          "unit": null
+        },
+        {
+          "code": "1046",
+          "name": "都道府県_山口",
+          "unit": null
+        },
+        {
+          "code": "1047",
+          "name": "都道府県_徳島",
+          "unit": null
+        },
+        {
+          "code": "1048",
+          "name": "都道府県_香川",
+          "unit": null
+        },
+        {
+          "code": "1049",
+          "name": "都道府県_愛媛",
+          "unit": null
+        },
+        {
+          "code": "1050",
+          "name": "都道府県_高知",
+          "unit": null
+        },
+        {
+          "code": "1051",
+          "name": "都道府県_福岡",
+          "unit": null
+        },
+        {
+          "code": "1052",
+          "name": "都道府県_佐賀",
+          "unit": null
+        },
+        {
+          "code": "1053",
+          "name": "都道府県_長崎",
+          "unit": null
+        },
+        {
+          "code": "1054",
+          "name": "都道府県_熊本",
+          "unit": null
+        },
+        {
+          "code": "1055",
+          "name": "都道府県_大分",
+          "unit": null
+        },
+        {
+          "code": "1056",
+          "name": "都道府県_宮崎",
+          "unit": null
+        },
+        {
+          "code": "1057",
+          "name": "都道府県_鹿児島",
+          "unit": null
+        },
+        {
+          "code": "1058",
+          "name": "都道府県_沖縄",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(NOUKYOU1-23-1-066)購買事業合計",
+      "valueCount": 4,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "当期受入高",
+          "unit": "千円"
+        },
+        {
+          "code": "1002",
+          "name": "当期受入高_系統利用",
+          "unit": "千円"
+        },
+        {
+          "code": "1003",
+          "name": "当期供給・取扱高",
+          "unit": "千円"
+        },
+        {
+          "code": "1004",
+          "name": "購買利益（購買手数料を含む）",
+          "unit": "千円"
+        }
+      ]
+    }
+  ]
+}

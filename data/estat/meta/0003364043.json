@@ -1,0 +1,651 @@
+{
+  "statsDataId": "0003364043",
+  "title": "都道府県別統計表 収穫共済　被害・支払　共済目的の種類別",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "被害・支払",
+      "valueCount": 27,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "引受戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "110",
+          "name": "引受延戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "120",
+          "name": "引受面積",
+          "unit": "ａ"
+        },
+        {
+          "code": "130",
+          "name": "園地延数",
+          "unit": "園地"
+        },
+        {
+          "code": "150",
+          "name": "基準収穫量",
+          "unit": "kg"
+        },
+        {
+          "code": "160",
+          "name": "共済限度額",
+          "unit": "円"
+        },
+        {
+          "code": "180",
+          "name": "共済金額",
+          "unit": "円"
+        },
+        {
+          "code": "190",
+          "name": "共済金支払対象_組合等数",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "共済金支払対象_戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "210",
+          "name": "共済金支払対象_延戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "220",
+          "name": "共済金支払対象_実戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "230",
+          "name": "共済金支払対象_面積",
+          "unit": "ａ"
+        },
+        {
+          "code": "240",
+          "name": "共済金支払対象_園地延数",
+          "unit": "園地"
+        },
+        {
+          "code": "250",
+          "name": "共済金支払対象_園地実数",
+          "unit": "園地"
+        },
+        {
+          "code": "270",
+          "name": "共済金支払対象_減収量",
+          "unit": "kg"
+        },
+        {
+          "code": "280",
+          "name": "共済金支払対象_共済減収金額",
+          "unit": "円"
+        },
+        {
+          "code": "300",
+          "name": "共済金",
+          "unit": "円"
+        },
+        {
+          "code": "310",
+          "name": "保険金",
+          "unit": "円"
+        },
+        {
+          "code": "320",
+          "name": "共済金負担区分_組合等負担額",
+          "unit": "円"
+        },
+        {
+          "code": "330",
+          "name": "共済金負担区分_連合会負担額",
+          "unit": "円"
+        },
+        {
+          "code": "340",
+          "name": "共済金負担区分_政府負担額（再保険金）",
+          "unit": "円"
+        },
+        {
+          "code": "350",
+          "name": "被害率_戸数（共済金支払対象_戸数/引受戸数）",
+          "unit": "％"
+        },
+        {
+          "code": "360",
+          "name": "被害率_延戸数（共済金支払対象_延戸数/引受延戸数）",
+          "unit": "％"
+        },
+        {
+          "code": "370",
+          "name": "被害率_面積（共済金支払対象_面積/引受面積）",
+          "unit": "％"
+        },
+        {
+          "code": "380",
+          "name": "被害率_園地延数（共済金支払対象_園地延数/園地延数）",
+          "unit": "％"
+        },
+        {
+          "code": "400",
+          "name": "被害率_収量（共済金支払対象_減収量/基準収穫量）",
+          "unit": "％"
+        },
+        {
+          "code": "420",
+          "name": "被害率_金額（共済金/共済金額）",
+          "unit": "％"
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "共済目的の種類別",
+      "valueCount": 16,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "うんしゅうみかん",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "なつみかん",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "いよかん",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "指定かんきつ",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "りんご",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "ぶどう",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "なし",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "もも",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "おうとう",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "びわ",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "かき",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "くり",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "うめ",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "すもも",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "キウイフルーツ",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat03",
+      "name": "引受方式",
+      "valueCount": 23,
+      "sampleValues": [
+        {
+          "code": "100",
+          "name": "合計",
+          "unit": null
+        },
+        {
+          "code": "110",
+          "name": "半相殺方式",
+          "unit": null
+        },
+        {
+          "code": "120",
+          "name": "半相殺方式_減収総合一般方式",
+          "unit": null
+        },
+        {
+          "code": "130",
+          "name": "半相殺方式_減収総合短縮方式",
+          "unit": null
+        },
+        {
+          "code": "140",
+          "name": "半相殺方式_特定危険方式",
+          "unit": null
+        },
+        {
+          "code": "150",
+          "name": "半相殺方式_特定危険方式（減収暴風雨方式）",
+          "unit": null
+        },
+        {
+          "code": "160",
+          "name": "半相殺方式_特定危険方式（減収ひょう害方式）",
+          "unit": null
+        },
+        {
+          "code": "170",
+          "name": "半相殺方式_特定危険方式（減収凍霜害方式）",
+          "unit": null
+        },
+        {
+          "code": "180",
+          "name": "半相殺方式_特定危険方式（減収暴風雨・ひょう害方式）",
+          "unit": null
+        },
+        {
+          "code": "190",
+          "name": "半相殺方式_特定危険方式（減収暴風雨・ひょう害・凍霜害方式）",
+          "unit": null
+        },
+        {
+          "code": "200",
+          "name": "全相殺方式",
+          "unit": null
+        },
+        {
+          "code": "210",
+          "name": "全相殺方式_減収総合方式",
+          "unit": null
+        },
+        {
+          "code": "220",
+          "name": "全相殺方式_品質方式",
+          "unit": null
+        },
+        {
+          "code": "230",
+          "name": "災害収入共済方式",
+          "unit": null
+        },
+        {
+          "code": "240",
+          "name": "樹園地単位方式",
+          "unit": null
+        },
+        {
+          "code": "250",
+          "name": "樹園地単位方式_減収総合一般方式",
+          "unit": null
+        },
+        {
+          "code": "260",
+          "name": "樹園地単位方式_減収総合短縮方式",
+          "unit": null
+        },
+        {
+          "code": "270",
+          "name": "樹園地単位方式_特定危険方式",
+          "unit": null
+        },
+        {
+          "code": "280",
+          "name": "樹園地単位方式_特定危険方式（減収暴風雨方式）",
+          "unit": null
+        },
+        {
+          "code": "290",
+          "name": "樹園地単位方式_特定危険方式（減収ひょう害方式）",
+          "unit": null
+        },
+        {
+          "code": "300",
+          "name": "樹園地単位方式_特定危険方式（減収凍霜害方式）",
+          "unit": null
+        },
+        {
+          "code": "310",
+          "name": "樹園地単位方式_特定危険方式（減収暴風雨・ひょう害方式）",
+          "unit": null
+        },
+        {
+          "code": "320",
+          "name": "樹園地単位方式_特定危険方式（減収暴風雨・ひょう害・凍霜害方式）",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "name": "都道府県",
+      "valueCount": 47,
+      "sampleValues": [
+        {
+          "code": "00000",
+          "name": "全国",
+          "unit": null
+        },
+        {
+          "code": "01000",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "02000",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "03000",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "04000",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "05000",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "06000",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "07000",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "08000",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "09000",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "10000",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "11000",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "12000",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "13000",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "14000",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "15000",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "16000",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "17000",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "18000",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "19000",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "20000",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "21000",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "22000",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "23000",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "24000",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "25000",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "26000",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "27000",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "28000",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "29000",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "30000",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "31000",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "32000",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "33000",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "34000",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "35000",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "36000",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "37000",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "38000",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "39000",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "40000",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "41000",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "42000",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "43000",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "44000",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "45000",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "46000",
+          "name": "鹿児島県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "time",
+      "name": "時間軸（年次）",
+      "valueCount": 9,
+      "sampleValues": [
+        {
+          "code": "2017000000",
+          "name": "2017年",
+          "unit": null
+        },
+        {
+          "code": "2016000000",
+          "name": "2016年",
+          "unit": null
+        },
+        {
+          "code": "2015000000",
+          "name": "2015年",
+          "unit": null
+        },
+        {
+          "code": "2014000000",
+          "name": "2014年",
+          "unit": null
+        },
+        {
+          "code": "2013000000",
+          "name": "2013年",
+          "unit": null
+        },
+        {
+          "code": "2012000000",
+          "name": "2012年",
+          "unit": null
+        },
+        {
+          "code": "2011000000",
+          "name": "2011年",
+          "unit": null
+        },
+        {
+          "code": "2010000000",
+          "name": "2010年",
+          "unit": null
+        },
+        {
+          "code": "2009000000",
+          "name": "2009年",
+          "unit": null
+        }
+      ]
+    }
+  ]
+}

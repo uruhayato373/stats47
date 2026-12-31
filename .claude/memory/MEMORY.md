@@ -37,7 +37,8 @@
 - [r2-write pending replaced](feedback_r2_write_pending_replaced.md)・[data refresh cancel mismatch](feedback_data_refresh_cancel_mismatch.md) — r2-write の待機は 1 本だけ / 同期中に止めると画面が空。監査と再実行
 - [check ci job scope](feedback_check_ci_job_scope_before_launch.md)・[sync snapshots checks out main](feedback_sync_snapshots_checks_out_main.md) — 長い CI は起動前に範囲と所要を確認 / sync-snapshots は main を checkout する
 - [sync-snapshots task names](feedback_sync_snapshots_task_names.md)・[snapshot gap audit first](feedback_snapshot_gap_audit_first.md) — カテゴリ一覧は only=master / 欠落に見えたら生成側の関数で 1 件確かめる
-- [local r2 overlay](feedback_local_r2_overlay_for_generated_snapshots.md)・[estat expansion pipeline](project_estat_expansion_pipeline_2026_07.md) — 手元生成 snapshot は r2-overlay-server で見る / e-Stat 全展開は不可能。需要ファースト
+- [local r2 overlay](feedback_local_r2_overlay_for_generated_snapshots.md)・[estat expansion pipeline](project_estat_expansion_pipeline_2026_07.md) — 手元生成 snapshot は r2-overlay-server で見る / 2026-07 時点の実数と SSDS の列挙
+- [estat old tables expansion](project_estat_old_tables_expansion_2026_12.md) — 古い表まで全採否し約 1.9 万件へ (2026-12-31)。429・登録年の誤り・束の上限・名前で県を読む軸
 - [estat backfill lessons](project_estat_backfill_lessons.md)・[estat wage survey](reference_estat_wage_survey.md) — backfill は UPSERT（他ソース年度を消さない） / 賃金構造基本統計の表構造と登録キー
 - [kakei expansion gotchas](project_kakei_expansion_pipeline_gotchas.md)・[kakei marketing book](project_kakei_marketing_book_pipeline.md) — 家計調査の地域コード写像・export の罠・市別の長い系列の比べ方 / 家計調査の本を全ページ解決・企画台帳
 - [lens belongs to survey](feedback_lens_belongs_to_survey.md)・[survey linkage ssot](project_survey_linkage_ssot.md) — 切り口は本でなく調査の持ち物 / ranking↔調査の紐付けの正本

@@ -1,0 +1,295 @@
+{
+  "statsDataId": "0004043468",
+  "title": "都道府県別統計表 事故 合計",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(R013-r02-2-003)年度及び都道府県",
+      "valueCount": 48,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "2020年",
+          "unit": null
+        },
+        {
+          "code": "1002",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "1003",
+          "name": "青森県",
+          "unit": null
+        },
+        {
+          "code": "1004",
+          "name": "岩手県",
+          "unit": null
+        },
+        {
+          "code": "1005",
+          "name": "宮城県",
+          "unit": null
+        },
+        {
+          "code": "1006",
+          "name": "秋田県",
+          "unit": null
+        },
+        {
+          "code": "1007",
+          "name": "山形県",
+          "unit": null
+        },
+        {
+          "code": "1008",
+          "name": "福島県",
+          "unit": null
+        },
+        {
+          "code": "1009",
+          "name": "茨城県",
+          "unit": null
+        },
+        {
+          "code": "1010",
+          "name": "栃木県",
+          "unit": null
+        },
+        {
+          "code": "1011",
+          "name": "群馬県",
+          "unit": null
+        },
+        {
+          "code": "1012",
+          "name": "埼玉県",
+          "unit": null
+        },
+        {
+          "code": "1013",
+          "name": "千葉県",
+          "unit": null
+        },
+        {
+          "code": "1014",
+          "name": "東京都",
+          "unit": null
+        },
+        {
+          "code": "1015",
+          "name": "神奈川県",
+          "unit": null
+        },
+        {
+          "code": "1016",
+          "name": "新潟県",
+          "unit": null
+        },
+        {
+          "code": "1017",
+          "name": "富山県",
+          "unit": null
+        },
+        {
+          "code": "1018",
+          "name": "石川県",
+          "unit": null
+        },
+        {
+          "code": "1019",
+          "name": "福井県",
+          "unit": null
+        },
+        {
+          "code": "1020",
+          "name": "山梨県",
+          "unit": null
+        },
+        {
+          "code": "1021",
+          "name": "長野県",
+          "unit": null
+        },
+        {
+          "code": "1022",
+          "name": "岐阜県",
+          "unit": null
+        },
+        {
+          "code": "1023",
+          "name": "静岡県",
+          "unit": null
+        },
+        {
+          "code": "1024",
+          "name": "愛知県",
+          "unit": null
+        },
+        {
+          "code": "1025",
+          "name": "三重県",
+          "unit": null
+        },
+        {
+          "code": "1026",
+          "name": "滋賀県",
+          "unit": null
+        },
+        {
+          "code": "1027",
+          "name": "京都府",
+          "unit": null
+        },
+        {
+          "code": "1028",
+          "name": "大阪府",
+          "unit": null
+        },
+        {
+          "code": "1029",
+          "name": "兵庫県",
+          "unit": null
+        },
+        {
+          "code": "1030",
+          "name": "奈良県",
+          "unit": null
+        },
+        {
+          "code": "1031",
+          "name": "和歌山県",
+          "unit": null
+        },
+        {
+          "code": "1032",
+          "name": "鳥取県",
+          "unit": null
+        },
+        {
+          "code": "1033",
+          "name": "島根県",
+          "unit": null
+        },
+        {
+          "code": "1034",
+          "name": "岡山県",
+          "unit": null
+        },
+        {
+          "code": "1035",
+          "name": "広島県",
+          "unit": null
+        },
+        {
+          "code": "1036",
+          "name": "山口県",
+          "unit": null
+        },
+        {
+          "code": "1037",
+          "name": "徳島県",
+          "unit": null
+        },
+        {
+          "code": "1038",
+          "name": "香川県",
+          "unit": null
+        },
+        {
+          "code": "1039",
+          "name": "愛媛県",
+          "unit": null
+        },
+        {
+          "code": "1040",
+          "name": "高知県",
+          "unit": null
+        },
+        {
+          "code": "1041",
+          "name": "福岡県",
+          "unit": null
+        },
+        {
+          "code": "1042",
+          "name": "佐賀県",
+          "unit": null
+        },
+        {
+          "code": "1043",
+          "name": "長崎県",
+          "unit": null
+        },
+        {
+          "code": "1044",
+          "name": "熊本県",
+          "unit": null
+        },
+        {
+          "code": "1045",
+          "name": "大分県",
+          "unit": null
+        },
+        {
+          "code": "1046",
+          "name": "宮崎県",
+          "unit": null
+        },
+        {
+          "code": "1047",
+          "name": "鹿児島県",
+          "unit": null
+        },
+        {
+          "code": "1048",
+          "name": "沖縄県",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(R013-r02-1-014)事故合計",
+      "valueCount": 7,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "死亡廃用共済_頭数",
+          "unit": "頭"
+        },
+        {
+          "code": "1002",
+          "name": "死亡廃用共済_共済金",
+          "unit": "円"
+        },
+        {
+          "code": "1003",
+          "name": "死亡廃用共済_保険金",
+          "unit": "円"
+        },
+        {
+          "code": "1004",
+          "name": "疾病傷害共済_件数",
+          "unit": "件"
+        },
+        {
+          "code": "1005",
+          "name": "疾病傷害共済_共済金",
+          "unit": "円"
+        },
+        {
+          "code": "1006",
+          "name": "疾病傷害共済_保険金",
+          "unit": "円"
+        },
+        {
+          "code": "1007",
+          "name": "再保険金",
+          "unit": "円"
+        }
+      ]
+    }
+  ]
+}
