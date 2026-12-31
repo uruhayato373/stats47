@@ -923,7 +923,7 @@
     },
     {
       "metricKey": "average-time-media-not-employed-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-media-not-employed-female",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "sources": [
         {
@@ -6057,7 +6057,7 @@
     },
     {
       "metricKey": "day-trip-participation-rate-age-10-over",
-      "pageId": null,
+      "pageId": "ranking:day-trip-participation-rate-age-10-over",
       "title": "行楽行動者率",
       "sources": [
         {
@@ -6134,7 +6134,7 @@
     },
     {
       "metricKey": "deaths-age-10-14",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-10-14",
       "title": "死亡数",
       "sources": [
         {
@@ -13820,7 +13820,7 @@
     },
     {
       "metricKey": "job-leavers-male",
-      "pageId": null,
+      "pageId": "ranking:job-leavers-male",
       "title": "男性の離職者数",
       "sources": [
         {
@@ -13999,7 +13999,7 @@
     },
     {
       "metricKey": "junior-college-graduates-hired-male",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduates-hired-male",
       "title": "男性の短期大学卒業者のうち就職者数",
       "sources": [
         {

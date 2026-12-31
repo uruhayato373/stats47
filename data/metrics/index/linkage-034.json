@@ -1650,7 +1650,7 @@
     },
     {
       "metricKey": "average-time-commuting-age-15-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-commuting-age-15-over-male",
       "title": "通勤・通学の平均時間",
       "sources": [
         {
@@ -1682,7 +1682,7 @@
     },
     {
       "metricKey": "average-time-moving-excluding-commuting-age-15-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-moving-excluding-commuting-age-15-over-male",
       "title": "移動の平均時間",
       "sources": [
         {
@@ -2786,7 +2786,7 @@
     },
     {
       "metricKey": "beef-japanese-cow-count",
-      "pageId": null,
+      "pageId": "ranking:beef-japanese-cow-count",
       "title": "肉用種のめす牛の頭数",
       "sources": [
         {
@@ -5320,7 +5320,7 @@
     },
     {
       "metricKey": "chrysanthemum-potted-shipment",
-      "pageId": null,
+      "pageId": "ranking:chrysanthemum-potted-shipment",
       "title": "鉢植えのきくの出荷量",
       "sources": [
         {
@@ -5492,7 +5492,7 @@
     },
     {
       "metricKey": "cineraria-potted-shipment",
-      "pageId": null,
+      "pageId": "ranking:cineraria-potted-shipment",
       "title": "シネラリア(鉢植え)の出荷量",
       "sources": [
         {
@@ -7039,7 +7039,7 @@
     },
     {
       "metricKey": "dairy-calved-cow-count",
-      "pageId": null,
+      "pageId": "ranking:dairy-calved-cow-count",
       "title": "子を産んだことのある乳牛の頭数",
       "sources": [
         {
@@ -7074,7 +7074,7 @@
     },
     {
       "metricKey": "dairy-cattle-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:dairy-cattle-farm-entity-count",
       "title": "乳牛を飼う農業経営体の数",
       "sources": [
         {
@@ -7336,7 +7336,7 @@
     },
     {
       "metricKey": "deaths-age-50-54",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-50-54",
       "title": "死亡数",
       "sources": [
         {
@@ -7368,7 +7368,7 @@
     },
     {
       "metricKey": "deaths-age-60-64-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-60-64-female",
       "title": "死亡数",
       "sources": [
         {
@@ -10040,7 +10040,7 @@
     },
     {
       "metricKey": "employees-temporary-employment-female",
-      "pageId": null,
+      "pageId": "ranking:employees-temporary-employment-female",
       "title": "雇用者数",
       "sources": [
         {
@@ -11039,7 +11039,7 @@
     },
     {
       "metricKey": "final-education-population-all-graduates-age-40-49-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-all-graduates-age-40-49-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -11071,7 +11071,7 @@
     },
     {
       "metricKey": "final-education-population-compulsory-age-60-over-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-compulsory-age-60-over-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -11103,7 +11103,7 @@
     },
     {
       "metricKey": "final-education-population-compulsory-age-60-over-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-compulsory-age-60-over-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -12668,7 +12668,7 @@
     },
     {
       "metricKey": "forage-oat-planted-area",
-      "pageId": null,
+      "pageId": "ranking:forage-oat-planted-area",
       "title": "青刈りえん麦の作付面積",
       "sources": [
         {
@@ -12770,7 +12770,7 @@
     },
     {
       "metricKey": "foreign-population-usa-female",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-usa-female",
       "title": "外国人人口",
       "sources": [
         {
@@ -12802,7 +12802,7 @@
     },
     {
       "metricKey": "forestry-temporary-employee-person-days",
-      "pageId": null,
+      "pageId": "ranking:forestry-temporary-employee-person-days",
       "title": "林業の臨時雇いが働いた延べ日数",
       "sources": [
         {
@@ -17920,7 +17920,7 @@
     },
     {
       "metricKey": "junior-college-teachers-male",
-      "pageId": null,
+      "pageId": "ranking:junior-college-teachers-male",
       "title": "短期大学教員数",
       "sources": [
         {
@@ -17952,7 +17952,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-entering-vocational-school-male",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-entering-vocational-school-male",
       "title": "男性の中学校卒業者のうち専修学校等入学者数",
       "sources": [
         {

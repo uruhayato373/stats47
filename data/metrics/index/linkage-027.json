@@ -5310,7 +5310,7 @@
     },
     {
       "metricKey": "deaths-age-25-29-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-25-29-male",
       "title": "死亡数",
       "sources": [
         {
@@ -5389,7 +5389,7 @@
     },
     {
       "metricKey": "deaths-cerebrovascular-disease-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-cerebrovascular-disease-male",
       "title": "脳血管疾患による死亡者数",
       "sources": [
         {
@@ -7138,7 +7138,7 @@
     },
     {
       "metricKey": "employed-persons-agriculture-upto2005-male",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-agriculture-upto2005-male",
       "title": "就業者数",
       "sources": [
         {
@@ -7997,7 +7997,7 @@
     },
     {
       "metricKey": "farm-entity-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-worker-average-age",
       "title": "農業に年60日以上働く人の平均年齢",
       "sources": [
         {
@@ -8218,7 +8218,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-60-over-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-60-over-female",
       "title": "最終学歴人口",
       "sources": [
         {

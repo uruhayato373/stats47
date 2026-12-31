@@ -2084,7 +2084,7 @@
     },
     {
       "metricKey": "average-time-primary-activities-age-10-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-primary-activities-age-10-over-female",
       "title": "1次活動の平均時間",
       "sources": [
         {
@@ -2116,7 +2116,7 @@
     },
     {
       "metricKey": "average-time-secondary-activities-not-employed-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-secondary-activities-not-employed-male",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -6945,7 +6945,7 @@
     },
     {
       "metricKey": "farm-permanent-employee-person-days",
-      "pageId": null,
+      "pageId": "ranking:farm-permanent-employee-person-days",
       "title": "農業の常雇いが働いた延べ日数",
       "sources": [
         {
@@ -7221,7 +7221,7 @@
     },
     {
       "metricKey": "final-education-population-all-graduates-age-30-39-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-all-graduates-age-30-39-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -9636,7 +9636,7 @@
     },
     {
       "metricKey": "high-school-students-private-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-private-male",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -12201,7 +12201,7 @@
     },
     {
       "metricKey": "junior-college-students-private-female",
-      "pageId": null,
+      "pageId": "ranking:junior-college-students-private-female",
       "title": "短期大学学生数",
       "sources": [
         {

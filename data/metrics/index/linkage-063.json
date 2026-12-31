@@ -486,7 +486,7 @@
     },
     {
       "metricKey": "apple-orchard-area",
-      "pageId": null,
+      "pageId": "ranking:apple-orchard-area",
       "title": "りんごの栽培面積",
       "sources": [
         {
@@ -666,7 +666,7 @@
     },
     {
       "metricKey": "average-time-shopping-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-shopping-age-15-over-female",
       "title": "買い物の平均時間",
       "sources": [
         {
@@ -2393,7 +2393,7 @@
     },
     {
       "metricKey": "commuters-from-other-municipalities-female",
-      "pageId": null,
+      "pageId": "ranking:commuters-from-other-municipalities-female",
       "title": "女性の他市区町村からの通勤者数",
       "sources": [
         {
@@ -3275,7 +3275,7 @@
     },
     {
       "metricKey": "dairy-helper-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:dairy-helper-farm-entity-count",
       "title": "酪農ヘルパーをする農業経営体の数",
       "sources": [
         {
@@ -3378,7 +3378,7 @@
     },
     {
       "metricKey": "deaths-hypertensive-diseases-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-hypertensive-diseases-female",
       "title": "高血圧性疾患による死亡者数",
       "sources": [
         {
@@ -3457,7 +3457,7 @@
     },
     {
       "metricKey": "deaths-lifestyle-diseases-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-lifestyle-diseases-male",
       "title": "生活習慣病による死亡者数",
       "sources": [
         {
@@ -5062,7 +5062,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-60-over",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-60-over",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5809,7 +5809,7 @@
     },
     {
       "metricKey": "forestry-own-forest-log-production-volume",
-      "pageId": null,
+      "pageId": "ranking:forestry-own-forest-log-production-volume",
       "title": "自分の山から生産した丸太の量",
       "sources": [
         {

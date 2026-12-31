@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 521,
+    "count": 675,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 1030,
+    "count": 1122,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -180,7 +180,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 1914,
+    "count": 2020,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -271,7 +271,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 916,
+    "count": 919,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -318,7 +318,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 2666,
+    "count": 2669,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -496,7 +496,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 1366,
+    "count": 1527,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -593,7 +593,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 583,
+    "count": 585,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -640,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1737,
+    "count": 1758,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -734,7 +734,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 448,
+    "count": 454,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",

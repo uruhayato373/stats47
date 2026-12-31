@@ -1556,7 +1556,7 @@
     },
     {
       "metricKey": "average-time-childcare-not-employed-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-childcare-not-employed-male",
       "title": "育児の平均時間",
       "sources": [
         {
@@ -6909,7 +6909,7 @@
     },
     {
       "metricKey": "deaths-respiratory-diseases-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-respiratory-diseases-female",
       "title": "女性の呼吸器系の疾患による死亡者数",
       "sources": [
         {
@@ -9329,7 +9329,7 @@
     },
     {
       "metricKey": "farm-entity-tourist-farm-count",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-tourist-farm-count",
       "title": "観光農園を営む農業経営体の数",
       "sources": [
         {
@@ -9891,7 +9891,7 @@
     },
     {
       "metricKey": "final-education-population-compulsory-age-15-19",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-compulsory-age-15-19",
       "title": "最終学歴人口",
       "sources": [
         {

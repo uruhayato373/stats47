@@ -527,7 +527,7 @@
       "key": "barley-harvest-volume",
       "title": "大麦の収穫量",
       "href": "/ranking/barley-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:barley-planted-area",
@@ -535,7 +535,7 @@
       "key": "barley-planted-area",
       "title": "大麦の作付面積",
       "href": "/ranking/barley-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:barley-yield-per-10a",
@@ -543,7 +543,7 @@
       "key": "barley-yield-per-10a",
       "title": "大麦の10a当たり収量",
       "href": "/ranking/barley-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:barrier-free-housing-rate",
@@ -1159,7 +1159,7 @@
       "key": "beef-carcass-production",
       "title": "牛肉(枝肉)の生産量",
       "href": "/ranking/beef-carcass-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-cattle-agricultural-output-value",
@@ -1199,7 +1199,7 @@
       "key": "beef-cattle-farm-entity-count",
       "title": "肉用牛を飼う農業経営体の数",
       "href": "/ranking/beef-cattle-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-cattle-head-count-census",
@@ -1207,7 +1207,7 @@
       "key": "beef-cattle-head-count-census",
       "title": "農業経営体が飼う肉用牛の頭数",
       "href": "/ranking/beef-cattle-head-count-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-cattle-holdings",
@@ -1287,7 +1287,7 @@
       "key": "beef-dairy-breed-cattle-count",
       "title": "肉用に飼う乳用種の牛の頭数",
       "href": "/ranking/beef-dairy-breed-cattle-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-dairy-breed-farm-count",
@@ -1295,7 +1295,7 @@
       "key": "beef-dairy-breed-farm-count",
       "title": "乳用種の牛を肉用に飼う農家の数",
       "href": "/ranking/beef-dairy-breed-farm-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-dairy-breed-share",
@@ -1423,7 +1423,7 @@
       "key": "beef-japanese-bull-steer-count",
       "title": "肉用種のおす牛の頭数",
       "href": "/ranking/beef-japanese-bull-steer-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-japanese-calf-births",
@@ -1439,7 +1439,7 @@
       "key": "beef-japanese-cow-count",
       "title": "肉用種のめす牛の頭数",
       "href": "/ranking/beef-japanese-cow-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:beef-shoulder-price",
@@ -2071,7 +2071,7 @@
       "key": "births-age-15-19",
       "title": "出生数",
       "href": "/ranking/births-age-15-19",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-age-20-24",
@@ -2079,7 +2079,7 @@
       "key": "births-age-20-24",
       "title": "出生数",
       "href": "/ranking/births-age-20-24",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-age-25-29",
@@ -2087,7 +2087,7 @@
       "key": "births-age-25-29",
       "title": "出生数",
       "href": "/ranking/births-age-25-29",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-age-30-34",
@@ -2095,7 +2095,7 @@
       "key": "births-age-30-34",
       "title": "出生数",
       "href": "/ranking/births-age-30-34",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-age-35-39",
@@ -2103,7 +2103,7 @@
       "key": "births-age-35-39",
       "title": "出生数",
       "href": "/ranking/births-age-35-39",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-age-40-44",
@@ -2111,7 +2111,7 @@
       "key": "births-age-40-44",
       "title": "出生数",
       "href": "/ranking/births-age-40-44",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-age-45-49",
@@ -2119,7 +2119,7 @@
       "key": "births-age-45-49",
       "title": "出生数",
       "href": "/ranking/births-age-45-49",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:births-female",
@@ -3799,7 +3799,7 @@
       "key": "broiler-count-distribution-survey",
       "title": "ブロイラーの飼養羽数",
       "href": "/ranking/broiler-count-distribution-survey",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broiler-farm-count-distribution-survey",
@@ -3807,7 +3807,7 @@
       "key": "broiler-farm-count-distribution-survey",
       "title": "ブロイラーの飼養戸数",
       "href": "/ranking/broiler-farm-count-distribution-survey",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broiler-holdings",
@@ -3839,7 +3839,7 @@
       "key": "broiler-meat-production",
       "title": "ブロイラーの鶏肉の生産量",
       "href": "/ranking/broiler-meat-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broiler-processed-count",
@@ -3855,7 +3855,7 @@
       "key": "broiler-processed-weight",
       "title": "ブロイラーの処理量",
       "href": "/ranking/broiler-processed-weight",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broiler-share-of-agricultural-output",
@@ -3879,7 +3879,7 @@
       "key": "broiler-shipment-head-count-census",
       "title": "農業経営体が出荷したブロイラーの羽数",
       "href": "/ranking/broiler-shipment-head-count-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broiler-shipment-weight",
@@ -3887,7 +3887,7 @@
       "key": "broiler-shipment-weight",
       "title": "ブロイラーの出荷量",
       "href": "/ranking/broiler-shipment-weight",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broiler-shipping-farm-entity-count",
@@ -3895,7 +3895,7 @@
       "key": "broiler-shipping-farm-entity-count",
       "title": "ブロイラーを出荷した農業経営体の数",
       "href": "/ranking/broiler-shipping-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:broilers-per-farm",

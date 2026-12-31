@@ -1011,7 +1011,7 @@
     },
     {
       "metricKey": "average-time-personal-care-age-15-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-personal-care-age-15-over-male",
       "title": "身の回りの用事の平均時間",
       "sources": [
         {
@@ -5717,7 +5717,7 @@
     },
     {
       "metricKey": "deaths-age-45-49-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-45-49-female",
       "title": "死亡数",
       "sources": [
         {
@@ -5749,7 +5749,7 @@
     },
     {
       "metricKey": "deaths-age-50-54-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-50-54-male",
       "title": "死亡数",
       "sources": [
         {
@@ -6887,7 +6887,7 @@
     },
     {
       "metricKey": "education-attainment-junior-college-male",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-junior-college-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -7808,7 +7808,7 @@
     },
     {
       "metricKey": "enrolled-in-school-population-male",
-      "pageId": null,
+      "pageId": "ranking:enrolled-in-school-population-male",
       "title": "在学者数",
       "sources": [
         {
@@ -8506,7 +8506,7 @@
     },
     {
       "metricKey": "farm-women-member-share",
-      "pageId": null,
+      "pageId": "ranking:farm-women-member-share",
       "title": "農業経営体の世帯員や役員に占める女性の割合",
       "sources": [
         {
@@ -10625,7 +10625,7 @@
     },
     {
       "metricKey": "high-school-graduates-homemaker-overseas-or-undecided-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-homemaker-overseas-or-undecided-male",
       "title": "男性の高等学校卒業者のうち家事手伝い・外国の大学入学者・進路未定者数",
       "sources": [
         {
@@ -10701,7 +10701,7 @@
     },
     {
       "metricKey": "high-school-students-daytime-course-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-daytime-course-male",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -10733,7 +10733,7 @@
     },
     {
       "metricKey": "high-school-students-part-time-course-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-part-time-course-male",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -10899,7 +10899,7 @@
     },
     {
       "metricKey": "horse-carcass-production",
-      "pageId": null,
+      "pageId": "ranking:horse-carcass-production",
       "title": "馬肉(枝肉)の生産量",
       "sources": [
         {

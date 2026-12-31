@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "above-minimum-housing-standard-households-single-65-over",
-      "pageId": null,
+      "pageId": "ranking:above-minimum-housing-standard-households-single-65-over",
       "title": "最低居住水準以上の主世帯数",
       "sources": [
         {
@@ -161,7 +161,7 @@
     },
     {
       "metricKey": "agricultural-working-population-male",
-      "pageId": null,
+      "pageId": "ranking:agricultural-working-population-male",
       "title": "男性・販売農家の農業就業人口",
       "sources": [
         {
@@ -991,7 +991,7 @@
     },
     {
       "metricKey": "average-time-medical-care-age-15-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-medical-care-age-15-over-male",
       "title": "受診・療養の平均時間",
       "sources": [
         {
@@ -6827,7 +6827,7 @@
     },
     {
       "metricKey": "deaths-age-65-69-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-65-69-female",
       "title": "死亡数",
       "sources": [
         {
@@ -9561,7 +9561,7 @@
     },
     {
       "metricKey": "farm-entity-restaurant-count",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-restaurant-count",
       "title": "農家レストランを営む農業経営体の数",
       "sources": [
         {
@@ -10848,7 +10848,7 @@
     },
     {
       "metricKey": "final-education-population-all-graduates-age-20-29",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-all-graduates-age-20-29",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -14428,7 +14428,7 @@
     },
     {
       "metricKey": "inflow-population-from-other-prefectures-female",
-      "pageId": null,
+      "pageId": "ranking:inflow-population-from-other-prefectures-female",
       "title": "流入人口",
       "sources": [
         {

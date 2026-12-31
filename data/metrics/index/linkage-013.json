@@ -6632,7 +6632,7 @@
     },
     {
       "metricKey": "department-supermarket-sales-floor-area",
-      "pageId": null,
+      "pageId": "ranking:department-supermarket-sales-floor-area",
       "title": "百貨店とスーパーの売場面積",
       "sources": [
         {
@@ -8948,7 +8948,7 @@
     },
     {
       "metricKey": "enrolled-students-high-school-male",
-      "pageId": null,
+      "pageId": "ranking:enrolled-students-high-school-male",
       "title": "在学者数",
       "sources": [
         {
@@ -9791,7 +9791,7 @@
     },
     {
       "metricKey": "final-education-population-university-age-30-39",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-university-age-30-39",
       "title": "最終学歴人口",
       "sources": [
         {

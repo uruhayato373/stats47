@@ -934,7 +934,7 @@
     },
     {
       "metricKey": "average-time-primary-activities-age-10-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-primary-activities-age-10-over-male",
       "title": "1次活動の平均時間",
       "sources": [
         {
@@ -5516,7 +5516,7 @@
     },
     {
       "metricKey": "drinking-milk-total-production",
-      "pageId": null,
+      "pageId": "ranking:drinking-milk-total-production",
       "title": "飲用牛乳等の生産量",
       "sources": [
         {

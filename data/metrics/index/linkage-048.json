@@ -610,7 +610,7 @@
     },
     {
       "metricKey": "average-time-hobbies-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-hobbies-age-15-over-female",
       "title": "趣味・娯楽の平均時間",
       "sources": [
         {
@@ -642,7 +642,7 @@
     },
     {
       "metricKey": "average-time-tertiary-activities-not-employed-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-tertiary-activities-not-employed-female",
       "title": "3次活動の平均時間",
       "sources": [
         {
@@ -5415,7 +5415,7 @@
     },
     {
       "metricKey": "deaths-tuberculosis-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-tuberculosis-female",
       "title": "女性の結核による死亡者数",
       "sources": [
         {
@@ -8499,7 +8499,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-40-49-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-40-49-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -8531,7 +8531,7 @@
     },
     {
       "metricKey": "final-education-population-university-age-50-59",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-university-age-50-59",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -13035,7 +13035,7 @@
     },
     {
       "metricKey": "hen-egg-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:hen-egg-shipment-volume",
       "title": "鶏卵の出荷量",
       "sources": [
         {

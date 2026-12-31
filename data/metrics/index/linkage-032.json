@@ -1557,7 +1557,7 @@
     },
     {
       "metricKey": "average-time-meals-age-10-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-meals-age-10-over-male",
       "title": "食事の平均時間",
       "sources": [
         {
@@ -1589,7 +1589,7 @@
     },
     {
       "metricKey": "average-time-secondary-activities-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-secondary-activities-age-15-over-female",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -3469,7 +3469,7 @@
     },
     {
       "metricKey": "commuters-from-other-municipalities-male",
-      "pageId": null,
+      "pageId": "ranking:commuters-from-other-municipalities-male",
       "title": "男性の他市区町村からの通勤者数",
       "sources": [
         {
@@ -4732,7 +4732,7 @@
     },
     {
       "metricKey": "deaths-age-80-84-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-80-84-female",
       "title": "死亡数",
       "sources": [
         {
@@ -4764,7 +4764,7 @@
     },
     {
       "metricKey": "deaths-lifestyle-diseases-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-lifestyle-diseases-female",
       "title": "生活習慣病による死亡者数",
       "sources": [
         {
@@ -6177,7 +6177,7 @@
     },
     {
       "metricKey": "education-attainment-junior-college-female",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-junior-college-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -6297,7 +6297,7 @@
     },
     {
       "metricKey": "elderly-single-person-households-male",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-person-households-male",
       "title": "60歳以上の者1人・男性の高齢単身世帯数",
       "sources": [
         {
@@ -6681,7 +6681,7 @@
     },
     {
       "metricKey": "employees-male-census-upto2005",
-      "pageId": null,
+      "pageId": "ranking:employees-male-census-upto2005",
       "title": "雇用者数",
       "sources": [
         {
@@ -10746,7 +10746,7 @@
     },
     {
       "metricKey": "general-workers-age-45-over-upto2019",
-      "pageId": null,
+      "pageId": "ranking:general-workers-age-45-over-upto2019",
       "title": "一般労働者数",
       "sources": [
         {
