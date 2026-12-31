@@ -965,15 +965,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "入職者数"
       },
       {
-        "rankingKey": "large-company-share-of-new-hires",
-        "title": "就職・転職した人のうち大企業に入った人の割合",
-        "readerLabel": "就職・転職した人のうち大企業に入った人の割合"
-      },
-      {
         "rankingKey": "job-separation-count",
         "title": "1年間に離職した人の数",
         "readerLabel": "1年間に離職した人の数",
         "subtitle": "男女計"
+      },
+      {
+        "rankingKey": "large-company-share-of-new-hires",
+        "title": "就職・転職した人のうち大企業に入った人の割合",
+        "readerLabel": "就職・転職した人のうち大企業に入った人の割合"
       }
     ]
   },
@@ -1313,14 +1313,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "食中毒患者数"
       },
       {
-        "rankingKey": "food-poisoning-anisakis-incident-count",
-        "title": "アニサキスによる食中毒の件数",
-        "readerLabel": "アニサキスによる食中毒の件数"
+        "rankingKey": "food-poisoning-incident-count",
+        "title": "食中毒の発生件数",
+        "readerLabel": "食中毒の発生件数"
       },
       {
-        "rankingKey": "food-poisoning-anisakis-patient-count",
-        "title": "アニサキスによる食中毒の患者数",
-        "readerLabel": "アニサキスによる食中毒の患者数"
+        "rankingKey": "food-poisoning-norovirus-patient-count",
+        "title": "ノロウイルスによる食中毒の患者数",
+        "readerLabel": "ノロウイルスによる食中毒の患者数"
       }
     ]
   },
@@ -1635,16 +1635,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "就職を希望した人のうち"
       },
       {
-        "rankingKey": "high-school-graduate-job-placement-rate-female",
-        "title": "就職を希望した高校卒業者の就職率",
-        "readerLabel": "就職を希望した高校卒業者の就職率",
-        "subtitle": "女子"
-      },
-      {
         "rankingKey": "high-school-job-offer-rate-december",
         "title": "高校生の12月末の就職内定率",
         "readerLabel": "高校生の12月末の就職内定率",
         "subtitle": "男女計"
+      },
+      {
+        "rankingKey": "high-school-job-seeker-rate",
+        "title": "高校卒業予定者のうち就職を希望する人の割合",
+        "readerLabel": "高校卒業予定者のうち就職を希望する人の割合"
       }
     ]
   },
@@ -1971,9 +1970,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "日本語の指導が必要な小学生数"
       },
       {
-        "rankingKey": "japanese-instruction-students-high-school",
-        "title": "日本語の指導が必要な高校生数",
-        "readerLabel": "日本語の指導が必要な高校生数"
+        "rankingKey": "japanese-instruction-students-portuguese-speaking",
+        "title": "日本語の指導が必要なポルトガル語を母語とする児童生徒数",
+        "readerLabel": "日本語の指導が必要なポルトガル語を母語とする児童生徒数"
       }
     ]
   },
