@@ -3910,6 +3910,10 @@
         {
           "question": "一般粉じん発生施設が多い都道府県は？",
           "rankingKey": "general-dust-emission-facility-count"
+        },
+        {
+          "question": "アスベスト（石綿）の除去などの作業の届出が多い都道府県は？",
+          "rankingKey": "asbestos-removal-work-notification-count"
         }
       ],
       "caveats": [
