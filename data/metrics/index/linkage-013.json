@@ -12241,7 +12241,7 @@
     },
     {
       "metricKey": "fresh-fish-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:fresh-fish-retail-item-sales",
       "title": "鮮魚の小売販売額",
       "sources": [
         {
@@ -12281,7 +12281,7 @@
     },
     {
       "metricKey": "fresh-kikurage-production",
-      "pageId": null,
+      "pageId": "ranking:fresh-kikurage-production",
       "title": "生きくらげの生産量",
       "sources": [
         {
@@ -12385,7 +12385,7 @@
     },
     {
       "metricKey": "frozen-mackerel-production",
-      "pageId": null,
+      "pageId": "ranking:frozen-mackerel-production",
       "title": "冷凍さばの生産量",
       "sources": [
         {
@@ -12419,7 +12419,7 @@
     },
     {
       "metricKey": "full-time-type-farm-entity-share",
-      "pageId": null,
+      "pageId": "ranking:full-time-type-farm-entity-share",
       "title": "個人の農業経営体に占める主業の割合",
       "sources": [
         {
@@ -12507,7 +12507,7 @@
     },
     {
       "metricKey": "furniture-manufacturing-cash-wages",
-      "pageId": null,
+      "pageId": "ranking:furniture-manufacturing-cash-wages",
       "title": "家具・装備品製造業の現金給与総額",
       "sources": [
         {
@@ -12761,7 +12761,7 @@
     },
     {
       "metricKey": "game-facility-revenue-per-facility",
-      "pageId": null,
+      "pageId": "ranking:game-facility-revenue-per-facility",
       "title": "ジビエ処理施設1か所当たりの販売収入",
       "sources": [
         {
@@ -13624,7 +13624,7 @@
     },
     {
       "metricKey": "gini-coefficient-financial-debt",
-      "pageId": null,
+      "pageId": "ranking:gini-coefficient-financial-debt",
       "title": "借金の偏り（負債のジニ係数）",
       "sources": [
         {
@@ -13683,7 +13683,7 @@
     },
     {
       "metricKey": "glass-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:glass-manufacturing-employee-count",
       "title": "ガラス・ガラス製品製造業の従業者数",
       "sources": [
         {
@@ -13721,7 +13721,7 @@
     },
     {
       "metricKey": "grape-campbell-early-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:grape-campbell-early-shipment-volume",
       "title": "キャンベルアーリー(ぶどう)の出荷量",
       "sources": [
         {
@@ -13758,7 +13758,7 @@
     },
     {
       "metricKey": "greenhouse-damaged-share",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-damaged-share",
       "title": "被害を受けた園芸施設の棟数の割合",
       "sources": [
         {
@@ -13796,7 +13796,7 @@
     },
     {
       "metricKey": "greenhouse-installation-glass-house-count",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-installation-glass-house-count",
       "title": "ガラス温室の設置棟数",
       "sources": [
         {
@@ -13946,7 +13946,7 @@
     },
     {
       "metricKey": "hamburg-steak-dish-price",
-      "pageId": null,
+      "pageId": "ranking:hamburg-steak-dish-price",
       "title": "ハンバーグ（外食）の価格",
       "sources": [
         {
@@ -14219,7 +14219,7 @@
     },
     {
       "metricKey": "hobby-annual-days-cinema",
-      "pageId": null,
+      "pageId": "ranking:hobby-annual-days-cinema",
       "title": "映画館に行く人の映画鑑賞の年間日数",
       "sources": [
         {
@@ -14821,7 +14821,7 @@
     },
     {
       "metricKey": "home-cogeneration-system-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:home-cogeneration-system-household-ownership-rate",
       "title": "家庭用の燃料電池・発電給湯器の普及率",
       "sources": [
         {
@@ -14857,7 +14857,7 @@
     },
     {
       "metricKey": "home-pc-internet-user-rate",
-      "pageId": null,
+      "pageId": "ranking:home-pc-internet-user-rate",
       "title": "自宅のパソコンでインターネットを使う人の割合",
       "sources": [
         {
@@ -14897,7 +14897,7 @@
     },
     {
       "metricKey": "hospital-saturday-afternoon-open-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-saturday-afternoon-open-rate",
       "title": "土曜の午後も診療する病院の割合",
       "sources": [
         {
@@ -14982,7 +14982,7 @@
     },
     {
       "metricKey": "households-with-stocks-rate",
-      "pageId": null,
+      "pageId": "ranking:households-with-stocks-rate",
       "title": "株を持っている世帯の割合",
       "sources": [
         {
@@ -15049,7 +15049,7 @@
     },
     {
       "metricKey": "independent-grant-commerce-industry",
-      "pageId": null,
+      "pageId": "ranking:independent-grant-commerce-industry",
       "title": "県独自の商工関係の補助金",
       "sources": [
         {
@@ -15085,7 +15085,7 @@
     },
     {
       "metricKey": "infant-care-by-grandparents-rate",
-      "pageId": null,
+      "pageId": "ranking:infant-care-by-grandparents-rate",
       "title": "乳幼児の保育に祖父母が関わる割合",
       "sources": [
         {
@@ -15158,7 +15158,7 @@
     },
     {
       "metricKey": "information-communication-headquartered-company-count",
-      "pageId": null,
+      "pageId": "ranking:information-communication-headquartered-company-count",
       "title": "情報通信業の本社企業数",
       "sources": [
         {
@@ -15234,7 +15234,7 @@
     },
     {
       "metricKey": "integrated-school-affairs-system-rate-junior-high",
-      "pageId": null,
+      "pageId": "ranking:integrated-school-affairs-system-rate-junior-high",
       "title": "統合型校務支援システムの割合",
       "sources": [
         {
@@ -15280,7 +15280,7 @@
     },
     {
       "metricKey": "intellectual-property-concern-household-rate",
-      "pageId": null,
+      "pageId": "ranking:intellectual-property-concern-household-rate",
       "title": "知らずに知的財産権を侵害しないか不安な世帯の割合",
       "sources": [
         {
@@ -15349,7 +15349,7 @@
     },
     {
       "metricKey": "internet-use-at-school-user-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-use-at-school-user-rate",
       "title": "学校でインターネットを使う人の割合",
       "sources": [
         {
@@ -15389,7 +15389,7 @@
     },
     {
       "metricKey": "ja-female-regular-member-share",
-      "pageId": null,
+      "pageId": "ranking:ja-female-regular-member-share",
       "title": "農協の正組合員に占める女性の割合",
       "sources": [
         {

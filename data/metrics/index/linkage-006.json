@@ -9809,7 +9809,7 @@
     },
     {
       "metricKey": "formwork-carpenter-count",
-      "pageId": null,
+      "pageId": "ranking:formwork-carpenter-count",
       "title": "型枠大工の人数",
       "sources": [
         {
@@ -9920,7 +9920,7 @@
     },
     {
       "metricKey": "foundation-self-select-price",
-      "pageId": null,
+      "pageId": "ranking:foundation-self-select-price",
       "title": "セルフ向けファンデーションの価格",
       "sources": [
         {
@@ -10000,7 +10000,7 @@
     },
     {
       "metricKey": "fresh-fish-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:fresh-fish-retail-goods-seller-count",
       "title": "鮮魚を売る店の数",
       "sources": [
         {
@@ -10040,7 +10040,7 @@
     },
     {
       "metricKey": "fuel-store-sales",
-      "pageId": null,
+      "pageId": "ranking:fuel-store-sales",
       "title": "ガソリンスタンド・燃料店の年間販売額",
       "sources": [
         {
@@ -10354,7 +10354,7 @@
     },
     {
       "metricKey": "game-console-internet-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:game-console-internet-household-ownership-rate",
       "title": "ネット接続ができる家庭用ゲーム機を持つ世帯の割合",
       "sources": [
         {
@@ -10388,7 +10388,7 @@
     },
     {
       "metricKey": "game-tv-internet-user-rate",
-      "pageId": null,
+      "pageId": "ranking:game-tv-internet-user-rate",
       "title": "ゲーム機やテレビでインターネットを使う人の割合",
       "sources": [
         {
@@ -10463,7 +10463,7 @@
     },
     {
       "metricKey": "general-construction-contractor-count",
-      "pageId": null,
+      "pageId": "ranking:general-construction-contractor-count",
       "title": "総合工事業（土木・建築の全般）の建設業者数",
       "sources": [
         {
@@ -10933,7 +10933,7 @@
     },
     {
       "metricKey": "general-leasing-industrial-machine-rental-sales",
-      "pageId": null,
+      "pageId": "ranking:general-leasing-industrial-machine-rental-sales",
       "title": "総合リース業が扱う産業用機械のレンタル売上高",
       "sources": [
         {
@@ -11044,7 +11044,7 @@
     },
     {
       "metricKey": "general-restaurant-workers",
-      "pageId": null,
+      "pageId": "ranking:general-restaurant-workers",
       "title": "食堂・レストラン（専門料理店を除く）で働く人の数",
       "sources": [
         {
@@ -11132,7 +11132,7 @@
     },
     {
       "metricKey": "general-worker-scheduled-earnings-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:general-worker-scheduled-earnings-age-35-39",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "sources": [
         {
@@ -11172,7 +11172,7 @@
     },
     {
       "metricKey": "golf-range-users",
-      "pageId": null,
+      "pageId": "ranking:golf-range-users",
       "title": "ゴルフ練習場の利用者数",
       "sources": [
         {
@@ -11286,7 +11286,7 @@
     },
     {
       "metricKey": "greengrocer-sales",
-      "pageId": null,
+      "pageId": "ranking:greengrocer-sales",
       "title": "八百屋の年間販売額",
       "sources": [
         {
@@ -11347,7 +11347,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-damage-value",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-damage-value",
       "title": "園芸施設の被害額",
       "sources": [
         {
@@ -11386,7 +11386,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-greenhouse-count",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-greenhouse-count",
       "title": "園芸施設共済に加入した施設の棟数",
       "sources": [
         {
@@ -11518,7 +11518,7 @@
     },
     {
       "metricKey": "high-school-expenditure-personnel-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-expenditure-personnel-share",
       "title": "公立高校の費用に占める人件費の割合",
       "sources": [
         {
@@ -11610,7 +11610,7 @@
     },
     {
       "metricKey": "high-school-home-economics-course-student-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-home-economics-course-student-share",
       "title": "家庭科系の学科で学ぶ高校生の割合",
       "sources": [
         {
@@ -11947,7 +11947,7 @@
     },
     {
       "metricKey": "house-cleaning-worker-count",
-      "pageId": null,
+      "pageId": "ranking:house-cleaning-worker-count",
       "title": "ハウスクリーニングの仕事をする人の人数",
       "sources": [
         {
@@ -12035,7 +12035,7 @@
     },
     {
       "metricKey": "household-support-service-worker-count",
-      "pageId": null,
+      "pageId": "ranking:household-support-service-worker-count",
       "title": "家事支援サービスの仕事をする人の人数",
       "sources": [
         {
@@ -12146,7 +12146,7 @@
     },
     {
       "metricKey": "housing-allowance-admin-prefecture",
-      "pageId": null,
+      "pageId": "ranking:housing-allowance-admin-prefecture",
       "title": "一般行政職 住居手当",
       "sources": [
         {
@@ -12205,7 +12205,7 @@
     },
     {
       "metricKey": "ih-cooking-heater-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:ih-cooking-heater-household-ownership-rate",
       "title": "IHクッキングヒーターの普及率",
       "sources": [
         {
@@ -12268,7 +12268,7 @@
     },
     {
       "metricKey": "industrial-chemicals-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:industrial-chemicals-seaborne-cargo",
       "title": "化学薬品の海上出入貨物量",
       "sources": [
         {
@@ -12313,7 +12313,7 @@
     },
     {
       "metricKey": "industrial-crop-share-of-agricultural-output",
-      "pageId": null,
+      "pageId": "ranking:industrial-crop-share-of-agricultural-output",
       "title": "農業産出額に占める工芸農作物の割合",
       "sources": [
         {
@@ -12532,7 +12532,7 @@
     },
     {
       "metricKey": "industrial-water-for-cooling",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-for-cooling",
       "title": "工場の冷却や温度調節で使う水の量",
       "sources": [
         {
@@ -12696,7 +12696,7 @@
     },
     {
       "metricKey": "industry-education-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-education-scheduled-earnings",
       "title": "教育・学習支援業の月給（残業代を除く）",
       "sources": [
         {
@@ -12736,7 +12736,7 @@
     },
     {
       "metricKey": "information-continuous-employment-years",
-      "pageId": null,
+      "pageId": "ranking:information-continuous-employment-years",
       "title": "情報通信業で働く人の平均勤続年数",
       "sources": [
         {
@@ -12803,7 +12803,7 @@
     },
     {
       "metricKey": "inland-fishery-catch-ayu",
-      "pageId": null,
+      "pageId": "ranking:inland-fishery-catch-ayu",
       "title": "川や湖のあゆの漁獲量",
       "sources": [
         {
@@ -13175,7 +13175,7 @@
     },
     {
       "metricKey": "internet-addiction-concern-household-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-addiction-concern-household-rate",
       "title": "インターネット依存が不安な世帯の割合",
       "sources": [
         {

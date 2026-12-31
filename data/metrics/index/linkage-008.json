@@ -9242,7 +9242,7 @@
     },
     {
       "metricKey": "frozen-cooked-food-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:frozen-cooked-food-shipment-value",
       "title": "冷凍調理食品の出荷額",
       "sources": [
         {
@@ -9490,7 +9490,7 @@
     },
     {
       "metricKey": "frozen-fresh-seafood-production",
-      "pageId": null,
+      "pageId": "ranking:frozen-fresh-seafood-production",
       "title": "生鮮冷凍水産物の生産量",
       "sources": [
         {
@@ -9524,7 +9524,7 @@
     },
     {
       "metricKey": "funeral-handling-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:funeral-handling-establishment-count",
       "title": "葬儀を扱う冠婚葬祭業の事業所数",
       "sources": [
         {
@@ -9704,7 +9704,7 @@
     },
     {
       "metricKey": "game-pet-food-volume",
-      "pageId": null,
+      "pageId": "ranking:game-pet-food-volume",
       "title": "ペットフード向けに販売されたジビエの量",
       "sources": [
         {
@@ -9822,7 +9822,7 @@
     },
     {
       "metricKey": "gas-generator-heating-furnace-facility-count",
-      "pageId": null,
+      "pageId": "ranking:gas-generator-heating-furnace-facility-count",
       "title": "ばい煙を出すガス発生炉とガス加熱炉の数",
       "sources": [
         {
@@ -9934,7 +9934,7 @@
     },
     {
       "metricKey": "general-food-store-sales",
-      "pageId": null,
+      "pageId": "ranking:general-food-store-sales",
       "title": "食料品スーパーなど総合的な食料品店の年間販売額",
       "sources": [
         {
@@ -10059,7 +10059,7 @@
     },
     {
       "metricKey": "general-sports-facility-sales",
-      "pageId": null,
+      "pageId": "ranking:general-sports-facility-sales",
       "title": "屋内練習場・プールなどのスポーツ施設（体育館やゴルフ場などを除く）の年間売上高",
       "sources": [
         {
@@ -10124,7 +10124,7 @@
     },
     {
       "metricKey": "general-supermarket-employee-count",
-      "pageId": null,
+      "pageId": "ranking:general-supermarket-employee-count",
       "title": "総合スーパーの従業者数",
       "sources": [
         {
@@ -10162,7 +10162,7 @@
     },
     {
       "metricKey": "general-worker-scheduled-earnings-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:general-worker-scheduled-earnings-age-40-44",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "sources": [
         {
@@ -10236,7 +10236,7 @@
     },
     {
       "metricKey": "grant-to-municipalities-prefecture",
-      "pageId": null,
+      "pageId": "ranking:grant-to-municipalities-prefecture",
       "title": "市町村への補助金",
       "sources": [
         {
@@ -10272,7 +10272,7 @@
     },
     {
       "metricKey": "greenhouse-flower-planted-area",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-flower-planted-area",
       "title": "ハウスで作る花や花木の面積",
       "sources": [
         {
@@ -10346,7 +10346,7 @@
     },
     {
       "metricKey": "greenhouse-fruit-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-fruit-farm-entity-count",
       "title": "ハウスで果樹を栽培する農業経営体の数",
       "sources": [
         {
@@ -10479,7 +10479,7 @@
     },
     {
       "metricKey": "handrail-installation-owner-home-rate",
-      "pageId": null,
+      "pageId": "ranking:handrail-installation-owner-home-rate",
       "title": "手すりを取り付けた持ち家の割合",
       "sources": [
         {
@@ -10624,7 +10624,7 @@
     },
     {
       "metricKey": "hen-egg-farm-gate-price",
-      "pageId": null,
+      "pageId": "ranking:hen-egg-farm-gate-price",
       "title": "鶏卵の農家の販売価格",
       "sources": [
         {
@@ -10658,7 +10658,7 @@
     },
     {
       "metricKey": "high-school-graduate-job-placement-rate-female",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduate-job-placement-rate-female",
       "title": "就職を希望した高校卒業者の就職率",
       "sources": [
         {
@@ -10726,7 +10726,7 @@
     },
     {
       "metricKey": "high-school-graduates-out-of-prefecture-jobs-in-osaka-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-out-of-prefecture-jobs-in-osaka-share",
       "title": "高卒で県外に就職する人が大阪府へ行く割合",
       "sources": [
         {
@@ -11248,7 +11248,7 @@
     },
     {
       "metricKey": "home-based-worker-share",
-      "pageId": null,
+      "pageId": "ranking:home-based-worker-share",
       "title": "自宅で働く就業者の割合",
       "sources": [
         {
@@ -11370,7 +11370,7 @@
     },
     {
       "metricKey": "household-forest-asset-value",
-      "pageId": null,
+      "pageId": "ranking:household-forest-asset-value",
       "title": "世帯が持つ山林の資産額",
       "sources": [
         {
@@ -11407,7 +11407,7 @@
     },
     {
       "metricKey": "household-head-65plus-ratio",
-      "pageId": null,
+      "pageId": "ranking:household-head-65plus-ratio",
       "title": "世帯主が65歳以上の世帯の割合",
       "sources": [
         {
@@ -11584,7 +11584,7 @@
     },
     {
       "metricKey": "household-other-land-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:household-other-land-ownership-rate",
       "title": "住んでいる敷地以外にも土地を持つ世帯の割合",
       "sources": [
         {
@@ -11627,7 +11627,7 @@
     },
     {
       "metricKey": "household-without-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:household-without-worker-rate",
       "title": "働く人がいない世帯の割合",
       "sources": [
         {
@@ -11747,7 +11747,7 @@
     },
     {
       "metricKey": "households-with-time-deposit-rate",
-      "pageId": null,
+      "pageId": "ranking:households-with-time-deposit-rate",
       "title": "定期預金を持つ世帯の割合",
       "sources": [
         {
@@ -11814,7 +11814,7 @@
     },
     {
       "metricKey": "illegal-dumping-complaints-waste-oil-acid-count",
-      "pageId": null,
+      "pageId": "ranking:illegal-dumping-complaints-waste-oil-acid-count",
       "title": "廃油・廃酸の不法投棄の苦情件数",
       "sources": [
         {
@@ -11848,7 +11848,7 @@
     },
     {
       "metricKey": "imported-shiitake-100g-price",
-      "pageId": null,
+      "pageId": "ranking:imported-shiitake-100g-price",
       "title": "輸入生しいたけの価格",
       "sources": [
         {
@@ -11911,7 +11911,7 @@
     },
     {
       "metricKey": "independent-grant-total-prefecture",
-      "pageId": null,
+      "pageId": "ranking:independent-grant-total-prefecture",
       "title": "県独自の補助金",
       "sources": [
         {
@@ -12489,7 +12489,7 @@
     },
     {
       "metricKey": "innovative-enterprise-share",
-      "pageId": null,
+      "pageId": "ranking:innovative-enterprise-share",
       "title": "イノベーションを実現した企業の割合",
       "sources": [
         {
@@ -12523,7 +12523,7 @@
     },
     {
       "metricKey": "inpatient-treatment-rate-age-0-4",
-      "pageId": null,
+      "pageId": "ranking:inpatient-treatment-rate-age-0-4",
       "title": "0〜4歳の入院受療率",
       "sources": [
         {
@@ -12685,7 +12685,7 @@
     },
     {
       "metricKey": "integrated-childcare-center-classes",
-      "pageId": null,
+      "pageId": "ranking:integrated-childcare-center-classes",
       "title": "認定こども園の学級数",
       "sources": [
         {
@@ -13019,7 +13019,7 @@
     },
     {
       "metricKey": "internet-service-industry-female-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-service-industry-female-worker-rate",
       "title": "サイト運営などのネットサービス業で働く人のうち女性の割合",
       "sources": [
         {

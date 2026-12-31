@@ -7446,7 +7446,7 @@
     },
     {
       "metricKey": "fruit-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:fruit-retail-item-sales",
       "title": "果物の小売販売額",
       "sources": [
         {
@@ -7486,7 +7486,7 @@
     },
     {
       "metricKey": "fruit-share-of-agricultural-output",
-      "pageId": null,
+      "pageId": "ranking:fruit-share-of-agricultural-output",
       "title": "農業産出額に占める果実の割合",
       "sources": [
         {
@@ -7705,7 +7705,7 @@
     },
     {
       "metricKey": "furniture-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:furniture-store-floor-area",
       "title": "家具店の売場面積",
       "sources": [
         {
@@ -7766,7 +7766,7 @@
     },
     {
       "metricKey": "game-meat-sales-share-to-processor",
-      "pageId": null,
+      "pageId": "ranking:game-meat-sales-share-to-processor",
       "title": "ジビエの食肉販売に占める加工品の製造業者向けの割合",
       "sources": [
         {
@@ -7837,7 +7837,7 @@
     },
     {
       "metricKey": "gasoline-wholesale-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:gasoline-wholesale-goods-seller-count",
       "title": "ガソリンを扱う卸売事業所の数",
       "sources": [
         {
@@ -7951,7 +7951,7 @@
     },
     {
       "metricKey": "general-restaurant-establishments",
-      "pageId": null,
+      "pageId": "ranking:general-restaurant-establishments",
       "title": "食堂・レストラン（専門料理店を除く）の数",
       "sources": [
         {
@@ -8039,7 +8039,7 @@
     },
     {
       "metricKey": "general-worker-scheduled-earnings-age-65-69",
-      "pageId": null,
+      "pageId": "ranking:general-worker-scheduled-earnings-age-65-69",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "sources": [
         {
@@ -8079,7 +8079,7 @@
     },
     {
       "metricKey": "ginger-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:ginger-wholesale-market-shipment-volume",
       "title": "しょうがの市場出荷量",
       "sources": [
         {
@@ -8354,7 +8354,7 @@
     },
     {
       "metricKey": "governor-office-lifelong-learning-sports-expenditure",
-      "pageId": null,
+      "pageId": "ranking:governor-office-lifelong-learning-sports-expenditure",
       "title": "知事部局の体育施設費",
       "sources": [
         {
@@ -8621,7 +8621,7 @@
     },
     {
       "metricKey": "high-school-nursing-course-student-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-nursing-course-student-share",
       "title": "看護科で学ぶ高校生の割合",
       "sources": [
         {
@@ -8666,7 +8666,7 @@
     },
     {
       "metricKey": "hobby-annual-days-camping",
-      "pageId": null,
+      "pageId": "ranking:hobby-annual-days-camping",
       "title": "キャンプをする人のキャンプの年間日数",
       "sources": [
         {
@@ -9003,7 +9003,7 @@
     },
     {
       "metricKey": "homeownership-rate-income-7m-10m",
-      "pageId": null,
+      "pageId": "ranking:homeownership-rate-income-7m-10m",
       "title": "年収700万〜1000万円の世帯の持ち家率",
       "sources": [
         {
@@ -9088,7 +9088,7 @@
     },
     {
       "metricKey": "homeownership-rate-self-employed-head",
-      "pageId": null,
+      "pageId": "ranking:homeownership-rate-self-employed-head",
       "title": "自営業の世帯の持ち家率",
       "sources": [
         {
@@ -9206,7 +9206,7 @@
     },
     {
       "metricKey": "hospital-daily-infection-round-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-daily-infection-round-rate",
       "title": "院内感染対策の見回りをほぼ毎日する病院の割合",
       "sources": [
         {
@@ -9291,7 +9291,7 @@
     },
     {
       "metricKey": "hospital-registered-dietitian-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-registered-dietitian-count",
       "title": "病院で働く管理栄養士の数",
       "sources": [
         {
@@ -9364,7 +9364,7 @@
     },
     {
       "metricKey": "hospital-teleradiology-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-teleradiology-rate",
       "title": "遠隔の画像診断を使う病院の割合",
       "sources": [
         {
@@ -9449,7 +9449,7 @@
     },
     {
       "metricKey": "household-co-owned-home-site-share",
-      "pageId": null,
+      "pageId": "ranking:household-co-owned-home-site-share",
       "title": "住まいの敷地を他の人と共有する世帯の割合",
       "sources": [
         {
@@ -9494,7 +9494,7 @@
     },
     {
       "metricKey": "household-forest-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:household-forest-ownership-rate",
       "title": "山林を持つ世帯の割合",
       "sources": [
         {
@@ -9537,7 +9537,7 @@
     },
     {
       "metricKey": "ict-equipment-manufacturing-raw-material-cost",
-      "pageId": null,
+      "pageId": "ranking:ict-equipment-manufacturing-raw-material-cost",
       "title": "情報通信機械製造業の原材料使用額",
       "sources": [
         {
@@ -9818,7 +9818,7 @@
     },
     {
       "metricKey": "indecent-assault-arrestee-count",
-      "pageId": null,
+      "pageId": "ranking:indecent-assault-arrestee-count",
       "title": "強制わいせつの検挙人員",
       "sources": [
         {
@@ -9854,7 +9854,7 @@
     },
     {
       "metricKey": "industrial-machinery-leasing-industry-sales-per-worker",
-      "pageId": null,
+      "pageId": "ranking:industrial-machinery-leasing-industry-sales-per-worker",
       "title": "産業用機械のリース・レンタル業の従業者1人当たりの年間売上高",
       "sources": [
         {
@@ -9940,7 +9940,7 @@
     },
     {
       "metricKey": "industrial-water-for-raw-material",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-for-raw-material",
       "title": "工場で製品の原料にする水の量",
       "sources": [
         {
@@ -10366,7 +10366,7 @@
     },
     {
       "metricKey": "integrated-circuit-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:integrated-circuit-manufacturing-industry-employee-count",
       "title": "集積回路製造業の従業者数",
       "sources": [
         {
@@ -11027,7 +11027,7 @@
     },
     {
       "metricKey": "internet-security-measures-household-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-security-measures-household-rate",
       "title": "インターネットのセキュリティ対策をしている世帯の割合",
       "sources": [
         {
@@ -11061,7 +11061,7 @@
     },
     {
       "metricKey": "internet-use-hotel-user-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-use-hotel-user-rate",
       "title": "ホテルなどの宿泊先でインターネットを使う人の割合",
       "sources": [
         {
@@ -11101,7 +11101,7 @@
     },
     {
       "metricKey": "iron-scrap-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:iron-scrap-shipment-value",
       "title": "鉄くずの出荷額",
       "sources": [
         {
@@ -11349,7 +11349,7 @@
     },
     {
       "metricKey": "iron-steel-sulfur-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:iron-steel-sulfur-oxide-emissions",
       "title": "鉄鋼業から出る硫黄酸化物の量",
       "sources": [
         {

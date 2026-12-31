@@ -11054,7 +11054,7 @@
     },
     {
       "metricKey": "forestry-service-employee-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-service-employee-count",
       "title": "森林の手入れの請負などの林業サービス業の従業者数",
       "sources": [
         {
@@ -11092,7 +11092,7 @@
     },
     {
       "metricKey": "forestry-temporary-worker-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-temporary-worker-count",
       "title": "林業の臨時雇いの人数",
       "sources": [
         {
@@ -11162,7 +11162,7 @@
     },
     {
       "metricKey": "fraud-suspect-received-count",
-      "pageId": null,
+      "pageId": "ranking:fraud-suspect-received-count",
       "title": "詐欺事件で検察が受理した人員",
       "sources": [
         {
@@ -11204,7 +11204,7 @@
     },
     {
       "metricKey": "furniture-manufacturing-raw-material-cost",
-      "pageId": null,
+      "pageId": "ranking:furniture-manufacturing-raw-material-cost",
       "title": "家具・装備品製造業の原材料使用額",
       "sources": [
         {
@@ -11458,7 +11458,7 @@
     },
     {
       "metricKey": "game-facility-wild-boar-meat-sales-value",
-      "pageId": null,
+      "pageId": "ranking:game-facility-wild-boar-meat-sales-value",
       "title": "イノシシ肉の販売金額",
       "sources": [
         {
@@ -11517,7 +11517,7 @@
     },
     {
       "metricKey": "garland-chrysanthemum-planted-area",
-      "pageId": null,
+      "pageId": "ranking:garland-chrysanthemum-planted-area",
       "title": "しゅんぎくの作付面積",
       "sources": [
         {
@@ -11668,7 +11668,7 @@
     },
     {
       "metricKey": "gas-turbine-nitrogen-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:gas-turbine-nitrogen-oxide-emissions",
       "title": "ガスタービンから出る窒素酸化物の量",
       "sources": [
         {
@@ -11940,7 +11940,7 @@
     },
     {
       "metricKey": "governor-office-lifelong-learning-other-facility-expenditure",
-      "pageId": null,
+      "pageId": "ranking:governor-office-lifelong-learning-other-facility-expenditure",
       "title": "知事部局の体育施設や文化会館など以外の生涯学習施設費",
       "sources": [
         {
@@ -12750,7 +12750,7 @@
     },
     {
       "metricKey": "heating-plumbing-equipment-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:heating-plumbing-equipment-manufacturing-establishment-count",
       "title": "暖房・調理装置と配管部品の製造業の事業所数",
       "sources": [
         {
@@ -12816,7 +12816,7 @@
     },
     {
       "metricKey": "high-school-graduates-out-of-prefecture-jobs-in-tokyo-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-out-of-prefecture-jobs-in-tokyo-share",
       "title": "高卒で県外に就職する人が東京都へ行く割合",
       "sources": [
         {
@@ -13322,7 +13322,7 @@
     },
     {
       "metricKey": "homeownership-rate-female-head",
-      "pageId": null,
+      "pageId": "ranking:homeownership-rate-female-head",
       "title": "女性が家計を支える世帯の持ち家率",
       "sources": [
         {
@@ -13442,7 +13442,7 @@
     },
     {
       "metricKey": "hospital-64slice-ct-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-64slice-ct-count",
       "title": "病院の64列以上のCTの台数",
       "sources": [
         {
@@ -13590,7 +13590,7 @@
     },
     {
       "metricKey": "hospital-outpatient-treatment-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-outpatient-treatment-rate",
       "title": "病院の外来受療率",
       "sources": [
         {
@@ -13781,7 +13781,7 @@
     },
     {
       "metricKey": "hospital-social-worker-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-social-worker-count",
       "title": "病院で働く社会福祉士の数",
       "sources": [
         {
@@ -13854,7 +13854,7 @@
     },
     {
       "metricKey": "hospital-telepathology-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-telepathology-rate",
       "title": "遠隔の病理診断を使う病院の割合",
       "sources": [
         {
@@ -14627,7 +14627,7 @@
     },
     {
       "metricKey": "illegal-dumping-complaints-kitchen-garbage-count",
-      "pageId": null,
+      "pageId": "ranking:illegal-dumping-complaints-kitchen-garbage-count",
       "title": "家庭の生ごみの不法投棄の苦情件数",
       "sources": [
         {
@@ -14886,7 +14886,7 @@
     },
     {
       "metricKey": "imported-spaghetti-price",
-      "pageId": null,
+      "pageId": "ranking:imported-spaghetti-price",
       "title": "輸入スパゲッティの価格",
       "sources": [
         {
@@ -14925,7 +14925,7 @@
     },
     {
       "metricKey": "imported-tv-14-price",
-      "pageId": null,
+      "pageId": "ranking:imported-tv-14-price",
       "title": "輸入品の14型テレビの価格",
       "sources": [
         {
@@ -14963,7 +14963,7 @@
     },
     {
       "metricKey": "industrial-machinery-leasing-industry-sales-per-establishment",
-      "pageId": null,
+      "pageId": "ranking:industrial-machinery-leasing-industry-sales-per-establishment",
       "title": "産業用機械のリース・レンタル業の1事業所当たりの年間売上高",
       "sources": [
         {
@@ -15049,7 +15049,7 @@
     },
     {
       "metricKey": "industry-promotion-fund-balance-prefecture",
-      "pageId": null,
+      "pageId": "ranking:industry-promotion-fund-balance-prefecture",
       "title": "産業振興の基金残高",
       "sources": [
         {
@@ -15085,7 +15085,7 @@
     },
     {
       "metricKey": "intra-prefecture-movers",
-      "pageId": null,
+      "pageId": "ranking:intra-prefecture-movers",
       "title": "県内のほかの市区町村へ引っ越した人の数",
       "sources": [
         {
@@ -15123,7 +15123,7 @@
     },
     {
       "metricKey": "ja-branch-office-count",
-      "pageId": null,
+      "pageId": "ranking:ja-branch-office-count",
       "title": "農協の支所・出張所数",
       "sources": [
         {
@@ -15275,7 +15275,7 @@
     },
     {
       "metricKey": "ja-female-officer-share",
-      "pageId": null,
+      "pageId": "ranking:ja-female-officer-share",
       "title": "農協の役員に占める女性の割合",
       "sources": [
         {

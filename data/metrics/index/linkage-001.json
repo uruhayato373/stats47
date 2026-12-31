@@ -12495,7 +12495,7 @@
     },
     {
       "metricKey": "forgetfulness-symptom-person-count",
-      "pageId": null,
+      "pageId": "ranking:forgetfulness-symptom-person-count",
       "title": "もの忘れの自覚症状がある人の数",
       "sources": [
         {
@@ -12583,7 +12583,7 @@
     },
     {
       "metricKey": "formal-balance-prefecture",
-      "pageId": null,
+      "pageId": "ranking:formal-balance-prefecture",
       "title": "歳入歳出の差引額",
       "sources": [
         {
@@ -12658,7 +12658,7 @@
     },
     {
       "metricKey": "frp-container-bathtub-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:frp-container-bathtub-shipment-value",
       "title": "強化プラスチック製の容器・浴槽・浄化槽の出荷額",
       "sources": [
         {
@@ -12906,7 +12906,7 @@
     },
     {
       "metricKey": "fuel-store-excluding-gas-station-sales",
-      "pageId": null,
+      "pageId": "ranking:fuel-store-excluding-gas-station-sales",
       "title": "ガス・灯油などの燃料店の年間販売額",
       "sources": [
         {
@@ -12967,7 +12967,7 @@
     },
     {
       "metricKey": "game-goods-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:game-goods-retail-goods-seller-count",
       "title": "ゲーム機・ゲームソフト類を売る店の数",
       "sources": [
         {
@@ -13007,7 +13007,7 @@
     },
     {
       "metricKey": "gas-stove-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:gas-stove-household-ownership-rate",
       "title": "ガスストーブの普及率",
       "sources": [
         {
@@ -13117,7 +13117,7 @@
     },
     {
       "metricKey": "general-engine-wholesale-goods-sales",
-      "pageId": null,
+      "pageId": "ranking:general-engine-wholesale-goods-sales",
       "title": "汎用エンジンの卸売販売額",
       "sources": [
         {
@@ -13153,7 +13153,7 @@
     },
     {
       "metricKey": "general-goods-leasing-revenue",
-      "pageId": null,
+      "pageId": "ranking:general-goods-leasing-revenue",
       "title": "いろいろな品をまとめて貸すレンタル・リース業の収入額",
       "sources": [
         {
@@ -13212,7 +13212,7 @@
     },
     {
       "metricKey": "gerbera-cut-flower-shipment",
-      "pageId": null,
+      "pageId": "ranking:gerbera-cut-flower-shipment",
       "title": "ガーベラ(切り花)の出荷量",
       "sources": [
         {
@@ -13331,7 +13331,7 @@
     },
     {
       "metricKey": "grain-bean-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:grain-bean-wholesale-establishments",
       "title": "雑穀・豆の卸売事業所の数",
       "sources": [
         {
@@ -13392,7 +13392,7 @@
     },
     {
       "metricKey": "grant-to-private-bodies-prefecture",
-      "pageId": null,
+      "pageId": "ranking:grant-to-private-bodies-prefecture",
       "title": "市町村以外への補助金",
       "sources": [
         {
@@ -13489,7 +13489,7 @@
     },
     {
       "metricKey": "hamburger-shop-establishments-census",
-      "pageId": null,
+      "pageId": "ranking:hamburger-shop-establishments-census",
       "title": "ハンバーガー店の数",
       "sources": [
         {
@@ -13863,7 +13863,7 @@
     },
     {
       "metricKey": "high-school-graduate-job-placement-rate-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduate-job-placement-rate-male",
       "title": "就職を希望した高校卒業者の就職率",
       "sources": [
         {
@@ -13899,7 +13899,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed-in-manufacturing-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed-in-manufacturing-share",
       "title": "高卒で就職した人のうち製造業に就く割合",
       "sources": [
         {
@@ -14112,7 +14112,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed-in-professional-technical-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed-in-professional-technical-share",
       "title": "高卒で就職した人のうち研究・専門技術サービス業に就く割合",
       "sources": [
         {
@@ -14273,7 +14273,7 @@
     },
     {
       "metricKey": "hospital-two-shift-nursing-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-two-shift-nursing-rate",
       "title": "看護師が2交代で働く病院の割合",
       "sources": [
         {
@@ -14358,7 +14358,7 @@
     },
     {
       "metricKey": "hydrogen-chloride-measurement-inspection-count",
-      "pageId": null,
+      "pageId": "ranking:hydrogen-chloride-measurement-inspection-count",
       "title": "工場の排ガスの塩化水素の測定件数",
       "sources": [
         {
@@ -14392,7 +14392,7 @@
     },
     {
       "metricKey": "important-crime-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:important-crime-clearance-count",
       "title": "重要犯罪（殺人・強盗・放火など）の検挙件数",
       "sources": [
         {
@@ -14460,7 +14460,7 @@
     },
     {
       "metricKey": "inland-fish-seedling-farm-count",
-      "pageId": null,
+      "pageId": "ranking:inland-fish-seedling-farm-count",
       "title": "放流や養殖に使う稚魚を育てる経営体数",
       "sources": [
         {
@@ -14500,7 +14500,7 @@
     },
     {
       "metricKey": "insurance-service-employee-count",
-      "pageId": null,
+      "pageId": "ranking:insurance-service-employee-count",
       "title": "保険料率の算出や損害査定などの保険サービス業の従業者数",
       "sources": [
         {
@@ -14538,7 +14538,7 @@
     },
     {
       "metricKey": "integrated-childcare-center-authorized-capacity",
-      "pageId": null,
+      "pageId": "ranking:integrated-childcare-center-authorized-capacity",
       "title": "認定こども園の認可定員",
       "sources": [
         {
@@ -14595,7 +14595,7 @@
     },
     {
       "metricKey": "iron-steel-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:iron-steel-manufacturing-capital-investment",
       "title": "鉄鋼業の設備投資額",
       "sources": [
         {
@@ -14849,7 +14849,7 @@
     },
     {
       "metricKey": "ja-employee-average-tenure",
-      "pageId": null,
+      "pageId": "ranking:ja-employee-average-tenure",
       "title": "農協職員の平均勤続年数",
       "sources": [
         {

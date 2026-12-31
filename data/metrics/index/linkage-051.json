@@ -11047,7 +11047,7 @@
     },
     {
       "metricKey": "foundation-price",
-      "pageId": null,
+      "pageId": "ranking:foundation-price",
       "title": "ファンデーションの価格",
       "sources": [
         {
@@ -11799,7 +11799,7 @@
     },
     {
       "metricKey": "ginger-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:ginger-shipment-volume",
       "title": "しょうがの出荷量",
       "sources": [
         {
@@ -11927,7 +11927,7 @@
     },
     {
       "metricKey": "gini-coefficient-housing-land-assets",
-      "pageId": null,
+      "pageId": "ranking:gini-coefficient-housing-land-assets",
       "title": "住宅・土地の資産格差（ジニ係数）",
       "sources": [
         {
@@ -11986,7 +11986,7 @@
     },
     {
       "metricKey": "grape-bearing-tree-area",
-      "pageId": null,
+      "pageId": "ranking:grape-bearing-tree-area",
       "title": "ぶどうの結果樹面積",
       "sources": [
         {
@@ -12136,7 +12136,7 @@
     },
     {
       "metricKey": "green-bean-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:green-bean-yield-per-10a",
       "title": "さやいんげんの10a当たり収量",
       "sources": [
         {
@@ -12258,7 +12258,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-greenhouses-per-household",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-greenhouses-per-household",
       "title": "1戸当たりのハウス・温室の棟数",
       "sources": [
         {
@@ -12294,7 +12294,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-insured-value",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-insured-value",
       "title": "共済に加入した園芸施設の評価額",
       "sources": [
         {
@@ -12701,7 +12701,7 @@
     },
     {
       "metricKey": "health-consultation-facility-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:health-consultation-facility-establishment-count",
       "title": "健康相談施設の数",
       "sources": [
         {
@@ -12823,7 +12823,7 @@
     },
     {
       "metricKey": "high-school-dropout-reason-maladjustment-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-dropout-reason-maladjustment-share",
       "title": "高校の中途退学理由で学校生活や学業への不適応が占める割合",
       "sources": [
         {
@@ -12857,7 +12857,7 @@
     },
     {
       "metricKey": "hospital-angiography-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-angiography-patient-count",
       "title": "病院で血管の造影検査を受けた患者数",
       "sources": [
         {
@@ -12992,7 +12992,7 @@
     },
     {
       "metricKey": "hospital-pet-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-pet-patient-count",
       "title": "病院でPET検査を受けた患者数",
       "sources": [
         {
@@ -13107,7 +13107,7 @@
     },
     {
       "metricKey": "indecent-assault-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:indecent-assault-clearance-count",
       "title": "強制わいせつの検挙件数",
       "sources": [
         {
@@ -13143,7 +13143,7 @@
     },
     {
       "metricKey": "industrial-machinery-leasing-industry-operating-expenses",
-      "pageId": null,
+      "pageId": "ranking:industrial-machinery-leasing-industry-operating-expenses",
       "title": "産業用機械のリース・レンタル業の年間営業費用",
       "sources": [
         {
@@ -13323,7 +13323,7 @@
     },
     {
       "metricKey": "industry-education-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:industry-education-annual-bonus",
       "title": "教育・学習支援業の年間賞与",
       "sources": [
         {
@@ -13363,7 +13363,7 @@
     },
     {
       "metricKey": "industry-production-machinery-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-production-machinery-scheduled-earnings",
       "title": "工作機械・農業機械などの製造業の月給（残業代を除く）",
       "sources": [
         {
@@ -13637,7 +13637,7 @@
     },
     {
       "metricKey": "infectious-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:infectious-disease-average-length-of-stay",
       "title": "感染症・寄生虫症の平均在院日数",
       "sources": [
         {
@@ -13789,7 +13789,7 @@
     },
     {
       "metricKey": "inland-aquaculture-average-sales",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-average-sales",
       "title": "川や湖の地域の養殖経営体1つあたりの平均販売金額",
       "sources": [
         {
@@ -14513,7 +14513,7 @@
     },
     {
       "metricKey": "integrated-school-affairs-system-rate-high-school",
-      "pageId": null,
+      "pageId": "ranking:integrated-school-affairs-system-rate-high-school",
       "title": "統合型校務支援システムの割合",
       "sources": [
         {
@@ -14903,7 +14903,7 @@
     },
     {
       "metricKey": "invested-agri-cooperative-count",
-      "pageId": null,
+      "pageId": "ranking:invested-agri-cooperative-count",
       "title": "出資制の農業協同組合の数",
       "sources": [
         {
@@ -14966,7 +14966,7 @@
     },
     {
       "metricKey": "ip-phone-household-use-rate",
-      "pageId": null,
+      "pageId": "ranking:ip-phone-household-use-rate",
       "title": "IP電話を利用する世帯の割合",
       "sources": [
         {
@@ -15000,7 +15000,7 @@
     },
     {
       "metricKey": "iron-steel-nitrogen-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:iron-steel-nitrogen-oxide-emissions",
       "title": "鉄鋼業から出る窒素酸化物の量",
       "sources": [
         {
