@@ -243,9 +243,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "農業専従者の平均年齢"
       },
       {
-        "rankingKey": "agricultural-regular-employee-average-age",
-        "title": "農業で常に雇われている人の平均年齢",
-        "readerLabel": "農業で常に雇われている人の平均年齢"
+        "rankingKey": "orchard-area-per-farm-entity",
+        "title": "1経営体当たりの樹園地の面積",
+        "readerLabel": "1経営体当たりの樹園地の面積"
       }
     ]
   },
@@ -1009,6 +1009,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "工場・作業所にあたる事業所の割合"
       },
       {
+        "rankingKey": "office-type-establishment-share",
+        "title": "事務所・営業所にあたる事業所の割合",
+        "readerLabel": "事務所・営業所にあたる事業所の割合"
+      },
+      {
         "rankingKey": "home-like-establishment-share",
         "title": "住居と見分けがつきにくい事業所の割合",
         "readerLabel": "住居と見分けがつきにくい事業所の割合"
@@ -1465,19 +1470,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "fruit-tree-mutual-aid-insured-amount",
-        "title": "果樹共済の補償の限度額",
-        "readerLabel": "果樹共済の補償の限度額"
+        "rankingKey": "pear-mutual-aid-insured-amount",
+        "title": "なしの果樹共済の補償の限度額",
+        "readerLabel": "なしの果樹共済の補償の限度額"
       },
       {
-        "rankingKey": "fruit-tree-mutual-aid-insured-area",
-        "title": "果樹共済に加入する園地の面積",
-        "readerLabel": "果樹共済に加入する園地の面積"
+        "rankingKey": "pear-mutual-aid-insured-farm-count",
+        "title": "なしの果樹共済に加入する農家の数",
+        "readerLabel": "なしの果樹共済に加入する農家の数"
       },
       {
-        "rankingKey": "fruit-tree-mutual-aid-insured-farm-count",
-        "title": "果樹共済に加入する農家の延べ数",
-        "readerLabel": "果樹共済に加入する農家の延べ数"
+        "rankingKey": "pear-mutual-aid-payout-amount",
+        "title": "なしの果樹共済で支払われた共済金",
+        "readerLabel": "なしの果樹共済で支払われた共済金"
       }
     ]
   },
@@ -2523,9 +2528,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "死んだ家畜を処理する施設の数"
       },
       {
-        "rankingKey": "broiler-inspection-bird-count",
-        "title": "食鳥検査を受けた若鶏（ブロイラー）の羽数",
-        "readerLabel": "食鳥検査を受けた若鶏（ブロイラー）の羽数"
+        "rankingKey": "poultry-hygiene-manager-count",
+        "title": "食鳥処理場の衛生管理者の数",
+        "readerLabel": "食鳥処理場の衛生管理者の数"
+      },
+      {
+        "rankingKey": "poultry-inspection-bird-count",
+        "title": "食鳥検査を受けた鳥の羽数",
+        "readerLabel": "食鳥検査を受けた鳥の羽数"
       }
     ]
   },
@@ -2543,9 +2553,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "後期高齢者医療の入院医療費の総額"
       },
       {
-        "rankingKey": "late-stage-elderly-inpatient-mental-cost-share",
-        "title": "後期高齢者の入院医療費のうち精神と行動の病気の割合",
-        "readerLabel": "後期高齢者の入院医療費のうち精神と行動の病気の割合"
+        "rankingKey": "national-health-insurance-total-medical-cost",
+        "title": "市町村の国民健康保険の医療費の総額",
+        "readerLabel": "市町村の国民健康保険の医療費の総額"
       }
     ]
   },
@@ -2798,9 +2808,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "国有林にある保安林の面積"
       },
       {
-        "rankingKey": "national-forest-land-area",
-        "title": "国有林野の面積",
-        "readerLabel": "国有林野の面積"
+        "rankingKey": "national-forest-road-length",
+        "title": "国有林の林道の長さ",
+        "readerLabel": "国有林の林道の長さ"
+      },
+      {
+        "rankingKey": "national-forest-annual-growth",
+        "title": "国有林の木の年間成長量",
+        "readerLabel": "国有林の木の年間成長量"
       }
     ]
   },
@@ -2824,6 +2839,28 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "国民健康保険被保険者数",
         "readerLabel": "国民健康保険被保険者数",
         "subtitle": "人口千人当たり"
+      }
+    ]
+  },
+  "national-health-insurance-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "national-health-insurance-premium-per-household",
+        "title": "1世帯当たりの国民健康保険料",
+        "readerLabel": "1世帯当たりの国民健康保険料",
+        "subtitle": "医療分と後期高齢者支援金分"
+      },
+      {
+        "rankingKey": "national-health-insurance-premium-per-insured",
+        "title": "加入者1人当たりの国民健康保険料",
+        "readerLabel": "加入者1人当たりの国民健康保険料",
+        "subtitle": "医療分と後期高齢者支援金分"
+      },
+      {
+        "rankingKey": "national-health-insurance-income-per-insured",
+        "title": "国民健康保険の加入者1人当たりの所得",
+        "readerLabel": "国民健康保険の加入者1人当たりの所得"
       }
     ]
   },
@@ -2877,6 +2914,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "innovative-enterprise-share",
         "title": "イノベーションを実現した企業の割合",
         "readerLabel": "イノベーションを実現した企業の割合"
+      },
+      {
+        "rankingKey": "product-innovation-enterprise-share",
+        "title": "新しい製品・サービスを出した企業の割合",
+        "readerLabel": "新しい製品・サービスを出した企業の割合"
       }
     ]
   },
@@ -3059,6 +3101,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "passport-statistics": {
+    "categoryKey": "international",
+    "representatives": [
+      {
+        "rankingKey": "passport-issuance-count-age-20s",
+        "title": "パスポートの発行数",
+        "readerLabel": "パスポートの発行数",
+        "subtitle": "20代"
+      },
+      {
+        "rankingKey": "passport-issuance-count-age-30s",
+        "title": "パスポートの発行数",
+        "readerLabel": "パスポートの発行数",
+        "subtitle": "30代"
+      },
+      {
+        "rankingKey": "passport-issuance-count-age-40s",
+        "title": "パスポートの発行数",
+        "readerLabel": "パスポートの発行数",
+        "subtitle": "40代"
+      }
+    ]
+  },
   "patent-administration-annual-report": {
     "categoryKey": "economy",
     "representatives": [
@@ -3136,14 +3201,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "重油などを運ぶタンクローリーの台数"
       },
       {
+        "rankingKey": "petroleum-tank-truck-count",
+        "title": "石油製品を運ぶタンクローリーの台数",
+        "readerLabel": "石油製品を運ぶタンクローリーの台数"
+      },
+      {
         "rankingKey": "diesel-fuel-storage-capacity",
         "title": "軽油の貯油タンクの容量",
         "readerLabel": "軽油の貯油タンクの容量"
-      },
-      {
-        "rankingKey": "gasoline-storage-capacity",
-        "title": "ガソリンの貯油タンクの容量",
-        "readerLabel": "ガソリンの貯油タンクの容量"
       }
     ]
   },
@@ -3160,6 +3225,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
   "pharmaceutical-production-statistics": {
     "categoryKey": "miningindustry",
     "representatives": [
+      {
+        "rankingKey": "pharmaceutical-production-value",
+        "title": "医薬品の生産金額",
+        "readerLabel": "医薬品の生産金額"
+      },
       {
         "rankingKey": "medical-device-production-value",
         "title": "医療機器の生産金額",
@@ -3220,19 +3290,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "safetyenvironment",
     "representatives": [
       {
-        "rankingKey": "illegal-dumping-complaints-bulky-waste-count",
-        "title": "粗大ごみの不法投棄の苦情件数",
-        "readerLabel": "粗大ごみの不法投棄の苦情件数"
+        "rankingKey": "pollution-complaint-counselor-count",
+        "title": "公害苦情相談員の人数",
+        "readerLabel": "公害苦情相談員の人数"
       },
       {
-        "rankingKey": "illegal-dumping-complaints-kitchen-garbage-count",
-        "title": "家庭の生ごみの不法投棄の苦情件数",
-        "readerLabel": "家庭の生ごみの不法投棄の苦情件数"
+        "rankingKey": "pollution-complaints-commercial-zone-count",
+        "title": "商業地域で起きた公害苦情の件数",
+        "readerLabel": "商業地域で起きた公害苦情の件数"
       },
       {
-        "rankingKey": "complaints-animal-carcass-count",
-        "title": "動物の死骸の放置の苦情件数",
-        "readerLabel": "動物の死骸の放置の苦情件数"
+        "rankingKey": "pollution-complaints-health-damage-count",
+        "title": "健康被害を訴える公害苦情の件数",
+        "readerLabel": "健康被害を訴える公害苦情の件数"
       }
     ]
   },
@@ -3813,19 +3883,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
-        "rankingKey": "elementary-school-hired-teacher-under-30-rate",
-        "title": "小学校の採用教員に占める30歳未満の割合",
-        "readerLabel": "小学校の採用教員に占める30歳未満の割合"
+        "rankingKey": "private-high-school-teacher-average-monthly-salary",
+        "title": "私立高校の教員の平均給料月額",
+        "readerLabel": "私立高校の教員の平均給料月額"
       },
       {
-        "rankingKey": "junior-high-school-hired-teacher-under-30-rate",
-        "title": "中学校の採用教員に占める30歳未満の割合",
-        "readerLabel": "中学校の採用教員に占める30歳未満の割合"
+        "rankingKey": "private-high-school-teacher-average-years-of-service",
+        "title": "私立高校の教員の平均勤務年数",
+        "readerLabel": "私立高校の教員の平均勤務年数"
       },
       {
-        "rankingKey": "kindergarten-hired-teacher-under-30-rate",
-        "title": "幼稚園の採用教員に占める30歳未満の割合",
-        "readerLabel": "幼稚園の採用教員に占める30歳未満の割合"
+        "rankingKey": "private-high-school-teacher-hires",
+        "title": "私立高校の教員の採用数",
+        "readerLabel": "私立高校の教員の採用数"
       }
     ]
   },
