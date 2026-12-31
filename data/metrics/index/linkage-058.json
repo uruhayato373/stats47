@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "activity-limited-days-rate",
-      "pageId": null,
+      "pageId": "ranking:activity-limited-days-rate",
       "title": "体の不調でふだんの活動ができない日があった人の割合",
       "sources": [
         {
@@ -148,7 +148,7 @@
     },
     {
       "metricKey": "agri-research-institute-maff-competitive-funds",
-      "pageId": null,
+      "pageId": "ranking:agri-research-institute-maff-competitive-funds",
       "title": "試験研究機関が得た農水省の競争的資金",
       "sources": [
         {
@@ -282,7 +282,7 @@
     },
     {
       "metricKey": "alzheimer-disease-patient-count",
-      "pageId": null,
+      "pageId": "ranking:alzheimer-disease-patient-count",
       "title": "アルツハイマー病の患者数",
       "sources": [
         {
@@ -501,7 +501,7 @@
     },
     {
       "metricKey": "asbestos-renovation-work-count",
-      "pageId": null,
+      "pageId": "ranking:asbestos-renovation-work-count",
       "title": "アスベスト（石綿）を使った建物の改修作業の届出件数",
       "sources": [
         {
@@ -569,7 +569,7 @@
     },
     {
       "metricKey": "automobile-inspector-count",
-      "pageId": null,
+      "pageId": "ranking:automobile-inspector-count",
       "title": "自動車の検査の仕事をする人の人数",
       "sources": [
         {
@@ -947,7 +947,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-10-female",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-10-female",
       "title": "平均座高",
       "sources": [
         {
@@ -1289,7 +1289,7 @@
     },
     {
       "metricKey": "avg-allowance-police-prefecture",
-      "pageId": null,
+      "pageId": "ranking:avg-allowance-police-prefecture",
       "title": "警察職 諸手当月額",
       "sources": [
         {

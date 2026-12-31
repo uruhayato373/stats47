@@ -71,7 +71,7 @@
     },
     {
       "metricKey": "aggregate-stone-product-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:aggregate-stone-product-manufacturing-employee-count",
       "title": "砕石・石工品などの製造業の従業者数",
       "sources": [
         {
@@ -105,7 +105,7 @@
     },
     {
       "metricKey": "agricultural-cooperative-dissolution-registration-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-cooperative-dissolution-registration-count",
       "title": "農業協同組合の解散登記の件数",
       "sources": [
         {
@@ -1145,7 +1145,7 @@
     },
     {
       "metricKey": "air-inspection-soot-facility-count",
-      "pageId": null,
+      "pageId": "ranking:air-inspection-soot-facility-count",
       "title": "ばい煙を出す施設がある工場への立入検査の件数",
       "sources": [
         {
@@ -1399,7 +1399,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-12-female",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-12-female",
       "title": "平均座高",
       "sources": [
         {

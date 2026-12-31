@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "agri-research-institute-other-contracts",
-      "pageId": null,
+      "pageId": "ranking:agri-research-institute-other-contracts",
       "title": "農林水産の試験研究機関のその他の受託収入",
       "sources": [
         {
@@ -94,7 +94,7 @@
     },
     {
       "metricKey": "agri-research-institute-pasture-land-area",
-      "pageId": null,
+      "pageId": "ranking:agri-research-institute-pasture-land-area",
       "title": "農林水産の試験研究機関の試験用の牧草地の面積",
       "sources": [
         {
@@ -128,7 +128,7 @@
     },
     {
       "metricKey": "apple-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:apple-shipment-volume",
       "title": "りんごの出荷量",
       "sources": [
         {
@@ -545,7 +545,7 @@
     },
     {
       "metricKey": "assistant-nurse-capacity-fill-rate",
-      "pageId": null,
+      "pageId": "ranking:assistant-nurse-capacity-fill-rate",
       "title": "准看護師養成所の定員充足率",
       "sources": [
         {

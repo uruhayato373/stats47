@@ -27,7 +27,7 @@
     },
     {
       "metricKey": "agri-cooperative-count",
-      "pageId": null,
+      "pageId": "ranking:agri-cooperative-count",
       "title": "農業協同組合の数",
       "sources": [
         {
@@ -90,7 +90,7 @@
     },
     {
       "metricKey": "agricultural-regular-employee-average-age",
-      "pageId": null,
+      "pageId": "ranking:agricultural-regular-employee-average-age",
       "title": "農業で常に雇われている人の平均年齢",
       "sources": [
         {
@@ -199,7 +199,7 @@
     },
     {
       "metricKey": "agricultural-service-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-service-establishment-count",
       "title": "農作業の請負などの農業サービス業の事業所数",
       "sources": [
         {
@@ -284,7 +284,7 @@
     },
     {
       "metricKey": "artist-designer-photographer-count",
-      "pageId": null,
+      "pageId": "ranking:artist-designer-photographer-count",
       "title": "美術家・デザイナー・写真家の人数",
       "sources": [
         {
@@ -447,7 +447,7 @@
     },
     {
       "metricKey": "asphalt-sales-volume-refiners",
-      "pageId": null,
+      "pageId": "ranking:asphalt-sales-volume-refiners",
       "title": "アスファルトの販売量",
       "sources": [
         {
@@ -525,7 +525,7 @@
     },
     {
       "metricKey": "autumn-planted-potato-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:autumn-planted-potato-harvest-volume",
       "title": "秋植えじゃがいもの収穫量",
       "sources": [
         {
@@ -645,7 +645,7 @@
     },
     {
       "metricKey": "average-household-expenditure-head-65plus",
-      "pageId": null,
+      "pageId": "ranking:average-household-expenditure-head-65plus",
       "title": "世帯主が65歳以上の世帯の1か月の平均支出額",
       "sources": [
         {
@@ -708,7 +708,7 @@
     },
     {
       "metricKey": "avg-salary-national-basis-education-prefecture",
-      "pageId": null,
+      "pageId": "ranking:avg-salary-national-basis-education-prefecture",
       "title": "国と同じ基準で比べた教育公務員の平均給与月額",
       "sources": [
         {
@@ -767,7 +767,7 @@
     },
     {
       "metricKey": "bag-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:bag-maker-establishments",
       "title": "かばんの製造所の数",
       "sources": [
         {

@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abacus-school-workers",
-      "pageId": null,
+      "pageId": "ranking:abacus-school-workers",
       "title": "そろばん教室で働く人の数",
       "sources": [
         {
@@ -68,7 +68,7 @@
     },
     {
       "metricKey": "accommodation-food-services-employed-ratio",
-      "pageId": null,
+      "pageId": "ranking:accommodation-food-services-employed-ratio",
       "title": "宿泊業・飲食サービス業で働く人の割合",
       "sources": [
         {
@@ -205,7 +205,7 @@
     },
     {
       "metricKey": "admitted-from-care-facility-rate",
-      "pageId": null,
+      "pageId": "ranking:admitted-from-care-facility-rate",
       "title": "介護施設などから入院した患者の割合",
       "sources": [
         {
@@ -358,7 +358,7 @@
     },
     {
       "metricKey": "advertising-industry-female-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:advertising-industry-female-worker-rate",
       "title": "広告業で働く人のうち女性の割合",
       "sources": [
         {
@@ -669,7 +669,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-15-female",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-15-female",
       "title": "平均座高",
       "sources": [
         {
@@ -1011,7 +1011,7 @@
     },
     {
       "metricKey": "average-weight-age-5-male",
-      "pageId": null,
+      "pageId": "ranking:average-weight-age-5-male",
       "title": "平均体重",
       "sources": [
         {

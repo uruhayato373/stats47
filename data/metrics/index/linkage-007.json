@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "adult-cattle-shipment-count",
-      "pageId": null,
+      "pageId": "ranking:adult-cattle-shipment-count",
       "title": "成牛の出荷頭数",
       "sources": [
         {
@@ -263,7 +263,7 @@
     },
     {
       "metricKey": "advertising-agency-establishments",
-      "pageId": null,
+      "pageId": "ranking:advertising-agency-establishments",
       "title": "広告代理業の事業所数",
       "sources": [
         {
@@ -324,7 +324,7 @@
     },
     {
       "metricKey": "alstroemeria-cut-flower-grower-count",
-      "pageId": null,
+      "pageId": "ranking:alstroemeria-cut-flower-grower-count",
       "title": "アルストロメリア(切り花)を栽培する農家の数",
       "sources": [
         {
@@ -358,7 +358,7 @@
     },
     {
       "metricKey": "annual-car-tax-burden",
-      "pageId": null,
+      "pageId": "ranking:annual-car-tax-burden",
       "title": "世帯が1年に払う自動車の税金",
       "sources": [
         {
@@ -417,7 +417,7 @@
     },
     {
       "metricKey": "antique-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:antique-store-floor-area",
       "title": "骨董品店の売場面積",
       "sources": [
         {
@@ -510,7 +510,7 @@
     },
     {
       "metricKey": "asbestos-removal-work-notification-count",
-      "pageId": null,
+      "pageId": "ranking:asbestos-removal-work-notification-count",
       "title": "アスベスト（石綿）の除去などの作業の届出件数",
       "sources": [
         {
@@ -546,7 +546,7 @@
     },
     {
       "metricKey": "auto-parts-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:auto-parts-store-establishments",
       "title": "カー用品店の数",
       "sources": [
         {
@@ -607,7 +607,7 @@
     },
     {
       "metricKey": "average-height-age-9-male",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-9-male",
       "title": "平均身長",
       "sources": [
         {
@@ -955,7 +955,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-14-male",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-14-male",
       "title": "平均座高",
       "sources": [
         {
@@ -1297,7 +1297,7 @@
     },
     {
       "metricKey": "average-weight-age-17-male",
-      "pageId": null,
+      "pageId": "ranking:average-weight-age-17-male",
       "title": "平均体重",
       "sources": [
         {

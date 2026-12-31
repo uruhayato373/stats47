@@ -281,7 +281,7 @@
     },
     {
       "metricKey": "adzuki-bean-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:adzuki-bean-yield-per-10a",
       "title": "小豆の10a当たり収量",
       "sources": [
         {
@@ -363,7 +363,7 @@
     },
     {
       "metricKey": "age-65-plus-moved-in-from-other-prefecture-share",
-      "pageId": null,
+      "pageId": "ranking:age-65-plus-moved-in-from-other-prefecture-share",
       "title": "65歳以上の県外からの転入者の割合",
       "sources": [
         {
@@ -473,7 +473,7 @@
     },
     {
       "metricKey": "agricultural-facility-disaster-recovery-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:agricultural-facility-disaster-recovery-expense-prefecture",
       "title": "農林水産施設の災害復旧費",
       "sources": [
         {
@@ -566,7 +566,7 @@
     },
     {
       "metricKey": "alcoholic-beverage-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:alcoholic-beverage-manufacturing-employee-count",
       "title": "酒類製造業の従業者数",
       "sources": [
         {
@@ -940,7 +940,7 @@
     },
     {
       "metricKey": "average-age",
-      "pageId": null,
+      "pageId": "ranking:average-age",
       "title": "平均年齢",
       "sources": [
         {
@@ -1075,7 +1075,7 @@
     },
     {
       "metricKey": "average-sitting-height-age-7-female",
-      "pageId": null,
+      "pageId": "ranking:average-sitting-height-age-7-female",
       "title": "平均座高",
       "sources": [
         {

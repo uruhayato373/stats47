@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "agricultural-zone-farmland-area",
-      "pageId": null,
+      "pageId": "ranking:agricultural-zone-farmland-area",
       "title": "農業用に指定された区域の耕地の面積",
       "sources": [
         {
@@ -291,7 +291,7 @@
     },
     {
       "metricKey": "apple-orin-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:apple-orin-yield-per-10a",
       "title": "王林(りんご)の10a当たり収量",
       "sources": [
         {
@@ -348,7 +348,7 @@
     },
     {
       "metricKey": "autumn-winter-green-onion-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:autumn-winter-green-onion-harvest-volume",
       "title": "秋冬ねぎの収穫量",
       "sources": [
         {
@@ -544,7 +544,7 @@
     },
     {
       "metricKey": "average-age-female",
-      "pageId": null,
+      "pageId": "ranking:average-age-female",
       "title": "平均年齢",
       "sources": [
         {
@@ -679,7 +679,7 @@
     },
     {
       "metricKey": "average-height-age-6-female",
-      "pageId": null,
+      "pageId": "ranking:average-height-age-6-female",
       "title": "平均身長",
       "sources": [
         {

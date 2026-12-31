@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abdominal-pain-symptom-person-count",
-      "pageId": null,
+      "pageId": "ranking:abdominal-pain-symptom-person-count",
       "title": "腹痛や胃痛の自覚症状がある人の数",
       "sources": [
         {
@@ -132,7 +132,7 @@
     },
     {
       "metricKey": "agri-research-institute-total-income",
-      "pageId": null,
+      "pageId": "ranking:agri-research-institute-total-income",
       "title": "農林水産の試験研究機関の収入総額",
       "sources": [
         {
@@ -470,7 +470,7 @@
     },
     {
       "metricKey": "aircraft-and-parts-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:aircraft-and-parts-manufacturing-establishment-count",
       "title": "航空機と部品の製造業の事業所数",
       "sources": [
         {
@@ -504,7 +504,7 @@
     },
     {
       "metricKey": "aluminum-die-casting-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:aluminum-die-casting-producer-establishment-count",
       "title": "アルミニウム・アルミ合金のダイカストの生産事業所数",
       "sources": [
         {
@@ -752,7 +752,7 @@
     },
     {
       "metricKey": "amusement-game-hall-employee-count",
-      "pageId": null,
+      "pageId": "ranking:amusement-game-hall-employee-count",
       "title": "パチンコ店・ゲームセンターなどの遊戯場の従業者数",
       "sources": [
         {
@@ -822,7 +822,7 @@
     },
     {
       "metricKey": "annual-remittance-income",
-      "pageId": null,
+      "pageId": "ranking:annual-remittance-income",
       "title": "仕送りで受け取る収入",
       "sources": [
         {
@@ -881,7 +881,7 @@
     },
     {
       "metricKey": "apartment-floor-area-per-dwelling",
-      "pageId": null,
+      "pageId": "ranking:apartment-floor-area-per-dwelling",
       "title": "共同住宅の1戸あたりの延べ面積",
       "sources": [
         {
@@ -998,7 +998,7 @@
     },
     {
       "metricKey": "architectural-sheet-metal-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:architectural-sheet-metal-producer-establishment-count",
       "title": "建築用の板金製品の生産事業所数",
       "sources": [
         {
@@ -1246,7 +1246,7 @@
     },
     {
       "metricKey": "asthma-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:asthma-under-treatment-person-count",
       "title": "喘息で通院している人の数",
       "sources": [
         {
@@ -1370,7 +1370,7 @@
     },
     {
       "metricKey": "auto-parts-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:auto-parts-seaborne-cargo",
       "title": "自動車部品の海上出入貨物量",
       "sources": [
         {
@@ -1415,7 +1415,7 @@
     },
     {
       "metricKey": "automobile-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:automobile-manufacturing-industry-employee-count",
       "title": "自動車製造業の従業者数",
       "sources": [
         {
@@ -1669,7 +1669,7 @@
     },
     {
       "metricKey": "average-weekly-working-hours",
-      "pageId": null,
+      "pageId": "ranking:average-weekly-working-hours",
       "title": "1週間の平均労働時間",
       "sources": [
         {

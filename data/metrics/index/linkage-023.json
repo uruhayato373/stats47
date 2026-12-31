@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "advertising-industry-sales-per-establishment",
-      "pageId": null,
+      "pageId": "ranking:advertising-industry-sales-per-establishment",
       "title": "広告業の1事業所当たりの年間売上高",
       "sources": [
         {
@@ -89,7 +89,7 @@
     },
     {
       "metricKey": "age-65-plus-residence-since-birth-share",
-      "pageId": null,
+      "pageId": "ranking:age-65-plus-residence-since-birth-share",
       "title": "生まれたときから同じ住所の高齢者の割合",
       "sources": [
         {
@@ -414,7 +414,7 @@
     },
     {
       "metricKey": "agricultural-tractor-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-tractor-part-producer-establishment-count",
       "title": "農業用トラクタの部分品の生産事業所数",
       "sources": [
         {
@@ -641,7 +641,7 @@
     },
     {
       "metricKey": "agricultural-zone-upland-area",
-      "pageId": null,
+      "pageId": "ranking:agricultural-zone-upland-area",
       "title": "農業用に指定された区域の畑の面積",
       "sources": [
         {
@@ -747,7 +747,7 @@
     },
     {
       "metricKey": "autumn-winter-bancha-fresh-leaf-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:autumn-winter-bancha-fresh-leaf-harvest-volume",
       "title": "秋冬に摘む番茶の生葉の収穫量",
       "sources": [
         {
@@ -779,7 +779,7 @@
     },
     {
       "metricKey": "aviation-fuel-transfer-tax-prefecture",
-      "pageId": null,
+      "pageId": "ranking:aviation-fuel-transfer-tax-prefecture",
       "title": "航空機燃料譲与税",
       "sources": [
         {
