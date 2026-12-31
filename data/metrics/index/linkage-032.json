@@ -14953,7 +14953,7 @@
     },
     {
       "metricKey": "large-beef-farm-count",
-      "pageId": null,
+      "pageId": "ranking:large-beef-farm-count",
       "title": "肉用牛を200頭以上飼う農家の数",
       "sources": [
         {
@@ -14988,7 +14988,7 @@
     },
     {
       "metricKey": "large-dairy-farm-cattle-count",
-      "pageId": null,
+      "pageId": "ranking:large-dairy-farm-cattle-count",
       "title": "乳牛を100頭以上飼う酪農家の乳牛の頭数",
       "sources": [
         {

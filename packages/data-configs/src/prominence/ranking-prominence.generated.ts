@@ -180,7 +180,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 2020,
+    "count": 2043,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -271,7 +271,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 919,
+    "count": 931,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -496,7 +496,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 1527,
+    "count": 1539,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -640,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1758,
+    "count": 1760,
     "representatives": [
       {
         "rankingKey": "death-count",
