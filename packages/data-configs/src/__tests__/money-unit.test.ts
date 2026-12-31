@@ -198,6 +198,18 @@ describe("pinnedClassUnit", () => {
     expect(pinnedClassUnit("集計項目", { name: "製造品出荷額等【百万円】", unit: null })).toBe("百万円");
     expect(pinnedClassUnit("銘柄", { name: "豚肉（国産品）【バラ】", unit: null })).toBeNull();
   });
+
+  it("項目名の末尾の（百万円）を単位として読み、分類に付いた別の単位より優先する", () => {
+    expect(pinnedClassUnit("集計項目", { name: "出荷額（百万円）", unit: null })).toBe("百万円");
+    expect(pinnedClassUnit("項目", { name: "加工事業_販売高（千円）", unit: "組合" })).toBe("千円");
+    expect(pinnedClassUnit("項目", { name: "豚肉（国産品）", unit: null })).toBeNull();
+  });
+
+  it("「１か月，円」は後ろの円を単位として読み、「10億円」は 10^9 として照合する", () => {
+    expect(pinnedClassUnit("品目", { name: "月謝", unit: "１か月，円" })).toBe("円");
+    expect(checkMoneyUnitScale({ sourceUnit: "10億円", configUnit: "億円", declaredScale: 10 }).kind).toBe("ok");
+    expect(checkMoneyUnitScale({ sourceUnit: "10億円", configUnit: "億円", declaredScale: 1 }).kind).toBe("mismatch");
+  });
 });
 
 describe("resolvePinnedSourceUnit", () => {

@@ -66,6 +66,11 @@ export function literalHits(text, path = "source.ts") {
   const inArea = (node) => { const line = lineOf(node); return AREA_CONTEXT.test(line) && !NOT_AREA_CONTEXT.test(line); };
   const notMeshOrVersion = (node) => !NOT_AREA_CONTEXT.test(lineOf(node));
   const isNum = (node, value) => ts.isNumericLiteral(node) && node.text === String(value);
+  // e-Stat の分類コードの指定 (cdCat01: "00000" は「総数」など) は地域コードではない
+  const isClassCode = (node) => {
+    const prop = ts.isArrayLiteralExpression(node.parent) ? node.parent.parent : node.parent;
+    return ts.isPropertyAssignment(prop) && (ts.isIdentifier(prop.name) || isStr(prop.name)) && /^(cd(Cat\d{2}|Tab)|numeratorCodes|denominatorCodes|codes)$/.test(prop.name.text);
+  };
   const isStr = (node) => ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node);
   function visit(node) {
     if ((ts.isFunctionDeclaration(node) || ts.isFunctionExpression(node) || ts.isVariableDeclaration(node) || ts.isMethodDeclaration(node)) && node.name) {
@@ -84,7 +89,7 @@ export function literalHits(text, path = "source.ts") {
       if (found.size === 47) hit("prefectureNames", node);
     }
     // 全国コード "00000" の直書き
-    if (isStr(node) && node.text === "00000" && notMeshOrVersion(node)) hit("nationalLiteral", node);
+    if (isStr(node) && node.text === "00000" && notMeshOrVersion(node) && !isClassCode(node)) hit("nationalLiteral", node);
     // TopoJSON の都道府県コード N03_007 (識別子でもキー文字列でも)
     if ((ts.isIdentifier(node) || isStr(node)) && node.text === "N03_007") hit("topoPrefCode", node);
     // 県コードの正規表現 (リテラル・new RegExp("..."))

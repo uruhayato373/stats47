@@ -9,6 +9,7 @@ import {
   PREFECTURES,
   resolveAreaAxis,
   surveyYearFromDate,
+  surveyYearFromTable,
   type AreaAxisMember,
 } from "../area-axis";
 import {
@@ -74,6 +75,7 @@ describe("normalizeAreaName", () => {
     expect(normalizeAreaName("京都府")).toBe("京都府");
     expect(normalizeAreaName("京都")).toBe("京都");
     expect(normalizeAreaName("青森県")).toBe("青森県");
+    expect(normalizeAreaName("【都道府県】_大坂")).toBe("大阪");
   });
 
   it("★京都は短縮形・完全形どちらでも 26000 に解決する", () => {
@@ -230,6 +232,35 @@ describe("hasExpectedCoverage — 表が対象とする県の範囲", () => {
   });
 });
 
+describe("surveyYearFromTable — 調査時期が 0 の古い表は統計名の年を使う", () => {
+  it.each([
+    ["社会教育調査 平成２０年度 統計表 公民館調査（公民館）", "2008"],
+    ["平成８年～令和２年患者調査 平成20年患者調査 閲覧（報告書非掲載表）", "2008"],
+    ["学校教員統計調査 平成１９年度 閲覧公表", "2007"],
+  ])("%s → %s", (STATISTICS_NAME, want) => {
+    expect(surveyYearFromTable({ SURVEY_DATE: 0, STATISTICS_NAME })).toBe(want);
+  });
+
+  it("調査時期があればそれを使い、統計名の年は見ない", () => {
+    expect(surveyYearFromTable({ SURVEY_DATE: "201804-201903", STATISTICS_NAME: "平成２０年度 統計表" })).toBe("2018");
+  });
+
+  it("年が 1 つに決まらなければ推測しない", () => {
+    for (const STATISTICS_NAME of ["人口動態調査", "平成８年～令和２年患者調査", "平成17年 平成22年 統計表", undefined]) {
+      expect(surveyYearFromTable({ SURVEY_DATE: "0", STATISTICS_NAME })).toBeNull();
+    }
+    expect(surveyYearFromTable({ STATISTICS_NAME: "平成２０年度 統計表" })).toBeNull();
+  });
+
+  it("e-Stat の登録の年が値の年と違う表は、訂正の一覧と統計名の年を使う", () => {
+    expect(surveyYearFromTable({ "@id": "0003015511", SURVEY_DATE: 200901 })).toBe("2007");
+    expect(surveyYearFromTable({ "@id": "0003136313", SURVEY_DATE: "200601-200612" })).toBe("2004");
+    const wildlife = { STAT_NAME: { "@code": "00500248" }, STATISTICS_NAME: "野生鳥獣資源利用実態調査 確報 令和２年度野生鳥獣資源利用実態調査" };
+    expect(surveyYearFromTable({ ...wildlife, SURVEY_DATE: "202104-202203" })).toBe("2020");
+    expect(surveyYearFromTable({ ...wildlife, STATISTICS_NAME: "野生鳥獣資源利用実態調査", SURVEY_DATE: "202104-202203" })).toBeNull();
+  });
+});
+
 describe("surveyYearFromDate — time 軸を持たない表の年", () => {
   it.each([
     ["202301-202312", "2023"], // 患者調査 (実データ)
@@ -274,5 +305,33 @@ describe("都道府県マスタは @stats47/area の正本から導出する", (
     const { byCode } = resolveAreaAxis([{ code: "48", name: "沖縄県" }, { code: "2", name: "北海道" }], "seq-pref");
     expect(byCode.get("48")).toBe("47000");
     expect(byCode.get("2")).toBe("01000");
+  });
+});
+
+describe("resolveAreaAxis: 県 1 つだけの地方と 2 段の接頭辞", () => {
+  const others = PREFECTURES.filter((p) => p.name !== "北海道" && p.name !== "沖縄県").map((p) => ({ code: `p${p.code}`, name: p.name }));
+
+  it("地方の北海道・沖縄と県の行が並ぶ表は、後ろの県の行だけを残す (両方採ると重複行で取り込みが止まる)", () => {
+    const members = [{ code: "1002", name: "北海道" }, { code: "1012", name: "沖縄" }, { code: "1013", name: "（都道府県）_北海道" }, ...others, { code: "1059", name: "（都道府県）_沖縄" }];
+    const { byCode, missingPrefectures } = resolveAreaAxis(members, "name");
+    expect(missingPrefectures).toEqual([]);
+    expect([...byCode.keys()].filter((c) => /^10\d\d$/.test(c))).toEqual(["1013", "1059"]);
+  });
+
+  it("別の区分が付いた行の重なりは黙って捨てない (重複の検査で止めるため)", () => {
+    const members = [{ code: "1", name: "北海道" }, { code: "2", name: "営農活動不明_北海道" }, ...others, { code: "3", name: "沖縄県" }];
+    expect([...resolveAreaAxis(members, "name").byCode.values()].filter((c) => c === "01000")).toHaveLength(2);
+  });
+
+  it("北海道の行が経済産業局の行しか無い表は、その行を北海道にする。北海道の行があれば使わない", () => {
+    const bureau = { code: "0100", name: "北海道経済産業局" };
+    const members = [bureau, { code: "0200", name: "東北経済産業局" }, ...others, { code: "3", name: "沖縄県" }];
+    expect(resolveAreaAxis(members, "name").byCode.get("0100")).toBe("01000");
+    expect(resolveAreaAxis([...members, { code: "9", name: "北海道" }], "name").byCode.has("0100")).toBe(false);
+  });
+
+  it("接頭辞が 2 段の名前は最後の部分で県を決める", () => {
+    const { byCode } = resolveAreaAxis([{ code: "1", name: "市町村認定_東北_青森" }, { code: "2", name: "01_00_北海道" }, { code: "3", name: "10_00_東北" }], "name");
+    expect([...byCode]).toEqual([["1", "02000"], ["2", "01000"]]);
   });
 });

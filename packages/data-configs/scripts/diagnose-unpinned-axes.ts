@@ -192,6 +192,10 @@ function pinnedAxes(src: Extract<SourceConfig, { kind: "estat" }>): Set<string> 
   if (src.cdCat04) out.add("cat04");
   if (src.cdCat05) out.add("cat05");
   if (src.cdCat06) out.add("cat06");
+  if (src.cdCat07) out.add("cat07");
+  if (src.cdCat08) out.add("cat08");
+  if (src.cdCat09) out.add("cat09");
+  if (src.cdArea) out.add("area");
   // tabCombination は複数 tab を線形結合するので tab 軸は解決済み扱い
   if (src.cdTab || (src.tabCombination && src.tabCombination.length > 0)) out.add("tab");
   // axisSum はその軸のメンバーを合算するので同じく解決済み扱い

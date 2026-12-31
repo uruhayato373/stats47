@@ -8,6 +8,7 @@
     "population",
     "classes",
     "rules",
+    "oldRules",
     "smallArea",
     "tables",
     "files"
@@ -15,7 +16,7 @@
   "additionalProperties": false,
   "properties": {
     "schemaVersion": {
-      "const": 2
+      "const": 3
     },
     "observedAt": {
       "type": "string",
@@ -60,7 +61,7 @@
               "used",
               "superseded",
               "sibling",
-              "stale",
+              "comparable-old",
               "no-region",
               "part-region",
               "comparable",
@@ -81,6 +82,78 @@
     "rules": {
       "type": "array",
       "description": "区分 comparable (県か市区町村を比べられる最新の表) への採否。調査ごとに上から当て、題の正規表現に最初に合った行を使う",
+      "items": {
+        "type": "object",
+        "required": [
+          "statCode",
+          "statName",
+          "count",
+          "decision",
+          "reason"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "statCode": {
+            "type": "string",
+            "pattern": "^\\d{8}$"
+          },
+          "statName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "match": {
+            "type": "string",
+            "minLength": 1
+          },
+          "count": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "decision": {
+            "enum": [
+              "covered",
+              "excluded",
+              "hold",
+              "implemented"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "recheck": {
+            "type": "string",
+            "minLength": 1
+          },
+          "metricKeys": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "allOf": [
+          {
+            "if": {
+              "properties": {
+                "decision": {
+                  "const": "hold"
+                }
+              }
+            },
+            "then": {
+              "required": [
+                "recheck"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "oldRules": {
+      "type": "array",
+      "description": "区分 comparable-old (比べられるが、最新の年が2020年より前の表) への採否。書き方は rules と同じ",
       "items": {
         "type": "object",
         "required": [

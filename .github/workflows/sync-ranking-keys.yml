@@ -22,7 +22,7 @@ on:
   workflow_call:
     inputs:
       ranking_image_keys:
-        description: 'ranking OGP の対象キーのカンマ区切り (呼び元で検証済み・最大50件)。空なら未公開で画像の無いキー、それも無ければ KNOWN の欠落分を最大50件'
+        description: 'ranking OGP の対象キーのカンマ区切り (呼び元で検証済み・最大500件)。空なら未公開で画像の無いキー、それも無ければ KNOWN の欠落分を最大50件'
         required: false
         type: string
         default: ''
@@ -45,7 +45,7 @@ permissions:
 jobs:
   sync-ranking-keys:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45
     steps:
       - name: 🧰 Checkout develop
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -112,7 +112,7 @@ jobs:
           # develop の metrics:check が古い逆引きで落ちる (BLOG-LEDGER-PUBLISH-SYNC-01)
           npm run metrics:build-index
 
-      # 指定が無いとき、本番へ出ていないキーのうち og:image が無いものを先に選ぶ。上限 50 件は作り直し待ち
+      # 指定が無いとき、本番へ出ていないキーのうち og:image が無いものを先に選ぶ。上限 500 件は作り直し待ち
       # (2026-12-25 に 5,200 件) がキーの名前順で埋めるので、任せると新しいキーが漏れ、デプロイ後のスモークが 404 で落ちる。
       - name: 🔍 Pending keys without og:image
         id: pending-ogp
@@ -124,7 +124,7 @@ jobs:
 
       # 新規 ranking の OGP を即生成 (KNOWN 確定直後・source=known で新キーも拾う)。
       # 未生成だと og:image が 404 になるため公開時に先回りする。欠落分のみ生成 (self-heal)。
-      # 通常の新規key数に合わせて1回50件に制限する。初回manifest移行は
+      # 取り込みの 1 束 (500 件) に合わせて1回500件に制限する。初回manifest移行は
       # timeoutの長いgenerate-ogp-images.ymlを反復し、この短いPR jobへ持ち込まない。
       # ranking_image_keys 指定時は検証済みキーだけを ranking OGP へ渡す。snapshot自体の対象は変えない。
       # ranking カード WebP は読み手が無いため生成を止めた (RANKING-CARD-WEBP-UNUSED-01)。
@@ -140,7 +140,7 @@ jobs:
         run: |
           TSC="apps/web/scripts/tsconfig.ogp.json"
           SC="apps/web/scripts/generate-ogp-images.ts"
-          ARGS=(--source known --limit 50 --max-generate 50)
+          ARGS=(--source known --limit 500 --max-generate 500)
           [ -n "$RANKING_KEYS" ] && ARGS+=(--key "$RANKING_KEYS")
           for TYPE in ranking; do
             npx tsx --tsconfig "$TSC" "$SC" --type "$TYPE" "${ARGS[@]}"

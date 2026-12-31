@@ -109,6 +109,7 @@ describe('entrypoint checker', () => {
 
   describe('does not fire on the canonical way or on look-alikes', () => {
     const clean: Array<[string, string]> = [
+      ['e-Stat classification codes', 'const source = { "cdCat01": "00000", axisRatio: { numeratorCodes: ["00000"] } };'],
       ['calls the canonical helpers', 'import { to2DigitPrefCode, isPrefectureAreaCode, NATIONAL_AREA_CODE, PREFECTURE_COUNT } from "@stats47/area/area-code";\nconst pref = to2DigitPrefCode(areaCode);\nif (isPrefectureAreaCode(code) && code !== NATIONAL_AREA_CODE && rows.length === PREFECTURE_COUNT) keep();'],
       ['mesh code slice', 'const prefix = meshCode.slice(0, 2);'],
       ['mesh code padStart', 'const meshCode = String(row).padStart(5, "0");'],

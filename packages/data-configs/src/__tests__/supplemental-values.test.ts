@@ -2,9 +2,10 @@ import { NATIONAL_AREA_CODE } from '@stats47/area';
 import { describe, expect, it } from 'vitest';
 
 import { buildRecipe, parseRecipe } from '../recipe';
-import { remapCapitalCityCodes, remapPrimaryAreas } from '../ingest/city-source';
+import { OFFSET_PREFECTURE_CODE_TABLES, remapCapitalCityCodes, remapPrimaryAreas, remapSinglePrefectureRegions } from '../ingest/city-source';
 import { remapSupplementAreas, rescaleSupplementValues } from '../ingest/shape';
 import { mergeSupplementalValues } from '../supplemental-values';
+import { listAllMetrics } from '../registry';
 import type { MetricConfig } from '../types';
 
 const v = (area: string, year: string, value: string) => ({
@@ -197,6 +198,38 @@ describe('補完の地域写像と率の作り方', () => {
     expect(remapPrimaryAreas(city.source, rows).map((x) => x['@area'])).toEqual(['01000']);
     expect(buildRecipe(city).configHash).not.toBe(buildRecipe(plain).configHash);
     expect(parseRecipe(JSON.parse(JSON.stringify(buildRecipe(city))))?.ops?.areaRemap).toBe('capital-city-code');
+  });
+
+  it('県 1 つだけの地方の行 (北海道地方・沖縄地方) を県へ写し、県の行もある表では値が 2 重になるので止める', () => {
+    const source = { kind: 'estat', statsDataId: '0003386384', areaRemap: 'single-prefecture-region' } as const;
+    const rows = ['00042', '00043', '00057', '02000'].map((x) => v(x, '2016', x));
+    expect(remapPrimaryAreas(source, rows).map((x) => x['@area'])).toEqual(['01000', '00043', '47000', '02000']);
+    expect(() => remapSinglePrefectureRegions([...rows, v('01000', '2016', '1')])).toThrow('single-prefecture-region');
+    const plain = { ...cfg({}), supplementalSources: undefined, source: { kind: 'estat', statsDataId: '0003386384' } } as MetricConfig;
+    expect(parseRecipe(JSON.parse(JSON.stringify(buildRecipe({ ...plain, source }))))?.ops?.areaRemap).toBe('single-prefecture-region');
+  });
+
+  it('県コードが 2 つずれた表 (工業統計 2017〜2020 年の産業編) を戻し、ずれていない表では止める', () => {
+    const rows = ['00015', '02000', '03000', '15000', '15100', '49000'].map((x) => v(x, '2020', x));
+    expect(remapSupplementAreas(rows, 'prefecture-code-offset-2').map((x) => [x['@area'], x.$])).toEqual([['01000', '03000'], ['13000', '15000'], ['47000', '49000']]);
+    expect(() => remapSupplementAreas(['01000', '13000', '47000'].map((x) => v(x, '2020', '1')), 'prefecture-code-offset-2')).toThrow('prefecture-code-offset-2');
+    // 沖縄に事業所が無い業種は 49000 の行が無い。それでもずれた表なので戻す
+    expect(remapSupplementAreas([v('03000', '2020', '1'), v('48000', '2020', '2')], 'prefecture-code-offset-2').map((x) => x['@area'])).toEqual(['01000', '46000']);
+  });
+
+  it('県コードのずれの指定は、表の地域名でずれを確かめた表だけに付いている', () => {
+    const used = listAllMetrics().flatMap((m) => [
+      ...(m.source.kind === 'estat' && m.source.areaRemap === 'prefecture-code-offset-2' ? [m.source.statsDataId] : []),
+      ...(m.supplementalSources ?? []).filter((x) => x.areaRemap === 'prefecture-code-offset-2').map((x) => (x.source as { statsDataId: string }).statsDataId),
+    ]);
+    expect(used.length).toBeGreaterThan(0);
+    expect([...new Set(used)].filter((id) => !OFFSET_PREFECTURE_CODE_TABLES.has(id))).toEqual([]);
+  });
+
+  it('過去の年の表でも、県 1 つだけの地方の行が県へ写り、レシピに残る (北海道と沖縄が黙って落ちない)', () => {
+    expect(remapSupplementAreas([v('00042', '2016', '1'), v('00057', '2016', '2')], 'single-prefecture-region').map((x) => x['@area'])).toEqual(['01000', '47000']);
+    const supplementalSources = [{ years: [2016], source: { kind: 'estat' as const, statsDataId: '0003386384' }, reason: '前の回の表', areaRemap: 'single-prefecture-region' as const }];
+    expect(parseRecipe(JSON.parse(JSON.stringify(buildRecipe({ ...cfg({}), supplementalSources }))))?.ops?.supplements?.[0]?.areaRemap).toBe('single-prefecture-region');
   });
 
   it('家計調査の地域コード (NN003) も県コードへ写し、方式を指定しなければそのまま', () => {

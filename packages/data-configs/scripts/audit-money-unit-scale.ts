@@ -147,6 +147,25 @@ function tabUnitMap(meta: MetaDump): Map<string, string | null> {
 }
 
 /**
+ * メタ情報 (表章項目・分類の名前と単位) に金額の単位が無い表の原単位。
+ * 値の応答 (getStatsData の `@unit`) か、値の大きさと公表資料の表の見出しで確かめたものだけを書く (2026-12-31 確認)。
+ */
+const VERIFIED_SOURCE_UNITS: Readonly<Record<string, string>> = {
+  // 地方教育費調査。応答の @unit。1 人当たり・1 学級当たりは円、総額は千円
+  "0003363435": "円", "0003363436": "円", "0003363437": "円", "0003363438": "千円",
+  // 家畜共済統計表・農作物共済統計表。応答の @unit が円 (麦は先頭の項目の「戸」が全体に付くが、共済金は同じ冊子で円)
+  "0004043464": "円", "0004043469": "円", "0004043471": "円", "0004042255": "円",
+  // 小売価格。1 台・1 個当たりの円 (取付け料 1.5 万円、豚もも肉 100g 172 円)
+  "0000100146": "円", "0000100162": "円", "0003441558": "円",
+  // 特定サービス産業実態調査 2007 年。東京都の広告代理店の売上高 4.6 兆円など、値の大きさが百万円のときだけ合う
+  "0003014397": "百万円", "0003014428": "百万円", "0003014663": "百万円",
+  // 地方財政状況調査の公表単位は千円
+  "0003173079": "千円",
+  // 国民健康保険実態調査は算定額 (千円) ÷ 世帯数を百分率と同じ 100 倍で作るので、割り算の結果は 10 円単位になる
+  "0003404496": "10円",
+};
+
+/**
  * config が pin できる分類軸と、その pin を書く config フィールド。
  *
  * tab は別経路 (tabCombination の単位一致検査を持つ) なのでここには含めない。
@@ -158,6 +177,9 @@ const CATEGORY_AXES = [
   ["cat04", "cdCat04"],
   ["cat05", "cdCat05"],
   ["cat06", "cdCat06"],
+  ["cat07", "cdCat07"],
+  ["cat08", "cdCat08"],
+  ["cat09", "cdCat09"],
 ] as const;
 
 /** pin された分類コードが持つ単位を集める (単位を持たない pin は null) */
@@ -235,15 +257,19 @@ function evaluate(config: MetricConfig, meta: MetaDump | null): Row | null {
       // どの軸の単位がこの値の単位か決められない。片方を選ばない
       return { ...base, sourceUnits, verdict: { kind: "skip", reason: "pinned-unit-ambiguous" } };
     }
-    if (pinned.kind === "none") {
+    const verified = VERIFIED_SOURCE_UNITS[s.statsDataId];
+    if (verified && (pinned.kind === "none" || moneyUnitExponent(pinned.unit) === null)) {
+      sourceUnit = verified;
+    } else if (pinned.kind === "none") {
       return {
         ...base,
         sourceUnits,
         // tab も分類も単位を宣言していない表。メタからは決めようがない
         verdict: { kind: "skip", reason: tabs.length === 0 ? "no-unit-on-pinned-axes" : "no-source-unit" },
       };
+    } else {
+      sourceUnit = pinned.unit;
     }
-    sourceUnit = pinned.unit;
   }
 
   const v: MoneyUnitVerdict = checkMoneyUnitScale({

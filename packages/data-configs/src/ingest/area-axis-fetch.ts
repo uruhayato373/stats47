@@ -3,14 +3,16 @@ import { fetchCities } from "@stats47/area";
 import {
   hasExpectedCoverage,
   resolveAreaAxis,
+  resolveBureauAxis,
   resolveCompoundAreaAxis,
   resolveSequentialMunicipalityAxis,
-  surveyYearFromDate,
+  surveyYearFromTable,
   type AreaAxisMember,
 } from "../area-axis.js";
 import type { CompoundNameAreaAxis, SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
-import { fetchEstatData, type EstatAxisName, type EstatFetchResult, type EstatValue } from "./estat-fetch.js";
+import { sumMembers, toEstatValue } from "../estat-transform.js";
+import { fetchEstatData, parseEstatValue, type EstatAxisName, type EstatFetchResult, type EstatValue } from "./estat-fetch.js";
 import { ESTAT_API, ESTAT_ENDPOINTS } from "../../../estat-api/src/ingest";
 
 
@@ -48,7 +50,7 @@ export function axisMembersFromMeta(
   const updated = metadata?.TABLE_INF?.UPDATED_DATE;
   return {
     members: cls.map((c: any) => ({ code: String(c["@code"]), name: String(c["@name"]) })),
-    surveyYear: surveyYearFromDate(metadata?.TABLE_INF?.SURVEY_DATE),
+    surveyYear: surveyYearFromTable(metadata?.TABLE_INF),
     hasTimeAxis: list.some((o: any) => String(o["@id"]) === "time"),
     updatedDate: typeof updated === "string" ? updated : typeof updated?.$ === "string" ? updated.$ : null,
   };
@@ -89,6 +91,7 @@ export async function fetchEstatAreaAxis(
   const { members, surveyYear, hasTimeAxis } = snapshotSource?.catalogVersion
     ? await catalogAxisMembers(config.statsDataId, areaAxis.axis, snapshotSource.catalogVersion)
     : await fetchAxisMembers(appId, config.statsDataId, areaAxis.axis);
+  if (areaAxis.scheme === "bureau") return applyBureauAxis(config.statsDataId, areaAxis.axis, members, fetched, surveyYear);
   if (areaAxis.scheme === "compound-name") {
     return applyCompoundAreaAxis(config.statsDataId, areaAxis, members, fetched);
   }
@@ -132,6 +135,35 @@ export async function fetchEstatAreaAxis(
   return { values, raw: fetched.raw, sources: fetched.sources };
 }
 
+
+/**
+ * `bureau` の写像を取得結果に当てる。北海道の 4 管区は年ごとに足して 1 県にする。
+ * 値のある管区だけを足し、4 つとも欠測なら欠測にする (`sumMembers` と同じ規則)。同じ管区・年に 2 行あれば軸の絞り忘れなので止める。
+ */
+export function applyBureauAxis(
+  statsDataId: string,
+  axis: string,
+  members: readonly AreaAxisMember[],
+  fetched: EstatFetchResult,
+  surveyYear: string | null,
+): EstatFetchResult {
+  const byCode = resolveBureauAxis(members);
+  const groups = new Map<string, { row: EstatValue; parts: Map<string, number | null> }>();
+  for (const v of fetched.values) {
+    const code = v[`@${axis}`];
+    const area = code && byCode.get(code);
+    if (!code || !area) continue; // 総数・上位の管区・内訳
+    const time = v["@time"] ?? (surveyYear ? `${surveyYear}000000` : undefined);
+    if (!time) throw new Error(`time 軸が無く TABLE_INF.SURVEY_DATE からも年を決められません (statsDataId=${statsDataId})`);
+    const key = `${area}|${time}`;
+    if (!groups.has(key)) groups.set(key, { row: { ...v, "@area": area, "@time": time }, parts: new Map() });
+    const { parts } = groups.get(key)!;
+    if (parts.has(code)) throw new Error(`bureau: ${code} の ${time} に値が 2 つある (statsDataId=${statsDataId})。分類軸の絞り忘れ`);
+    parts.set(code, parseEstatValue(v.$));
+  }
+  const values = [...groups.values()].map(({ row, parts }) => ({ ...row, $: toEstatValue(sumMembers([...parts.values()])) }));
+  return { values, raw: fetched.raw, sources: fetched.sources };
+}
 
 /**
  * `compound-name` の写像を取得結果に当てる。年・地域は名称から採るので `SURVEY_DATE` は使わない

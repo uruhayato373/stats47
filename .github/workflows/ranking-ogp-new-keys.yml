@@ -16,7 +16,7 @@ name: 🖼 Ranking OGP for new known keys (develop)
 # キーは次の実行で必ず拾われる。判定は r2-write の外の plan job で行い、作るものが無い実行は待ち枠に入らない
 # (ほかの R2 writer の待機を奪わない)。
 #
-# 生成するのは欠落分だけ (generate-ogp-images.ts の exact publish plan)。1 回 50 件まで。超えた分は次の実行で作る。
+# 生成するのは欠落分だけ (generate-ogp-images.ts の exact publish plan)。1 回 500 件まで。超えた分は次の実行で作る。
 
 on:
   push:
@@ -105,7 +105,7 @@ jobs:
         run: |
           TSC="apps/web/scripts/tsconfig.ogp.json"
           SC="apps/web/scripts/generate-ogp-images.ts"
-          ARGS=(--source known --key "$RANKING_KEYS" --limit 50 --max-generate 50)
+          ARGS=(--source known --key "$RANKING_KEYS" --limit 500 --max-generate 500)
           for TYPE in ranking; do
             npx tsx --tsconfig "$TSC" "$SC" --type "$TYPE" "${ARGS[@]}"
             PLAN=".local/image-generation-publish-plan-${TYPE}.json"

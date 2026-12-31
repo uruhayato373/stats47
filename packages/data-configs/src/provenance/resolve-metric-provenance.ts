@@ -80,12 +80,15 @@ function dedupe(surveys: ProvenanceSurvey[]): ProvenanceSurvey[] {
   return [...seen.values()];
 }
 
-/** 原典を引く cat01。率を cat01 の実数から作る指標 (axisRatio) は cdCat01 を持たないので、分子の項目で引く */
+/** 原典を引く cat01。cat01 の実数から率 (axisRatio) や合計 (axisSum) を作る指標は cdCat01 を持たないので、分子・合計の先頭の項目で引く */
 export function provenanceCat01(source: {
   cdCat01?: string;
   axisRatio?: { axis: string; numeratorCodes: readonly string[] };
+  axisSum?: { axis: string; codes: readonly string[] };
 }): string | undefined {
-  return source.cdCat01 ?? (source.axisRatio?.axis === 'cat01' ? source.axisRatio.numeratorCodes[0] : undefined);
+  if (source.cdCat01) return source.cdCat01;
+  if (source.axisRatio?.axis === 'cat01') return source.axisRatio.numeratorCodes[0];
+  return source.axisSum?.axis === 'cat01' ? source.axisSum.codes[0] : undefined;
 }
 
 /** statsDataId が SSDS (社会・人口統計体系) のテーブルか。SSDS は cdCat01 で原典を引く。 */
@@ -290,11 +293,11 @@ export function resolveAttribution(
 const CAPITAL_CITY_VALUE_SURVEY_IDS: ReadonlySet<string> = new Set(['kakei-chousa', 'household-survey']);
 
 /**
- * metric の値が「県全体」ではなく「県庁所在市」の値か (areaRemap を宣言した表も含む)。家計調査は県庁所在市の値を県のコードへ写して配信するので、
+ * metric の値が「県全体」ではなく「県庁所在市」の値か (areaRemap に capital-city-code を宣言した表も含む)。家計調査は県庁所在市の値を県のコードへ写して配信するので、
  * 地域名を市で書く面 (調査ハブの代表ランキングの 1 位など) はこの判定を使う。
  */
 export function isCapitalCityValueMetric(metric: MetricConfig, registry?: MetricRegistry): boolean {
-  if (metric.source.kind === 'estat' && metric.source.areaRemap) return true;
+  if (metric.source.kind === 'estat' && metric.source.areaRemap === 'capital-city-code') return true;
   return resolveMetricProvenance(metric, registry).some((survey) => CAPITAL_CITY_VALUE_SURVEY_IDS.has(survey.id));
 }
 

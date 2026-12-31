@@ -227,7 +227,7 @@ export const PR_GATES = [
   // 下の spread) へ置換した。手書きの重複を残すと二重実行になるためここでは定義しない。
   {
     name: "Metric Registry",
-    why: "metric を足す/消すと registry.ts が古くなる",
+    why: "metric を足す/消すと registry-source.ts が古くなる",
     run: () => tryRun("npm", ["run", "build:registry", "--workspace=@stats47/data-configs", "--", "--check"]),
     hint: "npm run build:registry --workspace=@stats47/data-configs",
   },

@@ -7,18 +7,21 @@
 
 import { PREFECTURE_COUNT } from "../../../area/mirror/prefectures.cjs";
 
-/** 最新の年がこれより前の表は、いまの姿を比べる指標にしない */
+/**
+ * 最新の年がこれより前の表は、同じ内容の新しい指標があるかを先に確かめる。古いことだけを理由に外さない
+ * (2026-12-31 オーナー: 新しい年が無い題材は、年を明示すれば古い年のランキングにも価値がある)。
+ */
 export const CURRENT_SINCE_YEAR = 2020;
 
 export const CLASS_REASONS = {
   decided: "表ごとの採否を tables に書いた",
   used: "公開中の指標が使っている",
-  superseded: "同じ題の表に、より新しい年の回がある",
+  superseded: "同じ題の表に、より新しい年の回がある。採否は代表の表と同じで、公開中の指標と値がつながる回は過去の年として足す",
   sibling: "同じ年・同じ題の表が複数ある (地域や品目で分割、または別の版)。採否は代表の表と同じ",
-  stale: `最新の年が${CURRENT_SINCE_YEAR}年より前`,
   "no-region": "地域を比べる軸が無い (全国だけの表)",
   "part-region": "地域の軸はあるが、地方・大都市・一部の県までで、47都道府県も市区町村もそろわない",
   comparable: "47都道府県か市区町村を比べられる最新の表。調査ごとの採否は surveys",
+  "comparable-old": `47都道府県か市区町村を比べられるが、最新の年が${CURRENT_SINCE_YEAR}年より前の表。調査ごとの採否は oldRules`,
   unverified: "メタ情報を取得できず、地域の軸を確かめていない",
 };
 
@@ -84,14 +87,15 @@ export function classifyTables({ rows, metaById, usedIds, decidedIds }) {
     const headMeta = metaById.get(head.row.id);
     // 年が分からない表は更新日で判断する。更新も古ければ古い表として扱う
     const headYear = head.year || Number(head.row.up.slice(0, 4));
-    const headClass = headYear < CURRENT_SINCE_YEAR ? "stale" : regionClass(headMeta);
+    const region = regionClass(headMeta);
+    const headClass = region === "comparable" && headYear < CURRENT_SINCE_YEAR ? "comparable-old" : region;
     for (const { row, year } of dated) {
       let cls;
       if (decidedIds.has(row.id)) cls = "decided";
       else if (usedIds.has(row.id)) cls = "used";
       else if (row === head.row) cls = headClass;
       else if (year < head.year) cls = "superseded";
-      else cls = headClass === "stale" ? "stale" : "sibling";
+      else cls = "sibling";
       result.set(row.id, { class: cls, representative: head.row.id });
     }
   }

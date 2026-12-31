@@ -92,6 +92,9 @@ const ESTAT_AXIS_KEYS = [
   "cdCat04",
   "cdCat05",
   "cdCat06",
+  "cdCat07",
+  "cdCat08",
+  "cdCat09",
   "cdTab",
 ] as const;
 

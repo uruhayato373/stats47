@@ -165,7 +165,7 @@ export const OUTSIDE_DATA = [
   { path: "packages/product-factory/src/channels/kindle/manuscripts/K-S1-17/data/facts.json", why: "generated", note: "自治体財政の本の数字 (local-finance-book.ts が照合済みの値から作る。原稿が引く)" },
   { path: "packages/product-factory/src/channels/kindle/manuscripts/K-S1-17/links.json", why: "generated", note: "自治体財政の本の章ごとの導線 (local-finance-book.ts が作る)" },
   { path: "packages/product-factory/kits/", why: "app", note: "note で売る設定フォルダの原本 (Claude Code の許可設定など。build-estat-kit.mjs が配布物に組み立てる)" },
-  { path: "packages/data-configs/src/registry.ts", why: "generated", note: "data/metrics から作る一覧 (build-registry.ts)" },
+  { path: "packages/data-configs/src/registry-source.ts", why: "generated", note: "data/metrics から作る一覧 (build-registry.ts)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-anim.json", why: "app", note: "地図カードの見本 (実際のカードの仕様は sns.buzz-map-specs)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-landlocked.json", why: "app", note: "地図カードの見本 (Studio のプレビューが import する)" },
   { path: "apps/remotion/src/features/buzz-map/specs/sample-towns-villages.json", why: "app", note: "地図カードの見本" },
@@ -230,7 +230,7 @@ export const REGISTRIES = {
   },
   metrics: {
     description: "都道府県の指標 (METRICS_REGISTRY のキー)",
-    files: ["packages/data-configs/src/registry.ts"],
+    files: ["packages/data-configs/src/registry-source.ts"],
     between: ["AUTOGEN_IMPORTS_START", "AUTOGEN_IMPORTS_END"],
     pattern: "data/metrics/([a-z0-9][a-z0-9_-]*)\";$",
   },

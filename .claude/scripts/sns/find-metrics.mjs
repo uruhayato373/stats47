@@ -78,11 +78,11 @@ function loadIndex() {
     );
     process.exit(1);
   }
-  // 陳腐化検知: metric 追加時に codegen で再生成される registry.ts より索引が古ければ警告
+  // 陳腐化検知: metric 追加時に codegen で再生成される registry-source.ts より索引が古ければ警告
   // (SSOT は git TS。索引は再生成キャッシュなので新指標が引けない事故を未然に知らせる)
   const REGISTRY_PATH = path.join(
     PROJECT_ROOT,
-    "packages/data-configs/src/registry.ts",
+    "packages/data-configs/src/registry-source.ts",
   );
   try {
     if (fs.existsSync(REGISTRY_PATH)) {
@@ -90,7 +90,7 @@ function loadIndex() {
       const regM = fs.statSync(REGISTRY_PATH).mtimeMs;
       if (regM > idxM) {
         console.error(
-          `[find-metrics] ⚠️ 索引が古い可能性 (registry.ts が索引より新しい)。新指標が引けない場合は再生成:\n` +
+          `[find-metrics] ⚠️ 索引が古い可能性 (registry-source.ts が索引より新しい)。新指標が引けない場合は再生成:\n` +
             `  npx tsx .claude/scripts/sns/build-discovery-index.ts`,
         );
       }

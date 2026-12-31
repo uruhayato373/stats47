@@ -7,7 +7,7 @@ name: 🆕 Ingest new metrics before release (develop の新しい指標を取�
 # 流れ:
 #   1. develop と main の差分で足した・変えた指標の定義のうち、R2 にまだ観測値が無い新しい指標を選ぶ
 #      (有効・都道府県・退役でない・e-Stat か家計調査から取る。判定は packages/ops/src/ci/ingest-new-metrics.mjs)
-#   2. 50 件ずつ data-refresh.yml を develop のコード (source_ref=develop・snapshot_scope=ranking) で 1 本ずつ起動して終わりを待つ。
+#   2. 500 件ずつ data-refresh.yml を develop のコード (source_ref=develop・snapshot_scope=ranking) で 1 本ずつ起動して終わりを待つ。
 #      data-refresh が値と item.json を R2 に入れ、続く job (sync-ranking-keys.yml) が公開の一覧 (KNOWN・sitemap 等) を develop に記録する
 #   3. 失敗した束は半分に割って起動し直す。取り込めなかった指標は一覧に入らず 410 のまま (値の無いページは出ない)
 #

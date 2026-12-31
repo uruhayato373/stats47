@@ -12,7 +12,7 @@ import type { MetricConfig, SourceConfig } from "../types.js";
 import { R2_LOCAL } from "./batch-context.js";
 import { fetchEstatData, type EstatFetchResult } from "./estat-fetch.js";
 import { kakeiEstatSource, remapPrimaryAreas, fetchCityData } from "./city-source.js";
-import { applySupplements, fetchSampleCounts, shapeForPrefecture, shapeForCity, type ShapedRow } from "./shape.js";
+import { applySupplements, fetchSampleCounts, readRetainedPublishedValues, shapeForPrefecture, shapeForCity, type ShapedRow } from "./shape.js";
 
 // known-broken は「公開済みの欠陥を認知している」だけなので新規書き込みを許可しない。
 // legitimate は統計の定義上正しい形であり、重症度ラチェットの範囲内なら書き込んでよい。
@@ -168,6 +168,26 @@ async function readPublishedCoverage(
   }
 }
 
+/**
+ * 出どころが e-Stat の外 (`external`) で、過去の年だけを e-Stat の古い表から足す指標か。
+ * 主出典の年は外の取り込みが作った公開中の値をそのまま残し、`supplementalSources` の年だけを取りに行く。
+ */
+export function addsEstatYearsToExternal(config: MetricConfig): boolean {
+  return config.source.kind === "external" && (config.supplementalSources ?? []).some((s) => s.source.kind === "estat");
+}
+
+/** 上の指標の主出典の年を公開中の値から読む。1 行も無ければ、過去の年だけで上書きしないよう止める */
+async function fetchPublishedPrimary(config: MetricConfig): Promise<EstatFetchResult> {
+  const supplied = new Set((config.supplementalSources ?? []).flatMap((s) => [...s.years]));
+  if (config.years === "all") throw new Error(`${config.key}: 外の出典に年を足す指標は years を明示する`);
+  const all = "years" in config.years
+    ? config.years.years
+    : Array.from({ length: config.years.to - config.years.from + 1 }, (_, i) => (config.years as { from: number }).from + i);
+  const values = await readRetainedPublishedValues(config.key, "prefecture", all.filter((year) => !supplied.has(year)));
+  if (values.length === 0) throw new Error(`${config.key}: 公開中の値に主出典の年が無い (先に外の取り込みを流す)`);
+  return { values, sources: [], raw: { totalNumber: values.length, toNumber: values.length } };
+}
+
 export async function processOne(
   config: MetricConfig,
   appId: string,
@@ -181,7 +201,8 @@ export async function processOne(
   if (config.source.kind === "calculated") {
     return { key: config.key, ok: false, status: "skip", message: "calculated metric skipped (deps required)" };
   }
-  if (!independentCity && (config.source.kind === "external" || config.source.kind === "mlit")) {
+  const extendsExternal = !independentCity && addsEstatYearsToExternal(config);
+  if (!independentCity && !extendsExternal && (config.source.kind === "external" || config.source.kind === "mlit")) {
     const relabeled = dryRun ? 0 : await relabelPublishedYearNames(config);
     return { key: config.key, ok: false, status: "skip", relabeled, message: `${config.source.kind} source skipped (fetcher not implemented yet)${relabeled ? ` yearName=${relabeled}` : ""}` };
   }
@@ -198,7 +219,7 @@ export async function processOne(
     src = config.citySource!;
   }
   const wantPref = !independentCity && config.entities.includes("prefecture");
-  const wantCity = config.entities.includes("city");
+  const wantCity = !extendsExternal && config.entities.includes("city");
   if (!wantPref && !wantCity) {
     return { key: config.key, ok: false, status: "skip", message: "no prefecture/city entity skipped (port/migration not in scope)" };
   }
@@ -333,10 +354,12 @@ export async function processOne(
     }
 
     if (wantPref) {
+      // 主出典の読み替えは補完の年を足す前に終える (足した後だと、読み替え済みの補完の行にもう一度かかる)
+      const primary = extendsExternal ? await fetchPublishedPrimary(config) : await fetchEstatData(appId, src);
       const fetched = await applySupplements(
-        appId, config, await fetchEstatData(appId, src), supplementCache, notes, "prefecture",
+        appId, config, { ...primary, values: remapPrimaryAreas(config.source, primary.values) }, supplementCache, notes, "prefecture",
       );
-      const values = remapPrimaryAreas(config.source, fetched.values);
+      const values = fetched.values;
       const sampleSpec = config.source.kind === "estat" ? config.source.sampleCount : undefined;
       const counts = sampleSpec ? await fetchSampleCounts(appId, src, sampleSpec) : null;
       const sample = sampleSpec && counts ? { counts, spec: sampleSpec } : undefined;

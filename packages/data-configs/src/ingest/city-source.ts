@@ -1,7 +1,7 @@
-import { isCityAreaCode, PREFECTURE_CAPITAL_CITIES, prefectureAreaCodeOf, to2DigitPrefCode } from "@stats47/area";
+import { isCityAreaCode, isPrefectureAreaCode, NATIONAL_AREA_CODE, PREFECTURE_CAPITAL_CITIES, prefectureAreaCodeOf, to2DigitPrefCode } from "@stats47/area";
 import { prefToCityStatsDataId } from "../ssds/entity-source";
 import type { AreaAxisMember } from "../area-axis.js";
-import type { KakeiChousaSource, MetricConfig, SourceConfig } from "../types.js";
+import type { AreaRemap, KakeiChousaSource, MetricConfig, SourceConfig } from "../types.js";
 import { catalogAxisMembers, fetchAxisMembers } from "./area-axis-fetch.js";
 import { fetchEstatData, type EstatFetchResult, type EstatValue } from "./estat-fetch.js";
 import { shapeForCity, shapeForPrefecture } from "./shape.js";
@@ -117,10 +117,58 @@ export function remapCapitalCityCodes(values: EstatValue[]): EstatValue[] {
   return [...current, ...former];
 }
 
-/** 主出典の地域を都道府県コードへそろえる。家計調査と、`areaRemap` を宣言した県庁所在市の表だけが対象 */
+/** 県が 1 つだけの地方の行 → 県 (北海道地方・沖縄地方) */
+const SINGLE_PREFECTURE_REGIONS = new Map([["00042", "01000"], ["00057", "47000"]]);
+
+/** 北海道・沖縄の県の行が無い表で、県 1 つだけの地方の行を県へ写す。県の行もある表に使うと値が 2 重になるので止める */
+export function remapSinglePrefectureRegions(values: EstatValue[]): EstatValue[] {
+  const prefectures = new Set(SINGLE_PREFECTURE_REGIONS.values());
+  if (values.some((v) => prefectures.has(v["@area"]))) throw new Error("single-prefecture-region: 北海道か沖縄県の行がある表には使えない");
+  return values.map((v) => ({ ...v, "@area": SINGLE_PREFECTURE_REGIONS.get(v["@area"]) ?? v["@area"] }));
+}
+
+/**
+ * 県コードが 2 つずれていることを、表の地域の名前 (03000 = 北海道、49000 = 沖縄) で確かめた表 (2026-12-31 確認)。
+ * 事業所の無い県は行ごと無く、値の行だけでは見分けられないので、`prefecture-code-offset-2` を使えるのはここにある表だけにする
+ * (`__tests__/supplemental-values.test.ts` が全指標を照合する)。
+ */
+export const OFFSET_PREFECTURE_CODE_TABLES: ReadonlySet<string> = new Set([
+  "0003325921", "0003325922", "0003325923", "0003325924", "0003325926", "0003325928",
+  "0003389992", "0003389993", "0003389994", "0003389995", "0003389997", "0003389999",
+  "0003432907", "0003432908", "0003432909", "0003432910", "0003432912", "0003432914",
+  "0003448119", "0003448120", "0003448121", "0003448122", "0003448124", "0003448125",
+]);
+
+/**
+ * 県コードが一律に 2 つ大きい表 (工業統計調査 2017〜2020 年の産業編) を正しいコードへ戻す。02000 は「全国計」。
+ * 正しいコードの北海道 (01000)・全国 (00000) がある表や、北海道から沖縄までの範囲 (03000〜49000) に行が無い表はずれていないので止める。
+ */
+export function remapOffsetPrefectureCodes(values: EstatValue[]): EstatValue[] {
+  // 2 つ小さい番号が県のコードになる行だけを県とみなす (下 3 桁が 000 でない市区町村の行は、引いても県のコードにならない)
+  const shifted = values.flatMap((v) => {
+    const area = String(Number(v["@area"]) - 2000).padStart(v["@area"].length, "0");
+    return isPrefectureAreaCode(area) ? [{ ...v, "@area": area }] : [];
+  });
+  if (shifted.length === 0 || values.some((v) => v["@area"] === "01000" || v["@area"] === NATIONAL_AREA_CODE)) throw new Error("prefecture-code-offset-2: 県コードが 2 つずれた表ではない");
+  return shifted;
+}
+
+const AREA_REMAPPERS: Readonly<Record<AreaRemap, (values: EstatValue[]) => EstatValue[]>> = {
+  "kakei-capital-city": remapKakeiAreas,
+  "capital-city-code": remapCapitalCityCodes,
+  "single-prefecture-region": remapSinglePrefectureRegions,
+  "prefecture-code-offset-2": remapOffsetPrefectureCodes,
+};
+
+/** 宣言された方式で地域を都道府県コードへそろえる。主出典と補完の表で同じものを使う */
+export function remapAreas(values: EstatValue[], remap: AreaRemap): EstatValue[] {
+  return AREA_REMAPPERS[remap](values);
+}
+
+/** 主出典の地域を都道府県コードへそろえる。家計調査と、`areaRemap` を宣言した表だけが対象 */
 export function remapPrimaryAreas(source: SourceConfig, values: EstatValue[]): EstatValue[] {
   if (source.kind === "kakei-chousa") return remapKakeiAreas(values);
-  if (source.kind === "estat" && source.areaRemap === "capital-city-code") return remapCapitalCityCodes(values);
+  if (source.kind === "estat" && source.areaRemap) return remapAreas(values, source.areaRemap);
   return values;
 }
 

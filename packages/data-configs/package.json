@@ -220,7 +220,7 @@
     "validate:open-data-catalog": "tsx scripts/validate-open-data-catalog.ts",
     "check:open-data-links": "tsx scripts/check-open-data-links.ts",
     "test": "vitest",
-    "type-check": "tsc --noEmit",
+    "type-check": "tsc --noEmit && node scripts/type-check-metrics.mjs",
     "validate:polarity": "tsx scripts/validate-polarity.ts",
     "audit:money-unit-scale": "tsx scripts/audit-money-unit-scale.ts",
     "build:estat-availability": "tsx scripts/build-estat-availability.ts",
@@ -250,10 +250,11 @@
     "@stats47/r2-storage": "*"
   },
   "devDependencies": {
+    "ajv": "^6.15.0",
+    "esbuild": "^0.28.1",
+    "jszip": "^3.10.1",
     "tsx": "^4.19.0",
     "typescript": "^5.3.3",
-    "vitest": "^4.1.12",
-    "ajv": "^6.15.0",
-    "jszip": "^3.10.1"
+    "vitest": "^4.1.12"
   }
 }

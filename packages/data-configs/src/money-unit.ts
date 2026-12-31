@@ -31,6 +31,10 @@ import { parseUnit } from "./unit/unit-semantics";
  */
 export function moneyUnitExponent(unit: string | null | undefined): number | null {
   if (typeof unit !== "string" || unit.trim() === "") return null;
+  // 「10億円」のように 10 の倍数を単位の頭に付けた原単位 (法人土地・建物基本調査など)
+  const tens = /^(10+)(.*円)$/.exec(unit.trim());
+  const base = tens ? moneyUnitExponent(tens[2]) : null;
+  if (tens && base !== null) return base + tens[1].length - 1;
   const parsed = parseUnit(unit);
   if (parsed.dimension !== "currency" || parsed.hasDenominator) return null;
   return parsed.scaleExponent;
@@ -122,6 +126,13 @@ export function pinnedClassUnit(
   axisName: string | null | undefined,
   item: { name?: string | null; unit?: string | null } | null | undefined,
 ): string | null {
+  // 工業統計・商業統計・特定サービス産業実態調査は「出荷額（百万円）」「1事業所当たり［年間売上高］（万円）」と項目名に書く。
+  // 分類に「組合」など別の単位が付いた表でも、項目名の金額の単位がその項目の値の単位になる
+  const inParen = item?.name?.match(/（([^（）]+)）$/)?.[1];
+  if (inParen && moneyUnitExponent(inParen) !== null) return inParen;
+  // 全国物価統計は「１か月，円」と数量の単位を前に付ける
+  const lastPart = item?.unit?.split("，").pop();
+  if (lastPart && moneyUnitExponent(lastPart) !== null) return lastPart;
   if (item?.unit) return item.unit;
   // 経済構造実態調査は単位を項目名の末尾に書く (例「製造品出荷額等【百万円】」)。
   // 小売物価統計の【】は銘柄の補足なので、金額の単位として読めるものだけを使う

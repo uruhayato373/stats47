@@ -12,7 +12,7 @@ export interface EstatValue {
   "@area": string;
   "@time": string;
   $: string;
-  /** pin していない分類軸は @cat01〜@cat05 / @tab として返る (areaAxis の写像に使う) */
+  /** pin していない分類軸は @cat01〜@cat09 / @tab として返る (areaAxis の写像に使う) */
   [axisAttr: string]: string | undefined;
 }
 
@@ -98,7 +98,12 @@ const AXIS_PARAM = {
   cat03: "cdCat03",
   cat04: "cdCat04",
   cat05: "cdCat05",
+  cat06: "cdCat06",
+  cat07: "cdCat07",
+  cat08: "cdCat08",
+  cat09: "cdCat09",
   tab: "cdTab",
+  area: "cdArea",
 } as const;
 
 export type EstatAxisName = keyof typeof AXIS_PARAM;
@@ -287,6 +292,10 @@ export async function fetchEstatData(
     if (config.cdCat04) params.set("cdCat04", config.cdCat04);
     if (config.cdCat05) params.set("cdCat05", config.cdCat05);
     if (config.cdCat06) params.set("cdCat06", config.cdCat06);
+    if (config.cdCat07) params.set("cdCat07", config.cdCat07);
+    if (config.cdCat08) params.set("cdCat08", config.cdCat08);
+    if (config.cdCat09) params.set("cdCat09", config.cdCat09);
+    if (config.cdArea) params.set("cdArea", config.cdArea);
     if (config.cdTab) params.set("cdTab", config.cdTab);
     const url = `${ESTAT_API.BASE_URL}${ESTAT_ENDPOINTS.GET_STATS_DATA}?${params}`;
     const res = await fetch(url);
@@ -350,7 +359,7 @@ export async function fetchEstatData(
   //  2003 年のデータを 2018 年として配信してしまう)。取り出せなければ推測せず失敗させる。
   fillMissingTimeFromSurveyDate(
     values,
-    (stat.TABLE_INF as Record<string, unknown> | undefined)?.SURVEY_DATE,
+    stat.TABLE_INF,
     config.statsDataId,
   );
   resolveSerialTimeCodes(

@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest';
 
 import { METRICS_REGISTRY, buildRecipe, mergeDataSourceEntries } from '@stats47/data-configs';
 import { getReferenceDataSource } from '@stats47/data-configs/data-source';
-import { resolveProvenanceByParams } from '@stats47/data-configs/provenance';
+import { provenanceCat01, resolveProvenanceByParams } from '@stats47/data-configs/provenance';
 import referenceSources from '../../../../../data/provenance/reference-sources/sources.json';
 import surveysMaster from '../../../../../data/surveys/master/surveys.json';
 
@@ -105,7 +105,7 @@ describe('resolveMetricDataSources', () => {
     expect(supplements.length).toBeGreaterThan(0);
     for (const { key, source } of supplements) {
       if (source.kind !== 'estat') continue;
-      const surveys = resolveProvenanceByParams(source.statsDataId, source.cdCat01);
+      const surveys = resolveProvenanceByParams(source.statsDataId, provenanceCat01(source));
       expect(surveys.length, `${key}: ${source.statsDataId}`).toBeGreaterThan(0);
       for (const survey of surveys) {
         expect(surveysMaster.some(({ id }) => id === survey.id), `${key}: ${survey.id}`).toBe(true);

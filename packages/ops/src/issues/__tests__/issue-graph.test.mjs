@@ -305,6 +305,8 @@ test("系列 (家計調査の分析単位) は ID の実在だけを見て、群
 test("指標の定義の entities を問いの粒度の語彙で読む", () => {
   assert.deepEqual([...grainsOfMetricSource(`"entities": [\n    "prefecture",\n    "city",\n  ],`)], ["prefecture", "municipality"]);
   assert.deepEqual([...grainsOfMetricSource('"entities": ["port"],')], []);
+  // 年を補う出典の entities が本体より先に書かれていても、本体の粒度を読む
+  assert.deepEqual([...grainsOfMetricSource('"supplementalSources": [{ "entities": ["prefecture"] }], "entities": ["prefecture", "city"],')], ["prefecture", "municipality"]);
 });
 
 test("全国の集計で 2 つの値の関係を問うと、変化の軸が無ければ粒度不足", () => {

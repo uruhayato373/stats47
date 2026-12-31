@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import test from "node:test";
 import { datasetPath } from "../../../../../config/datasets.mjs";
-import { classifyFine, CURRENT_SINCE_YEAR } from "../fine-classification.mjs";
+import { classifyFine } from "../fine-classification.mjs";
 
 const read = (id) => JSON.parse(fs.readFileSync(new URL(`../../../../../${datasetPath(id)}`, import.meta.url), "utf8"));
 const defined = new Set(["保育所等数（基本票）"]);
@@ -21,10 +21,10 @@ test("知らない指摘が付いた候補を、通過として扱わない", ()
   assert.equal(kind("出生数（男）", "2023", ["新しい種類の指摘"]), "hold");
 });
 
-test("最新の年が古い候補は、男女の内訳でも終わった系列にする", () => {
-  assert.equal(kind("外国人人口（男）", String(CURRENT_SINCE_YEAR - 1)), "ended");
-  assert.equal(kind("外国人人口（男）", undefined), "ended");
-  assert.equal(kind("出生数（男）", String(CURRENT_SINCE_YEAR)), "breakdown");
+test("最新の年が古いことは、候補を外す理由にしない", () => {
+  assert.equal(kind("外国人人口（男）", "2005"), "breakdown");
+  assert.equal(kind("共働き世帯数", "2005"), "independent");
+  assert.equal(kind("外国人人口（男）", undefined), "hold");
 });
 
 test("詳細票は、基本票の指標が公開済みのときだけ重複扱いにする", () => {

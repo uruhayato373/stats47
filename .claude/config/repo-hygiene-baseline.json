@@ -124,6 +124,12 @@
       "code": "LARGE_FILE",
       "file": "data/ranking/color-policies/policies.json",
       "message": "1188766 bytes exceeds 1048576 bytes"
+    },
+    {
+      "code": "LARGE_FILE",
+      "file": "packages/data-configs/src/registry-source.ts",
+      "message": "2724548 bytes exceeds 1048576 bytes",
+      "reason": "指標の定義 (約 1.9 万ファイル) を並べる自動生成の一覧。読むのは道具と検査だけで、公開サイトは圧縮した束を読む。2026-12-31 に指標が増えて超えた。1 指標 1 ファイルの import 文なので詰められない"
     }
   ]
 }

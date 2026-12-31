@@ -14,6 +14,15 @@ describe('isCapitalCityValueMetric', () => {
     expect(check('actual-income-worker-households-per-month')).toBe(true);
   });
 
+  it('県庁所在市の表の写像を宣言した指標だけを県庁所在市の値とみなす。県コードを直すだけの写像は県全体の値のまま', () => {
+    const base = METRICS_REGISTRY['total-population']!;
+    const withRemap = (areaRemap: 'capital-city-code' | 'single-prefecture-region' | 'prefecture-code-offset-2') =>
+      isCapitalCityValueMetric({ ...base, source: { kind: 'estat', statsDataId: '0000000000', areaRemap } }, METRICS_REGISTRY);
+    expect(withRemap('capital-city-code')).toBe(true);
+    expect(withRemap('single-prefecture-region')).toBe(false);
+    expect(withRemap('prefecture-code-offset-2')).toBe(false);
+  });
+
   it('家計調査以外の指標は県全体の値のまま', () => {
     expect(check('total-population')).toBe(false);
   });

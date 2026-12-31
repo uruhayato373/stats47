@@ -301,7 +301,7 @@ describe("table-scoped manual equivalence audit", () => {
   it("wage metrics come from the registry, not a hard-coded metric count", () => {
     const wage = { statsDataId: table, status: "pushed" };
     expect(selectTableSnapshotTargets(table, [wage], [base])).toHaveLength(1);
-    expect(selectTableSnapshotTargets(table, [wage], listAllMetrics())).toHaveLength(113);
+    expect(selectTableSnapshotTargets(table, [wage], listAllMetrics())).toHaveLength(120);
   });
   it("parses a required table and optional output directory, rejecting ambiguous arguments", () => {
     expect(parseAuditArgs(["--table", primary, "--out", "/private/tmp/equivalence"])).toEqual({ table: primary, markVerified: false, out: resolve("/private/tmp/equivalence") });
@@ -375,6 +375,6 @@ describe("verified ledger transition", () => {
   it("accepts --mark-verified only once and also permits re-auditing verified tables", () => {
     expect(parseAuditArgs(["--table", table, "--mark-verified"]).markVerified).toBe(true);
     expect(() => parseAuditArgs(["--table", table, "--mark-verified", "--mark-verified"])).toThrow();
-    expect(selectTableSnapshotTargets(table, [{ statsDataId: table, status: "verified" }], listAllMetrics())).toHaveLength(113);
+    expect(selectTableSnapshotTargets(table, [{ statsDataId: table, status: "verified" }], listAllMetrics())).toHaveLength(120);
   });
 });

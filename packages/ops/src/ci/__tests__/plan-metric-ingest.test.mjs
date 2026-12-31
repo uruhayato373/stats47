@@ -66,6 +66,11 @@ test("出どころが external の指標は e-Stat の取り込みに渡さな�
   assert.equal(isExternalMetric("package.json", () => externalSingleQuoted), true);
   assert.equal(isExternalMetric("package.json", () => estat), false);
   assert.equal(isExternalMetric("does-not-exist.ts", () => external), false);
+  // 過去の年だけを e-Stat の表から足す external は渡す (渡さないと、足した年が本番に入らないまま残る)
+  const withEstatYears = `${external}\n"supplementalSources": [{ "years": [2005], "source": { "kind": "estat" } }]`;
+  assert.equal(isExternalMetric("package.json", () => withEstatYears), false);
+  const withRetainedYears = `${external}\n"supplementalSources": [{ "years": [2005], "source": { "kind": "retained-published" } }]`;
+  assert.equal(isExternalMetric("package.json", () => withRetainedYears), true);
   // 実物: 食料自給率は external、総人口は e-Stat
   const root = fileURLToPath(new URL("../../../../../", import.meta.url));
   assert.equal(isExternalMetric(`${root}data/metrics/food-self-sufficiency-rate-calorie.ts`), true);

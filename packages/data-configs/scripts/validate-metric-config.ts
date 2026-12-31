@@ -379,6 +379,8 @@ function main() {
   // 正典: .claude/rules/unit-semantics-standards.md / packages/data-configs/src/money-unit.ts
   for (const r of rows) {
     if (r.valueScale === null) continue;
+    // 小数の比 (1.23) で載る表を ％ に直す 100 倍だけは、倍率が単位から一つに決まる
+    if (r.valueScale === 100 && r.unit === "％") continue;
     if (moneyUnitExponent(r.unit) === null) {
       errors.push(
         `[value-scale] ${r.file}: valueScale は金額単位族専用 (unit="${r.unit}" は族外)`

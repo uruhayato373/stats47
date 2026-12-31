@@ -12,7 +12,8 @@
  * 消したファイルは取り込まない (registry に無い key を渡すと page-data-batch が止まる)。
  * 出どころが e-Stat 以外 (source.kind が external) の指標も渡さない。page-data-batch は取得できずに飛ばし、
  * 1 件も上げる値が無いと止まる (2026-12-01 に食料自給率だけを渡してデプロイの後の取り込みが落ちた)。
- * external の指標は external-metric-ingest.yml が取り込む。
+ * external の指標は external-metric-ingest.yml が取り込む。過去の年だけを e-Stat の表から足す external の指標は、
+ * page-data-batch が公開中の年を残して足すので渡す。
  * 正典: .claude/rules/metric-config-standards.md「取り込みの確かめと反映」
  */
 import { execFileSync } from "node:child_process";
@@ -60,10 +61,13 @@ export function changedMetricKeys({ base, head, cwd = process.cwd(), git = runGi
 
 const EXTERNAL_SOURCE = /["']?source["']?\s*:\s*\{\s*["']?kind["']?\s*:\s*["']external["']/;
 
-/** 指標の定義の source.kind が external か (ファイルが無ければ false。消した指標は上で除いている) */
+const ESTAT_SUPPLEMENT = /["']?supplementalSources["']?\s*:\s*\[[\s\S]*?["']?kind["']?\s*:\s*["']estat["']/;
+
+/** page-data-batch が値を取れない external の指標か (ファイルが無ければ false。消した指標は上で除いている) */
 export function isExternalMetric(file, read = (path) => readFileSync(path, "utf8")) {
   if (!existsSync(file)) return false;
-  return EXTERNAL_SOURCE.test(read(file));
+  const text = read(file);
+  return EXTERNAL_SOURCE.test(text) && !ESTAT_SUPPLEMENT.test(text);
 }
 
 function runGit(args, cwd) {

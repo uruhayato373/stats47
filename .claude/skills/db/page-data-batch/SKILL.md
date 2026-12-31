@@ -105,6 +105,6 @@ provenance の規約は [`data-provenance-standards.md`](../../../rules/data-pro
 ## 参照
 
 - 実装: `packages/data-configs/scripts/page-data-batch.ts`
-- registry: `packages/data-configs/src/registry.ts`
+- registry: `packages/data-configs/src/registry-source.ts` (一覧。読むのは `registry.ts`)
 - 型: `packages/data-configs/src/types.ts`
 - 関連: `/publish-ranking`, `/push-r2`

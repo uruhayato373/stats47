@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
 import {
@@ -54,10 +55,13 @@ test("新しい指標だけを取り込みに回し、外す指標には理由�
   });
 });
 
-test("1 回の起動は data-refresh の ranking の範囲の上限 50 件に収める", () => {
-  assert.equal(MAX_KEYS_PER_RUN, 50);
-  const keys = Array.from({ length: 101 }, (_, i) => `k-${i}`);
-  assert.deepEqual(chunkKeys(keys).map((chunk) => chunk.length), [50, 50, 1]);
+test("1 回の起動は data-refresh の ranking の範囲の上限 500 件に収める", () => {
+  assert.equal(MAX_KEYS_PER_RUN, 500);
+  // 入口の検査 (data-refresh.yml) が同じ数で止めないと、起動した束がすべて入口で落ちる
+  const workflow = readFileSync(new URL("../../../../../.github/workflows/data-refresh.yml", import.meta.url), "utf8");
+  assert.ok(workflow.includes(`keys.length > ${MAX_KEYS_PER_RUN} ||`));
+  const keys = Array.from({ length: 1001 }, (_, i) => `k-${i}`);
+  assert.deepEqual(chunkKeys(keys).map((chunk) => chunk.length), [500, 500, 1]);
 });
 
 test("R2 の観測値の有無は HEAD の 200 と 404 だけで決め、それ以外は判定できないので止める", async () => {
@@ -99,10 +103,10 @@ function fakeRuns({ conclusions = [], fail = new Set(), storeOnFailure = false }
 }
 
 test("束は 1 本ずつ起動し、全件が成功すれば取り込み済みとして返す", async () => {
-  const keys = Array.from({ length: 60 }, (_, i) => `k-${String(i).padStart(2, "0")}`);
+  const keys = Array.from({ length: 510 }, (_, i) => `k-${String(i).padStart(3, "0")}`);
   const runs = fakeRuns();
   const result = await runNewMetricIngest(keys, runs.deps);
-  assert.deepEqual(runs.dispatched.map((chunk) => chunk.length), [50, 10]);
+  assert.deepEqual(runs.dispatched.map((chunk) => chunk.length), [500, 10]);
   assert.deepEqual(result.ingested, keys);
   assert.deepEqual(result.failed, []);
 });
@@ -140,11 +144,11 @@ test("失敗した run が観測値だけ上げた指標は、次の束から外
 });
 
 test("起動の本数に上限を置き、残りは次の機会に回したと返す", async () => {
-  const keys = Array.from({ length: 50 * (MAX_DISPATCHES + 2) }, (_, i) => `k-${String(i).padStart(4, "0")}`);
+  const keys = Array.from({ length: MAX_KEYS_PER_RUN * (MAX_DISPATCHES + 2) }, (_, i) => `k-${String(i).padStart(4, "0")}`);
   const runs = fakeRuns();
   const result = await runNewMetricIngest(keys, runs.deps);
   assert.equal(runs.dispatched.length, MAX_DISPATCHES);
-  assert.equal(result.exhausted.length, 100);
+  assert.equal(result.exhausted.length, MAX_KEYS_PER_RUN * 2);
 });
 
 test("r2-write の排他に入る workflow を中身から選ぶ (data-refresh・デプロイは入り、ほかは入らない)", () => {

@@ -12,10 +12,10 @@ import { applyValueScale } from "../money-unit.js";
 import { mergeSupplementalValues } from "../supplemental-values.js";
 import { applyValueCorrections } from "../value-corrections";
 import { applySampleCounts, sampleCountKey } from "../sample-count";
-import type { MetricConfig, SampleCountSpec, SourceConfig } from "../types.js";
+import type { AreaRemap, MetricConfig, SampleCountSpec, SourceConfig } from "../types.js";
 import { REPO_ROOT } from "./batch-context.js";
 import { fetchEstatData, parseEstatValue, type EstatFetchResult, type EstatValue } from "./estat-fetch.js";
-import { isIngestableCityCode, remapCapitalCityCodes, remapKakeiAreas } from "./city-source.js";
+import { isIngestableCityCode, remapAreas } from "./city-source.js";
 
 // ---- area マスタ (areaName 付与用) -------------------------------------
 interface AreaMasters {
@@ -235,11 +235,9 @@ export function shapeForCity(config: MetricConfig, values: EstatValue[], actualS
   return { metricKey: config.key, entityKind: "city" as const, rows, meta: buildMeta(config, rows, actualSource) };
 }
 
-/** 補完の表が県庁所在市単位のとき、都道府県コードへ写す (`SupplementalSource.areaRemap`) */
-export function remapSupplementAreas(values: EstatValue[], remap: "kakei-capital-city" | "capital-city-code" | undefined): EstatValue[] {
-  if (remap === "kakei-capital-city") return remapKakeiAreas(values);
-  if (remap === "capital-city-code") return remapCapitalCityCodes(values);
-  return values;
+/** 補完の表の地域を都道府県コードへそろえる (`SupplementalSource.areaRemap`) */
+export function remapSupplementAreas(values: EstatValue[], remap: AreaRemap | undefined): EstatValue[] {
+  return remap ? remapAreas(values, remap) : values;
 }
 
 /**

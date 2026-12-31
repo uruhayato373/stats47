@@ -29,7 +29,7 @@
             "additionalProperties": false,
             "required": ["kind", "reason"],
             "properties": {
-              "kind": { "enum": ["duplicate", "hold", "ended", "variant", "breakdown", "independent"] },
+              "kind": { "enum": ["duplicate", "hold", "variant", "breakdown", "independent"] },
               "reason": { "type": "string", "minLength": 1 }
             }
           },
