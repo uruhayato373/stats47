@@ -1981,7 +1981,7 @@
     },
     {
       "metricKey": "carpentry-contractor-workers",
-      "pageId": null,
+      "pageId": "ranking:carpentry-contractor-workers",
       "title": "大工工事の業者で働く人の数",
       "sources": [
         {
@@ -2156,7 +2156,7 @@
     },
     {
       "metricKey": "chemical-product-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:chemical-product-wholesale-sales",
       "title": "化学製品の卸売の年間販売額",
       "sources": [
         {
@@ -2240,7 +2240,7 @@
     },
     {
       "metricKey": "child-welfare-assistance-cost-prefecture",
-      "pageId": null,
+      "pageId": "ranking:child-welfare-assistance-cost-prefecture",
       "title": "児童福祉の扶助費",
       "sources": [
         {
@@ -2319,7 +2319,7 @@
     },
     {
       "metricKey": "cinema-online-ticket-sales-share",
-      "pageId": null,
+      "pageId": "ranking:cinema-online-ticket-sales-share",
       "title": "映画館の売上のうちネット予約の割合",
       "sources": [
         {
@@ -2523,7 +2523,7 @@
     },
     {
       "metricKey": "clinic-individually-owned-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-individually-owned-rate",
       "title": "個人が開いている診療所の割合",
       "sources": [
         {
@@ -2778,7 +2778,7 @@
     },
     {
       "metricKey": "clinic-sunday-morning-open-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-sunday-morning-open-rate",
       "title": "日曜の午前に診療する診療所の割合",
       "sources": [
         {
@@ -2859,7 +2859,7 @@
     },
     {
       "metricKey": "clinic-upper-endoscopy-provider-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-upper-endoscopy-provider-rate",
       "title": "胃の内視鏡検査ができる診療所の割合",
       "sources": [
         {
@@ -2944,7 +2944,7 @@
     },
     {
       "metricKey": "committee-member-remuneration-prefecture",
-      "pageId": null,
+      "pageId": "ranking:committee-member-remuneration-prefecture",
       "title": "行政委員や非常勤職員などの報酬総額",
       "sources": [
         {
@@ -2980,7 +2980,7 @@
     },
     {
       "metricKey": "communication-equipment-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:communication-equipment-manufacturing-employee-count",
       "title": "電話・無線機など通信機器の製造業の従業者数",
       "sources": [
         {
@@ -3123,7 +3123,7 @@
     },
     {
       "metricKey": "community-farming-joint-sales-accounting-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-joint-sales-accounting-share",
       "title": "出荷・販売の経理を共同にする集落営農の割合",
       "sources": [
         {
@@ -3273,7 +3273,7 @@
     },
     {
       "metricKey": "community-farming-multifunction-payment-area-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-multifunction-payment-area-share",
       "title": "農地や水路を守る交付金の対象地域にある集落営農の割合",
       "sources": [
         {
@@ -4008,7 +4008,7 @@
     },
     {
       "metricKey": "conjunctivitis-patient-count",
-      "pageId": null,
+      "pageId": "ranking:conjunctivitis-patient-count",
       "title": "結膜炎の患者数",
       "sources": [
         {
@@ -4085,7 +4085,7 @@
     },
     {
       "metricKey": "construction-contractor-personnel-cost",
-      "pageId": null,
+      "pageId": "ranking:construction-contractor-personnel-cost",
       "title": "建設業者の人件費",
       "sources": [
         {
@@ -4123,7 +4123,7 @@
     },
     {
       "metricKey": "construction-machine-rental-sales",
-      "pageId": null,
+      "pageId": "ranking:construction-machine-rental-sales",
       "title": "土木・建設機械のレンタル売上高",
       "sources": [
         {
@@ -5249,7 +5249,7 @@
     },
     {
       "metricKey": "dental-assistant-count",
-      "pageId": null,
+      "pageId": "ranking:dental-assistant-count",
       "title": "歯科診療所で働く歯科助手などの数",
       "sources": [
         {
@@ -5423,7 +5423,7 @@
     },
     {
       "metricKey": "disaster-base-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-base-hospital-count",
       "title": "災害拠点病院の数",
       "sources": [
         {
@@ -5496,7 +5496,7 @@
     },
     {
       "metricKey": "disaster-public-works-restoration-cost",
-      "pageId": null,
+      "pageId": "ranking:disaster-public-works-restoration-cost",
       "title": "公共土木施設の災害復旧事業費",
       "sources": [
         {
@@ -5573,7 +5573,7 @@
     },
     {
       "metricKey": "dispensing-pharmacy-store-sales",
-      "pageId": null,
+      "pageId": "ranking:dispensing-pharmacy-store-sales",
       "title": "調剤薬局の年間販売額",
       "sources": [
         {
@@ -5634,7 +5634,7 @@
     },
     {
       "metricKey": "divorce-with-children-rate",
-      "pageId": null,
+      "pageId": "ranking:divorce-with-children-rate",
       "title": "子どものいる夫婦の離婚の割合",
       "sources": [
         {
@@ -5720,7 +5720,7 @@
     },
     {
       "metricKey": "double-glazing-any-window-dwelling-rate",
-      "pageId": null,
+      "pageId": "ranking:double-glazing-any-window-dwelling-rate",
       "title": "二重窓や複層ガラスの窓がある住宅の割合",
       "sources": [
         {
@@ -5848,7 +5848,7 @@
     },
     {
       "metricKey": "dslr-camera-price",
-      "pageId": null,
+      "pageId": "ranking:dslr-camera-price",
       "title": "デジタル一眼レフカメラの価格",
       "sources": [
         {

@@ -2398,7 +2398,7 @@
     },
     {
       "metricKey": "cement-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:cement-wholesale-sales",
       "title": "セメントの卸売の年間販売額",
       "sources": [
         {
@@ -2720,7 +2720,7 @@
     },
     {
       "metricKey": "checkup-skipped-under-treatment-count",
-      "pageId": null,
+      "pageId": "ranking:checkup-skipped-under-treatment-count",
       "title": "通院や入院をしていたので健診を受けなかった人の数",
       "sources": [
         {
@@ -2847,7 +2847,7 @@
     },
     {
       "metricKey": "chemical-products-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:chemical-products-seaborne-cargo",
       "title": "化学工業品の海上出入貨物量",
       "sources": [
         {
@@ -2892,7 +2892,7 @@
     },
     {
       "metricKey": "cherry-cultivated-area-census",
-      "pageId": null,
+      "pageId": "ranking:cherry-cultivated-area-census",
       "title": "さくらんぼの栽培面積",
       "sources": [
         {
@@ -2951,7 +2951,7 @@
     },
     {
       "metricKey": "child-dental-caries-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:child-dental-caries-rate-elementary",
       "title": "むし歯のある子どもの割合",
       "sources": [
         {
@@ -3118,7 +3118,7 @@
     },
     {
       "metricKey": "child-ear-disease-rate-junior-high",
-      "pageId": null,
+      "pageId": "ranking:child-ear-disease-rate-junior-high",
       "title": "耳の病気がある子どもの割合",
       "sources": [
         {
@@ -3210,7 +3210,7 @@
     },
     {
       "metricKey": "childcare-cost-70k-or-more-household-rate",
-      "pageId": null,
+      "pageId": "ranking:childcare-cost-70k-or-more-household-rate",
       "title": "育児の費用が月7万円以上の世帯の割合",
       "sources": [
         {
@@ -3287,7 +3287,7 @@
     },
     {
       "metricKey": "childcare-employee-flextime-use-rate",
-      "pageId": null,
+      "pageId": "ranking:childcare-employee-flextime-use-rate",
       "title": "子育て中のフレックス・時差出勤の利用率",
       "sources": [
         {
@@ -3394,7 +3394,7 @@
     },
     {
       "metricKey": "chronic-kidney-disease-patient-count",
-      "pageId": null,
+      "pageId": "ranking:chronic-kidney-disease-patient-count",
       "title": "慢性腎臓病の患者数",
       "sources": [
         {
@@ -3471,7 +3471,7 @@
     },
     {
       "metricKey": "clinic-home-rehabilitation-provider-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-home-rehabilitation-provider-count",
       "title": "訪問リハビリをする診療所数",
       "sources": [
         {
@@ -3517,7 +3517,7 @@
     },
     {
       "metricKey": "community-farming-income-stabilization-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-income-stabilization-share",
       "title": "経営安定の交付金制度に加入する集落営農の割合",
       "sources": [
         {
@@ -3700,7 +3700,7 @@
     },
     {
       "metricKey": "company-100-999-average-tenure",
-      "pageId": null,
+      "pageId": "ranking:company-100-999-average-tenure",
       "title": "フルタイムで働く人の平均勤続年数",
       "sources": [
         {
@@ -3740,7 +3740,7 @@
     },
     {
       "metricKey": "confectionery-bread-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:confectionery-bread-wholesale-workers",
       "title": "菓子・パンの卸売事業所で働く人の数",
       "sources": [
         {
@@ -3801,7 +3801,7 @@
     },
     {
       "metricKey": "construction-site-worker-count",
-      "pageId": null,
+      "pageId": "ranking:construction-site-worker-count",
       "title": "建設業者で働く現場労働者の数",
       "sources": [
         {
@@ -3871,7 +3871,7 @@
     },
     {
       "metricKey": "convenience-store-parking-availability-share",
-      "pageId": null,
+      "pageId": "ranking:convenience-store-parking-availability-share",
       "title": "来客用の駐車場があるコンビニの割合",
       "sources": [
         {
@@ -4147,7 +4147,7 @@
     },
     {
       "metricKey": "craniotomy-postoperative-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:craniotomy-postoperative-length-of-stay",
       "title": "開頭手術の手術後の平均在院日数",
       "sources": [
         {
@@ -4284,7 +4284,7 @@
     },
     {
       "metricKey": "criminal-case-indictment-rate",
-      "pageId": null,
+      "pageId": "ranking:criminal-case-indictment-rate",
       "title": "刑事事件の起訴率",
       "sources": [
         {
@@ -4364,7 +4364,7 @@
     },
     {
       "metricKey": "daikon-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:daikon-shipment-volume",
       "title": "だいこんの出荷量",
       "sources": [
         {
@@ -4635,7 +4635,7 @@
     },
     {
       "metricKey": "daily-video-content-user-rate",
-      "pageId": null,
+      "pageId": "ranking:daily-video-content-user-rate",
       "title": "ネットの動画や音声を毎日楽しむ人の割合",
       "sources": [
         {
@@ -4965,7 +4965,7 @@
     },
     {
       "metricKey": "dental-care-facility-visit-care-count",
-      "pageId": null,
+      "pageId": "ranking:dental-care-facility-visit-care-count",
       "title": "介護施設で受ける歯科の訪問診療の件数",
       "sources": [
         {
@@ -5034,7 +5034,7 @@
     },
     {
       "metricKey": "dental-first-visit-patient-count",
-      "pageId": null,
+      "pageId": "ranking:dental-first-visit-patient-count",
       "title": "歯科診療所の初診患者数",
       "sources": [
         {
@@ -5143,7 +5143,7 @@
     },
     {
       "metricKey": "designated-industry-large-plant-electricity-consumption",
-      "pageId": null,
+      "pageId": "ranking:designated-industry-large-plant-electricity-consumption",
       "title": "大工場の電力消費量",
       "sources": [
         {
@@ -5414,7 +5414,7 @@
     },
     {
       "metricKey": "domestic-beef-loin-100g-special-sale-price",
-      "pageId": null,
+      "pageId": "ranking:domestic-beef-loin-100g-special-sale-price",
       "title": "国産牛ロース肉の特売価格",
       "sources": [
         {
@@ -5532,7 +5532,7 @@
     },
     {
       "metricKey": "driving-school-enrollment-fee",
-      "pageId": null,
+      "pageId": "ranking:driving-school-enrollment-fee",
       "title": "教習所の入所料",
       "sources": [
         {
@@ -5571,7 +5571,7 @@
     },
     {
       "metricKey": "dual-earner-households-with-child-under-6",
-      "pageId": null,
+      "pageId": "ranking:dual-earner-households-with-child-under-6",
       "title": "子どもが6歳未満の共働き世帯数",
       "sources": [
         {

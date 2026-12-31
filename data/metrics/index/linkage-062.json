@@ -3782,7 +3782,7 @@
     },
     {
       "metricKey": "cash-payment-share",
-      "pageId": null,
+      "pageId": "ranking:cash-payment-share",
       "title": "現金で支払う割合",
       "sources": [
         {
@@ -3867,7 +3867,7 @@
     },
     {
       "metricKey": "ceramic-stone-clay-manufacturing-cash-wages",
-      "pageId": null,
+      "pageId": "ranking:ceramic-stone-clay-manufacturing-cash-wages",
       "title": "窯業・土石製品製造業の現金給与総額",
       "sources": [
         {
@@ -4121,7 +4121,7 @@
     },
     {
       "metricKey": "chemical-fiber-wholesale-goods-sales",
-      "pageId": null,
+      "pageId": "ranking:chemical-fiber-wholesale-goods-sales",
       "title": "化学繊維の卸売販売額",
       "sources": [
         {
@@ -4157,7 +4157,7 @@
     },
     {
       "metricKey": "chemotherapy-discharged-patient-share",
-      "pageId": null,
+      "pageId": "ranking:chemotherapy-discharged-patient-share",
       "title": "退院患者のうち抗がん剤などの化学療法を受けた人の割合",
       "sources": [
         {
@@ -4208,7 +4208,7 @@
     },
     {
       "metricKey": "child-atopic-dermatitis-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:child-atopic-dermatitis-rate-elementary",
       "title": "アトピー性皮膚炎の子どもの割合",
       "sources": [
         {
@@ -4300,7 +4300,7 @@
     },
     {
       "metricKey": "child-atopic-dermatitis-rate-kindergarten",
-      "pageId": null,
+      "pageId": "ranking:child-atopic-dermatitis-rate-kindergarten",
       "title": "アトピー性皮膚炎の子どもの割合",
       "sources": [
         {
@@ -4392,7 +4392,7 @@
     },
     {
       "metricKey": "child-obesity-rate-age-9-female",
-      "pageId": null,
+      "pageId": "ranking:child-obesity-rate-age-9-female",
       "title": "肥満傾向の子どもの割合",
       "sources": [
         {
@@ -4478,7 +4478,7 @@
     },
     {
       "metricKey": "child-other-oral-disease-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:child-other-oral-disease-rate-elementary",
       "title": "むし歯以外の歯や口の病気がある子どもの割合",
       "sources": [
         {
@@ -4894,7 +4894,7 @@
     },
     {
       "metricKey": "chinese-chive-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:chinese-chive-shipment-volume",
       "title": "にらの出荷量",
       "sources": [
         {
@@ -5020,7 +5020,7 @@
     },
     {
       "metricKey": "chrysanthemum-cut-flower-output-value",
-      "pageId": null,
+      "pageId": "ranking:chrysanthemum-cut-flower-output-value",
       "title": "きく(切り花)の産出額",
       "sources": [
         {
@@ -5117,7 +5117,7 @@
     },
     {
       "metricKey": "clinic-dialysis-machine-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-dialysis-machine-count",
       "title": "診療所の人工透析装置の台数",
       "sources": [
         {
@@ -5190,7 +5190,7 @@
     },
     {
       "metricKey": "clinic-outsourced-laboratory-test-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-outsourced-laboratory-test-rate",
       "title": "血液などの検体検査を外部に委託する診療所の割合",
       "sources": [
         {
@@ -5278,7 +5278,7 @@
     },
     {
       "metricKey": "common-cold-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:common-cold-under-treatment-person-count",
       "title": "かぜで通院している人の数",
       "sources": [
         {
@@ -5366,7 +5366,7 @@
     },
     {
       "metricKey": "community-farming-area-per-organization",
-      "pageId": null,
+      "pageId": "ranking:community-farming-area-per-organization",
       "title": "集落営農1組織が担う農地の平均面積",
       "sources": [
         {
@@ -5498,7 +5498,7 @@
     },
     {
       "metricKey": "community-farming-dissolved-count",
-      "pageId": null,
+      "pageId": "ranking:community-farming-dissolved-count",
       "title": "解散・廃止した集落営農の数",
       "sources": [
         {
@@ -5603,7 +5603,7 @@
     },
     {
       "metricKey": "community-farming-feed-crop-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-feed-crop-share",
       "title": "飼料作物に取り組む集落営農の割合",
       "sources": [
         {
@@ -5698,7 +5698,7 @@
     },
     {
       "metricKey": "commute-under-15min-household-ratio",
-      "pageId": null,
+      "pageId": "ranking:commute-under-15min-household-ratio",
       "title": "通勤15分未満の世帯の割合",
       "sources": [
         {
@@ -5868,7 +5868,7 @@
     },
     {
       "metricKey": "cooking-oil-1500g-price",
-      "pageId": null,
+      "pageId": "ranking:cooking-oil-1500g-price",
       "title": "食用油の価格",
       "sources": [
         {
@@ -5906,7 +5906,7 @@
     },
     {
       "metricKey": "cooking-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:cooking-worker-average-age",
       "title": "調理の仕事をする人の平均年齢",
       "sources": [
         {
@@ -5973,7 +5973,7 @@
     },
     {
       "metricKey": "corporate-land-acquired-this-century-share",
-      "pageId": null,
+      "pageId": "ranking:corporate-land-acquired-this-century-share",
       "title": "法人の宅地のうち21世紀に入って取得した土地の割合",
       "sources": [
         {
@@ -6023,7 +6023,7 @@
     },
     {
       "metricKey": "cultivated-taranome-production",
-      "pageId": null,
+      "pageId": "ranking:cultivated-taranome-production",
       "title": "栽培たらのめの生産量",
       "sources": [
         {
@@ -6086,7 +6086,7 @@
     },
     {
       "metricKey": "cyclamen-pot-price",
-      "pageId": null,
+      "pageId": "ranking:cyclamen-pot-price",
       "title": "シクラメンの鉢植えの価格",
       "sources": [
         {
@@ -6124,7 +6124,7 @@
     },
     {
       "metricKey": "dairy-cattle-share-of-agricultural-output",
-      "pageId": null,
+      "pageId": "ranking:dairy-cattle-share-of-agricultural-output",
       "title": "農業産出額に占める乳用牛の割合",
       "sources": [
         {
@@ -6189,7 +6189,7 @@
     },
     {
       "metricKey": "dead-livestock-facility-count",
-      "pageId": null,
+      "pageId": "ranking:dead-livestock-facility-count",
       "title": "死んだ家畜を処理する施設の数",
       "sources": [
         {
@@ -6603,7 +6603,7 @@
     },
     {
       "metricKey": "detached-house-floor-area-per-dwelling",
-      "pageId": null,
+      "pageId": "ranking:detached-house-floor-area-per-dwelling",
       "title": "一戸建て住宅の延べ面積",
       "sources": [
         {
@@ -6720,7 +6720,7 @@
     },
     {
       "metricKey": "diesel-fuel-storage-capacity",
-      "pageId": null,
+      "pageId": "ranking:diesel-fuel-storage-capacity",
       "title": "軽油の貯油タンクの容量",
       "sources": [
         {
@@ -6860,7 +6860,7 @@
     },
     {
       "metricKey": "dried-food-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:dried-food-store-establishments",
       "title": "乾物屋の数",
       "sources": [
         {
@@ -6998,7 +6998,7 @@
     },
     {
       "metricKey": "dust-conveyor-count",
-      "pageId": null,
+      "pageId": "ranking:dust-conveyor-count",
       "title": "粉じんを出すコンベアの数",
       "sources": [
         {
