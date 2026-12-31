@@ -6816,7 +6816,7 @@
     },
     {
       "metricKey": "dyslipidemia-outpatient-count",
-      "pageId": null,
+      "pageId": "ranking:dyslipidemia-outpatient-count",
       "title": "脂質異常症の外来患者数",
       "sources": [
         {
@@ -6922,7 +6922,7 @@
     },
     {
       "metricKey": "education-public-servant-count-prefecture",
-      "pageId": null,
+      "pageId": "ranking:education-public-servant-count-prefecture",
       "title": "教育公務員の数",
       "sources": [
         {
@@ -7681,7 +7681,7 @@
     },
     {
       "metricKey": "family-trip-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:family-trip-participation-rate",
       "title": "家族旅行に行く人の割合",
       "sources": [
         {
@@ -7715,7 +7715,7 @@
     },
     {
       "metricKey": "family-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:family-worker-average-age",
       "title": "家族従業者の平均年齢",
       "sources": [
         {
@@ -7753,7 +7753,7 @@
     },
     {
       "metricKey": "farm-machinery-store-workers",
-      "pageId": null,
+      "pageId": "ranking:farm-machinery-store-workers",
       "title": "農機具店で働く人の数",
       "sources": [
         {
@@ -7814,7 +7814,7 @@
     },
     {
       "metricKey": "farm-processing-material-purchase-value",
-      "pageId": null,
+      "pageId": "ranking:farm-processing-material-purchase-value",
       "title": "農産加工の原料の仕入金額",
       "sources": [
         {
@@ -8049,7 +8049,7 @@
     },
     {
       "metricKey": "farm-regular-employee-entity-count",
-      "pageId": null,
+      "pageId": "ranking:farm-regular-employee-entity-count",
       "title": "常雇いを置く農業経営体の数",
       "sources": [
         {
@@ -8160,7 +8160,7 @@
     },
     {
       "metricKey": "farm-related-business-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-related-business-sales",
       "title": "農業の6次産業化の年間販売金額",
       "sources": [
         {
@@ -8395,7 +8395,7 @@
     },
     {
       "metricKey": "farmland-bank-long-term-lease-share",
-      "pageId": null,
+      "pageId": "ranking:farmland-bank-long-term-lease-share",
       "title": "農地バンクが貸した農地のうち期間が10年以上の割合",
       "sources": [
         {
@@ -8446,7 +8446,7 @@
     },
     {
       "metricKey": "farmland-use-right-free-loan-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-use-right-free-loan-area",
       "title": "市町村の計画で無償で貸し借りされた農地の面積",
       "sources": [
         {
@@ -8485,7 +8485,7 @@
     },
     {
       "metricKey": "fathers-age-at-childbirth",
-      "pageId": null,
+      "pageId": "ranking:fathers-age-at-childbirth",
       "title": "出生時の父の平均年齢",
       "sources": [
         {
@@ -8519,7 +8519,7 @@
     },
     {
       "metricKey": "fatigue-symptom-person-count",
-      "pageId": null,
+      "pageId": "ranking:fatigue-symptom-person-count",
       "title": "体のだるさの自覚症状がある人の数",
       "sources": [
         {
@@ -8607,7 +8607,7 @@
     },
     {
       "metricKey": "feature-phone-main-internet-device-rate",
-      "pageId": null,
+      "pageId": "ranking:feature-phone-main-internet-device-rate",
       "title": "ネットの主な機器がスマホ以外の携帯電話の人の割合",
       "sources": [
         {
@@ -8647,7 +8647,7 @@
     },
     {
       "metricKey": "ferry-carried-bus-count",
-      "pageId": null,
+      "pageId": "ranking:ferry-carried-bus-count",
       "title": "フェリーで運ばれるバスの台数",
       "sources": [
         {
@@ -8798,7 +8798,7 @@
     },
     {
       "metricKey": "fishery-cooperative-senior-employee-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-senior-employee-share",
       "title": "漁協の職員に占める60歳以上の割合",
       "sources": [
         {
@@ -8900,7 +8900,7 @@
     },
     {
       "metricKey": "fishery-species-catch-black-sea-bream",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-black-sea-bream",
       "title": "クロダイ・ヘダイ漁獲量",
       "sources": [
         {
@@ -9144,7 +9144,7 @@
     },
     {
       "metricKey": "fishery-species-catch-squid-all",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-squid-all",
       "title": "イカ類漁獲量",
       "sources": [
         {
@@ -9304,7 +9304,7 @@
     },
     {
       "metricKey": "fishery-species-catch-tilefish",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-tilefish",
       "title": "アマダイ類漁獲量",
       "sources": [
         {
@@ -9483,7 +9483,7 @@
     },
     {
       "metricKey": "fishery-species-catch-wakame",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-wakame",
       "title": "天然ワカメ類漁獲量",
       "sources": [
         {
@@ -9515,7 +9515,7 @@
     },
     {
       "metricKey": "flat-panel-display-equipment-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:flat-panel-display-equipment-part-producer-establishment-count",
       "title": "フラットパネルディスプレイ製造装置の部分品の生産事業所数",
       "sources": [
         {
@@ -9742,7 +9742,7 @@
     },
     {
       "metricKey": "foreign-resident-65plus-ratio",
-      "pageId": null,
+      "pageId": "ranking:foreign-resident-65plus-ratio",
       "title": "外国人の高齢者の割合",
       "sources": [
         {
@@ -9923,7 +9923,7 @@
     },
     {
       "metricKey": "forestry-cooperative-thinning-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-thinning-area",
       "title": "森林組合の間伐の実施面積",
       "sources": [
         {

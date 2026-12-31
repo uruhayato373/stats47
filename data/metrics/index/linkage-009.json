@@ -7035,7 +7035,7 @@
     },
     {
       "metricKey": "eggplant-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:eggplant-wholesale-market-shipment-volume",
       "title": "なすの市場出荷量",
       "sources": [
         {
@@ -7368,7 +7368,7 @@
     },
     {
       "metricKey": "electrical-construction-worker-count",
-      "pageId": null,
+      "pageId": "ranking:electrical-construction-worker-count",
       "title": "電気工事の仕事をする人の人数",
       "sources": [
         {
@@ -7799,7 +7799,7 @@
     },
     {
       "metricKey": "employer-with-employees-average-age",
-      "pageId": null,
+      "pageId": "ranking:employer-with-employees-average-age",
       "title": "人を雇う自営業主の平均年齢",
       "sources": [
         {
@@ -7837,7 +7837,7 @@
     },
     {
       "metricKey": "employment-rate-age-65-69",
-      "pageId": null,
+      "pageId": "ranking:employment-rate-age-65-69",
       "title": "働いている人の割合",
       "sources": [
         {
@@ -8041,7 +8041,7 @@
     },
     {
       "metricKey": "factories-with-site-1-3ha",
-      "pageId": null,
+      "pageId": "ranking:factories-with-site-1-3ha",
       "title": "敷地が1万〜3万m²の工場の数",
       "sources": [
         {
@@ -8207,7 +8207,7 @@
     },
     {
       "metricKey": "factory-accommodation-food-income",
-      "pageId": null,
+      "pageId": "ranking:factory-accommodation-food-income",
       "title": "工場の宿泊・飲食の収入",
       "sources": [
         {
@@ -8310,7 +8310,7 @@
     },
     {
       "metricKey": "factory-services-income",
-      "pageId": null,
+      "pageId": "ranking:factory-services-income",
       "title": "工場のサービス業の収入",
       "sources": [
         {
@@ -8518,7 +8518,7 @@
     },
     {
       "metricKey": "factory-suitable-site-location-rate",
-      "pageId": null,
+      "pageId": "ranking:factory-suitable-site-location-rate",
       "title": "工場適地に立地した工場の割合",
       "sources": [
         {
@@ -8601,7 +8601,7 @@
     },
     {
       "metricKey": "farm-processing-non-farm-material-purchase-value",
-      "pageId": null,
+      "pageId": "ranking:farm-processing-non-farm-material-purchase-value",
       "title": "農産加工の原料の加工品や水産物などの仕入金額",
       "sources": [
         {
@@ -8836,7 +8836,7 @@
     },
     {
       "metricKey": "farmland-act-lease-to-qualified-corporation-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-lease-to-qualified-corporation-area",
       "title": "農地を持てる農業法人が農地法の許可で借りた農地の面積",
       "sources": [
         {
@@ -8875,7 +8875,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-renewable-energy-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-renewable-energy-area",
       "title": "再エネ発電に転用した農地の面積",
       "sources": [
         {
@@ -8912,7 +8912,7 @@
     },
     {
       "metricKey": "farmland-conversion-transfer-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-transfer-count",
       "title": "売買や貸し借りを伴う農地転用の件数",
       "sources": [
         {
@@ -8959,7 +8959,7 @@
     },
     {
       "metricKey": "female-employment-rate-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:female-employment-rate-age-40-44",
       "title": "40〜44歳の女性のうち働いている人の割合",
       "sources": [
         {
@@ -9112,7 +9112,7 @@
     },
     {
       "metricKey": "female-general-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:female-general-worker-average-age",
       "title": "女性労働者の平均年齢",
       "sources": [
         {
@@ -9152,7 +9152,7 @@
     },
     {
       "metricKey": "female-worker-share-wholesale",
-      "pageId": null,
+      "pageId": "ranking:female-worker-share-wholesale",
       "title": "卸売業で働く人に占める女性の割合",
       "sources": [
         {
@@ -9399,7 +9399,7 @@
     },
     {
       "metricKey": "fishery-cooperative-ice-making-facility-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-ice-making-facility-count",
       "title": "漁協の製氷施設の数",
       "sources": [
         {
@@ -9535,7 +9535,7 @@
     },
     {
       "metricKey": "fishery-cooperative-new-graduate-hire-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-new-graduate-hire-count",
       "title": "漁協の新卒採用者数",
       "sources": [
         {
@@ -9598,7 +9598,7 @@
     },
     {
       "metricKey": "fishery-environment-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-environment-researcher-count",
       "title": "水産の環境を専門とする研究者数",
       "sources": [
         {
@@ -9632,7 +9632,7 @@
     },
     {
       "metricKey": "fishery-processing-large-business-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-processing-large-business-share",
       "title": "販売金額1億円以上の水産加工事業体の割合",
       "sources": [
         {
@@ -9914,7 +9914,7 @@
     },
     {
       "metricKey": "fishery-related-business-sales",
-      "pageId": null,
+      "pageId": "ranking:fishery-related-business-sales",
       "title": "漁業の6次産業化の年間販売金額",
       "sources": [
         {
@@ -10132,7 +10132,7 @@
     },
     {
       "metricKey": "fishery-species-catch-bluefin-tuna",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-bluefin-tuna",
       "title": "クロマグロ漁獲量",
       "sources": [
         {
@@ -10383,7 +10383,7 @@
     },
     {
       "metricKey": "food-poisoning-norovirus-incident-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-norovirus-incident-count",
       "title": "ノロウイルスによる食中毒の件数",
       "sources": [
         {
@@ -10419,7 +10419,7 @@
     },
     {
       "metricKey": "foreign-population-spain",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-spain",
       "title": "外国人人口",
       "sources": [
         {
@@ -10457,7 +10457,7 @@
     },
     {
       "metricKey": "foreign-visitor-arrival-narita-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-arrival-narita-share",
       "title": "訪日外国人の訪問者のうち成田空港から入国した割合",
       "sources": [
         {
@@ -10499,7 +10499,7 @@
     },
     {
       "metricKey": "foreign-visitor-online-booking-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-online-booking-share",
       "title": "訪日外国人の訪問者のうちウェブで旅行を申し込んだ割合",
       "sources": [
         {
@@ -10541,7 +10541,7 @@
     },
     {
       "metricKey": "foreign-visitor-relative-home-stay-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-relative-home-stay-share",
       "title": "訪日外国人の訪問者のうち親族・知人宅に泊まった割合",
       "sources": [
         {

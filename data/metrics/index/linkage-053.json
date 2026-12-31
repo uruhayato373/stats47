@@ -5625,7 +5625,7 @@
     },
     {
       "metricKey": "dwelling-floor-area-under-30m2-household-ratio",
-      "pageId": null,
+      "pageId": "ranking:dwelling-floor-area-under-30m2-household-ratio",
       "title": "延べ面積30㎡未満の住宅に住む世帯の割合",
       "sources": [
         {
@@ -5774,7 +5774,7 @@
     },
     {
       "metricKey": "education-board-meeting-count",
-      "pageId": null,
+      "pageId": "ranking:education-board-meeting-count",
       "title": "教育委員会の集会や行事の開催件数",
       "sources": [
         {
@@ -5862,7 +5862,7 @@
     },
     {
       "metricKey": "education-expenditure-local-bond-share",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-local-bond-share",
       "title": "地方の教育費に占める借金（地方債）の割合",
       "sources": [
         {
@@ -6054,7 +6054,7 @@
     },
     {
       "metricKey": "education-facility-maintenance-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:education-facility-maintenance-expense-prefecture",
       "title": "教育施設の維持補修費",
       "sources": [
         {
@@ -6282,7 +6282,7 @@
     },
     {
       "metricKey": "elementary-school-remote-area-school-students",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-remote-area-school-students",
       "title": "へき地の公立小学校に通う小学生の数",
       "sources": [
         {
@@ -6597,7 +6597,7 @@
     },
     {
       "metricKey": "employment-rate-15plus",
-      "pageId": null,
+      "pageId": "ranking:employment-rate-15plus",
       "title": "働いている人の割合",
       "sources": [
         {
@@ -6742,7 +6742,7 @@
     },
     {
       "metricKey": "factory-ict-income",
-      "pageId": null,
+      "pageId": "ranking:factory-ict-income",
       "title": "工場の情報通信業の収入",
       "sources": [
         {
@@ -6887,7 +6887,7 @@
     },
     {
       "metricKey": "farm-machinery-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-machinery-retail-item-sales",
       "title": "農業機械の小売販売額",
       "sources": [
         {
@@ -6927,7 +6927,7 @@
     },
     {
       "metricKey": "farm-processing-own-material-share",
-      "pageId": null,
+      "pageId": "ranking:farm-processing-own-material-share",
       "title": "農産加工の原料の自家生産の割合",
       "sources": [
         {
@@ -7223,7 +7223,7 @@
     },
     {
       "metricKey": "farm-side-business-10-million-yen-entity-count",
-      "pageId": null,
+      "pageId": "ranking:farm-side-business-10-million-yen-entity-count",
       "title": "加工や直売などで年1000万円以上を稼ぐ農業経営体の数",
       "sources": [
         {
@@ -7294,7 +7294,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-factory-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-factory-area",
       "title": "工場用地に転用した農地の面積",
       "sources": [
         {
@@ -7331,7 +7331,7 @@
     },
     {
       "metricKey": "farmland-converted-by-other-corporation-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-converted-by-other-corporation-area",
       "title": "法人や団体が転用した農地の面積",
       "sources": [
         {
@@ -7372,7 +7372,7 @@
     },
     {
       "metricKey": "feature-phone-only-internet-user-rate",
-      "pageId": null,
+      "pageId": "ranking:feature-phone-only-internet-user-rate",
       "title": "携帯電話・PHSだけでインターネットを使う人の割合",
       "sources": [
         {
@@ -7412,7 +7412,7 @@
     },
     {
       "metricKey": "fermented-seafood-shiokara-price",
-      "pageId": null,
+      "pageId": "ranking:fermented-seafood-shiokara-price",
       "title": "塩辛の価格",
       "sources": [
         {
@@ -7451,7 +7451,7 @@
     },
     {
       "metricKey": "fertilizer-feed-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:fertilizer-feed-wholesale-sales",
       "title": "肥料・飼料の卸売の年間販売額",
       "sources": [
         {
@@ -7512,7 +7512,7 @@
     },
     {
       "metricKey": "film-video-production-distribution-revenue",
-      "pageId": null,
+      "pageId": "ranking:film-video-production-distribution-revenue",
       "title": "映画・ビデオの制作・配給業の収入額",
       "sources": [
         {
@@ -7546,7 +7546,7 @@
     },
     {
       "metricKey": "fish-market-buyer-count",
-      "pageId": null,
+      "pageId": "ranking:fish-market-buyer-count",
       "title": "魚市場で仕入れる買受人の数",
       "sources": [
         {
@@ -7609,7 +7609,7 @@
     },
     {
       "metricKey": "fish-market-ice-machine-share",
-      "pageId": null,
+      "pageId": "ranking:fish-market-ice-machine-share",
       "title": "砕氷機や製氷機がある魚市場の割合",
       "sources": [
         {
@@ -7654,7 +7654,7 @@
     },
     {
       "metricKey": "fish-market-live-fish-value",
-      "pageId": null,
+      "pageId": "ranking:fish-market-live-fish-value",
       "title": "魚市場が取り扱う活魚の金額",
       "sources": [
         {
@@ -7739,7 +7739,7 @@
     },
     {
       "metricKey": "fishery-cooperative-sales-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-sales-value",
       "title": "漁協の水産物の販売取扱高",
       "sources": [
         {
@@ -7830,7 +7830,7 @@
     },
     {
       "metricKey": "fishery-ecolabel-certified-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-ecolabel-certified-entity-count",
       "title": "水産エコラベル認証を取った漁業経営体数",
       "sources": [
         {
@@ -7871,7 +7871,7 @@
     },
     {
       "metricKey": "fishery-processing-seaweed-purchase-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-processing-seaweed-purchase-value",
       "title": "漁業者や漁協の水産加工の海藻類の仕入金額",
       "sources": [
         {
@@ -7936,7 +7936,7 @@
     },
     {
       "metricKey": "fishing-guide-boat-count",
-      "pageId": null,
+      "pageId": "ranking:fishing-guide-boat-count",
       "title": "漁業地区の遊漁案内に使う船の数",
       "sources": [
         {
@@ -7972,7 +7972,7 @@
     },
     {
       "metricKey": "fishmonger-sales",
-      "pageId": null,
+      "pageId": "ranking:fishmonger-sales",
       "title": "鮮魚店の年間販売額",
       "sources": [
         {
@@ -8056,7 +8056,7 @@
     },
     {
       "metricKey": "fittings-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:fittings-retail-item-sales",
       "title": "建具の小売販売額",
       "sources": [
         {
@@ -8096,7 +8096,7 @@
     },
     {
       "metricKey": "fixed-term-temporary-worker-share-education-support",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-temporary-worker-share-education-support",
       "title": "教育・学習支援業で働く人に占める有期雇用・臨時雇用の割合",
       "sources": [
         {
@@ -8142,7 +8142,7 @@
     },
     {
       "metricKey": "flood-damage-household-goods",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-household-goods",
       "title": "水害による家庭用品の被害額",
       "sources": [
         {
@@ -8205,7 +8205,7 @@
     },
     {
       "metricKey": "flood-damage-sabo-facilities",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-sabo-facilities",
       "title": "水害による砂防の施設の被害額",
       "sources": [
         {
@@ -8275,7 +8275,7 @@
     },
     {
       "metricKey": "foreign-population-australia",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-australia",
       "title": "外国人人口",
       "sources": [
         {
@@ -8388,7 +8388,7 @@
     },
     {
       "metricKey": "foreign-population-new-zealand",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-new-zealand",
       "title": "外国人人口",
       "sources": [
         {
@@ -8499,7 +8499,7 @@
     },
     {
       "metricKey": "forestry-contract-work-entity-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-contract-work-entity-count",
       "title": "林業の作業を請け負う経営体の数",
       "sources": [
         {

@@ -5674,7 +5674,7 @@
     },
     {
       "metricKey": "eel-farm-count",
-      "pageId": null,
+      "pageId": "ranking:eel-farm-count",
       "title": "うなぎを養殖する経営体数",
       "sources": [
         {
@@ -5981,7 +5981,7 @@
     },
     {
       "metricKey": "electric-heater-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:electric-heater-household-ownership-rate",
       "title": "電気ストーブの普及率",
       "sources": [
         {
@@ -6015,7 +6015,7 @@
     },
     {
       "metricKey": "electric-signboard-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:electric-signboard-shipment-value",
       "title": "看板・展示装置の出荷額",
       "sources": [
         {
@@ -6263,7 +6263,7 @@
     },
     {
       "metricKey": "electrical-machinery-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:electrical-machinery-manufacturing-capital-investment",
       "title": "電気機械製造業の設備投資額",
       "sources": [
         {
@@ -6517,7 +6517,7 @@
     },
     {
       "metricKey": "elementary-school-autism-emotional-class-student-share",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-autism-emotional-class-student-share",
       "title": "自閉症・情緒障害の特別支援学級に在籍する児童の割合（公立小学校）",
       "sources": [
         {
@@ -7072,7 +7072,7 @@
     },
     {
       "metricKey": "factories-with-transport-income-count",
-      "pageId": null,
+      "pageId": "ranking:factories-with-transport-income-count",
       "title": "運輸業・郵便業の収入がある工場の数",
       "sources": [
         {
@@ -7301,7 +7301,7 @@
     },
     {
       "metricKey": "factory-planned-building-area",
-      "pageId": null,
+      "pageId": "ranking:factory-planned-building-area",
       "title": "新しく立地する工場の建築予定面積",
       "sources": [
         {
@@ -7371,7 +7371,7 @@
     },
     {
       "metricKey": "far-from-6m-road-household-ratio",
-      "pageId": null,
+      "pageId": "ranking:far-from-6m-road-household-ratio",
       "title": "幅6m以上の道路まで100m以上の世帯の割合",
       "sources": [
         {
@@ -7420,7 +7420,7 @@
     },
     {
       "metricKey": "farm-data-utilization-share",
-      "pageId": null,
+      "pageId": "ranking:farm-data-utilization-share",
       "title": "データを活用して農業をする経営体の割合",
       "sources": [
         {
@@ -7464,7 +7464,7 @@
     },
     {
       "metricKey": "farm-entity-sales-100-million-yen-share",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-sales-100-million-yen-share",
       "title": "販売額1億円以上の農業経営体の割合",
       "sources": [
         {
@@ -8004,7 +8004,7 @@
     },
     {
       "metricKey": "farm-regular-employee-aged-65-plus-share",
-      "pageId": null,
+      "pageId": "ranking:farm-regular-employee-aged-65-plus-share",
       "title": "農業の常雇いに占める65歳以上の割合",
       "sources": [
         {
@@ -8088,7 +8088,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-government-hospital-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-government-hospital-area",
       "title": "官公署や病院に転用した農地の面積",
       "sources": [
         {
@@ -8738,7 +8738,7 @@
     },
     {
       "metricKey": "firearms-and-swords-suspect-received-count",
-      "pageId": null,
+      "pageId": "ranking:firearms-and-swords-suspect-received-count",
       "title": "銃刀法違反で検察が受理した人員",
       "sources": [
         {
@@ -8780,7 +8780,7 @@
     },
     {
       "metricKey": "fishery-cooperative-cold-storage-sales-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-cold-storage-sales-value",
       "title": "漁協の冷凍・冷蔵事業の販売高",
       "sources": [
         {
@@ -8892,7 +8892,7 @@
     },
     {
       "metricKey": "fishery-cooperative-gross-business-profit",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-gross-business-profit",
       "title": "漁協の事業総利益",
       "sources": [
         {
@@ -9006,7 +9006,7 @@
     },
     {
       "metricKey": "fishery-direct-to-consumer-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-direct-to-consumer-share",
       "title": "消費者に直接販売する漁業経営体の割合",
       "sources": [
         {
@@ -9051,7 +9051,7 @@
     },
     {
       "metricKey": "fishery-multi-generation-household-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-multi-generation-household-share",
       "title": "親子など複数の世代で漁業を営む個人経営体の割合",
       "sources": [
         {
@@ -9130,7 +9130,7 @@
     },
     {
       "metricKey": "fishery-species-catch-sea-bass",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-sea-bass",
       "title": "スズキ類漁獲量",
       "sources": [
         {
@@ -9370,7 +9370,7 @@
     },
     {
       "metricKey": "fishing-port-user-vessel-tonnage",
-      "pageId": null,
+      "pageId": "ranking:fishing-port-user-vessel-tonnage",
       "title": "漁港を利用する動力漁船の総トン数",
       "sources": [
         {
@@ -9402,7 +9402,7 @@
     },
     {
       "metricKey": "fixed-term-temporary-worker-share-medical-welfare",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-temporary-worker-share-medical-welfare",
       "title": "医療・福祉で働く人に占める有期雇用・臨時雇用の割合",
       "sources": [
         {
@@ -9514,7 +9514,7 @@
     },
     {
       "metricKey": "flood-damage-manufacturing-business-assets",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-manufacturing-business-assets",
       "title": "水害による製造業の事業所の資産被害額",
       "sources": [
         {
@@ -9548,7 +9548,7 @@
     },
     {
       "metricKey": "flower-bulb-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:flower-bulb-farm-entity-count",
       "title": "花の球根を作る農業経営体の数",
       "sources": [
         {
@@ -9620,7 +9620,7 @@
     },
     {
       "metricKey": "flowering-tree-cultivation-area",
-      "pageId": null,
+      "pageId": "ranking:flowering-tree-cultivation-area",
       "title": "花木の栽培面積",
       "sources": [
         {
@@ -9761,7 +9761,7 @@
     },
     {
       "metricKey": "food-poisoning-restaurant-patient-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-restaurant-patient-count",
       "title": "飲食店で起きた食中毒の患者数",
       "sources": [
         {
@@ -9797,7 +9797,7 @@
     },
     {
       "metricKey": "foreign-animation-film-admissions",
-      "pageId": null,
+      "pageId": "ranking:foreign-animation-film-admissions",
       "title": "外国のアニメ映画の入場者数",
       "sources": [
         {
@@ -10191,7 +10191,7 @@
     },
     {
       "metricKey": "forestry-cooperative-new-worker-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-new-worker-count",
       "title": "森林組合の新規採用の作業員数",
       "sources": [
         {
@@ -10348,7 +10348,7 @@
     },
     {
       "metricKey": "forestry-cooperative-worker-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-worker-count",
       "title": "森林組合の作業員数",
       "sources": [
         {
@@ -10507,7 +10507,7 @@
     },
     {
       "metricKey": "forestry-cooperative-worker-pension-coverage",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-worker-pension-coverage",
       "title": "森林組合の作業員の厚生年金加入割合",
       "sources": [
         {

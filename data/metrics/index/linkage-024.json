@@ -7201,7 +7201,7 @@
     },
     {
       "metricKey": "dust-facility-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:dust-facility-establishment-count",
       "title": "粉じん発生施設がある工場・事業場の数",
       "sources": [
         {
@@ -7306,7 +7306,7 @@
     },
     {
       "metricKey": "education-culture-sports-fund-balance-prefecture",
-      "pageId": null,
+      "pageId": "ranking:education-culture-sports-fund-balance-prefecture",
       "title": "教育・文化・スポーツの基金残高",
       "sources": [
         {
@@ -7342,7 +7342,7 @@
     },
     {
       "metricKey": "eggplant-agricultural-output-value",
-      "pageId": null,
+      "pageId": "ranking:eggplant-agricultural-output-value",
       "title": "なすの農業産出額",
       "sources": [
         {
@@ -8046,7 +8046,7 @@
     },
     {
       "metricKey": "equipment-installation-contractor-worker-count",
-      "pageId": null,
+      "pageId": "ranking:equipment-installation-contractor-worker-count",
       "title": "設備工事業（電気・管工事など）の業者で働く人の数",
       "sources": [
         {
@@ -8182,7 +8182,7 @@
     },
     {
       "metricKey": "factory-industrial-park-area-rate",
-      "pageId": null,
+      "pageId": "ranking:factory-industrial-park-area-rate",
       "title": "工場用地の面積のうち工業団地が占める割合",
       "sources": [
         {
@@ -8211,7 +8211,7 @@
     },
     {
       "metricKey": "factory-relocation-location-count",
-      "pageId": null,
+      "pageId": "ranking:factory-relocation-location-count",
       "title": "移転にともなう工場立地の件数",
       "sources": [
         {
@@ -8254,7 +8254,7 @@
     },
     {
       "metricKey": "factory-type-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:factory-type-establishment-share",
       "title": "工場・作業所にあたる事業所の割合",
       "sources": [
         {
@@ -8357,7 +8357,7 @@
     },
     {
       "metricKey": "family-register-certificate-convenience-store-share",
-      "pageId": null,
+      "pageId": "ranking:family-register-certificate-convenience-store-share",
       "title": "戸籍の証明書をコンビニで取った割合",
       "sources": [
         {
@@ -8405,7 +8405,7 @@
     },
     {
       "metricKey": "family-register-certificate-request-count",
-      "pageId": null,
+      "pageId": "ranking:family-register-certificate-request-count",
       "title": "戸籍の証明書の請求件数",
       "sources": [
         {
@@ -8452,7 +8452,7 @@
     },
     {
       "metricKey": "farm-contract-work-entity-count",
-      "pageId": null,
+      "pageId": "ranking:farm-contract-work-entity-count",
       "title": "農作業を請け負う農業経営体の数",
       "sources": [
         {
@@ -8561,7 +8561,7 @@
     },
     {
       "metricKey": "farm-household-member-child-share",
-      "pageId": null,
+      "pageId": "ranking:farm-household-member-child-share",
       "title": "農業を営む世帯の14歳以下の割合",
       "sources": [
         {
@@ -8649,7 +8649,7 @@
     },
     {
       "metricKey": "farm-road-tunnel-length",
-      "pageId": null,
+      "pageId": "ranking:farm-road-tunnel-length",
       "title": "農道トンネルの延長距離",
       "sources": [
         {
@@ -8735,7 +8735,7 @@
     },
     {
       "metricKey": "farm-supply-store-workers",
-      "pageId": null,
+      "pageId": "ranking:farm-supply-store-workers",
       "title": "農機具・種苗・肥料の店で働く人の数",
       "sources": [
         {
@@ -8919,7 +8919,7 @@
     },
     {
       "metricKey": "farmed-wakame-output-value",
-      "pageId": null,
+      "pageId": "ranking:farmed-wakame-output-value",
       "title": "養殖わかめの産出額",
       "sources": [
         {
@@ -9033,7 +9033,7 @@
     },
     {
       "metricKey": "female-no-income-population-rate",
-      "pageId": null,
+      "pageId": "ranking:female-no-income-population-rate",
       "title": "収入がない女性の割合",
       "sources": [
         {
@@ -9092,7 +9092,7 @@
     },
     {
       "metricKey": "field-crop-cooperative-corporation-count",
-      "pageId": null,
+      "pageId": "ranking:field-crop-cooperative-corporation-count",
       "title": "麦や豆などの農事組合法人の数",
       "sources": [
         {
@@ -9258,7 +9258,7 @@
     },
     {
       "metricKey": "fish-market-handling-volume",
-      "pageId": null,
+      "pageId": "ranking:fish-market-handling-volume",
       "title": "魚市場が1年間に取り扱う水産物の量",
       "sources": [
         {
@@ -9342,7 +9342,7 @@
     },
     {
       "metricKey": "fishery-processing-operating-days",
-      "pageId": null,
+      "pageId": "ranking:fishery-processing-operating-days",
       "title": "漁業者や漁協の水産加工の年間稼働日数",
       "sources": [
         {
@@ -9583,7 +9583,7 @@
     },
     {
       "metricKey": "fishery-shellfish-seaweed-gathering-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-shellfish-seaweed-gathering-entity-count",
       "title": "貝や海藻を採る漁を営む経営体数",
       "sources": [
         {
@@ -9692,7 +9692,7 @@
     },
     {
       "metricKey": "fishery-ship-to-distributor-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-ship-to-distributor-share",
       "title": "流通業者や加工業者へ出荷する漁業経営体の割合",
       "sources": [
         {
@@ -9769,7 +9769,7 @@
     },
     {
       "metricKey": "fishery-side-business-restaurant-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-side-business-restaurant-count",
       "title": "漁家レストランを営む漁業経営体数",
       "sources": [
         {
@@ -9836,7 +9836,7 @@
     },
     {
       "metricKey": "fishery-species-catch-swimming-crab",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-swimming-crab",
       "title": "ガザミ類漁獲量",
       "sources": [
         {
@@ -10049,7 +10049,7 @@
     },
     {
       "metricKey": "flower-store-sales",
-      "pageId": null,
+      "pageId": "ranking:flower-store-sales",
       "title": "花屋・植木店の年間販売額",
       "sources": [
         {
@@ -10146,7 +10146,7 @@
     },
     {
       "metricKey": "food-processing-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:food-processing-researcher-count",
       "title": "食品の加工と流通を専門とする研究者数",
       "sources": [
         {
@@ -10180,7 +10180,7 @@
     },
     {
       "metricKey": "forestry-cooperative-log-market-volume",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-log-market-volume",
       "title": "森林組合の原木市場の丸太の取扱量",
       "sources": [
         {
@@ -10358,7 +10358,7 @@
     },
     {
       "metricKey": "forestry-cooperative-planting-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-planting-area",
       "title": "森林組合の植林面積",
       "sources": [
         {
@@ -10492,7 +10492,7 @@
     },
     {
       "metricKey": "forestry-entity-outsourced-forest-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-entity-outsourced-forest-area",
       "title": "作業や管理を人に任せている山林の面積",
       "sources": [
         {

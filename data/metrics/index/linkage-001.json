@@ -7592,7 +7592,7 @@
     },
     {
       "metricKey": "dust-facility-installation-notification-count",
-      "pageId": null,
+      "pageId": "ranking:dust-facility-installation-notification-count",
       "title": "粉じんを出す施設の設置届出件数",
       "sources": [
         {
@@ -7665,7 +7665,7 @@
     },
     {
       "metricKey": "education-board-class-participants",
-      "pageId": null,
+      "pageId": "ranking:education-board-class-participants",
       "title": "教育委員会の学級・講座の受講者数",
       "sources": [
         {
@@ -7726,7 +7726,7 @@
     },
     {
       "metricKey": "education-board-sports-class-count",
-      "pageId": null,
+      "pageId": "ranking:education-board-sports-class-count",
       "title": "教育委員会が開いた体育・レクリエーションの講座数",
       "sources": [
         {
@@ -8526,7 +8526,7 @@
     },
     {
       "metricKey": "elementary-school-school-lunch-cooks",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-school-lunch-cooks",
       "title": "公立小学校の給食調理員の数",
       "sources": [
         {
@@ -8678,7 +8678,7 @@
     },
     {
       "metricKey": "elevator-escalator-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:elevator-escalator-part-producer-establishment-count",
       "title": "エレベータ・エスカレータの部分品の生産事業所数",
       "sources": [
         {
@@ -9165,7 +9165,7 @@
     },
     {
       "metricKey": "employment-placement-employee-count",
-      "pageId": null,
+      "pageId": "ranking:employment-placement-employee-count",
       "title": "職業紹介業の従業者数",
       "sources": [
         {
@@ -9203,7 +9203,7 @@
     },
     {
       "metricKey": "factories-with-professional-services-income-count",
-      "pageId": null,
+      "pageId": "ranking:factories-with-professional-services-income-count",
       "title": "学術研究・専門サービスの収入がある工場の数",
       "sources": [
         {
@@ -9432,7 +9432,7 @@
     },
     {
       "metricKey": "factory-planned-local-employee-count",
-      "pageId": null,
+      "pageId": "ranking:factory-planned-local-employee-count",
       "title": "新しく立地する工場の地元雇用の予定人数",
       "sources": [
         {
@@ -9466,7 +9466,7 @@
     },
     {
       "metricKey": "family-register-closure-count",
-      "pageId": null,
+      "pageId": "ranking:family-register-closure-count",
       "title": "全員がいなくなった戸籍の件数",
       "sources": [
         {
@@ -9683,7 +9683,7 @@
     },
     {
       "metricKey": "farm-household-member-count",
-      "pageId": null,
+      "pageId": "ranking:farm-household-member-count",
       "title": "個人農業経営体の世帯員の数",
       "sources": [
         {
@@ -9761,7 +9761,7 @@
     },
     {
       "metricKey": "farm-household-with-under-65-full-time-worker-share",
-      "pageId": null,
+      "pageId": "ranking:farm-household-with-under-65-full-time-worker-share",
       "title": "65歳未満の農業専従者がいる販売農家の割合",
       "sources": [
         {
@@ -9857,7 +9857,7 @@
     },
     {
       "metricKey": "farm-machinery-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-machinery-wholesale-sales",
       "title": "農業機械の卸売の年間販売額",
       "sources": [
         {
@@ -9918,7 +9918,7 @@
     },
     {
       "metricKey": "farm-operated-farmers-market-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-operated-farmers-market-sales",
       "title": "農家の直売所の販売金額",
       "sources": [
         {
@@ -10153,7 +10153,7 @@
     },
     {
       "metricKey": "farm-processing-imported-material-share",
-      "pageId": null,
+      "pageId": "ranking:farm-processing-imported-material-share",
       "title": "農産加工の原料の輸入品の割合",
       "sources": [
         {
@@ -10449,7 +10449,7 @@
     },
     {
       "metricKey": "farming-employed-persons",
-      "pageId": null,
+      "pageId": "ranking:farming-employed-persons",
       "title": "農業の就業者数",
       "sources": [
         {
@@ -10566,7 +10566,7 @@
     },
     {
       "metricKey": "farmland-act-loan-for-use-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-loan-for-use-count",
       "title": "農地法の許可で無償で貸し借りされた農地の件数",
       "sources": [
         {
@@ -10605,7 +10605,7 @@
     },
     {
       "metricKey": "farmland-lease-termination-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-lease-termination-area",
       "title": "賃貸借が解約された農地の面積",
       "sources": [
         {
@@ -10644,7 +10644,7 @@
     },
     {
       "metricKey": "feed-crop-contract-work-area",
-      "pageId": null,
+      "pageId": "ranking:feed-crop-contract-work-area",
       "title": "飼料作物づくりの作業を請け負った面積",
       "sources": [
         {
@@ -10681,7 +10681,7 @@
     },
     {
       "metricKey": "female-entrepreneur-share",
-      "pageId": null,
+      "pageId": "ranking:female-entrepreneur-share",
       "title": "起業者に占める女性の割合",
       "sources": [
         {
@@ -10730,7 +10730,7 @@
     },
     {
       "metricKey": "female-farm-manager-share",
-      "pageId": null,
+      "pageId": "ranking:female-farm-manager-share",
       "title": "女性が経営主の農業経営体の割合",
       "sources": [
         {
@@ -10783,7 +10783,7 @@
     },
     {
       "metricKey": "field-survey-interviewer-count",
-      "pageId": null,
+      "pageId": "ranking:field-survey-interviewer-count",
       "title": "調査員の人数",
       "sources": [
         {
@@ -10956,7 +10956,7 @@
     },
     {
       "metricKey": "fishery-cooperative-total-assets",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-total-assets",
       "title": "漁協の総資産",
       "sources": [
         {
@@ -11091,7 +11091,7 @@
     },
     {
       "metricKey": "fishery-related-business-worker-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-related-business-worker-count",
       "title": "漁業の6次産業化の事業に従事する人の数",
       "sources": [
         {
@@ -11636,7 +11636,7 @@
     },
     {
       "metricKey": "fishery-species-catch-pike-conger",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-pike-conger",
       "title": "ハモ漁獲量",
       "sources": [
         {
@@ -12417,7 +12417,7 @@
     },
     {
       "metricKey": "food-poisoning-home-patient-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-home-patient-count",
       "title": "家庭で起きた食中毒の患者数",
       "sources": [
         {
@@ -12453,7 +12453,7 @@
     },
     {
       "metricKey": "foreign-visitor-arrival-kansai-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-arrival-kansai-share",
       "title": "訪日外国人の訪問者のうち関西空港から入国した割合",
       "sources": [
         {

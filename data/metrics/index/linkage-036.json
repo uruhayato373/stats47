@@ -6156,7 +6156,7 @@
     },
     {
       "metricKey": "electric-appliance-store-sales",
-      "pageId": null,
+      "pageId": "ranking:electric-appliance-store-sales",
       "title": "電器店の年間販売額",
       "sources": [
         {
@@ -6217,7 +6217,7 @@
     },
     {
       "metricKey": "electric-organ-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:electric-organ-household-ownership-rate",
       "title": "オルガン・電子オルガンを持つ世帯の割合",
       "sources": [
         {
@@ -6251,7 +6251,7 @@
     },
     {
       "metricKey": "elementary-pupils-sleep-time",
-      "pageId": null,
+      "pageId": "ranking:elementary-pupils-sleep-time",
       "title": "小学生の睡眠時間",
       "sources": [
         {
@@ -6567,7 +6567,7 @@
     },
     {
       "metricKey": "export-container-throughput",
-      "pageId": null,
+      "pageId": "ranking:export-container-throughput",
       "title": "輸出コンテナの取扱個数",
       "sources": [
         {
@@ -6754,7 +6754,7 @@
     },
     {
       "metricKey": "farm-family-full-time-engaged-count",
-      "pageId": null,
+      "pageId": "ranking:farm-family-full-time-engaged-count",
       "title": "年150日以上農業をする農家世帯員の数",
       "sources": [
         {
@@ -6828,7 +6828,7 @@
     },
     {
       "metricKey": "farm-household-average-size",
-      "pageId": null,
+      "pageId": "ranking:farm-household-average-size",
       "title": "販売農家の平均世帯人数",
       "sources": [
         {
@@ -6865,7 +6865,7 @@
     },
     {
       "metricKey": "farm-other-direct-store-share",
-      "pageId": null,
+      "pageId": "ranking:farm-other-direct-store-share",
       "title": "道の駅などの直売所に出す農業経営体の割合",
       "sources": [
         {
@@ -7045,7 +7045,7 @@
     },
     {
       "metricKey": "farm-top-sales-agricultural-cooperative-share",
-      "pageId": null,
+      "pageId": "ranking:farm-top-sales-agricultural-cooperative-share",
       "title": "農協が一番の出荷先の農業経営体の割合",
       "sources": [
         {
@@ -7150,7 +7150,7 @@
     },
     {
       "metricKey": "farmland-conversion-national-government-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-national-government-area",
       "title": "国が転用した農地の面積",
       "sources": [
         {
@@ -7253,7 +7253,7 @@
     },
     {
       "metricKey": "fire-insurance-fireproof-wood-premium-fee",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-fireproof-wood-premium-fee",
       "title": "防火木造住宅の火災保険料",
       "sources": [
         {
@@ -7328,7 +7328,7 @@
     },
     {
       "metricKey": "fishery-cooperative-regular-member-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-regular-member-count",
       "title": "漁協の正組合員数",
       "sources": [
         {
@@ -7462,7 +7462,7 @@
     },
     {
       "metricKey": "fishery-district-traditional-festival-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-district-traditional-festival-share",
       "title": "漁の祭りや伝統芸能を守る活動がある漁業地区の割合",
       "sources": [
         {
@@ -7507,7 +7507,7 @@
     },
     {
       "metricKey": "fishery-industry-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-industry-establishment-count",
       "title": "漁業の事業所数",
       "sources": [
         {
@@ -7545,7 +7545,7 @@
     },
     {
       "metricKey": "fixed-term-employment-rate",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-employment-rate",
       "title": "有期契約で働く人の割合",
       "sources": [
         {
@@ -7960,7 +7960,7 @@
     },
     {
       "metricKey": "flood-damage-overflow-without-levee",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-overflow-without-levee",
       "title": "堤防のない所からの氾濫による水害被害額",
       "sources": [
         {
@@ -7997,7 +7997,7 @@
     },
     {
       "metricKey": "floor-heating-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:floor-heating-household-ownership-rate",
       "title": "床暖房の普及率",
       "sources": [
         {
@@ -8033,7 +8033,7 @@
     },
     {
       "metricKey": "flower-main-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:flower-main-farm-entity-count",
       "title": "花や花木づくりが稼ぎ頭の農業経営体の数",
       "sources": [
         {
@@ -8149,7 +8149,7 @@
     },
     {
       "metricKey": "flower-store-workers",
-      "pageId": null,
+      "pageId": "ranking:flower-store-workers",
       "title": "花屋・植木店で働く人の数",
       "sources": [
         {
@@ -8210,7 +8210,7 @@
     },
     {
       "metricKey": "food-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:food-manufacturing-capital-investment",
       "title": "食料品製造業の設備投資額",
       "sources": [
         {
@@ -8464,7 +8464,7 @@
     },
     {
       "metricKey": "food-manufacturing-soot-dust-emissions",
-      "pageId": null,
+      "pageId": "ranking:food-manufacturing-soot-dust-emissions",
       "title": "食料品製造業から出るばいじんの量",
       "sources": [
         {
@@ -8724,7 +8724,7 @@
     },
     {
       "metricKey": "forestry-cooperative-silviculture-labor-days",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-silviculture-labor-days",
       "title": "森林組合の植林・下刈り・間伐などの延べ労働日数",
       "sources": [
         {

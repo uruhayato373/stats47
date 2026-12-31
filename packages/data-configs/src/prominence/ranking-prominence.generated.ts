@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 415,
+    "count": 472,
     "representatives": [
       {
         "rankingKey": "births",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 613,
+    "count": 766,
     "representatives": [
       {
         "rankingKey": "employed-people-ratio-primary",
@@ -180,7 +180,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 716,
+    "count": 1368,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -225,7 +225,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 304,
+    "count": 432,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -261,18 +261,17 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "食料品製造業の製造品出荷額等が最も多い県は？"
       },
       {
-        "rankingKey": "food-manufacturing-employees",
-        "title": "食料品製造業の従業者数",
-        "readerLabel": "食料品製造業の従業者数",
-        "subtitle": "中分類09・個人経営を除く全規模・再集計参考値",
-        "hook": "食料品製造業の従業者数が最も多い県は？"
+        "rankingKey": "factory-foundation-registration-count",
+        "title": "工場財団の登記の件数",
+        "readerLabel": "工場財団の登記の件数",
+        "hook": "工場財団の登記の件数が最も多い県は？"
       }
     ]
   },
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 445,
+    "count": 549,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -319,7 +318,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 2346,
+    "count": 2388,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -364,7 +363,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 414,
+    "count": 468,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -409,7 +408,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "energy",
     "categoryName": "エネルギー・水",
-    "count": 36,
+    "count": 45,
     "representatives": [
       {
         "rankingKey": "final-disposal-site-remaining-capacity",
@@ -453,7 +452,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "tourism",
     "categoryName": "運輸・観光",
-    "count": 68,
+    "count": 99,
     "representatives": [
       {
         "rankingKey": "room-utilization-rate",
@@ -497,7 +496,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 809,
+    "count": 911,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -546,7 +545,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 297,
+    "count": 323,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -594,7 +593,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 403,
+    "count": 478,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -641,7 +640,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1483,
+    "count": 1511,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -690,7 +689,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "international",
     "categoryName": "国際",
-    "count": 7,
+    "count": 8,
     "representatives": [
       {
         "rankingKey": "resident-foreigner-china",
@@ -698,13 +697,19 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "readerLabel": "在留外国人数（中国）",
         "subtitle": "中国出身",
         "hook": "在留外国人数（中国）が最も多い県は？"
+      },
+      {
+        "rankingKey": "foreigners-arrived-from-abroad-5y-share",
+        "title": "外国人のうち5年前は国外にいた人の割合",
+        "readerLabel": "外国人のうち5年前は国外にいた人の割合",
+        "hook": "外国人のうち5年前は国外にいた人の割合が最も高い県は？"
       }
     ]
   },
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 399,
+    "count": 412,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -749,7 +754,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "ict",
     "categoryName": "情報通信・科学技術",
-    "count": 90,
+    "count": 115,
     "representatives": [
       {
         "rankingKey": "public-phone-count",
@@ -906,7 +911,7 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "manufacturing-industry-added-value",
   "food-manufacturing-establishments",
   "food-manufacturing-shipment-amount",
-  "food-manufacturing-employees",
+  "factory-foundation-registration-count",
   "annual-sales-amount",
   "manufacturing-establishments",
   "public-bath-count",
@@ -962,6 +967,7 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "general-hospital-count",
   "nhi-insured-persons",
   "resident-foreigner-china",
+  "foreigners-arrived-from-abroad-5y-share",
   "road-expressway-length",
   "main-road-paving-rate",
   "port-cargo-export",

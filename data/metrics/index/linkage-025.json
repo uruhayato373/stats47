@@ -6282,7 +6282,7 @@
     },
     {
       "metricKey": "electricity-supply-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:electricity-supply-establishment-count",
       "title": "発電・送配電などの電気業の事業所数",
       "sources": [
         {
@@ -6576,7 +6576,7 @@
     },
     {
       "metricKey": "examination-admission-rate",
-      "pageId": null,
+      "pageId": "ranking:examination-admission-rate",
       "title": "検査のための入院の割合",
       "sources": [
         {
@@ -6709,7 +6709,7 @@
     },
     {
       "metricKey": "factory-planned-employee-count",
-      "pageId": null,
+      "pageId": "ranking:factory-planned-employee-count",
       "title": "新しく立地する工場が雇う予定の人数",
       "sources": [
         {
@@ -6738,7 +6738,7 @@
     },
     {
       "metricKey": "factory-professional-services-income",
-      "pageId": null,
+      "pageId": "ranking:factory-professional-services-income",
       "title": "工場の学術研究・専門サービスの収入",
       "sources": [
         {
@@ -7066,7 +7066,7 @@
     },
     {
       "metricKey": "farm-fishery-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-fishery-wholesale-sales",
       "title": "農産物・水産物の卸売の年間販売額",
       "sources": [
         {
@@ -7387,7 +7387,7 @@
     },
     {
       "metricKey": "farmers-market-rice-sales",
-      "pageId": null,
+      "pageId": "ranking:farmers-market-rice-sales",
       "title": "農産物直売所の米の販売金額",
       "sources": [
         {
@@ -7622,7 +7622,7 @@
     },
     {
       "metricKey": "farmland-bank-lease-to-other-corporation-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-bank-lease-to-other-corporation-area",
       "title": "農地バンクから一般法人が借りた農地の面積",
       "sources": [
         {
@@ -7661,7 +7661,7 @@
     },
     {
       "metricKey": "farmland-sale-to-qualified-corporation-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-sale-to-qualified-corporation-area",
       "title": "農地を持てる農業法人が市町村の計画で買った農地の面積",
       "sources": [
         {
@@ -7700,7 +7700,7 @@
     },
     {
       "metricKey": "female-non-regular-employment-rate",
-      "pageId": null,
+      "pageId": "ranking:female-non-regular-employment-rate",
       "title": "女性の非正規雇用の割合",
       "sources": [
         {
@@ -7945,7 +7945,7 @@
     },
     {
       "metricKey": "fishery-cooperative-retiree-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-retiree-count",
       "title": "漁協を退職した職員の数",
       "sources": [
         {
@@ -8008,7 +8008,7 @@
     },
     {
       "metricKey": "fishery-foreign-crew-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-foreign-crew-count",
       "title": "漁船や養殖の海上作業で雇われる外国人の数",
       "sources": [
         {
@@ -8049,7 +8049,7 @@
     },
     {
       "metricKey": "fishery-main-crab-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-main-crab-entity-count",
       "title": "かに類で最も稼ぐ漁業経営体数",
       "sources": [
         {
@@ -8116,7 +8116,7 @@
     },
     {
       "metricKey": "fishery-oyster-culture-facility-area",
-      "pageId": null,
+      "pageId": "ranking:fishery-oyster-culture-facility-area",
       "title": "牡蠣（かき）養殖の施設面積",
       "sources": [
         {
@@ -8181,7 +8181,7 @@
     },
     {
       "metricKey": "fishery-processing-material-purchase-per-business",
-      "pageId": null,
+      "pageId": "ranking:fishery-processing-material-purchase-per-business",
       "title": "水産加工1事業体当たりの原料仕入金額",
       "sources": [
         {
@@ -8422,7 +8422,7 @@
     },
     {
       "metricKey": "fishery-season-restriction-measure-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-season-restriction-measure-count",
       "title": "漁の時期を制限する取組の件数",
       "sources": [
         {
@@ -8487,7 +8487,7 @@
     },
     {
       "metricKey": "fitness-club-sales",
-      "pageId": null,
+      "pageId": "ranking:fitness-club-sales",
       "title": "フィットネスクラブ・スポーツジムの年間売上高",
       "sources": [
         {
@@ -8552,7 +8552,7 @@
     },
     {
       "metricKey": "flood-above-floor-under-50cm-house-count",
-      "pageId": null,
+      "pageId": "ranking:flood-above-floor-under-50cm-house-count",
       "title": "水害の床上浸水（50cm未満）の家屋の棟数",
       "sources": [
         {
@@ -8590,7 +8590,7 @@
     },
     {
       "metricKey": "flood-damage-electric-utility",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-electric-utility",
       "title": "水害による電力の被害額",
       "sources": [
         {
@@ -8624,7 +8624,7 @@
     },
     {
       "metricKey": "floor-board-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:floor-board-producer-establishment-count",
       "title": "床板の生産事業所数",
       "sources": [
         {
@@ -8746,7 +8746,7 @@
     },
     {
       "metricKey": "flowering-tree-potted-shipment",
-      "pageId": null,
+      "pageId": "ranking:flowering-tree-potted-shipment",
       "title": "鉢植えの花木類の出荷量",
       "sources": [
         {
@@ -9385,7 +9385,7 @@
     },
     {
       "metricKey": "foreign-population-bangladesh",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-bangladesh",
       "title": "外国人人口",
       "sources": [
         {
@@ -9452,7 +9452,7 @@
     },
     {
       "metricKey": "foreign-population-myanmar",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-myanmar",
       "title": "外国人人口",
       "sources": [
         {
@@ -9492,7 +9492,7 @@
     },
     {
       "metricKey": "forestry-cooperative-contract-production-revenue",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-contract-production-revenue",
       "title": "森林組合が伐採・搬出を請け負った金額",
       "sources": [
         {

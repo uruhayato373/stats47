@@ -7005,7 +7005,7 @@
     },
     {
       "metricKey": "e-government-user-rate",
-      "pageId": null,
+      "pageId": "ranking:e-government-user-rate",
       "title": "電子政府・電子自治体を利用する人の割合",
       "sources": [
         {
@@ -7079,7 +7079,7 @@
     },
     {
       "metricKey": "education-expenditure-capital-share",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-capital-share",
       "title": "地方の教育費に占める施設整備などの割合",
       "sources": [
         {
@@ -7327,7 +7327,7 @@
     },
     {
       "metricKey": "education-support-center-fulltime-staff-share",
-      "pageId": null,
+      "pageId": "ranking:education-support-center-fulltime-staff-share",
       "title": "教育支援センターの指導員に占める常勤の割合",
       "sources": [
         {
@@ -7370,7 +7370,7 @@
     },
     {
       "metricKey": "elderly-single-home-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-home-ownership-rate",
       "title": "高齢者の一人暮らしの持ち家率",
       "sources": [
         {
@@ -7447,7 +7447,7 @@
     },
     {
       "metricKey": "elderly-single-private-rental-rate",
-      "pageId": null,
+      "pageId": "ranking:elderly-single-private-rental-rate",
       "title": "一人暮らしの高齢者のうち民間の賃貸住宅に住む割合",
       "sources": [
         {
@@ -7568,7 +7568,7 @@
     },
     {
       "metricKey": "email-allowlist-filter-household-rate",
-      "pageId": null,
+      "pageId": "ranking:email-allowlist-filter-household-rate",
       "title": "指定した相手のメールだけ受信する設定の世帯の割合",
       "sources": [
         {
@@ -7834,7 +7834,7 @@
     },
     {
       "metricKey": "esthetic-salon-workers",
-      "pageId": null,
+      "pageId": "ranking:esthetic-salon-workers",
       "title": "エステサロンで働く人の数",
       "sources": [
         {
@@ -8120,7 +8120,7 @@
     },
     {
       "metricKey": "farm-supply-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:farm-supply-store-establishments",
       "title": "農機具・種苗・肥料の店の数",
       "sources": [
         {
@@ -8204,7 +8204,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-private-house-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-private-house-area",
       "title": "個人住宅に転用した農地の面積",
       "sources": [
         {
@@ -8241,7 +8241,7 @@
     },
     {
       "metricKey": "fermented-milk-production",
-      "pageId": null,
+      "pageId": "ranking:fermented-milk-production",
       "title": "はっ酵乳(ヨーグルト)の生産量",
       "sources": [
         {
@@ -8300,7 +8300,7 @@
     },
     {
       "metricKey": "fictitious-billing-email-household-rate",
-      "pageId": null,
+      "pageId": "ranking:fictitious-billing-email-household-rate",
       "title": "架空請求の迷惑メールを受け取った世帯の割合",
       "sources": [
         {
@@ -8400,7 +8400,7 @@
     },
     {
       "metricKey": "fish-market-count",
-      "pageId": null,
+      "pageId": "ranking:fish-market-count",
       "title": "魚市場の数",
       "sources": [
         {
@@ -8486,7 +8486,7 @@
     },
     {
       "metricKey": "fishery-market-other-sales",
-      "pageId": null,
+      "pageId": "ranking:fishery-market-other-sales",
       "title": "水産物直売所の水産物以外の商品の販売金額",
       "sources": [
         {
@@ -8725,7 +8725,7 @@
     },
     {
       "metricKey": "fishery-side-job-main-household-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-side-job-main-household-share",
       "title": "漁業以外の収入が多い個人漁業経営体の割合",
       "sources": [
         {
@@ -8770,7 +8770,7 @@
     },
     {
       "metricKey": "fishery-species-catch-crab",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-crab",
       "title": "カニ類漁獲量",
       "sources": [
         {
@@ -8946,7 +8946,7 @@
     },
     {
       "metricKey": "fishery-species-catch-gurnard",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-gurnard",
       "title": "ホウボウ類漁獲量",
       "sources": [
         {
@@ -8978,7 +8978,7 @@
     },
     {
       "metricKey": "fishery-species-catch-seaweed",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-seaweed",
       "title": "海藻類漁獲量",
       "sources": [
         {
@@ -9215,7 +9215,7 @@
     },
     {
       "metricKey": "foreign-employed-persons",
-      "pageId": null,
+      "pageId": "ranking:foreign-employed-persons",
       "title": "働いている外国人の人数",
       "sources": [
         {
@@ -9328,7 +9328,7 @@
     },
     {
       "metricKey": "foreign-population-cambodia",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-cambodia",
       "title": "外国人人口",
       "sources": [
         {
@@ -9368,7 +9368,7 @@
     },
     {
       "metricKey": "forest-stock-conifer-share",
-      "pageId": null,
+      "pageId": "ranking:forest-stock-conifer-share",
       "title": "森林の木の量のうち針葉樹の割合",
       "sources": [
         {
@@ -9414,7 +9414,7 @@
     },
     {
       "metricKey": "forestry-contract-cutting-to-leave-thinning-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-contract-cutting-to-leave-thinning-area",
       "title": "請け負った切り捨て間伐の面積",
       "sources": [
         {
