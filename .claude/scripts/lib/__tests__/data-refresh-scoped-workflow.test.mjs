@@ -168,16 +168,17 @@ const sequence = [validate, batch, observations, ranking].map(entry => entry.run
 test('ranking scope fetches official observations before exact stats and derived PUTs; index remains full', () => {
   const result = run(sequence);
   assert.equal(result.status, 0, result.stderr);
-  // 指標ごとの送信は 4 本ずつ並べるので、同じ段の中の順は決まらない。段の順 (観測値 → 配信値 → 索引) は守る
-  const prefixes = puts(result).map(args => { assert.equal(args.at(-2), '--prefix'); return args.at(-1); });
-  assert.deepEqual(prefixes.slice(0, 2).sort(), ['app/stats/annual-precipitation/', 'app/stats/general-hospital-count/']);
-  assert.deepEqual(prefixes.slice(2, 4).sort(), ['app/ranking/annual-precipitation/', 'app/ranking/general-hospital-count/']);
-  assert.deepEqual(prefixes.slice(4), ['app/ranking-items/']);
+  // 置き場の中身が対象の指標と一致することを確かめてから、段ごとに 1 回で送る
+  assert.deepEqual(puts(result).map(args => args.slice(-2)), [
+    ['--prefix', 'app/stats/'],
+    ['--prefix', 'app/ranking/'],
+    ['--prefix', 'app/ranking-items/'],
+  ]);
   const fetched = result.calls.find(args => args.some(arg => arg.endsWith('page-data-batch.ts')));
   assert.deepEqual(fetched.slice(-4), ['--metric', keys, '--kind', 'prefecture']);
   for (const generator of ['generate-ranking-items.ts', 'generate-ranking-values.ts', 'generate-ranking-normalized-values.ts']) {
     const index = result.calls.findIndex(args => args.some(arg => arg.endsWith(generator)));
-    assert.ok(index > result.calls.findIndex(args => args.includes('app/stats/annual-precipitation/')));
+    assert.ok(index > result.calls.findIndex(args => args.includes('app/stats/')));
     assert.deepEqual(result.calls[index].slice(-2), ['--only', keys]);
   }
 });
@@ -186,21 +187,21 @@ test('national series is pushed after observations and before ranking snapshots,
   const result = run([validate, batch, observations, japan, ranking].map(entry => entry.run).join('\n'), {}, { japanKey: 'general-hospital-count' });
   assert.equal(result.status, 0, result.stderr);
   const prefixes = puts(result).map(args => args.at(-1));
-  // 観測値 2 件の後、ranking の 3 件の前に 1 件だけ (系列の無い annual-precipitation は送らない)
-  assert.equal(prefixes.length, 6);
-  assert.equal(prefixes.indexOf('app/japan/general-hospital-count/'), 2);
+  // 観測値の後、ranking と索引の前に 1 件だけ (系列の無い annual-precipitation は送らない)
+  assert.equal(prefixes.length, 4);
+  assert.equal(prefixes.indexOf('app/japan/general-hospital-count/'), 1);
   assert.equal(prefixes.filter(prefix => prefix.startsWith('app/japan/')).length, 1);
-  assert.ok(puts(result)[2].includes('--allow-authoritative-overwrite'));
+  assert.ok(puts(result)[1].includes('--allow-authoritative-overwrite'));
 });
 
 test('failed national series refresh stops before ranking snapshots', () => {
   const result = run([validate, batch, observations, japan, ranking].map(entry => entry.run).join('\n'), {}, { japanFails: true });
   assert.notEqual(result.status, 0);
-  // 送ったのは観測値の 2 件だけ
-  assert.equal(puts(result).length, 2);
+  // 送ったのは観測値だけ
+  assert.equal(puts(result).length, 1);
 });
 
-for (const metric of ['', '../key', 'general-hospital-count,', 'general-hospital-count,general-hospital-count', 'general-hospital-count\n', 'unknown-key', 'projected-population-2045', 'ambulance-hospital-arrival-time', Array.from({ length: 501 }, (_, i) => `key-${i}`).join(',')]) {
+for (const metric of ['', '../key', 'general-hospital-count,', 'general-hospital-count,general-hospital-count', 'general-hospital-count\n', 'unknown-key', 'projected-population-2045', 'ambulance-hospital-arrival-time', Array.from({ length: 1501 }, (_, i) => `key-${i}`).join(',')]) {
   test(`invalid ranking scope fails before fetch and PUT: ${metric.slice(0, 55)}`, () => {
     const result = run(sequence, { REFRESH_METRIC: metric });
     assert.notEqual(result.status, 0);
@@ -235,7 +236,7 @@ for (const fixture of [{ itemsFail: true }, { valuesFail: true }, { partialIndex
   test(`incomplete derived snapshots cannot publish ranking or all.json: ${JSON.stringify(fixture)}`, () => {
     const result = run(sequence, {}, fixture);
     assert.notEqual(result.status, 0);
-    assert.equal(puts(result).length, 2, 'only prerequisite stats PUTs may have completed');
+    assert.equal(puts(result).length, 1, 'only prerequisite stats PUTs may have completed');
     assert.ok(puts(result).every(args => args.at(-1).startsWith('app/stats/')));
   });
 }
@@ -243,9 +244,7 @@ for (const fixture of [{ itemsFail: true }, { valuesFail: true }, { partialIndex
 test('a failed observation PUT stops generation and stays failed', () => {
   const result = run(sequence, {}, { pushFails: true });
   assert.notEqual(result.status, 0);
-  // 並べて送るので同じ段の残りも送られうるが、次の段 (配信値・索引) には進まない
-  assert.ok(puts(result).length >= 1);
-  assert.ok(puts(result).every(args => args.at(-1).startsWith('app/stats/')));
+  assert.equal(puts(result).length, 1);
   assert.equal(result.calls.some(args => args.some(arg => arg.endsWith('generate-ranking-items.ts'))), false);
 });
 
@@ -470,8 +469,8 @@ test('source_ref=develop の観測値と全国の系列の push は上書きを�
   assert.equal(develop.status, 0, develop.stderr);
   const developPuts = puts(develop);
   assert.ok(developPuts.some(args => args.includes('app/japan/' + keys.split(',')[0] + '/')));
-  const statsPrefixes = keys.split(',').map(key => path.posix.dirname(statsR2Key(key, 'prefecture')) + '/');
-  assert.deepEqual(developPuts.filter(args => args.some(arg => statsPrefixes.includes(arg))).length, statsPrefixes.length);
+  const statsPrefix = path.posix.dirname(path.posix.dirname(statsR2Key(keys.split(',')[0], 'prefecture'))) + '/';
+  assert.equal(developPuts.filter(args => args.includes(statsPrefix)).length, 1);
   assert.equal(developPuts.some(args => args.includes('--allow-authoritative-overwrite')), false);
   const main = run(japanSequence, { SOURCE_REF: 'main' }, { japanKey: keys.split(',')[0] });
   assert.equal(main.status, 0, main.stderr);

@@ -17,7 +17,7 @@ import { pathToFileURL } from "node:url";
 import { R2_PUBLIC_ORIGIN, rankingR2Key } from "../../../r2-storage/mirror/r2-keys.mjs";
 
 /** 1 回に作る上限。generate-ogp-images.ts の --max-generate と同じ */
-export const MAX_KEYS_PER_RUN = 500;
+export const MAX_KEYS_PER_RUN = 1500;
 
 /** デプロイ後スモーク (smoke-test-routes.sh) と同じ規則で、known-ranking-keys.ts の行からキーを抜く */
 const KEY_LINE = /^\s*"([a-z0-9-]+)",?\s*$/;

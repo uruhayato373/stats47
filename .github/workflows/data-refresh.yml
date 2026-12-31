@@ -7,7 +7,7 @@ name: 🔄 Data Refresh (e-Stat → R2)
 #   2. diff-push-r2 --prefix app/stats: 観測値を R2 に push
 #   3. sync-snapshots run.sh: 派生 snapshot (master / ranking-values / area-profile 等) を
 #      git TS + R2 観測値から再生成 → R2 push。CI reader はS3から更新済観測値を読む。
-#   snapshot_scope=ranking は指定1〜500件の都道府県stats/item/values/正規化値と
+#   snapshot_scope=ranking は指定1〜1500件の都道府県stats/item/values/正規化値と
 #   全件ranking-items索引だけを更新。master/area-profile/correlation等は更新しない。
 #   snapshot_scope=auto (既定) は指標から範囲を選ぶ: 全指標が公開中の市区町村だけの指標なら municipality、
 #   それ以外 (指定なし・都道府県の値を持つ指標を含む等) は all。ranking は自動では選ばない (下記の派生を作らないため)。
@@ -64,7 +64,7 @@ on:
         required: false
         default: ""
       snapshot_scope:
-        description: "派生更新範囲。auto: 指標から自動で選ぶ (既定)。ranking: 指定1〜500件の都道府県rankingと全件索引のみ。municipality: 指定1〜50件の市区町村の値の市区町村ランキングとデータブックのみ"
+        description: "派生更新範囲。auto: 指標から自動で選ぶ (既定)。ranking: 指定1〜1500件の都道府県rankingと全件索引のみ。municipality: 指定1〜50件の市区町村の値の市区町村ランキングとデータブックのみ"
         required: false
         default: auto
         type: choice
@@ -303,7 +303,7 @@ jobs:
             const { getMetricConfig } = require("@stats47/data-configs");
             const { GONE_RANKING_KEYS } = require("./packages/ranking/src/config/gone-ranking-keys.ts");
             const keys = process.env.REFRESH_METRIC.split(",");
-            if (keys.length > 500 || new Set(keys).size !== keys.length) throw new Error("Expected 1-500 unique metric keys");
+            if (keys.length > 1500 || new Set(keys).size !== keys.length) throw new Error("Expected 1-1500 unique metric keys");
             for (const key of keys) {
               if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(key)) throw new Error("Invalid metric key: " + key);
               const config = getMetricConfig(key);
@@ -379,8 +379,8 @@ jobs:
               }
             '
             # app/stats は観測値の唯一の正本。e-Stat から取り直した値で更新するのがこの workflow の目的なので上書きを許す (develop のコードのときは除く)
-            # 指標ごとに置き場が分かれているので 4 本ずつ並べて送る。1 本でも失敗すれば xargs が 123 で止まり、この段が落ちる
-            tr ',' '\n' <<< "$REFRESH_METRIC" | xargs -P 4 -I '{}' npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix 'app/stats/{}/'
+            # 直前の検査で置き場の中身が対象の指標と一致しているので、1 回でまとめて送る (1 件ずつ起動すると 500 件で 5 分以上かかる)
+            npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts "${OVERWRITE[@]+"${OVERWRITE[@]}"}" --prefix app/stats/
           elif [ "$SNAPSHOT_SCOPE" = "municipality" ]; then
             test "$BATCH_OUTCOME" = "success" || { echo 'Scoped fetch failed; no observations published' >&2; exit 1; }
             node -e '
@@ -509,7 +509,8 @@ jobs:
             }
             console.log("Validated full inventory and scoped ranking files: " + keys.length);
           '
-          tr ',' '\n' <<< "$REFRESH_METRIC" | xargs -P 4 -I '{}' npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix 'app/ranking/{}/'
+          # 直前の検査で置き場の中身が対象の指標と一致しているので、1 回でまとめて送る
+          npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/ranking/
           npx tsx packages/r2-storage/src/scripts/diff-push-r2.ts --prefix app/ranking-items/
 
       # 観測値の PUT 後に、指定 key の市区町村ランキングだけを作り直し、全市区町村のデータブックを組み直す。

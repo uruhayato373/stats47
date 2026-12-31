@@ -26,7 +26,7 @@ on:
         required: false
         default: ''
       ranking_image_keys:
-        description: 'ranking-items / master / 全task の画像のみ: 対象キーのカンマ区切り (最大50件、空なら従来のKNOWN最大500件)'
+        description: 'ranking-items / master / 全task の画像のみ: 対象キーのカンマ区切り (最大50件、空なら従来のKNOWN最大1500件)'
         required: false
         default: ''
 

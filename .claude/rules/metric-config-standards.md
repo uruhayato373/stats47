@@ -254,7 +254,7 @@ npm run sync:estat-years --workspace=@stats47/data-configs
 |---|---|---|---|
 | 1. 生成物 | commit の前 | `npm run metrics:regen-derived` → `npm run preflight:pr` | 指標から作る生成物 (schema・索引・出典の辞書・調査の分類・掲載価値など) の作り直しと古さ |
 | 2. 取り込みの確かめ | push の前 | `npm run data:check` (`-- --metric a,b` で指定) | e-Stat から実際に取り、0 件・重複・打ち切り・県の欠け・公開中の値からの後退を見る。R2 には書かない |
-| 3. リリース前の取り込み | develop に入ったあと | `ingest-new-metrics.yml` (develop の `data/metrics/*.ts` の push で動く) | develop と main の差分の指標のうち、**R2 にまだ観測値の無い新しい指標**だけを、500 件ずつ `data-refresh.yml` (develop のコード・`snapshot_scope=ranking`・`source_ref=develop`) で取り込む |
+| 3. リリース前の取り込み | develop に入ったあと | `ingest-new-metrics.yml` (develop の `data/metrics/*.ts` の push で動く) | develop と main の差分の指標のうち、**R2 にまだ観測値の無い新しい指標**だけを、1500 件ずつ `data-refresh.yml` (develop のコード・`snapshot_scope=ranking`・`source_ref=develop`) で取り込む |
 | 4. 公開の一覧 | 3 か 5 の data-refresh が成功したあと | `data-refresh.yml` の job `sync-ranking-keys` (`sync-ranking-keys.yml`) | R2 の item.json から既知キー・sitemap とその lastmod・掲載の重み・展開のキュー・ページの索引・指標の逆引きを作り直し、develop に記録する。次のリリースで新しい指標が 410 から 200 になる |
 | 5. 反映 | main に入ったあと | `deploy-workers.yml` の job `ingest-changed-metrics` | その差分で変えた指標のうち、R2 の値の記録 (`meta.recipe.configHash`) が今の設定と違うものだけを main のコードで `data-refresh.yml` に渡す。段 3 で入れた指標は記録が同じなので渡らない |
 

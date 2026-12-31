@@ -52,8 +52,13 @@ async function main() {
   }
 
   const failures: string[] = [];
+  // 有無の読み取りだけ 20 件ずつ並べる (1,500 件の束で 1 件ずつ読むと 6 分ほどかかる)。作り直しは 1 件ずつ
+  const existing = new Map<string, unknown>();
+  for (let i = 0; i < metrics.length; i += 20) {
+    await Promise.all(metrics.slice(i, i + 20).map(async (key) => existing.set(key, await readExisting(key))));
+  }
   for (const metricKey of metrics) {
-    const decision = decideJapanRefresh(await readExisting(metricKey));
+    const decision = decideJapanRefresh(existing.get(metricKey));
     if (decision !== "regenerate") {
       console.log(`[skip] ${metricKey}: ${decision}`);
       continue;
