@@ -54,7 +54,7 @@ test('出来事の記録に、決めた項目の短い識別子以外を書か�
 }));
 
 /** A8 の流れの偽ブラウザ。gotos は開くたびの結果 (Error か HTTP の状態)、afterSubmit は送信後の URL */
-function a8Flow(root, { gotos = [], passwordVisible = true, url = 'https://media-console.a8.net/common/re-authentication', afterSubmit = null, codeScreen = false, signals = {} } = {}) {
+function a8Flow(root, { gotos = [], passwordVisible = true, url = 'https://auth.a8.net/realms/a8/login', afterSubmit = null, codeScreen = false, signals = {} } = {}) {
   let current = url;
   const calls = { fill: 0, click: 0, goto: 0, wait: [], credentials: 0 };
   const page = {
@@ -76,6 +76,13 @@ function a8Flow(root, { gotos = [], passwordVisible = true, url = 'https://media
   return { calls, opts: { root, chromiumImpl, readCredentialImpl: () => { calls.credentials++; return { user: 'fixture-user@example.com', password: 'fixture-password' }; } } };
 }
 const marked = (root, source = 'a8') => existsSync(failMarkPath(root, source));
+
+test('別のホストから共用口座の入力フォームが返されても送らない', () => withRoot(async root => {
+  const flow = a8Flow(root, { url: 'https://example.org/auth.a8.net' });
+  assert.equal((await refresh('a8', flow.opts)).status, 'human_required');
+  assert.equal(flow.calls.fill, 0);
+  assert.equal(flow.calls.click, 0);
+}));
 
 test('通信の失敗は回数の上限までやり直し、ID/PW を読まず、印も書かない', () => withRoot(async (root) => {
   const down = () => new Error('page.goto: net::ERR_INTERNET_DISCONNECTED');
@@ -125,6 +132,8 @@ test('送信の後に回線が切れても「ID/PW が違う」としないが�
 test('2 段階認証と CAPTCHA を分け、どちらも突破せずに止める', () => withRoot(async (root) => {
   const code = a8Flow(root, { signals: { hasChallenge: true, challengeKind: 'code' } });
   assert.equal((await refresh('a8', code.opts)).cause, 'human_2fa');
+  assert.equal(code.calls.fill, 0);
+  assert.equal(code.calls.credentials, 0);
   rmSync(failMarkPath(root, 'a8'));
   // 文言で見分けられなくても、コードの入力欄があれば二段階認証として止める (「ID/PW の誤り」にしない)
   const field = a8Flow(root, { codeScreen: true, afterSubmit: 'https://auth.a8.net/realms/a8/login-actions/authenticate' });

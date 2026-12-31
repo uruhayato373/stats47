@@ -25,7 +25,8 @@ export function sourceFor(name) {
 }
 
 export function scopedState(name, state) {
-  const { domains } = sourceFor(name);
+  // 提携だけを行うもしもは計測元には加えず、保存するドメインだけを制限する。
+  const { domains } = name === 'moshimo' ? { domains: ['moshimo.com'] } : sourceFor(name);
   const allowed = domain => domains.some(root => domain === root || domain.endsWith(`.${root}`));
   if (!Array.isArray(state?.cookies) || !Array.isArray(state?.origins)) throw new Error('invalid_session');
   const cookies = state.cookies.filter(c => allowed(String(c.domain).replace(/^\./, '')));

@@ -6,7 +6,7 @@
 # 認証 cookie の名前と期限だけを読み、失敗印 (.local/authenticated-measurement/<source>.autologin-failed) と合わせて分ける。
 # 期限が近い (3 日以内)・切れている・失敗印ありがあれば macOS の通知を出す。通知の文に復旧コマンド
 # (npm run auth:recover -- <source>) が入る。このスクリプトは入り直さない
-# (切れた a8・kdp・note の入り直し 1 回は、日次タスクの前の段 packages/ops/src/measurement/relogin-expired.mjs が行う)。
+# (自動化対象で切れたものの入り直し 1 回は、日次タスクの前の段 packages/ops/src/measurement/relogin-expired.mjs が行う)。
 # 結果は .local/session-preflight/latest.json (管理画面 /ops/auth が読む)。
 # 対象と認証 cookie の名前の正本: .claude/config/auth-credentials.json の sessions。実装: packages/ops/src/measurement/session-preflight.mjs
 #

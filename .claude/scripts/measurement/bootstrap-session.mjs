@@ -7,6 +7,7 @@ import { randomBytes } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import { chromium } from 'playwright';
 import { createInterface } from 'node:readline/promises';
+import { sharedAspPlan } from '../../../packages/ops/src/measurement/shared-asp.mjs';
 import { sourceFor, scopedState } from '../../../packages/ops/src/measurement/sources.mjs';
 import { openKdpReports } from '../../../packages/ops/src/measurement/kdp-reports.mjs';
 
@@ -35,7 +36,8 @@ if (!existsSync(keyFile)) {
   writeFileSync(keyFile, randomBytes(32).toString('hex'), { mode: 0o600 });
 }
 let state;
-const stateFile = source.state && join(root, '.local', source.state);
+const localState = source.state && join(root, '.local', source.state);
+const stateFile = localState && (sharedAspPlan(sourceName, root, localState)?.path ?? localState);
 if (stateFile && existsSync(stateFile) && !args.includes('--from-profile') && !args.includes('--login')) state = JSON.parse(readFileSync(stateFile, 'utf8'));
 else {
   const profile = join(root, '.local', source.profile);
@@ -59,7 +61,7 @@ else {
       if (args.includes('--reports')) await openKdpReports(page);
     }
     state = await context.storageState({ indexedDB: true });
-    if (login && stateFile) writeFileSync(stateFile, JSON.stringify(scopedState(sourceName, state)), { mode: 0o600 });
+    if (login && localState) writeFileSync(localState, JSON.stringify(scopedState(sourceName, state)), { mode: 0o600 });
   }
   finally { await context?.close(); }
 }

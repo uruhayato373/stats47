@@ -4,7 +4,7 @@
  *
  * 2026-11-30 オーナー承認。日次タスク (packages/ops/src/daily-task/daily-task.mjs) の 09:00 の枠の最初の段。
  *   1. session-preflight.mjs の runPreflight で状態を読む (ブラウザを開かない・ネットワークに出ない・cookie の値を読まない)
- *   2. 対象 (a8・kdp・note) のうち「切れている」(expired) 取得元だけ、`refresh-session.mjs <取得元>` を 1 回ずつ起動する
+ *   2. 自動ログインを許可した対象 のうち「切れている」(expired) 取得元だけ、`refresh-session.mjs <取得元>` を 1 回ずつ起動する
  *
  * 守ること:
  *   - 失敗印 (.local/authenticated-measurement/<取得元>.autologin-failed) がある取得元は起動しない。
@@ -24,11 +24,12 @@ import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { LOCK_ENV, acquireAuthLock } from './auth-lock.mjs';
+import { resumeRecovered } from './auth-cli.mjs';
 import { runPreflight } from './session-preflight.mjs';
 import { STATE_LABELS } from './session-states.mjs';
 
 /** 朝に入り直してよい取得元 (事前確認の取得元の ID = refresh-session.mjs の LOGIN のキー) */
-export const RELOGIN_SOURCES = ['a8', 'kdp', 'note'];
+export const RELOGIN_SOURCES = ['a8', 'kdp', 'rakuten', 'x', 'moshimo', 'note'];
 /** 入り直しを試す状態 */
 export const RELOGIN_STATES = new Set(['expired']);
 const REFRESH_SCRIPT = 'packages/ops/src/measurement/refresh-session.mjs';
@@ -105,7 +106,9 @@ if (process.argv[1] && process.argv[1] === fileURLToPath(import.meta.url)) {
   if (!release) { console.log('別の認証の処理が動いているので、入り直しは試さない'); process.exit(0); }
   process.env[LOCK_ENV] = '1';
   process.on('exit', release);
-  const outcome = reloginExpired({ root, dryRun: args.includes('--dry-run') });
+  const dryRun = args.includes('--dry-run');
+  const outcome = reloginExpired({ root, dryRun });
+  if (!dryRun && !resumeRecovered(root, outcome.results.filter(r => r.status === 'ok').map(r => r.source))) outcome.ok = false;
   console.log(args.includes('--json') ? JSON.stringify(outcome, null, 2) : formatRelogin(outcome));
   process.exit(outcome.ok ? 0 : 1);
 }

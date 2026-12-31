@@ -22,6 +22,8 @@ import { join, resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { datasetPath } from '../../../../config/datasets.mjs';
+import { sharedAspPlan } from './shared-asp.mjs';
+import { readAuthEvents } from './auth-events.mjs';
 import { readFailMark, releaseCondition } from './fail-mark.mjs';
 import { ALERT_STATES, PREFLIGHT_DIR, PREFLIGHT_FILE, STATE_LABELS, formatJst } from './session-states.mjs';
 
@@ -138,7 +140,8 @@ export function readProfileCookies(profileDir, domains, { exec = execFileSync } 
 export function readSessionCookies(root, def, options = {}) {
   const domains = def.domains ?? [];
   if (def.state) {
-    const statePath = join(root, '.local', def.state);
+    const local = join(root, '.local', def.state);
+    const statePath = sharedAspPlan(def.refreshSource, root, local)?.path ?? local;
     if (existsSync(statePath)) return cookiesFromState(JSON.parse(readFileSync(statePath, 'utf8')), domains);
   }
   if (!def.profile) return null;
@@ -171,6 +174,7 @@ function lastLine(path) {
 export function runPreflight({ root = '.', now = Date.now(), warnDays = DEFAULT_WARN_DAYS, config = undefined, exec = undefined } = {}) {
   let measurementState = null;
   try { measurementState = JSON.parse(readFileSync(join(root, datasetPath('revenue.authenticated')), 'utf8')); } catch { /* 無ければ最終成功は不明 */ }
+  const events = readAuthEvents(root);
   const sources = sessionDefinitions(config).map(([source, def]) => {
     let cookies = null, readError = null;
     try { cookies = def.unreadable ? null : readSessionCookies(root, def, exec ? { exec } : {}); }
@@ -180,6 +184,15 @@ export function runPreflight({ root = '.', now = Date.now(), warnDays = DEFAULT_
     const result = readError && !failMark
       ? { state: 'unknown', reason: `cookie を読めなかった (${readError})`, expiresAt: null, lastSuccessAt, failedAt: null, recovery: recoveryFor(def) }
       : classifySession({ def, cookies, failMark, lastSuccessAt, now, warnDays });
+    const last = events.filter(e => e.source === (def.refreshSource ?? source) && ['verify','login','collect'].includes(e.kind)).at(-1);
+    const age = now - Date.parse(last?.at);
+    if (!failMark && age >= 0 && age < 86400000) {
+      if (['session_expired','auth_required','verification_required','session_missing'].includes(last.outcome)) {
+        Object.assign(result, { state: 'expired', reason: '直近の画面確認で再認証が必要' });
+      } else if (last.outcome === 'ok' && result.state === 'unknown') {
+        Object.assign(result, { state: 'valid', reason: '24時間以内に利用を確認' });
+      }
+    }
     return { source, label: def.label, ...result };
   });
   return { schemaVersion: 1, generatedAt: new Date(now).toISOString(), warnDays, sources };

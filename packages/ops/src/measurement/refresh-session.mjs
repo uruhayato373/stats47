@@ -33,12 +33,14 @@
  *   --verify-only: 保存済みのセッションで入れるかを見るだけ。ID/PW を読まず、入り直さない
  *   --wait-human: 資格情報ストアを使わず、開いたブラウザで人がログインするのを最大 10 分待つ
  */
-import { appendFileSync, existsSync, readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs';
-import { join } from 'node:path';
+import { realpathSync, appendFileSync, existsSync, readFileSync, writeFileSync, rmSync, mkdirSync } from 'node:fs';
+import { homedir } from 'node:os';
+import { resolve, join } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { LOCK_ENV, waitForAuthLock } from './auth-lock.mjs';
 import { parseNoteSales } from './report-parsers.mjs';
+import { sharedAspPlan } from './shared-asp.mjs';
 import { scopedState } from './sources.mjs';
 import { readCredential, totpCode } from './credential-store.mjs';
 import { recordAuthEvent } from './auth-events.mjs';
@@ -66,19 +68,19 @@ export const LOGIN = {
     user: '#login-form input[name=account]',
     password: '#login-form input[name=password]',
     submit: '#login-form input[name=login]',
-    loggedIn: (url) => /af\.moshimo\.com\/af\/shop\//.test(url) && !/\/login|signin/i.test(url),
+    loggedIn: (url) => /^https:\/\/af\.moshimo\.com\/af\/shop\//.test(url) && !/\/login|signin/i.test(url),
   },
   // note (2026-09-30): ログイン自体は長期セッションで保たれる。売上 API はパスワードの再確認を通した
   // セッションでだけ答え、再確認は約 30 分で切れるので、取得 (collect-local.mjs) の直前に毎回ここで通す。
   // 再確認画面はパスワード欄だけ (ID 欄が無い) なので user は存在しないセレクタにして入力を飛ばす。
-  // ログイン自体が切れていたら (パスワードとメールの両方を求められる) human_required で止まる。
+  // ログイン自体が切れたときは専用フォームで1回だけ入り、口座確認後に売上の再確認へ進む。
   note: {
     loginUrl: 'https://note.com/dashboard/salesmanage',
     checkUrl: 'https://note.com/dashboard/salesmanage',
     user: 'input[name=__stats47_no_user_field__]',
     password: 'input[type=password]',
     submit: 'button:has-text("確認して続ける")',
-    loggedIn: (url) => /note\.com\/dashboard\/salesmanage/.test(url),
+    loggedIn: (url) => /^https:\/\/note\.com\/dashboard\/salesmanage(?:[/?#]|$)/.test(url),
     challengeUrl: /note\.com\/login/,
     // 売上管理は描画が遅い。固定の待ち時間で読むと読み込み中の画面を「失敗」と判定した (2026-10-22。失敗印で 3 週止まった)。
     // パスワード欄か本文 (main) が出るまで待ち、どちらも出なければ undetermined にする
@@ -269,9 +271,11 @@ async function pageSignals(page) {
     // 見えない reCAPTCHA (size=invisible・右下のバッジ) はログイン画面に常に置かれるので確認画面に数えない。
     // ココナラで、ログインが通らず画面に留まると必ず human_required になり、止まった本当の理由が見えなかった (2026-10-02)
     const captchaFrame = [...document.querySelectorAll('iframe[src*="recaptcha"], iframe[src*="hcaptcha"], iframe[src*="turnstile"]')]
-      .some((frame) => !/[?&]size=invisible\b/.test(frame.getAttribute('src') || ''));
+      .some((frame) => visible(frame) && !/[?&]size=invisible\b/.test(frame.getAttribute('src') || ''));
     const captchaText = /私はロボットではありません|画像認証|文字を入力してください/.test(text);
-    const hasChallenge = captchaFrame || captchaText || /認証コード|ワンタイム|確認コード|2段階認証/.test(text);
+    const a8Form = location.hostname === 'auth.a8.net' && hasPassword;
+    const codeField = [...document.querySelectorAll('input[autocomplete="one-time-code"], input[name=otp], #otp')].some(visible);
+    const hasChallenge = captchaFrame || captchaText || codeField || (!a8Form && /認証コード|ワンタイム|確認コード|2段階認証/.test(text));
     const main = document.querySelector('main');
     const hasReady = !hasPassword && !!main && (main.innerText ?? '').trim().length > 0;
     return { hasPassword, hasChallenge, hasReady, challengeKind: captchaFrame || captchaText ? 'captcha' : hasChallenge ? 'code' : null };
@@ -368,6 +372,49 @@ async function afterKdpLogin(page, cred, { waitHuman = false } = {}) {
 }
 
 /** 1 取得元のログインを保つ。結果は認証の出来事として残す (auth-events.mjs) */
+function noteLoginPage(page) {
+  return /^https:\/\/note\.com\/login\/?(?:[?#]|$)/.test(page.url());
+}
+
+async function noteOwner(page) {
+  if (!LOGIN.note.loggedIn(page.url())) return false;
+  return page.evaluate(async () => {
+    if (location.origin !== 'https://note.com') return false;
+    const response = await fetch('/api/v2/current_user', { credentials: 'include' });
+    return response.ok && (await response.json())?.data?.urlname === 'stats47';
+  }).catch(() => false);
+}
+
+/** 通常のログインと売上管理のパスワード再確認は別の画面。遷移と本人確認を送信前後で検査する。 */
+async function enterNote(page, read) {
+  const user = ':nth-match(input[aria-labelledby], 1)';
+  const password = 'input[type=password]';
+  const submit = 'button[type=submit]';
+  await page.waitForSelector(password, { state: 'visible', timeout: 15000 }).catch(() => {});
+  if (!noteLoginPage(page) || (await pageSignals(page)).hasChallenge) return 'human_required';
+  for (const field of [user, password, submit]) {
+    if (!await page.locator(field).first().isVisible().catch(() => false)) return 'ui_changed';
+  }
+  const cred = read();
+  if (!cred?.user || !cred.password) return 'no_credential';
+  for (const [selector, value] of [[user, cred.user], [password, cred.password]]) {
+    await page.click(selector);
+    if (!noteLoginPage(page)) return 'human_required';
+    await page.fill(selector, value);
+  }
+  if (!noteLoginPage(page) || (await pageSignals(page)).hasChallenge) return 'human_required';
+  await page.click(submit);
+  await page.waitForURL(url => url.origin === 'https://note.com' && !/^\/login/.test(url.pathname), { timeout: 15000 }).catch(() => {});
+  if ((await pageSignals(page)).hasChallenge || !page.url().startsWith('https://note.com/')) return 'human_required';
+  if (noteLoginPage(page)) return 'login_failed';
+  if (!LOGIN.note.loggedIn(page.url())) {
+    const opened = await openPage(page, LOGIN.note.checkUrl);
+    if (opened !== 'ok') return opened;
+  }
+  if (!LOGIN.note.loggedIn(page.url())) return 'human_required';
+  return 'ok';
+}
+
 export async function refresh(source, options) {
   let result;
   try { result = await refreshSource(source, options); }
@@ -381,6 +428,9 @@ export async function refresh(source, options) {
 }
 
 async function refreshSource(source, { root, headed, waitHuman, verifyOnly = false, chromiumImpl = null, readCredentialImpl = readCredential }) {
+  if (!Object.hasOwn(LOGIN, source) || process.env.GITHUB_ACTIONS === 'true' && !chromiumImpl) {
+    return { source, status: 'blocked', reason: 'この環境ではログインできない' };
+  }
   const chromium = chromiumImpl ?? (await import('playwright')).chromium;
   const conf = LOGIN[source];
   const privateDir = join(root, '.local/authenticated-measurement');
@@ -389,7 +439,13 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
   const undeterminedCount = join(privateDir, `${source}.undetermined-count`);
   if (existsSync(failMark) && !waitHuman && !verifyOnly) return { source, status: 'blocked', reason: `前回の自動ログインが失敗したため停止中。npm run auth:recover -- ${source} で本人が入り直すと解除される` };
 
-  const context = await chromium.launchPersistentContext(join(root, '.local', `playwright-${source}-profile`), {
+  const statePath = join(root, '.local', `playwright-${source}-state.json`);
+  const peer = sharedAspPlan(source, root, statePath);
+  // 共用状態の確認だけなら一時ブラウザを使い、どちらのプロファイルにも書き戻さない。
+  const isolated = verifyOnly && peer ? await chromium.launch({ channel: 'chrome', headless: true }) : null;
+  const context = isolated ? await isolated.newContext({ locale: 'ja-JP', timezoneId: 'Asia/Tokyo' })
+    .catch(async err => { await isolated.close(); throw err; })
+    : await chromium.launchPersistentContext(join(root, '.local', `playwright-${source}-profile`), {
     ...(conf.bundledChromium
       ? { args: ['--disable-blink-features=AutomationControlled'], viewport: { width: 1280, height: 900 } }
       : { channel: 'chrome' }),
@@ -397,15 +453,31 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
   });
   let loggedInBy = 'session';
   try {
-    const statePath = join(root, '.local', `playwright-${source}-state.json`);
-    if (existsSync(statePath)) {
-      const saved = JSON.parse(readFileSync(statePath, 'utf8'));
-      if (Array.isArray(saved.cookies) && saved.cookies.length) await context.addCookies(saved.cookies).catch(() => {});
+    const input = peer?.path ?? statePath;
+    if (existsSync(input)) {
+      const raw = JSON.parse(readFileSync(input, 'utf8'));
+      const saved = peer?.path ? scopedState(source, raw) : raw;
+      if (Array.isArray(saved.cookies) && saved.cookies.length) await context.addCookies(saved.cookies);
     }
     const page = context.pages()[0] ?? await context.newPage();
     const opened = await openPage(page, conf.checkUrl);
     if (opened !== 'ok') return { source, status: opened, reason: opened === 'service_outage' ? '提供元がエラーを返している。ID/PW は送っていない' : '通信に失敗した。ID/PW は送っていない' };
-    const before = await waitForSignals(page, conf);
+    let before = await waitForSignals(page, conf);
+    if (source === 'note' && !verifyOnly && !waitHuman && noteLoginPage(page)) {
+      const status = before.hasChallenge ? 'human_required' : await enterNote(page, () => readCredentialImpl(source))
+        .catch(() => 'undetermined');
+      if (status !== 'ok') {
+        if (status !== 'no_credential') writeFailMark(root, source, { status, scope: 'login', cause: status === 'human_required' ? 'human_2fa' : status === 'ui_changed' ? 'ui_changed' : 'auth_failed' });
+        return { source, status, reason: 'note のログインが完了しなかった。自動で再送しない' };
+      }
+      loggedInBy = 'credential-store';
+      before = await waitForSignals(page, conf);
+    }
+    if (source === 'note' && !waitHuman && (before.hasChallenge || !conf.loggedIn(page.url()) || !await noteOwner(page))) {
+      const status = before.hasChallenge ? 'human_required' : noteLoginPage(page) ? 'session_expired' : 'account_mismatch';
+      if (!verifyOnly) writeFailMark(root, source, { status, scope: 'login', cause: before.hasChallenge ? 'human_2fa' : 'account_mismatch' });
+      return { source, status, reason: 'note の対象口座を確認できないため売上の再確認は行わない' };
+    }
     if (verifyOnly) {
       const state = classifyLoginOutcome(source, { url: page.url(), ...before });
       if (state === 'ok' && !before.hasChallenge) {
@@ -421,6 +493,14 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
     const scope = onScreen ? await verifyScope(conf, page) : null;
     if (scope && scope !== 'ok' && scope !== 'verification_required') return { source, status: scope, reason: `${SCOPE_REASONS[scope]}。ID/PW は送っていない` };
     if (scope !== 'ok') {
+      if (!waitHuman && peer?.hold) {
+        return { source, status: 'blocked', reason: '土木ノートでログイン切れが確認されていないため入力を止めた' };
+      }
+      if (!waitHuman && before.hasChallenge) {
+        const cause = challengeCause(page.url(), before);
+        writeFailMark(root, source, { status: 'human_required', cause });
+        return { source, status: 'human_required', cause, reason: '本人確認画面のため送信しない' };
+      }
       const cred = waitHuman ? null : readCredentialImpl(source);
       if (!cred && waitHuman) {
         // 人がこのブラウザでログインするのを待つ (自動入力しない)。
@@ -454,6 +534,19 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
       // 描画の遅い画面は、欄が出るまで待ってから探す。開き直した直後の読み込み中の画面で「欄が無い」と決め、
       // 送らないまま「画面の仕様が変わった」と記録した (2026-12-18 金曜の確認の note)
       if (conf.waitReady) await page.waitForSelector(conf.password, { state: 'visible', timeout: READY_POLLS * 1000 }).catch(() => {});
+      if (source === 'note' && (!await noteOwner(page) || (await pageSignals(page)).hasChallenge)) {
+        writeFailMark(root, source, { status: 'human_required', cause: 'auth_failed' });
+        return { source, status: 'human_required', reason: '売上確認の前に画面が変わった' };
+      }
+      if (['a8','moshimo'].includes(source)) {
+        const expected = source === 'a8' ? 'https://auth.a8.net' : 'https://af.moshimo.com';
+        await page.waitForSelector(conf.password, { state: 'visible', timeout: 10000 }).catch(() => {});
+        const signals = await pageSignals(page);
+        if (new URL(page.url()).origin !== expected || signals.hasChallenge || signals.hasPassword == null) {
+          writeFailMark(root, source, { status: 'human_required', cause: signals.hasChallenge ? challengeCause(page.url(), signals) : 'ui_changed' });
+          return { source, status: 'human_required', reason: '共用口座の入力先を確認できないため送信しない' };
+        }
+      }
       const submitted = await submitCredential(page, conf, cred);
       await passTotpIfOffered(page, conf, cred);
       // 送信直後の画面と、画面に出たエラー文を控える。checkUrl を開き直したあとの画面ではログイン画面へ戻されて
@@ -513,10 +606,21 @@ async function refreshSource(source, { root, headed, waitHuman, verifyOnly = fal
         return { source, ...after };
       }
     }
+    if (source === 'note' && !await noteOwner(page)) return { source, status: 'account_mismatch' };
     // X のログインは専用プロファイルそのものに残るので、state は書き出さない
-    if (!conf.localOnly) writeFileSync(statePath, JSON.stringify(scopedState(source, await context.storageState({ indexedDB: true }))), { mode: 0o600 });
+    if (!conf.localOnly) {
+      const text = JSON.stringify(scopedState(source, await context.storageState({ indexedDB: true })));
+      writeFileSync(statePath, text, { mode: 0o600 });
+      if (['a8', 'moshimo'].includes(source) && resolve(root) === join(homedir(), 'stats47')) {
+        const shared = join(homedir(), '.local/share/asp-sessions');
+        mkdirSync(shared, { recursive: true, mode: 0o700 });
+        const dest = join(shared, source + '-state.json');
+        if (realpathSync(statePath) !== dest) writeFileSync(dest, text, { mode: 0o600 });
+      }
+    }
   } finally {
-    await context.close();
+    if (isolated) await isolated.close();
+    else await context.close();
   }
   if (waitHuman && existsSync(failMark)) {
     rmSync(failMark, { force: true });
@@ -540,14 +644,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   process.env[LOCK_ENV] = '1';
   process.on('exit', release);
   let failed = false;
-  for (const source of sources) {
-    if (!LOGIN[source]) throw new Error(`unsupported_source: ${source}${source === 'gsc' ? ' (Google は node .claude/scripts/google-admin/cli.mjs login --wait で入り直す)' : ''}`);
+  for (const source of new Set(sources)) {
+    if (!Object.hasOwn(LOGIN, source)) throw new Error(`unsupported_source: ${source}${source === 'gsc' ? ' (Google は node .claude/scripts/google-admin/cli.mjs login --wait で入り直す)' : ''}`);
     const result = await refresh(source, { root, headed: args.includes('--headed'), waitHuman: args.includes('--wait-human'), verifyOnly: args.includes('--verify-only') })
       .catch((e) => ({ source, status: errorState(String(e.message)), reason: String(e.message).split('\n')[0].slice(0, 160) }));
-    console.log(JSON.stringify(result));
+    console.log(JSON.stringify({ source, status: result.status, cause: 'cause' in result ? result.cause : undefined, loggedInBy: 'loggedInBy' in result ? result.loggedInBy : undefined }));
     if (result.status !== 'ok') {
       failed = true;
-      notify(`${source}: ${result.status} — ${result.reason ?? ''}`);
+      if (!args.includes('--verify-only') && !args.includes('--quiet') && ['human_required', 'account_mismatch', 'login_failed', 'no_credential', 'ui_changed'].includes(result.status)) {
+        notify(source + ' のログインに本人の確認が必要です（' + result.status + '）');
+      }
     }
   }
   process.exit(failed ? 1 : 0);

@@ -45,6 +45,23 @@ export function credentialServices() {
   return JSON.parse(readFileSync(join(projectRoot(), datasetPath('agent.auth-credentials')), 'utf8')).services;
 }
 
+export const API_KEYS = ['CLOUDFLARE_API_TOKEN', 'R2_ACCESS_KEY_ID', 'R2_SECRET_ACCESS_KEY'];
+export const envItem = name => 'stats47-env-' + name;
+
+/** 値はコマンドラインへ渡さず、Mac の端末で直接入力する。 */
+export function registerItem(item, account, exec = execFileSync) {
+  exec('/usr/bin/security', ['add-generic-password', '-U', '-s', item, '-a', account, '-w'], { stdio: 'inherit' });
+}
+
+export function fillApiKeys(keys, { env = process.env, read = readSecret, platform = process.platform } = {}) {
+  if (platform !== 'darwin' || env.CI || env.GITHUB_ACTIONS) return;
+  for (const key of keys) {
+    if (env[key] || !API_KEYS.includes(key)) continue;
+    const value = read(envItem(key))?.password;
+    if (value) env[key] = value;
+  }
+}
+
 export const SERVICE_PREFIX = 'stats47-measurement-';
 
 export function serviceName(source, kind = 'login') {

@@ -17,13 +17,13 @@ const DIR = '.local/authenticated-measurement';
 const LEGACY_CAUSES = { login_failed: 'auth_failed', human_required: 'human_2fa', account_mismatch: 'account_mismatch', undetermined: 'ui_changed' };
 
 export const failMarkPath = (root, source) => join(root, DIR, `${source}.autologin-failed`);
-/** 印が止めている範囲。note の自動ログインは売上の画面のパスワード再確認だけなので、閲覧数の取得には影響しない */
+/** 印が止めている範囲。note の通常のログイン失敗は login を明示し、売上再確認と分ける */
 export const scopeOf = (source) => (MEASUREMENT_SCOPES[source]?.revenue ? 'revenue' : 'login');
 
-export function writeFailMark(root, source, { status, cause = null, now = Date.now() }) {
+export function writeFailMark(root, source, { status, cause = null, scope = scopeOf(source), now = Date.now() }) {
   mkdirSync(join(root, DIR), { recursive: true, mode: 0o700 });
   const resolved = cause ?? LEGACY_CAUSES[status] ?? 'auth_failed';
-  writeFileSync(failMarkPath(root, source), `${new Date(now).toISOString()} ${status} cause=${resolved} scope=${scopeOf(source)}\n`, { mode: 0o600 });
+  writeFileSync(failMarkPath(root, source), `${new Date(now).toISOString()} ${status} cause=${resolved} scope=${scope}\n`, { mode: 0o600 });
   recordAuthEvent(root, { source, kind: 'mark-set', outcome: resolved, at: new Date(now).toISOString() });
 }
 
