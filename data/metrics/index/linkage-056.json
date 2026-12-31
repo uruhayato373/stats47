@@ -1689,7 +1689,7 @@
     },
     {
       "metricKey": "cement-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:cement-wholesale-establishments",
       "title": "セメントの卸売事業所の数",
       "sources": [
         {
@@ -1750,7 +1750,7 @@
     },
     {
       "metricKey": "certified-farmer-industrial-crop-count",
-      "pageId": null,
+      "pageId": "ranking:certified-farmer-industrial-crop-count",
       "title": "茶やさとうきびなどの工芸作物中心の認定農業者の数",
       "sources": [
         {
@@ -1976,7 +1976,7 @@
     },
     {
       "metricKey": "checkup-skipped-cost-count",
-      "pageId": null,
+      "pageId": "ranking:checkup-skipped-cost-count",
       "title": "費用がかかるので健診を受けなかった人の数",
       "sources": [
         {
@@ -2103,7 +2103,7 @@
     },
     {
       "metricKey": "chemical-product-worker-count",
-      "pageId": null,
+      "pageId": "ranking:chemical-product-worker-count",
       "title": "化学製品をつくる仕事の人の人数",
       "sources": [
         {
@@ -2214,7 +2214,7 @@
     },
     {
       "metricKey": "cherry-tomato-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:cherry-tomato-harvest-volume",
       "title": "ミニトマトの収穫量",
       "sources": [
         {
@@ -2643,7 +2643,7 @@
     },
     {
       "metricKey": "child-obesity-rate-age-10-female",
-      "pageId": null,
+      "pageId": "ranking:child-obesity-rate-age-10-female",
       "title": "肥満傾向の子どもの割合",
       "sources": [
         {
@@ -2729,7 +2729,7 @@
     },
     {
       "metricKey": "child-obesity-rate-age-12-female",
-      "pageId": null,
+      "pageId": "ranking:child-obesity-rate-age-12-female",
       "title": "肥満傾向の子どもの割合",
       "sources": [
         {
@@ -2927,7 +2927,7 @@
     },
     {
       "metricKey": "child-underweight-rate-age-13-female",
-      "pageId": null,
+      "pageId": "ranking:child-underweight-rate-age-13-female",
       "title": "やせ傾向の子どもの割合",
       "sources": [
         {
@@ -3087,7 +3087,7 @@
     },
     {
       "metricKey": "civil-works-department-staff-count-prefecture",
-      "pageId": null,
+      "pageId": "ranking:civil-works-department-staff-count-prefecture",
       "title": "土木担当の職員数",
       "sources": [
         {
@@ -3127,7 +3127,7 @@
     },
     {
       "metricKey": "clinic-smoking-cessation-outpatient-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-smoking-cessation-outpatient-rate",
       "title": "禁煙外来がある診療所の割合",
       "sources": [
         {
@@ -3212,7 +3212,7 @@
     },
     {
       "metricKey": "commercial-equipment-lease-contract-amount",
-      "pageId": null,
+      "pageId": "ranking:commercial-equipment-lease-contract-amount",
       "title": "商業用の機械・設備のリース契約高",
       "sources": [
         {
@@ -3252,7 +3252,7 @@
     },
     {
       "metricKey": "commercial-photography-sales",
-      "pageId": null,
+      "pageId": "ranking:commercial-photography-sales",
       "title": "広告などの商業写真を撮る業者の年間売上高",
       "sources": [
         {
@@ -3290,7 +3290,7 @@
     },
     {
       "metricKey": "community-farming-wheat-soybean-sales-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-wheat-soybean-sales-share",
       "title": "麦や大豆などを生産・販売する集落営農の割合",
       "sources": [
         {
@@ -3534,7 +3534,7 @@
     },
     {
       "metricKey": "company-guesthouse-workers",
-      "pageId": null,
+      "pageId": "ranking:company-guesthouse-workers",
       "title": "会社・団体の保養所や宿泊所で働く人の数",
       "sources": [
         {
@@ -3599,7 +3599,7 @@
     },
     {
       "metricKey": "construction-contractor-value-added",
-      "pageId": null,
+      "pageId": "ranking:construction-contractor-value-added",
       "title": "建設業者の付加価値額",
       "sources": [
         {
@@ -3672,7 +3672,7 @@
     },
     {
       "metricKey": "contract-trucking-employee-count",
-      "pageId": null,
+      "pageId": "ranking:contract-trucking-employee-count",
       "title": "決まった荷主の荷物だけを運ぶトラック運送業の従業者数",
       "sources": [
         {
@@ -3710,7 +3710,7 @@
     },
     {
       "metricKey": "contracted-post-office-employee-count",
-      "pageId": null,
+      "pageId": "ranking:contracted-post-office-employee-count",
       "title": "簡易郵便局など郵便局の受託業の従業者数",
       "sources": [
         {
@@ -3748,7 +3748,7 @@
     },
     {
       "metricKey": "corporate-factory-average-floor-area",
-      "pageId": null,
+      "pageId": "ranking:corporate-factory-average-floor-area",
       "title": "法人所有の工場1か所当たりの延べ床面積",
       "sources": [
         {
@@ -3811,7 +3811,7 @@
     },
     {
       "metricKey": "corporate-long-held-residential-land-share",
-      "pageId": null,
+      "pageId": "ranking:corporate-long-held-residential-land-share",
       "title": "法人の宅地のうち長く持ち続けている土地の割合",
       "sources": [
         {
@@ -3857,7 +3857,7 @@
     },
     {
       "metricKey": "correctional-facility-inmates",
-      "pageId": null,
+      "pageId": "ranking:correctional-facility-inmates",
       "title": "刑務所などの収容者数",
       "sources": [
         {
@@ -4072,7 +4072,7 @@
     },
     {
       "metricKey": "cotton-sport-shirt-price",
-      "pageId": null,
+      "pageId": "ranking:cotton-sport-shirt-price",
       "title": "綿のスポーツシャツの価格",
       "sources": [
         {
@@ -4510,7 +4510,7 @@
     },
     {
       "metricKey": "dairy-cattle-manure-output",
-      "pageId": null,
+      "pageId": "ranking:dairy-cattle-manure-output",
       "title": "乳用牛のふん尿の排出量",
       "sources": [
         {
@@ -4550,7 +4550,7 @@
     },
     {
       "metricKey": "dairy-grazing-area",
-      "pageId": null,
+      "pageId": "ranking:dairy-grazing-area",
       "title": "乳用牛を放牧する土地の面積",
       "sources": [
         {
@@ -4742,7 +4742,7 @@
     },
     {
       "metricKey": "debt-repayment-fund-balance-prefecture",
-      "pageId": null,
+      "pageId": "ranking:debt-repayment-fund-balance-prefecture",
       "title": "減債基金の残高",
       "sources": [
         {
@@ -4780,7 +4780,7 @@
     },
     {
       "metricKey": "discharged-to-another-hospital-rate",
-      "pageId": null,
+      "pageId": "ranking:discharged-to-another-hospital-rate",
       "title": "退院して別の病院に入院する患者の割合",
       "sources": [
         {

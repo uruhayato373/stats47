@@ -3033,7 +3033,7 @@
     },
     {
       "metricKey": "carrot-processing-shipment",
-      "pageId": null,
+      "pageId": "ranking:carrot-processing-shipment",
       "title": "加工に回るにんじんの出荷量",
       "sources": [
         {
@@ -3155,7 +3155,7 @@
     },
     {
       "metricKey": "casting-mold-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:casting-mold-producer-establishment-count",
       "title": "鋳型の生産事業所数",
       "sources": [
         {
@@ -3403,7 +3403,7 @@
     },
     {
       "metricKey": "ceremonial-service-industry-operating-expenses",
-      "pageId": null,
+      "pageId": "ranking:ceremonial-service-industry-operating-expenses",
       "title": "冠婚葬祭業の年間営業費用",
       "sources": [
         {
@@ -3724,7 +3724,7 @@
     },
     {
       "metricKey": "child-urine-protein-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:child-urine-protein-rate-elementary",
       "title": "尿検査でたんぱくが出た子どもの割合",
       "sources": [
         {
@@ -4255,7 +4255,7 @@
     },
     {
       "metricKey": "civil-architectural-service-employee-count",
-      "pageId": null,
+      "pageId": "ranking:civil-architectural-service-employee-count",
       "title": "建築設計・測量などのサービス業の従業者数",
       "sources": [
         {
@@ -4325,7 +4325,7 @@
     },
     {
       "metricKey": "cold-storage-capacity",
-      "pageId": null,
+      "pageId": "ranking:cold-storage-capacity",
       "title": "冷凍・冷蔵工場の冷蔵能力",
       "sources": [
         {
@@ -4363,7 +4363,7 @@
     },
     {
       "metricKey": "commercial-photography-workers",
-      "pageId": null,
+      "pageId": "ranking:commercial-photography-workers",
       "title": "広告などの商業写真を撮る業者で働く人の数",
       "sources": [
         {
@@ -4401,7 +4401,7 @@
     },
     {
       "metricKey": "community-center-like-facility-class-participants",
-      "pageId": null,
+      "pageId": "ranking:community-center-like-facility-class-participants",
       "title": "公民館類似施設の学級・講座の受講者数",
       "sources": [
         {
@@ -4518,7 +4518,7 @@
     },
     {
       "metricKey": "community-farming-area-50ha-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-area-50ha-share",
       "title": "50ha以上の面積を担う集落営農の割合",
       "sources": [
         {
@@ -4718,7 +4718,7 @@
     },
     {
       "metricKey": "community-farming-count",
-      "pageId": null,
+      "pageId": "ranking:community-farming-count",
       "title": "集落営農の数",
       "sources": [
         {
@@ -5023,7 +5023,7 @@
     },
     {
       "metricKey": "community-farming-incorporation-plan-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-incorporation-plan-share",
       "title": "法人化の計画がある未法人の集落営農の割合",
       "sources": [
         {
@@ -5239,7 +5239,7 @@
     },
     {
       "metricKey": "community-farming-paddy-village-share",
-      "pageId": null,
+      "pageId": "ranking:community-farming-paddy-village-share",
       "title": "田が中心の集落にある集落営農の割合",
       "sources": [
         {
@@ -5436,7 +5436,7 @@
     },
     {
       "metricKey": "commute-mode-train-share",
-      "pageId": null,
+      "pageId": "ranking:commute-mode-train-share",
       "title": "通勤・通学に鉄道・電車を使う人の割合",
       "sources": [
         {
@@ -5541,7 +5541,7 @@
     },
     {
       "metricKey": "compound-services-corporation-land-area",
-      "pageId": null,
+      "pageId": "ranking:compound-services-corporation-land-area",
       "title": "郵便局・協同組合など（複合サービス事業）の法人が所有する土地の面積",
       "sources": [
         {
@@ -6574,7 +6574,7 @@
     },
     {
       "metricKey": "converted-paper-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:converted-paper-manufacturing-employee-count",
       "title": "加工紙製造業の従業者数",
       "sources": [
         {
@@ -6612,7 +6612,7 @@
     },
     {
       "metricKey": "cook-worker-count",
-      "pageId": null,
+      "pageId": "ranking:cook-worker-count",
       "title": "調理人の人数",
       "sources": [
         {
@@ -6723,7 +6723,7 @@
     },
     {
       "metricKey": "corporate-rental-housing-site-area",
-      "pageId": null,
+      "pageId": "ranking:corporate-rental-housing-site-area",
       "title": "法人が所有する賃貸住宅などの用地面積",
       "sources": [
         {
@@ -6809,7 +6809,7 @@
     },
     {
       "metricKey": "corporate-sector-land-asset-value",
-      "pageId": null,
+      "pageId": "ranking:corporate-sector-land-asset-value",
       "title": "法人企業が持つ民有地の資産額",
       "sources": [
         {
@@ -7274,7 +7274,7 @@
     },
     {
       "metricKey": "debt-burden-purchase-future-expenditure",
-      "pageId": null,
+      "pageId": "ranking:debt-burden-purchase-future-expenditure",
       "title": "土地の購入や工事で将来支払う予定の額（債務負担行為）",
       "sources": [
         {
@@ -7312,7 +7312,7 @@
     },
     {
       "metricKey": "dendrobium-potted-grower-count",
-      "pageId": null,
+      "pageId": "ranking:dendrobium-potted-grower-count",
       "title": "鉢植えのデンドロビウムを栽培する農家の数",
       "sources": [
         {
@@ -7410,7 +7410,7 @@
     },
     {
       "metricKey": "dental-clinic-closure-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-closure-count",
       "title": "廃止された歯科診療所の数",
       "sources": [
         {
@@ -7661,7 +7661,7 @@
     },
     {
       "metricKey": "dental-technician-annual-income",
-      "pageId": null,
+      "pageId": "ranking:dental-technician-annual-income",
       "title": "歯科技工士の平均年収",
       "sources": [
         {
@@ -7713,7 +7713,7 @@
     },
     {
       "metricKey": "deposit-balance-per-household",
-      "pageId": null,
+      "pageId": "ranking:deposit-balance-per-household",
       "title": "1世帯当たりの預貯金残高",
       "sources": [
         {
@@ -7772,7 +7772,7 @@
     },
     {
       "metricKey": "device-password-setting-household-rate",
-      "pageId": null,
+      "pageId": "ranking:device-password-setting-household-rate",
       "title": "端末にパスワードをかけている世帯の割合",
       "sources": [
         {
@@ -7806,7 +7806,7 @@
     },
     {
       "metricKey": "diet-teacher-share-of-school-dietitians",
-      "pageId": null,
+      "pageId": "ranking:diet-teacher-share-of-school-dietitians",
       "title": "学校の栄養職員に占める栄養教諭の割合",
       "sources": [
         {
@@ -8275,7 +8275,7 @@
     },
     {
       "metricKey": "dislocation-sprain-patient-count",
-      "pageId": null,
+      "pageId": "ranking:dislocation-sprain-patient-count",
       "title": "脱臼や捻挫の患者数",
       "sources": [
         {
@@ -8391,7 +8391,7 @@
     },
     {
       "metricKey": "domestic-brassiere-price",
-      "pageId": null,
+      "pageId": "ranking:domestic-brassiere-price",
       "title": "国産ブラジャーの価格",
       "sources": [
         {

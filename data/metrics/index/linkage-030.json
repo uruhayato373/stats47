@@ -1984,7 +1984,7 @@
     },
     {
       "metricKey": "certified-farmer-fruit-count",
-      "pageId": null,
+      "pageId": "ranking:certified-farmer-fruit-count",
       "title": "果樹中心の認定農業者の数",
       "sources": [
         {
@@ -2210,7 +2210,7 @@
     },
     {
       "metricKey": "certified-farmer-joint-application-share",
-      "pageId": null,
+      "pageId": "ranking:certified-farmer-joint-application-share",
       "title": "認定農業者のうち共同申請の割合",
       "sources": [
         {
@@ -2491,7 +2491,7 @@
     },
     {
       "metricKey": "child-dental-plaque-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:child-dental-plaque-rate-elementary",
       "title": "歯垢の付着がみられる子どもの割合",
       "sources": [
         {
@@ -2725,7 +2725,7 @@
     },
     {
       "metricKey": "clinic-holiday-morning-open-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-holiday-morning-open-rate",
       "title": "祝日の午前に診療する診療所の割合",
       "sources": [
         {
@@ -2806,7 +2806,7 @@
     },
     {
       "metricKey": "clinic-monday-after-19-open-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-monday-after-19-open-rate",
       "title": "月曜の午後7時台も診療する診療所の割合",
       "sources": [
         {
@@ -2887,7 +2887,7 @@
     },
     {
       "metricKey": "clinic-weekday-evening-open-rate",
-      "pageId": null,
+      "pageId": "ranking:clinic-weekday-evening-open-rate",
       "title": "月曜の午後6時台も診療する診療所の割合",
       "sources": [
         {
@@ -2968,7 +2968,7 @@
     },
     {
       "metricKey": "closed-establishment-ratio-accommodation-food-2021",
-      "pageId": null,
+      "pageId": "ranking:closed-establishment-ratio-accommodation-food-2021",
       "title": "宿泊業・飲食サービス業の廃業した事業所の割合",
       "sources": [
         {
@@ -3090,7 +3090,7 @@
     },
     {
       "metricKey": "community-farming-cooperative-corporation-count",
-      "pageId": null,
+      "pageId": "ranking:community-farming-cooperative-corporation-count",
       "title": "農事組合法人の集落営農の数",
       "sources": [
         {
@@ -3488,7 +3488,7 @@
     },
     {
       "metricKey": "community-group-trip-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:community-group-trip-participation-rate",
       "title": "地域の団体旅行に行く人の割合",
       "sources": [
         {
@@ -3522,7 +3522,7 @@
     },
     {
       "metricKey": "commute-mode-company-school-bus-share",
-      "pageId": null,
+      "pageId": "ranking:commute-mode-company-school-bus-share",
       "title": "通勤・通学に勤め先や学校のバスを使う人の割合",
       "sources": [
         {
@@ -3655,7 +3655,7 @@
     },
     {
       "metricKey": "company-1000-plus-average-tenure",
-      "pageId": null,
+      "pageId": "ranking:company-1000-plus-average-tenure",
       "title": "フルタイムで働く人の平均勤続年数",
       "sources": [
         {
@@ -3695,7 +3695,7 @@
     },
     {
       "metricKey": "connector-switch-relay-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:connector-switch-relay-manufacturing-industry-employee-count",
       "title": "コネクタ・スイッチ・リレー製造業の従業者数",
       "sources": [
         {
@@ -3986,7 +3986,7 @@
     },
     {
       "metricKey": "construction-occupation-continuous-employment-years",
-      "pageId": null,
+      "pageId": "ranking:construction-occupation-continuous-employment-years",
       "title": "建設・採掘の仕事をする人の平均勤続年数",
       "sources": [
         {
@@ -4085,7 +4085,7 @@
     },
     {
       "metricKey": "corporate-building-for-lease-share",
-      "pageId": null,
+      "pageId": "ranking:corporate-building-for-lease-share",
       "title": "法人の建物のうち貸す部分がある建物の割合",
       "sources": [
         {
@@ -4128,7 +4128,7 @@
     },
     {
       "metricKey": "corporate-forest-asset-value",
-      "pageId": null,
+      "pageId": "ranking:corporate-forest-asset-value",
       "title": "法人が事業用に持つ林地の資産額",
       "sources": [
         {
@@ -4193,7 +4193,7 @@
     },
     {
       "metricKey": "corporate-leased-building-floor-area",
-      "pageId": null,
+      "pageId": "ranking:corporate-leased-building-floor-area",
       "title": "法人が貸し出している建物の延べ床面積",
       "sources": [
         {
@@ -4229,7 +4229,7 @@
     },
     {
       "metricKey": "corporate-non-building-land-share",
-      "pageId": null,
+      "pageId": "ranking:corporate-non-building-land-share",
       "title": "法人の宅地のうち建物以外に使う土地の割合",
       "sources": [
         {
@@ -4272,7 +4272,7 @@
     },
     {
       "metricKey": "corporate-shop-building-asset-value",
-      "pageId": null,
+      "pageId": "ranking:corporate-shop-building-asset-value",
       "title": "法人が所有する店舗の資産額",
       "sources": [
         {
@@ -4311,7 +4311,7 @@
     },
     {
       "metricKey": "cram-school-junior-high-student-count",
-      "pageId": null,
+      "pageId": "ranking:cram-school-junior-high-student-count",
       "title": "学習塾に通う中学生の数",
       "sources": [
         {
@@ -4384,7 +4384,7 @@
     },
     {
       "metricKey": "credit-card-installment-employee-count",
-      "pageId": null,
+      "pageId": "ranking:credit-card-installment-employee-count",
       "title": "クレジットカード・分割払いの金融業の従業者数",
       "sources": [
         {
@@ -4499,7 +4499,7 @@
     },
     {
       "metricKey": "cut-flower-area",
-      "pageId": null,
+      "pageId": "ranking:cut-flower-area",
       "title": "切り花の作付面積",
       "sources": [
         {
@@ -4839,7 +4839,7 @@
     },
     {
       "metricKey": "data-card-outside-connection-user-rate",
-      "pageId": null,
+      "pageId": "ranking:data-card-outside-connection-user-rate",
       "title": "外でデータ通信端末を使ってネットにつなぐ人の割合",
       "sources": [
         {
@@ -4879,7 +4879,7 @@
     },
     {
       "metricKey": "data-processing-service-employee-count",
-      "pageId": null,
+      "pageId": "ranking:data-processing-service-employee-count",
       "title": "情報処理・提供サービス業の従業者数",
       "sources": [
         {
@@ -4917,7 +4917,7 @@
     },
     {
       "metricKey": "data-processing-service-establishments",
-      "pageId": null,
+      "pageId": "ranking:data-processing-service-establishments",
       "title": "計算やデータ入力を請け負う情報処理サービス業の事業所数",
       "sources": [
         {
@@ -5611,7 +5611,7 @@
     },
     {
       "metricKey": "dental-laboratory-workers",
-      "pageId": null,
+      "pageId": "ranking:dental-laboratory-workers",
       "title": "歯科技工所で働く人の数",
       "sources": [
         {
@@ -5672,7 +5672,7 @@
     },
     {
       "metricKey": "design-industry-operating-expenses",
-      "pageId": null,
+      "pageId": "ranking:design-industry-operating-expenses",
       "title": "デザイン業の年間営業費用",
       "sources": [
         {
@@ -6086,7 +6086,7 @@
     },
     {
       "metricKey": "diesel-oil-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:diesel-oil-retail-goods-seller-count",
       "title": "軽油を売る店の数",
       "sources": [
         {
@@ -6539,7 +6539,7 @@
     },
     {
       "metricKey": "domestic-necktie-price",
-      "pageId": null,
+      "pageId": "ranking:domestic-necktie-price",
       "title": "国産ネクタイの価格",
       "sources": [
         {
