@@ -19,7 +19,7 @@ test('failed automatic login stays paused; explicit human recovery saves only a 
   let opens = 0, checks = 0, validState = true;
   const page = {
     goto: async () => {}, url: () => LOGIN.note.checkUrl, waitForTimeout: async () => {},
-    evaluate: async (fn) => String(fn).includes('stats/sales') ? SALES_OK : { hasPassword: checks++ === 0, hasChallenge: checks < 2, hasReady: true },
+    evaluate: async (fn) => String(fn).includes('current_user') ? true : String(fn).includes('stats/sales') ? SALES_OK : { hasPassword: checks++ === 0, hasChallenge: checks < 2, hasReady: true },
   };
   const chromiumImpl = { launchPersistentContext: async () => {
     opens++;
@@ -161,6 +161,7 @@ function noteFlow(root, { signals, api = SALES_OK }) {
     fill: async (sel) => page.calls.push(['fill', sel]), click: async (sel) => page.calls.push(['click', sel]),
     evaluate: async (fn) => {
       const src = String(fn);
+      if (src.includes('current_user')) return true;
       if (src.includes('stats/sales')) { const reply = replies.length > 1 ? replies.shift() : replies[0]; if (reply instanceof Error) throw reply; return reply; }
       if (src.includes('role=alert')) return [];
       return queue.length ? queue.shift() : last;
@@ -172,6 +173,42 @@ function noteFlow(root, { signals, api = SALES_OK }) {
   }) };
   return { page, opts: { root, chromiumImpl, readCredentialImpl: () => ({ user: 'u', password: 'p' }) } };
 }
+
+test('noteの通常ログインから売上まで進み、別の口座と追加確認では止まる', () => inRoot(async root => {
+  const flow = noteFlow(root, { signals: [{ hasPassword: true, hasChallenge: false } ] });
+  const { page } = flow;
+  let url = 'https://note.com/login';
+  let sends = 0, reads = 0;
+  page.url = () => url;
+  page.locator = () => ({ first: () => ({ isVisible: async () => true, check: async () => {} }) });
+  page.click = async selector => {
+    if (selector === 'button[type=submit]') { url = LOGIN.note.checkUrl; sends++; }
+  };
+  page.waitForURL = async () => {};
+  page.evaluate = async fn => String(fn).includes('current_user') ? true : String(fn).includes('stats/sales') ? SALES_OK :
+    { hasPassword: url.endsWith('login'), hasReady: true, hasChallenge: false };
+  const opts = { ...flow.opts, readCredentialImpl: () => { reads++; return { user: 'example', password: 'fixture' }; } };
+  assert.equal((await refresh('note', { ...opts, verifyOnly: true })).status, 'session_expired');
+  assert.equal(reads, 0);
+  const result = await refresh('note', opts);
+  assert.deepEqual([result.status, result.loggedInBy, sends, reads], ['ok', 'credential-store', 1, 1]);
+  page.evaluate = async fn => String(fn).includes('current_user') ? false : { hasPassword: true, hasChallenge: false };
+  assert.equal((await refresh('note', opts)).status, 'account_mismatch');
+  assert.equal((await refresh('note', opts)).status, 'blocked');
+  assert.equal(reads, 1);
+}));
+
+test('noteの追加確認や不正な遷移先では読む前に停止', async () => {
+  for (const [url, challenge] of [['https://note.com/login', true], ['https://example.org/note.com/login', false]]) {
+    await inRoot(async root => {
+      const flow = noteFlow(root, { signals: [{ hasPassword: true, hasChallenge: challenge }] });
+      flow.page.url = () => url;
+      const result = await refresh('note', { ...flow.opts, readCredentialImpl: () => assert.fail() });
+      assert.equal(result.status, challenge ? 'human_required' : 'account_mismatch');
+      assert.equal(flow.page.calls.length, 0);
+    });
+  }
+});
 
 const NEEDS_CONFIRM = { hasPassword: true, hasChallenge: false, hasReady: true };
 const LOADING = { hasPassword: false, hasChallenge: false, hasReady: false };

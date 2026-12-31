@@ -2,12 +2,18 @@
 title: Playwright認証プロファイル
 type: technical-design
 status: adopted
-updated: 2026-12-18
+updated: 2026-12-31
 ---
 
 # Playwright認証プロファイル
 
 Playwright を使う運用スクリプトのログイン状態、アカウント照合、復旧方法を定義する。実際にログインできるか、Cookie が有効か等の変動状態は本書へ記録しない。
+
+## Mac での登録と確認
+
+- `npm run auth:overview` で Stats47 と土木ノートの状態を同じ端末に一覧表示する。表示するのは登録の有無、自動化の対象、状態、次の操作。土木ノートが無ければ自分の一覧だけを表示し終了コード2を返す。
+- `npm run auth:setup` で登録状況を見る。ログイン用は `npm run auth:setup -- --register-login note`、API 用は `npm run auth:setup -- --register CLOUDFLARE_API_TOKEN` の形式で登録する。パスワードとトークンは端末の非表示入力で渡す。Cloudflare の利用量と計測保管先の `R2_ACCESS_KEY_ID`、`R2_SECRET_ACCESS_KEY` は環境変数とローカルファイルに無い場合だけキーチェーンを使用する。
+- 朝の復旧と金曜の確認では、直近7日以内の計測で認証が原因の失敗が残り、復旧を確認できた取得元だけを1回取り直す。従来の収集経路で記録と保管を行う。未反映の記録があるときは上書きせず、`npm run auth:recover -- --required` で続きから進める。投稿・申請・出品は再実行しない。
 
 ## 原則
 
@@ -19,9 +25,9 @@ Playwright を使う運用スクリプトのログイン状態、アカウント
   - **資格情報の読み口 (2026-09-28)**: `packages/ops/src/measurement/credential-store.mjs` が唯一の入口。Mac はキーチェーン、Windows は資格情報マネージャー (`cmdkey /generic:stats47-measurement-<source> /user:<ID> /pass` で登録。Win32 `CredRead` を PowerShell 5.1 から読むので追加モジュール不要)、それ以外 (CI) は読まない。サービス名は両 OS で同じ。直接読む書き方は `credential-store-contract.test.mjs` が止める。Bitwarden 等の外部サービスは使わない (オーナー判断)。
   - **資格情報の正本 (2026-10-01 オーナー決定)**: ログインが必要な全サービスの一覧と自動ログインの可否は `.claude/config/auth-credentials.json` が正本 (ID/PW は書かない)。この PC の登録状況は管理画面 `/ops/auth`「ログインと資格情報」で見る (登録の有無と ID だけを読み、パスワードは読まない)。ログインは Mac だけが持ち、CI と GitHub Secrets には ID・パスワード・セッションを置かない (2026-10-20 オーナー判断。下の「Macでの認証付き計測」)。**楽天アフィリエイト (2026-10-01)**: 成果 API が無いので、`rakuten-report.mjs` がログイン済みセッションで管理画面と同じ JSON (`/api/report/monthly?overview=1`・`/api/report/reward`) を読み `rakuten-results.json` に当月・前月を書く。照合テストは `__tests__/auth-credential-ssot.test.mjs`。
   - **2FA は認証アプリ方式 (TOTP) だけ自動化する**: `stats47-measurement-<source>-totp` に秘密鍵 (base32) を登録した口座だけ、`/ap/mfa` の画面でコードを計算して 1 回入力する (RFC 6238 の試験値でテスト済み)。SMS / メールのコード、追加確認 (`/ap/cvf`)、CAPTCHA は従来どおり停止する。Amazon の MFA 画面のセレクタは実機未確認で、外れた場合も停止する。
-  - **朝の入り直し (2026-11-30 オーナー承認)**: 日次タスク (Claude のスケジュール済みタスク `stats47-daily` が毎朝起こす `daily-task.sh` の朝の枠。`docs/01_技術設計/06_自動化インベントリ.md`「定期実行の方針」) が、保存済みセッションの事前確認で「切れている」と出た a8・kdp・note だけを `refresh-session.mjs <取得元>` で 1 回ずつ入り直す (`packages/ops/src/measurement/relogin-expired.mjs`)。上の例外と同じ約束で動く: キーチェーンの ID/PW で 1 回だけ、失敗・2FA・CAPTCHA は突破せず失敗印を残して停止する。失敗印 `.autologin-failed` がある取得元は起動せず、人が確認して印を消すまで再試行しない。有効・期限が近い・確認できない (A8 の認証 cookie は期限を持たず、cookie が残る間は常に「確認できない」) 取得元も起動しない。X・楽天・もしもは朝の対象に含めない。この段は公開・投稿・外部への書き込みをしない。
+  - **朝の入り直し**　Mac の日次処理で、A8・KDP・楽天・X・もしも・note のうち期限切れを確認したものだけを1回ずつ処理する。失敗印があれば送信しない。確認不能や期限が近いだけでは送信しない。直近24時間の画面確認は保存期限の判定に反映する。
   - **同時に 2 台でログインしない**: 下の state 共用の理由と同じく、自動ログインは 1 台 (現状は Mac で、土曜 07:30 に週次レビューのタスクが最初に回す `npm run weekly:collect` の `refresh-session.mjs` と、上の朝の入り直し。週次の取得の launchd の自動起動は 2026-11-08 にやめた) だけにする。Windows で `refresh-session.mjs` を使うのは、Mac で回せない週に手動で 1 回だけ回すときに限る。
-- A8 / もしもの state (`playwright-{a8,moshimo}-state.json`) は stats47 と doboku-note で共用する (2026-09-26)。実体は `~/.local/share/asp-sessions/{a8,moshimo}-state.json` (mode 600) で、両リポジトリの `.local/` にはそこへの symlink を置く。ログインするのは stats47 の Mac の `refresh-session.mjs` (`npm run weekly:collect` の 1 段目) だけで、doboku-note は読むだけにする (同じ口座へ別々にログインすると互いのセッションを切る恐れがある)。新しいマシンでは symlink を張り直す。state を rename で置き換える書き方は symlink を壊すので使わない。
+- A8 ともしもは同じ Mac の共用口座。Stats47 がログインの排他制御と共用先 `~/.local/share/asp-sessions/` の更新を担う。土木ノート側の確認済みの保存状態が新しければ対象ドメインだけを利用する。土木ノートの保存先がある場合、24時間以内にそちらでも期限切れが確認できるまでパスワードを自動送信しない。確認のみの場合は一時ブラウザで開く。
 - 2FA、CAPTCHA、税務・銀行情報、規約同意は人の操作として残す。
 - 実行後は `.claude/rules/local-environment.md`「browser-use の後片付け」 に従い browser / daemon / tab を閉じる。
 
@@ -179,7 +185,7 @@ note のログインは 1 つだけで、専用プロファイル `.local/playwr
 
 | 役割 | 入口 | 決まり |
 |---|---|---|
-| ログインを保つ | `node packages/ops/src/measurement/refresh-session.mjs note` | 専用プロファイルを開き、売上ページのパスワードの再確認だけをキーチェーンで通して、state を書き出す。ログイン自体が切れていたら `human_required` で止まるので、オーナーが `npm run auth:recover -- note` を実行し、開いたブラウザでログインする |
+| ログインを保つ | `node packages/ops/src/measurement/refresh-session.mjs note` | ログイン画面に戻ったときは1回だけ入り直し、口座を照合する。売上の再確認が必要な場合も1回だけ送信し、売上を読めたことを確かめる。追加確認は `npm run auth:recover -- note` で本人が行う |
 | Playwright で開く | `packages/ops/src/note/lib/note-session.mjs` の `launchContext` | 起動時に保存済みセッションから note.com の Cookie だけを読み、プロファイルに無い・期限切れ・保存済みのほうが期限が遅いものだけを足す (プロファイルの新しいログインを古い保存で上書きしない)。操作の前に `assertAccount` で `stats47` を照合する |
 | browser-use で操作する | `node .claude/scripts/note/launch-note-cdp.mjs` と `.claude/scripts/note/note-browser.sh` | 起動スクリプトが `launchContext` で専用プロファイルを開き、`NOTE_BU_CDP=http://127.0.0.1:<port>` を出す。公開・更新のシェルと `update-published-hashtags.mjs` はこの口にだけつなぎ、`NOTE_BU_CDP` が無い・つながらないときは起動のコマンドを出して止まる |
 | 無人の計測 | `packages/ops/src/measurement/browser-session.mjs` の `measurementContext('note')` | 週次の取得 (`collect.mjs`) が、state の写しで使い捨てのブラウザを開く |
@@ -229,8 +235,7 @@ profile path の実装を統一する変更は、全サービスを一括置換�
 - **画面の通りと権限を分ける**: note は閲覧数と売上を別に数える。売上はパスワードの再確認 (約 30 分で切れる) が要るので、画面に入れただけでは「取れる」とせず、実際に売上を取得できたときだけ直ったとみなす
   (`session-states.mjs` の `MEASUREMENT_SCOPES`)。通信の失敗・障害・形の違う応答は、成功にも失敗の印にもしない。
 - **金曜の事前確認**: 金曜の朝だけ、土曜の取得に要る 5 つを取得と同じ経路で実際に開く (`auth-cli.mjs check`)。切れていれば上の表のとおり 1 回だけ入り直す。
-- **失敗印の解除**: 本人が入り直して入れたと確かめたときか、印より後の実際の取得が同じ範囲まで成功したときだけ消える (`fail-mark.mjs`)。note の印は売上の再確認だけを止めるので、
-  閲覧数が取れても消えない。時間の経過・手での一括削除では消さない。
+- **失敗印の解除**: 本人が入り直して入れたと確かめたときか、印より後の実際の取得が同じ範囲まで成功したときだけ消える (`fail-mark.mjs`)。note の印は通常ログインと売上再確認を分け、売上の印は閲覧数が取れても消えない。時間の経過・手での一括削除では消さない。
 - **通知の役割**: 同じことを複数の場所へ出さないよう、次のとおり分ける。
 
 | 出す先 | 何を知らせるか | 出し直し |

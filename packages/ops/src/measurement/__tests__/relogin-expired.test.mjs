@@ -9,7 +9,7 @@ import { runPreflight } from '../session-preflight.mjs';
 import { LOGIN, notify } from '../refresh-session.mjs';
 
 /**
- * 朝の入り直し (2026-11-30 オーナー承認)。切れている a8・kdp・note だけを refresh-session.mjs で 1 回ずつ入り直す。
+ * 朝の入り直し (2026-11-30 オーナー承認)。切れている自動ログイン対象 だけを refresh-session.mjs で 1 回ずつ入り直す。
  * ここでは refresh-session.mjs を起動しない (偽の exec を渡す)。ブラウザ・資格情報ストア・ネットワークを使わない。
  */
 
@@ -19,20 +19,20 @@ const okExec = (calls) => (command, args) => { calls.push(args.slice(1)); return
 
 // 意図: 入り直すのは「切れている」ときだけ。まだ使えるもの・切れている証拠が無いもの・失敗印があるものでブラウザを開かない。
 test('切れている取得元だけを入り直しの対象にする', () => {
-  const plan = reloginPlan(preflightOf({ a8: 'expired', kdp: 'valid', note: 'expiring' }));
+  const plan = reloginPlan(preflightOf({ a8: 'expired', kdp: 'valid', note: 'expiring' }), ['a8','kdp','note']);
   assert.deepEqual(plan.map((p) => [p.source, p.action]), [['a8', 'relogin'], ['kdp', 'skip'], ['note', 'skip']]);
-  const others = reloginPlan(preflightOf({ a8: 'unknown', kdp: 'autologin_failed' }));
+  const others = reloginPlan(preflightOf({ a8: 'unknown', kdp: 'autologin_failed' }), ['a8','kdp','note']);
   assert.deepEqual(others.map((p) => [p.source, p.action]), [['a8', 'skip'], ['kdp', 'blocked'], ['note', 'skip']]);
   assert.match(others[2].reason, /対象に無い/);
   assert.deepEqual([...RELOGIN_STATES], ['expired']);
 });
 
-// 意図: 承認の範囲は a8・kdp・note。X・楽天・もしもは切れていても朝には入り直さない。
-test('対象は a8・kdp・note で、ほかの取得元は切れていても入り直さない', () => {
-  assert.deepEqual(RELOGIN_SOURCES, ['a8', 'kdp', 'note']);
+// 意図: 自動ログイン対象と一致させる。Googleは本人が対応する。
+test('自動の対象だけが朝の確認に含まれる', () => {
+  assert.deepEqual([...RELOGIN_SOURCES].sort(), Object.keys(LOGIN).sort());
   for (const source of RELOGIN_SOURCES) assert.ok(LOGIN[source], source);
   const calls = [];
-  const outcome = reloginExpired({ root: REPO, preflight: preflightOf({ a8: 'valid', kdp: 'valid', note: 'valid', x: 'expired', rakuten: 'expired', moshimo: 'expired' }), exec: okExec(calls) });
+  const outcome = reloginExpired({ root: REPO, preflight: preflightOf({ a8: 'valid', kdp: 'valid', note: 'valid', gsc: 'expired', afb: 'expired' }), exec: okExec(calls) });
   assert.deepEqual(calls, []);
   assert.equal(outcome.ok, true);
 });
@@ -47,7 +47,7 @@ test('取得元ごとに 1 回だけ起動し、1 つが失敗しても次へ進
   };
   const outcome = reloginExpired({ root: REPO, preflight: preflightOf({ a8: 'expired', kdp: 'expired', note: 'expired' }), exec });
   assert.deepEqual(calls, ['a8', 'kdp', 'note'].map((s) => [true, 'packages/ops/src/measurement/refresh-session.mjs', s]));
-  assert.deepEqual(outcome.results.map((r) => [r.source, r.status]), [['a8', 'login_failed'], ['kdp', 'ok'], ['note', 'ok']]);
+  assert.deepEqual(outcome.results.filter(r => r.state).map((r) => [r.source, r.status]), [['a8', 'login_failed'], ['kdp', 'ok'], ['note', 'ok']]);
   assert.equal(outcome.ok, false);
   assert.match(formatRelogin(outcome), /a8: 切れている — 入り直す → login_failed \(ID\/PW が通らなかった\)/);
 });
@@ -61,7 +61,7 @@ test('結果の行を読めない・起動できないときは失敗として�
 
 test('--dry-run は対象を出すだけで起動しない', () => {
   const calls = [];
-  const outcome = reloginExpired({ root: REPO, preflight: preflightOf({ a8: 'expired', kdp: 'autologin_failed', note: 'valid' }), exec: okExec(calls), dryRun: true });
+  const outcome = reloginExpired({ root: REPO, sources: ['a8','kdp','note'], preflight: preflightOf({ a8: 'expired', kdp: 'autologin_failed', note: 'valid' }), exec: okExec(calls), dryRun: true });
   assert.deepEqual(calls, []);
   assert.equal(outcome.ok, true);
   assert.equal(formatRelogin(outcome), 'a8: 切れている — 入り直す\nkdp: 自動ログイン失敗の印あり — 入り直さない (失敗印)\nnote: 有効 — 入り直さない');
@@ -90,7 +90,7 @@ test('失敗印がある取得元は、切れていても起動しない (事前
     const calls = [];
     const outcome = reloginExpired({ root, preflight, exec: okExec(calls) });
     assert.deepEqual(calls, [['a8']]);
-    assert.deepEqual(outcome.results.map((r) => [r.source, r.action]), [['a8', 'relogin'], ['kdp', 'blocked'], ['note', 'skip']]);
+    assert.deepEqual(outcome.results.filter(r => r.state).map((r) => [r.source, r.action]), [['a8', 'relogin'], ['kdp', 'blocked'], ['note', 'skip']]);
     assert.equal(outcome.ok, true);
   } finally {
     rmSync(root, { recursive: true, force: true });
