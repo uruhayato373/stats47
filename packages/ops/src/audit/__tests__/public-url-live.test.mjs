@@ -27,6 +27,13 @@ test("正規 URL・robots・構造化データの食い違いを読む", () => {
   assert.deepEqual(result.structuredDataProblems, ["Dataset の url が正規 URL と違う (https://stats47.jp/b)"]);
 });
 
+test("出典に入れ子で書いた Dataset の説明の抜けを見つける", () => {
+  const problems = (isBasedOn) =>
+    inspectPageHtml(`<script type="application/ld+json">${JSON.stringify({ "@type": "Dataset", name: "n", description: "d", isBasedOn })}</script>`, "https://stats47.jp").structuredDataProblems;
+  assert.deepEqual(problems({ "@type": "Dataset", name: "国土数値情報" }), ["入れ子の Dataset に名前か説明が無い"]);
+  assert.deepEqual(problems({ "@type": "Dataset", name: "国土数値情報", description: "d" }), []);
+});
+
 test("読めない構造化データと、見つからないページの題を見分ける", () => {
   const result = inspectPageHtml(`<title>ページが見つかりません</title><script type="application/ld+json">{bad</script>`, "https://stats47.jp");
   assert.equal(result.notFound, true);
