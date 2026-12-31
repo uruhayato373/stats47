@@ -5,6 +5,7 @@ import type { SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
 import { fetchEstatAreaAxis } from "./area-axis-fetch.js";
 import { ESTAT_API, ESTAT_ENDPOINTS } from "../../../estat-api/src/ingest";
+import { executeWithRetry } from "../../../estat-api/src/core/utils/retry";
 
 /** e-Stat の取得 (表の写しを先に読み、無ければ live)。CLI の使い方は scripts/page-data-batch.ts の冒頭。 */
 
@@ -298,7 +299,15 @@ export async function fetchEstatData(
     if (config.cdArea) params.set("cdArea", config.cdArea);
     if (config.cdTab) params.set("cdTab", config.cdTab);
     const url = `${ESTAT_API.BASE_URL}${ESTAT_ENDPOINTS.GET_STATS_DATA}?${params}`;
-    const res = await fetch(url);
+    // 接続の切断と、混雑・サーバー側の失敗 (429・5xx) は間を置いて取り直す
+    const res = await executeWithRetry(
+      async () => {
+        const response = await fetch(url);
+        if (response.status === 429 || response.status >= 500) throw new Error(`e-Stat HTTP ${response.status}`);
+        return response;
+      },
+      { isRetryable: (error) => error instanceof Error && /fetch failed|e-Stat HTTP/.test(error.message) },
+    );
     if (!res.ok) throw new Error(`e-Stat HTTP ${res.status}`);
     json = (await res.json()) as Record<string, unknown>;
   }
