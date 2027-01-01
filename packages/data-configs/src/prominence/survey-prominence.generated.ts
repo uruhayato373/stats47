@@ -1044,7 +1044,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "establishment-enterprise-census-survey": {
-    "categoryKey": "laborwage",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "factory-type-establishment-share",
@@ -1052,14 +1052,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "工場・作業所にあたる事業所の割合"
       },
       {
+        "rankingKey": "storefront-type-establishment-share",
+        "title": "店舗・飲食店にあたる事業所の割合",
+        "readerLabel": "店舗・飲食店にあたる事業所の割合"
+      },
+      {
         "rankingKey": "home-like-establishment-share",
         "title": "住居と見分けがつきにくい事業所の割合",
         "readerLabel": "住居と見分けがつきにくい事業所の割合"
-      },
-      {
-        "rankingKey": "office-type-establishment-share",
-        "title": "事務所・営業所にあたる事業所の割合",
-        "readerLabel": "事務所・営業所にあたる事業所の割合"
       }
     ]
   },
@@ -1151,6 +1151,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "farmland-act-gratuitous-transfer-count",
         "title": "農地の無償の所有権移転件数",
         "readerLabel": "農地の無償の所有権移転件数"
+      }
+    ]
+  },
+  "field-crop-mutual-aid-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "soybean-mutual-aid-insured-area",
+        "title": "大豆共済に加入する畑や田の面積",
+        "readerLabel": "大豆共済に加入する畑や田の面積"
+      },
+      {
+        "rankingKey": "soybean-mutual-aid-coverage-rate",
+        "title": "大豆共済の加入率(面積)",
+        "readerLabel": "大豆共済の加入率(面積)"
+      },
+      {
+        "rankingKey": "soybean-mutual-aid-insured-amount",
+        "title": "大豆共済の補償の限度額",
+        "readerLabel": "大豆共済の補償の限度額"
       }
     ]
   },
@@ -1963,9 +1983,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "情報通信業の本社企業数"
       },
       {
-        "rankingKey": "information-processing-headquartered-company-count",
-        "title": "情報処理・提供サービス業の本社企業数",
-        "readerLabel": "情報処理・提供サービス業の本社企業数"
+        "rankingKey": "software-headquartered-company-count",
+        "title": "ソフトウェア業の本社企業数",
+        "readerLabel": "ソフトウェア業の本社企業数"
       }
     ]
   },
@@ -2713,6 +2733,18 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "monthly-working-days",
         "title": "労働日数",
         "readerLabel": "労働日数",
+        "subtitle": "男女計"
+      },
+      {
+        "rankingKey": "small-establishment-annual-special-pay",
+        "title": "従業員1〜4人の事業所の賞与",
+        "readerLabel": "従業員1〜4人の事業所の賞与",
+        "subtitle": "男女計"
+      },
+      {
+        "rankingKey": "small-establishment-monthly-cash-earnings",
+        "title": "従業員1〜4人の事業所の月給",
+        "readerLabel": "従業員1〜4人の事業所の月給",
         "subtitle": "男女計"
       }
     ]
@@ -4014,7 +4046,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "service-industry-basic-survey": {
-    "categoryKey": "ict",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "advertising-agency-employees",

@@ -13978,7 +13978,7 @@
     },
     {
       "metricKey": "service-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:service-worker-rate",
       "title": "サービスの仕事に就く人の割合",
       "sources": [
         {
@@ -14162,7 +14162,7 @@
     },
     {
       "metricKey": "shiso-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:shiso-harvest-volume",
       "title": "しその収穫量",
       "sources": [
         {
@@ -14403,7 +14403,7 @@
     },
     {
       "metricKey": "study-exam-worry-person-count",
-      "pageId": null,
+      "pageId": "ranking:study-exam-worry-person-count",
       "title": "自分の勉強や受験・進学の悩みやストレスがある人の数",
       "sources": [
         {
@@ -14655,7 +14655,7 @@
     },
     {
       "metricKey": "taro-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:taro-shipment-volume",
       "title": "さといもの出荷量",
       "sources": [
         {
@@ -15082,7 +15082,7 @@
     },
     {
       "metricKey": "tatami-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:tatami-wholesale-workers",
       "title": "畳の卸売事業所で働く人の数",
       "sources": [
         {
@@ -15187,7 +15187,7 @@
     },
     {
       "metricKey": "theme-park-parking-capacity",
-      "pageId": null,
+      "pageId": "ranking:theme-park-parking-capacity",
       "title": "遊園地・テーマパーク・公園の駐車場の台数",
       "sources": [
         {
@@ -15227,7 +15227,7 @@
     },
     {
       "metricKey": "transport-equipment-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:transport-equipment-wholesale-establishments",
       "title": "自動車以外の乗り物の卸売事業所の数",
       "sources": [
         {
@@ -15332,7 +15332,7 @@
     },
     {
       "metricKey": "treatment-rate-injury-poisoning-outpatient",
-      "pageId": null,
+      "pageId": "ranking:treatment-rate-injury-poisoning-outpatient",
       "title": "けがや中毒の受療率（外来）",
       "sources": [
         {
@@ -15511,7 +15511,7 @@
     },
     {
       "metricKey": "tulip-cut-flower-grower-count",
-      "pageId": null,
+      "pageId": "ranking:tulip-cut-flower-grower-count",
       "title": "チューリップ(切り花)を栽培する農家の数",
       "sources": [
         {
