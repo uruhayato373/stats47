@@ -13,8 +13,18 @@ export const generalHouseholds: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004065901",
+    "cdCat01": "1",
+    "cdTab": "2025_13",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004065901",
+    "valueScale": 0.0001
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -32,7 +42,9 @@ export const generalHouseholds: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [2025],
+      "years": [
+        2025
+      ],
       "source": {
         "kind": "estat",
         "statsDataId": "0004065865",
@@ -41,11 +53,14 @@ export const generalHouseholds: MetricConfig = {
         "cdCat02": "00",
         "cdCat03": "0",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004065865",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065865"
       },
       "valueScale": 0.0001,
       "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065865）から直接取る。一般世帯数（世帯）を万世帯へ換算する。2020年は旧表 0003445105 で同じ定義の一般世帯数が社会・人口統計体系の値（万世帯の整数）と47都道府県すべて四捨五入で一致することを確認済み (2026-12-17)。",
-    },
+      "entities": [
+        "prefecture"
+      ]
+    }
   ],
   "yearFormat": "calendar",
   "visualization": {

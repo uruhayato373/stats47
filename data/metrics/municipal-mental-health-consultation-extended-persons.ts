@@ -6,7 +6,7 @@ export const municipalMentalHealthConsultationExtendedPersons: MetricConfig = {
   title: '市区町村の精神保健福祉相談延人員',
   description:
     '市区町村が実施した精神保健福祉相談の延人員を都道府県別に集計した数。',
-  note: '同じ人の複数回の相談を含む延人員。市区町村編第46表の「相談・延人員」を使用し、実人員、電話・電子メール相談、デイ・ケア、訪問支援は加算しない。都道府県・保健所側の相談を含む総数ではない。県内市区町村の実施集計であり、相談者の居住県別や精神疾患の人数を表すものではない。K6の調査年・対象集団とは異なる。',
+  note: '同じ人の複数回の相談を含む延人員。2024年度は市区町村編第46表、2020〜2022年度は「市区町村が実施した精神保健福祉相談」の表の延人員を使用し、実人員、電話・電子メール相談、デイ・ケア、訪問支援は加算しない。都道府県・保健所側の相談を含む総数ではない。県内市区町村の実施集計であり、相談者の居住県別や精神疾患の人数を表すものではない。K6の調査年・対象集団とは異なる。',
   unit: '人',
   category: 'socialsecurity',
   source: {
@@ -46,6 +46,53 @@ export const municipalMentalHealthConsultationExtendedPersons: MetricConfig = {
       },
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004027788",
+        "cdTab": "180",
+        "cdCat01": "120",
+        "cdCat02": "110",
+        "displayName": "地域保健・健康増進事業報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004027788"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004045023",
+        "cdTab": "180",
+        "cdCat01": "120",
+        "cdCat02": "110",
+        "displayName": "地域保健・健康増進事業報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004045023"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004065407",
+        "cdTab": "180",
+        "cdCat01": "120",
+        "cdCat02": "110",
+        "displayName": "地域保健・健康増進事業報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004065407"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -53,8 +100,12 @@ export const municipalMentalHealthConsultationExtendedPersons: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2024,
-    to: 2024,
+    "years": [
+      2020,
+      2021,
+      2022,
+      2024
+    ]
   },
   yearFormat: 'fiscal',
   display: {

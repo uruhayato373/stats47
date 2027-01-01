@@ -27,10 +27,7 @@ export const farmlandBankFreeLoanArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2015,
-    "to": 2016
-  },
+  "years": {"from": 2014, "to": 2016},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -124,19 +124,81 @@ export const fisheryMarketLargeSalesShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001879462"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001995894",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "1010",
+            "1011"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001995894"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001785916",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "011",
+            "012"
+          ]
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001785916"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003282523",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "011",
+            "012"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003282523"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2018,
-      2019,
-      2021,
-      2022,
-      2023
-    ]
+    "from": 2016,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

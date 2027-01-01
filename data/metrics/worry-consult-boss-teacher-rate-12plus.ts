@@ -6,7 +6,7 @@ export const worryConsultBossTeacherRate12plus: MetricConfig = {
   "title": "悩みを職場の上司や学校の先生に相談している人の割合",
   "subtitle": "12歳以上の悩みがある人",
   "description": "12歳以上の悩みやストレスがある人のうち、「職場の上司・学校の先生に相談している」と答えた人の割合。",
-  "note": "2022年の大規模調査の値。入院している人は含まない。抽出調査で、人数は千人単位の推計値。複数回答。",
+  "note": "3年に1度の大規模調査の値。入院している人は含まない。抽出調査で、人数は千人単位の推計値。複数回答。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -77,6 +77,107 @@ export const worryConsultBossTeacherRate12plus: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0004061955"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004051324",
+        "cdTab": "4910",
+        "cdCat02": "010",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004051324"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027597",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027597"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004055363",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004055363"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004069441",
+        "cdCat03": "110",
+        "cdCat04": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "150"
+          ],
+          "denominatorCodes": [
+            "110"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004069441"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -84,7 +185,11 @@ export const worryConsultBossTeacherRate12plus: MetricConfig = {
   ],
   "years": {
     "years": [
+      2004,
+      2007,
+      2010,
       2013,
+      2016,
       2019,
       2022
     ]

@@ -130,6 +130,14 @@
       "published": true
     },
     {
+      "id": "survey:basic-survey-business-activities",
+      "kind": "survey",
+      "key": "basic-survey-business-activities",
+      "title": "経済産業省企業活動基本調査",
+      "href": "/survey/basic-survey-business-activities",
+      "published": false
+    },
+    {
       "id": "survey:boj-statistics",
       "kind": "survey",
       "key": "boj-statistics",
@@ -688,6 +696,14 @@
       "title": "中山間地域等直接支払制度の実施状況",
       "href": "/survey/hilly-area-direct-payment-report",
       "published": true
+    },
+    {
+      "id": "survey:home-visit-nursing-expense-survey",
+      "kind": "survey",
+      "key": "home-visit-nursing-expense-survey",
+      "title": "訪問看護療養費実態調査",
+      "href": "/survey/home-visit-nursing-expense-survey",
+      "published": false
     },
     {
       "id": "survey:hospital-report",

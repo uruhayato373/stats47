@@ -2,6 +2,22 @@
   "version": 1,
   "pages": [
     {
+      "id": "municipality-ranking:yakiniku-restaurant-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "yakiniku-restaurant-establishments-census",
+      "title": "焼肉店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/yakiniku-restaurant-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:yakiniku-restaurant-workers",
+      "kind": "municipality-ranking",
+      "key": "yakiniku-restaurant-workers",
+      "title": "焼肉店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/yakiniku-restaurant-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:yakinori-price",
       "kind": "municipality-ranking",
       "key": "yakinori-price",
@@ -23,6 +39,14 @@
       "key": "yarn-chemical-fiber-manufacturing-employee-count",
       "title": "糸・化学繊維の製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/yarn-chemical-fiber-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:yarn-chemical-fiber-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "yarn-chemical-fiber-manufacturing-establishment-count",
+      "title": "糸・化学繊維の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/yarn-chemical-fiber-manufacturing-establishment-count",
       "published": false
     },
     {

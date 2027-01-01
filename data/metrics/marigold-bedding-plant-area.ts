@@ -19,25 +19,7 @@ export const marigoldBeddingPlantArea: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1980,
-        1981,
-        1982,
-        1985,
-        1988,
-        1990,
-        1991,
-        1992,
-        1993,
-        1994,
-        1995,
-        1996,
-        1997,
-        1998,
-        1999,
-        2000,
-        2001
-      ],
+      "years": [1980, 1981, 1982, 1985, 1988, 1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896287",
@@ -63,30 +45,7 @@ export const marigoldBeddingPlantArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1980,
-      1981,
-      1982,
-      1985,
-      1988,
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1995,
-      1996,
-      1997,
-      1998,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004
-    ]
-  },
+  "years": {"years": [1980, 1981, 1982, 1985, 1988, 1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

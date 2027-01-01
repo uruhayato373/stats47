@@ -14,8 +14,58 @@ export const foreignResidentCountKorea: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003445244",
+    "cdCat01": "0",
+    "cdCat02": "101",
+    "cdTab": "2020_01",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003445244"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003148596",
+        "cdCat01": "0020",
+        "cdCat02": "0000",
+        "cdCat03": "00710",
+        "cdTab": "020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003148596"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003038639",
+        "cdCat01": "00710",
+        "cdCat02": "000",
+        "cdCat03": "002",
+        "cdTab": "020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003038639"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
     "years": [

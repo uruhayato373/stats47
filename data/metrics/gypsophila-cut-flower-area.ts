@@ -87,30 +87,13 @@ export const gypsophilaCutFlowerArea: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2007,
-    "reason": "e-Stat のデータベースに2007年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2010,
+    "reason": "e-Stat のデータベースに2010年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1997,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2007,
-      2010
-    ]
-  },
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2007, 2010]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

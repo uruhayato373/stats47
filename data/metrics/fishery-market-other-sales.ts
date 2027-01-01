@@ -109,9 +109,7 @@ export const fisheryMarketOtherSales: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2013
-      ],
+      "years": [2013, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003298423",
@@ -171,18 +169,8 @@ export const fisheryMarketOtherSales: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2013,
-      2014,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
+    "from": 2013,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

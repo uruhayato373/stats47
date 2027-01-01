@@ -98,6 +98,22 @@
       "published": true
     },
     {
+      "id": "ranking:abortion-count",
+      "kind": "ranking",
+      "key": "abortion-count",
+      "title": "人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count",
+      "published": false
+    },
+    {
+      "id": "ranking:abortion-count-under20",
+      "kind": "ranking",
+      "key": "abortion-count-under20",
+      "title": "20歳未満の人工妊娠中絶の件数",
+      "href": "/ranking/abortion-count-under20",
+      "published": false
+    },
+    {
       "id": "ranking:abortion-rate",
       "kind": "ranking",
       "key": "abortion-rate",
@@ -160,6 +176,14 @@
       "title": "私有林のうち不在村者が持つ割合",
       "href": "/ranking/absentee-owner-private-forest-share",
       "published": true
+    },
+    {
+      "id": "ranking:aburaage-former-spec-price",
+      "kind": "ranking",
+      "key": "aburaage-former-spec-price",
+      "title": "油揚げの価格",
+      "href": "/ranking/aburaage-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:aburaage-price",
@@ -610,6 +634,14 @@
       "published": true
     },
     {
+      "id": "ranking:acute-kidney-failure-death-count-former-classification",
+      "kind": "ranking",
+      "key": "acute-kidney-failure-death-count-former-classification",
+      "title": "急性腎不全による死亡者数",
+      "href": "/ranking/acute-kidney-failure-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:acute-myocardial-infarction-death-count",
       "kind": "ranking",
       "key": "acute-myocardial-infarction-death-count",
@@ -808,6 +840,14 @@
       "title": "成人一般学級・講座数",
       "href": "/ranking/adult-class-lecture-count-per-million",
       "published": true
+    },
+    {
+      "id": "ranking:adult-diaper-former-spec-price",
+      "kind": "ranking",
+      "key": "adult-diaper-former-spec-price",
+      "title": "大人用紙おむつの価格",
+      "href": "/ranking/adult-diaper-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:adult-diaper-price",
@@ -1746,6 +1786,14 @@
       "published": false
     },
     {
+      "id": "ranking:agricultural-poison-sales-count",
+      "kind": "ranking",
+      "key": "agricultural-poison-sales-count",
+      "title": "農業用の毒物や劇物を売る店の数",
+      "href": "/ranking/agricultural-poison-sales-count",
+      "published": false
+    },
+    {
       "id": "ranking:agricultural-regular-employee-average-age",
       "kind": "ranking",
       "key": "agricultural-regular-employee-average-age",
@@ -2394,6 +2442,14 @@
       "published": true
     },
     {
+      "id": "ranking:all-charcoal-production",
+      "kind": "ranking",
+      "key": "all-charcoal-production",
+      "title": "炭の生産量",
+      "href": "/ranking/all-charcoal-production",
+      "published": false
+    },
+    {
       "id": "ranking:all-night-convenience-store-count",
       "kind": "ranking",
       "key": "all-night-convenience-store-count",
@@ -2536,6 +2592,14 @@
       "title": "アルツハイマー病による死亡者数",
       "href": "/ranking/alzheimer-disease-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:alzheimer-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "alzheimer-disease-death-count-former-classification",
+      "title": "アルツハイマー病による死亡者数",
+      "href": "/ranking/alzheimer-disease-death-count-former-classification",
+      "published": false
     },
     {
       "id": "ranking:alzheimer-disease-patient-count",
@@ -3858,6 +3922,14 @@
       "published": true
     },
     {
+      "id": "ranking:arrhythmia-death-count-former-classification",
+      "kind": "ranking",
+      "key": "arrhythmia-death-count-former-classification",
+      "title": "不整脈による死亡者数",
+      "href": "/ranking/arrhythmia-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:arrhythmia-patient-count",
       "kind": "ranking",
       "key": "arrhythmia-patient-count",
@@ -3879,6 +3951,14 @@
       "key": "arrivals-from-abroad-foreign",
       "title": "国外からの転入者数",
       "href": "/ranking/arrivals-from-abroad-foreign",
+      "published": false
+    },
+    {
+      "id": "ranking:arrivals-from-abroad-japanese",
+      "kind": "ranking",
+      "key": "arrivals-from-abroad-japanese",
+      "title": "国外からの転入者数",
+      "href": "/ranking/arrivals-from-abroad-japanese",
       "published": false
     },
     {
@@ -4080,6 +4160,14 @@
       "title": "アスパラガスの農業産出額",
       "href": "/ranking/asparagus-agricultural-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:asparagus-former-spec-price",
+      "kind": "ranking",
+      "key": "asparagus-former-spec-price",
+      "title": "アスパラガスの価格",
+      "href": "/ranking/asparagus-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:asparagus-harvest-volume",
@@ -4400,6 +4488,14 @@
       "title": "ぜんそくによる死亡者数",
       "href": "/ranking/asthma-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:asthma-death-count-former-classification",
+      "kind": "ranking",
+      "key": "asthma-death-count-former-classification",
+      "title": "ぜんそくによる死亡者数",
+      "href": "/ranking/asthma-death-count-former-classification",
+      "published": false
     },
     {
       "id": "ranking:asthma-under-treatment-person-count",

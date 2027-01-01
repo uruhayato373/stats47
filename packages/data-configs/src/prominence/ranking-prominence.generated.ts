@@ -124,10 +124,11 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "第3子以降の出生数が最も多い県は？"
       },
       {
-        "rankingKey": "japanese-population",
-        "title": "日本人人口",
-        "readerLabel": "日本人人口",
-        "hook": "日本人人口が最も多い県は？"
+        "rankingKey": "census-population-change-rate-5y",
+        "title": "5年間の人口増減率",
+        "readerLabel": "5年間の人口増減率",
+        "subtitle": "国勢調査",
+        "hook": "5年間の人口増減率が最も高い県は？"
       }
     ]
   },
@@ -215,10 +216,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "生乳生産量が最も多い県は？"
       },
       {
-        "rankingKey": "food-self-sufficiency-rate-calorie",
-        "title": "食料自給率（カロリーベース）",
-        "readerLabel": "食料自給率（カロリーベース）",
-        "hook": "食料自給率（カロリーベース）が最も高い県は？"
+        "rankingKey": "roundwood-sugi-production-volume",
+        "title": "すぎの素材生産量",
+        "readerLabel": "すぎの素材生産量",
+        "hook": "すぎの素材生産量が最も多い県は？"
       }
     ]
   },
@@ -261,11 +262,10 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "食料品製造業の製造品出荷額等が最も多い県は？"
       },
       {
-        "rankingKey": "food-manufacturing-employees",
-        "title": "食料品製造業の従業者数",
-        "readerLabel": "食料品製造業の従業者数",
-        "subtitle": "中分類09・個人経営を除く全規模・再集計参考値",
-        "hook": "食料品製造業の従業者数が最も多い県は？"
+        "rankingKey": "agricultural-machinery-part-producer-establishment-count",
+        "title": "農業用機械の部分品の生産事業所数",
+        "readerLabel": "農業用機械の部分品の生産事業所数",
+        "hook": "農業用機械の部分品の生産事業所数が最も多い県は？"
       }
     ]
   },
@@ -301,18 +301,18 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "製造業事業所敷地面積が最も広い県は？"
       },
       {
-        "rankingKey": "restaurant-count",
-        "title": "飲食店数",
-        "readerLabel": "飲食店数",
-        "subtitle": "総数",
-        "hook": "飲食店数が最も多い県は？"
-      },
-      {
         "rankingKey": "retail-annual-sales",
         "title": "年間商品販売額",
         "readerLabel": "年間商品販売額",
         "subtitle": "小売業",
         "hook": "年間商品販売額が最も多い県は？"
+      },
+      {
+        "rankingKey": "restaurant-count",
+        "title": "飲食店数",
+        "readerLabel": "飲食店数",
+        "subtitle": "総数",
+        "hook": "飲食店数が最も多い県は？"
       }
     ]
   },
@@ -386,17 +386,17 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "着工新設持家数が最も多い県は？"
       },
       {
-        "rankingKey": "factory-location-area-annual",
-        "title": "工場立地敷地面積（都道府県別・年次）",
-        "readerLabel": "工場立地敷地面積（都道府県別・年次）",
-        "hook": "工場立地敷地面積（都道府県別・年次）が最も広い県は？"
-      },
-      {
         "rankingKey": "floor-area-per-dwelling-owner",
         "title": "持ち家住宅の延べ面積",
         "readerLabel": "持ち家住宅の延べ面積",
         "subtitle": "1住宅当たり",
         "hook": "持ち家住宅の延べ面積が最も広い県は？"
+      },
+      {
+        "rankingKey": "factory-location-area-annual",
+        "title": "工場立地敷地面積（都道府県別・年次）",
+        "readerLabel": "工場立地敷地面積（都道府県別・年次）",
+        "hook": "工場立地敷地面積（都道府県別・年次）が最も広い県は？"
       },
       {
         "rankingKey": "owner-occupied-housing-ratio",
@@ -888,7 +888,7 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "total-population",
   "young-population-ratio",
   "births-third-child-plus",
-  "japanese-population",
+  "census-population-change-rate-5y",
   "employed-people-ratio-primary",
   "unemployment-rate",
   "high-school-teacher-annual-income",
@@ -900,19 +900,19 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "fishery-species-catch-snow-crab",
   "fishery-species-catch-tuna",
   "raw-milk-production",
-  "food-self-sufficiency-rate-calorie",
+  "roundwood-sugi-production-volume",
   "manufacturing-shipment-amount",
   "manufacturing-employees",
   "manufacturing-industry-added-value",
   "food-manufacturing-establishments",
   "food-manufacturing-shipment-amount",
-  "food-manufacturing-employees",
+  "agricultural-machinery-part-producer-establishment-count",
   "annual-sales-amount",
   "manufacturing-establishments",
   "public-bath-count",
   "manufacturing-establishment-site-area",
-  "restaurant-count",
   "retail-annual-sales",
+  "restaurant-count",
   "natto-consumption-expenditure",
   "per-taxpayer-taxable-income",
   "bread-consumption-quantity",
@@ -922,8 +922,8 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "new-condo-starts",
   "new-housing-starts",
   "new-owner-occupied-starts",
-  "factory-location-area-annual",
   "floor-area-per-dwelling-owner",
+  "factory-location-area-annual",
   "owner-occupied-housing-ratio",
   "final-disposal-site-remaining-capacity",
   "gasoline-sales-volume",
@@ -1019,10 +1019,10 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "elderly-couple-only-household-ratio": 0.5529,
   "employee-ratio-10-29-employee-establishments-private": 0.4762,
   "engel-coefficient": 0.8278,
-  "female-scheduled-earnings": 0.6113,
+  "female-scheduled-earnings": 0.6949,
   "final-energy-consumption-per-capita": 0.5164,
   "financial-debt-balance": 0.3313,
-  "floor-area-per-dwelling-owner": 0.785,
+  "floor-area-per-dwelling-owner": 0.8025,
   "food-expenditure-ratio-multi-person-households": 0.6625,
   "food-self-sufficiency-rate-calorie": 0.8566,
   "forest-area-ratio": 0.4049,
@@ -1033,20 +1033,20 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "healthy-life-expectancy-female": 0.6288,
   "healthy-life-expectancy-male": 0.5588,
   "heatstroke-emergency-transports-per-100k": 0.28,
-  "households": 0.6788,
+  "households": 0.7153,
   "kindergarten-count-per-100k-3-5": 0.6487,
   "layer-hen-count": 0.775,
   "library-count-per-million": 0.6675,
   "life-expectancy-0-female": 0.49,
   "life-expectancy-0-male": 0.6162,
-  "male-scheduled-earnings": 0.4988,
+  "male-scheduled-earnings": 0.5824,
   "manufacturing-establishments": 0.9437,
   "manufacturing-industry-added-value": 0.8313,
   "manufacturing-shipment-amount": 1,
   "marine-aquaculture-harvest": 0.775,
   "marine-fishery-catch": 0.8313,
   "minimum-wage-by-region": 0.7558,
-  "museum-count-per-million": 0.7789,
+  "museum-count-per-million": 0.7829,
   "nature-park-area-ratio": 0.55,
   "owner-occupied-housing-ratio": 0.785,
   "per-capita-prefectural-income-h27": 0.635,
@@ -1058,11 +1058,11 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "road-traffic-congestion": 0.5375,
   "room-utilization-rate": 0.8164,
   "sake-consumption-expenditure": 0.6625,
-  "salt-intake-female-age-adjusted": 0.4988,
-  "salt-intake-male-age-adjusted": 0.3863,
+  "salt-intake-female-age-adjusted": 0.5913,
+  "salt-intake-male-age-adjusted": 0.4788,
   "self-financing-ratio": 0.5313,
   "sewage-treatment-coverage-rate": 0.6313,
-  "sex-ratio-total": 0.6113,
+  "sex-ratio-total": 0.7188,
   "single-person-household-ratio": 0.7287,
   "suicide-rate-per-100k": 0.5308,
   "taxpayer-ratio-per-pref-resident": 0.55,
@@ -1076,7 +1076,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "traffic-accident-count": 0.775,
   "transport-communication-expenditure-ratio-multi-person-households": 0.6625,
   "unemployment-rate": 0.785,
-  "vegetable-intake-female-age-adjusted": 0.4988,
-  "vegetable-intake-male-age-adjusted": 0.3863,
+  "vegetable-intake-female-age-adjusted": 0.5913,
+  "vegetable-intake-male-age-adjusted": 0.4788,
   "water-supply-population-ratio-2012on": 0.4459
 };

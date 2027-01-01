@@ -94,6 +94,57 @@ export const jaOperatingProfit: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003388287"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001800199",
+        "cdCat03": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001800199"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001871888",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001871888"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015618",
+        "cdCat02": "1007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015618"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -105,6 +156,9 @@ export const jaOperatingProfit: MetricConfig = {
       2004,
       2005,
       2006,
+      2017,
+      2018,
+      2019,
       2020,
       2021,
       2022,

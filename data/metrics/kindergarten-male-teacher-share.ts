@@ -158,6 +158,74 @@ export const kindergartenMaleTeacherShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003059430"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017521",
+        "cdCat03": "010",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "020"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017521"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003020743",
+        "cdCat03": "010",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "020"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003020743"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065448",
+        "cdTab": "0000000190",
+        "cdCat01": "00000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000000410"
+          ],
+          "denominatorCodes": [
+            "0000000400"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065448"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -171,6 +239,10 @@ export const kindergartenMaleTeacherShare: MetricConfig = {
     "years": [
       2006,
       2007,
+      2009,
+      2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

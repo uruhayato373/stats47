@@ -75,6 +75,17 @@ describe("parseCompoundName", () => {
     expect(() => parseCompoundName(bad, SPEC)).toThrow(/compound-name/);
   });
 
+  // 地域と項目だけを連結した表 (農林業センサスなど) は名称に時間が無く、表の調査年を使う
+  it("時間の無い名称は表の調査年を当て、調査年が決まらなければ throw する", () => {
+    const spec: CompoundNameSpec = { ...SPEC, fields: ["area", "areaName", "class", "className"] };
+    expect(parseCompoundName("23211_豊田市_00_製造業計", spec)).toMatchObject({ areaCode: "23211", classCode: "00" });
+    const members = PREFECTURES.map((p) => member(`${to2DigitPrefCode(p.code)}_${p.name}_00_製造業計`));
+    const { byCode, missingPrefectures } = resolveCompoundAreaAxis(members, spec, CITY_CODES, "2015");
+    expect(missingPrefectures).toEqual([]);
+    expect(byCode.get(members[0].code)).toEqual({ area: "01000", time: "2015000000" });
+    expect(() => resolveCompoundAreaAxis(members, spec, CITY_CODES)).toThrow(/調査年/);
+  });
+
   it("time・area・class が揃わない宣言は throw する", () => {
     expect(() => parseCompoundName(name("01", "北海道"), { ...SPEC, fields: ["year", "year", "area", "areaName", "class", "className"] })).toThrow(/fields/);
     expect(() => parseCompoundName(name("01", "北海道"), { ...SPEC, fields: ["time", "year", "areaName", "areaName", "class", "className"] })).toThrow(/fields/);

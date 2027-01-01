@@ -170,6 +170,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:office-equipment-leasing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "office-equipment-leasing-establishment-count",
+      "title": "事務用機器のリース・レンタル業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/office-equipment-leasing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:office-equipment-operator-count",
+      "kind": "municipality-ranking",
+      "key": "office-equipment-operator-count",
+      "title": "事務用機器の操作員の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/office-equipment-operator-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:office-machinery-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "office-machinery-manufacturing-employee-count",
@@ -178,11 +194,35 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:office-machinery-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "office-machinery-manufacturing-establishment-count",
+      "title": "事務用機械器具製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/office-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:office-paper-price",
       "kind": "municipality-ranking",
       "key": "office-paper-price",
       "title": "コピー用紙の価格の市区町村ランキング",
       "href": "/municipalities/ranking/office-paper-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:okonomiyaki-takoyaki-shop-establishments",
+      "kind": "municipality-ranking",
+      "key": "okonomiyaki-takoyaki-shop-establishments",
+      "title": "お好み焼き・焼きそば・たこ焼き店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/okonomiyaki-takoyaki-shop-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:okonomiyaki-takoyaki-shop-workers",
+      "kind": "municipality-ranking",
+      "key": "okonomiyaki-takoyaki-shop-workers",
+      "title": "お好み焼き・焼きそば・たこ焼き店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/okonomiyaki-takoyaki-shop-workers",
       "published": false
     },
     {
@@ -338,6 +378,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:optical-instrument-lens-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "optical-instrument-lens-manufacturing-establishment-count",
+      "title": "光学機械器具・レンズ製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/optical-instrument-lens-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:ordinary-construction-expense-municipal",
       "kind": "municipality-ranking",
       "key": "ordinary-construction-expense-municipal",
@@ -447,6 +495,30 @@
       "key": "ordinary-households-nearest-nursery-under-100m",
       "title": "最寄りの保育所までの距離が100m未満の住宅に住んでいる普通世帯数の市区町村ランキング",
       "href": "/municipalities/ranking/ordinary-households-nearest-nursery-under-100m",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ordinary-households-sharing-dwelling",
+      "kind": "municipality-ranking",
+      "key": "ordinary-households-sharing-dwelling",
+      "title": "住宅に同居の普通世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/ordinary-households-sharing-dwelling",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ordinary-laundry-establishments",
+      "kind": "municipality-ranking",
+      "key": "ordinary-laundry-establishments",
+      "title": "クリーニング工場の数の市区町村ランキング",
+      "href": "/municipalities/ranking/ordinary-laundry-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ordinary-laundry-workers",
+      "kind": "municipality-ranking",
+      "key": "ordinary-laundry-workers",
+      "title": "クリーニング工場で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/ordinary-laundry-workers",
       "published": false
     },
     {
@@ -594,11 +666,43 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:other-education-learning-support-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "other-education-learning-support-employed-persons",
+      "title": "塾や習い事など学校以外の教育で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-education-learning-support-employed-persons",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:other-livestock-main-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "other-livestock-main-farm-entity-count",
       "title": "牛・豚・鶏以外の畜産が稼ぎ頭の農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/other-livestock-main-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-wholesale-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-wholesale-group-establishments",
+      "title": "輸送用機器・計測器・医療機器などの卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-wholesale-group-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-wholesale-group-sales",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-wholesale-group-sales",
+      "title": "輸送用機器・計測器・医療機器などの卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-wholesale-group-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-machinery-wholesale-group-workers",
+      "kind": "municipality-ranking",
+      "key": "other-machinery-wholesale-group-workers",
+      "title": "輸送用機器・計測器・医療機器などの卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/other-machinery-wholesale-group-workers",
       "published": false
     },
     {
@@ -655,6 +759,22 @@
       "key": "other-regular-income-worker-households-national-survey",
       "title": "他の経常収入の市区町村ランキング",
       "href": "/municipalities/ranking/other-regular-income-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-floor-area",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-floor-area",
+      "title": "家具・医薬品・燃料・書籍などその他の小売店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:other-retail-group-sales",
+      "kind": "municipality-ranking",
+      "key": "other-retail-group-sales",
+      "title": "家具・医薬品・燃料・書籍などその他の小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/other-retail-group-sales",
       "published": false
     },
     {
@@ -778,6 +898,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:outside-duty-clerk-count",
+      "kind": "municipality-ranking",
+      "key": "outside-duty-clerk-count",
+      "title": "外勤の事務員の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/outside-duty-clerk-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:own-source-revenue-municipal",
       "kind": "municipality-ranking",
       "key": "own-source-revenue-municipal",
@@ -823,6 +951,14 @@
       "key": "owner-occupied-dwellings-seismic-retrofit-since-2009",
       "title": "耐震改修工事をした持ち家数の市区町村ランキング",
       "href": "/municipalities/ranking/owner-occupied-dwellings-seismic-retrofit-since-2009",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:owner-occupied-household-average-size",
+      "kind": "municipality-ranking",
+      "key": "owner-occupied-household-average-size",
+      "title": "持ち家に住む世帯の平均人数の市区町村ランキング",
+      "href": "/municipalities/ranking/owner-occupied-household-average-size",
       "published": false
     },
     {

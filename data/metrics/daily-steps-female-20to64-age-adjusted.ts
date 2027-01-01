@@ -5,7 +5,7 @@ export const dailyStepsFemale20to64AgeAdjusted: MetricConfig = {
   key: 'daily-steps-female-20to64-age-adjusted',
   title: '女性の歩数（20〜64歳・年齢調整値）',
   description: '国民健康・栄養調査の20〜64歳女性の1日当たり歩数。',
-  note: '2024年10〜11月の国民健康・栄養調査。20〜64歳を対象に、男女とも46歳の平均年齢へ調整した歩数。歩数計で測定した1日の歩数で、年間運動参加率ではない。標本調査のため95%信頼区間と指標別集計人数を専用表に併記し、順位差を有意差とみなさない。通常1道府県10地区、東京都15地区、石川県8地区（能登半島地震の影響）。20歳以上・59歳調整の野菜/食塩摂取量と母集団を混ぜない。',
+  note: '国民健康・栄養調査（2024年は10〜11月）。2012・2016年は当時の調査の年齢調整値で、調整の基準年齢が2024年と違うことがある。2016年は熊本地震のため熊本県の値が無い。20〜64歳を対象に、男女とも46歳の平均年齢へ調整した歩数。歩数計で測定した1日の歩数で、年間運動参加率ではない。標本調査のため95%信頼区間と指標別集計人数を専用表に併記し、順位差を有意差とみなさない。通常1道府県10地区、東京都15地区、石川県8地区（能登半島地震の影響）。20歳以上・59歳調整の野菜/食塩摂取量と母集団を混ぜない。',
   unit: '歩/日',
   category: 'socialsecurity',
   source: {
@@ -47,6 +47,23 @@ export const dailyStepsFemale20to64AgeAdjusted: MetricConfig = {
       },
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2012,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234800",
+        "cdCat01": "110",
+        "cdCat02": "120",
+        "displayName": "国民健康・栄養調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234800"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -54,8 +71,11 @@ export const dailyStepsFemale20to64AgeAdjusted: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2024,
-    to: 2024,
+    "years": [
+      2012,
+      2016,
+      2024
+    ]
   },
   yearFormat: 'calendar',
   display: {

@@ -16,6 +16,23 @@ export const financeInsuranceCorporationLandArea: MetricConfig = {
     "displayName": "法人土地・建物基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003185091"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003185130",
+        "cdCat01": "100",
+        "cdCat02": "J00",
+        "cdTab": "120",
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003185130"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "corporate-land-building-survey",
   "seriesEnd": {
@@ -26,8 +43,10 @@ export const financeInsuranceCorporationLandArea: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
-    "to": 2013
+    "years": [
+      2008,
+      2013
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

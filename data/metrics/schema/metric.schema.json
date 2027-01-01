@@ -214,6 +214,7 @@
               "properties": {
                 "axis": {
                   "enum": [
+                    "area",
                     "cat01",
                     "cat02",
                     "cat03",
@@ -302,11 +303,37 @@
                       ]
                     },
                     "coverage": {
-                      "type": "string",
-                      "const": "coastal"
+                      "anyOf": [
+                        {
+                          "type": "string",
+                          "const": "coastal"
+                        },
+                        {
+                          "type": "string",
+                          "const": "except-okinawa"
+                        },
+                        {
+                          "type": "object",
+                          "properties": {
+                            "missing": {
+                              "type": "array",
+                              "items": {
+                                "type": "string"
+                              }
+                            }
+                          },
+                          "required": [
+                            "missing"
+                          ],
+                          "additionalProperties": false
+                        }
+                      ]
                     },
                     "yearOffset": {
                       "type": "number"
+                    },
+                    "rowGroup": {
+                      "type": "string"
                     }
                   },
                   "required": [
@@ -431,7 +458,8 @@
               "enum": [
                 "capital-city-code",
                 "single-prefecture-region",
-                "prefecture-code-offset-2"
+                "prefecture-code-offset-2",
+                "rice-cost-2016-order"
               ]
             },
             "timeScope": {
@@ -717,6 +745,7 @@
           "properties": {
             "axis": {
               "enum": [
+                "area",
                 "cat01",
                 "cat02",
                 "cat03",
@@ -805,11 +834,37 @@
                   ]
                 },
                 "coverage": {
-                  "type": "string",
-                  "const": "coastal"
+                  "anyOf": [
+                    {
+                      "type": "string",
+                      "const": "coastal"
+                    },
+                    {
+                      "type": "string",
+                      "const": "except-okinawa"
+                    },
+                    {
+                      "type": "object",
+                      "properties": {
+                        "missing": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "required": [
+                        "missing"
+                      ],
+                      "additionalProperties": false
+                    }
+                  ]
                 },
                 "yearOffset": {
                   "type": "number"
+                },
+                "rowGroup": {
+                  "type": "string"
                 }
               },
               "required": [
@@ -934,7 +989,8 @@
           "enum": [
             "capital-city-code",
             "single-prefecture-region",
-            "prefecture-code-offset-2"
+            "prefecture-code-offset-2",
+            "rice-cost-2016-order"
           ]
         },
         "timeScope": {
@@ -1039,11 +1095,37 @@
                             ]
                           },
                           "coverage": {
-                            "type": "string",
-                            "const": "coastal"
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "const": "coastal"
+                              },
+                              {
+                                "type": "string",
+                                "const": "except-okinawa"
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "missing": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "missing"
+                                ],
+                                "additionalProperties": false
+                              }
+                            ]
                           },
                           "yearOffset": {
                             "type": "number"
+                          },
+                          "rowGroup": {
+                            "type": "string"
                           }
                         },
                         "required": [
@@ -1169,6 +1251,7 @@
                     "properties": {
                       "axis": {
                         "enum": [
+                          "area",
                           "cat01",
                           "cat02",
                           "cat03",
@@ -1231,6 +1314,25 @@
                     ],
                     "additionalProperties": false
                   },
+                  "tabCombination": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "cdTab": {
+                          "type": "string"
+                        },
+                        "factor": {
+                          "type": "number"
+                        }
+                      },
+                      "required": [
+                        "cdTab",
+                        "factor"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
                   "timeScope": {
                     "type": "string",
                     "const": "annual"
@@ -1281,6 +1383,10 @@
           "valueScale": {
             "type": "number"
           },
+          "valueNotation": {
+            "type": "string",
+            "const": "hours-minutes"
+          },
           "entities": {
             "type": "array",
             "items": {
@@ -1295,7 +1401,8 @@
               "kakei-capital-city",
               "capital-city-code",
               "single-prefecture-region",
-              "prefecture-code-offset-2"
+              "prefecture-code-offset-2",
+              "rice-cost-2016-order"
             ]
           }
         },

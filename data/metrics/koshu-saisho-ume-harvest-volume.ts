@@ -25,10 +25,7 @@ export const koshuSaishoUmeHarvestVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2005,
-    "to": 2006
-  },
+  "years": {"years": [2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

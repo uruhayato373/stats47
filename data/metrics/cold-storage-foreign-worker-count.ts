@@ -5,7 +5,7 @@ export const coldStorageForeignWorkerCount: MetricConfig = {
   "key": "cold-storage-foreign-worker-count",
   "title": "水産の冷凍・冷蔵工場で働く外国人の数",
   "description": "水産物の冷凍・冷蔵工場の従業者のうち外国人の人数。",
-  "note": "2018年。",
+  "note": "",
   "unit": "人",
   "category": "agriculture",
   "source": {
@@ -19,6 +19,36 @@ export const coldStorageForeignWorkerCount: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001844587"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119192",
+        "cdCat01": "21",
+        "cdCat02": "11",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119192"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119014",
+        "cdCat01": "21",
+        "cdCat02": "11",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119014"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
   "seriesEnd": {
@@ -29,8 +59,11 @@ export const coldStorageForeignWorkerCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2018
+    "years": [
+      2008,
+      2013,
+      2018
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

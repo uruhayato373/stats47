@@ -42,6 +42,26 @@ export const privateSportsFacilityConsultationCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003021168"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003080051",
+        "cdTab": "160",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "1400",
+            "1410"
+          ]
+        },
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003080051"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -51,12 +71,7 @@ export const privateSportsFacilityConsultationCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2008,
-      2014
-    ]
-  },
+  "years": {"years": [2008, 2010, 2014]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

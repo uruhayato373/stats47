@@ -119,6 +119,45 @@ export const publicHighSchoolTeacherAged50PlusRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003019506"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003067727",
+        "cdCat01": "00000401",
+        "cdCat02": "30",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "430",
+            "440",
+            "450",
+            "460",
+            "470",
+            "490",
+            "500",
+            "510",
+            "520",
+            "530",
+            "550",
+            "560",
+            "570",
+            "580",
+            "590",
+            "600",
+            "610"
+          ],
+          "denominatorCodes": [
+            "020"
+          ]
+        },
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003067727"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -131,6 +170,7 @@ export const publicHighSchoolTeacherAged50PlusRate: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2010,
       2013,
       2016
     ]

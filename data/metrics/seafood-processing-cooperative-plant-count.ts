@@ -38,6 +38,46 @@ export const seafoodProcessingCooperativePlantCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001844599"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119195",
+        "cdCat01": "14",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119195"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122740",
+        "cdCat01": "14",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122740"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003262456",
+        "cdTab": "320",
+        "cdCat01": "130",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003262456"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -45,6 +85,9 @@ export const seafoodProcessingCooperativePlantCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2008,
+      2013,
       2018,
       2023
     ]

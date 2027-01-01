@@ -33,6 +33,8 @@ export const dairyGrazingCattleCount: MetricConfig = {
     },
     {
       "years": [
+        2004,
+        2005,
         2006,
         2007,
         2008,
@@ -74,10 +76,7 @@ export const dairyGrazingCattleCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2006,
-    "to": 2018
-  },
+  "years": {"from": 2004, "to": 2018},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

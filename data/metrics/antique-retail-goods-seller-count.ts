@@ -17,6 +17,29 @@ export const antiqueRetailGoodsSellerCount: MetricConfig = {
     "displayName": "商業統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "010000000",
+        "cdCat02": "60961",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "commercial-statistics",
   "seriesEnd": {
@@ -25,8 +48,10 @@ export const antiqueRetailGoodsSellerCount: MetricConfig = {
   },
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2007,
+      2014
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

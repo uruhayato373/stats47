@@ -22,7 +22,7 @@ export const residenceUnder5YearsRatio: MetricConfig = {
   "key": "residence-under-5-years-ratio",
   "title": "今の場所に住んで5年未満の人の割合",
   "description": "今の住所に住んでいる期間が5年未満の人が、人口に占める割合。1年未満と1年以上5年未満の合計で、生まれたときから住み続けている人は含まない。同じ市区町村の中で引っ越した人も含む。",
-  "note": "国勢調査（調査年の10月1日現在）の不詳補完値。居住期間などを答えなかった人を総務省が補って集計した参考表で、原数値から計算した割合とは異なる。小数1桁に丸めている。",
+  "note": "国勢調査（調査年の10月1日現在）の不詳補完値。居住期間などを答えなかった人を総務省が補って集計した参考表で、原数値から計算した割合とは異なる。小数1桁に丸めている。2000年以前は、不詳を補う前の値。",
   "unit": "％",
   "category": "population",
   "source": source,
@@ -127,6 +127,38 @@ export const residenceUnder5YearsRatio: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003388166",
+        "cdTab": "020",
+        "cdCat01": "100",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "130",
+            "140"
+          ],
+          "denominatorCodes": [
+            "110",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003388166"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "citySource": source,
@@ -137,6 +169,7 @@ export const residenceUnder5YearsRatio: MetricConfig = {
   ],
   "years": {
     "years": [
+      2000,
       2010,
       2015,
       2020,

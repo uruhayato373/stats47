@@ -19,8 +19,10 @@ export const rentPerTatamiUrPublicCorporationRented: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2008,
-    "to": 2008
+    "years": [
+      2008,
+      2013
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

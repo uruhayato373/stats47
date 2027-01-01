@@ -16,6 +16,36 @@ export const libraryBranchCount: MetricConfig = {
     "displayName": "社会教育調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003348596"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079842",
+        "cdTab": "320",
+        "cdCat02": "010",
+        "cdCat03": "050",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079842"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021439",
+        "cdCat02": "580",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021439"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-education-survey",
   "seriesEnd": {
@@ -26,8 +56,11 @@ export const libraryBranchCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2015,
-    "to": 2015
+    "years": [
+      2008,
+      2011,
+      2015
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

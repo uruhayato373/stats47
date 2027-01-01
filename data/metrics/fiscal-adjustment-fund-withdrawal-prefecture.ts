@@ -26,25 +26,7 @@ export const fiscalAdjustmentFundWithdrawalPrefecture: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1995,
-      1996,
-      1997,
-      1998,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2005,
-      2006,
-      2007,
-      2016,
-      2017
-    ]
-  },
+  "years": {"from": 1991, "to": 2017},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

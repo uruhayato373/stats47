@@ -5,7 +5,7 @@ export const firewoodProduction: MetricConfig = {
   "key": "firewood-production",
   "title": "薪の生産量",
   "description": "1年間に生産された薪の量（層積）。",
-  "note": "林野庁「特用林産基礎資料」の値。層積は、薪を積み上げた状態の体積。生産量の計上がない栃木・埼玉・大阪・長崎・宮崎は、順位に含まない。",
+  "note": "林野庁「特用林産基礎資料」の値。層積は、薪を積み上げた状態の体積。最新の年に生産量の計上がない栃木・埼玉・大阪・長崎・宮崎は、順位に含まない。",
   "unit": "層積m³",
   "category": "agriculture",
   "source": {
@@ -87,6 +87,77 @@ export const firewoodProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003447015"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014,
+        2015,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003287525",
+        "cdTab": "210",
+        "cdCat01": "260",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003287525"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290708",
+        "cdCat01": "004",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290708"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001784601",
+        "cdCat02": "004",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001784601"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874340",
+        "cdCat02": "004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874340"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -95,7 +166,7 @@ export const firewoodProduction: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2014,
     "to": 2024
   },
   "yearFormat": "calendar",

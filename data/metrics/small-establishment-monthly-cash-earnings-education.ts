@@ -18,6 +18,23 @@ export const smallEstablishmentMonthlyCashEarningsEducation: MetricConfig = {
     "displayName": "毎月勤労統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003138102"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003138253",
+        "cdCat01": "001",
+        "cdCat02": "O",
+        "cdTab": "3058",
+        "displayName": "毎月勤労統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003138253"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "monthly-labour-survey",
   "seriesEnd": {
@@ -28,8 +45,15 @@ export const smallEstablishmentMonthlyCashEarningsEducation: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2009,
-    "to": 2014
+    "years": [
+      2006,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2014
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

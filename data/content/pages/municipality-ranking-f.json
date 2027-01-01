@@ -10,6 +10,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:family-workers-female",
+      "kind": "municipality-ranking",
+      "key": "family-workers-female",
+      "title": "家族従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/family-workers-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:family-workers-male",
+      "kind": "municipality-ranking",
+      "key": "family-workers-male",
+      "title": "家族従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/family-workers-male",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:far-from-6m-road-household-ratio",
       "kind": "municipality-ranking",
       "key": "far-from-6m-road-household-ratio",
@@ -223,6 +239,30 @@
       "key": "farm-fishery-only-worker-household-share",
       "title": "農林漁業の就業者だけの世帯の割合の市区町村ランキング",
       "href": "/municipalities/ranking/farm-fishery-only-worker-household-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-fishery-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "farm-fishery-wholesale-establishments",
+      "title": "農産物・水産物の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-fishery-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-fishery-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "farm-fishery-wholesale-sales",
+      "title": "農産物・水産物の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-fishery-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-fishery-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "farm-fishery-wholesale-workers",
+      "title": "農産物・水産物の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-fishery-wholesale-workers",
       "published": false
     },
     {
@@ -522,6 +562,38 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:farm-supply-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "farm-supply-store-establishments",
+      "title": "農機具・種苗・肥料の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-supply-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-supply-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "farm-supply-store-floor-area",
+      "title": "農機具・種苗・肥料の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-supply-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-supply-store-sales",
+      "kind": "municipality-ranking",
+      "key": "farm-supply-store-sales",
+      "title": "農機具・種苗・肥料の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-supply-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:farm-supply-store-workers",
+      "kind": "municipality-ranking",
+      "key": "farm-supply-store-workers",
+      "title": "農機具・種苗・肥料の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/farm-supply-store-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:farm-temporary-employee-person-days",
       "kind": "municipality-ranking",
       "key": "farm-temporary-employee-person-days",
@@ -594,6 +666,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:farming-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "farming-employed-persons",
+      "title": "農業の就業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/farming-employed-persons",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:fastener-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "fastener-manufacturing-employee-count",
@@ -626,6 +706,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:feature-phone-ownership-two-or-more-person-households",
+      "kind": "municipality-ranking",
+      "key": "feature-phone-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/feature-phone-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:feed-crop-contract-work-entity-count",
       "kind": "municipality-ranking",
       "key": "feed-crop-contract-work-entity-count",
@@ -639,6 +727,14 @@
       "key": "feed-organic-fertilizer-manufacturing-employee-count",
       "title": "飼料・有機質肥料製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/feed-organic-fertilizer-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:feed-organic-fertilizer-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "feed-organic-fertilizer-manufacturing-establishment-count",
+      "title": "飼料・有機質肥料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/feed-organic-fertilizer-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -810,6 +906,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:final-education-population-compulsory-female",
+      "kind": "municipality-ranking",
+      "key": "final-education-population-compulsory-female",
+      "title": "最終学歴人口の市区町村ランキング",
+      "href": "/municipalities/ranking/final-education-population-compulsory-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:final-education-population-compulsory-male",
+      "kind": "municipality-ranking",
+      "key": "final-education-population-compulsory-male",
+      "title": "最終学歴人口の市区町村ランキング",
+      "href": "/municipalities/ranking/final-education-population-compulsory-male",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:final-education-university-graduate-school-ratio",
       "kind": "municipality-ranking",
       "key": "final-education-university-graduate-school-ratio",
@@ -863,6 +975,14 @@
       "key": "financial-agency-employee-count",
       "title": "銀行などの金融代理業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/financial-agency-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:financial-agency-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "financial-agency-establishment-count",
+      "title": "銀行などの金融代理業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/financial-agency-establishment-count",
       "published": false
     },
     {
@@ -975,6 +1095,54 @@
       "key": "fishing-guide-operator-count",
       "title": "漁業地区の遊漁案内業者の数の市区町村ランキング",
       "href": "/municipalities/ranking/fishing-guide-operator-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fishmonger-establishments",
+      "kind": "municipality-ranking",
+      "key": "fishmonger-establishments",
+      "title": "鮮魚店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fishmonger-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fishmonger-floor-area",
+      "kind": "municipality-ranking",
+      "key": "fishmonger-floor-area",
+      "title": "鮮魚店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/fishmonger-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fishmonger-sales",
+      "kind": "municipality-ranking",
+      "key": "fishmonger-sales",
+      "title": "鮮魚店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/fishmonger-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fishmonger-workers",
+      "kind": "municipality-ranking",
+      "key": "fishmonger-workers",
+      "title": "鮮魚店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fishmonger-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fitness-club-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "fitness-club-establishments-census",
+      "title": "フィットネスクラブ・スポーツジムの数の市区町村ランキング",
+      "href": "/municipalities/ranking/fitness-club-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fitness-club-workers",
+      "kind": "municipality-ranking",
+      "key": "fitness-club-workers",
+      "title": "フィットネスクラブ・スポーツジムで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fitness-club-workers",
       "published": false
     },
     {
@@ -1114,6 +1282,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:flood-inundated-farmland-area",
+      "kind": "municipality-ranking",
+      "key": "flood-inundated-farmland-area",
+      "title": "水害で浸水した農地の面積の市区町村ランキング",
+      "href": "/municipalities/ranking/flood-inundated-farmland-area",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:flood-inundated-residential-land-area",
       "kind": "municipality-ranking",
       "key": "flood-inundated-residential-land-area",
@@ -1159,6 +1335,14 @@
       "key": "floor-area-per-rented-dwelling",
       "title": "借家の1住宅当たり延べ面積の市区町村ランキング",
       "href": "/municipalities/ranking/floor-area-per-rented-dwelling",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:floor-heating-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "floor-heating-household-ownership-rate",
+      "title": "床暖房の普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/floor-heating-household-ownership-rate",
       "published": false
     },
     {
@@ -1258,6 +1442,38 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:foamed-reinforced-plastic-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "foamed-reinforced-plastic-manufacturing-establishment-count",
+      "title": "発泡・強化プラスチック製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/foamed-reinforced-plastic-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-drink-wholesale-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "food-drink-wholesale-group-establishments",
+      "title": "飲食料品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-drink-wholesale-group-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-drink-wholesale-group-sales",
+      "kind": "municipality-ranking",
+      "key": "food-drink-wholesale-group-sales",
+      "title": "飲食料品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-drink-wholesale-group-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-drink-wholesale-group-workers",
+      "kind": "municipality-ranking",
+      "key": "food-drink-wholesale-group-workers",
+      "title": "飲食料品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/food-drink-wholesale-group-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:food-expenditure-all-households",
       "kind": "municipality-ranking",
       "key": "food-expenditure-all-households",
@@ -1282,11 +1498,35 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:food-expenditure-worker-households-national-survey",
+      "kind": "municipality-ranking",
+      "key": "food-expenditure-worker-households-national-survey",
+      "title": "食料費（二人以上の世帯のうち勤労者世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/food-expenditure-worker-households-national-survey",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:food-retail-employee-count",
       "kind": "municipality-ranking",
       "key": "food-retail-employee-count",
       "title": "飲食料品の小売店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/food-retail-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-retail-floor-area",
+      "kind": "municipality-ranking",
+      "key": "food-retail-floor-area",
+      "title": "飲食料品小売業売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/food-retail-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:food-retail-group-sales",
+      "kind": "municipality-ranking",
+      "key": "food-retail-group-sales",
+      "title": "飲食料品の小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/food-retail-group-sales",
       "published": false
     },
     {
@@ -1322,6 +1562,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:footwear-except-shoe-wholesale-goods-sales",
+      "kind": "municipality-ranking",
+      "key": "footwear-except-shoe-wholesale-goods-sales",
+      "title": "靴以外の履物の卸売販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/footwear-except-shoe-wholesale-goods-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:footwear-except-shoe-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "footwear-except-shoe-wholesale-goods-seller-count",
+      "title": "靴以外の履物を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/footwear-except-shoe-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:footwear-excluding-shoes-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "footwear-excluding-shoes-retail-item-sales",
@@ -1336,6 +1592,38 @@
       "title": "着工新設分譲住宅床面積の市区町村ランキング",
       "href": "/municipalities/ranking/for-sale-housing-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:foreign-couple-divorce-count",
+      "kind": "municipality-ranking",
+      "key": "foreign-couple-divorce-count",
+      "title": "日本にいる外国人どうしの離婚件数の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-couple-divorce-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-couple-marriage-count",
+      "kind": "municipality-ranking",
+      "key": "foreign-couple-marriage-count",
+      "title": "日本にいる外国人どうしの婚姻件数の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-couple-marriage-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-language-school-establishments",
+      "kind": "municipality-ranking",
+      "key": "foreign-language-school-establishments",
+      "title": "英会話など外国語の教室の数の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-language-school-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-language-school-workers",
+      "kind": "municipality-ranking",
+      "key": "foreign-language-school-workers",
+      "title": "英会話など外国語の教室で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-language-school-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:foreign-population-australia",
@@ -1378,6 +1666,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:foreign-population-india",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-india",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-india",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-population-indonesia",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-indonesia",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-indonesia",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:foreign-population-malaysia",
       "kind": "municipality-ranking",
       "key": "foreign-population-malaysia",
@@ -1402,6 +1706,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:foreign-population-nepal",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-nepal",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-nepal",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:foreign-population-pakistan",
       "kind": "municipality-ranking",
       "key": "foreign-population-pakistan",
@@ -1418,6 +1730,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:foreign-population-peru",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-peru",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-peru",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:foreign-population-russia",
       "kind": "municipality-ranking",
       "key": "foreign-population-russia",
@@ -1431,6 +1751,38 @@
       "key": "foreign-population-sri-lanka",
       "title": "外国人人口の市区町村ランキング",
       "href": "/municipalities/ranking/foreign-population-sri-lanka",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-population-thailand",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-thailand",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-thailand",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-population-uk",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-uk",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-uk",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-population-vietnam",
+      "kind": "municipality-ranking",
+      "key": "foreign-population-vietnam",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-population-vietnam",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-resident-average-age",
+      "kind": "municipality-ranking",
+      "key": "foreign-resident-average-age",
+      "title": "外国人の平均年齢の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-resident-average-age",
       "published": false
     },
     {
@@ -1450,11 +1802,35 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:foreign-resident-count-china",
+      "kind": "municipality-ranking",
+      "key": "foreign-resident-count-china",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-resident-count-china",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-resident-count-korea",
+      "kind": "municipality-ranking",
+      "key": "foreign-resident-count-korea",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-resident-count-korea",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:foreign-resident-count-per-100k",
       "kind": "municipality-ranking",
       "key": "foreign-resident-count-per-100k",
       "title": "外国人人口の市区町村ランキング",
       "href": "/municipalities/ranking/foreign-resident-count-per-100k",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:foreign-resident-count-usa",
+      "kind": "municipality-ranking",
+      "key": "foreign-resident-count-usa",
+      "title": "外国人人口の市区町村ランキング",
+      "href": "/municipalities/ranking/foreign-resident-count-usa",
       "published": false
     },
     {
@@ -1650,6 +2026,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:forestry-industry-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "forestry-industry-employed-persons",
+      "title": "林業の就業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/forestry-industry-employed-persons",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:forestry-industry-employee-count",
       "kind": "municipality-ranking",
       "key": "forestry-industry-employee-count",
@@ -1711,6 +2095,14 @@
       "key": "forestry-service-employee-count",
       "title": "森林の手入れの請負などの林業サービス業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/forestry-service-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:forestry-service-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "forestry-service-establishment-count",
+      "title": "森林の手入れの請負などの林業サービス業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/forestry-service-establishment-count",
       "published": false
     },
     {
@@ -1882,6 +2274,30 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:fuel-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "fuel-store-establishments",
+      "title": "ガソリンスタンド・燃料店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fuel-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fuel-store-sales",
+      "kind": "municipality-ranking",
+      "key": "fuel-store-sales",
+      "title": "ガソリンスタンド・燃料店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/fuel-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:fuel-store-workers",
+      "kind": "municipality-ranking",
+      "key": "fuel-store-workers",
+      "title": "ガソリンスタンド・燃料店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/fuel-store-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:full-time-farms-commercial-farms",
       "kind": "municipality-ranking",
       "key": "full-time-farms-commercial-farms",
@@ -1903,6 +2319,54 @@
       "key": "full-time-type-farm-entity-share",
       "title": "個人の農業経営体に占める主業の割合の市区町村ランキング",
       "href": "/municipalities/ranking/full-time-type-farm-entity-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:funeral-business-establishments",
+      "kind": "municipality-ranking",
+      "key": "funeral-business-establishments",
+      "title": "葬儀会社の数の市区町村ランキング",
+      "href": "/municipalities/ranking/funeral-business-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:funeral-business-workers",
+      "kind": "municipality-ranking",
+      "key": "funeral-business-workers",
+      "title": "葬儀会社で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/funeral-business-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-fittings-tatami-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-tatami-store-establishments",
+      "title": "家具・建具・畳の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-tatami-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-fittings-tatami-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-tatami-store-floor-area",
+      "title": "家具・建具・畳の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-tatami-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-fittings-tatami-store-sales",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-tatami-store-sales",
+      "title": "家具・建具・畳の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-tatami-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-fittings-tatami-store-workers",
+      "kind": "municipality-ranking",
+      "key": "furniture-fittings-tatami-store-workers",
+      "title": "家具・建具・畳の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-fittings-tatami-store-workers",
       "published": false
     },
     {
@@ -1943,6 +2407,30 @@
       "key": "furniture-household-expenditure-worker-households-national-survey",
       "title": "家具・家事用品費の市区町村ランキング",
       "href": "/municipalities/ranking/furniture-household-expenditure-worker-households-national-survey",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-household-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-wholesale-establishments",
+      "title": "家具・建具・食器などの卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-household-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-wholesale-sales",
+      "title": "家具・建具・食器などの卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:furniture-household-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "furniture-household-wholesale-workers",
+      "title": "家具・建具・食器などの卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/furniture-household-wholesale-workers",
       "published": false
     },
     {

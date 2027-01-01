@@ -53,6 +53,55 @@ export const workerEmployerTrainingRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003005033"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090242",
+        "cdCat02": "000",
+        "cdTab": "021",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "001",
+            "033"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090242"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222859",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "cdTab": "001-2017",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "11"
+          ],
+          "denominatorCodes": [
+            "1",
+            "2"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222859"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -63,6 +112,8 @@ export const workerEmployerTrainingRate: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2012,
+      2017,
       2022
     ]
   },

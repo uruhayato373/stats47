@@ -18,11 +18,8 @@ export const newGraduateScheduledSalaryCollegeMale: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "years": [
-      2021,
-      2023,
-      2024,
-    ],
+    "from": 2020,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -19,18 +19,35 @@ export const shirasuProductionVolume: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001844609"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002146502",
+        "cdCat02": "1029",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002146502"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
-  "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2018
+    "years": [
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

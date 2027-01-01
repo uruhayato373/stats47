@@ -5,7 +5,7 @@ export const seafoodProcessingHaccpShare: MetricConfig = {
   "key": "seafood-processing-haccp-share",
   "title": "衛生管理のHACCPを導入した水産加工場の割合",
   "description": "食品の衛生管理手法HACCPを導入している水産加工場の割合。",
-  "note": "水産物を加工する工場が対象。2013年漁業センサス。",
+  "note": "水産物を加工する工場が対象。漁業センサスの値。",
   "unit": "％",
   "category": "agriculture",
   "source": {
@@ -25,6 +25,30 @@ export const seafoodProcessingHaccpShare: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003119059"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119181",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "11"
+          ],
+          "denominatorCodes": [
+            "11",
+            "12"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119181"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
   "seriesEnd": {
@@ -35,8 +59,10 @@ export const seafoodProcessingHaccpShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
-    "to": 2013
+    "years": [
+      2008,
+      2013
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

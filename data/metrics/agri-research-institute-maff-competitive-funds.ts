@@ -20,13 +20,47 @@ export const agriResearchInstituteMaffCompetitiveFunds: MetricConfig = {
     "displayName": "農林水産関係試験研究機関基礎調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001910051"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001794929",
+        "cdCat02": "007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農林水産関係試験研究機関基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001794929"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.001
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420921",
+        "cdCat01": "160",
+        "displayName": "農林水産関係試験研究機関基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420921"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.001
+    }
+  ],
   "denominator": "none",
   "surveyId": "agricultural-research-institute-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2018,
     "to": 2020
   },
   "yearFormat": "fiscal",

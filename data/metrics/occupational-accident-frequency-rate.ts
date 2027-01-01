@@ -20,7 +20,7 @@ export const occupationalAccidentFrequencyRate: MetricConfig = {
   ],
   "years": {
     "from": 2015,
-    "to": 2024,
+    "to": 2025
   },
   "yearFormat": "calendar",
   "visualization": {

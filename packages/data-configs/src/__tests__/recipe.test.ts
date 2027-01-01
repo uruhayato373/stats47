@@ -928,6 +928,26 @@ describe('buildRecipe / parseRecipe — supplementalSources (年の補完)', () 
     ]);
   });
 
+  it('補完の表の複数 tab の合成もレシピに載せて読み戻せ、係数を変えると configHash が動く', () => {
+    const of = (factor: number) =>
+      metric(
+        { kind: 'estat', statsDataId: '0003426933' },
+        {
+          supplementalSources: [
+            {
+              years: [2019],
+              source: { kind: 'estat', statsDataId: '0003084609', tabCombination: [{ cdTab: '44', factor: 1 }, { cdTab: '40', factor }] },
+              reason: '年収 = 月額 × 12 + 賞与',
+            },
+          ],
+        }
+      );
+    const recipe = buildRecipe(of(12));
+    expect(recipe.ops?.supplements?.[0].tabCombination).toEqual([{ cdTab: '40', factor: 12 }, { cdTab: '44', factor: 1 }]);
+    expect(parseRecipe(JSON.parse(JSON.stringify(recipe)))?.ops?.supplements).toEqual(recipe.ops?.supplements);
+    expect(recipe.configHash).not.toBe(buildRecipe(of(1)).configHash);
+  });
+
   it('都道府県を分類軸に持つ補完表は写像と対象範囲もレシピに載せ、宣言を変えると configHash が動く', () => {
     const coastal = metric(
       { kind: 'estat', statsDataId: '0003238633', cdCat01: '0250' },

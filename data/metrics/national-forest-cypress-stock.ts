@@ -162,10 +162,7 @@ export const nationalForestCypressStock: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2016,
-    "to": 2024
-  },
+  "years": {"years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

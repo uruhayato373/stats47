@@ -57,6 +57,112 @@ export const sawnwoodShipmentVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0002066027"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003123392",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "001",
+            "002",
+            "003",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012"
+          ]
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003123392"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119490",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119490"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004042005",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004042005"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017622",
+        "cdCat02": "1002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017622"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003217474",
+        "cdCat01": "001",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003217474"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003415794",
+        "cdCat01": "100",
+        "displayName": "農林水産省「令和6年木材需給報告書」",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003415794"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -69,7 +175,13 @@ export const sawnwoodShipmentVolume: MetricConfig = {
   },
   "years": {
     "years": [
+      2014,
+      2016,
+      2018,
+      2020,
       2021,
+      2022,
+      2023,
       2024
     ]
   },

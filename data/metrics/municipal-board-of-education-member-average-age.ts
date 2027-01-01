@@ -15,6 +15,21 @@ export const municipalBoardOfEducationMemberAverageAge: MetricConfig = {
     "displayName": "地方教育費調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003363881"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363904",
+        "cdCat01": "00001010",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363904"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "local-education-expense-survey",
   "seriesEnd": {
@@ -25,8 +40,10 @@ export const municipalBoardOfEducationMemberAverageAge: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2017,
-    "to": 2017
+    "years": [
+      2015,
+      2017
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -50,6 +50,38 @@
       "published": true
     },
     {
+      "id": "ranking:hair-conditioner-refill-former-spec-2-price",
+      "kind": "ranking",
+      "key": "hair-conditioner-refill-former-spec-2-price",
+      "title": "ヘアコンディショナーの価格",
+      "href": "/ranking/hair-conditioner-refill-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-conditioner-refill-former-spec-3-price",
+      "kind": "ranking",
+      "key": "hair-conditioner-refill-former-spec-3-price",
+      "title": "ヘアコンディショナーの価格",
+      "href": "/ranking/hair-conditioner-refill-former-spec-3-price",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-conditioner-refill-former-spec-4-price",
+      "kind": "ranking",
+      "key": "hair-conditioner-refill-former-spec-4-price",
+      "title": "ヘアコンディショナーの価格",
+      "href": "/ranking/hair-conditioner-refill-former-spec-4-price",
+      "published": false
+    },
+    {
+      "id": "ranking:hair-conditioner-refill-former-spec-price",
+      "kind": "ranking",
+      "key": "hair-conditioner-refill-former-spec-price",
+      "title": "ヘアコンディショナーの価格",
+      "href": "/ranking/hair-conditioner-refill-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:hair-conditioner-refill-price",
       "kind": "ranking",
       "key": "hair-conditioner-refill-price",
@@ -82,12 +114,28 @@
       "published": true
     },
     {
+      "id": "ranking:hair-tonic-former-spec-price",
+      "kind": "ranking",
+      "key": "hair-tonic-former-spec-price",
+      "title": "養毛剤の価格",
+      "href": "/ranking/hair-tonic-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:hair-tonic-price",
       "kind": "ranking",
       "key": "hair-tonic-price",
       "title": "養毛剤の価格",
       "href": "/ranking/hair-tonic-price",
       "published": true
+    },
+    {
+      "id": "ranking:hair-wax-former-spec-price",
+      "kind": "ranking",
+      "key": "hair-wax-former-spec-price",
+      "title": "整髪料（ヘアワックス）の価格",
+      "href": "/ranking/hair-wax-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:hair-wax-price",
@@ -112,6 +160,14 @@
       "title": "カット代消費量",
       "href": "/ranking/haircut-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:hakusai-pickle-former-spec-price",
+      "kind": "ranking",
+      "key": "hakusai-pickle-former-spec-price",
+      "title": "はくさい漬の価格",
+      "href": "/ranking/hakusai-pickle-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:hakusai-pickle-price",
@@ -546,6 +602,14 @@
       "published": false
     },
     {
+      "id": "ranking:health-center-bath-facility-count",
+      "kind": "ranking",
+      "key": "health-center-bath-facility-count",
+      "title": "ヘルスセンターなどの入浴施設の数",
+      "href": "/ranking/health-center-bath-facility-count",
+      "published": false
+    },
+    {
       "id": "ranking:health-center-environmental-inspection-guidance-count",
       "kind": "ranking",
       "key": "health-center-environmental-inspection-guidance-count",
@@ -930,6 +994,14 @@
       "published": false
     },
     {
+      "id": "ranking:health-supplement-former-spec-price",
+      "kind": "ranking",
+      "key": "health-supplement-former-spec-price",
+      "title": "サプリメントの価格",
+      "href": "/ranking/health-supplement-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:health-supplement-price",
       "kind": "ranking",
       "key": "health-supplement-price",
@@ -1032,6 +1104,14 @@
       "title": "健康寿命（男性）",
       "href": "/ranking/healthy-life-expectancy-male",
       "published": true
+    },
+    {
+      "id": "ranking:hearing-aid-former-spec-price",
+      "kind": "ranking",
+      "key": "hearing-aid-former-spec-price",
+      "title": "補聴器の価格",
+      "href": "/ranking/hearing-aid-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:hearing-aid-price",
@@ -2866,6 +2946,14 @@
       "published": false
     },
     {
+      "id": "ranking:hiratake-producer-count",
+      "kind": "ranking",
+      "key": "hiratake-producer-count",
+      "title": "ひらたけの生産者の数",
+      "href": "/ranking/hiratake-producer-count",
+      "published": false
+    },
+    {
       "id": "ranking:hiratake-production",
       "kind": "ranking",
       "key": "hiratake-production",
@@ -2943,6 +3031,22 @@
       "key": "hitomebore-rice-5kg-price",
       "title": "ひとめぼれ（米）の価格",
       "href": "/ranking/hitomebore-rice-5kg-price",
+      "published": false
+    },
+    {
+      "id": "ranking:hiv-consultation-count",
+      "kind": "ranking",
+      "key": "hiv-consultation-count",
+      "title": "保健所が受けたエイズの相談件数",
+      "href": "/ranking/hiv-consultation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hiv-test-count",
+      "kind": "ranking",
+      "key": "hiv-test-count",
+      "title": "保健所で行ったHIV検査の件数",
+      "href": "/ranking/hiv-test-count",
       "published": false
     },
     {
@@ -3066,6 +3170,14 @@
       "published": false
     },
     {
+      "id": "ranking:hobby-annual-days-popular-music",
+      "kind": "ranking",
+      "key": "hobby-annual-days-popular-music",
+      "title": "コンサートへ行く人の年間日数",
+      "href": "/ranking/hobby-annual-days-popular-music",
+      "published": false
+    },
+    {
       "id": "ranking:hobby-annual-days-reading",
       "kind": "ranking",
       "key": "hobby-annual-days-reading",
@@ -3079,6 +3191,14 @@
       "key": "hobby-annual-days-sewing",
       "title": "和裁・洋裁をする人の裁縫の年間日数",
       "href": "/ranking/hobby-annual-days-sewing",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-annual-days-shogi",
+      "kind": "ranking",
+      "key": "hobby-annual-days-shogi",
+      "title": "将棋をする人の対局の年間日数",
+      "href": "/ranking/hobby-annual-days-shogi",
       "published": false
     },
     {
@@ -3103,6 +3223,14 @@
       "key": "hobby-annual-days-video-games",
       "title": "ゲームをする人のゲームの年間日数",
       "href": "/ranking/hobby-annual-days-video-games",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-daily-participation-rate",
+      "kind": "ranking",
+      "key": "hobby-daily-participation-rate",
+      "title": "1日のうちに趣味・娯楽をする人の割合",
+      "href": "/ranking/hobby-daily-participation-rate",
       "published": false
     },
     {
@@ -3298,6 +3426,14 @@
       "published": true
     },
     {
+      "id": "ranking:hobby-participation-rate-dance-viewing",
+      "kind": "ranking",
+      "key": "hobby-participation-rate-dance-viewing",
+      "title": "舞踊を見る人の割合",
+      "href": "/ranking/hobby-participation-rate-dance-viewing",
+      "published": false
+    },
+    {
       "id": "ranking:hobby-participation-rate-diy",
       "kind": "ranking",
       "key": "hobby-participation-rate-diy",
@@ -3311,6 +3447,14 @@
       "key": "hobby-participation-rate-doll-making",
       "title": "人形作りをする人の割合",
       "href": "/ranking/hobby-participation-rate-doll-making",
+      "published": false
+    },
+    {
+      "id": "ranking:hobby-participation-rate-drama",
+      "kind": "ranking",
+      "key": "hobby-participation-rate-drama",
+      "title": "演劇を見る人の割合",
+      "href": "/ranking/hobby-participation-rate-drama",
       "published": false
     },
     {
@@ -3546,6 +3690,14 @@
       "published": true
     },
     {
+      "id": "ranking:hobby-participation-rate-shigin",
+      "kind": "ranking",
+      "key": "hobby-participation-rate-shigin",
+      "title": "詩吟をする人の割合",
+      "href": "/ranking/hobby-participation-rate-shigin",
+      "published": false
+    },
+    {
       "id": "ranking:hobby-participation-rate-shogi",
       "kind": "ranking",
       "key": "hobby-participation-rate-shogi",
@@ -3560,6 +3712,14 @@
       "title": "スポーツ観覧の行動者率",
       "href": "/ranking/hobby-participation-rate-sports-spectating",
       "published": true
+    },
+    {
+      "id": "ranking:hobby-participation-rate-storytelling",
+      "kind": "ranking",
+      "key": "hobby-participation-rate-storytelling",
+      "title": "演芸を見る人の割合",
+      "href": "/ranking/hobby-participation-rate-storytelling",
+      "published": false
     },
     {
       "id": "ranking:hobby-participation-rate-tea-ceremony",
@@ -3810,6 +3970,38 @@
       "published": false
     },
     {
+      "id": "ranking:home-center-format-annual-sales",
+      "kind": "ranking",
+      "key": "home-center-format-annual-sales",
+      "title": "ホームセンターの年間商品販売額",
+      "href": "/ranking/home-center-format-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:home-center-format-employee-count",
+      "kind": "ranking",
+      "key": "home-center-format-employee-count",
+      "title": "ホームセンターの従業者数",
+      "href": "/ranking/home-center-format-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-center-format-establishment-count",
+      "kind": "ranking",
+      "key": "home-center-format-establishment-count",
+      "title": "ホームセンターの事業所数",
+      "href": "/ranking/home-center-format-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-center-format-sales-floor-area",
+      "kind": "ranking",
+      "key": "home-center-format-sales-floor-area",
+      "title": "ホームセンターの売場面積",
+      "href": "/ranking/home-center-format-sales-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:home-center-sales",
       "kind": "ranking",
       "key": "home-center-sales",
@@ -3890,6 +4082,22 @@
       "published": false
     },
     {
+      "id": "ranking:home-game-console-former-spec-2-price",
+      "kind": "ranking",
+      "key": "home-game-console-former-spec-2-price",
+      "title": "据え置き型ゲーム機の価格",
+      "href": "/ranking/home-game-console-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:home-game-console-former-spec-price",
+      "kind": "ranking",
+      "key": "home-game-console-former-spec-price",
+      "title": "据え置き型ゲーム機の価格",
+      "href": "/ranking/home-game-console-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:home-game-console-household-ownership-rate",
       "kind": "ranking",
       "key": "home-game-console-household-ownership-rate",
@@ -3903,6 +4111,38 @@
       "key": "home-game-console-price",
       "title": "据え置き型ゲーム機の価格",
       "href": "/ranking/home-game-console-price",
+      "published": false
+    },
+    {
+      "id": "ranking:home-goods-specialty-shop-annual-sales",
+      "kind": "ranking",
+      "key": "home-goods-specialty-shop-annual-sales",
+      "title": "住関連専門店の年間商品販売額",
+      "href": "/ranking/home-goods-specialty-shop-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:home-goods-specialty-shop-employee-count",
+      "kind": "ranking",
+      "key": "home-goods-specialty-shop-employee-count",
+      "title": "住関連専門店の従業者数",
+      "href": "/ranking/home-goods-specialty-shop-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-goods-specialty-shop-establishment-count",
+      "kind": "ranking",
+      "key": "home-goods-specialty-shop-establishment-count",
+      "title": "住関連専門店の事業所数",
+      "href": "/ranking/home-goods-specialty-shop-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:home-goods-specialty-shop-sales-floor-area",
+      "kind": "ranking",
+      "key": "home-goods-specialty-shop-sales-floor-area",
+      "title": "住関連専門店の売場面積",
+      "href": "/ranking/home-goods-specialty-shop-sales-floor-area",
       "published": false
     },
     {
@@ -4151,6 +4391,14 @@
       "key": "home-visit-nursing-medical-expense",
       "title": "訪問看護の医療費",
       "href": "/ranking/home-visit-nursing-medical-expense",
+      "published": false
+    },
+    {
+      "id": "ranking:home-visit-nursing-medical-insurance-user-count",
+      "kind": "ranking",
+      "key": "home-visit-nursing-medical-insurance-user-count",
+      "title": "医療保険で訪問看護を使う人の数",
+      "href": "/ranking/home-visit-nursing-medical-insurance-user-count",
       "published": false
     },
     {
@@ -4506,6 +4754,14 @@
       "published": false
     },
     {
+      "id": "ranking:hospital-ambulance-escort-care-count",
+      "kind": "ranking",
+      "key": "hospital-ambulance-escort-care-count",
+      "title": "病院の医師が救急車に同乗した件数",
+      "href": "/ranking/hospital-ambulance-escort-care-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-angiography-patient-count",
       "kind": "ranking",
       "key": "hospital-angiography-patient-count",
@@ -4599,6 +4855,38 @@
       "key": "hospital-bronchoscopy-patient-count",
       "title": "病院で気管支の内視鏡検査を受けた患者数",
       "href": "/ranking/hospital-bronchoscopy-patient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-care-insurance-home-nursing-provider-count",
+      "kind": "ranking",
+      "key": "hospital-care-insurance-home-nursing-provider-count",
+      "title": "介護保険の訪問看護をする病院数",
+      "href": "/ranking/hospital-care-insurance-home-nursing-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-care-insurance-home-nursing-visit-count",
+      "kind": "ranking",
+      "key": "hospital-care-insurance-home-nursing-visit-count",
+      "title": "病院の介護保険の訪問看護の件数",
+      "href": "/ranking/hospital-care-insurance-home-nursing-visit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-care-insurance-home-rehabilitation-provider-count",
+      "kind": "ranking",
+      "key": "hospital-care-insurance-home-rehabilitation-provider-count",
+      "title": "介護保険の訪問リハビリをする病院数",
+      "href": "/ranking/hospital-care-insurance-home-rehabilitation-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-care-insurance-home-rehabilitation-visit-count",
+      "kind": "ranking",
+      "key": "hospital-care-insurance-home-rehabilitation-visit-count",
+      "title": "病院の介護保険の訪問リハビリの件数",
+      "href": "/ranking/hospital-care-insurance-home-rehabilitation-visit-count",
       "published": false
     },
     {
@@ -4826,12 +5114,60 @@
       "published": false
     },
     {
+      "id": "ranking:hospital-home-care-management-count",
+      "kind": "ranking",
+      "key": "hospital-home-care-management-count",
+      "title": "病院の居宅療養管理指導の件数",
+      "href": "/ranking/hospital-home-care-management-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-care-management-provider-count",
+      "kind": "ranking",
+      "key": "hospital-home-care-management-provider-count",
+      "title": "介護保険の居宅療養管理指導をする病院数",
+      "href": "/ranking/hospital-home-care-management-provider-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-home-dental-acceptance-rate",
       "kind": "ranking",
       "key": "hospital-home-dental-acceptance-rate",
       "title": "歯科の訪問診療を受け入れる病院の割合",
       "href": "/ranking/hospital-home-dental-acceptance-rate",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-home-end-of-life-care-case-count",
+      "kind": "ranking",
+      "key": "hospital-home-end-of-life-care-case-count",
+      "title": "病院が在宅で看取った件数",
+      "href": "/ranking/hospital-home-end-of-life-care-case-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-end-of-life-care-provider-count",
+      "kind": "ranking",
+      "key": "hospital-home-end-of-life-care-provider-count",
+      "title": "在宅看取りをする病院数",
+      "href": "/ranking/hospital-home-end-of-life-care-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-medical-service-provider-count",
+      "kind": "ranking",
+      "key": "hospital-home-medical-service-provider-count",
+      "title": "在宅医療をする病院数",
+      "href": "/ranking/hospital-home-medical-service-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-medical-visit-count",
+      "kind": "ranking",
+      "key": "hospital-home-medical-visit-count",
+      "title": "病院の訪問診療の件数",
+      "href": "/ranking/hospital-home-medical-visit-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-home-medical-visit-provider-rate",
@@ -4847,6 +5183,38 @@
       "key": "hospital-home-nursing-provider-rate",
       "title": "訪問看護をする病院の割合",
       "href": "/ranking/hospital-home-nursing-provider-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-nursing-visit-count",
+      "kind": "ranking",
+      "key": "hospital-home-nursing-visit-count",
+      "title": "病院の訪問看護の件数",
+      "href": "/ranking/hospital-home-nursing-visit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-rehabilitation-provider-count",
+      "kind": "ranking",
+      "key": "hospital-home-rehabilitation-provider-count",
+      "title": "訪問リハビリをする病院数",
+      "href": "/ranking/hospital-home-rehabilitation-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-home-rehabilitation-visit-count",
+      "kind": "ranking",
+      "key": "hospital-home-rehabilitation-visit-count",
+      "title": "病院の訪問リハビリの件数",
+      "href": "/ranking/hospital-home-rehabilitation-visit-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-house-call-case-count",
+      "kind": "ranking",
+      "key": "hospital-house-call-case-count",
+      "title": "病院の往診の件数",
+      "href": "/ranking/hospital-house-call-case-count",
       "published": false
     },
     {
@@ -4989,7 +5357,7 @@
       "id": "ranking:hospital-night-emergency-daily-rate",
       "kind": "ranking",
       "key": "hospital-night-emergency-daily-rate",
-      "title": "ほぼ毎日夜間の救急に対応する病院の割合",
+      "title": "ほぼ毎日夜間の精神科の救急に対応する病院の割合",
       "href": "/ranking/hospital-night-emergency-daily-rate",
       "published": false
     },
@@ -5194,6 +5562,22 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-psychiatric-home-nursing-provider-count",
+      "kind": "ranking",
+      "key": "hospital-psychiatric-home-nursing-provider-count",
+      "title": "精神科の訪問看護をする病院数",
+      "href": "/ranking/hospital-psychiatric-home-nursing-provider-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-psychiatric-home-nursing-visit-count",
+      "kind": "ranking",
+      "key": "hospital-psychiatric-home-nursing-visit-count",
+      "title": "病院の精神科の訪問看護の件数",
+      "href": "/ranking/hospital-psychiatric-home-nursing-visit-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-psychiatric-social-worker-count",
       "kind": "ranking",
       "key": "hospital-psychiatric-social-worker-count",
@@ -5328,6 +5712,22 @@
       "title": "病院で胃カメラの検査を受けた患者数",
       "href": "/ranking/hospital-upper-gi-endoscopy-patient-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-visiting-nurse-instruction-count",
+      "kind": "ranking",
+      "key": "hospital-visiting-nurse-instruction-count",
+      "title": "病院が訪問看護ステーションに出した指示書の件数",
+      "href": "/ranking/hospital-visiting-nurse-instruction-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-visiting-nurse-instruction-provider-count",
+      "kind": "ranking",
+      "key": "hospital-visiting-nurse-instruction-provider-count",
+      "title": "訪問看護ステーションに指示書を出す病院数",
+      "href": "/ranking/hospital-visiting-nurse-instruction-provider-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-weekday-evening-open-rate",
@@ -5647,6 +6047,22 @@
       "key": "household-land-total-asset-value",
       "title": "世帯が持つ土地の資産額",
       "href": "/ranking/household-land-total-asset-value",
+      "published": false
+    },
+    {
+      "id": "ranking:household-medicine-distributor-count",
+      "kind": "ranking",
+      "key": "household-medicine-distributor-count",
+      "title": "置き薬の配置販売業の許可数",
+      "href": "/ranking/household-medicine-distributor-count",
+      "published": false
+    },
+    {
+      "id": "ranking:household-medicine-seller-count",
+      "kind": "ranking",
+      "key": "household-medicine-seller-count",
+      "title": "置き薬の配置員の数",
+      "href": "/ranking/household-medicine-seller-count",
       "published": false
     },
     {

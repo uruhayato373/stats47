@@ -33,10 +33,7 @@ export const pharmaceuticalFactoryFemaleEmployeeShare: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2008,
-    "to": 2015
-  },
+  "years": {"years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

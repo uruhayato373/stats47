@@ -19,16 +19,7 @@ export const pottedFlowerGrowerCount: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1990,
-        1991,
-        1992,
-        1993,
-        1994,
-        1997,
-        2005,
-        2006
-      ],
+      "years": [1990, 1991, 1992, 1993, 1994, 1997],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896230",
@@ -43,32 +34,40 @@ export const pottedFlowerGrowerCount: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        1999,
+        2000,
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313724",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "cdCat03": "430",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 10
     }
   ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1997,
-      2002,
-      2003,
-      2004,
-      2005,
-      2006
-    ]
-  },
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

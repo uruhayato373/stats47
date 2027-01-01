@@ -18,10 +18,7 @@ export const pollutionComplaintsHouseholdWasteDumpingCount: MetricConfig = {
   "surveyId": "pollution-complaint-survey",
   "supplementalSources": [
     {
-      "years": [
-        2002,
-        2001
-      ],
+      "years": [1999, 2000, 2001, 2002, 2003],
       "source": {
         "kind": "estat",
         "statsDataId": "0003293010",
@@ -40,23 +37,8 @@ export const pollutionComplaintsHouseholdWasteDumpingCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2001,
-      2002,
-      2004,
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 1999,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

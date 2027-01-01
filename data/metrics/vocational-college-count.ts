@@ -108,6 +108,34 @@ export const vocationalCollegeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003020968"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066075",
+        "cdTab": "0000000050",
+        "cdCat03": "00000800",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066075"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003016855",
+        "cdCat01": "0000002000",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003016855"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -118,16 +146,8 @@ export const vocationalCollegeCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2006,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

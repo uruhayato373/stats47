@@ -22,14 +22,38 @@ export const vaccinationVisitPatientCount: MetricConfig = {
     "displayName": "患者調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004002850"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004025799",
+        "cdTab": "18",
+        "cdCat01": "142",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004025799"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "patient-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

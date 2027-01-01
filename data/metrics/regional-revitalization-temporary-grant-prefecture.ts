@@ -26,10 +26,7 @@ export const regionalRevitalizationTemporaryGrantPrefecture: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2013,
-    "to": 2013
-  },
+  "years": {"years": [2013]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

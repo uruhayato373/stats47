@@ -55,6 +55,74 @@ export const generalLeasingIndustrySalesPerEstablishment: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003179595"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003132371",
+        "cdCat01": "0016000",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003132371"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105515",
+        "cdCat01": "0016000",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105515"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003081869",
+        "cdCat01": "0016000",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003081869"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061577",
+        "cdCat01": "0016000",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061577"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -66,6 +134,10 @@ export const generalLeasingIndustrySalesPerEstablishment: MetricConfig = {
   ],
   "years": {
     "years": [
+      2009,
+      2010,
+      2013,
+      2014,
       2015,
       2017,
       2018

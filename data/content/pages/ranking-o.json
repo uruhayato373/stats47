@@ -1738,6 +1738,14 @@
       "published": true
     },
     {
+      "id": "ranking:orange-juice-former-spec-price",
+      "kind": "ranking",
+      "key": "orange-juice-former-spec-price",
+      "title": "オレンジジュースの価格",
+      "href": "/ranking/orange-juice-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:orange-juice-price",
       "kind": "ranking",
       "key": "orange-juice-price",
@@ -3650,6 +3658,14 @@
       "published": true
     },
     {
+      "id": "ranking:other-religion-teacher-count",
+      "kind": "ranking",
+      "key": "other-religion-teacher-count",
+      "title": "諸教の宗教教師の数",
+      "href": "/ranking/other-religion-teacher-count",
+      "published": false
+    },
+    {
       "id": "ranking:other-remittance-consumption-expenditure",
       "kind": "ranking",
       "key": "other-remittance-consumption-expenditure",
@@ -4199,6 +4215,54 @@
       "key": "otitis-media-outpatient-count",
       "title": "中耳炎の外来患者数",
       "href": "/ranking/otitis-media-outpatient-count",
+      "published": false
+    },
+    {
+      "id": "ranking:out-migration-rate-age-15to19",
+      "kind": "ranking",
+      "key": "out-migration-rate-age-15to19",
+      "title": "15〜19歳の転出率",
+      "href": "/ranking/out-migration-rate-age-15to19",
+      "published": false
+    },
+    {
+      "id": "ranking:out-migration-rate-age-20to24",
+      "kind": "ranking",
+      "key": "out-migration-rate-age-20to24",
+      "title": "20〜24歳の転出率",
+      "href": "/ranking/out-migration-rate-age-20to24",
+      "published": false
+    },
+    {
+      "id": "ranking:out-migration-rate-age-25to29",
+      "kind": "ranking",
+      "key": "out-migration-rate-age-25to29",
+      "title": "25〜29歳の転出率",
+      "href": "/ranking/out-migration-rate-age-25to29",
+      "published": false
+    },
+    {
+      "id": "ranking:out-migration-rate-age-30to34",
+      "kind": "ranking",
+      "key": "out-migration-rate-age-30to34",
+      "title": "30〜34歳の転出率",
+      "href": "/ranking/out-migration-rate-age-30to34",
+      "published": false
+    },
+    {
+      "id": "ranking:out-migration-rate-female",
+      "kind": "ranking",
+      "key": "out-migration-rate-female",
+      "title": "女性の転出率",
+      "href": "/ranking/out-migration-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:out-migration-rate-male",
+      "kind": "ranking",
+      "key": "out-migration-rate-male",
+      "title": "男性の転出率",
+      "href": "/ranking/out-migration-rate-male",
       "published": false
     },
     {

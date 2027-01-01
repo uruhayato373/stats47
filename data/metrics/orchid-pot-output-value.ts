@@ -18,6 +18,25 @@ export const orchidPotOutputValue: MetricConfig = {
     "displayName": "花木等生産状況調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001873371"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313604",
+        "cdCat01": "019",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "花木等生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313604"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "flower-tree-production-survey",
   "seriesEnd": {
@@ -28,8 +47,10 @@ export const orchidPotOutputValue: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2018
+    "years": [
+      2016,
+      2018
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -15,6 +15,14 @@ export const privateRentedHouseholdAverageSize: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004065949"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004065950",
+    "cdCat01": "113",
+    "cdTab": "2025_32",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004065950"
+  },
   "denominator": "none",
   "surveyId": "census",
   "supplementalSources": [
@@ -29,7 +37,10 @@ export const privateRentedHouseholdAverageSize: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003445122"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -43,7 +54,10 @@ export const privateRentedHouseholdAverageSize: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003143276"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -58,14 +72,125 @@ export const privateRentedHouseholdAverageSize: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003410895"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000031460",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "005",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000031460"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032284",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "cdCat03": "005",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032284"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033015",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "cdCat03": "005",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "002"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033015"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003445124",
+        "cdCat01": "113",
+        "cdTab": "2020_32",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445124"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      1990,
+      1995,
+      2000,
       2005,
       2010,
       2015,

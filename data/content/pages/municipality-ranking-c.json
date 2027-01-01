@@ -18,6 +18,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:cable-broadcasting-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "cable-broadcasting-establishment-count",
+      "title": "ケーブルテレビなどの有線放送業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/cable-broadcasting-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:cafe-establishments",
       "kind": "municipality-ranking",
       "key": "cafe-establishments",
@@ -42,6 +50,30 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:calligraphy-school-establishments",
+      "kind": "municipality-ranking",
+      "key": "calligraphy-school-establishments",
+      "title": "書道教室の数の市区町村ランキング",
+      "href": "/municipalities/ranking/calligraphy-school-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:calligraphy-school-workers",
+      "kind": "municipality-ranking",
+      "key": "calligraphy-school-workers",
+      "title": "書道教室で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/calligraphy-school-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "camera-household-ownership-rate",
+      "title": "カメラを持つ世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-household-ownership-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:camera-photo-supplies-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "camera-photo-supplies-retail-item-sales",
@@ -55,6 +87,38 @@
       "key": "camera-photo-supply-retail-goods-seller-count",
       "title": "カメラ・写真用品を売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/camera-photo-supply-retail-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-watch-glasses-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "camera-watch-glasses-store-establishments",
+      "title": "カメラ・時計・眼鏡の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-watch-glasses-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-watch-glasses-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "camera-watch-glasses-store-floor-area",
+      "title": "カメラ・時計・眼鏡の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-watch-glasses-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-watch-glasses-store-sales",
+      "kind": "municipality-ranking",
+      "key": "camera-watch-glasses-store-sales",
+      "title": "カメラ・時計・眼鏡の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-watch-glasses-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:camera-watch-glasses-store-workers",
+      "kind": "municipality-ranking",
+      "key": "camera-watch-glasses-store-workers",
+      "title": "カメラ・時計・眼鏡の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/camera-watch-glasses-store-workers",
       "published": false
     },
     {
@@ -98,6 +162,46 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:canned-preserved-food-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "canned-preserved-food-manufacturing-establishment-count",
+      "title": "野菜・果物の缶詰や漬物などの製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/canned-preserved-food-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:car-dealer-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "car-dealer-store-establishments",
+      "title": "自動車・バイク・カー用品の小売店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/car-dealer-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:car-dealer-store-sales",
+      "kind": "municipality-ranking",
+      "key": "car-dealer-store-sales",
+      "title": "自動車・バイク・カー用品の小売店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/car-dealer-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:car-dealer-store-workers",
+      "kind": "municipality-ranking",
+      "key": "car-dealer-store-workers",
+      "title": "自動車・バイク・カー用品の小売店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/car-dealer-store-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:car-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "car-household-ownership-rate",
+      "title": "自動車を持つ世帯の割合（普及率）の市区町村ランキング",
+      "href": "/municipalities/ranking/car-household-ownership-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:car-inspection-24m-fee",
       "kind": "municipality-ranking",
       "key": "car-inspection-24m-fee",
@@ -111,6 +215,14 @@
       "key": "car-ownership-multi-person-households",
       "title": "自動車所有数量の市区町村ランキング",
       "href": "/municipalities/ranking/car-ownership-multi-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:car-ownership-multi-person-households-per-1000",
+      "kind": "municipality-ranking",
+      "key": "car-ownership-multi-person-households-per-1000",
+      "title": "自動車所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/car-ownership-multi-person-households-per-1000",
       "published": false
     },
     {
@@ -162,6 +274,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:care-service-worker-count",
+      "kind": "municipality-ranking",
+      "key": "care-service-worker-count",
+      "title": "介護の仕事をする人の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/care-service-worker-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:carpentry-contractor-establishments",
       "kind": "municipality-ranking",
       "key": "carpentry-contractor-establishments",
@@ -207,6 +327,22 @@
       "key": "carrying-cleaning-packaging-worker-average-age",
       "title": "運搬・清掃・包装の仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/carrying-cleaning-packaging-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:carrying-cleaning-packaging-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "carrying-cleaning-packaging-worker-rate",
+      "title": "運搬・清掃・包装の仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/carrying-cleaning-packaging-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:carrying-worker-count",
+      "kind": "municipality-ranking",
+      "key": "carrying-worker-count",
+      "title": "荷物を運ぶ仕事をする人の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/carrying-worker-count",
       "published": false
     },
     {
@@ -258,6 +394,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:central-bank-employee-count",
+      "kind": "municipality-ranking",
+      "key": "central-bank-employee-count",
+      "title": "日本銀行の本店・支店・事務所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/central-bank-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ceramic-raw-material-mining-employee-count",
+      "kind": "municipality-ranking",
+      "key": "ceramic-raw-material-mining-employee-count",
+      "title": "陶磁器・セメントなどの原料を掘る鉱業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/ceramic-raw-material-mining-employee-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:cereal-barley-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "cereal-barley-farm-entity-count",
@@ -298,11 +450,51 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:charter-bus-operator-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "charter-bus-operator-establishment-count",
+      "title": "貸切バスの運行業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/charter-bus-operator-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:chemical-fertilizer-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "chemical-fertilizer-manufacturing-employee-count",
       "title": "化学肥料製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/chemical-fertilizer-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-fiber-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "chemical-fiber-wholesale-goods-seller-count",
+      "title": "化学繊維を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-fiber-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-product-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "chemical-product-wholesale-establishments",
+      "title": "化学製品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-product-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-product-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "chemical-product-wholesale-sales",
+      "title": "化学製品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-product-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chemical-product-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "chemical-product-wholesale-workers",
+      "title": "化学製品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/chemical-product-wholesale-workers",
       "published": false
     },
     {
@@ -319,6 +511,14 @@
       "key": "cherry-farm-entity-count",
       "title": "さくらんぼを栽培する農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/cherry-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chest-of-drawers-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "chest-of-drawers-household-ownership-rate",
+      "title": "たんすを持つ世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/chest-of-drawers-household-ownership-rate",
       "published": false
     },
     {
@@ -407,6 +607,22 @@
       "key": "childrens-clothing-retail-item-sales",
       "title": "子供服の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/childrens-clothing-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chinese-restaurant-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "chinese-restaurant-establishments-census",
+      "title": "中華料理店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/chinese-restaurant-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:chinese-restaurant-workers",
+      "kind": "municipality-ranking",
+      "key": "chinese-restaurant-workers",
+      "title": "中華料理店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/chinese-restaurant-workers",
       "published": false
     },
     {
@@ -602,11 +818,35 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:cleaning-worker-count",
+      "kind": "municipality-ranking",
+      "key": "cleaning-worker-count",
+      "title": "清掃の仕事をする人の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/cleaning-worker-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:clerical-worker-average-age",
       "kind": "municipality-ranking",
       "key": "clerical-worker-average-age",
       "title": "事務の仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/clerical-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clerical-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "clerical-worker-rate",
+      "title": "事務の仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/clerical-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clerical-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "clerical-workers-from2010",
+      "title": "事務従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/clerical-workers-from2010",
       "published": false
     },
     {
@@ -770,6 +1010,30 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:clothing-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "clothing-wholesale-establishments",
+      "title": "衣服の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/clothing-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clothing-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "clothing-wholesale-sales",
+      "title": "衣服の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/clothing-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:clothing-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "clothing-wholesale-workers",
+      "title": "衣服の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/clothing-wholesale-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:coastal-shipping-employee-count",
       "kind": "municipality-ranking",
       "key": "coastal-shipping-employee-count",
@@ -810,6 +1074,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:colorectal-cancer-death-count",
+      "kind": "municipality-ranking",
+      "key": "colorectal-cancer-death-count",
+      "title": "大腸がんによる死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/colorectal-cancer-death-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:comforter-price",
       "kind": "municipality-ranking",
       "key": "comforter-price",
@@ -842,6 +1114,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:commercial-broadcasting-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "commercial-broadcasting-establishment-count",
+      "title": "民放（テレビ・ラジオ局）の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/commercial-broadcasting-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:commercial-district-area",
       "kind": "municipality-ranking",
       "key": "commercial-district-area",
@@ -871,6 +1151,14 @@
       "key": "communication-equipment-manufacturing-employee-count",
       "title": "電話・無線機など通信機器の製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/communication-equipment-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:communication-equipment-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "communication-equipment-manufacturing-establishment-count",
+      "title": "電話・無線機など通信機器の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/communication-equipment-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -922,6 +1210,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:community-farming-employee-count",
+      "kind": "municipality-ranking",
+      "key": "community-farming-employee-count",
+      "title": "地域農業の中心となる集落営農の従業員数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-farming-employee-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:community-farming-hiring-share",
       "kind": "municipality-ranking",
       "key": "community-farming-hiring-share",
@@ -967,6 +1263,14 @@
       "key": "community-farming-settlement-count",
       "title": "集落営農がある農業集落の数の市区町村ランキング",
       "href": "/municipalities/ranking/community-farming-settlement-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:community-farming-stock-company-count",
+      "kind": "municipality-ranking",
+      "key": "community-farming-stock-company-count",
+      "title": "株式会社の集落営農の数の市区町村ランキング",
+      "href": "/municipalities/ranking/community-farming-stock-company-count",
       "published": false
     },
     {
@@ -1338,6 +1642,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:company-guesthouse-establishments",
+      "kind": "municipality-ranking",
+      "key": "company-guesthouse-establishments",
+      "title": "会社・団体の保養所や宿泊所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/company-guesthouse-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:company-guesthouse-workers",
+      "kind": "municipality-ranking",
+      "key": "company-guesthouse-workers",
+      "title": "会社・団体の保養所や宿泊所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/company-guesthouse-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:company-housing-household-ratio",
       "kind": "municipality-ranking",
       "key": "company-housing-household-ratio",
@@ -1402,6 +1722,46 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:computer-equipment-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "computer-equipment-manufacturing-establishment-count",
+      "title": "コンピュータと周辺機器の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/computer-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:confectionery-bakery-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bakery-store-establishments",
+      "title": "菓子店・パン屋の数の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bakery-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:confectionery-bakery-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bakery-store-floor-area",
+      "title": "菓子店・パン屋の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bakery-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:confectionery-bakery-store-sales",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bakery-store-sales",
+      "title": "菓子店・パン屋の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bakery-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:confectionery-bakery-store-workers",
+      "kind": "municipality-ranking",
+      "key": "confectionery-bakery-store-workers",
+      "title": "菓子店・パン屋で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/confectionery-bakery-store-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:confectionery-bought-in-retail-item-sales",
       "kind": "municipality-ranking",
       "key": "confectionery-bought-in-retail-item-sales",
@@ -1442,11 +1802,27 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:construction-employed-female",
+      "kind": "municipality-ranking",
+      "key": "construction-employed-female",
+      "title": "建設業の女性就業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/construction-employed-female",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:construction-employed-ratio",
       "kind": "municipality-ranking",
       "key": "construction-employed-ratio",
       "title": "建設業で働く人の割合の市区町村ランキング",
       "href": "/municipalities/ranking/construction-employed-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:construction-employed-residents",
+      "kind": "municipality-ranking",
+      "key": "construction-employed-residents",
+      "title": "建設業就業者数（常住地）の市区町村ランキング",
+      "href": "/municipalities/ranking/construction-employed-residents",
       "published": false
     },
     {
@@ -1471,6 +1847,22 @@
       "key": "construction-mining-worker-average-age",
       "title": "建設・採掘の仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/construction-mining-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:construction-mining-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "construction-mining-worker-rate",
+      "title": "建設・採掘の仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/construction-mining-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:construction-mining-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "construction-mining-workers-from2010",
+      "title": "建設・採掘従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/construction-mining-workers-from2010",
       "published": false
     },
     {
@@ -1602,6 +1994,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:contract-trucking-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "contract-trucking-establishment-count",
+      "title": "決まった荷主の荷物だけを運ぶトラック運送業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/contract-trucking-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:contract-undergrowth-clearing-forestry-entity-count",
       "kind": "municipality-ranking",
       "key": "contract-undergrowth-clearing-forestry-entity-count",
@@ -1615,6 +2015,14 @@
       "key": "contracted-post-office-employee-count",
       "title": "簡易郵便局など郵便局の受託業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/contracted-post-office-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:contracted-post-office-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "contracted-post-office-establishment-count",
+      "title": "簡易郵便局など郵便局の受託業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/contracted-post-office-establishment-count",
       "published": false
     },
     {
@@ -1639,6 +2047,14 @@
       "key": "converted-paper-manufacturing-employee-count",
       "title": "加工紙製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/converted-paper-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:converted-paper-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "converted-paper-manufacturing-establishment-count",
+      "title": "加工紙製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/converted-paper-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -1687,6 +2103,22 @@
       "key": "cooperative-finance-establishment-count",
       "title": "信用金庫・信用組合・農協系などの金融機関の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/cooperative-finance-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:copd-death-count",
+      "kind": "municipality-ranking",
+      "key": "copd-death-count",
+      "title": "COPDによる死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/copd-death-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:copd-death-count-former-classification",
+      "kind": "municipality-ranking",
+      "key": "copd-death-count-former-classification",
+      "title": "COPDによる死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/copd-death-count-former-classification",
       "published": false
     },
     {
@@ -1759,6 +2191,14 @@
       "key": "corporate-farm-officer-count",
       "title": "団体で営む農業経営体の役員・構成員の数の市区町村ランキング",
       "href": "/municipalities/ranking/corporate-farm-officer-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:correctional-facility-inmates",
+      "kind": "municipality-ranking",
+      "key": "correctional-facility-inmates",
+      "title": "刑務所などの収容者数の市区町村ランキング",
+      "href": "/municipalities/ranking/correctional-facility-inmates",
       "published": false
     },
     {
@@ -1842,6 +2282,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:cpa-office-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "cpa-office-establishments-census",
+      "title": "公認会計士事務所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/cpa-office-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:cpa-office-workers",
+      "kind": "municipality-ranking",
+      "key": "cpa-office-workers",
+      "title": "公認会計士事務所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/cpa-office-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:cram-school-all-workers",
       "kind": "municipality-ranking",
       "key": "cram-school-all-workers",
@@ -1887,6 +2343,14 @@
       "key": "crematory-cemetery-management-employee-count",
       "title": "火葬・墓地管理業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/crematory-cemetery-management-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:crematory-cemetery-management-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "crematory-cemetery-management-establishment-count",
+      "title": "火葬・墓地管理業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/crematory-cemetery-management-establishment-count",
       "published": false
     },
     {
@@ -2074,12 +2538,28 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:cupboard-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "cupboard-household-ownership-rate",
+      "title": "食器戸棚を持つ世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/cupboard-household-ownership-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:current-balance-ratio-city",
       "kind": "municipality-ranking",
       "key": "current-balance-ratio-city",
       "title": "経常収支比率（市町村財政）の市区町村ランキング",
       "href": "/municipalities/ranking/current-balance-ratio-city",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:current-savings-balance-multi-person-households",
+      "kind": "municipality-ranking",
+      "key": "current-savings-balance-multi-person-households",
+      "title": "貯蓄現在高の市区町村ランキング",
+      "href": "/municipalities/ranking/current-savings-balance-multi-person-households",
+      "published": false
     },
     {
       "id": "municipality-ranking:cut-flower-farm-entity-count",

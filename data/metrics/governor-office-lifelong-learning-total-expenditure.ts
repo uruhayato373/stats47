@@ -44,6 +44,61 @@ export const governorOfficeLifelongLearningTotalExpenditure: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003363462"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003087009",
+        "cdCat01": "00000100",
+        "cdCat03": "00000700",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003087009"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003102552",
+        "cdCat03": "00000700",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003102552"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003130798",
+        "cdCat03": "00000700",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003130798"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107551",
+        "cdTab": "00000700",
+        "cdCat01": "00000010",
+        "cdCat03": "00000700",
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107551"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -54,7 +109,7 @@ export const governorOfficeLifelongLearningTotalExpenditure: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
+    "from": 2010,
     "to": 2016
   },
   "yearFormat": "fiscal",

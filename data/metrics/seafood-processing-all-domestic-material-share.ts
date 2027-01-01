@@ -27,18 +27,110 @@ export const seafoodProcessingAllDomesticMaterialShare: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001844611"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119227",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "17"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119227"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003260757",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003260757"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119040",
+        "cdTab": "320",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "11"
+          ],
+          "numeratorCodes": [
+            "17"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119040"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002146508",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1007"
+          ],
+          "denominatorCodes": [
+            "1001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002146508"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
-  "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2018
+    "years": [
+      2003,
+      2008,
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

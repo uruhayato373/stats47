@@ -25,10 +25,7 @@ export const shirakagaUmeGreenFruitUseVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2006
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

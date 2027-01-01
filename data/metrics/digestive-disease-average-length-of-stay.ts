@@ -80,6 +80,44 @@ export const digestiveDiseaseAverageLengthOfStay: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003070668"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027941",
+        "cdTab": "42",
+        "cdCat03": "35",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027941"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002570",
+        "cdTab": "42",
+        "cdCat01": "35",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002570"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -87,9 +125,11 @@ export const digestiveDiseaseAverageLengthOfStay: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
       2011,
       2014,
       2017,
+      2020,
       2023
     ]
   },

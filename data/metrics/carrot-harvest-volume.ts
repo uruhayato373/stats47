@@ -4,9 +4,8 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const carrotHarvestVolume: MetricConfig = {
   "key": "carrot-harvest-volume",
   "title": "にんじんの収穫量",
-  "subtitle": "2022年産",
   "description": "1年間に収穫されたにんじんの重さ。",
-  "note": "農林水産省「作物統計調査」の野菜の値。47都道府県すべてを調べる年は限られ、他の年は主な産地だけの調査なので、全県の値がある2022年産を使う。",
+  "note": "農林水産省「作物統計調査」の野菜の値。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -20,12 +19,165 @@ export const carrotHarvestVolume: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0002116328"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2003,
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003316718",
+        "cdCat01": "140",
+        "cdCat02": "0160",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216558",
+        "cdCat01": "13030",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216558"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003093029",
+        "cdCat01": "13030",
+        "cdCat02": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003093029"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003067558",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003067558"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003078967",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003078967"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017646",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017646"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003048493",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003048493"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003103657",
+        "cdCat01": "13030",
+        "cdCat02": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003103657"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003006925",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003006925"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003011931",
+        "cdCat01": "03",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003011931"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2003,
+      2004,
+      2006,
+      2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
+      2013,
+      2016,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -228,6 +228,23 @@ export const dairyYoungStockCount: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017722",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017722"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -296,6 +313,7 @@ export const dairyYoungStockCount: MetricConfig = {
       2019,
       2020,
       2021,
+      2022,
       2023,
       2024,
       2025

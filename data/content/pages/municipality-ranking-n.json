@@ -58,6 +58,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:national-government-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "national-government-employed-persons",
+      "title": "国の役所などで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/national-government-employed-persons",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:national-health-insurance-benefit-count",
       "kind": "municipality-ranking",
       "key": "national-health-insurance-benefit-count",
@@ -634,6 +642,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:natural-stillbirths",
+      "kind": "municipality-ranking",
+      "key": "natural-stillbirths",
+      "title": "自然死産数の市区町村ランキング",
+      "href": "/municipalities/ranking/natural-stillbirths",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nearest-large-hospital-outside-prefecture-share",
       "kind": "municipality-ranking",
       "key": "nearest-large-hospital-outside-prefecture-share",
@@ -664,6 +680,22 @@
       "title": "転入超過数（0〜14歳）の市区町村ランキング",
       "href": "/municipalities/ranking/net-migration-aged-0-14",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-15-19",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-15-19",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-15-19",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-aged-20-24",
+      "kind": "municipality-ranking",
+      "key": "net-migration-aged-20-24",
+      "title": "転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-aged-20-24",
+      "published": false
     },
     {
       "id": "municipality-ranking:net-migration-aged-20s",
@@ -706,11 +738,315 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:net-migration-female",
+      "kind": "municipality-ranking",
+      "key": "net-migration-female",
+      "title": "女性の転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-foreign",
+      "kind": "municipality-ranking",
+      "key": "net-migration-foreign",
+      "title": "外国人の転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-foreign",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-japanese",
+      "kind": "municipality-ranking",
+      "key": "net-migration-japanese",
+      "title": "日本人の転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-japanese",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:net-migration-male",
+      "kind": "municipality-ranking",
+      "key": "net-migration-male",
+      "title": "男性の転入超過数の市区町村ランキング",
+      "href": "/municipalities/ranking/net-migration-male",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:never-attended-school-population",
       "kind": "municipality-ranking",
       "key": "never-attended-school-population",
       "title": "未就学の15歳以上人口の市区町村ランキング",
       "href": "/municipalities/ranking/never-attended-school-population",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-15-19",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-15-19",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-15-19",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-20-24",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-20-24",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-25-29",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-25-29",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-25-29",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-30-34",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-30-34",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-30-34",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-35-39",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-35-39",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-35-39",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-40-44",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-40-44",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-40-44",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-45-49",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-45-49",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-45-49",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-50-54",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-50-54",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-50-54",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-55-59",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-55-59",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-55-59",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-60-64",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-60-64",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-60-64",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-65-69",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-65-69",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-65-69",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-70-74",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-70-74",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-70-74",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-75-79",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-75-79",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-75-79",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-80-84",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-80-84",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-80-84",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-female-age-85plus",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-female-age-85plus",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-female-age-85plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-15-19",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-15-19",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-15-19",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-20-24",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-20-24",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-20-24",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-25-29",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-25-29",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-25-29",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-30-34",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-30-34",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-30-34",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-35-39",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-35-39",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-35-39",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-40-44",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-40-44",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-40-44",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-45-49",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-45-49",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-45-49",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-50-54",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-50-54",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-50-54",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-55-59",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-55-59",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-55-59",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-60-64",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-60-64",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-60-64",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-65-69",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-65-69",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-65-69",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-70-74",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-70-74",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-70-74",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-75-79",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-75-79",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-75-79",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-80-84",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-80-84",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-80-84",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-population-male-age-85plus",
+      "kind": "municipality-ranking",
+      "key": "never-married-population-male-age-85plus",
+      "title": "未婚人口の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-population-male-age-85plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-ratio-age-15-64-female",
+      "kind": "municipality-ranking",
+      "key": "never-married-ratio-age-15-64-female",
+      "title": "未婚者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-ratio-age-15-64-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:never-married-ratio-age-15-64-male",
+      "kind": "municipality-ranking",
+      "key": "never-married-ratio-age-15-64-male",
+      "title": "未婚者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/never-married-ratio-age-15-64-male",
       "published": false
     },
     {
@@ -1186,6 +1522,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:non-store-retail-group-sales",
+      "kind": "municipality-ranking",
+      "key": "non-store-retail-group-sales",
+      "title": "店舗を持たない小売（通信販売・訪問販売など）の事業所の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/non-store-retail-group-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:non-store-retail-group-workers",
+      "kind": "municipality-ranking",
+      "key": "non-store-retail-group-workers",
+      "title": "店舗を持たない小売（通信販売・訪問販売など）の事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/non-store-retail-group-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:non-store-retailer-count",
       "kind": "municipality-ranking",
       "key": "non-store-retailer-count",
@@ -1250,6 +1602,38 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:nonferrous-casting-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-casting-establishment-count",
+      "title": "非鉄金属の鋳物・鍛造品などの製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-casting-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-wholesale-establishments",
+      "title": "非鉄金属の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-wholesale-sales",
+      "title": "非鉄金属の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-metal-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-metal-wholesale-workers",
+      "title": "非鉄金属の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-metal-wholesale-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nonferrous-rolling-employee-count",
       "kind": "municipality-ranking",
       "key": "nonferrous-rolling-employee-count",
@@ -1258,11 +1642,27 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:nonferrous-rolling-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-rolling-establishment-count",
+      "title": "アルミニウムや銅など非鉄金属の圧延・押出加工業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-rolling-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:nonferrous-secondary-refining-employee-count",
       "kind": "municipality-ranking",
       "key": "nonferrous-secondary-refining-employee-count",
       "title": "再生地金や合金をつくる非鉄金属の製錬業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/nonferrous-secondary-refining-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:nonferrous-secondary-refining-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "nonferrous-secondary-refining-establishment-count",
+      "title": "再生地金や合金をつくる非鉄金属の製錬業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/nonferrous-secondary-refining-establishment-count",
       "published": false
     },
     {
@@ -1336,6 +1736,14 @@
       "title": "65歳以上の世帯員のいる核家族世帯数の市区町村ランキング",
       "href": "/municipalities/ranking/nuclear-family-households-with-65plus",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:nuclear-family-members-with-65plus",
+      "kind": "municipality-ranking",
+      "key": "nuclear-family-members-with-65plus",
+      "title": "65歳以上の世帯員のいる核家族世帯人員数の市区町村ランキング",
+      "href": "/municipalities/ranking/nuclear-family-members-with-65plus",
+      "published": false
     },
     {
       "id": "municipality-ranking:number-of-commercial-employees-wholesale-retail",

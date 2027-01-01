@@ -180,8 +180,8 @@ export const flowerShareOfAgriculturalOutput: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "e-Statのデータベースに2018年より後の県別の構成割合の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Statのデータベースに2022年より後の県別の構成割合の表が無い"
   },
   "entities": [
     "prefecture",

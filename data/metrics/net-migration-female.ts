@@ -18,10 +18,43 @@ export const netMigrationFemale: MetricConfig = {
     "displayName": "住民基本台帳人口移動報告",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003420482"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003419945",
+    "cdCat01": "000",
+    "cdCat02": "2",
+    "cdCat03": "60000",
+    "cdTab": "04",
+    "displayName": "住民基本台帳人口移動報告",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003419945"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2018,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003461889",
+        "cdCat01": "2",
+        "cdCat02": "60000",
+        "cdCat03": "000",
+        "cdTab": "04",
+        "displayName": "住民基本台帳人口移動報告",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003461889"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "resident-registry-migration-report",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2014,

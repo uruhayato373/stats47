@@ -31,9 +31,7 @@ export const forestryHiringEntityCount: MetricConfig = {
   "surveyId": "agriculture-forestry-census",
   "supplementalSources": [
     {
-      "years": [
-        2015
-      ],
+      "years": [2010, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003168896",
@@ -50,6 +48,7 @@ export const forestryHiringEntityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2010,
       2015,
       2020
     ]

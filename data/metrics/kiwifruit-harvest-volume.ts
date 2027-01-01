@@ -45,6 +45,20 @@ export const kiwifruitHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003048638"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313861",
+        "cdCat01": "140",
+        "cdCat02": "1050",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313861"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -52,6 +66,7 @@ export const kiwifruitHarvestVolume: MetricConfig = {
   ],
   "years": {
     "years": [
+      2004,
       2009,
       2014,
       2020

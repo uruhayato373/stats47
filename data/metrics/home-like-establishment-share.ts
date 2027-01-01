@@ -71,6 +71,28 @@ export const homeLikeEstablishmentShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000040163"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1981
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000040072",
+        "cdCat01": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "005"
+          ]
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000040072"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -82,6 +104,7 @@ export const homeLikeEstablishmentShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      1981,
       1986,
       1991,
       2001

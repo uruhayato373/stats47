@@ -30,7 +30,7 @@ export const videoSharingOnDemandViewerRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
+    "from": 2011,
     "to": 2015
   },
   "yearFormat": "calendar",

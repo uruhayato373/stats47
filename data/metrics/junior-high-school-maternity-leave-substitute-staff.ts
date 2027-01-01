@@ -130,6 +130,76 @@ export const juniorHighSchoolMaternityLeaveSubstituteStaff: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003018000"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003059862",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "119",
+            "138",
+            "158",
+            "174"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003059862"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065543",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "118",
+            "138",
+            "158",
+            "174"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065543"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003046119",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "119",
+            "138",
+            "158",
+            "174"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003046119"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -141,8 +211,12 @@ export const juniorHighSchoolMaternityLeaveSubstituteStaff: MetricConfig = {
   ],
   "years": {
     "years": [
+      2006,
+      2007,
       2009,
       2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

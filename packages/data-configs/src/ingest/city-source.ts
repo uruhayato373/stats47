@@ -176,11 +176,29 @@ export function remapOffsetPrefectureCodes(values: EstatValue[]): EstatValue[] {
   return shifted;
 }
 
+/**
+ * 米生産費の 2016 年の 4 表。関東と北陸の 10 県の値が、原典の並び (北陸 → 関東) のまま県コードの順の欄に入っている。
+ * 前後の年 (2014〜2018) と比べると、13 項目すべてで並べ替えたほうが合う (10a 当たり費用の対数の差の平均 0.366 → 0.154。2026-12-31 に確認)。
+ */
+export const RICE_COST_2016_TABLES: ReadonlySet<string> = new Set(["0003290193", "0003290194", "0003290195", "0003290196"]);
+const RICE_COST_2016_LABELS = ["08", "09", "10", "11", "12", "14", "15", "16", "17", "18"];
+const RICE_COST_2016_ACTUAL = ["15", "16", "17", "18", "08", "09", "10", "11", "12", "14"];
+
+/** 米生産費の 2016 年の表の県コードを、値の本当の県へ直す。2016 年でない行がある表はずれていないので止める */
+export function remapRiceCost2016(values: EstatValue[]): EstatValue[] {
+  if (values.some((v) => !v["@time"]?.startsWith("2016"))) throw new Error("rice-cost-2016-order: 2016 年の表ではない");
+  return values.map((v) => {
+    const i = RICE_COST_2016_LABELS.indexOf(to2DigitPrefCode(v["@area"]));
+    return i < 0 ? v : { ...v, "@area": prefectureAreaCodeOf(RICE_COST_2016_ACTUAL[i]) };
+  });
+}
+
 const AREA_REMAPPERS: Readonly<Record<AreaRemap, (values: EstatValue[]) => EstatValue[]>> = {
   "kakei-capital-city": remapKakeiAreas,
   "capital-city-code": remapCapitalCityCodes,
   "single-prefecture-region": remapSinglePrefectureRegions,
   "prefecture-code-offset-2": remapOffsetPrefectureCodes,
+  "rice-cost-2016-order": remapRiceCost2016,
 };
 
 /** 宣言された方式で地域を都道府県コードへそろえる。主出典と補完の表で同じものを使う */

@@ -5,7 +5,7 @@ export const businessMachineryManufacturingRawMaterialCost: MetricConfig = {
   "key": "business-machinery-manufacturing-raw-material-cost",
   "title": "業務用機械製造業の原材料使用額",
   "description": "業務用機械製造業の事業所が1年間に使った原材料、燃料、電力の費用と、外に出した加工の委託費などの合計額。",
-  "note": "工業統計調査で、従業者4人以上の事業所が対象。",
+  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -148,6 +148,180 @@ export const businessMachineryManufacturingRawMaterialCost: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090052"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389789",
+        "cdCat01": "150",
+        "cdCat02": "8930",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389789"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389393",
+        "cdTab": "9650",
+        "cdCat01": "07600",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389393"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004012040",
+        "cdCat01": "202104010040",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004012040"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048581",
+        "cdCat01": "000004010040",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028801",
+        "cdCat01": "000004010040",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028801"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004069474",
+        "cdCat01": "000004010040",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004069474"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004068336",
+        "cdCat01": "000004010040",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "27",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004068336"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -158,13 +332,20 @@ export const businessMachineryManufacturingRawMaterialCost: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
       2012,
       2013,
       2014,
+      2016,
       2017,
       2018,
       2019,
-      2020
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
     ]
   },
   "yearFormat": "calendar",

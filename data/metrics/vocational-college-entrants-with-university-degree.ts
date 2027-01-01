@@ -88,6 +88,66 @@ export const vocationalCollegeEntrantsWithUniversityDegree: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003061022"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066096",
+        "cdTab": "0000000430",
+        "cdCat03": "00000",
+        "cdCat04": "0000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066096"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023605",
+        "cdCat02": "130",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023605"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003022081",
+        "cdCat02": "130",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003022081"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003015721",
+        "cdCat01": "00000",
+        "cdCat02": "0000000000",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003015721"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -98,14 +158,8 @@ export const vocationalCollegeEntrantsWithUniversityDegree: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2006,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

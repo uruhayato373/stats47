@@ -27,6 +27,31 @@ export const largeStorageSpaceDwellingRate: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0000080630"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080267",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "003"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080267"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "seriesEnd": {
@@ -37,8 +62,10 @@ export const largeStorageSpaceDwellingRate: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1993,
-    "to": 1993
+    "years": [
+      1988,
+      1993
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

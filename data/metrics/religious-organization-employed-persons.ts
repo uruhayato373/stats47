@@ -5,7 +5,7 @@ export const religiousOrganizationEmployedPersons: MetricConfig = {
   "key": "religious-organization-employed-persons",
   "title": "宗教団体で働く人の数",
   "description": "国勢調査の就業者のうち、宗教で働く人の数（産業中分類）。",
-  "note": "住んでいる県で数え、自営業主や家族従業者を含む。事業所のある場所で数える従業者数の統計とは一致しない。抽出調査票を抜き出して集計した推計値で、人数の少ない県は誤差が大きい。2005年は現在に近い産業分類に組み替えた集計。",
+  "note": "住んでいる県で数え、自営業主や家族従業者を含む。事業所のある場所で数える従業者数の統計とは一致しない。抽出調査票を抜き出して集計した推計値で、人数の少ない県は誤差が大きい。2005年は現在に近い産業分類に組み替えた集計。2000年以前は調査した当時の分類による。",
   "unit": "人",
   "category": "laborwage",
   "source": {
@@ -17,6 +17,15 @@ export const religiousOrganizationEmployedPersons: MetricConfig = {
     "cdCat03": "94",
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003464346"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003464377",
+    "cdCat01": "94",
+    "cdCat02": "0",
+    "cdTab": "2020_05",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003464377"
   },
   "denominator": "none",
   "surveyId": "census",
@@ -34,7 +43,10 @@ export const religiousOrganizationEmployedPersons: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003209543"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -51,7 +63,10 @@ export const religiousOrganizationEmployedPersons: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085792"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -66,14 +81,134 @@ export const religiousOrganizationEmployedPersons: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003010967"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030898",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "cdCat03": "066",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030898"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000031702",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "078",
+        "cdCat04": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000031702"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003209543",
+        "cdCat03": "0000",
+        "cdCat04": "0000",
+        "cdCat05": "3420",
+        "cdTab": "1",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003209543"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085811",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "0095",
+        "cdTab": "1",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085811"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033626",
+        "cdCat01": "000",
+        "cdCat02": "310",
+        "cdCat03": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033626"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032557",
+        "cdCat01": "000",
+        "cdCat02": "292",
+        "cdCat03": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032557"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      1985,
+      1990,
+      1995,
+      2000,
       2005,
       2010,
       2015,

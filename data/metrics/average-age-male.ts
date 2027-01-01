@@ -51,7 +51,20 @@ export const averageAgeMale: MetricConfig = {
         1985,
         1990,
         1995,
-        2000,
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411295",
+        "cdTab": "510",
+        "cdCat01": "0010",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411295"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
         2010,
         2015
       ],
@@ -63,7 +76,10 @@ export const averageAgeMale: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003411295"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -78,6 +94,46 @@ export const averageAgeMale: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000033789"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003148521",
+        "cdCat01": "00710",
+        "cdCat02": "1500",
+        "cdCat03": "0010",
+        "cdCat04": "0000",
+        "cdTab": "020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003148521"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003041389",
+        "cdCat01": "00710",
+        "cdCat02": "001",
+        "cdCat03": "000",
+        "cdCat04": "800",
+        "cdTab": "020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003041389"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],

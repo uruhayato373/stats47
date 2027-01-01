@@ -22,7 +22,7 @@ export const residence20YearsPlusRatio: MetricConfig = {
   "key": "residence-20-years-plus-ratio",
   "title": "同じ場所に20年以上住む人の割合",
   "description": "今の住所に住んでいる期間が20年以上の人が、人口に占める割合。生まれたときから住み続けている人は別に数え、この割合に含まない。",
-  "note": "国勢調査（調査年の10月1日現在）の不詳補完値。居住期間などを答えなかった人を総務省が補って集計した参考表で、原数値から計算した割合とは異なる。小数1桁に丸めている。",
+  "note": "国勢調査（調査年の10月1日現在）の不詳補完値。居住期間などを答えなかった人を総務省が補って集計した参考表で、原数値から計算した割合とは異なる。小数1桁に丸めている。2000年以前は、不詳を補う前の値。",
   "unit": "％",
   "category": "population",
   "source": source,
@@ -124,6 +124,37 @@ export const residence20YearsPlusRatio: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003388166",
+        "cdTab": "020",
+        "cdCat01": "100",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "170"
+          ],
+          "denominatorCodes": [
+            "110",
+            "130",
+            "140",
+            "150",
+            "160",
+            "170"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003388166"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "citySource": source,
@@ -134,6 +165,7 @@ export const residence20YearsPlusRatio: MetricConfig = {
   ],
   "years": {
     "years": [
+      2000,
       2010,
       2015,
       2020,

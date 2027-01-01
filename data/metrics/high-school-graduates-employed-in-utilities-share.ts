@@ -72,9 +72,7 @@ export const highSchoolGraduatesEmployedInUtilitiesShare: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2013
-      ],
+      "years": [2012, 2013],
       "source": {
         "kind": "estat",
         "statsDataId": "0003066058",
@@ -114,6 +112,73 @@ export const highSchoolGraduatesEmployedInUtilitiesShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003022714"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023785",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "340"
+          ],
+          "denominatorCodes": [
+            "220"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023785"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066058",
+        "cdTab": "0000000540",
+        "cdCat01": "0000000010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000041000"
+          ],
+          "denominatorCodes": [
+            "0000023000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066058"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003047550",
+        "cdCat01": "0000000010",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "0000023000"
+          ],
+          "numeratorCodes": [
+            "0000041000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003047550"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -125,7 +190,11 @@ export const highSchoolGraduatesEmployedInUtilitiesShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2009,
+      2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

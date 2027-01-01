@@ -133,6 +133,56 @@ export const highSchoolReturneeStudents: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003044269"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003083911",
+        "cdTab": "0000000380",
+        "cdCat02": "0000002000",
+        "cdCat04": "01000",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "01000",
+            "02000",
+            "03000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003083911"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003035893",
+        "cdCat01": "01000",
+        "cdCat02": "0000002000",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "01000",
+            "02000",
+            "03000"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003035893"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -143,14 +193,8 @@ export const highSchoolReturneeStudents: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2008,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2008,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -18,8 +18,8 @@ export const cpiChangeRateMiscellaneous: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 1976,
-    "to": 2024,
+    "from": 1975,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

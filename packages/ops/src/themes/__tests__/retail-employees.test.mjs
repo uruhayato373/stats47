@@ -294,11 +294,11 @@ const badConfigs = [
     /config unit/,
   ],
   [
-    'historical years enabled',
+    '2021 not declared',
     (c) => {
-      c.years.from = 2016;
+      c.years.years = c.years.years.filter((y) => y !== 2021);
     },
-    /only adopted 2021 year/,
+    /2021 is declared/,
   ],
   [
     'unknown entity added',

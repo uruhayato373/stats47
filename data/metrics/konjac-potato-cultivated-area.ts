@@ -98,6 +98,23 @@ export const konjacPotatoCultivatedArea: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002008847",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002008847"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -118,6 +135,7 @@ export const konjacPotatoCultivatedArea: MetricConfig = {
       2012,
       2015,
       2018,
+      2021,
       2024
     ]
   },

@@ -143,6 +143,81 @@ export const jaFemaleMaleSalaryRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003406385"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001800214",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "005"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001800214"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001871903",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "005"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001871903"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015634",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1007"
+          ],
+          "denominatorCodes": [
+            "1005"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015634"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -163,6 +238,9 @@ export const jaFemaleMaleSalaryRatio: MetricConfig = {
       2014,
       2015,
       2016,
+      2017,
+      2018,
+      2019,
       2020,
       2021,
       2022,

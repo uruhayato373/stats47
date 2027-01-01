@@ -25,10 +25,7 @@ export const bungoUmePicklingUseVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2006
-  },
+  "years": {"years": [2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

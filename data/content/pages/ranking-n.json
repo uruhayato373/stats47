@@ -2298,6 +2298,14 @@
       "published": true
     },
     {
+      "id": "ranking:nervous-system-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "nervous-system-disease-death-count-former-classification",
+      "title": "神経の病気による死亡者数",
+      "href": "/ranking/nervous-system-disease-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:net-assets-per-household",
       "kind": "ranking",
       "key": "net-assets-per-household",
@@ -2463,6 +2471,70 @@
       "key": "net-migration-male",
       "title": "男性の転入超過数",
       "href": "/ranking/net-migration-male",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-age-0to4",
+      "kind": "ranking",
+      "key": "net-migration-rate-age-0to4",
+      "title": "0〜4歳の転入超過率",
+      "href": "/ranking/net-migration-rate-age-0to4",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-age-15to19",
+      "kind": "ranking",
+      "key": "net-migration-rate-age-15to19",
+      "title": "15〜19歳の転入超過率",
+      "href": "/ranking/net-migration-rate-age-15to19",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-age-20to24",
+      "kind": "ranking",
+      "key": "net-migration-rate-age-20to24",
+      "title": "20〜24歳の転入超過率",
+      "href": "/ranking/net-migration-rate-age-20to24",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-age-25to29",
+      "kind": "ranking",
+      "key": "net-migration-rate-age-25to29",
+      "title": "25〜29歳の転入超過率",
+      "href": "/ranking/net-migration-rate-age-25to29",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-age-30to34",
+      "kind": "ranking",
+      "key": "net-migration-rate-age-30to34",
+      "title": "30〜34歳の転入超過率",
+      "href": "/ranking/net-migration-rate-age-30to34",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-age-60to64",
+      "kind": "ranking",
+      "key": "net-migration-rate-age-60to64",
+      "title": "60〜64歳の転入超過率",
+      "href": "/ranking/net-migration-rate-age-60to64",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-female",
+      "kind": "ranking",
+      "key": "net-migration-rate-female",
+      "title": "女性の転入超過率",
+      "href": "/ranking/net-migration-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:net-migration-rate-male",
+      "kind": "ranking",
+      "key": "net-migration-rate-male",
+      "title": "男性の転入超過率",
+      "href": "/ranking/net-migration-rate-male",
       "published": false
     },
     {
@@ -5850,6 +5922,22 @@
       "published": true
     },
     {
+      "id": "ranking:nurse-care-facility-share",
+      "kind": "ranking",
+      "key": "nurse-care-facility-share",
+      "title": "介護施設などで働く看護師の割合",
+      "href": "/ranking/nurse-care-facility-share",
+      "published": false
+    },
+    {
+      "id": "ranking:nurse-clinic-share",
+      "kind": "ranking",
+      "key": "nurse-clinic-share",
+      "title": "診療所で働く看護師の割合",
+      "href": "/ranking/nurse-clinic-share",
+      "published": false
+    },
+    {
       "id": "ranking:nurse-count",
       "kind": "ranking",
       "key": "nurse-count",
@@ -5864,6 +5952,30 @@
       "title": "医療施設看護師数",
       "href": "/ranking/nurse-count-medical-facilities",
       "published": true
+    },
+    {
+      "id": "ranking:nurse-home-visit-station-share",
+      "kind": "ranking",
+      "key": "nurse-home-visit-station-share",
+      "title": "訪問看護ステーションで働く看護師の割合",
+      "href": "/ranking/nurse-home-visit-station-share",
+      "published": false
+    },
+    {
+      "id": "ranking:nurse-hospital-share",
+      "kind": "ranking",
+      "key": "nurse-hospital-share",
+      "title": "病院で働く看護師の割合",
+      "href": "/ranking/nurse-hospital-share",
+      "published": false
+    },
+    {
+      "id": "ranking:nurse-regular-employment-share",
+      "kind": "ranking",
+      "key": "nurse-regular-employment-share",
+      "title": "正規雇用で働く看護師の割合",
+      "href": "/ranking/nurse-regular-employment-share",
+      "published": false
     },
     {
       "id": "ranking:nurse-salary",
@@ -5888,6 +6000,14 @@
       "title": "保育所等の定員数",
       "href": "/ranking/nursery-capacity",
       "published": true
+    },
+    {
+      "id": "ranking:nursery-capacity-former-coverage",
+      "kind": "ranking",
+      "key": "nursery-capacity-former-coverage",
+      "title": "保育所等の定員数",
+      "href": "/ranking/nursery-capacity-former-coverage",
+      "published": false
     },
     {
       "id": "ranking:nursery-center-industry-workers",
@@ -6064,6 +6184,14 @@
       "title": "保育所保育士数",
       "href": "/ranking/nursery-teacher-count-dedicated",
       "published": true
+    },
+    {
+      "id": "ranking:nursery-teacher-count-former-coverage",
+      "kind": "ranking",
+      "key": "nursery-teacher-count-former-coverage",
+      "title": "保育所等の保育士数",
+      "href": "/ranking/nursery-teacher-count-former-coverage",
+      "published": false
     },
     {
       "id": "ranking:nursery-type-ece-center-enrolled-children",
@@ -6304,6 +6432,14 @@
       "title": "健康増進（栄養指導）被指導延人員",
       "href": "/ranking/nutrition-guidance-persons-count",
       "published": true
+    },
+    {
+      "id": "ranking:nutritional-drink-former-spec-price",
+      "kind": "ranking",
+      "key": "nutritional-drink-former-spec-price",
+      "title": "ドリンク剤の価格",
+      "href": "/ranking/nutritional-drink-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:nutritional-drink-price",

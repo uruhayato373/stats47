@@ -17,14 +17,33 @@ export const commercialPhotographySales: MetricConfig = {
     "displayName": "経済センサス-活動調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004003270"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003215421",
+        "cdTab": "813",
+        "cdCat01": "0000",
+        "cdCat02": "15110",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003215421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

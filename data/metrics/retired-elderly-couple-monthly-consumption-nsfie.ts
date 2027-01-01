@@ -37,6 +37,54 @@ export const retiredElderlyCoupleMonthlyConsumptionNsfie: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003424743"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004000615",
+        "cdTab": "01-2019",
+        "cdCat01": "2",
+        "cdCat02": "2101",
+        "cdCat03": "2111",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004000615"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003459768",
+        "cdTab": "01-2019",
+        "cdCat01": "2",
+        "cdCat02": "2101",
+        "cdCat03": "2111",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003459768"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003424488",
+        "cdTab": "01-2019",
+        "cdCat01": "2",
+        "cdCat02": "2101",
+        "cdCat03": "2111",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003424488"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -44,6 +92,9 @@ export const retiredElderlyCoupleMonthlyConsumptionNsfie: MetricConfig = {
   ],
   "years": {
     "years": [
+      2004,
+      2009,
+      2014,
       2019,
       2024
     ]

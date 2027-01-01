@@ -15,8 +15,19 @@ export const dwellingsWithElderlyEquipmentBathroomHeaterDryer: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004021640",
+    "cdCat01": "0",
+    "cdCat02": "0",
+    "cdCat03": "13",
+    "cdTab": "01-2023",
+    "displayName": "住宅・土地統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004021640"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",

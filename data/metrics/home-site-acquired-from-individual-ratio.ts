@@ -52,6 +52,81 @@ export const homeSiteAcquiredFromIndividualRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003407798"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003106336",
+        "cdTab": "03",
+        "cdCat01": "00001",
+        "cdCat02": "00000",
+        "cdCat03": "00000",
+        "cdCat04": "00000",
+        "cdCat06": "00000",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "00004"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003106336"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080278",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "004"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080278"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083952",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "004"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083952"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -59,6 +134,9 @@ export const homeSiteAcquiredFromIndividualRatio: MetricConfig = {
   ],
   "years": {
     "years": [
+      1988,
+      2003,
+      2013,
       2018,
       2023
     ]

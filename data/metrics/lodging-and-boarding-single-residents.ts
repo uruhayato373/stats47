@@ -86,6 +86,38 @@ export const lodgingAndBoardingSingleResidents: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000031411"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003033043",
+        "cdCat01": "019",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003033043"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003142180",
+        "cdCat01": "1020",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003142180"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
@@ -95,6 +127,8 @@ export const lodgingAndBoardingSingleResidents: MetricConfig = {
       1995,
       2000,
       2005,
+      2010,
+      2015,
       2020,
       2025
     ]

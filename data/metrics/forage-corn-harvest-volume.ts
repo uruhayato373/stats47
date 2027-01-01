@@ -146,6 +146,23 @@ export const forageCornHarvestVolume: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        1978
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003318335",
+        "cdCat01": "0360",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003318335"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -176,6 +193,7 @@ export const forageCornHarvestVolume: MetricConfig = {
       1975,
       1976,
       1977,
+      1978,
       1979,
       1980,
       1981,

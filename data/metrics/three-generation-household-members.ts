@@ -63,11 +63,35 @@ export const threeGenerationHouseholdMembers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003052140"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1995,
+        2000,
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003032038",
+        "cdTab": "7",
+        "cdCat01": "0330",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003032038"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1995,
+      2000,
+      2005,
       2010,
       2015,
       2020,

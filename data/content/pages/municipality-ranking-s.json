@@ -10,6 +10,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:sales-clerk-office-count",
+      "kind": "municipality-ranking",
+      "key": "sales-clerk-office-count",
+      "title": "営業事務・販売事務の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/sales-clerk-office-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:sales-private-electricity-gas-heat-water",
       "kind": "municipality-ranking",
       "key": "sales-private-electricity-gas-heat-water",
@@ -23,6 +31,22 @@
       "key": "sales-worker-average-age",
       "title": "販売の仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/sales-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sales-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "sales-worker-rate",
+      "title": "販売の仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/sales-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sales-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "sales-workers-from2010",
+      "title": "販売従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/sales-workers-from2010",
       "published": false
     },
     {
@@ -282,6 +306,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:school-education-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "school-education-employed-persons",
+      "title": "幼稚園から大学までの学校で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/school-education-employed-persons",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:school-education-employee-count",
       "kind": "municipality-ranking",
       "key": "school-education-employee-count",
@@ -343,6 +375,14 @@
       "key": "seasoning-manufacturing-employee-count",
       "title": "調味料製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/seasoning-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:seasoning-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "seasoning-manufacturing-establishment-count",
+      "title": "調味料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/seasoning-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -426,6 +466,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:securities-balance",
+      "kind": "municipality-ranking",
+      "key": "securities-balance",
+      "title": "有価証券保有額の市区町村ランキング",
+      "href": "/municipalities/ranking/securities-balance",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:securities-commodity-trading-employee-count",
       "kind": "municipality-ranking",
       "key": "securities-commodity-trading-employee-count",
@@ -471,6 +519,22 @@
       "key": "security-worker-average-age",
       "title": "警察官・自衛官・警備員などの仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/security-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:security-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "security-worker-rate",
+      "title": "警察官・自衛官・警備員などの仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/security-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:security-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "security-workers-from2010",
+      "title": "保安職業従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/security-workers-from2010",
       "published": false
     },
     {
@@ -520,6 +584,14 @@
       "title": "耐震改修工事をした持ち家数（2019年以降）の市区町村ランキング",
       "href": "/municipalities/ranking/seismic-retrofit-owner-houses-since-2019",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:self-defense-barracks-residents",
+      "kind": "municipality-ranking",
+      "key": "self-defense-barracks-residents",
+      "title": "自衛隊の営舎内に住む人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/self-defense-barracks-residents",
+      "published": false
     },
     {
       "id": "municipality-ranking:self-employed-and-employee-household-share",
@@ -602,6 +674,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:senility-death-count",
+      "kind": "municipality-ranking",
+      "key": "senility-death-count",
+      "title": "老衰による死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/senility-death-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:senior-member-households-child-cohabiting-or-nearby-ratio",
       "kind": "municipality-ranking",
       "key": "senior-member-households-child-cohabiting-or-nearby-ratio",
@@ -658,11 +738,35 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:service-amusement-machinery-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "service-amusement-machinery-manufacturing-establishment-count",
+      "title": "サービス用・娯楽用機械器具製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/service-amusement-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:service-worker-average-age",
       "kind": "municipality-ranking",
       "key": "service-worker-average-age",
       "title": "サービスの仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/service-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:service-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "service-worker-rate",
+      "title": "サービスの仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/service-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:service-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "service-workers-from2010",
+      "title": "サービス職業従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/service-workers-from2010",
       "published": false
     },
     {
@@ -690,6 +794,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:sewerage-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "sewerage-establishment-count",
+      "title": "民間が営む下水道業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/sewerage-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:sewing-knitting-machine-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "sewing-knitting-machine-retail-goods-seller-count",
@@ -711,6 +823,22 @@
       "key": "shampoo-pump-price",
       "title": "ポンプ式シャンプーの価格の市区町村ランキング",
       "href": "/municipalities/ranking/shampoo-pump-price",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sharing-household-members",
+      "kind": "municipality-ranking",
+      "key": "sharing-household-members",
+      "title": "同居世帯人員の市区町村ランキング",
+      "href": "/municipalities/ranking/sharing-household-members",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sharing-households",
+      "kind": "municipality-ranking",
+      "key": "sharing-households",
+      "title": "同居世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/sharing-households",
       "published": false
     },
     {
@@ -743,6 +871,14 @@
       "key": "shinto-shrine-office-workers",
       "title": "神社などの神道系の宗教の事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/shinto-shrine-office-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ship-aircraft-operator-count",
+      "kind": "municipality-ranking",
+      "key": "ship-aircraft-operator-count",
+      "title": "船や航空機の操縦・運航の仕事をする人の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/ship-aircraft-operator-count",
       "published": false
     },
     {
@@ -783,6 +919,38 @@
       "key": "shipping-agent-establishment-count",
       "title": "運送代理店の数の市区町村ランキング",
       "href": "/municipalities/ranking/shipping-agent-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:shoe-footwear-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "shoe-footwear-store-establishments",
+      "title": "靴・履物店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/shoe-footwear-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:shoe-footwear-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "shoe-footwear-store-floor-area",
+      "title": "靴・履物店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/shoe-footwear-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:shoe-footwear-store-sales",
+      "kind": "municipality-ranking",
+      "key": "shoe-footwear-store-sales",
+      "title": "靴・履物店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/shoe-footwear-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:shoe-footwear-store-workers",
+      "kind": "municipality-ranking",
+      "key": "shoe-footwear-store-workers",
+      "title": "靴・履物店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/shoe-footwear-store-workers",
       "published": false
     },
     {
@@ -858,11 +1026,27 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:sideboard-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "sideboard-household-ownership-rate",
+      "title": "サイドボード・リビングボードを持つ世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/sideboard-household-ownership-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:silviculture-employee-count",
       "kind": "municipality-ranking",
       "key": "silviculture-employee-count",
       "title": "木を植えて育てる林業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/silviculture-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:silviculture-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "silviculture-establishment-count",
+      "title": "木を植えて育てる林業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/silviculture-establishment-count",
       "published": false
     },
     {
@@ -1026,6 +1210,38 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:single-household-members-with-65plus",
+      "kind": "municipality-ranking",
+      "key": "single-household-members-with-65plus",
+      "title": "65歳以上の親族のいる単独世帯人員数の市区町村ランキング",
+      "href": "/municipalities/ranking/single-household-members-with-65plus",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:single-households-age65plus-female",
+      "kind": "municipality-ranking",
+      "key": "single-households-age65plus-female",
+      "title": "65歳以上の女性単独世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/single-households-age65plus-female",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:single-households-age65plus-male",
+      "kind": "municipality-ranking",
+      "key": "single-households-age65plus-male",
+      "title": "65歳以上の男性単独世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/single-households-age65plus-male",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:single-households-with-65plus",
+      "kind": "municipality-ranking",
+      "key": "single-households-with-65plus",
+      "title": "65歳以上の世帯員のいる単独世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/single-households-with-65plus",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:single-mother-households",
       "kind": "municipality-ranking",
       "key": "single-mother-households",
@@ -1186,11 +1402,35 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:smartphone-ownership-multi-person-households-per-1000",
+      "kind": "municipality-ranking",
+      "key": "smartphone-ownership-multi-person-households-per-1000",
+      "title": "スマートフォン所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/smartphone-ownership-multi-person-households-per-1000",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:smartphone-ownership-two-or-more-person-households",
+      "kind": "municipality-ranking",
+      "key": "smartphone-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/smartphone-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:soap-detergent-paint-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "soap-detergent-paint-manufacturing-employee-count",
       "title": "石けん・洗剤・塗料などの製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/soap-detergent-paint-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:soap-detergent-paint-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "soap-detergent-paint-manufacturing-establishment-count",
+      "title": "石けん・洗剤・塗料などの製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/soap-detergent-paint-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -1306,6 +1546,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:social-welfare-professional-count",
+      "kind": "municipality-ranking",
+      "key": "social-welfare-professional-count",
+      "title": "社会福祉の専門職の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/social-welfare-professional-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:soft-drink-carbonated-price",
       "kind": "municipality-ranking",
       "key": "soft-drink-carbonated-price",
@@ -1319,6 +1567,14 @@
       "key": "soft-drink-manufacturing-employee-count",
       "title": "清涼飲料製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/soft-drink-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:soft-drink-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "soft-drink-manufacturing-establishment-count",
+      "title": "清涼飲料製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/soft-drink-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -1360,6 +1616,14 @@
       "title": "太陽熱温水機器等のある住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/solar-water-heater-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:solar-water-heater-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "solar-water-heater-household-ownership-rate",
+      "title": "太陽熱温水器の普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/solar-water-heater-household-ownership-rate",
+      "published": false
     },
     {
       "id": "municipality-ranking:sole-proprietor-share-accommodation-food-establishments",
@@ -1514,6 +1778,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:special-needs-school-employee-count",
+      "kind": "municipality-ranking",
+      "key": "special-needs-school-employee-count",
+      "title": "特別支援学校（公立を除く）で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/special-needs-school-employee-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:special-needs-school-over-10km-child-share",
       "kind": "municipality-ranking",
       "key": "special-needs-school-over-10km-child-share",
@@ -1647,6 +1919,62 @@
       "key": "sports-leisure-goods-rental-employee-count",
       "title": "スポーツ・レジャー用品のレンタル業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/sports-leisure-goods-rental-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-leisure-goods-rental-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "sports-leisure-goods-rental-establishment-count",
+      "title": "スポーツ・レジャー用品のレンタル業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-leisure-goods-rental-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-lesson-school-establishments",
+      "kind": "municipality-ranking",
+      "key": "sports-lesson-school-establishments",
+      "title": "スイミングなどのスポーツ教室の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-lesson-school-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-lesson-school-workers",
+      "kind": "municipality-ranking",
+      "key": "sports-lesson-school-workers",
+      "title": "スイミングなどのスポーツ教室で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-lesson-school-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-toy-instrument-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "sports-toy-instrument-store-establishments",
+      "title": "スポーツ用品・おもちゃ・楽器の店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-toy-instrument-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-toy-instrument-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "sports-toy-instrument-store-floor-area",
+      "title": "スポーツ用品・おもちゃ・楽器の店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-toy-instrument-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-toy-instrument-store-sales",
+      "kind": "municipality-ranking",
+      "key": "sports-toy-instrument-store-sales",
+      "title": "スポーツ用品・おもちゃ・楽器の店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-toy-instrument-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:sports-toy-instrument-store-workers",
+      "kind": "municipality-ranking",
+      "key": "sports-toy-instrument-store-workers",
+      "title": "スポーツ用品・おもちゃ・楽器の店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/sports-toy-instrument-store-workers",
       "published": false
     },
     {
@@ -1882,11 +2210,27 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:stationary-construction-machine-operator-count",
+      "kind": "municipality-ranking",
+      "key": "stationary-construction-machine-operator-count",
+      "title": "重機・クレーン・発電設備などの運転の仕事をする人の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/stationary-construction-machine-operator-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:stationery-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "stationery-manufacturing-employee-count",
       "title": "ペン・鉛筆・絵の具など文房具・事務用品の製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/stationery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:stationery-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "stationery-manufacturing-establishment-count",
+      "title": "ペン・鉛筆・絵の具など文房具・事務用品の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/stationery-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -1911,6 +2255,30 @@
       "key": "steel-frame-rebar-work-establishment-count",
       "title": "鉄骨・鉄筋工事業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/steel-frame-rebar-work-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-product-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "steel-product-wholesale-establishments",
+      "title": "鉄鋼製品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-product-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-product-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "steel-product-wholesale-sales",
+      "title": "鉄鋼製品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-product-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:steel-product-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "steel-product-wholesale-workers",
+      "title": "鉄鋼製品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/steel-product-wholesale-workers",
       "published": false
     },
     {
@@ -1951,6 +2319,14 @@
       "key": "stillbirths-after-22-weeks",
       "title": "死産数の市区町村ランキング",
       "href": "/municipalities/ranking/stillbirths-after-22-weeks",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:stomach-cancer-death-count",
+      "kind": "municipality-ranking",
+      "key": "stomach-cancer-death-count",
+      "title": "胃がんによる死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/stomach-cancer-death-count",
       "published": false
     },
     {
@@ -2026,6 +2402,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:study-desk-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "study-desk-household-ownership-rate",
+      "title": "学習机・書斎机を持つ世帯の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/study-desk-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:subarachnoid-hemorrhage-death-count",
+      "kind": "municipality-ranking",
+      "key": "subarachnoid-hemorrhage-death-count",
+      "title": "くも膜下出血による死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/subarachnoid-hemorrhage-death-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:subsidies-expense-municipal",
       "kind": "municipality-ranking",
       "key": "subsidies-expense-municipal",
@@ -2063,6 +2455,14 @@
       "key": "sugar-wholesale-goods-seller-count",
       "title": "砂糖を扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/sugar-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:suicide-count",
+      "kind": "municipality-ranking",
+      "key": "suicide-count",
+      "title": "自殺者数の市区町村ランキング",
+      "href": "/municipalities/ranking/suicide-count",
       "published": false
     },
     {
@@ -2306,6 +2706,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:surveying-business-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "surveying-business-establishments-census",
+      "title": "測量会社の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surveying-business-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:surveying-business-workers",
+      "kind": "municipality-ranking",
+      "key": "surveying-business-workers",
+      "title": "測量会社で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/surveying-business-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:sushi-shop-establishments",
       "kind": "municipality-ranking",
       "key": "sushi-shop-establishments",
@@ -2335,6 +2751,14 @@
       "key": "sweet-potato-farm-entity-count",
       "title": "さつまいもを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/sweet-potato-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:system-kitchen-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "system-kitchen-household-ownership-rate",
+      "title": "システムキッチンの普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/system-kitchen-household-ownership-rate",
       "published": false
     }
   ]

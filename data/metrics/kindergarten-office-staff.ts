@@ -63,6 +63,56 @@ export const kindergartenOfficeStaff: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003035254"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012,
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003077730",
+        "cdTab": "0000000210",
+        "cdCat01": "00011",
+        "cdCat03": "0000015000",
+        "cdCat04": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003077730"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003144035",
+        "cdTab": "00000000150",
+        "cdCat01": "00011",
+        "cdCat03": "0000019000",
+        "cdCat04": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003144035"
+      },
+      "reason": "主出典の表に無い年を補う。e-Stat のこの表は値が見出しとずれて入っているため、計と内訳の合計が合う欄を選んだ"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003109465",
+        "cdTab": "00000000150",
+        "cdCat01": "00011",
+        "cdCat03": "0000015000",
+        "cdCat04": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003109465"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -73,12 +123,8 @@ export const kindergartenOfficeStaff: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2008,
-      2009,
-      2010,
-      2016
-    ]
+    "from": 2008,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

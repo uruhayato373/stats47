@@ -155,6 +155,23 @@ export const nationalForestLandArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003365548"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003295741",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国有林野事業統計書",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003295741"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -163,17 +180,8 @@ export const nationalForestLandArea: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2015,
-      2016,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024
-    ]
+    "from": 2015,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

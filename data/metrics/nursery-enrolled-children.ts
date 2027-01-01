@@ -26,8 +26,8 @@ export const nurseryEnrolledChildren: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 1980,
-    "to": 2023,
+    "from": 1975,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

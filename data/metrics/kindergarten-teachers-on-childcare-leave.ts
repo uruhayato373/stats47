@@ -108,6 +108,30 @@ export const kindergartenTeachersOnChildcareLeave: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003109364"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012,
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003077729",
+        "cdTab": "0000000280",
+        "cdCat01": "00011",
+        "cdCat04": "01400",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "0000000210",
+            "0000000300"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003077729"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -122,6 +146,9 @@ export const kindergartenTeachersOnChildcareLeave: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
+      2012,
+      2013,
       2014,
       2016
     ]

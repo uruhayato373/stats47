@@ -52,26 +52,86 @@ export const medianCommuteTimeOwnerHouseholds: MetricConfig = {
     },
     {
       "years": [
-        2003
+        1993
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0000083934",
+        "statsDataId": "0000080775",
         "cdCat02": "001",
-        "cdCat01": "000",
-        "cdCat03": "001",
+        "cdCat03": "000",
+        "cdCat04": "012",
         "displayName": "住宅・土地統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0000083934"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080775"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    }
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081808",
+        "cdCat01": "001",
+        "cdCat02": "000",
+        "cdCat03": "011",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081808"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003016412",
+        "cdCat01": "12",
+        "cdCat02": "00",
+        "cdCat03": "01",
+        "cdTab": "36",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003016412"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080336",
+        "cdCat01": "001",
+        "cdCat02": "011",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080336"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
   ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
-      2003,
+      1988,
+      1993,
+      1998,
+      2008,
       2013,
       2018,
       2023

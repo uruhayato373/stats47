@@ -126,21 +126,50 @@ export const fisheryMarketShellfishSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003298423"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003282524",
+        "cdCat01": "003",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003282524"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001785917",
+        "cdCat02": "003",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "6次産業化総合調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001785917"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2015,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023
-    ]
+    "from": 2015,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

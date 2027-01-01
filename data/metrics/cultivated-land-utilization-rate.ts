@@ -5,7 +5,7 @@ export const cultivatedLandUtilizationRate: MetricConfig = {
   "key": "cultivated-land-utilization-rate",
   "title": "耕地利用率",
   "description": "田と畑を合わせた耕地の面積に対する、1年間に作物を作付け（栽培）した延べ面積の割合。同じ土地で2回作ると2回分を数える。",
-  "note": "2023年の値。100％を超えるのは、同じ土地を年に2回以上使う場合があるため。",
+  "note": "100％を超えるのは、同じ土地を年に2回以上使う場合があるため。",
   "unit": "％",
   "category": "agriculture",
   "source": {
@@ -99,6 +99,40 @@ export const cultivatedLandUtilizationRate: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002008234",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002008234"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002114639",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002114639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -172,6 +206,8 @@ export const cultivatedLandUtilizationRate: MetricConfig = {
       2017,
       2018,
       2019,
+      2021,
+      2022,
       2023
     ]
   },

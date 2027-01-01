@@ -18,10 +18,21 @@ export const builtForSaleDetachedHousingStarts: MetricConfig = {
     "displayName": "建築着工統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003119735"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003114504",
+    "cdCat01": "12",
+    "cdCat02": "11",
+    "cdCat03": "15",
+    "cdTab": "19",
+    "displayName": "建築着工統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003114504"
+  },
   "denominator": "none",
   "surveyId": "housing-starts-statistics",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 1988,

@@ -17,6 +17,23 @@ export const wholesaleDirectExportShare: MetricConfig = {
     "displayName": "商業統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003149504"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014359",
+        "cdCat01": "080000000",
+        "cdCat02": "010010050",
+        "cdCat03": "1",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014359"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "commercial-statistics",
   "seriesEnd": {
@@ -27,8 +44,10 @@ export const wholesaleDirectExportShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2007,
+      2014
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

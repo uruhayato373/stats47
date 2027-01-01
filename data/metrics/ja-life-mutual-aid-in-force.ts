@@ -88,31 +88,84 @@ export const jaLifeMutualAidInForce: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003406394"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001800227",
+        "cdCat03": "002",
+        "cdCat04": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001800227"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001871916",
+        "cdCat02": "002",
+        "cdCat03": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001871916"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002015647",
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002015647"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002063247",
+        "cdCat02": "1008",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合及び同連合会一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002063247"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2003,
-      2004,
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2020,
-      2022,
-      2023
-    ]
+    "from": 2003,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -157,6 +157,96 @@ export const kindergartenThreeYearOldShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003059427"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017253",
+        "cdCat01": "00000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "0000003000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017253"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017518",
+        "cdCat03": "010",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "040"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017518"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003020740",
+        "cdCat03": "010",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "040"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003020740"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065445",
+        "cdTab": "0000000110",
+        "cdCat01": "00000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "031"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065445"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -167,15 +257,8 @@ export const kindergartenThreeYearOldShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017
-    ]
+    "from": 2006,
+    "to": 2017
   },
   "yearFormat": "fiscal",
   "visualization": {

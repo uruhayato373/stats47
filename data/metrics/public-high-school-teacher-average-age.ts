@@ -47,6 +47,21 @@ export const publicHighSchoolTeacherAverageAge: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003019507"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003067727",
+        "cdCat01": "00000401",
+        "cdCat02": "30",
+        "cdCat03": "680",
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003067727"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -59,6 +74,7 @@ export const publicHighSchoolTeacherAverageAge: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2010,
       2013,
       2016
     ]

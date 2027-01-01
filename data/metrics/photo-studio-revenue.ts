@@ -5,7 +5,7 @@ export const photoStudioRevenue: MetricConfig = {
   "key": "photo-studio-revenue",
   "title": "写真館・写真撮影業者の収入額",
   "description": "サービス業基本調査で調べた、写真業を営む民営の事業所の年間の収入額。",
-  "note": "民営の事業所だけを数えた値で、国や自治体が営むものは含まない。従業者30人未満の事業所は抽出して調べた推計値。2004年の調査の値。",
+  "note": "民営の事業所だけを数えた値で、国や自治体が営むものは含まない。従業者30人未満の事業所は抽出して調べた推計値。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -25,10 +25,7 @@ export const photoStudioRevenue: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -83,6 +83,51 @@ export const childObesityRateAge14: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003061938"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039577",
+        "cdCat01": "10",
+        "cdCat02": "100",
+        "cdTab": "0000020",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039577"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037474",
+        "cdCat01": "10",
+        "cdCat02": "100",
+        "cdTab": "0000020",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037474"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037799",
+        "cdCat01": "10",
+        "cdCat02": "100",
+        "cdTab": "0000020",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037799"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -90,6 +135,9 @@ export const childObesityRateAge14: MetricConfig = {
   ],
   "years": {
     "years": [
+      2006,
+      2007,
+      2008,
       2010,
       2011,
       2012,

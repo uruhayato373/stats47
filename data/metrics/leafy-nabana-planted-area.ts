@@ -67,6 +67,39 @@ export const leafyNabanaPlantedArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003366199"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366115",
+        "cdCat01": "003",
+        "cdCat02": "001",
+        "cdCat03": "232",
+        "displayName": "地域特産野菜生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366115"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119745",
+        "cdCat02": "1001",
+        "cdCat03": "1013",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "地域特産野菜生産状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119745"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -75,9 +108,11 @@ export const leafyNabanaPlantedArea: MetricConfig = {
   "years": {
     "years": [
       2012,
+      2014,
       2016,
       2018,
-      2020
+      2020,
+      2022
     ]
   },
   "yearFormat": "calendar",

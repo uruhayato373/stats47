@@ -5,7 +5,7 @@ export const privateEstablishmentNetValueAdded: MetricConfig = {
   "key": "private-establishment-net-value-added",
   "title": "民営事業所の純付加価値額",
   "description": "民営事業所の純付加価値額を都道府県別に比較する。",
-  "note": "SSDS C6201。企業単位で把握した純付加価値を傘下事業所の事業従事者数により按分し、事業所所在地へ集計。企業の本所所在地別ではない。2021年調査の経理対象は2020年暦年であり、API時間軸の「年度」表記を機械的に採用しない。外国の会社及び法人でない団体等を除く。全国合計との差2百万円は原単位丸めによる。GDPとの定義差を保つ。",
+  "note": "SSDS C6201。企業単位で把握した純付加価値を傘下事業所の事業従事者数により按分し、事業所所在地へ集計。企業の本所所在地別ではない。2012年・2016年・2021年調査の経理対象は2011年・2015年・2020年の暦年であり、API時間軸の「年度」表記を機械的に採用しない。外国の会社及び法人でない団体等を除く。全国合計との差2百万円は原単位丸めによる。GDPとの定義差を保つ。",
   "unit": "百万円",
   "category": "economy",
   "source": {
@@ -38,6 +38,22 @@ export const privateEstablishmentNetValueAdded: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2011,
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000010103",
+        "cdCat01": "C6201",
+        "displayName": "社会・人口統計体系（経済センサス‐活動調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000010103"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -47,8 +63,11 @@ export const privateEstablishmentNetValueAdded: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2011,
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "display": {

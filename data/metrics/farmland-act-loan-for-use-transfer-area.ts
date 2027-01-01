@@ -27,10 +27,7 @@ export const farmlandActLoanForUseTransferArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2016,
-    "to": 2016
-  },
+  "years": {"years": [2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

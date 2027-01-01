@@ -73,6 +73,28 @@ export const EXPECTED_SHAPE_ANOMALY: readonly ExpectedShapeAnomalyEntry[] = [
     until: "2027-08-31",
   },
   {
+    key: "census-population-change-rate-5y",
+    check: "percent-out-of-range",
+    entities: ["city"],
+    disposition: "legitimate",
+    observedSeverity: 3114.63415,
+    reason:
+      "2027-01-01 e-Stat 0003445099 (国勢調査 令和2年) を直接確認。最大は飯舘村2020年の3114.6％で、同表の2015年の人口41人・5年間の増加1277人から1277÷41×100=3114.6％と一致。避難で2015年の人口がほぼ無い村の正当値",
+    issue: "INDICATOR-CANDIDATES-01",
+    until: "2027-12-31",
+  },
+  {
+    key: "census-household-change-rate-5y",
+    check: "percent-out-of-range",
+    entities: ["city"],
+    disposition: "legitimate",
+    observedSeverity: 62600,
+    reason:
+      "2027-01-01 e-Stat 0003445099 (国勢調査 令和2年) を直接確認。最大は飯舘村2020年の62600％で、同表の2015年の世帯数1・5年間の増加626世帯から626÷1×100=62600％と一致。避難で2015年の人口がほぼ無い村の正当値",
+    issue: "INDICATOR-CANDIDATES-01",
+    until: "2027-12-31",
+  },
+  {
     key: "car-theft-clearance-rate",
     check: "percent-out-of-range",
     disposition: "legitimate",

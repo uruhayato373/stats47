@@ -5,7 +5,7 @@ export const detailedMachineDesignSales: MetricConfig = {
   "key": "detailed-machine-design-sales",
   "title": "機械の詳細設計の年間売上高",
   "description": "機械設計業の事業所の、機械の詳細設計の業務の年間売上高。",
-  "note": "機械設計業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。",
+  "note": "機械設計業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。2016年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -130,6 +130,20 @@ export const detailedMachineDesignSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003082085"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216996",
+        "cdCat01": "1130",
+        "cdCat02": "15000",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216996"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -146,6 +160,7 @@ export const detailedMachineDesignSales: MetricConfig = {
       2013,
       2014,
       2015,
+      2016,
       2017,
       2018
     ]

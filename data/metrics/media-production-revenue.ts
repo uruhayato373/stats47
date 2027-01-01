@@ -4,8 +4,8 @@ import type { MetricConfig } from '../../packages/data-configs/src/types';
 export const mediaProductionRevenue: MetricConfig = {
   "key": "media-production-revenue",
   "title": "映像・音声・文字情報制作業の企業売上高",
-  "description": "映像・音声・文字情報制作業の企業売上高を都道府県別に比較します。企業本所所在地別の2020年実績です。",
-  "note": "2020年1年間の経理事項。必要な数値が得られた企業等を本所所在地別に集計し、原則消費税込み。企業全体の主業で分類しているため、事業所所在地別の従業者数と割り算して生産性を作れません。2021年調査の時間コードを実績年2020へ明示的に対応付けています。金額の単位未満四捨五入により県合計と全国値に差があります。日本標準産業分類の中分類41を対象とし、文化産業全体や地域GDPではありません。",
+  "description": "映像・音声・文字情報制作業の企業売上高を都道府県別に比較します。企業本所所在地別の集計です。",
+  "note": "2011年・2015年・2020年の各1年間の経理事項。必要な数値が得られた企業等を本所所在地別に集計し、原則消費税込み。企業全体の主業で分類しているため、事業所所在地別の従業者数と割り算して生産性を作れません。2012年・2016年・2021年の調査を、実績のあった前の年に対応付けています。金額の単位未満四捨五入により県合計と全国値に差があります。日本標準産業分類の中分類41を対象とし、文化産業全体や地域GDPではありません。",
   "unit": "百万円",
   "category": "economy",
   "source": {
@@ -37,6 +37,47 @@ export const mediaProductionRevenue: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085455",
+        "cdTab": "813",
+        "cdCat02": "11770",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085455"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003219047",
+        "cdTab": "813",
+        "cdCat01": "000",
+        "cdCat02": "09780",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003219047"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -46,8 +87,11 @@ export const mediaProductionRevenue: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2011,
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "display": {

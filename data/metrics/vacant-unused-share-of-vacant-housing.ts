@@ -88,6 +88,50 @@ export const vacantUnusedShareOfVacantHousing: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003009571"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081625",
+        "cdCat01": "00700",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "012"
+          ],
+          "denominatorCodes": [
+            "007"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081625"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083298",
+        "cdCat01": "00700",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "012"
+          ],
+          "denominatorCodes": [
+            "006"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083298"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -95,6 +139,8 @@ export const vacantUnusedShareOfVacantHousing: MetricConfig = {
   ],
   "years": {
     "years": [
+      1998,
+      2003,
       2008,
       2013,
       2018,

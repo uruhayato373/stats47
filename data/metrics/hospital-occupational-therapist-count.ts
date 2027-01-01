@@ -5,7 +5,7 @@ export const hospitalOccupationalTherapistCount: MetricConfig = {
   "key": "hospital-occupational-therapist-count",
   "title": "病院で働く作業療法士の数",
   "description": "病院で働く作業療法士の数（常勤換算）。",
-  "note": "病院の所在地で数える。3年に1度の詳しい調査（2020年）の値。常勤換算の人数。",
+  "note": "病院の所在地で数える。3年に1度の詳しい調査の値。常勤換算の人数。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
@@ -42,6 +42,25 @@ export const hospitalOccupationalTherapistCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003295968"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004024963",
+        "cdCat01": "240",
+        "cdTab": "86",
+        "cdCat02": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004024963"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -50,7 +69,8 @@ export const hospitalOccupationalTherapistCount: MetricConfig = {
   "years": {
     "years": [
       2017,
-      2020
+      2020,
+      2023
     ]
   },
   "yearFormat": "calendar",

@@ -5,7 +5,7 @@ export const fabricatedMetalManufacturingCapitalInvestment: MetricConfig = {
   "key": "fabricated-metal-manufacturing-capital-investment",
   "title": "金属製品製造業の設備投資額",
   "description": "金属製品製造業の事業所が1年間に土地、建物、機械などの有形固定資産に投じた金額。",
-  "note": "工業統計調査で、従業者30人以上の事業所が対象。",
+  "note": "2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。従業者30人以上の事業所が対象。2016年からの金額は、前の年の1年間の値。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -162,6 +162,160 @@ export const fabricatedMetalManufacturingCapitalInvestment: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003092849"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389395",
+        "cdCat01": "250",
+        "cdCat02": "06490",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389395"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004012043",
+        "cdCat01": "202104040160",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004012043"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048584",
+        "cdCat01": "000004040140",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048584"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028804",
+        "cdCat01": "000004040140",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028804"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004069477",
+        "cdCat01": "000004040140",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004069477"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004068339",
+        "cdCat01": "000004040140",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "24",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004068339"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -176,10 +330,16 @@ export const fabricatedMetalManufacturingCapitalInvestment: MetricConfig = {
       2012,
       2013,
       2014,
+      2016,
       2017,
       2018,
       2019,
-      2020
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
     ]
   },
   "yearFormat": "calendar",

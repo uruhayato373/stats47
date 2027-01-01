@@ -177,6 +177,19 @@ export const cutFlowerShipment: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001786121",
+        "cdCat02": "002",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001786121"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -209,6 +222,7 @@ export const cutFlowerShipment: MetricConfig = {
       2015,
       2016,
       2017,
+      2018,
       2019,
       2022,
       2023,

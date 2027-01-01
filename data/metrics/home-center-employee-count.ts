@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const homeCenterEmployeeCount: MetricConfig = {
   "key": "home-center-employee-count",
   "title": "ホームセンターの従業者数",
+  "subtitle": "経済センサス",
   "description": "産業小分類「ホームセンター」の民営事業所で働く人の数。",
   "note": "雇用者のいない個人経営の事業所は含まないため、一人や家族だけで営む事業所は数に入らない。働いている場所の都道府県で数える。",
   "unit": "人",

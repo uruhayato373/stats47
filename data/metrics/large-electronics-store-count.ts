@@ -21,37 +21,25 @@ export const largeElectronicsStoreCount: MetricConfig = {
   "supplementalSources": [
     {
       "years": [
-        2014
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003343979",
-        "cdCat01": "110",
-        "timeScope": "annual",
+        "statsDataId": "0003395266",
+        "cdTab": "150",
         "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003343979"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003395266"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },
     {
       "years": [
         2020
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0004026202",
-        "cdCat01": "0105200",
-        "cdCat02": "01040200",
-        "cdCat03": "01030100",
-        "timeScope": "annual",
-        "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004026202"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
-    {
-      "years": [
-        2019
       ],
       "source": {
         "kind": "estat",
@@ -67,33 +55,17 @@ export const largeElectronicsStoreCount: MetricConfig = {
     },
     {
       "years": [
-        2018
+        2021
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004010385",
+        "statsDataId": "0004026202",
         "cdCat01": "0105200",
         "cdCat02": "01040200",
         "cdCat03": "01030100",
         "timeScope": "annual",
         "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004010385"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
-    {
-      "years": [
-        2017
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0004009965",
-        "cdCat01": "0105200",
-        "cdCat02": "01040200",
-        "cdCat03": "01030100",
-        "timeScope": "annual",
-        "displayName": "商業動態統計調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004009965"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004026202"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
@@ -102,16 +74,8 @@ export const largeElectronicsStoreCount: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "years": [
-      2014,
-      2017,
-      2018,
-      2019,
-      2020,
-      2022,
-      2023,
-      2024
-    ]
+    "from": 2014,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

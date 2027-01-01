@@ -5,7 +5,7 @@ export const hiratakeProduction: MetricConfig = {
   "key": "hiratake-production",
   "title": "ひらたけの生産量",
   "description": "1年間に生産されたひらたけの重さ。",
-  "note": "林野庁「特用林産基礎資料」の値。生産者が特定されるため公表されない北海道・東京・富山・滋賀・佐賀・大分・宮崎と、生産量の計上がない青森・大阪・奈良・長崎・沖縄は、順位に含まない。",
+  "note": "林野庁「特用林産基礎資料」の値。最新の年に生産者が特定されるため公表されない北海道・東京・富山・滋賀・佐賀・大分・宮崎と、生産量の計上がない青森・大阪・奈良・長崎・沖縄は、順位に含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -36,6 +36,40 @@ export const hiratakeProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003446942"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290639",
+        "cdCat01": "009",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874271",
+        "cdCat02": "007",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874271"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -44,8 +78,12 @@ export const hiratakeProduction: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2021
+    "years": [
+      2017,
+      2019,
+      2020,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

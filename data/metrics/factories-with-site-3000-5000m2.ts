@@ -5,7 +5,7 @@ export const factoriesWithSite30005000m2: MetricConfig = {
   "key": "factories-with-site-3000-5000m2",
   "title": "敷地が3,000〜5,000m²の工場の数",
   "description": "敷地の広さが3,000〜5,000m²の製造業の事業所の数。",
-  "note": "工業統計調査で、従業者30人以上の事業所が対象。",
+  "note": "従業者30人以上の事業所が対象。2011年と2016年は経済センサス‐活動調査の値。",
   "unit": "事業所",
   "category": "miningindustry",
   "source": {
@@ -102,11 +102,44 @@ export const factoriesWithSite30005000m2: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003014135"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389780",
+        "cdTab": "811",
+        "cdCat01": "140",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389780"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389411",
+        "cdTab": "811",
+        "cdCat01": "140",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389411"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに、2014年より後の工業統計調査のこの項目の県別の表が無い"
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに、2016年より後の工業統計調査のこの項目の県別の表が無い"
   },
   "entities": [
     "prefecture"
@@ -117,9 +150,11 @@ export const factoriesWithSite30005000m2: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
       2012,
       2013,
-      2014
+      2014,
+      2016
     ]
   },
   "yearFormat": "calendar",

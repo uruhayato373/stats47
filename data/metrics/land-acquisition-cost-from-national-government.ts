@@ -20,7 +20,7 @@ export const landAcquisitionCostFromNationalGovernment: MetricConfig = {
   "denominator": "none",
   "surveyId": "local-finance",
   "seriesEnd": {
-    "lastYear": 2005,
+    "lastYear": 2009,
     "reason": "e-Stat の表の2006年度以降は取得の無い県が多く、順位にできない"
   },
   "entities": [
@@ -28,7 +28,7 @@ export const landAcquisitionCostFromNationalGovernment: MetricConfig = {
   ],
   "years": {
     "from": 1994,
-    "to": 2005
+    "to": 2009
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -75,18 +75,48 @@ export const forestryCooperativeOrdinaryProfit: MetricConfig = {
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
       "valueScale": 0.00001
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001924418",
+        "cdCat02": "069",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001924418"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111283",
+        "cdCat02": "1069",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111283"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2018,
-      2020,
-      2021,
-      2023
-    ]
+    "from": 2018,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

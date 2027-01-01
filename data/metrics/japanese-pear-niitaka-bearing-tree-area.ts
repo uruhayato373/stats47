@@ -16,6 +16,23 @@ export const japanesePearNiitakaBearingTreeArea: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313861"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1991,
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313875",
+        "cdCat01": "100",
+        "cdCat02": "0510",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313875"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -26,8 +43,11 @@ export const japanesePearNiitakaBearingTreeArea: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
-    "to": 2004
+    "years": [
+      1991,
+      1997,
+      2004
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

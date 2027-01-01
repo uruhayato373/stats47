@@ -19,6 +19,15 @@ export const clericalWorkerRate: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003410411"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003450714",
+    "cdCat01": "0",
+    "cdCat02": "C",
+    "cdTab": "2020_45",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003450714"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -38,11 +47,15 @@ export const clericalWorkerRate: MetricConfig = {
         "displayName": "国勢調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003410412"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

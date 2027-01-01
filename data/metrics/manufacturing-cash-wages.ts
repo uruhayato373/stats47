@@ -5,7 +5,7 @@ export const manufacturingCashWages: MetricConfig = {
   "key": "manufacturing-cash-wages",
   "title": "製造業の現金給与総額",
   "description": "製造業の事業所が1年間に従業者に支払った給与や賞与などの合計額。",
-  "note": "工業統計調査で、従業者4人以上の事業所が対象。",
+  "note": "2011年・2016年と2021年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -16,6 +16,15 @@ export const manufacturingCashWages: MetricConfig = {
     "areaRemap": "prefecture-code-offset-2",
     "displayName": "工業統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003448119"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003389421",
+    "cdCat01": "140",
+    "cdCat02": "01490",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003389421",
+    "valueScale": 0.01
   },
   "denominator": "none",
   "surveyId": "industrial-statistics",
@@ -33,7 +42,10 @@ export const manufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003432907"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -48,7 +60,10 @@ export const manufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389992"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -63,7 +78,10 @@ export const manufacturingCashWages: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003325921"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
-      "areaRemap": "prefecture-code-offset-2"
+      "areaRemap": "prefecture-code-offset-2",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -77,7 +95,10 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003144078"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -91,7 +112,10 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003127833"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -105,7 +129,10 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003097829"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -119,7 +146,10 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094710"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -133,7 +163,10 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085471"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -147,7 +180,10 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090052"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -161,11 +197,210 @@ export const manufacturingCashWages: MetricConfig = {
         "displayName": "工業統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003092814"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389789",
+        "cdCat01": "140",
+        "cdCat02": "1750",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389789"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389393",
+        "cdTab": "9640",
+        "cdCat01": "01490",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389393"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004012040",
+        "cdCat01": "202104010030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "00",
+          "yearOffset": 1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004012040"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048581",
+        "cdCat01": "000004010030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "00",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028801",
+        "cdCat01": "000004010030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "00",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028801"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004069474",
+        "cdCat01": "000004010030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "00",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004069474"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004068336",
+        "cdCat01": "000004010030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "00",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004068336"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
@@ -173,13 +408,20 @@ export const manufacturingCashWages: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
       2012,
       2013,
       2014,
+      2016,
       2017,
       2018,
       2019,
-      2020
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
     ]
   },
   "yearFormat": "calendar",

@@ -25,8 +25,8 @@ export const japanesePopulationFemale: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2025,
+    "from": 1975,
+    "to": 2025
   },
   "supplementalSources": [
     {

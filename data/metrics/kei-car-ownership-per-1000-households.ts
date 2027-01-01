@@ -6,7 +6,7 @@ export const keiCarOwnershipPer1000Households: MetricConfig = {
   "title": "1000世帯当たりの軽自動車の保有台数",
   "subtitle": "二人以上の世帯",
   "description": "全国消費実態調査で、二人以上の世帯が持っている国産の軽自動車の数（千世帯当たり）。",
-  "note": "二人以上の世帯の値で、一人暮らしは含まない。調査した年の秋に調べた標本調査。",
+  "note": "二人以上の世帯の値で、一人暮らしは含まない。調査した年の秋に調べた標本調査。1999年以前は当時の集計方法による値で、その後の年とは作り方が少し違う。",
   "unit": "台",
   "category": "economy",
   "source": {
@@ -83,6 +83,21 @@ export const keiCarOwnershipPer1000Households: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000110589"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000110297",
+        "cdCat01": "1",
+        "cdCat02": "00",
+        "cdCat03": "062",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000110297"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -94,6 +109,7 @@ export const keiCarOwnershipPer1000Households: MetricConfig = {
   ],
   "years": {
     "years": [
+      1989,
       1994,
       1999,
       2004,

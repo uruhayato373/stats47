@@ -14,12 +14,29 @@ export const dentalHygienistRate: MetricConfig = {
     "displayName": "衛生行政報告例",
     "url": "https://www.mhlw.go.jp/toukei/list/36-19.html",
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004068719",
+        "cdTab": "0220",
+        "displayName": "衛生行政報告例",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004068719"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture",
   ],
   "years": {
-    "from": 2020,
-    "to": 2020,
+    "years": [
+      2020,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

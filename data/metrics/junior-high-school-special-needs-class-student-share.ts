@@ -151,6 +151,74 @@ export const juniorHighSchoolSpecialNeedsClassStudentShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003020993"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065528",
+        "cdTab": "0000000030",
+        "cdCat02": "02000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "0000003000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065528"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003059834",
+        "cdTab": "0000000030",
+        "cdCat02": "02000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "0000003090"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003059834"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003010832",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "0000003000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003010832"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -161,15 +229,8 @@ export const juniorHighSchoolSpecialNeedsClassStudentShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2007,
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2006,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

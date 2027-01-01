@@ -50,6 +50,56 @@ export const nonregularJobChangeWishRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003222830"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086534",
+        "cdCat03": "015",
+        "cdCat01": "000",
+        "cdCat04": "001",
+        "cdTab": "021",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "017"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086534"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003004520",
+        "cdCat04": "010",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdTab": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "006"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003004520"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   entities: ['prefecture'],
@@ -60,6 +110,8 @@ export const nonregularJobChangeWishRate: MetricConfig = {
   },
   years: {
     "years": [
+      2007,
+      2012,
       2017,
       2022
     ]

@@ -76,9 +76,7 @@ export const farmEntitySales100MillionYenShare: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2010
-      ],
+      "years": [2005, 2010],
       "source": {
         "kind": "estat",
         "statsDataId": "0003061369",
@@ -105,6 +103,7 @@ export const farmEntitySales100MillionYenShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
       2010,
       2015,
       2020

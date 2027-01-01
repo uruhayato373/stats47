@@ -25,14 +25,120 @@ export const ownerFamilyWorkerShareLivingAmusement: MetricConfig = {
     "displayName": "経済センサス-活動調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003449719"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090112",
+        "cdCat01": "000",
+        "cdCat03": "18080",
+        "cdTab": "005",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "001",
+            "002"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090112"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218582",
+        "cdCat01": "000",
+        "cdCat03": "15750",
+        "axisRatio": {
+          "axis": "tab",
+          "numeratorCodes": [
+            "3670",
+            "3700"
+          ],
+          "denominatorCodes": [
+            "005"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218582"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003032540",
+        "cdCat02": "001",
+        "cdCat01": "573",
+        "cdTab": "004",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001",
+            "002"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003032540"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003120824",
+        "cdCat02": "001",
+        "cdCat03": "5690",
+        "cdTab": "004",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001",
+            "002"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003120824"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      2009,
+      2012,
+      2014,
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

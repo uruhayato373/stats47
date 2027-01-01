@@ -64,6 +64,116 @@ export const inlandAquacultureEntityCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003124065"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003267883",
+        "cdTab": "150",
+        "cdCat01": "15",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003267883"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122536",
+        "cdTab": "150",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122536",
+        "cdTab": "150",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122536",
+        "cdTab": "150",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1983
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122536",
+        "cdTab": "150",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1978
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122536",
+        "cdTab": "150",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1973
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122536",
+        "cdTab": "150",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1968
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419227",
+        "cdCat01": "030",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -50
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419227"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -71,6 +181,14 @@ export const inlandAquacultureEntityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1968,
+      1973,
+      1978,
+      1983,
+      1988,
+      1993,
+      1998,
+      2003,
       2008,
       2013,
       2018,

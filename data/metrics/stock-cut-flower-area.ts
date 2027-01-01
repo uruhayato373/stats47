@@ -18,6 +18,30 @@ export const stockCutFlowerArea: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001896096"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1977,
+        1980,
+        1981,
+        1982
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313722",
+        "cdCat01": "100",
+        "cdCat02": "110",
+        "cdCat03": "180",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313722"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -29,6 +53,10 @@ export const stockCutFlowerArea: MetricConfig = {
   ],
   "years": {
     "years": [
+      1977,
+      1980,
+      1981,
+      1982,
       1985,
       1988,
       1990,

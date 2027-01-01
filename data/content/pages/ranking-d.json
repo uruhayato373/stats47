@@ -2562,6 +2562,22 @@
       "published": true
     },
     {
+      "id": "ranking:dental-checkup-visit-rate-18months",
+      "kind": "ranking",
+      "key": "dental-checkup-visit-rate-18months",
+      "title": "1歳6か月児の歯科健診の受診率",
+      "href": "/ranking/dental-checkup-visit-rate-18months",
+      "published": false
+    },
+    {
+      "id": "ranking:dental-checkup-visit-rate-age3",
+      "kind": "ranking",
+      "key": "dental-checkup-visit-rate-age3",
+      "title": "3歳児の歯科健診の受診率",
+      "href": "/ranking/dental-checkup-visit-rate-age3",
+      "published": false
+    },
+    {
       "id": "ranking:dental-clinic-assistant-nurse-count",
       "kind": "ranking",
       "key": "dental-clinic-assistant-nurse-count",
@@ -3287,6 +3303,14 @@
       "key": "departures-abroad-foreign",
       "title": "国外への転出者数",
       "href": "/ranking/departures-abroad-foreign",
+      "published": false
+    },
+    {
+      "id": "ranking:departures-abroad-japanese",
+      "kind": "ranking",
+      "key": "departures-abroad-japanese",
+      "title": "国外への転出者数",
+      "href": "/ranking/departures-abroad-japanese",
       "published": false
     },
     {
@@ -4050,6 +4074,14 @@
       "published": true
     },
     {
+      "id": "ranking:digestive-medicine-former-spec-price",
+      "kind": "ranking",
+      "key": "digestive-medicine-former-spec-price",
+      "title": "胃腸薬の価格",
+      "href": "/ranking/digestive-medicine-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:digestive-medicine-price",
       "kind": "ranking",
       "key": "digestive-medicine-price",
@@ -4706,6 +4738,22 @@
       "published": true
     },
     {
+      "id": "ranking:dishwashing-detergent-former-spec-2-price",
+      "kind": "ranking",
+      "key": "dishwashing-detergent-former-spec-2-price",
+      "title": "台所用洗剤の価格",
+      "href": "/ranking/dishwashing-detergent-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:dishwashing-detergent-former-spec-price",
+      "kind": "ranking",
+      "key": "dishwashing-detergent-former-spec-price",
+      "title": "台所用洗剤の価格",
+      "href": "/ranking/dishwashing-detergent-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:dishwashing-detergent-price",
       "kind": "ranking",
       "key": "dishwashing-detergent-price",
@@ -4720,6 +4768,14 @@
       "title": "脱臼や捻挫の患者数",
       "href": "/ranking/dislocation-sprain-patient-count",
       "published": true
+    },
+    {
+      "id": "ranking:dispatched-or-subcontract-worker-accepting-establishment-share",
+      "kind": "ranking",
+      "key": "dispatched-or-subcontract-worker-accepting-establishment-share",
+      "title": "派遣や下請けの人を受け入れている事業所の割合",
+      "href": "/ranking/dispatched-or-subcontract-worker-accepting-establishment-share",
+      "published": false
     },
     {
       "id": "ranking:dispatched-worker-accepting-establishment-share",
@@ -4808,6 +4864,22 @@
       "title": "調剤薬局で働く人の数",
       "href": "/ranking/dispensing-pharmacy-store-workers",
       "published": true
+    },
+    {
+      "id": "ranking:disposable-contact-lens-former-spec-2-price",
+      "kind": "ranking",
+      "key": "disposable-contact-lens-former-spec-2-price",
+      "title": "使い捨てコンタクトレンズの価格",
+      "href": "/ranking/disposable-contact-lens-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:disposable-contact-lens-former-spec-price",
+      "kind": "ranking",
+      "key": "disposable-contact-lens-former-spec-price",
+      "title": "使い捨てコンタクトレンズの価格",
+      "href": "/ranking/disposable-contact-lens-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:disposable-contact-lens-price",
@@ -6042,6 +6114,14 @@
       "published": true
     },
     {
+      "id": "ranking:dried-kikurage-producer-count",
+      "kind": "ranking",
+      "key": "dried-kikurage-producer-count",
+      "title": "乾燥きくらげの生産者の数",
+      "href": "/ranking/dried-kikurage-producer-count",
+      "published": false
+    },
+    {
       "id": "ranking:dried-kikurage-production",
       "kind": "ranking",
       "key": "dried-kikurage-production",
@@ -6080,6 +6160,14 @@
       "title": "干しのり消費支出額",
       "href": "/ranking/dried-nori-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:dried-nori-former-spec-price",
+      "kind": "ranking",
+      "key": "dried-nori-former-spec-price",
+      "title": "干しのりの価格",
+      "href": "/ranking/dried-nori-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:dried-nori-price",
@@ -6144,6 +6232,14 @@
       "title": "干ししいたけ消費量",
       "href": "/ranking/dried-shiitake-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:dried-shiitake-output-value",
+      "kind": "ranking",
+      "key": "dried-shiitake-output-value",
+      "title": "乾しいたけの産出額",
+      "href": "/ranking/dried-shiitake-output-value",
+      "published": false
     },
     {
       "id": "ranking:dried-shiitake-price",
@@ -6482,6 +6578,22 @@
       "published": true
     },
     {
+      "id": "ranking:drugstore-format-annual-sales",
+      "kind": "ranking",
+      "key": "drugstore-format-annual-sales",
+      "title": "ドラッグストアの年間商品販売額",
+      "href": "/ranking/drugstore-format-annual-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:drugstore-format-employee-count",
+      "kind": "ranking",
+      "key": "drugstore-format-employee-count",
+      "title": "ドラッグストアの従業者数",
+      "href": "/ranking/drugstore-format-employee-count",
+      "published": false
+    },
+    {
       "id": "ranking:drugstore-format-sales-floor-area",
       "kind": "ranking",
       "key": "drugstore-format-sales-floor-area",
@@ -6496,6 +6608,14 @@
       "title": "ドラッグストア販売額",
       "href": "/ranking/drugstore-sales",
       "published": true
+    },
+    {
+      "id": "ranking:drugstore-sales-license-count",
+      "kind": "ranking",
+      "key": "drugstore-sales-license-count",
+      "title": "店舗販売業の許可を受けた店の数",
+      "href": "/ranking/drugstore-sales-license-count",
+      "published": false
     },
     {
       "id": "ranking:drugstore-store-count",
@@ -6527,6 +6647,22 @@
       "key": "dry-cow-count",
       "title": "乳を休ませている牛の頭数",
       "href": "/ranking/dry-cow-count",
+      "published": false
+    },
+    {
+      "id": "ranking:dry-dog-food-former-spec-2-price",
+      "kind": "ranking",
+      "key": "dry-dog-food-former-spec-2-price",
+      "title": "ドッグフードの価格",
+      "href": "/ranking/dry-dog-food-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:dry-dog-food-former-spec-price",
+      "kind": "ranking",
+      "key": "dry-dog-food-former-spec-price",
+      "title": "ドッグフードの価格",
+      "href": "/ranking/dry-dog-food-former-spec-price",
       "published": false
     },
     {
@@ -6791,6 +6927,14 @@
       "key": "dwarf-apple-rootstock-area",
       "title": "木を低く育てる台木(わい性台)のりんごの栽培面積",
       "href": "/ranking/dwarf-apple-rootstock-area",
+      "published": false
+    },
+    {
+      "id": "ranking:dwelling-density",
+      "kind": "ranking",
+      "key": "dwelling-density",
+      "title": "住宅の密度",
+      "href": "/ranking/dwelling-density",
       "published": false
     },
     {
@@ -7119,6 +7263,14 @@
       "key": "dwellings-per-apartment-building",
       "title": "共同住宅1棟あたりの住宅数",
       "href": "/ranking/dwellings-per-apartment-building",
+      "published": false
+    },
+    {
+      "id": "ranking:dwellings-per-household",
+      "kind": "ranking",
+      "key": "dwellings-per-household",
+      "title": "1世帯当たりの住宅の数",
+      "href": "/ranking/dwellings-per-household",
       "published": false
     },
     {

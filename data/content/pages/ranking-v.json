@@ -138,6 +138,22 @@
       "published": true
     },
     {
+      "id": "ranking:vacuum-cleaner-former-spec-2-price",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-former-spec-2-price",
+      "title": "掃除機の価格",
+      "href": "/ranking/vacuum-cleaner-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:vacuum-cleaner-former-spec-price",
+      "kind": "ranking",
+      "key": "vacuum-cleaner-former-spec-price",
+      "title": "掃除機の価格",
+      "href": "/ranking/vacuum-cleaner-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:vacuum-cleaner-ownership-per-1000-households",
       "kind": "ranking",
       "key": "vacuum-cleaner-ownership-per-1000-households",
@@ -376,6 +392,14 @@
       "title": "男性の野菜摂取量（年齢調整値）",
       "href": "/ranking/vegetable-intake-male-age-adjusted",
       "published": true
+    },
+    {
+      "id": "ranking:vegetable-juice-former-spec-price",
+      "kind": "ranking",
+      "key": "vegetable-juice-former-spec-price",
+      "title": "野菜ジュースの価格",
+      "href": "/ranking/vegetable-juice-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:vegetable-juice-price",
@@ -735,6 +759,14 @@
       "key": "vice-governor-salary-prefecture",
       "title": "副知事 給料月額",
       "href": "/ranking/vice-governor-salary-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:video-camera-former-spec-price",
+      "kind": "ranking",
+      "key": "video-camera-former-spec-price",
+      "title": "ビデオカメラの価格",
+      "href": "/ranking/video-camera-former-spec-price",
       "published": false
     },
     {
@@ -1114,12 +1146,28 @@
       "published": true
     },
     {
+      "id": "ranking:vitamin-b-preparation-former-spec-price",
+      "kind": "ranking",
+      "key": "vitamin-b-preparation-former-spec-price",
+      "title": "ビタミン主薬製剤の価格",
+      "href": "/ranking/vitamin-b-preparation-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:vitamin-b-preparation-price",
       "kind": "ranking",
       "key": "vitamin-b-preparation-price",
       "title": "ビタミン主薬製剤の価格",
       "href": "/ranking/vitamin-b-preparation-price",
       "published": true
+    },
+    {
+      "id": "ranking:vitamin-health-supplement-medicine-former-spec-price",
+      "kind": "ranking",
+      "key": "vitamin-health-supplement-medicine-former-spec-price",
+      "title": "ビタミン含有保健剤の価格",
+      "href": "/ranking/vitamin-health-supplement-medicine-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:vitamin-health-supplement-medicine-price",
@@ -1538,11 +1586,35 @@
       "published": false
     },
     {
+      "id": "ranking:volunteer-annual-days-children",
+      "kind": "ranking",
+      "key": "volunteer-annual-days-children",
+      "title": "子供のためのボランティアをする人の年間活動日数",
+      "href": "/ranking/volunteer-annual-days-children",
+      "published": false
+    },
+    {
       "id": "ranking:volunteer-annual-days-community-building",
       "kind": "ranking",
       "key": "volunteer-annual-days-community-building",
       "title": "まちづくりのボランティアをする人の年間活動日数",
       "href": "/ranking/volunteer-annual-days-community-building",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-annual-days-elderly",
+      "kind": "ranking",
+      "key": "volunteer-annual-days-elderly",
+      "title": "高齢者のためのボランティアをする人の年間活動日数",
+      "href": "/ranking/volunteer-annual-days-elderly",
+      "published": false
+    },
+    {
+      "id": "ranking:volunteer-annual-days-nature",
+      "kind": "ranking",
+      "key": "volunteer-annual-days-nature",
+      "title": "自然や環境を守るボランティアをする人の年間活動日数",
+      "href": "/ranking/volunteer-annual-days-nature",
       "published": false
     },
     {

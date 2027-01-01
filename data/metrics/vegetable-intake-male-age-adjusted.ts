@@ -5,7 +5,7 @@ export const vegetableIntakeMaleAgeAdjusted: MetricConfig = {
   "key": "vegetable-intake-male-age-adjusted",
   "title": "男性の野菜摂取量（年齢調整値）",
   "description": "国民健康・栄養調査による20歳以上の男性の1日当たり野菜摂取量。",
-  "note": "2024年10〜11月の国民健康・栄養調査。年齢は11月1日現在の20歳以上で、日曜・祝日を除く任意の1日の摂取量。男女とも59歳の平均年齢へ調整した都道府県別平均値。標本調査のため95%信頼区間と表章人数を併記し、順位差を有意差と解釈しない。対象地区は通常1道府県10地区、東京都15地区、石川県8地区（能登半島地震の影響）。国民健康・栄養調査の対象世帯・世帯員に限り、全県民の実測平均ではない。NDBの健診受診者の食習慣とは別母集団。",
+  "note": "国民健康・栄養調査（2024年は10〜11月）。2010・2012・2016年は当時の調査の年齢調整値で、調整の基準年齢が2024年と違うことがある。2016年は熊本地震のため熊本県の値が無い。年齢は11月1日現在の20歳以上で、日曜・祝日を除く任意の1日の摂取量。男女とも59歳の平均年齢へ調整した都道府県別平均値。標本調査のため95%信頼区間と表章人数を併記し、順位差を有意差と解釈しない。対象地区は通常1道府県10地区、東京都15地区、石川県8地区（能登半島地震の影響）。国民健康・栄養調査の対象世帯・世帯員に限り、全県民の実測平均ではない。NDBの健診受診者の食習慣とは別母集団。",
   "unit": "g/日",
   "category": "socialsecurity",
   "source": {
@@ -32,6 +32,24 @@ export const vegetableIntakeMaleAgeAdjusted: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010,
+        2012,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234772",
+        "cdCat01": "110",
+        "cdCat02": "110",
+        "displayName": "厚生労働省「令和6年国民健康・栄養調査報告」第4部",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234772"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -41,8 +59,12 @@ export const vegetableIntakeMaleAgeAdjusted: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2024,
-    "to": 2024
+    "years": [
+      2010,
+      2012,
+      2016,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "display": {

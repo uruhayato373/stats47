@@ -10,6 +10,14 @@
       "published": true
     },
     {
+      "id": "ranking:baby-diaper-former-spec-price",
+      "kind": "ranking",
+      "key": "baby-diaper-former-spec-price",
+      "title": "乳幼児用紙おむつの価格",
+      "href": "/ranking/baby-diaper-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:baby-diaper-price",
       "kind": "ranking",
       "key": "baby-diaper-price",
@@ -242,12 +250,68 @@
       "published": true
     },
     {
+      "id": "ranking:ballpoint-pen-former-spec-price",
+      "kind": "ranking",
+      "key": "ballpoint-pen-former-spec-price",
+      "title": "ボールペンの価格",
+      "href": "/ranking/ballpoint-pen-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:ballpoint-pen-price",
       "kind": "ranking",
       "key": "ballpoint-pen-price",
       "title": "ボールペンの価格",
       "href": "/ranking/ballpoint-pen-price",
       "published": true
+    },
+    {
+      "id": "ranking:bamboo-charcoal-entity-count",
+      "kind": "ranking",
+      "key": "bamboo-charcoal-entity-count",
+      "title": "竹炭の生産者の数",
+      "href": "/ranking/bamboo-charcoal-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-charcoal-kiln-count",
+      "kind": "ranking",
+      "key": "bamboo-charcoal-kiln-count",
+      "title": "竹炭の窯の数",
+      "href": "/ranking/bamboo-charcoal-kiln-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-charcoal-production",
+      "kind": "ranking",
+      "key": "bamboo-charcoal-production",
+      "title": "竹炭の生産量",
+      "href": "/ranking/bamboo-charcoal-production",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-charcoal-worker-count",
+      "kind": "ranking",
+      "key": "bamboo-charcoal-worker-count",
+      "title": "竹炭を作る人の数",
+      "href": "/ranking/bamboo-charcoal-worker-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-forest-area",
+      "kind": "ranking",
+      "key": "bamboo-forest-area",
+      "title": "竹林の面積",
+      "href": "/ranking/bamboo-forest-area",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-forest-share",
+      "kind": "ranking",
+      "key": "bamboo-forest-share",
+      "title": "森林のうち竹林の割合",
+      "href": "/ranking/bamboo-forest-share",
+      "published": false
     },
     {
       "id": "ranking:bamboo-production",
@@ -296,6 +360,30 @@
       "title": "たけのこの市場出荷量",
       "href": "/ranking/bamboo-shoot-wholesale-market-shipment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:bamboo-vinegar-liquid-entity-count",
+      "kind": "ranking",
+      "key": "bamboo-vinegar-liquid-entity-count",
+      "title": "竹酢液の生産者の数",
+      "href": "/ranking/bamboo-vinegar-liquid-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-vinegar-liquid-producer-count",
+      "kind": "ranking",
+      "key": "bamboo-vinegar-liquid-producer-count",
+      "title": "竹酢液を作る人の数",
+      "href": "/ranking/bamboo-vinegar-liquid-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bamboo-vinegar-liquid-production",
+      "kind": "ranking",
+      "key": "bamboo-vinegar-liquid-production",
+      "title": "竹酢液の生産量",
+      "href": "/ranking/bamboo-vinegar-liquid-production",
+      "published": false
     },
     {
       "id": "ranking:banana-consumption-expenditure",
@@ -626,12 +714,28 @@
       "published": true
     },
     {
+      "id": "ranking:bath-additive-former-spec-price",
+      "kind": "ranking",
+      "key": "bath-additive-former-spec-price",
+      "title": "入浴剤の価格",
+      "href": "/ranking/bath-additive-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:bath-additive-price",
       "kind": "ranking",
       "key": "bath-additive-price",
       "title": "入浴剤の価格",
       "href": "/ranking/bath-additive-price",
       "published": true
+    },
+    {
+      "id": "ranking:bath-mat-former-spec-price",
+      "kind": "ranking",
+      "key": "bath-mat-former-spec-price",
+      "title": "バスマットの価格",
+      "href": "/ranking/bath-mat-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:bath-mat-price",
@@ -848,6 +952,14 @@
       "title": "もやし消費量",
       "href": "/ranking/bean-sprouts-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:bean-sprouts-former-spec-price",
+      "kind": "ranking",
+      "key": "bean-sprouts-former-spec-price",
+      "title": "もやしの価格",
+      "href": "/ranking/bean-sprouts-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:bean-sprouts-price",
@@ -1400,6 +1512,14 @@
       "title": "肉用に飼うホルスタインなどの牛の頭数",
       "href": "/ranking/beef-holstein-cattle-count",
       "published": true
+    },
+    {
+      "id": "ranking:beef-imported-former-spec-price",
+      "kind": "ranking",
+      "key": "beef-imported-former-spec-price",
+      "title": "輸入牛肉の価格",
+      "href": "/ranking/beef-imported-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:beef-imported-price",
@@ -2266,6 +2386,38 @@
       "published": true
     },
     {
+      "id": "ranking:black-charcoal-entity-count",
+      "kind": "ranking",
+      "key": "black-charcoal-entity-count",
+      "title": "黒炭の生産者の数",
+      "href": "/ranking/black-charcoal-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:black-charcoal-kiln-count",
+      "kind": "ranking",
+      "key": "black-charcoal-kiln-count",
+      "title": "黒炭の窯の数",
+      "href": "/ranking/black-charcoal-kiln-count",
+      "published": false
+    },
+    {
+      "id": "ranking:black-charcoal-production",
+      "kind": "ranking",
+      "key": "black-charcoal-production",
+      "title": "黒炭の生産量",
+      "href": "/ranking/black-charcoal-production",
+      "published": false
+    },
+    {
+      "id": "ranking:black-charcoal-worker-count",
+      "kind": "ranking",
+      "key": "black-charcoal-worker-count",
+      "title": "黒炭を作る人の数",
+      "href": "/ranking/black-charcoal-worker-count",
+      "published": false
+    },
+    {
       "id": "ranking:black-sea-bream-fishery-output-value",
       "kind": "ranking",
       "key": "black-sea-bream-fishery-output-value",
@@ -2296,6 +2448,14 @@
       "title": "黒大豆の10a当たり収量",
       "href": "/ranking/black-soybean-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:black-tea-bag-former-spec-price",
+      "kind": "ranking",
+      "key": "black-tea-bag-former-spec-price",
+      "title": "紅茶ティーバッグの価格",
+      "href": "/ranking/black-tea-bag-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:black-tea-bag-price",
@@ -2578,6 +2738,14 @@
       "published": true
     },
     {
+      "id": "ranking:body-soap-refill-former-spec-price",
+      "kind": "ranking",
+      "key": "body-soap-refill-former-spec-price",
+      "title": "ボディーソープの価格",
+      "href": "/ranking/body-soap-refill-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:body-soap-refill-price",
       "kind": "ranking",
       "key": "body-soap-refill-price",
@@ -2608,6 +2776,30 @@
       "title": "煮干し品の生産量",
       "href": "/ranking/boiled-dried-seafood-production",
       "published": true
+    },
+    {
+      "id": "ranking:boiled-udon-former-spec-2-price",
+      "kind": "ranking",
+      "key": "boiled-udon-former-spec-2-price",
+      "title": "ゆでうどんの価格",
+      "href": "/ranking/boiled-udon-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:boiled-udon-former-spec-3-price",
+      "kind": "ranking",
+      "key": "boiled-udon-former-spec-3-price",
+      "title": "ゆでうどんの価格",
+      "href": "/ranking/boiled-udon-former-spec-3-price",
+      "published": false
+    },
+    {
+      "id": "ranking:boiled-udon-former-spec-price",
+      "kind": "ranking",
+      "key": "boiled-udon-former-spec-price",
+      "title": "ゆでうどんの価格",
+      "href": "/ranking/boiled-udon-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:boiled-udon-price",
@@ -2760,6 +2952,14 @@
       "title": "かつお消費量",
       "href": "/ranking/bonito-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:bonito-dashi-seasoning-former-spec-price",
+      "kind": "ranking",
+      "key": "bonito-dashi-seasoning-former-spec-price",
+      "title": "かつお風味調味料の価格",
+      "href": "/ranking/bonito-dashi-seasoning-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:bonito-dashi-seasoning-price",
@@ -3106,12 +3306,44 @@
       "published": true
     },
     {
+      "id": "ranking:bottled-coffee-former-spec-price",
+      "kind": "ranking",
+      "key": "bottled-coffee-former-spec-price",
+      "title": "ペットボトルコーヒーの価格",
+      "href": "/ranking/bottled-coffee-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:bottled-coffee-price",
       "kind": "ranking",
       "key": "bottled-coffee-price",
       "title": "ペットボトルコーヒーの価格",
       "href": "/ranking/bottled-coffee-price",
       "published": true
+    },
+    {
+      "id": "ranking:bottled-green-tea-former-spec-2-price",
+      "kind": "ranking",
+      "key": "bottled-green-tea-former-spec-2-price",
+      "title": "緑茶飲料の価格",
+      "href": "/ranking/bottled-green-tea-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bottled-green-tea-former-spec-3-price",
+      "kind": "ranking",
+      "key": "bottled-green-tea-former-spec-3-price",
+      "title": "緑茶飲料の価格",
+      "href": "/ranking/bottled-green-tea-former-spec-3-price",
+      "published": false
+    },
+    {
+      "id": "ranking:bottled-green-tea-former-spec-price",
+      "kind": "ranking",
+      "key": "bottled-green-tea-former-spec-price",
+      "title": "緑茶飲料の価格",
+      "href": "/ranking/bottled-green-tea-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:bottled-green-tea-price",
@@ -3272,6 +3504,14 @@
       "title": "男の子用ズボンの価格",
       "href": "/ranking/boys-trousers-price",
       "published": true
+    },
+    {
+      "id": "ranking:boys-underwear-former-spec-price",
+      "kind": "ranking",
+      "key": "boys-underwear-former-spec-price",
+      "title": "子供用下着（男児用半袖シャツ）の価格",
+      "href": "/ranking/boys-underwear-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:boys-underwear-price",
@@ -3506,6 +3746,22 @@
       "published": true
     },
     {
+      "id": "ranking:breast-cancer-detailed-exam-need-rate",
+      "kind": "ranking",
+      "key": "breast-cancer-detailed-exam-need-rate",
+      "title": "乳がん検診(マンモグラフィ)で要精密検査となった人の割合",
+      "href": "/ranking/breast-cancer-detailed-exam-need-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:breast-cancer-detailed-exam-visit-rate",
+      "kind": "ranking",
+      "key": "breast-cancer-detailed-exam-visit-rate",
+      "title": "乳がん検診(マンモグラフィ)の後に精密検査を受けた人の割合",
+      "href": "/ranking/breast-cancer-detailed-exam-visit-rate",
+      "published": false
+    },
+    {
       "id": "ranking:breast-cancer-patient-count",
       "kind": "ranking",
       "key": "breast-cancer-patient-count",
@@ -3696,6 +3952,14 @@
       "title": "放送受信料消費支出額",
       "href": "/ranking/broadcasting-fees-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:broadleaf-timber-output-value",
+      "kind": "ranking",
+      "key": "broadleaf-timber-output-value",
+      "title": "広葉樹の木材産出額",
+      "href": "/ranking/broadleaf-timber-output-value",
+      "published": false
     },
     {
       "id": "ranking:broccoli-agricultural-output-value",
@@ -3960,6 +4224,14 @@
       "title": "寺などの仏教系の宗教団体の収入額",
       "href": "/ranking/buddhist-religion-revenue",
       "published": true
+    },
+    {
+      "id": "ranking:buddhist-teacher-count",
+      "kind": "ranking",
+      "key": "buddhist-teacher-count",
+      "title": "仏教系の宗教教師の数",
+      "href": "/ranking/buddhist-teacher-count",
+      "published": false
     },
     {
       "id": "ranking:budget-lodging-room-occupancy-rate",
@@ -4624,6 +4896,22 @@
       "title": "いじめの解消率",
       "href": "/ranking/bullying-resolved-share",
       "published": true
+    },
+    {
+      "id": "ranking:bunashimeji-producer-count",
+      "kind": "ranking",
+      "key": "bunashimeji-producer-count",
+      "title": "ぶなしめじの生産者の数",
+      "href": "/ranking/bunashimeji-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:bunashimeji-production",
+      "kind": "ranking",
+      "key": "bunashimeji-production",
+      "title": "ぶなしめじの生産量",
+      "href": "/ranking/bunashimeji-production",
+      "published": false
     },
     {
       "id": "ranking:bungo-ume-harvest-volume",

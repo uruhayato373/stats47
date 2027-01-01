@@ -26,10 +26,7 @@ export const periwinkleBeddingPlantShipment: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2004,
-    "to": 2004
-  },
+  "years": {"years": [2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

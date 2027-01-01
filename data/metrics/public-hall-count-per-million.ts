@@ -23,6 +23,8 @@ export const publicHallCountPerMillion: MetricConfig = {
     "years": [
       1975,
       1978,
+      1979,
+      1980,
       1981,
       1982,
       1983,
@@ -47,8 +49,8 @@ export const publicHallCountPerMillion: MetricConfig = {
       2011,
       2015,
       2018,
-      2021,
-    ],
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

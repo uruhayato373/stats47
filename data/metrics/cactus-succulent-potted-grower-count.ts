@@ -49,16 +49,7 @@ export const cactusSucculentPottedGrowerCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1991,
-      1994,
-      1997,
-      2002,
-      2003,
-      2004
-    ]
-  },
+  "years": {"years": [1991, 1994, 1997, 2002, 2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

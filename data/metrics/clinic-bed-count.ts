@@ -26,8 +26,8 @@ export const clinicBedCount: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2023,
+    "from": 1975,
+    "to": 2023
   },
   "yearFormat": "calendar",
   "visualization": {

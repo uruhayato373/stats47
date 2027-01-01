@@ -49,10 +49,7 @@ export const petuniaBeddingPlantArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 1999,
-    "to": 2004
-  },
+  "years": {"years": [1999, 2000, 2001, 2002, 2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

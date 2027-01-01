@@ -2,7 +2,7 @@ import type { AuthoredPresentation, Denominator, DenominatorKind, MetricPresenta
 import type { CategoryKey } from './category-keys.generated';
 
 /** 地域のコードを都道府県コードへそろえる方式。主出典 (`EstatSource.areaRemap`) と補完の表 (`SupplementalSource.areaRemap`) が使う */
-export const AREA_REMAPS = ['kakei-capital-city', 'capital-city-code', 'single-prefecture-region', 'prefecture-code-offset-2'] as const;
+export const AREA_REMAPS = ['kakei-capital-city', 'capital-city-code', 'single-prefecture-region', 'prefecture-code-offset-2', 'rice-cost-2016-order'] as const;
 export type AreaRemap = (typeof AREA_REMAPS)[number];
 export const isAreaRemap = (value: unknown): value is AreaRemap => AREA_REMAPS.some((remap) => remap === value);
 
@@ -110,9 +110,11 @@ export interface EstatSource {
    *
    * 欠測メンバーは 0 として扱う (その県にその区分が無いだけ)。
    * ただし**全メンバーが欠測なら合算せず欠測**にする (0 を捏造しない)。
+   *
+   * `area` は、県が分類軸にあり地域の軸に別の区分 (青果物卸売市場調査の市場の所在都市) が入った表だけに使う。
    */
   axisSum?: {
-    axis: EstatCategoryAxis;
+    axis: EstatCategoryAxis | 'area';
     codes: readonly string[];
   };
   /**
@@ -165,15 +167,22 @@ export interface EstatSource {
         scheme: 'seq-pref' | 'name';
         /**
          * 表が対象とする県の範囲。`coastal` は海面漁業統計のように海のない 8 県の行を持たない表で、
-         * その 8 県ちょうどが欠けることを許す (それ以外の欠けは従来どおり fail)。未指定は 47 県。
+         * その 8 県ちょうどが欠けることを許す。`except-okinawa` は沖縄県だけが無い表 (内水面の漁協・本土復帰前)。
+         * `{ missing: ["東京都", "沖縄県"] }` は名指しした県だけが無い表 (米の生産費など、対象のいない県の行が無い表)。
+         * それ以外の欠けは従来どおり fail。未指定は 47 県。
          */
-        coverage?: 'coastal';
+        coverage?: 'coastal' | 'except-okinawa' | { missing: readonly string[] };
         /**
-         * 時間軸の無い表の調査年に足す年数。農林業センサスの表は「令和２年_…」「平成27年_…」のように
+         * 調査年に足す年数。農林業センサスの表は「令和２年_…」「平成27年_…」のように
          * 前回の値を別の項目として並べるので、前回の項目を選ぶときに `-5` を書いて前回の年にする。
-         * 時間軸のある表に書くと取り込みを失敗させる。
+         * 時間軸の無い表か、時間軸が 1 時点だけの表に書ける。2 時点以上ある表に書くと取り込みを失敗させる。
          */
         yearOffset?: number;
+        /**
+         * 産業と県を 1 つの軸に縦に並べた表 (企業活動基本調査の `総合計　01　北海道`・`製造業　01　北海道`) で使う産業の見出し。
+         * この見出しで始まる行だけを県の行として読む。`scheme: 'name'` のときだけ書ける。
+         */
+        rowGroup?: string;
       }
     | { axis: EstatCategoryAxis; scheme: 'seq-municipality' }
     | { axis: EstatCategoryAxis | 'area'; scheme: 'bureau' }
@@ -191,6 +200,8 @@ export interface EstatSource {
    * 県 1 つだけの地方の行を県の値として採る。経済産業局の管区・集落営農実態調査の全国農業地域・土地基本調査の北海道ブロックも同じ。年や品目によって県の行もある表では、県の行の数値を優先する。
    *
    * `prefecture-code-offset-2`: 県コードが一律に 2 つずれた表 (工業統計調査 2017〜2020 年の産業編。03000 = 北海道、49000 = 沖縄) を正しいコードへ戻す。
+   *
+   * `rice-cost-2016-order`: 米生産費の 2016 年の表だけ、茨城〜福井の 10 県の値が原典の並び (新潟・富山・石川・福井・茨城…) のまま県コードの順に置かれているのを、正しい県へ戻す。
    */
   areaRemap?: Exclude<AreaRemap, 'kakei-capital-city'>;
   /**
@@ -242,7 +253,7 @@ export interface CompoundNameAreaAxis {
   scheme: 'compound-name';
   /** 名称の区切り文字 (例 `_`) */
   separator: string;
-  /** 区切った各部分の役割を先頭から順に。`time`・`area`・`class` はちょうど 1 つずつ必須 */
+  /** 区切った各部分の役割を先頭から順に。`area`・`class` は必須。`time` の無い名称 (年が別の軸にある) は表の調査年を使う */
   fields: readonly CompoundNameField[];
   /** 残す分類コード (例 産業 `00`=製造業計)。他の分類の行は落とす */
   classCode: string;
@@ -364,7 +375,7 @@ export type CalculationFormula =
  */
 export type EstatSupplementSource = Pick<
   EstatSource,
-  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'areaTables' | 'axisSum' | 'axisRatio' | 'timeScope' | 'displayName' | 'url'
+  'kind' | 'statsDataId' | 'cdCat01' | 'cdCat02' | 'cdCat03' | 'cdCat04' | 'cdCat05' | 'cdCat06' | 'cdCat07' | 'cdCat08' | 'cdCat09' | 'cdArea' | 'cdTab' | 'areaAxis' | 'areaTables' | 'axisSum' | 'axisRatio' | 'tabCombination' | 'timeScope' | 'displayName' | 'url'
 >;
 
 /**
@@ -393,6 +404,11 @@ export interface SupplementalSource {
    * 補完の表だけ原単位が違うとき (主は千円・補完は円など) に宣言する。
    */
   valueScale?: number;
+  /**
+   * 補完の表の値の書き方。`"hours-minutes"` は「7.45」が 7 時間 45 分を表す表
+   * (社会生活基本調査の 1986〜2001 年)。取り込みで分 (7×60+45=465) へ直す。`valueScale` とは同時に使えない。
+   */
+  valueNotation?: 'hours-minutes';
   /**
    * この補完を当てる対象。未宣言なら都道府県と市区町村の両方。
    * 市区町村も持つ指標で、補完の表が都道府県の値しか持たないときは `['prefecture']` にする

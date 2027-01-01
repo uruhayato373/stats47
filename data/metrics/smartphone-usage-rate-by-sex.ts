@@ -9,7 +9,7 @@ export const smartphoneUsageRateBySex: MetricConfig = {
   "source": {
     "kind": "estat",
     "statsDataId": "0003457311",
-    "cdCat03": "0",
+    "cdCat03": "2",
     "cdCat04": "00",
     "cdCat05": "15",
     "cdCat01": "1",
@@ -29,7 +29,7 @@ export const smartphoneUsageRateBySex: MetricConfig = {
         "cdCat05": "00",
         "cdCat06": "H0915",
         "cdCat01": "1",
-        "cdCat04": "0",
+        "cdCat04": "2",
         "areaAxis": {
           "axis": "cat02",
           "scheme": "name"

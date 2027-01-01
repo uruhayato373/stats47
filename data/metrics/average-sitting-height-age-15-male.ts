@@ -213,6 +213,71 @@ export const averageSittingHeightAge15Male: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003039241"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039576",
+        "cdTab": "0000010",
+        "cdCat01": "20",
+        "cdCat02": "110",
+        "cdCat03": "0000030",
+        "cdCat04": "0000010",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039576"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037789",
+        "cdTab": "0000010",
+        "cdCat01": "20",
+        "cdCat02": "110",
+        "cdCat03": "0000030",
+        "cdCat04": "0000010",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037789"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037798",
+        "cdTab": "0000010",
+        "cdCat01": "20",
+        "cdCat02": "110",
+        "cdCat03": "0000030",
+        "cdCat04": "0000010",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037798"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017554",
+        "cdCat01": "050",
+        "cdCat02": "110",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017554"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -223,24 +288,8 @@ export const averageSittingHeightAge15Male: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      1996,
-      1997,
-      1998,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2005,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015
-    ]
+    "from": 1996,
+    "to": 2015
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -27,7 +27,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0002066123",
-        "cdCat02": "1002",
+        "cdCat02": "1004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -44,7 +44,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001995481",
-        "cdCat02": "1002",
+        "cdCat02": "1004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -61,7 +61,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001899313",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -78,7 +78,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001875397",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -95,7 +95,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0001874750",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -112,7 +112,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003275292",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"
@@ -129,7 +129,7 @@ export const wagyuSlaughterCount: MetricConfig = {
       "source": {
         "kind": "estat",
         "statsDataId": "0003215900",
-        "cdCat02": "002",
+        "cdCat02": "004",
         "areaAxis": {
           "axis": "cat01",
           "scheme": "name"

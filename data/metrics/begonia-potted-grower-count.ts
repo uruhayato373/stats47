@@ -52,17 +52,7 @@ export const begoniaPottedGrowerCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1997,
-      2004
-    ]
-  },
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

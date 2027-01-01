@@ -18,8 +18,8 @@ export const partTimeEmploymentRateRegular: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 1978,
-    "to": 2021,
+    "from": 1975,
+    "to": 2021
   },
   "yearFormat": "fiscal",
   "visualization": {

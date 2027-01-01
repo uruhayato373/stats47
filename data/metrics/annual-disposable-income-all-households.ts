@@ -6,7 +6,7 @@ export const annualDisposableIncomeAllHouseholds: MetricConfig = {
   "title": "世帯の年間の手取り収入（可処分所得）",
   "subtitle": "単身世帯を含む・1世帯当たり",
   "description": "全国家計構造調査で、単身を含むすべての世帯の年間可処分所得（収入から税や社会保険料などを引いた額）（1世帯当たりの平均）。",
-  "note": "1世帯当たりの平均で、受け取りのない世帯も含めて割っている。世帯の人数や年齢の違いが額に表れる。標本調査。",
+  "note": "1世帯当たりの平均で、受け取りのない世帯も含めて割っている。世帯の人数や年齢の違いが額に表れる。標本調査。2014年は前の調査（全国消費実態調査）と同じ算定方法の値で、2019年からとは計算の仕方が少し違う。",
   "unit": "千円",
   "category": "economy",
   "source": {
@@ -38,12 +38,7 @@ export const annualDisposableIncomeAllHouseholds: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2019,
-      2024
-    ]
-  },
+  "years": {"years": [2019, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

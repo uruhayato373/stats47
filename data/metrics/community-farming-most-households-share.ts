@@ -224,32 +224,60 @@ export const communityFarmingMostHouseholdsShare: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365849",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "210",
+            "220",
+            "250"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365849"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365849",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "210",
+            "220",
+            "250"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365849"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "years": [
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024
-    ]
+    "from": 2005,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

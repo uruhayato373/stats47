@@ -5,7 +5,7 @@ export const privateTutoringOtherLessonBusinessEmployeeCount: MetricConfig = {
   "key": "private-tutoring-other-lesson-business-employee-count",
   "title": "家庭教師などその他の教室の従業者数",
   "description": "教養・技能教授業の事業所のうち、主な事業の形が家庭教師などその他の教室である事業所で働く人の数。",
-  "note": "対象は教室を主な業務にしている事業所。",
+  "note": "対象は教室を主な業務にしている事業所。2012年・2016年は経済センサス‐活動調査の値。",
   "unit": "人",
   "category": "educationsports",
   "source": {
@@ -130,6 +130,35 @@ export const privateTutoringOtherLessonBusinessEmployeeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003082339"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094837",
+        "cdTab": "812",
+        "cdCat01": "19790",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094837"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003215421",
+        "cdTab": "812",
+        "cdCat01": "0000",
+        "cdCat02": "17540",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003215421"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -143,9 +172,11 @@ export const privateTutoringOtherLessonBusinessEmployeeCount: MetricConfig = {
     "years": [
       2009,
       2010,
+      2012,
       2013,
       2014,
       2015,
+      2016,
       2017,
       2018
     ]

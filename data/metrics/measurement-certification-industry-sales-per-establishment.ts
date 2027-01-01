@@ -72,6 +72,57 @@ export const measurementCertificationIndustrySalesPerEstablishment: MetricConfig
         "url": "https://www.e-stat.go.jp/dbview?sid=0003112963"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003082098",
+        "cdCat01": "0013000",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003082098"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003132678",
+        "cdCat01": "0013000",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003132678"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014818",
+        "cdCat01": "040030",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014818"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -83,7 +134,10 @@ export const measurementCertificationIndustrySalesPerEstablishment: MetricConfig
   ],
   "years": {
     "years": [
+      2007,
+      2010,
       2013,
+      2014,
       2015,
       2017,
       2018

@@ -17,6 +17,44 @@ export const japanesePearNijisseikiShipmentVolume: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003313861"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1973,
+        1974,
+        1975,
+        1976,
+        1977,
+        1978,
+        1979,
+        1980,
+        1981,
+        1982,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1990,
+        1991,
+        1992,
+        1993,
+        1994,
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313875",
+        "cdCat01": "170",
+        "cdCat02": "0500",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313875"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -27,8 +65,32 @@ export const japanesePearNijisseikiShipmentVolume: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2004,
-    "to": 2004
+    "years": [
+      1973,
+      1974,
+      1975,
+      1976,
+      1977,
+      1978,
+      1979,
+      1980,
+      1981,
+      1982,
+      1983,
+      1984,
+      1985,
+      1986,
+      1987,
+      1988,
+      1989,
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1997,
+      2004
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

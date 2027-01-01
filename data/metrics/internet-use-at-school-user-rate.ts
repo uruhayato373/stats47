@@ -29,15 +29,7 @@ export const internetUseAtSchoolUserRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2011,
-      2012,
-      2013,
-      2015,
-      2016
-    ]
-  },
+  "years": {"years": [2011, 2012, 2013, 2015, 2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

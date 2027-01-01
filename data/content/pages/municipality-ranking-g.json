@@ -2,6 +2,22 @@
   "version": 1,
   "pages": [
     {
+      "id": "municipality-ranking:game-arcade-establishments",
+      "kind": "municipality-ranking",
+      "key": "game-arcade-establishments",
+      "title": "ゲームセンターの数の市区町村ランキング",
+      "href": "/municipalities/ranking/game-arcade-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:game-arcade-workers",
+      "kind": "municipality-ranking",
+      "key": "game-arcade-workers",
+      "title": "ゲームセンターで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/game-arcade-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:game-goods-retail-goods-seller-count",
       "kind": "municipality-ranking",
       "key": "game-goods-retail-goods-seller-count",
@@ -55,6 +71,14 @@
       "key": "gas-supply-employee-count",
       "title": "都市ガス業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/gas-supply-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:gas-supply-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "gas-supply-establishment-count",
+      "title": "都市ガス業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/gas-supply-establishment-count",
       "published": false
     },
     {
@@ -114,6 +138,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:general-clerk-count",
+      "kind": "municipality-ranking",
+      "key": "general-clerk-count",
+      "title": "一般事務員の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-clerk-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-clinic-count",
       "kind": "municipality-ranking",
       "key": "general-clinic-count",
@@ -151,6 +183,46 @@
       "key": "general-construction-establishment-count",
       "title": "土木・建築などの総合工事業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/general-construction-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-engine-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "general-engine-wholesale-goods-seller-count",
+      "title": "汎用エンジンを扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-engine-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-food-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "general-food-store-establishments",
+      "title": "食料品スーパーなど総合的な食料品店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-food-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-food-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "general-food-store-floor-area",
+      "title": "食料品スーパーなど総合的な食料品店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/general-food-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-food-store-sales",
+      "kind": "municipality-ranking",
+      "key": "general-food-store-sales",
+      "title": "食料品スーパーなど総合的な食料品店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-food-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-food-store-workers",
+      "kind": "municipality-ranking",
+      "key": "general-food-store-workers",
+      "title": "食料品スーパーなど総合的な食料品店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-food-store-workers",
       "published": false
     },
     {
@@ -210,6 +282,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:general-households",
+      "kind": "municipality-ranking",
+      "key": "general-households",
+      "title": "一般世帯数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-households",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-households-in-dwellings",
       "kind": "municipality-ranking",
       "key": "general-households-in-dwellings",
@@ -266,12 +346,44 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:general-merchandise-retail-floor-area",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-retail-floor-area",
+      "title": "各種商品小売業売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-retail-floor-area",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:general-merchandise-store-count",
       "kind": "municipality-ranking",
       "key": "general-merchandise-store-count",
       "title": "各種商品小売店数の市区町村ランキング",
       "href": "/municipalities/ranking/general-merchandise-store-count",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:general-merchandise-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-wholesale-establishments",
+      "title": "総合商社などさまざまな商品の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-merchandise-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-wholesale-sales",
+      "title": "総合商社などさまざまな商品の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:general-merchandise-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "general-merchandise-wholesale-workers",
+      "title": "総合商社などさまざまな商品の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/general-merchandise-wholesale-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:general-rental-leasing-employee-count",
@@ -354,12 +466,36 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:glass-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "glass-manufacturing-establishment-count",
+      "title": "ガラス・ガラス製品製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/glass-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:golf-course-business-workers",
+      "kind": "municipality-ranking",
+      "key": "golf-course-business-workers",
+      "title": "ゴルフ場で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/golf-course-business-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:golf-course-tax-grant-municipal",
       "kind": "municipality-ranking",
       "key": "golf-course-tax-grant-municipal",
       "title": "ゴルフ場利用税交付金の市区町村ランキング",
       "href": "/municipalities/ranking/golf-course-tax-grant-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:golf-range-business-workers",
+      "kind": "municipality-ranking",
+      "key": "golf-range-business-workers",
+      "title": "ゴルフ練習場で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/golf-range-business-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:goods-rental-leasing-employee-count",
@@ -386,11 +522,27 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:government-manager-worker-count",
+      "kind": "municipality-ranking",
+      "key": "government-manager-worker-count",
+      "title": "議員・首長や管理職の公務員の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/government-manager-worker-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:grain-milling-employee-count",
       "kind": "municipality-ranking",
       "key": "grain-milling-employee-count",
       "title": "精米・製粉業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/grain-milling-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:grain-milling-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "grain-milling-establishment-count",
+      "title": "精米・製粉業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/grain-milling-establishment-count",
       "published": false
     },
     {
@@ -423,6 +575,38 @@
       "key": "green-pepper-growing-farm-entity-count",
       "title": "ピーマンを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/green-pepper-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:greengrocer-fruit-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "greengrocer-fruit-store-establishments",
+      "title": "八百屋・果物店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/greengrocer-fruit-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:greengrocer-fruit-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "greengrocer-fruit-store-floor-area",
+      "title": "八百屋・果物店の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/greengrocer-fruit-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:greengrocer-fruit-store-sales",
+      "kind": "municipality-ranking",
+      "key": "greengrocer-fruit-store-sales",
+      "title": "八百屋・果物店の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/greengrocer-fruit-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:greengrocer-fruit-store-workers",
+      "kind": "municipality-ranking",
+      "key": "greengrocer-fruit-store-workers",
+      "title": "八百屋・果物店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/greengrocer-fruit-store-workers",
       "published": false
     },
     {

@@ -264,6 +264,21 @@ export function rescaleSupplementValues(
 }
 
 /**
+ * 「時間.分」で書かれた値 (7.45 = 7 時間 45 分) を分へ直す。小数部は 60 進なので倍率では直せない。
+ * 分が 60 以上の値は書き方が違う表なので止める。非数 (秘匿など) はそのまま。
+ */
+export function hoursMinutesToMinutes(values: readonly EstatValue[]): EstatValue[] {
+  return values.map((v) => {
+    const n = parseEstatValue(v.$);
+    if (n === null) return v;
+    const hundredths = Math.round(n * 100);
+    const minutes = hundredths % 100;
+    if (n < 0 || minutes >= 60) throw new Error(`「時間.分」として読めない値: ${v.$}`);
+    return { ...v, $: String(((hundredths - minutes) / 100) * 60 + minutes) };
+  });
+}
+
+/**
  * 公開中の観測値から、`retained-published` の補完の年の行を e-Stat の値の形で読む。
  * 読めないまま進むとその年を消して上げることになるので、URL の未設定・404 以外の失敗は止める。
  * 404 (まだ公開していない指標) とその年の行が無いときは空を返す (取り込みが先に走っていない状態)。
@@ -321,12 +336,17 @@ export async function applySupplements(
         return { years: s.years, values, raw: { totalNumber: values.length, toNumber: values.length }, sources: [] };
       }
       const estatSource = s.source;
+      if (s.valueNotation && (s.valueScale !== undefined || (primaryScale !== undefined && primaryScale !== 1))) {
+        throw new Error(`${config.key}: valueNotation は valueScale と同時に使えない`);
+      }
       const cacheKey = JSON.stringify(estatSource);
       if (!cache.has(cacheKey)) cache.set(cacheKey, fetchEstatData(appId, { ...estatSource }));
       const result = await cache.get(cacheKey)!;
       return {
         years: s.years,
-        values: rescaleSupplementValues(remapSupplementAreas(result.values, s.areaRemap), s.valueScale, primaryScale),
+        values: s.valueNotation === "hours-minutes"
+          ? hoursMinutesToMinutes(remapSupplementAreas(result.values, s.areaRemap))
+          : rescaleSupplementValues(remapSupplementAreas(result.values, s.areaRemap), s.valueScale, primaryScale),
         raw: result.raw,
         sources: result.sources,
       };

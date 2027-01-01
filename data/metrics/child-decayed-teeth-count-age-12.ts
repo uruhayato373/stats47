@@ -86,6 +86,72 @@ export const childDecayedTeethCountAge12: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003069084"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039923",
+        "cdCat01": "10",
+        "cdCat02": "80",
+        "cdCat03": "10",
+        "cdCat04": "0000010",
+        "cdTab": "0000070",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039923"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039914",
+        "cdCat01": "10",
+        "cdCat02": "80",
+        "cdCat03": "10",
+        "cdCat04": "0000010",
+        "cdTab": "0000070",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039914"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039925",
+        "cdCat01": "10",
+        "cdCat02": "80",
+        "cdCat03": "10",
+        "cdCat04": "0000010",
+        "cdTab": "0000070",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039925"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017070",
+        "cdCat01": "80",
+        "cdCat02": "10",
+        "cdCat03": "10",
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017070"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -93,6 +159,10 @@ export const childDecayedTeethCountAge12: MetricConfig = {
   ],
   "years": {
     "years": [
+      2006,
+      2007,
+      2008,
+      2009,
       2010,
       2011,
       2012,

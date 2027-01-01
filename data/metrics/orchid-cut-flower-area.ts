@@ -97,6 +97,29 @@ export const orchidCutFlowerArea: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        1990,
+        1991,
+        1992,
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313722",
+        "cdCat01": "100",
+        "cdCat02": "110",
+        "cdCat03": "210",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313722"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 100
     }
   ],
   "seriesEnd": {
@@ -108,8 +131,12 @@ export const orchidCutFlowerArea: MetricConfig = {
   ],
   "years": {
     "years": [
+      1990,
+      1991,
+      1992,
       1993,
       1994,
+      1997,
       1999,
       2000,
       2001,

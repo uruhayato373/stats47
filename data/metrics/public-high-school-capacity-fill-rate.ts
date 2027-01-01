@@ -119,6 +119,98 @@ export const publicHighSchoolCapacityFillRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003060070"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065599",
+        "cdTab": "0000000400",
+        "cdCat01": "02000",
+        "cdCat02": "020",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000004000"
+          ],
+          "denominatorCodes": [
+            "0000000010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065599"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003018476",
+        "cdCat01": "030",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "180"
+          ],
+          "denominatorCodes": [
+            "140"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003018476"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003020836",
+        "cdCat01": "030",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "180"
+          ],
+          "denominatorCodes": [
+            "140"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003020836"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003016996",
+        "cdCat01": "0000000020",
+        "cdCat02": "0000000020",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000003000"
+          ],
+          "denominatorCodes": [
+            "0000001000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003016996"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -132,6 +224,11 @@ export const publicHighSchoolCapacityFillRate: MetricConfig = {
     "years": [
       2006,
       2007,
+      2008,
+      2009,
+      2010,
+      2011,
+      2012,
       2013,
       2014,
       2016

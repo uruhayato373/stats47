@@ -39,13 +39,14 @@ export const judoTherapistCount: MetricConfig = {
       2004,
       2006,
       2008,
+      2010,
       2012,
       2014,
       2016,
       2018,
       2020,
-      2022,
-    ],
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

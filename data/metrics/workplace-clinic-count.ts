@@ -5,7 +5,7 @@ export const workplaceClinicCount: MetricConfig = {
   "key": "workplace-clinic-count",
   "title": "事業所の中にある診療所の数",
   "description": "会社などの事業所の中に設けられた一般診療所の数。",
-  "note": "一般診療所の所在地で数える。3年に1度の詳しい調査（2020年）の値。",
+  "note": "一般診療所の所在地で数える。3年に1度の詳しい調査の値。",
   "unit": "施設",
   "category": "socialsecurity",
   "source": {
@@ -40,6 +40,81 @@ export const workplaceClinicCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003300586"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124675",
+        "cdCat02": "12",
+        "cdTab": "8",
+        "cdCat01": "1,23,30,40,45,54,59,67,77,84,95,106,116,130,142,150,155,160,165,170,181,187,196,209,214,222,229,238,249,255,263,267,275,281,289,298,302,308,315,320,334,340,349,361,368,376,386",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124675"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003074552",
+        "cdCat01": "12",
+        "cdTab": "8",
+        "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,108,118,132,144,152,157,162,167,172,183,189,198,211,216,224,231,240,251,257,265,269,277,283,291,300,307,313,320,325,339,345,354,366,373,381,391",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003074552"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003026909",
+        "cdCat01": "12",
+        "cdTab": "8",
+        "cdCat02": "1,23,30,40,48,57,62,70,80,86,97,107,117,131,143,151,156,161,166,171,182,188,197,209,214,222,229,238,249,255,263,267,275,281,289,298,305,311,318,323,337,343,353,365,372,380,390",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003026909"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004024895",
+        "cdTab": "8",
+        "cdCat01": "3",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004024895"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -47,8 +122,12 @@ export const workplaceClinicCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
+      2011,
+      2014,
       2017,
-      2020
+      2020,
+      2023
     ]
   },
   "yearFormat": "calendar",

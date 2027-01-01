@@ -17,12 +17,80 @@ export const workersPerEstablishmentMedicalWelfare: MetricConfig = {
     "displayName": "経済センサス-活動調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004006340"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218722",
+        "cdCat01": "000",
+        "cdCat02": "17570",
+        "cdTab": "929",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218722"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090193",
+        "cdCat01": "000",
+        "cdCat02": "19840",
+        "axisRatio": {
+          "axis": "tab",
+          "numeratorCodes": [
+            "817"
+          ],
+          "denominatorCodes": [
+            "811"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090193"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01,
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003218722",
+        "cdCat01": "000",
+        "cdCat02": "17570",
+        "cdTab": "929",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218722"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      2012,
+      2016,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

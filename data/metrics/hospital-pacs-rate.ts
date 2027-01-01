@@ -5,7 +5,7 @@ export const hospitalPacsRate: MetricConfig = {
   "key": "hospital-pacs-rate",
   "title": "医用画像をコンピュータで管理する病院の割合",
   "description": "病院のうち、エックス線などの画像を保存・閲覧するシステム（PACS）を導入している施設の割合。",
-  "note": "病院の所在地で数える。3年に1度の詳しい調査（2020年）の値。",
+  "note": "病院の所在地で数える。3年に1度の詳しい調査の値。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -58,6 +58,33 @@ export const hospitalPacsRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003300568"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004024861",
+        "cdTab": "50",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004024861"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -66,7 +93,8 @@ export const hospitalPacsRate: MetricConfig = {
   "years": {
     "years": [
       2017,
-      2020
+      2020,
+      2023
     ]
   },
   "yearFormat": "calendar",

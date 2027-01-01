@@ -28,14 +28,65 @@ export const fisheryOnshoreWorkFemaleShare: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004031143"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122639",
+        "cdCat02": "11",
+        "cdCat03": "12",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "41"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122639"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003121802",
+        "cdCat02": "11",
+        "cdCat03": "12",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "41"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003121802"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2008,
+      2013,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

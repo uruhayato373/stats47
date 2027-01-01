@@ -25,10 +25,7 @@ export const noSecurityMeasuresHouseholdRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2015,
-    "to": 2015
-  },
+  "years": {"years": [2015]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

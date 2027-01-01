@@ -70,6 +70,49 @@ export const specialNeedsHighSchoolGraduatesToWelfareFacilityShare: MetricConfig
         "url": "https://www.e-stat.go.jp/dbview?sid=0003105991"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [2011, 2012, 2013],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066205",
+        "cdTab": "0000000410",
+        "cdCat01": "002",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "271"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066205"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023826",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "220"
+          ],
+          "denominatorCodes": [
+            "10"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023826"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -80,7 +123,7 @@ export const specialNeedsHighSchoolGraduatesToWelfareFacilityShare: MetricConfig
     "prefecture"
   ],
   "years": {
-    "from": 2014,
+    "from": 2010,
     "to": 2016
   },
   "yearFormat": "fiscal",

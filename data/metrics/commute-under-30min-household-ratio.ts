@@ -26,12 +26,76 @@ export const commuteUnder30minHouseholdRatio: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004021722"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003355562",
+        "cdCat01": "0",
+        "cdCat02": "0",
+        "cdTab": "13-2018",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "0"
+          ],
+          "numeratorCodes": [
+            "2",
+            "3"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003355562"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083937",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001",
+            "003"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083937"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2003,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

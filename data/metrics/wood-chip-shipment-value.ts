@@ -5,7 +5,7 @@ export const woodChipShipmentValue: MetricConfig = {
   "key": "wood-chip-shipment-value",
   "title": "木材チップの出荷額",
   "description": "工業統計調査の品目「木材チップ」の出荷額。",
-  "note": "従業者4人以上の事業所が対象。値が伏せられた県は順位に含まれない。2020年の調査の金額は、2019年1年間の値。",
+  "note": "2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。値が伏せられた県は順位に含まれない。2016年からの金額は、前の年の1年間の値。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -74,22 +74,268 @@ export const woodChipShipmentValue: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003143771"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126000",
+        "cdCat01": "121411",
+        "cdCat02": "01020",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126000"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097729",
+        "cdCat01": "121411",
+        "cdCat02": "01020",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097729"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094599",
+        "cdCat01": "121411",
+        "cdCat02": "01020",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094599"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079460",
+        "cdCat01": "121411",
+        "cdCat02": "01020",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079460"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031068",
+        "cdCat01": "121411",
+        "cdCat02": "01020",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031068"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013869",
+        "cdCat01": "131411",
+        "cdCat02": "01020",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013869"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003404609",
+        "cdTab": "9900",
+        "cdCat01": "03190",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003404609"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004003981",
+        "cdCat01": "202102040050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "121311",
+          "yearOffset": 1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004003981"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048564",
+        "cdCat01": "000002030050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "121311",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048564"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028784",
+        "cdCat01": "000002030050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "121311",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028784"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004069458",
+        "cdCat01": "000002030050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "121311",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004069458"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004068319",
+        "cdCat01": "000002030050",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "time",
+            "year",
+            "class",
+            "className",
+            "area",
+            "areaName"
+          ],
+          "classCode": "121311",
+          "yearOffset": 1
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004068319"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2020,
-    "reason": "工業統計調査は2020年分が最後で、その後の製造業の県別の値は経済センサスと経済構造実態調査にある"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
     "years": [
+      2007,
+      2008,
+      2009,
+      2010,
+      2012,
+      2013,
       2014,
+      2016,
       2017,
       2018,
       2019,
-      2020
+      2020,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025
     ]
   },
   "yearFormat": "calendar",

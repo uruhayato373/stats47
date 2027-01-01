@@ -15,8 +15,18 @@ export const foodExpenditureWorkerHouseholdsNationalSurvey: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003122134",
+    "cdCat02": "00840",
+    "cdCat03": "07002",
+    "cdTab": "003",
+    "displayName": "全国家計構造調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003122134"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": "all",
   "yearFormat": "calendar",

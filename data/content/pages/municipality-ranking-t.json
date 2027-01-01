@@ -10,6 +10,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:tablet-ownership-multi-person-households-per-1000",
+      "kind": "municipality-ranking",
+      "key": "tablet-ownership-multi-person-households-per-1000",
+      "title": "タブレット端末所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/tablet-ownership-multi-person-households-per-1000",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tablet-ownership-two-or-more-person-households",
+      "kind": "municipality-ranking",
+      "key": "tablet-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/tablet-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:takeout-delivery-food-employee-count",
       "kind": "municipality-ranking",
       "key": "takeout-delivery-food-employee-count",
@@ -175,6 +191,22 @@
       "key": "tatami-retail-item-sales",
       "title": "畳の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/tatami-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tax-accountant-office-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "tax-accountant-office-establishments-census",
+      "title": "税理士事務所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tax-accountant-office-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tax-accountant-office-workers",
+      "kind": "municipality-ranking",
+      "key": "tax-accountant-office-workers",
+      "title": "税理士事務所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tax-accountant-office-workers",
       "published": false
     },
     {
@@ -370,12 +402,36 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:television-ownership-per-1000-households",
+      "kind": "municipality-ranking",
+      "key": "television-ownership-per-1000-households",
+      "title": "1000世帯当たりのテレビの保有台数の市区町村ランキング",
+      "href": "/municipalities/ranking/television-ownership-per-1000-households",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:temporary-occupant-dwellings",
       "kind": "municipality-ranking",
       "key": "temporary-occupant-dwellings",
       "title": "一時現在者のみ住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/temporary-occupant-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:tennis-court-business-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "tennis-court-business-establishments-census",
+      "title": "民営のテニス場の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tennis-court-business-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tennis-court-business-workers",
+      "kind": "municipality-ranking",
+      "key": "tennis-court-business-workers",
+      "title": "民営のテニス場で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/tennis-court-business-workers",
+      "published": false
     },
     {
       "id": "municipality-ranking:tertiary-industry-employees-economic-census-basic",
@@ -426,11 +482,75 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:textile-apparel-wholesale-group-establishments",
+      "kind": "municipality-ranking",
+      "key": "textile-apparel-wholesale-group-establishments",
+      "title": "繊維・衣服の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-apparel-wholesale-group-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-apparel-wholesale-group-sales",
+      "kind": "municipality-ranking",
+      "key": "textile-apparel-wholesale-group-sales",
+      "title": "繊維・衣服の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-apparel-wholesale-group-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-apparel-wholesale-group-workers",
+      "kind": "municipality-ranking",
+      "key": "textile-apparel-wholesale-group-workers",
+      "title": "繊維・衣服の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-apparel-wholesale-group-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:textile-machinery-manufacturing-employee-count",
       "kind": "municipality-ranking",
       "key": "textile-machinery-manufacturing-employee-count",
       "title": "繊維機械製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-machinery-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-machinery-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "textile-machinery-manufacturing-establishment-count",
+      "title": "繊維機械製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-machinery-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-machinery-wholesale-goods-seller-count",
+      "kind": "municipality-ranking",
+      "key": "textile-machinery-wholesale-goods-seller-count",
+      "title": "紡績機や織機などの繊維機械を扱う卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-machinery-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-material-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "textile-material-wholesale-establishments",
+      "title": "繊維品（衣服を除く）の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-material-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-material-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "textile-material-wholesale-sales",
+      "title": "繊維品（衣服を除く）の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-material-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:textile-material-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "textile-material-wholesale-workers",
+      "title": "繊維品（衣服を除く）の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/textile-material-wholesale-workers",
       "published": false
     },
     {
@@ -471,6 +591,14 @@
       "key": "tin-can-plated-product-manufacturing-employee-count",
       "title": "ブリキ缶などめっき板製品の製造業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/tin-can-plated-product-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:tin-can-plated-product-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "tin-can-plated-product-manufacturing-establishment-count",
+      "title": "ブリキ缶などめっき板製品の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/tin-can-plated-product-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -706,6 +834,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:traffic-accident-death-by-age",
+      "kind": "municipality-ranking",
+      "key": "traffic-accident-death-by-age",
+      "title": "路上交通事故死亡数（傷害発生地・性年齢総数）の市区町村ランキング",
+      "href": "/municipalities/ranking/traffic-accident-death-by-age",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:traffic-accident-per-100k",
       "kind": "municipality-ranking",
       "key": "traffic-accident-per-100k",
@@ -720,6 +856,14 @@
       "title": "交通安全対策特別交付金の市区町村ランキング",
       "href": "/municipalities/ranking/traffic-safety-grant-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:train-driver-count",
+      "kind": "municipality-ranking",
+      "key": "train-driver-count",
+      "title": "鉄道の運転士の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/train-driver-count",
+      "published": false
     },
     {
       "id": "municipality-ranking:training-wear-price",
@@ -752,6 +896,14 @@
       "title": "繰入金の市区町村ランキング",
       "href": "/municipalities/ranking/transfers-in-municipal",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:transport-cleaning-packing-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "transport-cleaning-packing-workers-from2010",
+      "title": "運搬・清掃・包装等従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-cleaning-packing-workers-from2010",
+      "published": false
     },
     {
       "id": "municipality-ranking:transport-communication-expenditure-all-households",
@@ -810,11 +962,43 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:transport-facility-provider-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "transport-facility-provider-establishment-count",
+      "title": "有料道路・ターミナルなど運輸施設の運営業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-facility-provider-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-machine-operation-worker-rate",
+      "kind": "municipality-ranking",
+      "key": "transport-machine-operation-worker-rate",
+      "title": "輸送・機械運転の仕事に就く人の割合の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-machine-operation-worker-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-machine-operation-workers-from2010",
+      "kind": "municipality-ranking",
+      "key": "transport-machine-operation-workers-from2010",
+      "title": "輸送・機械運転従事者数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-machine-operation-workers-from2010",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:transport-operation-worker-average-age",
       "kind": "municipality-ranking",
       "key": "transport-operation-worker-average-age",
       "title": "輸送・機械運転の仕事をする人の平均年齢の市区町村ランキング",
       "href": "/municipalities/ranking/transport-operation-worker-average-age",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:transport-postal-clerk-count",
+      "kind": "municipality-ranking",
+      "key": "transport-postal-clerk-count",
+      "title": "運輸・郵便の事務員の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/transport-postal-clerk-count",
       "published": false
     },
     {

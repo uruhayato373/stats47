@@ -5,7 +5,7 @@ export const landscapingWorksContractorWorkerCount: MetricConfig = {
   "key": "landscaping-works-contractor-worker-count",
   "title": "造園工事業の業者で働く人の数",
   "description": "業種が造園工事業の建設業者の、建設業の就業者数。",
-  "note": "建設業の許可を受けた業者が対象で、工事の場所ではなく業者の所在地の都道府県で数える。遡って集計し直した表の値で、2019年度以前の表とは水準が大きく違うためつなげていない。",
+  "note": "建設業の許可を受けた業者が対象で、工事の場所ではなく業者の所在地の都道府県で数える。2020年度以降は遡って集計し直した表の値で、2019年度以前とは水準が大きく違うため、年をまたいだ増減は比べられない。",
   "unit": "人",
   "category": "construction",
   "source": {
@@ -17,13 +17,80 @@ export const landscapingWorksContractorWorkerCount: MetricConfig = {
     "displayName": "建設工事受注動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004017130"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126361",
+        "cdCat01": "100",
+        "cdCat04": "140",
+        "cdTab": "110",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126361"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126361",
+        "cdCat01": "100",
+        "cdCat04": "140",
+        "cdTab": "110",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126361"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126361",
+        "cdCat01": "100",
+        "cdCat04": "140",
+        "cdTab": "110",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126361"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126361",
+        "cdCat01": "100",
+        "cdCat04": "140",
+        "cdTab": "110",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126361"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "construction-orders-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2011,
     "to": 2024
   },
   "yearFormat": "fiscal",

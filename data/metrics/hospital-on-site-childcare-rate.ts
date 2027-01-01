@@ -85,6 +85,33 @@ export const hospitalOnSiteChildcareRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003295960"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124651",
+        "cdCat02": "1",
+        "cdTab": "51",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "1"
+          ],
+          "numeratorCodes": [
+            "4"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124651"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -92,6 +119,7 @@ export const hospitalOnSiteChildcareRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
       2017,
       2020,
       2023

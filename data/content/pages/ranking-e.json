@@ -186,6 +186,14 @@
       "published": false
     },
     {
+      "id": "ranking:edamame-former-spec-price",
+      "kind": "ranking",
+      "key": "edamame-former-spec-price",
+      "title": "えだまめの価格",
+      "href": "/ranking/edamame-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:edamame-harvest-volume",
       "kind": "ranking",
       "key": "edamame-harvest-volume",
@@ -1834,11 +1842,35 @@
       "published": false
     },
     {
+      "id": "ranking:electric-iron-former-spec-2-price",
+      "kind": "ranking",
+      "key": "electric-iron-former-spec-2-price",
+      "title": "アイロンの価格",
+      "href": "/ranking/electric-iron-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-iron-former-spec-price",
+      "kind": "ranking",
+      "key": "electric-iron-former-spec-price",
+      "title": "アイロンの価格",
+      "href": "/ranking/electric-iron-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:electric-iron-price",
       "kind": "ranking",
       "key": "electric-iron-price",
       "title": "アイロンの価格",
       "href": "/ranking/electric-iron-price",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-kettle-pot-former-spec-price",
+      "kind": "ranking",
+      "key": "electric-kettle-pot-former-spec-price",
+      "title": "電気ポットの価格",
+      "href": "/ranking/electric-kettle-pot-former-spec-price",
       "published": false
     },
     {
@@ -1943,6 +1975,14 @@
       "key": "electric-power-sulfur-oxide-emissions",
       "title": "電気業から出る硫黄酸化物の量",
       "href": "/ranking/electric-power-sulfur-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:electric-shaver-former-spec-price",
+      "kind": "ranking",
+      "key": "electric-shaver-former-spec-price",
+      "title": "電気かみそりの価格",
+      "href": "/ranking/electric-shaver-former-spec-price",
       "published": false
     },
     {
@@ -3050,11 +3090,27 @@
       "published": true
     },
     {
+      "id": "ranking:elementary-school-lunch-former-spec-fee",
+      "kind": "ranking",
+      "key": "elementary-school-lunch-former-spec-fee",
+      "title": "小学校の給食費",
+      "href": "/ranking/elementary-school-lunch-former-spec-fee",
+      "published": false
+    },
+    {
       "id": "ranking:elementary-school-lunch-lower-grades-fee",
       "kind": "ranking",
       "key": "elementary-school-lunch-lower-grades-fee",
       "title": "小学校低学年の給食費",
       "href": "/ranking/elementary-school-lunch-lower-grades-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:elementary-school-lunch-lower-grades-former-spec-fee",
+      "kind": "ranking",
+      "key": "elementary-school-lunch-lower-grades-former-spec-fee",
+      "title": "小学校低学年の給食費",
+      "href": "/ranking/elementary-school-lunch-lower-grades-former-spec-fee",
       "published": false
     },
     {
@@ -5898,6 +5954,14 @@
       "published": false
     },
     {
+      "id": "ranking:endocrine-metabolic-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "endocrine-metabolic-disease-death-count-former-classification",
+      "title": "内分泌・栄養・代謝の病気による死亡者数",
+      "href": "/ranking/endocrine-metabolic-disease-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:endoscopic-surgery-postoperative-length-of-stay",
       "kind": "ranking",
       "key": "endoscopic-surgery-postoperative-length-of-stay",
@@ -5994,6 +6058,14 @@
       "published": false
     },
     {
+      "id": "ranking:english-conversation-lesson-former-spec-fee",
+      "kind": "ranking",
+      "key": "english-conversation-lesson-former-spec-fee",
+      "title": "英会話教室の講習料",
+      "href": "/ranking/english-conversation-lesson-former-spec-fee",
+      "published": false
+    },
+    {
       "id": "ranking:enoki-consumption-expenditure",
       "kind": "ranking",
       "key": "enoki-consumption-expenditure",
@@ -6010,12 +6082,36 @@
       "published": true
     },
     {
+      "id": "ranking:enoki-mushroom-former-spec-price",
+      "kind": "ranking",
+      "key": "enoki-mushroom-former-spec-price",
+      "title": "えのきたけの価格",
+      "href": "/ranking/enoki-mushroom-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:enoki-mushroom-price",
       "kind": "ranking",
       "key": "enoki-mushroom-price",
       "title": "えのきたけの価格",
       "href": "/ranking/enoki-mushroom-price",
       "published": true
+    },
+    {
+      "id": "ranking:enoki-producer-count",
+      "kind": "ranking",
+      "key": "enoki-producer-count",
+      "title": "えのきたけの生産者の数",
+      "href": "/ranking/enoki-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:enoki-production",
+      "kind": "ranking",
+      "key": "enoki-production",
+      "title": "えのきたけの生産量",
+      "href": "/ranking/enoki-production",
+      "published": false
     },
     {
       "id": "ranking:enoki-wholesale-market-shipment-volume",
@@ -6367,6 +6463,22 @@
       "key": "equivalized-disposable-income-average",
       "title": "世帯人数をならした一人当たりの手取り収入",
       "href": "/ranking/equivalized-disposable-income-average",
+      "published": false
+    },
+    {
+      "id": "ranking:eringi-producer-count",
+      "kind": "ranking",
+      "key": "eringi-producer-count",
+      "title": "エリンギの生産者の数",
+      "href": "/ranking/eringi-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:eringi-production",
+      "kind": "ranking",
+      "key": "eringi-production",
+      "title": "エリンギの生産量",
+      "href": "/ranking/eringi-production",
       "published": false
     },
     {

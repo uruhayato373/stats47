@@ -8,6 +8,7 @@ import {
   normalizeAreaName,
   PREFECTURES,
   resolveAreaAxis,
+  selectRowGroup,
   surveyYearFromDate,
   surveyYearFromTable,
   type AreaAxisMember,
@@ -161,6 +162,38 @@ describe("resolveAreaAxis — name (県番号を前に付ける表)", () => {
     const broken = numbered("").map((m) => (m.code === "1010" ? { ...m, name: "３青森" } : m));
     expect(resolveAreaAxis(broken, "name").missingPrefectures).toContain("青森県");
   });
+
+  it("行の無い県があっても番号付きの県を採り、番号の無い「北海道」(森林管理局) は県としない", () => {
+    const r = resolveAreaAxis(numbered("").filter((m) => m.code !== "1023"), "name");
+    expect(r.byCode.size).toBe(46);
+    expect(r.byCode.has("1002")).toBe(false);
+    expect(r.missingPrefectures).toEqual([PREFECTURES[14].name]);
+  });
+});
+
+describe("resolveAreaAxis — name (表の独自の通し番号を付ける表)", () => {
+  const serial = (label: (n: number, name: string) => string) =>
+    PREFECTURES.map((p, i) => ({ code: `item-${i + 8}`, name: label(i + 1, p.name) }));
+
+  it("「関東_15山梨」「【01】北海道」の番号は県コードと違うので、名前で県を決める", () => {
+    // 総合農協統計表は山梨を 15 番に置く (県コードは 19)
+    const order = [...PREFECTURES].sort((x, y) => (x.name === "山梨県" ? -1 : y.name === "山梨県" ? 1 : 0));
+    const members = [
+      { code: "001", name: "平29(2017)" },
+      ...order.map((p, i) => ({ code: String(i + 8), name: `関東_${i + 1}${p.name.replace(/[都府県]$/, "")}` })),
+      { code: "099", name: "関東_小計" },
+    ];
+    const { byCode, missingPrefectures } = resolveAreaAxis(members, "name");
+    expect(missingPrefectures).toEqual([]);
+    expect(byCode.size).toBe(47);
+    expect(byCode.get("8")).toBe("19000");
+    expect(resolveAreaAxis(serial((i, name) => `【${String(100 + i).slice(1)}】${name}`), "name").byCode.size).toBe(47);
+  });
+
+  it("番号が 1〜47 の通しでなければ、番号付きとしては解決しない", () => {
+    const members = serial((i, name) => `関東_${Math.min(i, 46)}${name}`);
+    expect(resolveAreaAxis(members, "name").byCode.size).toBeLessThan(47);
+  });
 });
 
 describe("resolveAreaAxis — name (畜産統計)", () => {
@@ -214,6 +247,22 @@ describe("hasExpectedCoverage — 表が対象とする県の範囲", () => {
     expect(hasExpectedCoverage(INLAND_PREFECTURES.slice(1), "coastal")).toBe(false);
     expect(hasExpectedCoverage([...INLAND_PREFECTURES.slice(1), "青森県"], "coastal")).toBe(false);
     expect(hasExpectedCoverage([], "coastal")).toBe(false);
+  });
+
+  it("except-okinawa は沖縄県だけの欠けを許し、別の県の欠けと欠けなしは許さない", () => {
+    expect(hasExpectedCoverage(["沖縄県"], "except-okinawa")).toBe(true);
+    expect(hasExpectedCoverage(["奈良県"], "except-okinawa")).toBe(false);
+    expect(hasExpectedCoverage(["沖縄県", "奈良県"], "except-okinawa")).toBe(false);
+    expect(hasExpectedCoverage([], "except-okinawa")).toBe(false);
+  });
+
+  it("名指しした県ちょうどの欠けだけを許す (米の生産費は東京都・沖縄県の行が無い)", () => {
+    const coverage = { missing: ["東京都", "沖縄県"] };
+    expect(hasExpectedCoverage(["東京都", "沖縄県"], coverage)).toBe(true);
+    expect(hasExpectedCoverage(["東京都"], coverage)).toBe(false);
+    expect(hasExpectedCoverage(["東京都", "大阪府"], coverage)).toBe(false);
+    expect(hasExpectedCoverage(["東京都", "大阪府", "沖縄県"], coverage)).toBe(false);
+    expect(hasExpectedCoverage([], coverage)).toBe(false);
   });
 
   it("海面漁業の年次表の地域軸 (全国 + 39 県 + 大海区・振興局) を名前で写すと、欠けは海のない 8 県になる", () => {
@@ -333,5 +382,15 @@ describe("resolveAreaAxis: 県 1 つだけの地方と 2 段の接頭辞", () =>
   it("接頭辞が 2 段の名前は最後の部分で県を決める", () => {
     const { byCode } = resolveAreaAxis([{ code: "1", name: "市町村認定_東北_青森" }, { code: "2", name: "01_00_北海道" }, { code: "3", name: "10_00_東北" }], "name");
     expect([...byCode]).toEqual([["1", "02000"], ["2", "01000"]]);
+  });
+});
+
+describe("selectRowGroup (企業活動基本調査: 産業と県を縦に並べた軸)", () => {
+  it("年ごとに違う書き方から、見出しの行だけを県名にして返す", () => {
+    const rows = (names: string[]) => names.map((name, i) => ({ code: String(i), name }));
+    const old = rows(["平成20年度", "総合計", "総合計　01 北　海　道", "総合計　47 沖　縄　県", "合計　01 北　海　道", "製造業　01 北　海　道"]);
+    expect(selectRowGroup(old, "総合計")).toEqual([{ code: "2", name: "北海道" }, { code: "3", name: "沖縄県" }]);
+    const recent = rows(["総合計_総合計_計_2019年度", "総合計_総合計_北海道_2019年度", "総合計_総合計_01_北海道_2024年度", "000_合計_01_北海道_2024年度"]);
+    expect(selectRowGroup(recent, "総合計_総合計").map((m) => m.name)).toEqual(["計", "北海道", "北海道"]);
   });
 });

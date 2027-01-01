@@ -90,6 +90,22 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:japanese-restaurant-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "japanese-restaurant-establishments-census",
+      "title": "日本料理店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/japanese-restaurant-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:japanese-restaurant-workers",
+      "kind": "municipality-ranking",
+      "key": "japanese-restaurant-workers",
+      "title": "日本料理店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/japanese-restaurant-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:japanese-umbrella-price",
       "kind": "municipality-ranking",
       "key": "japanese-umbrella-price",

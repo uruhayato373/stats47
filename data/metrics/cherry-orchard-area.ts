@@ -17,6 +17,38 @@ export const cherryOrchardArea: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001883662"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1956,
+        1957,
+        1958,
+        1961,
+        1962,
+        1963,
+        1964,
+        1983,
+        1984,
+        1985,
+        1986,
+        1987,
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003315064",
+        "cdTab": "0170",
+        "cdCat01": "1040",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003315064"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
@@ -26,40 +58,7 @@ export const cherryOrchardArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1959,
-      1960,
-      1989,
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1995,
-      1996,
-      1997,
-      1998,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
-  },
+  "years": {"years": [1956, 1957, 1958, 1959, 1960, 1961, 1962, 1963, 1964, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -24,12 +24,72 @@ export const elderly75plusFarFromMedicalHouseholdRatio: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004025634"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003407873",
+        "cdCat01": "R2",
+        "cdTab": "12-2018",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "4"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003407873"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003106505",
+        "cdTab": "03",
+        "cdCat02": "00001",
+        "cdCat03": "00007",
+        "cdCat04": "00000",
+        "cdCat05": "00001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "00004"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003106505"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

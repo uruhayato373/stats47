@@ -32,7 +32,28 @@ export const privateRentedMonthlyCommonServiceFee: MetricConfig = {
         "displayName": "住宅・土地統計調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003356533"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003356551",
+        "cdCat01": "13",
+        "cdCat02": "2",
+        "cdTab": "94-2018",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003356551"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],

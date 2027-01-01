@@ -19,8 +19,18 @@ export const productionProcessWorkerRate: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003410411"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003450714",
+    "cdCat01": "0",
+    "cdCat02": "H",
+    "cdTab": "2020_45",
+    "displayName": "国勢調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003450714"
+  },
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2005,

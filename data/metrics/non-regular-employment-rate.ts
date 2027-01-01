@@ -68,6 +68,101 @@ export const nonRegularEmploymentRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090150"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141714",
+        "cdCat01": "000",
+        "cdCat02": "515",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "006",
+            "007",
+            "008",
+            "009",
+            "010"
+          ],
+          "denominatorCodes": [
+            "005",
+            "006",
+            "007",
+            "008",
+            "009",
+            "010"
+          ]
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141714"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141099",
+        "cdCat01": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "015",
+            "016",
+            "019",
+            "018",
+            "020"
+          ],
+          "denominatorCodes": [
+            "014",
+            "015",
+            "016",
+            "019",
+            "018",
+            "020"
+          ]
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141099"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005041",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdTab": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "015",
+            "016",
+            "017",
+            "018",
+            "019",
+            "020"
+          ],
+          "denominatorCodes": [
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "019",
+            "020"
+          ]
+        },
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005041"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -80,6 +175,9 @@ export const nonRegularEmploymentRate: MetricConfig = {
   },
   "years": {
     "years": [
+      1997,
+      2002,
+      2007,
       2012,
       2017,
       2022

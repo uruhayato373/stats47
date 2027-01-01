@@ -354,6 +354,22 @@
       "published": false
     },
     {
+      "id": "ranking:pain-reliever-former-spec-2-price",
+      "kind": "ranking",
+      "key": "pain-reliever-former-spec-2-price",
+      "title": "解熱鎮痛剤の価格",
+      "href": "/ranking/pain-reliever-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:pain-reliever-former-spec-price",
+      "kind": "ranking",
+      "key": "pain-reliever-former-spec-price",
+      "title": "解熱鎮痛剤の価格",
+      "href": "/ranking/pain-reliever-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:pain-reliever-price",
       "kind": "ranking",
       "key": "pain-reliever-price",
@@ -906,6 +922,14 @@
       "published": true
     },
     {
+      "id": "ranking:parkinson-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "parkinson-disease-death-count-former-classification",
+      "title": "パーキンソン病による死亡者数",
+      "href": "/ranking/parkinson-disease-death-count-former-classification",
+      "published": false
+    },
+    {
       "id": "ranking:parkinson-disease-patient-count",
       "kind": "ranking",
       "key": "parkinson-disease-patient-count",
@@ -1336,6 +1360,14 @@
       "title": "特許出願の延べ発明者数",
       "href": "/ranking/patent-inventor-count",
       "published": true
+    },
+    {
+      "id": "ranking:patent-inventor-count-former-coverage",
+      "kind": "ranking",
+      "key": "patent-inventor-count-former-coverage",
+      "title": "特許出願の延べ発明者数",
+      "href": "/ranking/patent-inventor-count-former-coverage",
+      "published": false
     },
     {
       "id": "ranking:patent-office-establishments-census",
@@ -1791,6 +1823,14 @@
       "key": "pc-use-past-year-individual-rate",
       "title": "1年間にパソコンを利用した人の割合",
       "href": "/ranking/pc-use-past-year-individual-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:pct-application-count",
+      "kind": "ranking",
+      "key": "pct-application-count",
+      "title": "国際特許(PCT)の出願件数",
+      "href": "/ranking/pct-application-count",
       "published": false
     },
     {
@@ -3610,6 +3650,14 @@
       "published": true
     },
     {
+      "id": "ranking:photo-album-former-spec-price",
+      "kind": "ranking",
+      "key": "photo-album-former-spec-price",
+      "title": "アルバムの価格",
+      "href": "/ranking/photo-album-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:photo-album-price",
       "kind": "ranking",
       "key": "photo-album-price",
@@ -3655,6 +3703,14 @@
       "key": "photo-print-film-27-price",
       "title": "フィルムの同時プリント代",
       "href": "/ranking/photo-print-film-27-price",
+      "published": false
+    },
+    {
+      "id": "ranking:photo-print-former-spec-fee",
+      "kind": "ranking",
+      "key": "photo-print-former-spec-fee",
+      "title": "写真プリント代",
+      "href": "/ranking/photo-print-former-spec-fee",
       "published": false
     },
     {
@@ -4378,6 +4434,14 @@
       "published": true
     },
     {
+      "id": "ranking:pine-laminated-board-former-spec-price",
+      "kind": "ranking",
+      "key": "pine-laminated-board-former-spec-price",
+      "title": "板材（パイン集成材）の価格",
+      "href": "/ranking/pine-laminated-board-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:pine-laminated-board-price",
       "kind": "ranking",
       "key": "pine-laminated-board-price",
@@ -4519,6 +4583,14 @@
       "key": "planted-forest-area-in-forest-plan",
       "title": "人の手で植えた森林 (人工林) の面積",
       "href": "/ranking/planted-forest-area-in-forest-plan",
+      "published": false
+    },
+    {
+      "id": "ranking:planted-forest-area-share",
+      "kind": "ranking",
+      "key": "planted-forest-area-share",
+      "title": "森林のうち人工林の割合",
+      "href": "/ranking/planted-forest-area-share",
       "published": false
     },
     {
@@ -4898,12 +4970,28 @@
       "published": false
     },
     {
+      "id": "ranking:plastic-wrap-former-spec-price",
+      "kind": "ranking",
+      "key": "plastic-wrap-former-spec-price",
+      "title": "ラップの価格",
+      "href": "/ranking/plastic-wrap-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:plastic-wrap-price",
       "kind": "ranking",
       "key": "plastic-wrap-price",
       "title": "ラップの価格",
       "href": "/ranking/plastic-wrap-price",
       "published": true
+    },
+    {
+      "id": "ranking:plate-former-spec-price",
+      "kind": "ranking",
+      "key": "plate-former-spec-price",
+      "title": "皿の価格",
+      "href": "/ranking/plate-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:plate-making-employee-count",
@@ -5168,6 +5256,14 @@
       "title": "こづかい(使途不明)消費支出額",
       "href": "/ranking/pocket-money-group-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:poison-general-sales-count",
+      "kind": "ranking",
+      "key": "poison-general-sales-count",
+      "title": "毒物や劇物を売る店(一般販売業)の数",
+      "href": "/ranking/poison-general-sales-count",
+      "published": false
     },
     {
       "id": "ranking:police-coast-guard-officer-count",
@@ -7482,6 +7578,14 @@
       "published": true
     },
     {
+      "id": "ranking:pork-cutlet-former-spec-price",
+      "kind": "ranking",
+      "key": "pork-cutlet-former-spec-price",
+      "title": "豚カツの価格",
+      "href": "/ranking/pork-cutlet-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:pork-cutlet-price",
       "kind": "ranking",
       "key": "pork-cutlet-price",
@@ -8186,6 +8290,14 @@
       "published": false
     },
     {
+      "id": "ranking:potting-soil-former-spec-price",
+      "kind": "ranking",
+      "key": "potting-soil-former-spec-price",
+      "title": "園芸用の培養土の価格",
+      "href": "/ranking/potting-soil-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:potting-soil-price",
       "kind": "ranking",
       "key": "potting-soil-price",
@@ -8280,6 +8392,38 @@
       "title": "生活困窮者自立支援の新規相談受付件数",
       "href": "/ranking/poverty-support-new-consultation-cases",
       "published": true
+    },
+    {
+      "id": "ranking:powder-charcoal-entity-count",
+      "kind": "ranking",
+      "key": "powder-charcoal-entity-count",
+      "title": "粉炭の生産者の数",
+      "href": "/ranking/powder-charcoal-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:powder-charcoal-kiln-count",
+      "kind": "ranking",
+      "key": "powder-charcoal-kiln-count",
+      "title": "粉炭の窯の数",
+      "href": "/ranking/powder-charcoal-kiln-count",
+      "published": false
+    },
+    {
+      "id": "ranking:powder-charcoal-production",
+      "kind": "ranking",
+      "key": "powder-charcoal-production",
+      "title": "粉炭の生産量",
+      "href": "/ranking/powder-charcoal-production",
+      "published": false
+    },
+    {
+      "id": "ranking:powder-charcoal-worker-count",
+      "kind": "ranking",
+      "key": "powder-charcoal-worker-count",
+      "title": "粉炭を作る人の数",
+      "href": "/ranking/powder-charcoal-worker-count",
+      "published": false
     },
     {
       "id": "ranking:powder-metallurgy-manufacturing-industry-employee-count",
@@ -9466,14 +9610,6 @@
       "published": true
     },
     {
-      "id": "ranking:prescription-drug-production-value",
-      "kind": "ranking",
-      "key": "prescription-drug-production-value",
-      "title": "医療用医薬品の生産金額",
-      "href": "/ranking/prescription-drug-production-value",
-      "published": false
-    },
-    {
       "id": "ranking:prescription-drug-retail-goods-seller-count",
       "kind": "ranking",
       "key": "prescription-drug-retail-goods-seller-count",
@@ -10063,6 +10199,14 @@
       "key": "printed-paper-box-shipment-value",
       "title": "印刷箱の出荷額",
       "href": "/ranking/printed-paper-box-shipment-value",
+      "published": false
+    },
+    {
+      "id": "ranking:printer-former-spec-price",
+      "kind": "ranking",
+      "key": "printer-former-spec-price",
+      "title": "プリンターの価格",
+      "href": "/ranking/printer-former-spec-price",
       "published": false
     },
     {
@@ -10786,6 +10930,14 @@
       "published": true
     },
     {
+      "id": "ranking:private-high-school-tuition-former-spec-fee",
+      "kind": "ranking",
+      "key": "private-high-school-tuition-former-spec-fee",
+      "title": "私立高校（普通科）の授業料",
+      "href": "/ranking/private-high-school-tuition-former-spec-fee",
+      "published": false
+    },
+    {
       "id": "ranking:private-indoor-pool-count",
       "kind": "ranking",
       "key": "private-indoor-pool-count",
@@ -10888,6 +11040,14 @@
       "title": "私立中学校の授業料",
       "href": "/ranking/private-junior-high-school-tuition-fee",
       "published": true
+    },
+    {
+      "id": "ranking:private-junior-high-school-tuition-former-spec-fee",
+      "kind": "ranking",
+      "key": "private-junior-high-school-tuition-former-spec-fee",
+      "title": "私立中学校の授業料",
+      "href": "/ranking/private-junior-high-school-tuition-former-spec-fee",
+      "published": false
     },
     {
       "id": "ranking:private-karate-aikido-hall-count",
@@ -14426,6 +14586,14 @@
       "published": true
     },
     {
+      "id": "ranking:public-health-doctor-count",
+      "kind": "ranking",
+      "key": "public-health-doctor-count",
+      "title": "保健所と市区町村で働く常勤の医師の数",
+      "href": "/ranking/public-health-doctor-count",
+      "published": false
+    },
+    {
       "id": "ranking:public-health-expense-municipal",
       "kind": "ranking",
       "key": "public-health-expense-municipal",
@@ -15074,6 +15242,14 @@
       "published": false
     },
     {
+      "id": "ranking:public-nursery-capacity-former-coverage",
+      "kind": "ranking",
+      "key": "public-nursery-capacity-former-coverage",
+      "title": "保育所等の定員数",
+      "href": "/ranking/public-nursery-capacity-former-coverage",
+      "published": false
+    },
+    {
       "id": "ranking:public-nursery-enrolled-children",
       "kind": "ranking",
       "key": "public-nursery-enrolled-children",
@@ -15111,6 +15287,14 @@
       "key": "public-nursery-teacher-count",
       "title": "保育所等の保育士数",
       "href": "/ranking/public-nursery-teacher-count",
+      "published": false
+    },
+    {
+      "id": "ranking:public-nursery-teacher-count-former-coverage",
+      "kind": "ranking",
+      "key": "public-nursery-teacher-count-former-coverage",
+      "title": "保育所等の保育士数",
+      "href": "/ranking/public-nursery-teacher-count-former-coverage",
       "published": false
     },
     {

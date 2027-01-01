@@ -229,6 +229,24 @@ export const onionHarvestVolume: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2003,
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003316718",
+        "cdCat01": "140",
+        "cdCat02": "0660",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003316718"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -237,6 +255,8 @@ export const onionHarvestVolume: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2004,
       2005,
       2006,
       2007,

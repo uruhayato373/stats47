@@ -67,6 +67,98 @@ export const specialNeedsSchoolExpenditureManagementShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003363797"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003102585",
+        "cdTab": "00000500",
+        "cdCat01": "00000400",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "00001700"
+          ],
+          "denominatorCodes": [
+            "00001100"
+          ]
+        },
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003102585"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003087859",
+        "cdTab": "00000500",
+        "cdCat01": "00000400",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "00001700"
+          ],
+          "denominatorCodes": [
+            "00001100"
+          ]
+        },
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003087859"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003131230",
+        "cdCat01": "00000400",
+        "cdTab": "00000500",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "00001700"
+          ],
+          "denominatorCodes": [
+            "00001100"
+          ]
+        },
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003131230"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107635",
+        "cdCat01": "00000400",
+        "cdTab": "00000500",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "00001700"
+          ],
+          "denominatorCodes": [
+            "00001100"
+          ]
+        },
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107635"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -77,7 +169,7 @@ export const specialNeedsSchoolExpenditureManagementShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
+    "from": 2010,
     "to": 2016
   },
   "yearFormat": "fiscal",

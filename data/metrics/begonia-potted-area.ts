@@ -57,22 +57,7 @@ export const begoniaPottedArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1980,
-      1981,
-      1982,
-      1985,
-      1988,
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1997,
-      2004
-    ]
-  },
+  "years": {"years": [1980, 1981, 1982, 1985, 1988, 1990, 1991, 1992, 1993, 1994, 1997, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -59,6 +59,61 @@ export const teacherLeaversJobChange: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086677"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003018287",
+        "cdCat02": "50",
+        "cdCat03": "10",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "10",
+            "20",
+            "30",
+            "40",
+            "50",
+            "60",
+            "70",
+            "80"
+          ]
+        },
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003018287"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003109326",
+        "cdCat03": "50",
+        "cdCat06": "010",
+        "cdTab": "0000000140",
+        "axisSum": {
+          "axis": "cat07",
+          "codes": [
+            "00000200",
+            "00000300",
+            "00000400",
+            "00000402",
+            "00001000",
+            "00001100",
+            "00001200",
+            "00001202"
+          ]
+        },
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003109326"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -70,7 +125,9 @@ export const teacherLeaversJobChange: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2009,
+      2013,
       2016
     ]
   },

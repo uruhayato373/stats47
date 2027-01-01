@@ -5,7 +5,7 @@ export const laundryBeautyBathIndustryRevenue: MetricConfig = {
   "key": "laundry-beauty-bath-industry-revenue",
   "title": "洗濯・理容・美容・浴場業の企業売上高",
   "description": "洗濯・理容・美容・浴場業の企業売上高を都道府県別に比較する。",
-  "note": "日本標準産業分類2013年改定の中分類78（洗濯・理容・美容・浴場業）。生活関連サービス全体ではなく、その他の生活関連サービス79・娯楽80を除く。2020年1年間の経理事項。必要な数値が得られた企業等の本所所在地別、原則消費税込み。企業全体の主業により分類。2021年調査コードを2020年実績へ対応。百万円未満四捨五入。事業所所在地別の従業者数と割算しない。",
+  "note": "日本標準産業分類2013年改定の中分類78（洗濯・理容・美容・浴場業）。生活関連サービス全体ではなく、その他の生活関連サービス79・娯楽80を除く。2011年・2015年・2020年の各1年間の経理事項。必要な数値が得られた企業等の本所所在地別、原則消費税込み。企業全体の主業により分類。2012年・2016年・2021年の調査を前年の実績に対応。百万円未満四捨五入。事業所所在地別の従業者数と割算しない。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -38,6 +38,47 @@ export const laundryBeautyBathIndustryRevenue: MetricConfig = {
       }
     }
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085455",
+        "cdTab": "813",
+        "cdCat02": "18090",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085455"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003219047",
+        "cdTab": "813",
+        "cdCat01": "000",
+        "cdCat02": "15760",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003219047"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
@@ -47,8 +88,11 @@ export const laundryBeautyBathIndustryRevenue: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2011,
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "display": {

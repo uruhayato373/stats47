@@ -5,7 +5,7 @@ export const industryProductionMachineryScheduledEarnings: MetricConfig = {
   "key": "industry-production-machinery-scheduled-earnings",
   "title": "工作機械・農業機械などの製造業の月給（残業代を除く）",
   "description": "企業規模10人以上の事業所の一般労働者（短時間労働者を除く）のうち、生産用機械器具製造業で働く人の、6月分の所定内給与額の平均。",
-  "note": "賃金構造基本統計調査の抽出調査による推計値で、事業所がある都道府県で数える。残業代と賞与は含まない。税や社会保険料を引く前の額。業種を細かく分けると標本が少なくなり、年ごとの変動が大きい。",
+  "note": "賃金構造基本統計調査の抽出調査による推計値で、事業所がある都道府県で数える。残業代と賞与は含まない。税や社会保険料を引く前の額。業種を細かく分けると標本が少なくなり、年ごとの変動が大きい。2020年に推計の方法が変わったため、2019年以前と2020年以降をそのまま比べられない。",
   "unit": "千円",
   "category": "laborwage",
   "source": {
@@ -19,13 +19,41 @@ export const industryProductionMachineryScheduledEarnings: MetricConfig = {
     "displayName": "賃金構造基本統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003426933"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003084609",
+        "cdTab": "42",
+        "cdCat01": "01",
+        "cdCat02": "01",
+        "cdCat03": "01",
+        "cdCat04": "25",
+        "displayName": "賃金構造基本統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003084609"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "wage-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2010,
     "to": 2023
   },
   "yearFormat": "calendar",

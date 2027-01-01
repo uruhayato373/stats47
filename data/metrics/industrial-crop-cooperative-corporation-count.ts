@@ -38,6 +38,109 @@ export const industrialCropCooperativeCorporationCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001887907"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002122479",
+        "cdCat02": "1014",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002122479"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004041495",
+        "cdCat02": "1014",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004041495"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003350697",
+        "cdCat01": "230",
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003350697"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003350642",
+        "cdCat01": "230",
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003350642"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003283586",
+        "cdCat01": "014",
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003283586"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003417801",
+        "cdCat01": "140",
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003417801"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002003146",
+        "cdCat02": "1014",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業協同組合等現在数統計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002003146"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -45,8 +148,15 @@ export const industrialCropCooperativeCorporationCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2015,
+      2016,
+      2017,
+      2019,
       2020,
-      2022
+      2021,
+      2022,
+      2023,
+      2024
     ]
   },
   "yearFormat": "calendar",

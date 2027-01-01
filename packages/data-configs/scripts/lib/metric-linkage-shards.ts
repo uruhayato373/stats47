@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto';
 import type { MetricLinkageEntry, MetricLinkageIndex } from '../../src/metric-linkage';
 
 /** 変えると全項目の置き場が変わり、索引の全ファイルが 1 度書き換わる。1 ファイルの上限に近づいたときだけ増やす。 */
-export const METRIC_LINKAGE_SHARD_COUNT = 64;
+export const METRIC_LINKAGE_SHARD_COUNT = 160;
 const MAX_SHARD_BYTES = 1_048_576;
 
 /**

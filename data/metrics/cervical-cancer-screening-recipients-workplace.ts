@@ -19,8 +19,10 @@ export const cervicalCancerScreeningRecipientsWorkplace: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2012,
-    "to": 2012
+    "years": [
+      2012,
+      2015
+    ]
   },
   "yearFormat": "fiscal",
   "visualization": {

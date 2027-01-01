@@ -50,6 +50,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:railway-vehicle-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "railway-vehicle-manufacturing-establishment-count",
+      "title": "鉄道車両と部品の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/railway-vehicle-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:rapeseed-farm-entity-count",
       "kind": "municipality-ranking",
       "key": "rapeseed-farm-entity-count",
@@ -96,6 +104,22 @@
       "title": "未婚者割合の市区町村ランキング",
       "href": "/municipalities/ranking/ratio-never-married-15-plus",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:ratio-never-married-15-plus-female-age-20-24",
+      "kind": "municipality-ranking",
+      "key": "ratio-never-married-15-plus-female-age-20-24",
+      "title": "未婚者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/ratio-never-married-15-plus-female-age-20-24",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:ratio-never-married-15-plus-male-age-20-24",
+      "kind": "municipality-ranking",
+      "key": "ratio-never-married-15-plus-male-age-20-24",
+      "title": "未婚者割合の市区町村ランキング",
+      "href": "/municipalities/ranking/ratio-never-married-15-plus-male-age-20-24",
+      "published": false
     },
     {
       "id": "municipality-ranking:raw-milk-agricultural-output-value",
@@ -151,6 +175,14 @@
       "key": "real-estate-brokerage-establishment-count",
       "title": "不動産の仲介・代理業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/real-estate-brokerage-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:real-estate-industry-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "real-estate-industry-employed-persons",
+      "title": "不動産業の就業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/real-estate-industry-employed-persons",
       "published": false
     },
     {
@@ -346,6 +378,30 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:recycled-resource-wholesale-establishments",
+      "kind": "municipality-ranking",
+      "key": "recycled-resource-wholesale-establishments",
+      "title": "再生資源（スクラップ・古紙など）の卸売事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/recycled-resource-wholesale-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:recycled-resource-wholesale-sales",
+      "kind": "municipality-ranking",
+      "key": "recycled-resource-wholesale-sales",
+      "title": "再生資源（スクラップ・古紙など）の卸売の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/recycled-resource-wholesale-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:recycled-resource-wholesale-workers",
+      "kind": "municipality-ranking",
+      "key": "recycled-resource-wholesale-workers",
+      "title": "再生資源（スクラップ・古紙など）の卸売事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/recycled-resource-wholesale-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:recycled-toilet-paper-special-sale-price",
       "kind": "municipality-ranking",
       "key": "recycled-toilet-paper-special-sale-price",
@@ -367,6 +423,14 @@
       "key": "refrigerated-warehousing-establishment-count",
       "title": "冷蔵倉庫業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/refrigerated-warehousing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:refrigerator-ownership-per-1000-households",
+      "kind": "municipality-ranking",
+      "key": "refrigerator-ownership-per-1000-households",
+      "title": "1000世帯当たりの冷蔵庫の保有台数の市区町村ランキング",
+      "href": "/municipalities/ranking/refrigerator-ownership-per-1000-households",
       "published": false
     },
     {
@@ -408,6 +472,14 @@
       "title": "鉄筋・鉄骨コンクリート造住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/reinforced-concrete-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:relatives-only-household-members-with-65plus",
+      "kind": "municipality-ranking",
+      "key": "relatives-only-household-members-with-65plus",
+      "title": "65歳以上の世帯員のいる親族のみの世帯人員数の市区町村ランキング",
+      "href": "/municipalities/ranking/relatives-only-household-members-with-65plus",
+      "published": false
     },
     {
       "id": "municipality-ranking:relatives-only-households",
@@ -458,6 +530,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:religious-organization-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "religious-organization-employed-persons",
+      "title": "宗教団体で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/religious-organization-employed-persons",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:religious-worker-count",
+      "kind": "municipality-ranking",
+      "key": "religious-worker-count",
+      "title": "僧侶・神職などの宗教家の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/religious-worker-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:remote-area-nursery-count",
       "kind": "municipality-ranking",
       "key": "remote-area-nursery-count",
@@ -490,12 +578,36 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:rent-per-tatami-company-housing",
+      "kind": "municipality-ranking",
+      "key": "rent-per-tatami-company-housing",
+      "title": "専用住宅の1畳当たり家賃の市区町村ランキング",
+      "href": "/municipalities/ranking/rent-per-tatami-company-housing",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:rent-per-tatami-exclusive-dwellings",
       "kind": "municipality-ranking",
       "key": "rent-per-tatami-exclusive-dwellings",
       "title": "専用住宅の1畳当たり家賃の市区町村ランキング",
       "href": "/municipalities/ranking/rent-per-tatami-exclusive-dwellings",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:rent-per-tatami-private-rented",
+      "kind": "municipality-ranking",
+      "key": "rent-per-tatami-private-rented",
+      "title": "専用住宅の1畳当たり家賃の市区町村ランキング",
+      "href": "/municipalities/ranking/rent-per-tatami-private-rented",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:rent-per-tatami-public-rented",
+      "kind": "municipality-ranking",
+      "key": "rent-per-tatami-public-rented",
+      "title": "専用住宅の1畳当たり家賃の市区町村ランキング",
+      "href": "/municipalities/ranking/rent-per-tatami-public-rented",
+      "published": false
     },
     {
       "id": "municipality-ranking:rent-under-40000-rented-share",
@@ -615,6 +727,14 @@
       "key": "research-professional-services-employed-ratio",
       "title": "学術研究・専門サービス業で働く人の割合の市区町村ランキング",
       "href": "/municipalities/ranking/research-professional-services-employed-ratio",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:researcher-worker-count",
+      "kind": "municipality-ranking",
+      "key": "researcher-worker-count",
+      "title": "研究者の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/researcher-worker-count",
       "published": false
     },
     {
@@ -770,6 +890,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:retail-establishments-by-prefecture",
+      "kind": "municipality-ranking",
+      "key": "retail-establishments-by-prefecture",
+      "title": "小売業事業所数（経済センサス活動調査）の市区町村ランキング",
+      "href": "/municipalities/ranking/retail-establishments-by-prefecture",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:retail-floor-space",
       "kind": "municipality-ranking",
       "key": "retail-floor-space",
@@ -792,6 +920,22 @@
       "title": "事業所数（民営・小売業）の市区町村ランキング",
       "href": "/municipalities/ranking/retail-private-establishments",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:retail-sales-amount-by-prefecture",
+      "kind": "municipality-ranking",
+      "key": "retail-sales-amount-by-prefecture",
+      "title": "小売業年間商品販売額（経済センサス活動調査）の市区町村ランキング",
+      "href": "/municipalities/ranking/retail-sales-amount-by-prefecture",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:retail-sales-area-by-class",
+      "kind": "municipality-ranking",
+      "key": "retail-sales-area-by-class",
+      "title": "小売業売場面積（経済センサス活動調査・小売計）の市区町村ランキング",
+      "href": "/municipalities/ranking/retail-sales-area-by-class",
+      "published": false
     },
     {
       "id": "municipality-ranking:retail-store-count",
@@ -1066,6 +1210,38 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:rolled-steel-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "rolled-steel-manufacturing-establishment-count",
+      "title": "鋼板・鋼管など鋼材の製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/rolled-steel-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:room-air-conditioner-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "room-air-conditioner-household-ownership-rate",
+      "title": "エアコンの普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/room-air-conditioner-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:room-air-conditioner-ownership-two-or-more-person-households",
+      "kind": "municipality-ranking",
+      "key": "room-air-conditioner-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/room-air-conditioner-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:room-aircon-ownership-multi-person-households-per-1000",
+      "kind": "municipality-ranking",
+      "key": "room-aircon-ownership-multi-person-households-per-1000",
+      "title": "ルームエアコン所有数量の市区町村ランキング",
+      "href": "/municipalities/ranking/room-aircon-ownership-multi-person-households-per-1000",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:rooms-per-dwelling",
       "kind": "municipality-ranking",
       "key": "rooms-per-dwelling",
@@ -1159,6 +1335,22 @@
       "key": "route-bus-operator-employee-count",
       "title": "路線バスの運行業の従業者数の市区町村ランキング",
       "href": "/municipalities/ranking/route-bus-operator-employee-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:route-bus-operator-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "route-bus-operator-establishment-count",
+      "title": "路線バスの運行業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/route-bus-operator-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:row-house-housing-starts",
+      "kind": "municipality-ranking",
+      "key": "row-house-housing-starts",
+      "title": "長屋建て住宅の着工戸数の市区町村ランキング",
+      "href": "/municipalities/ranking/row-house-housing-starts",
       "published": false
     },
     {

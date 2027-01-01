@@ -23,6 +23,51 @@ export const specialNeedsSchoolExpenditurePersonnelShare: MetricConfig = {
     "displayName": "地方教育費調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003363675"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363797",
+        "cdCat01": "00000400",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "00001300"
+          ],
+          "denominatorCodes": [
+            "00001100"
+          ]
+        },
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363797"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003363737",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "00001300"
+          ],
+          "denominatorCodes": [
+            "00001100"
+          ]
+        },
+        "displayName": "地方教育費調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003363737"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "local-education-expense-survey",
   "seriesEnd": {
@@ -33,7 +78,7 @@ export const specialNeedsSchoolExpenditurePersonnelShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2016,
+    "from": 2014,
     "to": 2016
   },
   "yearFormat": "fiscal",

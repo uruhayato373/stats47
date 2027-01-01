@@ -6,7 +6,7 @@ export const localTravelTimeTravelers: MetricConfig = {
   "title": "移動した人の移動時間（通勤・通学を除く）",
   "subtitle": "10歳以上・行動した人だけの1日平均",
   "description": "通勤・通学以外の移動をした人（10歳以上）だけを対象にした、その行動の1日あたりの平均時間。",
-  "note": "10歳以上の標本調査。週全体の平均は平日・土曜日・日曜日を日数で重み付けした値。2021年調査は新型コロナウイルス感染症の流行期間にあたる。その行動をしなかった人は平均に含めないので、全員を対象にした平均時間とは異なる。行動した人が少ない行動は県ごとの誤差が大きい。",
+  "note": "10歳以上の標本調査。週全体の平均は平日・土曜日・日曜日を日数で重み付けした値。2021年調査は新型コロナウイルス感染症の流行期間にあたる。その行動をしなかった人は平均に含めないので、全員を対象にした平均時間とは異なる。行動した人が少ない行動は県ごとの誤差が大きい。1991年は15歳以上、1996年からは10歳以上が対象。",
   "unit": "分",
   "category": "laborwage",
   "source": {
@@ -75,6 +75,66 @@ export const localTravelTimeTravelers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003003341"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000092129",
+        "cdCat01": "001",
+        "cdCat02": "000",
+        "cdCat03": "012",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000092129"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueNotation": "hours-minutes"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000091273",
+        "cdCat01": "001",
+        "cdCat02": "000",
+        "cdCat03": "012",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000091273"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueNotation": "hours-minutes"
+    },
+    {
+      "years": [
+        1991
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000090640",
+        "cdCat01": "000",
+        "cdCat02": "001",
+        "cdCat03": "011",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000090640"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueNotation": "hours-minutes"
     }
   ],
   "entities": [
@@ -82,6 +142,9 @@ export const localTravelTimeTravelers: MetricConfig = {
   ],
   "years": {
     "years": [
+      1991,
+      1996,
+      2001,
       2006,
       2011,
       2016,

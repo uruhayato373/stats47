@@ -36,6 +36,52 @@ export const salesWorkerContinuousEmploymentYears: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003222821"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086532",
+        "cdTab": "003",
+        "cdCat01": "000",
+        "cdCat02": "060",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086532"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003004512",
+        "cdTab": "003",
+        "cdCat01": "000",
+        "cdCat02": "056",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003004512"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000141733",
+        "cdCat02": "001",
+        "cdCat03": "004",
+        "cdCat01": "000",
+        "cdCat04": "000",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000141733"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -43,6 +89,9 @@ export const salesWorkerContinuousEmploymentYears: MetricConfig = {
   ],
   "years": {
     "years": [
+      2002,
+      2007,
+      2012,
       2017,
       2022
     ]

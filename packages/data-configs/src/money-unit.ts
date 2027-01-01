@@ -32,7 +32,7 @@ import { parseUnit } from "./unit/unit-semantics";
 export function moneyUnitExponent(unit: string | null | undefined): number | null {
   if (typeof unit !== "string" || unit.trim() === "") return null;
   // 「10億円」のように 10 の倍数を単位の頭に付けた原単位 (法人土地・建物基本調査など)
-  const tens = /^(10+)(.*円)$/.exec(unit.trim());
+  const tens = /^(10+)(.*円)$/.exec(unit.trim().replace(/^1,000(?=.*円$)/, "1000"));
   const base = tens ? moneyUnitExponent(tens[2]) : null;
   if (tens && base !== null) return base + tens[1].length - 1;
   const parsed = parseUnit(unit);
@@ -138,6 +138,9 @@ export function pinnedClassUnit(
   // 小売物価統計の【】は銘柄の補足なので、金額の単位として読めるものだけを使う
   const inName = item?.name?.match(/【([^【】]+)】$/)?.[1];
   if (inName && moneyUnitExponent(inName) !== null) return inName;
+  // 企業活動基本調査は「売上高_百万円」と、項目名の最後の区切りに書く
+  const inTail = item?.name?.match(/_([^_]+)$/)?.[1];
+  if (inTail && moneyUnitExponent(inTail) !== null) return inTail;
   return axisName?.startsWith("単位") ? (item?.name ?? null) : null;
 }
 

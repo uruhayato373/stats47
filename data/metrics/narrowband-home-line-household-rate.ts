@@ -25,10 +25,7 @@ export const narrowbandHomeLineHouseholdRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2010,
-    "to": 2012
-  },
+  "years": {"years": [2010, 2011, 2012]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

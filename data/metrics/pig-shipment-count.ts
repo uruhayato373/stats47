@@ -42,8 +42,8 @@ export const pigShipmentCount: MetricConfig = {
   "denominator": "none",
   "surveyId": "livestock-distribution-survey",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに、全都道府県をまとめた豚の出荷頭数の表は2004年より後が無い"
+    "lastYear": 2009,
+    "reason": "e-Stat のデータベースに、全都道府県をまとめた豚の出荷頭数の表は2009年より後が無い"
   },
   "entities": [
     "prefecture"

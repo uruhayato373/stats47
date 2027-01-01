@@ -30,6 +30,19 @@ export const publicSportsAccessibleBathFacilityCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003080045"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003021068",
+        "cdCat02": "450",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003021068"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -41,6 +54,7 @@ export const publicSportsAccessibleBathFacilityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
       2011,
       2015
     ]

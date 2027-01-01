@@ -22,6 +22,58 @@ export const corporateOwnedForestArea: MetricConfig = {
     "displayName": "法人土地・建物基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003185091"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013296",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "015",
+            "025",
+            "019",
+            "029"
+          ]
+        },
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013296"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013406",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "018",
+            "028",
+            "015",
+            "025"
+          ]
+        },
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013406"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "corporate-land-building-survey",
   "seriesEnd": {
@@ -33,6 +85,8 @@ export const corporateOwnedForestArea: MetricConfig = {
   ],
   "years": {
     "years": [
+      1998,
+      2003,
       2008,
       2013
     ]

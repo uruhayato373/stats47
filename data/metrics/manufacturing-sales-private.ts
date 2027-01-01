@@ -23,8 +23,12 @@ export const manufacturingSalesPrivate: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   "years": {
-    "from": 2020,
-    "to": 2020,
+    "years": [
+      2011,
+      2013,
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "calculation": {

@@ -5,7 +5,7 @@ export const inPrefectureWorkingContractorCount: MetricConfig = {
   "key": "in-prefecture-working-contractor-count",
   "title": "県内で工事を施工した建設業者の数",
   "description": "その年度に都道府県内で元請の工事を施工した建設業者の数。県外に本社のある業者も含む。",
-  "note": "建設業の許可を受けた業者が対象で、工事を施工した都道府県で数える。遡って集計し直した表の値で、2019年度以前の表とは水準が大きく違うためつなげていない。1つの業者が複数の県で施工すると、県ごとに数えられる。",
+  "note": "建設業の許可を受けた業者が対象で、工事を施工した都道府県で数える。2020年度以降は遡って集計し直した表の値で、2019年度以前とは水準が大きく違うため、年をまたいだ増減は比べられない。1つの業者が複数の県で施工すると、県ごとに数えられる。",
   "unit": "業者",
   "category": "construction",
   "source": {
@@ -16,13 +16,197 @@ export const inPrefectureWorkingContractorCount: MetricConfig = {
     "displayName": "建設工事受注動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004017139"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126347",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126347"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126347",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126347"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126347",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126347"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126347",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126347"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003126384",
+        "cdCat01": "100",
+        "cdTab": "100",
+        "displayName": "建設工事受注動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003126384"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "construction-orders-statistics",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
+    "from": 2007,
     "to": 2024
   },
   "yearFormat": "fiscal",

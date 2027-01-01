@@ -16,6 +16,26 @@ export const largeBeefFarmCattleCount: MetricConfig = {
     "displayName": "畜産統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001884238"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238336",
+        "cdTab": "150",
+        "cdCat01": "300",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238336"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "livestock-statistics",
   "seriesEnd": {
@@ -37,6 +57,7 @@ export const largeBeefFarmCattleCount: MetricConfig = {
       1999,
       2001,
       2002,
+      2003,
       2004,
       2005,
       2006,

@@ -39,6 +39,23 @@ export const soybeanMutualAidInsuredAmount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003366392"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001793374",
+        "cdCat01": "014",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "畑作物共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001793374"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -49,12 +66,8 @@ export const soybeanMutualAidInsuredAmount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2018
-    ]
+    "from": 2014,
+    "to": 2018
   },
   "yearFormat": "calendar",
   "visualization": {

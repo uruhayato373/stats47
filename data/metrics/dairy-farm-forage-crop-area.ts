@@ -50,6 +50,7 @@ export const dairyFarmForageCropArea: MetricConfig = {
     },
     {
       "years": [
+        2003,
         2006,
         2007,
         2008,
@@ -82,6 +83,32 @@ export const dairyFarmForageCropArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003218070"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238206",
+        "cdCat01": "140",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238206"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003238206",
+        "cdCat01": "140",
+        "displayName": "畜産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003238206"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -92,7 +119,7 @@ export const dairyFarmForageCropArea: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2006,
+    "from": 2003,
     "to": 2019
   },
   "yearFormat": "calendar",

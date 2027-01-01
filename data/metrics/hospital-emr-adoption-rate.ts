@@ -5,7 +5,7 @@ export const hospitalEmrAdoptionRate: MetricConfig = {
   "key": "hospital-emr-adoption-rate",
   "title": "電子カルテを導入した病院の割合",
   "description": "病院のうち、診療録の電子化（電子カルテ）を医療機関全体または一部で行っている病院の割合。",
-  "note": "2023年10月1日現在。医療機関全体で電子化している場合と、一部で電子化している場合を合わせた割合。",
+  "note": "調査年の10月1日現在。医療機関全体で電子化している場合と、一部で電子化している場合を合わせた割合。",
   "unit": "％",
   "category": "socialsecurity",
   "source": {
@@ -30,14 +30,75 @@ export const hospitalEmrAdoptionRate: MetricConfig = {
     "displayName": "医療施設調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004024862"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003300569",
+        "cdTab": "50",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110",
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003300569"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004002026",
+        "cdTab": "50",
+        "cdCat03": "1",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "110",
+            "120"
+          ],
+          "denominatorCodes": [
+            "100"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "医療施設調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004002026"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "medical-facility-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      2017,
+      2020,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

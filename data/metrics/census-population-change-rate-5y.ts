@@ -32,6 +32,71 @@ export const censusPopulationChangeRate5y: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        1935,
+        1955,
+        1960,
+        1965,
+        1980,
+        1985,
+        1990,
+        1995,
+        2000,
+        2005,
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003411211",
+        "cdTab": "2030",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003411211"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1920,
+        1925,
+        1930,
+        1940,
+        1945,
+        1950,
+        1970,
+        1975
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003410211",
+        "cdTab": "1070",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003410211"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003445099",
+        "cdTab": "2020_35",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445099"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "citySource": {
@@ -48,6 +113,25 @@ export const censusPopulationChangeRate5y: MetricConfig = {
   ],
   "years": {
     "years": [
+      1920,
+      1925,
+      1930,
+      1935,
+      1940,
+      1945,
+      1950,
+      1955,
+      1960,
+      1965,
+      1970,
+      1975,
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
+      2005,
+      2010,
       2020,
       2025
     ]

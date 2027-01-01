@@ -55,13 +55,7 @@ export const publicHallHomeEducationClassParticipants: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2008,
-      2010,
-      2014
-    ]
-  },
+  "years": {"years": [2008, 2010, 2014]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

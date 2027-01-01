@@ -102,6 +102,39 @@ export const jobWisherRegularPreferenceRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003004562"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086574",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "cdCat04": "000",
+        "cdTab": "022",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "020"
+          ],
+          "denominatorCodes": [
+            "020",
+            "021",
+            "022",
+            "023",
+            "024",
+            "025",
+            "026",
+            "008"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086574"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -110,6 +143,7 @@ export const jobWisherRegularPreferenceRate: MetricConfig = {
   "years": {
     "years": [
       2007,
+      2012,
       2017,
       2022
     ]

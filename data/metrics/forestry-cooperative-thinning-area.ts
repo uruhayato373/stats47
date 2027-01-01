@@ -69,6 +69,41 @@ export const forestryCooperativeThinningArea: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003408484"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001873159",
+        "cdCat02": "002",
+        "cdCat03": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001873159"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001924428",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "森林組合一斉調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001924428"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -77,6 +112,8 @@ export const forestryCooperativeThinningArea: MetricConfig = {
   "years": {
     "years": [
       2017,
+      2018,
+      2019,
       2020,
       2022,
       2023

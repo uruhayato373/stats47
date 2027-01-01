@@ -19,6 +19,25 @@ export const serviceIndustryEquipmentLeaseContractAmount: MetricConfig = {
     "displayName": "特定サービス産業実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003132440"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105655",
+        "cdCat01": "0029380",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "特定サービス産業実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105655"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "specified-service-industries-survey",
   "seriesEnd": {
@@ -29,7 +48,7 @@ export const serviceIndustryEquipmentLeaseContractAmount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2014,
+    "from": 2013,
     "to": 2014
   },
   "yearFormat": "calendar",

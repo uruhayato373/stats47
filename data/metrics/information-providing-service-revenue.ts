@@ -5,7 +5,7 @@ export const informationProvidingServiceRevenue: MetricConfig = {
   "key": "information-providing-service-revenue",
   "title": "データベースなどの情報提供サービス業の収入額",
   "description": "サービス業基本調査で調べた、情報提供サービス業を営む民営の事業所の年間の収入金額。",
-  "note": "民営の事業所だけを数えた、1999年の調査の値で、当時の業種分類による。従業者30人未満の事業所は抽出して調べた推計値。",
+  "note": "民営の事業所だけを数えた値で、業種の分類は調査した当時のもの。従業者30人未満の事業所は抽出して調べた推計値。",
   "unit": "百万円",
   "category": "ict",
   "source": {
@@ -16,6 +16,46 @@ export const informationProvidingServiceRevenue: MetricConfig = {
     "displayName": "サービス業基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1994
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "075",
+        "cdCat02": "011",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000120239",
+        "cdCat01": "075",
+        "cdCat02": "012",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -10
+        },
+        "displayName": "サービス業基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000120239"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "service-industry-basic-survey",
   "seriesEnd": {
@@ -26,8 +66,11 @@ export const informationProvidingServiceRevenue: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1999,
-    "to": 1999
+    "years": [
+      1989,
+      1994,
+      1999
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

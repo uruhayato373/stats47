@@ -33,6 +33,54 @@ export const annualAgricultureIncomePerHousehold: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003440778"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004001243",
+        "cdTab": "03-2019",
+        "cdCat02": "2121",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004001243"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003426650",
+        "cdTab": "03-2019",
+        "cdCat02": "2121",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003426650"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003463885",
+        "cdTab": "03-2019",
+        "cdCat02": "2121",
+        "cdCat01": "0",
+        "cdCat03": "0",
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003463885"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -40,6 +88,9 @@ export const annualAgricultureIncomePerHousehold: MetricConfig = {
   ],
   "years": {
     "years": [
+      2004,
+      2009,
+      2014,
       2019,
       2024
     ]

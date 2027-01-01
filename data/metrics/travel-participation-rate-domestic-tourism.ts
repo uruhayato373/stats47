@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const travelParticipationRateDomesticTourism: MetricConfig = {
   "key": "travel-participation-rate-domestic-tourism",
   "title": "国内観光旅行の行動者率",
+  "note": "1986年と1991年は15歳以上、1996年からは10歳以上が対象。",
   "unit": "％",
   "category": "tourism",
   "source": {
@@ -33,6 +34,115 @@ export const travelParticipationRateDomesticTourism: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003188690"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000091303",
+        "cdCat01": "000",
+        "cdCat02": "016",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000091303"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000092171",
+        "cdCat01": "000",
+        "cdCat02": "016",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000092171"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000093531",
+        "cdCat01": "001",
+        "cdCat03": "002",
+        "cdCat02": "005",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000093531"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1991
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000090667",
+        "cdCat01": "000",
+        "cdCat02": "006",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000090667"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1986
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000090222",
+        "cdCat01": "000",
+        "cdCat02": "022",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000090222"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065379",
+        "cdCat01": "017",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065379"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -40,6 +150,12 @@ export const travelParticipationRateDomesticTourism: MetricConfig = {
   ],
   "years": {
     "years": [
+      1986,
+      1991,
+      1996,
+      2001,
+      2006,
+      2011,
       2016,
       2021
     ]

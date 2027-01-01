@@ -54,6 +54,34 @@ export const fisheryWakameCultureRopeLength: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003116951"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003260242",
+        "cdCat01": "100",
+        "cdCat02": "100",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003260242"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003123475",
+        "cdTab": "180",
+        "cdCat01": "11",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003123475"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -61,6 +89,8 @@ export const fisheryWakameCultureRopeLength: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2008,
       2013,
       2018,
       2023

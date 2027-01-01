@@ -45,7 +45,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { promisify } from "node:util";
-import { datasetDir } from "../../../config/datasets.mjs";
+import { datasetDir, datasetPath } from "../../../config/datasets.mjs";
 
 const execFileAsync = promisify(execFile);
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
@@ -334,6 +334,12 @@ export const PR_GATES = [
     why: "SSDS の指標を足す・yearFormat を変えると、定義の期間から決めた年の区切りと食い違う",
     run: () => tryRun("npm", ["run", "estat:ssds-year-format:check"]),
     hint: `${datasetDir("metrics.definitions")}/<key>.ts の yearFormat を表示された区切りに直す (根拠は npx tsx .claude/scripts/estat/check-ssds-year-format.ts --explain <key>)`,
+  },
+  {
+    name: "Estat Year Decisions",
+    why: "理由があって外した年を、値の照合だけで指標へ戻すと、対象や定義の違う値が混ざる",
+    run: () => tryRun("npm", ["run", "estat:year-decisions:check"]),
+    hint: `${datasetPath("estat.year-decisions")} の理由を読む。戻すと決めたら台帳の年を消し、そうでなければ指標の years から外す`,
   },
   {
     name: "SSDS Level Coverage",

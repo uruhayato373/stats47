@@ -68,16 +68,7 @@ export const fisherySpeciesCatchCutlassfish: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2008,
-        2009,
-        2010,
-        2011,
-        2012,
-        2013,
-        2014,
-        2015
-      ],
+      "years": [1964, 1976, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003238633",
@@ -164,6 +155,7 @@ export const fisherySpeciesCatchCutlassfish: MetricConfig = {
       1961,
       1962,
       1963,
+      1964,
       1965,
       1966,
       1967,
@@ -175,6 +167,7 @@ export const fisherySpeciesCatchCutlassfish: MetricConfig = {
       1973,
       1974,
       1975,
+      1976,
       1977,
       1978,
       1979,

@@ -27,8 +27,8 @@ export const wasteTreatedTotal: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2023,
+    "from": 1999,
+    "to": 2023
   },
   "yearFormat": "fiscal",
   "visualization": {

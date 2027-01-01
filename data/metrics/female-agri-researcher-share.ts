@@ -80,6 +80,27 @@ export const femaleAgriResearcherShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001794924"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003420916",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "140"
+          ],
+          "denominatorCodes": [
+            "130"
+          ]
+        },
+        "displayName": "農林水産関係試験研究機関基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003420916"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -91,6 +112,7 @@ export const femaleAgriResearcherShare: MetricConfig = {
       2015,
       2016,
       2018,
+      2019,
       2020
     ]
   },

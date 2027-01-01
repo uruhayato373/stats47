@@ -53,6 +53,31 @@ export const workerStudyMeetingParticipationRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003223011"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086581",
+        "cdTab": "021",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "021"
+          ],
+          "denominatorCodes": [
+            "001",
+            "033"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -60,6 +85,7 @@ export const workerStudyMeetingParticipationRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2012,
       2017,
       2022
     ]

@@ -5,7 +5,7 @@ export const detergentWholesaleSales: MetricConfig = {
   "key": "detergent-wholesale-sales",
   "title": "合成洗剤の卸売の年間販売額",
   "description": "経済センサス‐活動調査で、主な事業が「合成洗剤卸売業」の民営事業所の年間商品販売額の合計。",
-  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。販売額は調査の前の年の1年間の額。",
+  "note": "商品の販売額がある民営事業所が対象で、管理などの業務だけをする事業所は含まない。販売額は調査の前の年の1年間の額。2014年は商業統計調査、ほかの年は経済センサス‐活動調査の値で、調査の方法が違うため前後をそのまま比べられない。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -32,6 +32,20 @@ export const detergentWholesaleSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003389829"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149486",
+        "cdCat01": "0134000",
+        "cdCat02": "5524",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149486"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -44,6 +58,7 @@ export const detergentWholesaleSales: MetricConfig = {
   "years": {
     "years": [
       2012,
+      2014,
       2016
     ]
   },

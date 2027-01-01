@@ -2,8 +2,8 @@ import { NATIONAL_AREA_CODE } from '@stats47/area';
 import { describe, expect, it } from 'vitest';
 
 import { buildRecipe, parseRecipe } from '../recipe';
-import { OFFSET_PREFECTURE_CODE_TABLES, remapCapitalCityCodes, remapPrimaryAreas, remapSinglePrefectureRegions } from '../ingest/city-source';
-import { remapSupplementAreas, rescaleSupplementValues } from '../ingest/shape';
+import { OFFSET_PREFECTURE_CODE_TABLES, RICE_COST_2016_TABLES, remapCapitalCityCodes, remapPrimaryAreas, remapSinglePrefectureRegions } from '../ingest/city-source';
+import { hoursMinutesToMinutes, remapSupplementAreas, rescaleSupplementValues } from '../ingest/shape';
 import { mergeSupplementalValues } from '../supplemental-values';
 import { listAllMetrics } from '../registry';
 import type { MetricConfig } from '../types';
@@ -142,6 +142,17 @@ describe('rescaleSupplementValues — 補完の表だけ原単位が違うとき
   });
 });
 
+describe('hoursMinutesToMinutes — 「時間.分」で書かれた表', () => {
+  it('小数部を 60 進の分として読む (7.45 は 7 時間 45 分。0.1 は 10 分で、0.1 時間ではない)', () => {
+    const out = hoursMinutesToMinutes([v('13000', '1996', '7.45'), v('14000', '1996', '0.1'), v('15000', '1996', '8.00'), v('16000', '1996', '***')]);
+    expect(out.map((x) => x.$)).toEqual(['465', '10', '480', '***']);
+  });
+
+  it('分が 60 以上なら別の書き方の表なので止める', () => {
+    expect(() => hoursMinutesToMinutes([v('13000', '1996', '7.75')])).toThrow(/時間.分/);
+  });
+});
+
 describe('buildRecipe — supplementalSources の valueScale と entities', () => {
   const cfg = (sup: Record<string, unknown>): MetricConfig =>
     ({
@@ -231,6 +242,18 @@ describe('補完の地域写像と率の作り方', () => {
     ]);
     expect(used.length).toBeGreaterThan(0);
     expect([...new Set(used)].filter((id) => !OFFSET_PREFECTURE_CODE_TABLES.has(id))).toEqual([]);
+  });
+
+  it('米生産費の 2016 年の表は、関東と北陸の 10 県の値を本当の県へ戻し、ほかの表には使わせない', () => {
+    // 原典の「茨城」の欄には新潟の値、「神奈川」の欄には栃木の値が入っている
+    const rows = [v('07000', '2016', '7'), v('08000', '2016', '15'), v('14000', '2016', '9'), v('18000', '2016', '14'), v('19000', '2016', '19')];
+    expect(remapSupplementAreas(rows, 'rice-cost-2016-order').map((x) => [x['@area'], x.$])).toEqual([['07000', '7'], ['15000', '15'], ['09000', '9'], ['14000', '14'], ['19000', '19']]);
+    expect(() => remapSupplementAreas([v('08000', '2018', '1')], 'rice-cost-2016-order')).toThrow('2016 年の表ではない');
+    const tables = (remapped: boolean) => new Set(listAllMetrics().flatMap((m) => (m.supplementalSources ?? [])
+      .filter((x) => (x.areaRemap === 'rice-cost-2016-order') === remapped)
+      .map((x) => (x.source as { statsDataId?: string }).statsDataId ?? '')));
+    expect([...tables(true)].sort()).toEqual([...RICE_COST_2016_TABLES].sort());
+    expect([...tables(false)].filter((id) => RICE_COST_2016_TABLES.has(id))).toEqual([]);
   });
 
   it('過去の年の表でも、県 1 つだけの地方の行が県へ写り、レシピに残る (北海道と沖縄が黙って落ちない)', () => {

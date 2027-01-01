@@ -151,12 +151,100 @@ export const employeeOnlyHouseholdShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000031283"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032389",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "001",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "001",
+            "004",
+            "009"
+          ],
+          "numeratorCodes": [
+            "011"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032389"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030208",
+        "cdCat01": "00700",
+        "cdCat03": "001",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "001",
+            "004",
+            "009"
+          ],
+          "numeratorCodes": [
+            "011"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030208"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030938",
+        "cdCat01": "00700",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "denominatorCodes": [
+            "001",
+            "004",
+            "009"
+          ],
+          "numeratorCodes": [
+            "011"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030938"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1980,
+      1985,
       1990,
+      1995,
       2000,
       2005,
       2010,

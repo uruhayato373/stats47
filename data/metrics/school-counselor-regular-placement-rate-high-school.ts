@@ -137,6 +137,26 @@ export const schoolCounselorRegularPlacementRateHighSchool: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003037929"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017071",
+        "cdCat01": "20",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "90",
+            "100"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017071"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -147,21 +167,8 @@ export const schoolCounselorRegularPlacementRateHighSchool: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2008,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017,
-      2018,
-      2019
-    ]
+    "from": 2006,
+    "to": 2019
   },
   "yearFormat": "fiscal",
   "visualization": {

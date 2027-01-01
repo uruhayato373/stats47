@@ -5,17 +5,25 @@ export const photoPrintShopWorkers: MetricConfig = {
   "key": "photo-print-shop-workers",
   "title": "写真プリント・現像の店で働く人の数",
   "description": "経済センサス‐活動調査で、主な事業が「写真プリント,現像・焼付業」の民営事業所で働く人の数。",
-  "note": "サービスの事業収入を調べた民営事業所が対象で、主な事業がこの業種の事業所を数える。全産業の集計より事業所数は少し少ない。",
+  "note": "個人経営を含む民営事業所が対象で、一人や家族だけで営む事業所も数える。国や地方公共団体の事業所は含まない。",
   "unit": "人",
   "category": "commercial",
   "source": {
     "kind": "estat",
-    "statsDataId": "0004003270",
-    "cdTab": "302-2021",
+    "statsDataId": "0004005689",
+    "cdTab": "113-2021",
     "cdCat01": "79D",
-    "cdCat02": "0",
+    "cdCat02": "1",
     "displayName": "経済センサス-活動調査",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0004003270"
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0004005688",
+    "cdCat01": "79D",
+    "cdTab": "113-2021",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004005688"
   },
   "denominator": "none",
   "surveyId": "economic-census-activity",
@@ -26,21 +34,63 @@ export const photoPrintShopWorkers: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003215421",
-        "cdTab": "812",
-        "cdCat01": "0000",
-        "cdCat02": "16220",
+        "statsDataId": "0003218645",
+        "cdTab": "833",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "cdCat03": "16220",
         "displayName": "経済センサス-活動調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003215421"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003218645"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdTab": "189",
+        "cdCat01": "5910",
+        "cdCat02": "001",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "同じ業種を、同じ民営の全事業所で数えたほかの回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdCat01": "5910",
+        "cdCat02": "000",
+        "cdTab": "189",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [
+      2014,
       2016,
       2021
     ]

@@ -88,13 +88,7 @@ export const highSchoolHiredTeacherUnder30Rate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2009,
-      2013,
-      2016
-    ]
-  },
+  "years": {"years": [2009, 2013, 2016]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

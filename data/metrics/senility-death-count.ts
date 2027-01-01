@@ -14,22 +14,22 @@ export const senilityDeathCount: MetricConfig = {
     "cdCat03": "18100",
     "cdCat02": "00100",
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003412081",
+    "cdCat01": "00100",
+    "cdCat02": "Se31",
+    "cdTab": "10100",
+    "displayName": "人口動態統計",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003412081"
+  },
   "entities": [
     "prefecture",
+    "city"
   ],
   "years": {
-    "years": [
-      2015,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024,
-    ],
+    "from": 2014,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -142,6 +142,31 @@ export const juniorHighGraduatesToPartTimeHighSchoolShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003022677"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065817",
+        "cdTab": "0000000510",
+        "cdCat01": "002",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000209000",
+            "0000214000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065817"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -152,14 +177,8 @@ export const juniorHighGraduatesToPartTimeHighSchoolShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2009,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

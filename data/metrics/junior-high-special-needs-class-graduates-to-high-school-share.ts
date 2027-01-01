@@ -92,6 +92,30 @@ export const juniorHighSpecialNeedsClassGraduatesToHighSchoolShare: MetricConfig
         "url": "https://www.e-stat.go.jp/dbview?sid=0003023758"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065827",
+        "cdTab": "0000000530",
+        "cdCat01": "002",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "110"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065827"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -104,6 +128,8 @@ export const juniorHighSpecialNeedsClassGraduatesToHighSchoolShare: MetricConfig
   "years": {
     "years": [
       2010,
+      2011,
+      2012,
       2013,
       2015,
       2016

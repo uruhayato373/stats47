@@ -57,6 +57,60 @@ export const forestryEntity100haPlusShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001926086"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061402",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "010",
+            "011",
+            "012"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061402"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061402",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "010",
+            "011",
+            "012"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061402"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -66,6 +120,8 @@ export const forestryEntity100haPlusShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
+      2010,
       2015,
       2020
     ]

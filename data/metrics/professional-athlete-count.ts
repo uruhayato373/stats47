@@ -5,7 +5,7 @@ export const professionalAthleteCount: MetricConfig = {
   "key": "professional-athlete-count",
   "title": "プロスポーツ選手などの職業スポーツ従事者の人数",
   "description": "国勢調査の就業者のうち、プロ野球やサッカーの選手、力士、騎手などスポーツを職業にする人の数（職業分類「職業スポーツ従事者」）。",
-  "note": "住んでいる県で数え、調査の週の主な仕事で分類する。抽出調査票を抜き出して集計した推計値で、人数の少ない県は誤差が大きい。2005年は現在に近い職業分類に組み替えた集計。",
+  "note": "住んでいる県で数え、調査の週の主な仕事で分類する。抽出調査票を抜き出して集計した推計値で、人数の少ない県は誤差が大きい。2005年は現在に近い職業分類に組み替えた集計。2000年以前は調査した当時の分類による。",
   "unit": "人",
   "category": "laborwage",
   "source": {
@@ -64,6 +64,67 @@ export const professionalAthleteCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003024289"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030908",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "cdCat03": "049",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030908"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032560",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "cdCat02": "063",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032560"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000031701",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "cdCat02": "063",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000031701"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033586",
+        "cdCat01": "000",
+        "cdCat03": "000",
+        "cdCat02": "066",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033586"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -71,6 +132,10 @@ export const professionalAthleteCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      1985,
+      1990,
+      1995,
+      2000,
       2005,
       2010,
       2015,

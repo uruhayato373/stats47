@@ -7042,11 +7042,10 @@
       "statCode": "00450151",
       "statName": "月報　薬事工業生産動態統計調査 統計表",
       "decision": "implemented",
-      "reason": "医薬品・医療機器の生産金額、用途区分別の生産金額、製造所数、医薬品製造所の従業者数を指標にした。0の県が4割を超える配置用家庭薬は外した。",
+      "reason": "医薬品・医療機器・一般用医薬品の生産金額、製造所数、医薬品製造所の従業者数を指標にした。0の県が4割を超える配置用家庭薬は外した。",
       "metricKeys": [
         "pharmaceutical-production-value",
         "medical-device-production-value",
-        "prescription-drug-production-value",
         "otc-drug-production-value",
         "pharmaceutical-factory-count",
         "medical-device-factory-count",
@@ -15134,33 +15133,57 @@
   "tables": [
     {
       "statsDataId": "0001919659",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-operating-days"
+      ]
     },
     {
       "statsDataId": "0001919660",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-workers-per-facility"
+      ]
     },
     {
       "statsDataId": "0001919661",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "other-wild-game-processed-count",
+        "wild-game-processed-count"
+      ]
     },
     {
       "statsDataId": "0001919662",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-sales-volume",
+        "game-meat-utilization",
+        "game-pet-food-volume",
+        "venison-sales-volume",
+        "wild-boar-meat-sales-volume"
+      ]
     },
     {
       "statsDataId": "0001919663",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-utilization-per-facility"
+      ]
     },
     {
       "statsDataId": "0001919664",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-home-consumption-volume",
+        "game-processing-contract-volume"
+      ]
     },
     {
       "statsDataId": "0001919665",
@@ -15179,18 +15202,32 @@
     },
     {
       "statsDataId": "0001919673",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-meat-sales-value",
+        "game-facility-non-meat-sales-value",
+        "game-facility-total-value",
+        "game-facility-venison-sales-value",
+        "game-facility-wild-boar-meat-sales-value"
+      ]
     },
     {
       "statsDataId": "0001919674",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-revenue-per-facility"
+      ]
     },
     {
       "statsDataId": "0001919675",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "wild-boar-loin-sales-volume",
+        "wild-boar-thigh-sales-volume"
+      ]
     },
     {
       "statsDataId": "0001919676",
@@ -15199,13 +15236,22 @@
     },
     {
       "statsDataId": "0001919677",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "wild-boar-loin-unit-price",
+        "wild-boar-meat-unit-price",
+        "wild-boar-thigh-unit-price"
+      ]
     },
     {
       "statsDataId": "0001919678",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "venison-loin-sales-volume",
+        "venison-thigh-sales-volume"
+      ]
     },
     {
       "statsDataId": "0001919679",
@@ -15214,8 +15260,13 @@
     },
     {
       "statsDataId": "0001919680",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "venison-loin-unit-price",
+        "venison-thigh-unit-price",
+        "venison-unit-price"
+      ]
     },
     {
       "statsDataId": "0001919681",
@@ -15239,8 +15290,14 @@
     },
     {
       "statsDataId": "0001919685",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-sales-share-to-direct",
+        "game-meat-sales-share-to-processor",
+        "game-meat-sales-share-to-retail",
+        "game-meat-sales-share-to-wholesale"
+      ]
     },
     {
       "statsDataId": "0001919686",
@@ -15274,8 +15331,12 @@
     },
     {
       "statsDataId": "0001919694",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "deer-processed-count",
+        "wild-boar-processed-count"
+      ]
     },
     {
       "statsDataId": "0001919695",
@@ -15284,8 +15345,11 @@
     },
     {
       "statsDataId": "0001919696",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "private-game-processing-facility-count"
+      ]
     },
     {
       "statsDataId": "0001919697",
@@ -15294,13 +15358,19 @@
     },
     {
       "statsDataId": "0001919698",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-floor-area"
+      ]
     },
     {
       "statsDataId": "0001919699",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-capacity"
+      ]
     },
     {
       "statsDataId": "0001919700",
@@ -15309,8 +15379,11 @@
     },
     {
       "statsDataId": "0001919701",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "year-round-game-processing-facility-count"
+      ]
     },
     {
       "statsDataId": "0001994876",
@@ -15325,18 +15398,39 @@
     },
     {
       "statsDataId": "0002003132",
-      "decision": "excluded",
-      "reason": "組合の数は合併の進み方で決まり、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "agri-cooperative-count",
+        "general-agri-cooperative-count",
+        "invested-agri-cooperative-count",
+        "non-invested-agri-cooperative-count",
+        "specialized-agri-cooperative-count"
+      ]
     },
     {
       "statsDataId": "0002003146",
-      "decision": "excluded",
-      "reason": "組合の種類・区域・合併の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "agri-cooperative-corporation-count",
+        "beef-cattle-cooperative-corporation-count",
+        "dairy-cooperative-corporation-count",
+        "field-crop-cooperative-corporation-count",
+        "greenhouse-vegetable-cooperative-corporation-count",
+        "industrial-crop-cooperative-corporation-count",
+        "livestock-cooperative-corporation-count",
+        "mixed-farming-cooperative-corporation-count",
+        "rice-farming-cooperative-corporation-count"
+      ]
     },
     {
       "statsDataId": "0002006256",
-      "decision": "excluded",
-      "reason": "国有林の交付金で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "national-forest-municipal-grant-amount"
+      ]
     },
     {
       "statsDataId": "0002008824",
@@ -15345,38 +15439,77 @@
     },
     {
       "statsDataId": "0002015530",
-      "decision": "excluded",
-      "reason": "機器の種類・用途の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "woody-biomass-power-selling-generator-count",
+        "woody-biomass-self-use-generator-count"
+      ]
     },
     {
       "statsDataId": "0002015533",
-      "decision": "excluded",
-      "reason": "機器の種類・用途の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hot-water-biomass-boiler-count",
+        "space-heating-biomass-boiler-count",
+        "wood-drying-biomass-boiler-count",
+        "wood-pellet-boiler-count",
+        "wood-waste-boiler-count"
+      ]
     },
     {
       "statsDataId": "0002017362",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-operating-days",
+        "game-facility-workers-per-facility"
+      ]
     },
     {
       "statsDataId": "0002017363",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-home-consumption-volume",
+        "game-meat-sales-volume",
+        "game-meat-utilization",
+        "game-meat-utilization-per-facility",
+        "game-pet-food-volume",
+        "game-processing-contract-volume",
+        "venison-sales-volume",
+        "wild-boar-meat-sales-volume",
+        "wild-game-processed-count"
+      ]
     },
     {
       "statsDataId": "0002017365",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "deer-carcass-intake-weight",
+        "wild-boar-carcass-intake-weight",
+        "wild-game-carcass-intake-weight"
+      ]
     },
     {
       "statsDataId": "0002017366",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "deer-average-intake-weight",
+        "wild-boar-average-intake-weight"
+      ]
     },
     {
       "statsDataId": "0002017367",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-gun-capture-share",
+        "game-trap-capture-share"
+      ]
     },
     {
       "statsDataId": "0002017368",
@@ -15385,8 +15518,16 @@
     },
     {
       "statsDataId": "0002017370",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-meat-sales-value",
+        "game-facility-non-meat-sales-value",
+        "game-facility-revenue-per-facility",
+        "game-facility-total-value",
+        "game-facility-venison-sales-value",
+        "game-facility-wild-boar-meat-sales-value"
+      ]
     },
     {
       "statsDataId": "0002017373",
@@ -15405,28 +15546,59 @@
     },
     {
       "statsDataId": "0002017380",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-capacity",
+        "game-facility-floor-area",
+        "private-game-processing-facility-count",
+        "year-round-game-processing-facility-count"
+      ]
     },
     {
       "statsDataId": "0002017722",
-      "decision": "excluded",
-      "reason": "飼養頭数の規模別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dairy-cattle-count",
+        "dairy-cattle-per-holding",
+        "dairy-cattle-two-years-and-over-count",
+        "dairy-heifer-calf-births",
+        "dairy-uncalved-heifer-count",
+        "dairy-young-stock-count"
+      ]
     },
     {
       "statsDataId": "0002017724",
-      "decision": "excluded",
-      "reason": "飼養頭数の規模別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "beef-breeding-cow-count",
+        "beef-breeding-farm-count",
+        "beef-cattle-per-holding",
+        "beef-dairy-breed-share",
+        "beef-fattening-cattle-count",
+        "beef-fattening-farm-count",
+        "beef-growing-cattle-count",
+        "beef-japanese-breeds-cattle-count"
+      ]
     },
     {
       "statsDataId": "0002041057",
-      "decision": "excluded",
-      "reason": "入院・通院の有無を世帯の種類や年齢の内訳で見る表。県の比較に使う通院者率は別に採ってあり、内訳は千単位の丸めで順位が動く"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "households-with-inpatient-rate",
+        "households-with-outpatient-rate"
+      ]
     },
     {
       "statsDataId": "0002041058",
-      "decision": "excluded",
-      "reason": "入院・通院の有無を世帯の種類や年齢の内訳で見る表。県の比較に使う通院者率は別に採ってあり、内訳は千単位の丸めで順位が動く"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "self-employed-household-share"
+      ]
     },
     {
       "statsDataId": "0002041059",
@@ -15456,8 +15628,11 @@
     },
     {
       "statsDataId": "0002041063",
-      "decision": "excluded",
-      "reason": "普段の活動ができなかった日数がある人の割合は47県で20とおりの値しか無く、同じ順位が並ぶ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "activity-limited-days-rate"
+      ]
     },
     {
       "statsDataId": "0002041064",
@@ -15559,8 +15734,22 @@
     },
     {
       "statsDataId": "0002041076",
-      "decision": "excluded",
-      "reason": "症状・傷病別は1つの県の人数が千人単位の丸めで数千人にとどまる項目が多く、県の順位を決められない"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "abdominal-pain-symptom-person-count",
+        "appetite-loss-symptom-person-count",
+        "blurred-vision-symptom-person-count",
+        "chest-pain-symptom-person-count",
+        "chewing-difficulty-symptom-person-count",
+        "cold-limbs-symptom-person-count",
+        "constipation-symptom-person-count",
+        "cough-phlegm-symptom-person-count",
+        "cut-burn-symptom-person-count",
+        "diarrhea-symptom-person-count",
+        "dizziness-symptom-person-count",
+        "fatigue-symptom-person-count"
+      ]
     },
     {
       "statsDataId": "0002041077",
@@ -15577,8 +15766,22 @@
     },
     {
       "statsDataId": "0002041079",
-      "decision": "excluded",
-      "reason": "症状・傷病別は1つの県の人数が千人単位の丸めで数千人にとどまる項目が多く、県の順位を決められない"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "allergic-rhinitis-under-treatment-person-count",
+        "anemia-blood-under-treatment-person-count",
+        "arthrosis-under-treatment-person-count",
+        "asthma-under-treatment-person-count",
+        "atopic-dermatitis-under-treatment-person-count",
+        "cancer-under-treatment-person-count",
+        "common-cold-under-treatment-person-count",
+        "copd-under-treatment-person-count",
+        "dementia-under-treatment-person-count",
+        "dental-under-treatment-person-count",
+        "depression-mental-under-treatment-person-count",
+        "diabetes-under-treatment-person-count"
+      ]
     },
     {
       "statsDataId": "0002041080",
@@ -15673,23 +15876,39 @@
     },
     {
       "statsDataId": "0002041633",
-      "decision": "excluded",
-      "reason": "年金を受けている世帯の割合は、高齢の世帯がどれだけあるかをなぞる"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "pension-recipient-household-rate",
+        "pension-recipient-rate-elderly-households"
+      ]
     },
     {
       "statsDataId": "0002041634",
-      "decision": "excluded",
-      "reason": "家計の支出と住宅の広さは、家計調査と住宅・土地統計調査の指標で比べる。この調査の内訳は世帯人員と年齢の掛け合わせ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "average-household-expenditure-head-65plus",
+        "average-household-expenditure-living-survey"
+      ]
     },
     {
       "statsDataId": "0002041635",
-      "decision": "excluded",
-      "reason": "働き方・公的年金と医療保険の加入は、国勢調査・就業構造基本調査と業務統計の指標で比べる。この表は標本の推計で千単位の丸め"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "average-earners-per-household",
+        "earner-rate-in-household-members"
+      ]
     },
     {
       "statsDataId": "0002041636",
-      "decision": "excluded",
-      "reason": "乳幼児・児童・高齢者・見守りが要る人など対象の世帯が少なく、千単位の丸めで県の順位が動く"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "average-children-per-household-with-children",
+        "households-with-3plus-children-share"
+      ]
     },
     {
       "statsDataId": "0002041637",
@@ -15703,23 +15922,40 @@
     },
     {
       "statsDataId": "0002041639",
-      "decision": "excluded",
-      "reason": "山梨は児童のいる世帯100千世帯のうち44千世帯が「父母なし」で、全国 (9,917のうち141) とかけ離れている。母が働く世帯の割合が山梨だけ44.0%になり、順位に使えない"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "both-parents-working-households-with-children-rate",
+        "working-mother-households-with-children-rate"
+      ]
     },
     {
       "statsDataId": "0002041640",
-      "decision": "excluded",
-      "reason": "乳幼児・児童・高齢者・見守りが要る人など対象の世帯が少なく、千単位の丸めで県の順位が動く"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "infant-care-by-certified-childcare-center-rate",
+        "infant-care-by-grandparents-rate",
+        "infant-care-by-kindergarten-rate",
+        "infant-care-by-licensed-nursery-rate",
+        "infant-care-by-unlicensed-nursery-rate"
+      ]
     },
     {
       "statsDataId": "0002041641",
-      "decision": "excluded",
-      "reason": "乳幼児・児童・高齢者・見守りが要る人など対象の世帯が少なく、千単位の丸めで県の順位が動く"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "childcare-cost-70k-or-more-household-rate"
+      ]
     },
     {
       "statsDataId": "0002041642",
-      "decision": "excluded",
-      "reason": "育児にかかった費用は0.1万円単位で47県が17とおりの値しか無く、同じ順位が並ぶ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "average-monthly-childcare-cost"
+      ]
     },
     {
       "statsDataId": "0002041643",
@@ -15733,13 +15969,19 @@
     },
     {
       "statsDataId": "0002041645",
-      "decision": "excluded",
-      "reason": "世帯の家族類型・人員・年齢の構成は、全数を数える国勢調査の指標で比べる。この表は標本の推計で千単位の丸め"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "three-generation-share-of-elderly-households-with-65plus"
+      ]
     },
     {
       "statsDataId": "0002041646",
-      "decision": "excluded",
-      "reason": "乳幼児・児童・高齢者・見守りが要る人など対象の世帯が少なく、千単位の丸めで県の順位が動く"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "persons-needing-care-or-watch-count"
+      ]
     },
     {
       "statsDataId": "0002041647",
@@ -15783,8 +16025,12 @@
     },
     {
       "statsDataId": "0002065850",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-member-forest-area",
+        "forestry-cooperative-membership-rate"
+      ]
     },
     {
       "statsDataId": "0002065863",
@@ -15793,13 +16039,26 @@
     },
     {
       "statsDataId": "0002065872",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-cleaning-cutting-area",
+        "forestry-cooperative-planting-area",
+        "forestry-cooperative-precommercial-thinning-area",
+        "forestry-cooperative-silviculture-labor-days",
+        "forestry-cooperative-silviculture-revenue",
+        "forestry-cooperative-weeding-area"
+      ]
     },
     {
       "statsDataId": "0002065879",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-forest-management-plan-area",
+        "forestry-cooperative-planned-final-felling-area",
+        "forestry-cooperative-planned-thinning-area"
+      ]
     },
     {
       "statsDataId": "0002065893",
@@ -15808,8 +16067,18 @@
     },
     {
       "statsDataId": "0002066018",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "chip-roundwood-demand-volume",
+        "imported-roundwood-volume",
+        "roundwood-demand-volume",
+        "roundwood-domestic-share",
+        "roundwood-other-prefecture-share",
+        "roundwood-own-prefecture-share",
+        "sawmill-roundwood-demand-volume",
+        "us-roundwood-volume"
+      ]
     },
     {
       "statsDataId": "0002066019",
@@ -15826,13 +16095,22 @@
     },
     {
       "statsDataId": "0002066025",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "sawmill-domestic-only-plant-share"
+      ]
     },
     {
       "statsDataId": "0002066039",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "wood-chip-broadleaf-production-volume",
+        "wood-chip-from-logs-volume",
+        "wood-chip-from-mill-residue-volume",
+        "wood-chip-production-volume"
+      ]
     },
     {
       "statsDataId": "0002066363",
@@ -15913,13 +16191,19 @@
     },
     {
       "statsDataId": "0002066982",
-      "decision": "excluded",
-      "reason": "種苗・観賞魚で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "trout-fry-sales-count"
+      ]
     },
     {
       "statsDataId": "0002066983",
-      "decision": "excluded",
-      "reason": "種苗・観賞魚で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "nishikigoi-sales-count"
+      ]
     },
     {
       "statsDataId": "0002067008",
@@ -15928,8 +16212,11 @@
     },
     {
       "statsDataId": "0002067080",
-      "decision": "excluded",
-      "reason": "国有林の交付金で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "national-forest-municipal-grant-amount"
+      ]
     },
     {
       "statsDataId": "0002073010",
@@ -15938,13 +16225,21 @@
     },
     {
       "statsDataId": "0002111748",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "raw-milk-shipped-in-volume",
+        "raw-milk-shipped-out-volume"
+      ]
     },
     {
       "statsDataId": "0002111769",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "market-milk-shipped-in-volume",
+        "market-milk-shipped-out-volume"
+      ]
     },
     {
       "statsDataId": "0002111964",
@@ -15980,48 +16275,110 @@
     },
     {
       "statsDataId": "0002116941",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "raw-milk-for-cream-volume",
+        "raw-milk-for-dairy-products-volume",
+        "raw-milk-for-drinking-volume",
+        "raw-milk-processed-volume"
+      ]
     },
     {
       "statsDataId": "0002117144",
-      "decision": "excluded",
-      "reason": "国有林の交付金で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "national-forest-municipal-grant-amount"
+      ]
     },
     {
       "statsDataId": "0002119701",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-operating-days",
+        "game-facility-workers-per-facility"
+      ]
     },
     {
       "statsDataId": "0002119702",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-home-consumption-volume",
+        "game-meat-sales-volume",
+        "game-meat-utilization",
+        "game-meat-utilization-per-facility",
+        "game-pet-food-volume",
+        "game-processing-contract-volume",
+        "other-wild-game-processed-count",
+        "wild-game-processed-count"
+      ]
     },
     {
       "statsDataId": "0002119708",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "deer-carcass-purchase-price",
+        "game-processing-contract-unit-price",
+        "wild-boar-carcass-purchase-price",
+        "wild-game-carcass-purchase-price"
+      ]
     },
     {
       "statsDataId": "0002119709",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-meat-sales-value",
+        "game-facility-non-meat-sales-value",
+        "game-facility-revenue-per-facility",
+        "game-facility-total-value",
+        "game-facility-venison-sales-value",
+        "game-facility-wild-boar-meat-sales-value"
+      ]
     },
     {
       "statsDataId": "0002119715",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-sales-share-to-direct",
+        "game-meat-sales-share-to-processor",
+        "game-meat-sales-share-to-retail",
+        "game-meat-sales-share-to-wholesale"
+      ]
     },
     {
       "statsDataId": "0002119716",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-capacity",
+        "private-game-processing-facility-count",
+        "year-round-game-processing-facility-count"
+      ]
     },
     {
       "statsDataId": "0002119745",
-      "decision": "excluded",
-      "reason": "品目別で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "chili-pepper-harvest-volume",
+        "flowering-nabana-harvest-volume",
+        "flowering-nabana-planted-area",
+        "jute-mallow-harvest-volume",
+        "leafy-nabana-harvest-volume",
+        "leafy-nabana-planted-area",
+        "malabar-spinach-harvest-volume",
+        "myoga-harvest-volume",
+        "okra-harvest-volume",
+        "okra-planted-area",
+        "paprika-harvest-volume",
+        "parsley-harvest-volume"
+      ]
     },
     {
       "statsDataId": "0002121864",
@@ -16145,8 +16502,12 @@
     },
     {
       "statsDataId": "0002146077",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "inland-aquaculture-entity-count",
+        "inland-fishery-management-entity-count"
+      ]
     },
     {
       "statsDataId": "0002146078",
@@ -16165,8 +16526,11 @@
     },
     {
       "statsDataId": "0002146081",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "inland-aquaculture-pond-count"
+      ]
     },
     {
       "statsDataId": "0002146082",
@@ -16175,8 +16539,11 @@
     },
     {
       "statsDataId": "0002146083",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "inland-aquaculture-area"
+      ]
     },
     {
       "statsDataId": "0002146084",
@@ -16195,8 +16562,15 @@
     },
     {
       "statsDataId": "0002146087",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "eel-farm-count",
+        "inland-fish-seedling-farm-count",
+        "inland-rainbow-trout-farm-count",
+        "nishikigoi-farm-count",
+        "ornamental-fish-farm-count"
+      ]
     },
     {
       "statsDataId": "0002146088",
@@ -16225,8 +16599,12 @@
     },
     {
       "statsDataId": "0002146093",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "inland-flowing-water-pond-farm-count",
+        "inland-reservoir-farm-count"
+      ]
     },
     {
       "statsDataId": "0002146094",
@@ -16270,8 +16648,11 @@
     },
     {
       "statsDataId": "0002146102",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "inland-aquaculture-average-sales"
+      ]
     },
     {
       "statsDataId": "0002146103",
@@ -16380,8 +16761,11 @@
     },
     {
       "statsDataId": "0002146124",
-      "decision": "excluded",
-      "reason": "内水面養殖の経営体の内訳で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "inland-aquaculture-successor-secured-share"
+      ]
     },
     {
       "statsDataId": "0002146125",
@@ -16490,8 +16874,13 @@
     },
     {
       "statsDataId": "0002146448",
-      "decision": "excluded",
-      "reason": "水産加工場の数と従業者数を採った。この表は工場の形態・規模・設備の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "cold-storage-company-plant-count",
+        "cold-storage-cooperative-plant-count",
+        "cold-storage-plant-count"
+      ]
     },
     {
       "statsDataId": "0002146449",
@@ -16500,8 +16889,11 @@
     },
     {
       "statsDataId": "0002146450",
-      "decision": "excluded",
-      "reason": "工場の規模・区分別の分布だけ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "cold-storage-warehouse-business-plant-count"
+      ]
     },
     {
       "statsDataId": "0002146451",
@@ -16520,8 +16912,11 @@
     },
     {
       "statsDataId": "0002146454",
-      "decision": "excluded",
-      "reason": "水産加工場の数と従業者数を採った。この表は工場の形態・規模・設備の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "cold-storage-worker-count"
+      ]
     },
     {
       "statsDataId": "0002146455",
@@ -16580,8 +16975,11 @@
     },
     {
       "statsDataId": "0002146466",
-      "decision": "excluded",
-      "reason": "工場の規模・区分別の分布だけ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "cold-storage-commercial-plant-count"
+      ]
     },
     {
       "statsDataId": "0002146467",
@@ -16620,8 +17018,11 @@
     },
     {
       "statsDataId": "0002146474",
-      "decision": "excluded",
-      "reason": "水産加工場の数と従業者数を採った。この表は工場の形態・規模・設備の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "cold-storage-capacity"
+      ]
     },
     {
       "statsDataId": "0002146475",
@@ -16640,8 +17041,11 @@
     },
     {
       "statsDataId": "0002146478",
-      "decision": "excluded",
-      "reason": "水産加工場の数と従業者数を採った。この表は工場の形態・規模・設備の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "cold-storage-freezing-capacity"
+      ]
     },
     {
       "statsDataId": "0002146479",
@@ -16746,8 +17150,22 @@
     },
     {
       "statsDataId": "0002146498",
-      "decision": "excluded",
-      "reason": "水産加工場の数と従業者数を採った。この表は工場の形態・規模・設備の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "bushi-processing-plant-count",
+        "dried-atka-mackerel-processing-plant-count",
+        "dried-flounder-processing-plant-count",
+        "dried-horse-mackerel-processing-plant-count",
+        "dried-mackerel-processing-plant-count",
+        "dried-sardine-processing-plant-count",
+        "dried-unsalted-processing-plant-count",
+        "fresh-frozen-processing-plant-count",
+        "frozen-food-processing-plant-count",
+        "frozen-horse-mackerel-processing-plant-count",
+        "frozen-mackerel-processing-plant-count",
+        "frozen-sardine-processing-plant-count"
+      ]
     },
     {
       "statsDataId": "0002146499",
@@ -16766,13 +17184,21 @@
     },
     {
       "statsDataId": "0002146502",
-      "decision": "excluded",
-      "reason": "水産加工場の数と従業者数を採った。この表は工場の形態・規模・設備の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "bushi-production-volume",
+        "other-processed-seafood-food-production-volume",
+        "shirasu-production-volume"
+      ]
     },
     {
       "statsDataId": "0002146503",
-      "decision": "excluded",
-      "reason": "工場の規模・区分別の分布だけ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "seafood-processing-average-sales"
+      ]
     },
     {
       "statsDataId": "0002146504",
@@ -16796,8 +17222,11 @@
     },
     {
       "statsDataId": "0002146508",
-      "decision": "excluded",
-      "reason": "工場の規模・区分別の分布だけ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "seafood-processing-all-domestic-material-share"
+      ]
     },
     {
       "statsDataId": "0002146509",
@@ -16806,8 +17235,11 @@
     },
     {
       "statsDataId": "0002146510",
-      "decision": "excluded",
-      "reason": "工場の規模・区分別の分布だけ"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "seafood-processing-direct-from-fishers-share"
+      ]
     },
     {
       "statsDataId": "0002146511",
@@ -16970,8 +17402,22 @@
     },
     {
       "statsDataId": "0003321925",
-      "decision": "excluded",
-      "reason": "非営利団体・公的機関の研究者は研究所の立地で一部の県に集まり、暮らしや産業の比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "public-research-institute-assistant-count",
+        "public-research-institute-count",
+        "public-research-institute-employee-count",
+        "public-research-institute-external-research-funds-paid",
+        "public-research-institute-external-research-funds-received",
+        "public-research-institute-research-expenditure",
+        "public-research-institute-research-expenditure-per-researcher",
+        "public-research-institute-research-fixed-asset-cost",
+        "public-research-institute-research-materials-cost",
+        "public-research-institute-research-personnel-cost",
+        "public-research-institute-research-staff-count",
+        "public-research-institute-research-support-staff-count"
+      ]
     },
     {
       "statsDataId": "0003355871",
@@ -17006,8 +17452,11 @@
     },
     {
       "statsDataId": "0003398439",
-      "decision": "excluded",
-      "reason": "国際登録出願は本社のある県に集まり、国内の出願の指標と同じ見え方になる"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "trademark-international-application-count"
+      ]
     },
     {
       "statsDataId": "0003398465",
@@ -17587,8 +18036,11 @@
     },
     {
       "statsDataId": "0004011997",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "clinic-individually-owned-rate"
+      ]
     },
     {
       "statsDataId": "0004011999",
@@ -17602,8 +18054,11 @@
     },
     {
       "statsDataId": "0004012003",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-individually-owned-rate"
+      ]
     },
     {
       "statsDataId": "0004012005",
@@ -17622,13 +18077,21 @@
     },
     {
       "statsDataId": "0004012011",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "clinic-closure-count",
+        "clinic-opening-count"
+      ]
     },
     {
       "statsDataId": "0004012013",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-closure-count",
+        "dental-clinic-opening-count"
+      ]
     },
     {
       "statsDataId": "0004016773",
@@ -17663,8 +18126,11 @@
     },
     {
       "statsDataId": "0004017120",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "minister-licensed-construction-contractor-count"
+      ]
     },
     {
       "statsDataId": "0004017121",
@@ -17676,28 +18142,64 @@
     },
     {
       "statsDataId": "0004017122",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "construction-engineer-count",
+        "construction-engineer-share",
+        "construction-executive-share",
+        "construction-site-worker-count",
+        "construction-site-worker-share",
+        "construction-subcontracted-worker-count",
+        "construction-temporary-day-worker-count"
+      ]
     },
     {
       "statsDataId": "0004017123",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "construction-contractor-side-business-sales"
+      ]
     },
     {
       "statsDataId": "0004017124",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "construction-orders-received-amount"
+      ]
     },
     {
       "statsDataId": "0004017125",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "construction-contractor-operating-profit",
+        "construction-contractor-personnel-cost",
+        "construction-contractor-value-added",
+        "construction-cost-labor-share",
+        "construction-cost-subcontracting-share"
+      ]
     },
     {
       "statsDataId": "0004017126",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "building-works-contractor-count",
+        "carpentry-works-contractor-count",
+        "civil-and-building-construction-contractor-count",
+        "civil-engineering-works-contractor-count",
+        "demolition-works-contractor-count",
+        "electrical-works-contractor-count",
+        "equipment-installation-contractor-count",
+        "general-construction-contractor-count",
+        "interior-finishing-works-contractor-count",
+        "machinery-installation-works-contractor-count",
+        "painting-works-contractor-count",
+        "paving-works-contractor-count"
+      ]
     },
     {
       "statsDataId": "0004017127",
@@ -17714,13 +18216,32 @@
     },
     {
       "statsDataId": "0004017130",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "building-works-contractor-worker-count",
+        "carpentry-works-contractor-worker-count",
+        "civil-and-building-construction-contractor-worker-count",
+        "civil-engineering-works-contractor-worker-count",
+        "demolition-works-contractor-worker-count",
+        "electrical-works-contractor-worker-count",
+        "equipment-installation-contractor-worker-count",
+        "fittings-works-contractor-worker-count",
+        "general-construction-contractor-worker-count",
+        "interior-finishing-works-contractor-worker-count",
+        "landscaping-works-contractor-worker-count",
+        "machinery-installation-works-contractor-worker-count"
+      ]
     },
     {
       "statsDataId": "0004017131",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "equipment-installation-contractor-value-added",
+        "general-construction-contractor-value-added",
+        "specialty-trade-construction-contractor-value-added"
+      ]
     },
     {
       "statsDataId": "0004017132",
@@ -17762,8 +18283,11 @@
     },
     {
       "statsDataId": "0004017139",
-      "decision": "excluded",
-      "reason": "建設業者の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "in-prefecture-working-contractor-count"
+      ]
     },
     {
       "statsDataId": "0004017140",
@@ -17856,13 +18380,19 @@
     },
     {
       "statsDataId": "0004024808",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-medical-corporation-rate"
+      ]
     },
     {
       "statsDataId": "0004024809",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "small-hospital-under-100-beds-share"
+      ]
     },
     {
       "statsDataId": "0004024810",
@@ -17931,8 +18461,11 @@
     },
     {
       "statsDataId": "0004024820",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "clinic-individually-owned-rate"
+      ]
     },
     {
       "statsDataId": "0004024821",
@@ -17961,8 +18494,11 @@
     },
     {
       "statsDataId": "0004024826",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-individually-owned-rate"
+      ]
     },
     {
       "statsDataId": "0004024827",
@@ -18016,8 +18552,12 @@
     },
     {
       "statsDataId": "0004024837",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-closure-count",
+        "dental-clinic-opening-count"
+      ]
     },
     {
       "statsDataId": "0004024838",
@@ -18026,8 +18566,12 @@
     },
     {
       "statsDataId": "0004024839",
-      "decision": "excluded",
-      "reason": "同じ調査から病院・診療所の機能の指標を採った。残りの内訳は、施設数が少ないか、既にある指標と近い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dementia-ward-bed-count",
+        "recovery-rehabilitation-ward-bed-count"
+      ]
     },
     {
       "statsDataId": "0004024840",
@@ -18052,23 +18596,38 @@
     },
     {
       "statsDataId": "0004024843",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-outside-prescription-rate"
+      ]
     },
     {
       "statsDataId": "0004024844",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "disaster-base-hospital-count",
+        "home-care-support-hospital-count",
+        "open-system-hospital-count",
+        "regional-medical-support-hospital-count"
+      ]
     },
     {
       "statsDataId": "0004024845",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "discharge-planning-staff-count"
+      ]
     },
     {
       "statsDataId": "0004024846",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "physician-clerk-count"
+      ]
     },
     {
       "statsDataId": "0004024847",
@@ -18080,8 +18639,11 @@
     },
     {
       "statsDataId": "0004024848",
-      "decision": "excluded",
-      "reason": "同じ調査から病院・診療所の機能の指標を採った。残りの内訳は、施設数が少ないか、既にある指標と近い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-night-emergency-daily-rate"
+      ]
     },
     {
       "statsDataId": "0004024849",
@@ -18116,8 +18678,11 @@
     },
     {
       "statsDataId": "0004024854",
-      "decision": "excluded",
-      "reason": "同じ調査から病院・診療所の機能の指標を採った。残りの内訳は、施設数が少ないか、既にある指標と近い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "tertiary-emergency-hospital-count"
+      ]
     },
     {
       "statsDataId": "0004024855",
@@ -18129,18 +18694,33 @@
     },
     {
       "statsDataId": "0004024856",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-outsourced-cleaning-rate",
+        "hospital-outsourced-laboratory-test-rate",
+        "hospital-outsourced-medical-device-maintenance-rate",
+        "hospital-outsourced-medical-gas-maintenance-rate",
+        "hospital-outsourced-patient-meal-rate",
+        "hospital-outsourced-patient-transport-rate",
+        "hospital-outsourced-sterilization-rate"
+      ]
     },
     {
       "statsDataId": "0004024857",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-holiday-morning-open-rate"
+      ]
     },
     {
       "statsDataId": "0004024858",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-smoke-free-premises-rate"
+      ]
     },
     {
       "statsDataId": "0004024859",
@@ -18152,28 +18732,46 @@
     },
     {
       "statsDataId": "0004024860",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-ordering-system-rate"
+      ]
     },
     {
       "statsDataId": "0004024861",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-pacs-rate"
+      ]
     },
     {
       "statsDataId": "0004024862",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-emr-adoption-rate"
+      ]
     },
     {
       "statsDataId": "0004024863",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-cloud-medical-data-rate",
+        "hospital-electronic-data-provision-rate",
+        "hospital-medical-data-sharing-rate"
+      ]
     },
     {
       "statsDataId": "0004024864",
-      "decision": "excluded",
-      "reason": "同じ調査から病院・診療所の機能の指標を採った。残りの内訳は、施設数が少ないか、既にある指標と近い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-telepathology-rate",
+        "hospital-teleradiology-rate"
+      ]
     },
     {
       "statsDataId": "0004024865",
@@ -18182,8 +18780,12 @@
     },
     {
       "statsDataId": "0004024866",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-daily-infection-round-rate",
+        "hospital-infection-control-staff-rate"
+      ]
     },
     {
       "statsDataId": "0004024868",
@@ -18248,8 +18850,11 @@
     },
     {
       "statsDataId": "0004024877",
-      "decision": "excluded",
-      "reason": "職種・病棟別の内訳。職種の総数は既存指標がある"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-two-shift-nursing-rate"
+      ]
     },
     {
       "statsDataId": "0004024878",
@@ -18258,13 +18863,19 @@
     },
     {
       "statsDataId": "0004024879",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-new-nurse-training-rate"
+      ]
     },
     {
       "statsDataId": "0004024880",
-      "decision": "excluded",
-      "reason": "職種・病棟別の内訳。職種の総数は既存指標がある"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-judo-therapist-count"
+      ]
     },
     {
       "statsDataId": "0004024881",
@@ -18359,8 +18970,11 @@
     },
     {
       "statsDataId": "0004024895",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "workplace-clinic-count"
+      ]
     },
     {
       "statsDataId": "0004024896",
@@ -18422,8 +19036,13 @@
     },
     {
       "statsDataId": "0004024904",
-      "decision": "excluded",
-      "reason": "同じ調査から病院・診療所の機能の指標を採った。残りの内訳は、施設数が少ないか、既にある指標と近い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "clinic-remote-home-care-rate",
+        "clinic-teleradiology-rate",
+        "telepathology-clinic-count"
+      ]
     },
     {
       "statsDataId": "0004024905",
@@ -18485,13 +19104,19 @@
     },
     {
       "statsDataId": "0004024915",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-self-pay-only-rate"
+      ]
     },
     {
       "statsDataId": "0004024916",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-outside-prescription-rate"
+      ]
     },
     {
       "statsDataId": "0004024917",
@@ -18510,13 +19135,19 @@
     },
     {
       "statsDataId": "0004024920",
-      "decision": "excluded",
-      "reason": "院内の運営体制で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-overseas-dental-lab-order-rate"
+      ]
     },
     {
       "statsDataId": "0004024921",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-smoke-free-premises-rate"
+      ]
     },
     {
       "statsDataId": "0004024922",
@@ -18554,8 +19185,11 @@
     },
     {
       "statsDataId": "0004024927",
-      "decision": "excluded",
-      "reason": "院内の体制・届出の内訳で、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-care-facility-cooperation-rate"
+      ]
     },
     {
       "statsDataId": "0004024928",
@@ -18613,8 +19247,11 @@
     },
     {
       "statsDataId": "0004025796",
-      "decision": "excluded",
-      "reason": "性・年齢・傷病の細かい内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "benign-tumor-patient-count"
+      ]
     },
     {
       "statsDataId": "0004025797",
@@ -18628,8 +19265,22 @@
     },
     {
       "statsDataId": "0004025799",
-      "decision": "excluded",
-      "reason": "性・年齢・傷病の細かい内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "allergic-rhinitis-patient-count",
+        "alzheimer-disease-patient-count",
+        "breast-cancer-patient-count",
+        "cerebral-hemorrhage-patient-count",
+        "chronic-sinusitis-patient-count",
+        "conjunctivitis-patient-count",
+        "dementia-patient-count",
+        "health-checkup-visit-patient-count",
+        "intervertebral-disc-disorder-patient-count",
+        "low-back-pain-sciatica-patient-count",
+        "parkinson-disease-patient-count",
+        "refraction-disorder-patient-count"
+      ]
     },
     {
       "statsDataId": "0004026080",
@@ -18643,8 +19294,22 @@
     },
     {
       "statsDataId": "0004026082",
-      "decision": "excluded",
-      "reason": "性・年齢・傷病の細かい内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "acne-patient-count",
+        "acute-sinusitis-patient-count",
+        "angina-pectoris-patient-count",
+        "arrhythmia-patient-count",
+        "atopic-dermatitis-patient-count",
+        "chronic-kidney-disease-patient-count",
+        "constipation-patient-count",
+        "contact-dermatitis-patient-count",
+        "dislocation-sprain-patient-count",
+        "femur-fracture-patient-count",
+        "glaucoma-patient-count",
+        "hearing-loss-patient-count"
+      ]
     },
     {
       "statsDataId": "0004026083",
@@ -18699,8 +19364,11 @@
     },
     {
       "statsDataId": "0004026115",
-      "decision": "excluded",
-      "reason": "性・年齢・傷病の細かい内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "readmission-within-30days-rate"
+      ]
     },
     {
       "statsDataId": "0004026117",
@@ -18774,8 +19442,22 @@
     },
     {
       "statsDataId": "0004026601",
-      "decision": "excluded",
-      "reason": "同じ調査から病院・診療所の機能の指標を採った。残りの内訳は、施設数が少ないか、既にある指標と近い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-ambulance-escort-care-count",
+        "hospital-care-insurance-home-nursing-provider-count",
+        "hospital-care-insurance-home-nursing-visit-count",
+        "hospital-care-insurance-home-rehabilitation-provider-count",
+        "hospital-care-insurance-home-rehabilitation-visit-count",
+        "hospital-home-care-management-count",
+        "hospital-home-care-management-provider-count",
+        "hospital-home-end-of-life-care-case-count",
+        "hospital-home-end-of-life-care-provider-count",
+        "hospital-home-medical-service-provider-count",
+        "hospital-home-medical-visit-count",
+        "hospital-home-nursing-visit-count"
+      ]
     },
     {
       "statsDataId": "0004026680",
@@ -18787,8 +19469,15 @@
     },
     {
       "statsDataId": "0004026740",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "deer-average-intake-weight",
+        "deer-carcass-intake-weight",
+        "wild-boar-average-intake-weight",
+        "wild-boar-carcass-intake-weight",
+        "wild-game-carcass-intake-weight"
+      ]
     },
     {
       "statsDataId": "0004027984",
@@ -18867,8 +19556,15 @@
     },
     {
       "statsDataId": "0004037207",
-      "decision": "excluded",
-      "reason": "月別・県間交流の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "adult-cattle-shipment-count",
+        "calf-slaughter-shipment-count",
+        "crossbred-cattle-shipment-count",
+        "dairy-breed-shipment-count",
+        "wagyu-shipment-count"
+      ]
     },
     {
       "statsDataId": "0004037245",
@@ -18920,8 +19616,15 @@
     },
     {
       "statsDataId": "0004041481",
-      "decision": "excluded",
-      "reason": "組合の数は合併の進み方で決まり、暮らしの比較に使いにくい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "agri-cooperative-count",
+        "general-agri-cooperative-count",
+        "invested-agri-cooperative-count",
+        "non-invested-agri-cooperative-count",
+        "specialized-agri-cooperative-count"
+      ]
     },
     {
       "statsDataId": "0004041482",
@@ -18965,13 +19668,34 @@
     },
     {
       "statsDataId": "0004041495",
-      "decision": "excluded",
-      "reason": "組合の種類・区域・合併の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "agri-cooperative-corporation-count",
+        "beef-cattle-cooperative-corporation-count",
+        "dairy-cooperative-corporation-count",
+        "field-crop-cooperative-corporation-count",
+        "greenhouse-vegetable-cooperative-corporation-count",
+        "industrial-crop-cooperative-corporation-count",
+        "livestock-cooperative-corporation-count",
+        "mixed-farming-cooperative-corporation-count",
+        "rice-farming-cooperative-corporation-count"
+      ]
     },
     {
       "statsDataId": "0004041996",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "chip-roundwood-demand-volume",
+        "imported-roundwood-volume",
+        "roundwood-demand-volume",
+        "roundwood-domestic-share",
+        "roundwood-other-prefecture-share",
+        "roundwood-own-prefecture-share",
+        "sawmill-roundwood-demand-volume",
+        "us-roundwood-volume"
+      ]
     },
     {
       "statsDataId": "0004041997",
@@ -18996,23 +19720,36 @@
     },
     {
       "statsDataId": "0004042000",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "large-sawmill-count",
+        "sawmill-count"
+      ]
     },
     {
       "statsDataId": "0004042001",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "sawmill-power-capacity"
+      ]
     },
     {
       "statsDataId": "0004042002",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "sawmill-domestic-roundwood-share"
+      ]
     },
     {
       "statsDataId": "0004042003",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "sawmill-domestic-only-plant-share"
+      ]
     },
     {
       "statsDataId": "0004042004",
@@ -19053,13 +19790,22 @@
     },
     {
       "statsDataId": "0004042024",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "wood-chip-plant-count",
+        "wood-chip-specialized-plant-count"
+      ]
     },
     {
       "statsDataId": "0004042025",
-      "decision": "excluded",
-      "reason": "製材工場の階層・部門別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "wood-chip-broadleaf-production-volume",
+        "wood-chip-from-logs-volume",
+        "wood-chip-production-volume"
+      ]
     },
     {
       "statsDataId": "0004043331",
@@ -19087,18 +19833,28 @@
     },
     {
       "statsDataId": "0004043335",
-      "decision": "excluded",
-      "reason": "種苗・観賞魚で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "trout-fry-sales-count"
+      ]
     },
     {
       "statsDataId": "0004043336",
-      "decision": "excluded",
-      "reason": "種苗・観賞魚で対象が狭い"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "nishikigoi-sales-count"
+      ]
     },
     {
       "statsDataId": "0004043646",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-count",
+        "production-forestry-cooperative-count"
+      ]
     },
     {
       "statsDataId": "0004043647",
@@ -19107,13 +19863,20 @@
     },
     {
       "statsDataId": "0004043648",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-member-forest-area",
+        "forestry-cooperative-membership-rate"
+      ]
     },
     {
       "statsDataId": "0004043649",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-nonresident-owned-forest-share"
+      ]
     },
     {
       "statsDataId": "0004043650",
@@ -19122,8 +19885,15 @@
     },
     {
       "statsDataId": "0004043651",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-associate-member-count",
+        "forestry-cooperative-female-member-share",
+        "forestry-cooperative-member-count",
+        "forestry-cooperative-nonresident-member-share",
+        "forestry-cooperative-regular-member-count"
+      ]
     },
     {
       "statsDataId": "0004043652",
@@ -19142,8 +19912,11 @@
     },
     {
       "statsDataId": "0004043655",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-female-officer-share"
+      ]
     },
     {
       "statsDataId": "0004043656",
@@ -19152,8 +19925,13 @@
     },
     {
       "statsDataId": "0004043657",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-female-staff-share",
+        "forestry-cooperative-staff-count",
+        "forestry-cooperative-staff-monthly-salary"
+      ]
     },
     {
       "statsDataId": "0004043658",
@@ -19162,8 +19940,11 @@
     },
     {
       "statsDataId": "0004043659",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-log-market-volume"
+      ]
     },
     {
       "statsDataId": "0004043661",
@@ -19177,8 +19958,16 @@
     },
     {
       "statsDataId": "0004043664",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-business-revenue",
+        "forestry-cooperative-gross-business-profit",
+        "forestry-cooperative-net-surplus",
+        "forestry-cooperative-ordinary-profit",
+        "forestry-cooperative-personnel-cost",
+        "forestry-cooperative-subsidy-revenue"
+      ]
     },
     {
       "statsDataId": "0004043665",
@@ -19197,28 +19986,69 @@
     },
     {
       "statsDataId": "0004043669",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-marketing-sales-value",
+        "forestry-cooperative-pulpwood-sales-value",
+        "forestry-cooperative-pulpwood-sales-volume",
+        "forestry-cooperative-sawlog-sales-value",
+        "forestry-cooperative-sawlog-sales-volume"
+      ]
     },
     {
       "statsDataId": "0004043670",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-contract-production-revenue",
+        "forestry-cooperative-final-felling-log-volume",
+        "forestry-cooperative-log-production-volume",
+        "forestry-cooperative-thinning-area",
+        "forestry-cooperative-thinning-log-volume",
+        "forestry-cooperative-timber-production-sales"
+      ]
     },
     {
       "statsDataId": "0004043672",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-lumber-sales-value",
+        "forestry-cooperative-lumber-sales-volume",
+        "forestry-cooperative-processed-product-sales",
+        "forestry-cooperative-wood-chip-sales-value",
+        "forestry-cooperative-wood-chip-sales-volume"
+      ]
     },
     {
       "statsDataId": "0004043673",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-feller-buncher-count",
+        "forestry-cooperative-forwarder-count",
+        "forestry-cooperative-grapple-count",
+        "forestry-cooperative-harvester-count",
+        "forestry-cooperative-high-performance-machine-count",
+        "forestry-cooperative-processor-count",
+        "forestry-cooperative-seedling-supply-value",
+        "forestry-cooperative-supply-value",
+        "forestry-cooperative-swing-yarder-count"
+      ]
     },
     {
       "statsDataId": "0004043674",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-cleaning-cutting-area",
+        "forestry-cooperative-planting-area",
+        "forestry-cooperative-precommercial-thinning-area",
+        "forestry-cooperative-silviculture-labor-days",
+        "forestry-cooperative-silviculture-revenue",
+        "forestry-cooperative-weeding-area"
+      ]
     },
     {
       "statsDataId": "0004043675",
@@ -19247,13 +20077,32 @@
     },
     {
       "statsDataId": "0004043680",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-elderly-worker-share",
+        "forestry-cooperative-female-worker-share",
+        "forestry-cooperative-full-year-worker-share",
+        "forestry-cooperative-logging-worker-count",
+        "forestry-cooperative-monthly-salary-worker-share",
+        "forestry-cooperative-new-worker-count",
+        "forestry-cooperative-silviculture-worker-count",
+        "forestry-cooperative-worker-count",
+        "forestry-cooperative-worker-days",
+        "forestry-cooperative-worker-health-insurance-coverage",
+        "forestry-cooperative-worker-pension-coverage",
+        "forestry-cooperative-worker-retirement-mutual-aid-coverage"
+      ]
     },
     {
       "statsDataId": "0004043681",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "forestry-cooperative-forest-management-plan-area",
+        "forestry-cooperative-planned-final-felling-area",
+        "forestry-cooperative-planned-thinning-area"
+      ]
     },
     {
       "statsDataId": "0004043682",
@@ -19272,8 +20121,12 @@
     },
     {
       "statsDataId": "0004043685",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "production-forestry-cooperative-member-count",
+        "production-forestry-cooperative-worker-count"
+      ]
     },
     {
       "statsDataId": "0004043686",
@@ -19287,8 +20140,12 @@
     },
     {
       "statsDataId": "0004043688",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "production-forestry-cooperative-forest-area",
+        "production-forestry-cooperative-planted-forest-share"
+      ]
     },
     {
       "statsDataId": "0004043690",
@@ -19312,13 +20169,19 @@
     },
     {
       "statsDataId": "0004043695",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "production-forestry-cooperative-tending-area"
+      ]
     },
     {
       "statsDataId": "0004043696",
-      "decision": "excluded",
-      "reason": "森林組合という団体の経営内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "production-forestry-cooperative-thinning-volume"
+      ]
     },
     {
       "statsDataId": "0004043697",
@@ -19345,18 +20208,32 @@
     },
     {
       "statsDataId": "0004043993",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "raw-milk-shipped-in-volume",
+        "raw-milk-shipped-out-volume"
+      ]
     },
     {
       "statsDataId": "0004043994",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "raw-milk-for-cream-volume",
+        "raw-milk-for-dairy-products-volume",
+        "raw-milk-for-drinking-volume",
+        "raw-milk-processed-volume"
+      ]
     },
     {
       "statsDataId": "0004043996",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "market-milk-production",
+        "processed-milk-production"
+      ]
     },
     {
       "statsDataId": "0004043997",
@@ -19385,8 +20262,12 @@
     },
     {
       "statsDataId": "0004044002",
-      "decision": "excluded",
-      "reason": "生乳の移出入・乳製品の品目別"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "market-milk-shipped-in-volume",
+        "market-milk-shipped-out-volume"
+      ]
     },
     {
       "statsDataId": "0004044032",
@@ -19431,13 +20312,24 @@
     },
     {
       "statsDataId": "0004045595",
-      "decision": "excluded",
-      "reason": "機器の種類・用途の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "woody-biomass-power-selling-generator-count",
+        "woody-biomass-self-use-generator-count"
+      ]
     },
     {
       "statsDataId": "0004045596",
-      "decision": "excluded",
-      "reason": "機器の種類・用途の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hot-water-biomass-boiler-count",
+        "space-heating-biomass-boiler-count",
+        "wood-drying-biomass-boiler-count",
+        "wood-pellet-boiler-count",
+        "wood-waste-boiler-count"
+      ]
     },
     {
       "statsDataId": "0004045597",
@@ -19446,8 +20338,12 @@
     },
     {
       "statsDataId": "0004046285",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-operating-days",
+        "game-facility-workers-per-facility"
+      ]
     },
     {
       "statsDataId": "0004046286",
@@ -19464,13 +20360,24 @@
     },
     {
       "statsDataId": "0004046288",
-      "decision": "excluded",
-      "reason": "同じ解体実績の規模別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "deer-average-intake-weight",
+        "deer-carcass-intake-weight",
+        "wild-boar-average-intake-weight",
+        "wild-boar-carcass-intake-weight",
+        "wild-game-carcass-intake-weight"
+      ]
     },
     {
       "statsDataId": "0004046289",
-      "decision": "excluded",
-      "reason": "同じ解体実績の規模別内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-gun-capture-share",
+        "game-trap-capture-share"
+      ]
     },
     {
       "statsDataId": "0004046290",
@@ -19479,18 +20386,40 @@
     },
     {
       "statsDataId": "0004046291",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-meat-sales-value",
+        "game-facility-non-meat-sales-value",
+        "game-facility-revenue-per-facility",
+        "game-facility-total-value",
+        "game-facility-venison-sales-value",
+        "game-facility-wild-boar-meat-sales-value"
+      ]
     },
     {
       "statsDataId": "0004046292",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "wild-boar-loin-sales-volume",
+        "wild-boar-loin-unit-price",
+        "wild-boar-meat-unit-price",
+        "wild-boar-thigh-sales-volume",
+        "wild-boar-thigh-unit-price"
+      ]
     },
     {
       "statsDataId": "0004046293",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "venison-loin-sales-volume",
+        "venison-loin-unit-price",
+        "venison-thigh-sales-volume",
+        "venison-thigh-unit-price",
+        "venison-unit-price"
+      ]
     },
     {
       "statsDataId": "0004046294",
@@ -19499,18 +20428,33 @@
     },
     {
       "statsDataId": "0004046295",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-meat-sales-share-to-direct",
+        "game-meat-sales-share-to-processor",
+        "game-meat-sales-share-to-retail",
+        "game-meat-sales-share-to-wholesale"
+      ]
     },
     {
       "statsDataId": "0004046296",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-pet-food-facility-count"
+      ]
     },
     {
       "statsDataId": "0004046297",
-      "decision": "excluded",
-      "reason": "処理施設の規模別内訳・旧年度版"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "game-facility-waste-cost-per-facility",
+        "game-facility-waste-cost-per-ton",
+        "game-facility-waste-per-facility",
+        "game-facility-waste-volume"
+      ]
     },
     {
       "statsDataId": "0004046298",
@@ -19668,13 +20612,41 @@
     },
     {
       "statsDataId": "0004047202",
-      "decision": "excluded",
-      "reason": "公設試験場の人員・予算の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "agri-researcher-count",
+        "cattle-researcher-count",
+        "flower-researcher-count",
+        "forage-researcher-count",
+        "fruit-tree-researcher-count",
+        "inland-water-researcher-count",
+        "marine-researcher-count",
+        "pig-researcher-count",
+        "poultry-researcher-count",
+        "rice-researcher-count",
+        "soybean-researcher-count",
+        "vegetable-researcher-count"
+      ]
     },
     {
       "statsDataId": "0004047203",
-      "decision": "excluded",
-      "reason": "公設試験場の人員・予算の内訳"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "agri-environment-researcher-count",
+        "agri-machinery-researcher-count",
+        "animal-health-researcher-count",
+        "aquaculture-researcher-count",
+        "breeding-researcher-count",
+        "cultivation-physiology-researcher-count",
+        "farm-economics-researcher-count",
+        "feeding-management-researcher-count",
+        "fishery-environment-researcher-count",
+        "fishery-resources-researcher-count",
+        "food-processing-researcher-count",
+        "forest-biology-researcher-count"
+      ]
     },
     {
       "statsDataId": "0004047204",
@@ -19826,8 +20798,11 @@
     },
     {
       "statsDataId": "0004048409",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "small-hospital-under-100-beds-share"
+      ]
     },
     {
       "statsDataId": "0004048410",
@@ -19931,8 +20906,11 @@
     },
     {
       "statsDataId": "0004048431",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "hospital-bed-reduction-count"
+      ]
     },
     {
       "statsDataId": "0004048432",
@@ -19946,8 +20924,12 @@
     },
     {
       "statsDataId": "0004048434",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "clinic-closure-count",
+        "clinic-opening-count"
+      ]
     },
     {
       "statsDataId": "0004048435",
@@ -19956,8 +20938,12 @@
     },
     {
       "statsDataId": "0004048436",
-      "decision": "excluded",
-      "reason": "開設者・規模・増減の内訳で細かい"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "dental-clinic-closure-count",
+        "dental-clinic-opening-count"
+      ]
     },
     {
       "statsDataId": "0004048437",
@@ -20016,8 +21002,11 @@
     },
     {
       "statsDataId": "0004049045",
-      "decision": "excluded",
-      "reason": "国有林のある市町村への交付金で、地域名が森林管理局ごとの行を含み、国有林の広さをなぞる"
+      "decision": "implemented",
+      "reason": "公開中の指標の値や過去の年に使っている (不採用としていたが、項目や年が足りないと分かって足した)",
+      "metricKeys": [
+        "national-forest-municipal-grant-amount"
+      ]
     },
     {
       "statsDataId": "0004049367",

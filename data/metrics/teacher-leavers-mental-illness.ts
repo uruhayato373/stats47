@@ -59,6 +59,34 @@ export const teacherLeaversMentalIllness: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003086677"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003109326",
+        "cdCat03": "31",
+        "cdCat06": "010",
+        "cdTab": "0000000140",
+        "axisSum": {
+          "axis": "cat07",
+          "codes": [
+            "00000200",
+            "00000300",
+            "00000400",
+            "00000402",
+            "00001000",
+            "00001100",
+            "00001200",
+            "00001202"
+          ]
+        },
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003109326"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -71,6 +99,7 @@ export const teacherLeaversMentalIllness: MetricConfig = {
   "years": {
     "years": [
       2009,
+      2013,
       2016
     ]
   },

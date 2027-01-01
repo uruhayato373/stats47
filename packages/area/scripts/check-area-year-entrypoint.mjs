@@ -69,7 +69,10 @@ export function literalHits(text, path = "source.ts") {
   // e-Stat の分類コードの指定 (cdCat01: "00000" は「総数」など) は地域コードではない
   const isClassCode = (node) => {
     const prop = ts.isArrayLiteralExpression(node.parent) ? node.parent.parent : node.parent;
-    return ts.isPropertyAssignment(prop) && (ts.isIdentifier(prop.name) || isStr(prop.name)) && /^(cd(Cat\d{2}|Tab)|numeratorCodes|denominatorCodes|codes)$/.test(prop.name.text);
+    if (!ts.isPropertyAssignment(prop) || !(ts.isIdentifier(prop.name) || isStr(prop.name))) return false;
+    if (/^(cd(Cat\d{2}|Tab)|numeratorCodes|denominatorCodes|codes)$/.test(prop.name.text)) return true;
+    // 県が別の軸 (areaAxis) に並ぶ表では、cdArea は順位の地域ではなく「相手の県の計」を選ぶ分類の指定
+    return prop.name.text === "cdArea" && prop.parent.properties.some((p) => p.name && (ts.isIdentifier(p.name) || isStr(p.name)) && p.name.text === "areaAxis");
   };
   const isStr = (node) => ts.isStringLiteral(node) || ts.isNoSubstitutionTemplateLiteral(node);
   function visit(node) {

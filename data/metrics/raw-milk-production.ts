@@ -101,6 +101,87 @@ export const rawMilkProduction: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001997324",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001997324"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002116925",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002116925"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004043990",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004043990"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111745",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111745"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419814",
+        "cdCat01": "010",
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419814"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   entities: ['prefecture'],
@@ -145,6 +226,11 @@ export const rawMilkProduction: MetricConfig = {
       2016,
       2017,
       2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
       2025
     ]
   },

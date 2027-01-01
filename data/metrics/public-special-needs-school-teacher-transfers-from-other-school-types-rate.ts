@@ -72,6 +72,28 @@ export const publicSpecialNeedsSchoolTeacherTransfersFromOtherSchoolTypesRate: M
         "url": "https://www.e-stat.go.jp/dbview?sid=0003066581"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003019950",
+        "cdCat01": "10",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "30"
+          ],
+          "denominatorCodes": [
+            "10"
+          ]
+        },
+        "displayName": "学校教員統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003019950"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -83,6 +105,7 @@ export const publicSpecialNeedsSchoolTeacherTransfersFromOtherSchoolTypesRate: M
   ],
   "years": {
     "years": [
+      2007,
       2009,
       2013,
       2016

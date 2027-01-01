@@ -25,14 +25,116 @@ export const kindergartenAttendanceAge3: MetricConfig = {
     "displayName": "国勢調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003450545"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1980
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030138",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "003",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030138"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000031589",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "005",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000031589"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033154",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "005",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "006"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033154"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003052137",
+        "cdCat02": "000",
+        "cdCat01": "004",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "006"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003052137"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "census",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      1980,
+      1990,
+      2000,
+      2010,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

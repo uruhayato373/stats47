@@ -71,23 +71,7 @@ export const flowerBulbShipment: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1997,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2007
-    ]
-  },
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2007]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -78,6 +78,56 @@ export const dwellingFloorAreaUnder30m2HouseholdRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000031454"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033008",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "001",
+            "002"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033008"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032276",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "000"
+          ],
+          "numeratorCodes": [
+            "001",
+            "002"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032276"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -90,6 +140,8 @@ export const dwellingFloorAreaUnder30m2HouseholdRatio: MetricConfig = {
   "years": {
     "years": [
       1990,
+      1995,
+      2000,
       2005,
       2010
     ]

@@ -37,7 +37,7 @@ export const fiveOrMorePersonHouseholdRatio: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003445262",
+        "statsDataId": "0003445278",
         "axisRatio": {
           "axis": "cat01",
           "numeratorCodes": [
@@ -53,7 +53,7 @@ export const fiveOrMorePersonHouseholdRatio: MetricConfig = {
           ]
         },
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003445262"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003445278"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },

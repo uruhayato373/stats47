@@ -966,6 +966,10 @@ export const DATASETS = [
       { field: "tables[].metricKeys[]", to: "registry:metrics" },
     ] }),
   d("estat.table-decisions-schema", "data/estat/table-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
+  d("estat.year-decisions", "data/estat/year-decisions/decisions.json", "ledger", "data", "data", "e-Stat の指標へ足さないと決めた年と理由、作らない題材、表が見つからない年、取り違えやすい表、まだ決めていない候補。過去の年を足す前に引く。指標が外した年を載せると npm run estat:year-decisions:check が止める", { schema: "data/estat/year-decisions/decisions.schema.json", refs: [
+      { field: "pending[].metricKeys[]", to: "registry:metrics" },
+    ] }),
+  d("estat.year-decisions-schema", "data/estat/year-decisions/decisions.schema.json", "schema", "data", "data", "上の採否の JSON Schema"),
   d("estat.area-table-sets", "data/estat/area-table-sets/sets.json", "ledger", "data", "data", "1 県 1 枚に分かれた e-Stat の表の束。県コードと表番号、年のコードと西暦の対応 (沖縄だけ違う束を含む)、市区町村の名前の軸の対応を持つ。指標は source.areaTables で束の名前を指す", { schema: "data/estat/area-table-sets/sets.schema.json" }),
   d("estat.area-table-sets-schema", "data/estat/area-table-sets/sets.schema.json", "schema", "data", "data", "上の束の JSON Schema"),
   d("estat.ssds-level-exceptions", "data/estat/ssds-level-exceptions/decisions.json", "ledger", "data", "data", "SSDS 県版候補のうち検査が保留にした項目 (推計人口の同名・単位差・最新年の欠測) と、指標候補表の high 行の分類 (統合 / 独立 / 保留・根拠・再検査条件)。merge と hold は拡充の次バッチから外す。検査は npm run estat:ssds-exceptions:check", { schema: "data/estat/ssds-level-exceptions/decisions.schema.json" }),

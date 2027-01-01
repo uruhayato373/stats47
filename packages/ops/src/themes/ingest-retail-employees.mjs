@@ -140,11 +140,8 @@ export function buildRetailPayload(result, config, generatedAt) {
   assert.equal(config.yearFormat, 'calendar', 'survey year naming');
   // 作るのは都道府県の値だけ。市区町村版 (citySource) は data-refresh が別に取り込む。
   assert.deepEqual(config.entities, ['prefecture', 'city'], 'prefecture and city only');
-  assert.deepEqual(
-    config.years,
-    { from: 2021, to: 2021 },
-    'only adopted 2021 year'
-  );
+  // この処理が作るのは 2021 年だけ。ほかの年は data-refresh が同じ表から取り込む。
+  assert.ok(config.years.years?.includes(2021), '2021 is declared');
   assert.equal(config.display.conversionFactor, 1, 'no value conversion');
   assert.deepEqual(
     config.source,

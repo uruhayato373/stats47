@@ -5,6 +5,7 @@ export const femaleWorkerShareWholesaleRetailEstablishments: MetricConfig = {
   "key": "female-worker-share-wholesale-retail-establishments",
   "title": "卸売業・小売業で働く人に占める女性の割合",
   "description": "経済センサス‐活動調査で、卸売業・小売業の民営事業所の従業者のうち女性の割合。",
+  "note": "2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
   "unit": "％",
   "category": "laborwage",
   "source": {
@@ -73,12 +74,154 @@ export const femaleWorkerShareWholesaleRetailEstablishments: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003094569"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003032533",
+        "cdCat01": "360",
+        "cdCat02": "001",
+        "axisRatio": {
+          "axis": "tab",
+          "numeratorCodes": [
+            "006"
+          ],
+          "denominatorCodes": [
+            "004"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003032533"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003111057",
+        "cdCat02": "3560",
+        "cdCat01": "007",
+        "axisRatio": {
+          "axis": "tab",
+          "numeratorCodes": [
+            "006"
+          ],
+          "denominatorCodes": [
+            "004"
+          ]
+        },
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003111057"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat02": "360",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "012"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat02": "360",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "015"
+          ],
+          "denominatorCodes": [
+            "013"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -2
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat02": "360",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "018"
+          ],
+          "denominatorCodes": [
+            "016"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2001,
+      2004,
+      2006,
+      2009,
       2012,
+      2014,
       2016,
       2021
     ]

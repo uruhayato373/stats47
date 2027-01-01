@@ -41,14 +41,254 @@ export const factoryPlannedConstructionCost: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003119730"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003114493",
+        "cdCat01": "11",
+        "cdCat02": "80",
+        "cdTab": "14",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003114493"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1988
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1989
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1990
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1991
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1994
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1995
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1997
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1999
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119709",
+        "cdTab": "14",
+        "cdCat01": "11",
+        "cdCat02": "55",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119709"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2003,
-    "to": 2023
+    "from": 1988,
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

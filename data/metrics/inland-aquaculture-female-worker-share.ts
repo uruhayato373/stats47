@@ -27,6 +27,77 @@ export const inlandAquacultureFemaleWorkerShare: MetricConfig = {
     "displayName": "漁業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001838711"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003118263",
+        "cdTab": "130",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "15"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003118263"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003118547",
+        "cdTab": "130",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "11"
+          ],
+          "numeratorCodes": [
+            "15"
+          ]
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003118547"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003267956",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "15"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003267956"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "fishery-census",
   "seriesEnd": {
@@ -37,8 +108,12 @@ export const inlandAquacultureFemaleWorkerShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2018,
-    "to": 2018
+    "years": [
+      2003,
+      2008,
+      2013,
+      2018
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

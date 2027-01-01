@@ -61,13 +61,27 @@ export const fisheryWakameCultureEntityCount: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003117166",
+        "statsDataId": "0003123528",
         "cdTab": "150",
-        "cdCat01": "44",
+        "cdCat01": "60",
         "displayName": "漁業センサス",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003117166"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003259208",
+        "cdTab": "150",
+        "cdCat01": "60",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003259208"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -75,6 +89,7 @@ export const fisheryWakameCultureEntityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
       2008,
       2013,
       2018,

@@ -28,7 +28,7 @@ export const giniCoefficientMarketIncome: MetricConfig = {
         "kind": "estat",
         "statsDataId": "0003440743",
         "cdTab": "25-2019",
-        "cdCat01": "3",
+        "cdCat01": "4",
         "displayName": "全国家計構造調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003440743"
       },

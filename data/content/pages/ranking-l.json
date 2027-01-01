@@ -762,6 +762,14 @@
       "published": false
     },
     {
+      "id": "ranking:large-building-count",
+      "kind": "ranking",
+      "key": "large-building-count",
+      "title": "大きなビル(特定建築物)の数",
+      "href": "/ranking/large-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:large-company-share-of-job-separations",
       "kind": "ranking",
       "key": "large-company-share-of-job-separations",
@@ -911,6 +919,14 @@
       "key": "large-new-dwelling-share",
       "title": "床面積100㎡を超える新築住宅の割合",
       "href": "/ranking/large-new-dwelling-share",
+      "published": false
+    },
+    {
+      "id": "ranking:large-office-building-count",
+      "kind": "ranking",
+      "key": "large-office-building-count",
+      "title": "大きなオフィスビルの数",
+      "href": "/ranking/large-office-building-count",
       "published": false
     },
     {
@@ -1434,6 +1450,14 @@
       "published": true
     },
     {
+      "id": "ranking:laundry-detergent-former-spec-price",
+      "kind": "ranking",
+      "key": "laundry-detergent-former-spec-price",
+      "title": "洗濯用洗剤の価格",
+      "href": "/ranking/laundry-detergent-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:laundry-detergent-price",
       "kind": "ranking",
       "key": "laundry-detergent-price",
@@ -1471,6 +1495,14 @@
       "key": "laundry-nitrogen-oxide-emissions",
       "title": "洗濯業から出る窒素酸化物の量",
       "href": "/ranking/laundry-nitrogen-oxide-emissions",
+      "published": false
+    },
+    {
+      "id": "ranking:laundry-pickup-shop-share",
+      "kind": "ranking",
+      "key": "laundry-pickup-shop-share",
+      "title": "クリーニング店のうち取次店の割合",
+      "href": "/ranking/laundry-pickup-shop-share",
       "published": false
     },
     {
@@ -2799,6 +2831,14 @@
       "key": "library-youth-screening-participants",
       "title": "図書館の子ども向け鑑賞会・映写会の参加者数",
       "href": "/ranking/library-youth-screening-participants",
+      "published": false
+    },
+    {
+      "id": "ranking:licensed-laundry-worker-count",
+      "kind": "ranking",
+      "key": "licensed-laundry-worker-count",
+      "title": "クリーニング師の数",
+      "href": "/ranking/licensed-laundry-worker-count",
       "published": false
     },
     {
@@ -4282,6 +4322,22 @@
       "published": true
     },
     {
+      "id": "ranking:local-travel-daily-participation-rate",
+      "kind": "ranking",
+      "key": "local-travel-daily-participation-rate",
+      "title": "1日のうちに移動をする人の割合",
+      "href": "/ranking/local-travel-daily-participation-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:local-travel-time-all",
+      "kind": "ranking",
+      "key": "local-travel-time-all",
+      "title": "移動の平均時間",
+      "href": "/ranking/local-travel-time-all",
+      "published": false
+    },
+    {
       "id": "ranking:local-travel-time-travelers",
       "kind": "ranking",
       "key": "local-travel-time-travelers",
@@ -4343,6 +4399,14 @@
       "key": "log-grown-dried-shiitake-production",
       "title": "原木栽培の乾しいたけの生産量",
       "href": "/ranking/log-grown-dried-shiitake-production",
+      "published": false
+    },
+    {
+      "id": "ranking:log-grown-fresh-shiitake-producer-count",
+      "kind": "ranking",
+      "key": "log-grown-fresh-shiitake-producer-count",
+      "title": "原木の生しいたけの生産者の数",
+      "href": "/ranking/log-grown-fresh-shiitake-producer-count",
       "published": false
     },
     {
@@ -5192,6 +5256,22 @@
       "title": "肺がんによる死亡者数",
       "href": "/ranking/lung-cancer-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:lung-cancer-detailed-exam-need-rate",
+      "kind": "ranking",
+      "key": "lung-cancer-detailed-exam-need-rate",
+      "title": "肺がん検診で要精密検査となった人の割合",
+      "href": "/ranking/lung-cancer-detailed-exam-need-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:lung-cancer-detailed-exam-visit-rate",
+      "kind": "ranking",
+      "key": "lung-cancer-detailed-exam-visit-rate",
+      "title": "肺がん検診の後に精密検査を受けた人の割合",
+      "href": "/ranking/lung-cancer-detailed-exam-visit-rate",
+      "published": false
     },
     {
       "id": "ranking:lung-cancer-screening-rate-40plus",

@@ -43,6 +43,28 @@ export const tableRiceFarmEntityCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003168841"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003093404",
+        "cdCat02": "012",
+        "cdCat01": "001",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003093404"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
@@ -51,6 +73,7 @@ export const tableRiceFarmEntityCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
       2010,
       2015,
       2020

@@ -5,7 +5,7 @@ export const factoriesWithRepairIncomeCount: MetricConfig = {
   "key": "factories-with-repair-income-count",
   "title": "修理料の収入がある工場の数",
   "description": "製造業の事業所のうち、修理料の収入があった事業所の数。",
-  "note": "工業統計調査で、従業者4人以上の事業所が対象。2020年の調査は、2019年1年間に収入があった事業所を数えている。",
+  "note": "工業統計調査で、従業者4人以上の事業所が対象。2016年からの年は、前の年の1年間に収入があった事業所を数えている。",
   "unit": "事業所",
   "category": "miningindustry",
   "source": {
@@ -158,6 +158,39 @@ export const factoriesWithRepairIncomeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003013876"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389751",
+        "cdTab": "9950",
+        "cdCat01": "280",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -1
+        },
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389751"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003389379",
+        "cdTab": "9950",
+        "cdCat01": "280",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003389379"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -169,9 +202,11 @@ export const factoriesWithRepairIncomeCount: MetricConfig = {
       2008,
       2009,
       2010,
+      2011,
       2012,
       2013,
       2014,
+      2016,
       2017,
       2018,
       2019,

@@ -136,6 +136,92 @@ export const foreignResidentUnder15Ratio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003070627"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033068",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "200",
+            "201",
+            "202"
+          ],
+          "denominatorCodes": [
+            "200",
+            "201",
+            "202",
+            "203",
+            "204",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "210",
+            "211",
+            "212",
+            "213",
+            "214",
+            "215",
+            "216",
+            "585"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033068"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033895",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "200",
+            "201",
+            "202"
+          ],
+          "denominatorCodes": [
+            "200",
+            "201",
+            "202",
+            "203",
+            "204",
+            "205",
+            "206",
+            "207",
+            "208",
+            "209",
+            "210",
+            "211",
+            "212",
+            "213",
+            "214",
+            "215",
+            "216",
+            "585"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033895"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -143,6 +229,8 @@ export const foreignResidentUnder15Ratio: MetricConfig = {
   ],
   "years": {
     "years": [
+      2000,
+      2005,
       2010,
       2015,
       2020,

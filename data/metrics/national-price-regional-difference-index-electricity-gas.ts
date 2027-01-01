@@ -31,6 +31,26 @@ export const nationalPriceRegionalDifferenceIndexElectricityGas: MetricConfig = 
         "url": "https://www.e-stat.go.jp/dbview?sid=0000100121"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1992
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000100003",
+        "cdCat02": "025",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "全国物価統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000100003"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "seriesEnd": {
@@ -40,6 +60,7 @@ export const nationalPriceRegionalDifferenceIndexElectricityGas: MetricConfig = 
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      1992,
       1997,
       2002
     ]

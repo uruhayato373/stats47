@@ -5,7 +5,7 @@ export const televisionAdvertisingSales: MetricConfig = {
   "key": "television-advertising-sales",
   "title": "テレビ広告の年間売上高",
   "description": "広告業の事業所が扱ったテレビ広告の業務の年間売上高。",
-  "note": "広告業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。",
+  "note": "広告業を主な業務にしている事業所の分だけを数えた。ほかの業種の事業所が扱う分は含まない。事業所の所在地で集計した。2012年・2016年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -112,6 +112,34 @@ export const televisionAdvertisingSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003107073"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003094905",
+        "cdCat01": "860",
+        "cdCat02": "17110",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003094905"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003216996",
+        "cdCat01": "0950",
+        "cdCat02": "14820",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003216996"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -124,9 +152,11 @@ export const televisionAdvertisingSales: MetricConfig = {
   "years": {
     "years": [
       2009,
+      2012,
       2013,
       2014,
       2015,
+      2016,
       2017,
       2018
     ]

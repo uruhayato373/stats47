@@ -202,6 +202,139 @@ export const juniorHighSchool11OrFewerClassesShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003046094"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065516",
+        "cdTab": "0000000050",
+        "cdCat02": "0000072",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "020",
+            "030",
+            "040",
+            "050",
+            "060",
+            "070",
+            "080",
+            "090",
+            "100",
+            "110",
+            "120",
+            "130"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065516"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017974",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "020",
+            "030",
+            "040",
+            "050",
+            "060",
+            "070",
+            "080",
+            "090",
+            "100",
+            "110",
+            "120",
+            "130"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017974"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003020983",
+        "cdCat01": "010",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "020",
+            "030",
+            "040",
+            "050",
+            "060",
+            "070",
+            "080",
+            "090",
+            "100",
+            "110",
+            "120",
+            "130"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003020983"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017029",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "0000001000",
+            "0000002000",
+            "0000003000",
+            "0000004000",
+            "0000005000",
+            "0000006000",
+            "0000007000",
+            "0000008000",
+            "0000009000",
+            "0000010000",
+            "0000011000",
+            "0000012000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017029"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -212,14 +345,8 @@ export const juniorHighSchool11OrFewerClassesShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2006,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

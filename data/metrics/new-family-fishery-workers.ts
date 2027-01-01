@@ -38,6 +38,27 @@ export const newFamilyFisheryWorkers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003420674"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003124210",
+        "cdTab": "130",
+        "cdCat01": "11",
+        "cdCat02": "14",
+        "cdCat03": "13",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003124210"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "surveyId": "fishery-census",
@@ -46,6 +67,7 @@ export const newFamilyFisheryWorkers: MetricConfig = {
   ],
   "years": {
     "years": [
+      2013,
       2018,
       2023
     ]

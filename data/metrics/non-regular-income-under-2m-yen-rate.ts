@@ -131,6 +131,47 @@ export const nonRegularIncomeUnder2mYenRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003090150"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005005",
+        "cdCat02": "010",
+        "cdCat03": "000",
+        "cdTab": "001",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "001",
+            "002",
+            "004",
+            "005"
+          ],
+          "denominatorCodes": [
+            "001",
+            "002",
+            "004",
+            "005",
+            "006",
+            "007",
+            "008",
+            "012",
+            "013",
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "020"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005005"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -138,6 +179,7 @@ export const nonRegularIncomeUnder2mYenRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
       2012,
       2017,
       2022

@@ -15,10 +15,25 @@ export const surumeProduction: MetricConfig = {
     "displayName": "水産物流通調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003269701"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003321442",
+        "cdCat01": "010",
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003321442"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "marine-products-distribution-survey",
   "seriesEnd": {
-    "lastYear": 2016,
+    "lastYear": 2017,
     "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
   },
   "entities": [
@@ -26,7 +41,7 @@ export const surumeProduction: MetricConfig = {
   ],
   "years": {
     "from": 2014,
-    "to": 2016
+    "to": 2017
   },
   "yearFormat": "calendar",
   "visualization": {

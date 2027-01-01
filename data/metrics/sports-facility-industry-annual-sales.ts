@@ -5,7 +5,7 @@ export const sportsFacilityIndustryAnnualSales: MetricConfig = {
   "key": "sports-facility-industry-annual-sales",
   "title": "ジム・ゴルフ場などのスポーツ施設業の年間売上高",
   "description": "特定サービス産業実態調査で、スポーツ施設提供業（ゴルフ場、ボウリング場、フィットネスクラブなど）を主な業務とする事業所の年間売上高（主な業務以外の売上も含む）の合計。",
-  "note": "対象はスポーツ施設提供業を主な業務にしている事業所。ほかの業種の事業所が副業として行う分は含まない。事業所の所在地で集計した。",
+  "note": "対象はスポーツ施設提供業を主な業務にしている事業所。ほかの業種の事業所が副業として行う分は含まない。事業所の所在地で集計した。2016年は経済センサス‐活動調査の値。",
   "unit": "百万円",
   "category": "educationsports",
   "source": {
@@ -55,6 +55,20 @@ export const sportsFacilityIndustryAnnualSales: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003185482"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003215383",
+        "cdTab": "813",
+        "cdCat02": "16470",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003215383"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -65,11 +79,8 @@ export const sportsFacilityIndustryAnnualSales: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2015,
-      2017,
-      2018
-    ]
+    "from": 2015,
+    "to": 2018
   },
   "yearFormat": "calendar",
   "visualization": {

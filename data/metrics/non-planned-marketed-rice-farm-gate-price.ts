@@ -19,16 +19,13 @@ export const nonPlannedMarketedRiceFarmGatePrice: MetricConfig = {
   "denominator": "none",
   "surveyId": "agricultural-price-statistics",
   "seriesEnd": {
-    "lastYear": 2003,
+    "lastYear": 2006,
     "reason": "米の流通制度が2004年に変わり、計画外流通米という区分の表は2003年が最後"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2003,
-    "to": 2003
-  },
+  "years": {"years": [2003]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

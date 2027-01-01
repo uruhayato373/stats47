@@ -905,6 +905,14 @@ jobs:
           npm run estat:ssds-year-format:check
         continue-on-error: false
 
+      - name: 📅 Estat Year Decisions Gate
+        run: |
+          # 理由があって外した年 (data/estat/year-decisions/decisions.json) を、指標が載せていないことを担保。
+          # 値の照合だけで過去の年を足し、以前に外した年を戻した再発防止 (2027-01-01)。
+          npm run estat:year-decisions:test
+          npm run estat:year-decisions:check
+        continue-on-error: false
+
       - name: 🗾 SSDS Level Coverage Gate
         run: |
           # 社会・人口統計体系の市区町村の表を出典にした市区町村だけの指標が、都道府県の表に同じ項目があるのに新しく作られないことを担保。

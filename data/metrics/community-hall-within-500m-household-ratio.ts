@@ -5,7 +5,7 @@ export const communityHallWithin500mHouseholdRatio: MetricConfig = {
   "key": "community-hall-within-500m-household-ratio",
   "title": "公民館や集会所まで500m未満の世帯の割合",
   "description": "主世帯のうち、住宅から最寄りの公民館・集会所までの距離が500m未満の世帯の割合。",
-  "note": "住宅・土地統計調査は標本調査の推計値で、該当する戸数が少ない県は誤差が大きい。",
+  "note": "住宅・土地統計調査は標本調査の推計値で、該当する戸数が少ない県は誤差が大きい。2018年は、住宅以外の建物に住む世帯なども含む「普通世帯」の値。2013年以前は、人が住んでいる住宅の数から同じ区分で求めた値。",
   "unit": "％",
   "category": "construction",
   "source": {
@@ -25,12 +25,187 @@ export const communityHallWithin500mHouseholdRatio: MetricConfig = {
     "displayName": "住宅・土地統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004025596"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003407840",
+        "cdTab": "13-2018",
+        "cdCat01": "00",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "1",
+            "2"
+          ],
+          "denominatorCodes": [
+            "0"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003407840"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080788",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "011",
+            "012"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080788"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081826",
+        "cdCat01": "000",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "010",
+            "011"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081826"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000084000",
+        "cdCat01": "00700",
+        "cdCat02": "000",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "001",
+            "002"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000084000"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009973",
+        "cdTab": "01",
+        "cdCat02": "00",
+        "cdCat03": "00",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "12",
+            "13"
+          ],
+          "denominatorCodes": [
+            "11"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009973"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003105911",
+        "cdTab": "01",
+        "cdCat01": "00001",
+        "cdCat02": "00000",
+        "cdCat03": "00000",
+        "axisRatio": {
+          "axis": "cat06",
+          "numeratorCodes": [
+            "00001",
+            "00002"
+          ],
+          "denominatorCodes": [
+            "00000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003105911"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-land-survey",
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2023,
-    "to": 2023
+    "years": [
+      1993,
+      1998,
+      2003,
+      2008,
+      2013,
+      2018,
+      2023
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

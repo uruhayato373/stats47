@@ -26,10 +26,7 @@ export const cutFoliageGrowerCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2004
-  },
+  "years": {"years": [2002, 2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

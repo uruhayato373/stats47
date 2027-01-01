@@ -66,6 +66,39 @@ export const weekdayBedBefore22Ratio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003199279"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066892",
+        "cdCat02": "00100",
+        "cdCat03": "001",
+        "cdCat04": "002",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "006",
+            "007",
+            "008",
+            "009",
+            "010",
+            "011",
+            "012",
+            "013",
+            "014"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066892"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -75,6 +108,7 @@ export const weekdayBedBefore22Ratio: MetricConfig = {
   ],
   "years": {
     "years": [
+      2011,
       2016,
       2021
     ]

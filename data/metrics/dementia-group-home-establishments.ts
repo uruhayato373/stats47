@@ -32,11 +32,26 @@ export const dementiaGroupHomeEstablishments: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085572"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004005689",
+        "cdCat01": "85G",
+        "cdCat02": "1",
+        "cdTab": "102-2021",
+        "displayName": "経済センサス-活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2016,
-    "reason": "経済センサス‐活動調査の2021年分の全産業の表は産業小分類までで、e-Stat のデータベースにこの業種（細分類）の2016年より後の県別の表が無い"
+    "lastYear": 2021,
+    "reason": "経済センサス‐活動調査の2021年分の全産業の表は産業小分類までで、e-Stat のデータベースにこの業種（細分類）の2021年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
@@ -44,7 +59,8 @@ export const dementiaGroupHomeEstablishments: MetricConfig = {
   "years": {
     "years": [
       2012,
-      2016
+      2016,
+      2021
     ]
   },
   "yearFormat": "calendar",

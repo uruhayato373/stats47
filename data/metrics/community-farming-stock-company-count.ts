@@ -19,6 +19,13 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
     "displayName": "集落営農実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001871502"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003365839",
+    "cdCat01": "160",
+    "displayName": "集落営農実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003365839"
+  },
   "denominator": "none",
   "surveyId": "community-farming-survey",
   "supplementalSources": [
@@ -37,7 +44,10 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003427234"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -50,7 +60,10 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003370147"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -63,7 +76,10 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003321231"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -76,7 +92,10 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003217769"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -96,7 +115,9 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369952"
       },
       "areaRemap": "single-prefecture-region",
-      "entities": ["prefecture"],
+      "entities": [
+        "prefecture"
+      ],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -169,7 +190,8 @@ export const communityFarmingStockCompanyCount: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2009,

@@ -19,8 +19,11 @@ export const agricultureForestryPrivateNetValueAdded: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2011,
-    "to": 2011
+    "years": [
+      2011,
+      2015,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

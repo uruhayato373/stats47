@@ -64,6 +64,66 @@ export const outerEarDiseaseOutpatientCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003315915"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003072785",
+        "cdCat03": "32",
+        "cdCat02": "2",
+        "cdTab": "18",
+        "cdCat01": "1",
+        "areaAxis": {
+          "axis": "cat04",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003072785"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003027598",
+        "cdTab": "18",
+        "cdCat04": "32",
+        "cdCat01": "2",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003027598"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003128837",
+        "cdCat01": "32",
+        "cdCat04": "2",
+        "cdTab": "18",
+        "cdCat03": "1",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003128837"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -71,6 +131,9 @@ export const outerEarDiseaseOutpatientCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
+      2011,
+      2014,
       2017,
       2020,
       2023

@@ -97,6 +97,25 @@ export const moodDisorderAverageLengthOfStay: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003027941"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003070668",
+        "cdTab": "42",
+        "cdCat03": "18",
+        "cdCat02": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003070668"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -107,6 +126,7 @@ export const moodDisorderAverageLengthOfStay: MetricConfig = {
   "years": {
     "years": [
       2008,
+      2011,
       2014,
       2017,
       2020,

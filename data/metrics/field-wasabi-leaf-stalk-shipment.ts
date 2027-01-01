@@ -38,6 +38,43 @@ export const fieldWasabiLeafStalkShipment: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003447001"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003287948",
+        "cdTab": "350",
+        "cdCat01": "520",
+        "cdCat02": "120",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003287948"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002065143",
+        "cdCat02": "1035",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002065143"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -45,7 +82,10 @@ export const fieldWasabiLeafStalkShipment: MetricConfig = {
   ],
   "years": {
     "years": [
+      2014,
+      2016,
       2020,
+      2022,
       2024
     ]
   },

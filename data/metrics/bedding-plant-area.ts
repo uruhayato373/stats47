@@ -84,28 +84,7 @@ export const beddingPlantArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        1990,
-        1991,
-        1992,
-        1993,
-        1994,
-        1997,
-        1999,
-        2000,
-        2001,
-        2005,
-        2006,
-        2008,
-        2009,
-        2010,
-        2011,
-        2012,
-        2013,
-        2014,
-        2015,
-        2017
-      ],
+      "years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2010, 2013],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896287",
@@ -120,42 +99,34 @@ export const beddingPlantArea: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        1977,
+        1978,
+        1979
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003313725",
+        "cdCat01": "100",
+        "cdCat02": "110",
+        "cdCat03": "590",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003313725"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 100
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1990,
-      1991,
-      1992,
-      1993,
-      1994,
-      1997,
-      1999,
-      2000,
-      2001,
-      2002,
-      2003,
-      2004,
-      2005,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017,
-      2019,
-      2022
-    ]
-  },
+  "years": {"years": [1977, 1978, 1979, 1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2007, 2010, 2013, 2016, 2019, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

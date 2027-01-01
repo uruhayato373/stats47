@@ -16,6 +16,23 @@ export const publicHallVocationalClassParticipants: MetricConfig = {
     "displayName": "社会教育調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003228561"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079809",
+        "cdCat01": "010",
+        "cdCat02": "1610",
+        "cdTab": "110",
+        "displayName": "社会教育調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079809"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "social-education-survey",
   "seriesEnd": {
@@ -25,10 +42,7 @@ export const publicHallVocationalClassParticipants: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2014,
-    "to": 2014
-  },
+  "years": {"years": [2010, 2014]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

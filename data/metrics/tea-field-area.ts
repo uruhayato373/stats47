@@ -249,8 +249,8 @@ export const teaFieldArea: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2016,
-    "reason": "e-Stat のデータベースに2016年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2020,
+    "reason": "e-Stat のデータベースに2020年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"

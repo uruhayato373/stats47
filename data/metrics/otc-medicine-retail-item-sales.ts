@@ -5,7 +5,7 @@ export const otcMedicineRetailItemSales: MetricConfig = {
   "key": "otc-medicine-retail-item-sales",
   "title": "市販の医薬品の小売販売額",
   "description": "経済センサス‐活動調査で、県内の小売事業所が販売した品目「一般用医薬品」の年間販売額の合計。",
-  "note": "その品目を扱うすべての業種の小売事業所の販売額を合計する。事業所のある県で数え、買った人の住む県とは一致しない。販売額は調査の前の年の1年間の額。",
+  "note": "その品目を扱うすべての業種の小売事業所の販売額を合計する。事業所のある県で数え、買った人の住む県とは一致しない。販売額は調査の前の年の1年間の額。2021年は経済センサス‐活動調査、2014年までは商業統計調査の値で、調査の方法が違うため前後をそのまま比べられない。",
   "unit": "百万円",
   "category": "commercial",
   "source": {
@@ -16,12 +16,51 @@ export const otcMedicineRetailItemSales: MetricConfig = {
     "displayName": "経済センサス-活動調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004003266"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003149508",
+        "cdCat02": "60321",
+        "cdCat01": "0031000",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat02": "60111",
+        "cdCat01": "030000000",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "economic-census-activity",
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2021,
-    "to": 2021
+    "years": [
+      2007,
+      2014,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

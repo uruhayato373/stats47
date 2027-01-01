@@ -27,8 +27,8 @@ export const highSchoolStudents: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 1980,
-    "to": 2024,
+    "from": 1975,
+    "to": 2024
   },
   "yearFormat": "fiscal",
   "visualization": {

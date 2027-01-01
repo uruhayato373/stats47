@@ -90,6 +90,74 @@ export const certifiedFarmerWheatBarleyCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003334086"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002011906",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002011906"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002074547",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002074547"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002125010",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002125010"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002125045",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "農業経営改善計画の営農類型別認定状況",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002125045"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -101,6 +169,10 @@ export const certifiedFarmerWheatBarleyCount: MetricConfig = {
       2017,
       2019,
       2020,
+      2021,
+      2022,
+      2023,
+      2024,
       2025
     ]
   },

@@ -73,12 +73,42 @@ export const elderlyFriendlyApartmentShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003010062"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003107678",
+        "cdCat01": "00001",
+        "cdCat02": "00005",
+        "cdCat03": "00000",
+        "cdCat04": "00000",
+        "cdTab": "39",
+        "axisRatio": {
+          "axis": "cat05",
+          "denominatorCodes": [
+            "00000"
+          ],
+          "numeratorCodes": [
+            "00001"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003107678"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
       2008,
+      2013,
       2018,
       2023
     ]

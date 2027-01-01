@@ -71,6 +71,92 @@ export const schoolSupportCounselorRegularPlacementRateElementary: MetricConfig 
         "url": "https://www.e-stat.go.jp/dbview?sid=0003061942"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003017071",
+        "cdCat01": "10",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003017071"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003039581",
+        "cdTab": "0000040",
+        "cdCat01": "10",
+        "cdCat02": "0000010",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003039581"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037790",
+        "cdTab": "0000040",
+        "cdCat01": "10",
+        "cdCat02": "0000010",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037790"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037929",
+        "cdTab": "0000040",
+        "cdCat01": "10",
+        "cdCat02": "0000010",
+        "axisSum": {
+          "axis": "cat03",
+          "codes": [
+            "10",
+            "20"
+          ]
+        },
+        "displayName": "学校保健統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037929"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -81,7 +167,7 @@ export const schoolSupportCounselorRegularPlacementRateElementary: MetricConfig 
     "prefecture"
   ],
   "years": {
-    "from": 2010,
+    "from": 2006,
     "to": 2019
   },
   "yearFormat": "fiscal",

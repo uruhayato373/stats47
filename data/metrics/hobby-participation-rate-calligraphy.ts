@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const hobbyParticipationRateCalligraphy: MetricConfig = {
   "key": "hobby-participation-rate-calligraphy",
   "title": "書道の行動者率",
+  "note": "1986年と1991年は15歳以上、1996年からは10歳以上が対象。",
   "unit": "％",
   "category": "educationsports",
   "source": {
@@ -33,6 +34,96 @@ export const hobbyParticipationRateCalligraphy: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003188538"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1986
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000090216",
+        "cdCat01": "000",
+        "cdCat02": "064",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000090216"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1991
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000090659",
+        "cdCat01": "000",
+        "cdCat02": "029",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000090659"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1996
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000091298",
+        "cdCat01": "000",
+        "cdCat02": "017",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000091298"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000093563",
+        "cdCat01": "001",
+        "cdCat02": "015",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000093563"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065344",
+        "cdCat02": "001",
+        "cdCat01": "052",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "社会生活基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065344"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -40,6 +131,11 @@ export const hobbyParticipationRateCalligraphy: MetricConfig = {
   ],
   "years": {
     "years": [
+      1986,
+      1991,
+      1996,
+      2006,
+      2011,
       2016,
       2021
     ]

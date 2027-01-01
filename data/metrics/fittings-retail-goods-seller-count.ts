@@ -6,7 +6,7 @@ export const fittingsRetailGoodsSellerCount: MetricConfig = {
   "title": "建具を売る店の数",
   "subtitle": "専門店以外も含む",
   "description": "商業統計調査の品目別の集計で、「建具」を小売で販売した事業所の数。業種を問わず数えている。",
-  "note": "1つの事業所が扱う品目の分だけ、複数の品目で数えられる。",
+  "note": "1つの事業所が扱う品目の分だけ、複数の品目で数えられる。2021年は経済センサス‐活動調査、2014年までは商業統計調査の値で、調査の方法が違うため前後をそのまま比べられない。",
   "unit": "事業所",
   "category": "commercial",
   "source": {
@@ -17,16 +17,72 @@ export const fittingsRetailGoodsSellerCount: MetricConfig = {
     "displayName": "商業統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003149508"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003014455",
+        "cdCat01": "010000000",
+        "cdCat02": "59121",
+        "displayName": "商業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003014455"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004003266",
+        "cdCat01": "60121",
+        "cdTab": "701-2021",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004003266"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004003266",
+        "cdCat01": "60121",
+        "cdTab": "701-2021",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004003266"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "commercial-statistics",
   "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに、2014年より後の商業統計調査の県別の表が無い"
+    "lastYear": 2021,
+    "reason": "e-Stat のデータベースに、2021年より後の商業統計調査の県別の表が無い"
   },
   "entities": ["prefecture", "city"],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2007,
+      2014,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

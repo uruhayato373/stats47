@@ -87,6 +87,14 @@ export const fisherySpeciesCatchAlbacore: MetricConfig = {
     },
     {
       "years": [
+        1956,
+        1957,
+        1958,
+        1959,
+        1960,
+        1961,
+        1962,
+        1963,
         1964,
         1965,
         1966,
@@ -142,13 +150,37 @@ export const fisherySpeciesCatchAlbacore: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003238633"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061291",
+        "cdCat01": "007",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "coverage": "coastal"
+        },
+        "displayName": "漁業・養殖業生産統計年報",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061291"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "entities": [
-    "prefecture"
-  ],
+  "entities": ["prefecture"],
   "years": {
     "years": [
+      1956,
+      1957,
+      1958,
+      1959,
+      1960,
+      1961,
+      1962,
+      1963,
       1964,
       1965,
       1966,
@@ -194,6 +226,7 @@ export const fisherySpeciesCatchAlbacore: MetricConfig = {
       2006,
       2007,
       2008,
+      2009,
       2010,
       2011,
       2012,

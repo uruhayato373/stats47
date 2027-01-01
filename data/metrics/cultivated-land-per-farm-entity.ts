@@ -101,13 +101,7 @@ export const cultivatedLandPerFarmEntity: MetricConfig = {
     "prefecture",
     "city"
   ],
-  "years": {
-    "years": [
-      2010,
-      2015,
-      2020
-    ]
-  },
+  "years": {"years": [2010, 2015, 2020]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

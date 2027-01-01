@@ -5,7 +5,7 @@ export const factoryServicesIncome: MetricConfig = {
   "key": "factory-services-income",
   "title": "工場のサービス業の収入",
   "description": "製造業の事業所が、製造品の出荷のほかに得たサービス業の収入額。",
-  "note": "工業統計調査で、従業者4人以上の事業所が対象。2020年の調査の金額は、2019年1年間の値。",
+  "note": "2022年からは経済センサス‐活動調査と経済構造実態調査、ほかの年は工業統計調査の値。2021年までは従業者4人以上の事業所、2022年からは従業者3人以下も含む全事業所が対象で、前後をそのまま比べられない。個人経営は2021年から含まない。2016年からの金額は、前の年の1年間の値。",
   "unit": "百万円",
   "category": "miningindustry",
   "source": {
@@ -130,6 +130,130 @@ export const factoryServicesIncome: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003080141"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003031350",
+        "cdCat01": "900000",
+        "cdCat02": "03010",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003031350"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004048572",
+        "cdCat02": "20220211000200",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "area",
+            "areaName",
+            "class"
+          ],
+          "classCode": "収入額【百万円】"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004048572"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004028792",
+        "cdCat02": "20230211555960",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "area",
+            "areaName",
+            "class"
+          ],
+          "classCode": "収入額【百万円】"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004028792"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004069466",
+        "cdCat02": "20240211000200",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "area",
+            "areaName",
+            "class"
+          ],
+          "classCode": "収入額【百万円】"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004069466"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2025
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004068327",
+        "cdCat02": "20250211000200",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "compound-name",
+          "separator": "_",
+          "fields": [
+            "area",
+            "areaName",
+            "class"
+          ],
+          "classCode": "収入額【百万円】"
+        },
+        "displayName": "経済構造実態調査（製造業事業所調査）",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004068327"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013876",
+        "cdCat02": "03010",
+        "cdCat01": "890000",
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013876"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -137,6 +261,8 @@ export const factoryServicesIncome: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
+      2008,
       2009,
       2010,
       2012,
@@ -145,7 +271,11 @@ export const factoryServicesIncome: MetricConfig = {
       2017,
       2018,
       2019,
-      2020
+      2020,
+      2022,
+      2023,
+      2024,
+      2025
     ]
   },
   "yearFormat": "calendar",

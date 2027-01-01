@@ -54,9 +54,7 @@ export const municipalityUnder10000PopulationRatio: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2005
-      ],
+      "years": [2000, 2005],
       "source": {
         "kind": "estat",
         "statsDataId": "0003406578",
@@ -87,6 +85,7 @@ export const municipalityUnder10000PopulationRatio: MetricConfig = {
   ],
   "years": {
     "years": [
+      2000,
       2005,
       2010,
       2015

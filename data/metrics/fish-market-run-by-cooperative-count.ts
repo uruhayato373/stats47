@@ -52,6 +52,34 @@ export const fishMarketRunByCooperativeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003118928"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003260704",
+        "cdTab": "310",
+        "cdCat01": "120",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003260704"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003119106",
+        "cdTab": "310",
+        "cdCat01": "13",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003119106"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -59,6 +87,8 @@ export const fishMarketRunByCooperativeCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2008,
       2013,
       2018,
       2023

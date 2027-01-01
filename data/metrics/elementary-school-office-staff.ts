@@ -156,6 +156,66 @@ export const elementarySchoolOfficeStaff: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003020784"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065504",
+        "cdTab": "0000000210",
+        "cdCat03": "02000",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "260",
+            "380"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065504"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003016477",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "0000003010",
+            "0000006000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003016477"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003180180",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "270",
+            "380"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003180180"
+      },
+      "reason": "主出典の表に無い年を補う。e-Stat のこの表は負担法による事務職員の計と男女が別の欄に入っているため、男女の合計と合う計の欄を選んだ"
     }
   ],
   "seriesEnd": {
@@ -166,16 +226,8 @@ export const elementarySchoolOfficeStaff: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2006,
-      2007,
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2017
-    ]
+    "from": 2006,
+    "to": 2017
   },
   "yearFormat": "fiscal",
   "visualization": {

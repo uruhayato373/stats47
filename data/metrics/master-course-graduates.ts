@@ -74,6 +74,62 @@ export const masterCourseGraduates: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003056855"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003024160",
+        "cdCat02": "010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003024160"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003074197",
+        "cdTab": "0000000410",
+        "cdCat01": "0000000010",
+        "cdCat02": "11900",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003074197"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003010287",
+        "cdCat01": "0000000010",
+        "cdCat02": "0000000010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003010287"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023080",
+        "cdCat02": "010",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023080"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -84,13 +140,8 @@ export const masterCourseGraduates: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2007,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2007,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

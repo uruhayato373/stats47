@@ -75,10 +75,7 @@ export const fisheryProductionCooperativeCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2015,
-    "to": 2020
-  },
+  "years": {"years": [2015, 2016, 2017, 2018, 2019, 2020]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -5,7 +5,7 @@ export const woodChipWorkerCount: MetricConfig = {
   "key": "wood-chip-worker-count",
   "title": "木材チップ工場で働く人の数",
   "description": "木材チップ工場の従業者数。",
-  "note": "木材チップ工場（製材工場などとの兼営を含む）が対象。2016年。",
+  "note": "木材チップ工場（製材工場などとの兼営を含む）が対象。",
   "unit": "人",
   "category": "agriculture",
   "source": {
@@ -108,6 +108,38 @@ export const woodChipWorkerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003093711"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003159389",
+        "cdCat01": "016",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003159389"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003234672",
+        "cdTab": "160",
+        "cdCat01": "100",
+        "displayName": "木材統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003234672"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -118,16 +150,8 @@ export const woodChipWorkerCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2015,
-      2016
-    ]
+    "from": 2002,
+    "to": 2016
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -16,6 +16,34 @@ export const riceCropSituationIndex: MetricConfig = {
     "displayName": "作物統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001999241"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1984,
+        1986,
+        1996,
+        2000,
+        2001,
+        2002,
+        2007,
+        2008,
+        2009,
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003318325",
+        "cdCat01": "450",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003318325"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "crop-statistics",
   "entities": [
@@ -49,7 +77,9 @@ export const riceCropSituationIndex: MetricConfig = {
       1981,
       1982,
       1983,
+      1984,
       1985,
+      1986,
       1987,
       1988,
       1989,
@@ -59,14 +89,22 @@ export const riceCropSituationIndex: MetricConfig = {
       1993,
       1994,
       1995,
+      1996,
       1997,
       1998,
       1999,
+      2000,
+      2001,
+      2002,
       2003,
       2004,
       2005,
       2006,
+      2007,
+      2008,
+      2009,
       2010,
+      2011,
       2012,
       2014,
       2019,

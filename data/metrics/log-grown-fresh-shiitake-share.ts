@@ -78,6 +78,81 @@ export const logGrownFreshShiitakeShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001874183"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290550",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "009"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290550"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001784443",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "007"
+          ],
+          "denominatorCodes": [
+            "009"
+          ]
+        },
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001784443"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003446943",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "008"
+          ],
+          "denominatorCodes": [
+            "007"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003446943"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -85,7 +160,10 @@ export const logGrownFreshShiitakeShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2017,
+      2018,
       2019,
+      2020,
       2023,
       2024
     ]

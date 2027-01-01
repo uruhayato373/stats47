@@ -19,6 +19,28 @@ export const paddyFieldSoybeanPlantedArea: MetricConfig = {
     "displayName": "農林業センサス",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001926023"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003278929",
+        "cdTab": "0053",
+        "cdCat01": "160",
+        "cdCat02": "100",
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003278929"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "valueScale": 0.01,
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "citySource": {
     "kind": "estat",
     "statsDataId": "0002072858",
@@ -34,8 +56,10 @@ export const paddyFieldSoybeanPlantedArea: MetricConfig = {
     "city"
   ],
   "years": {
-    "from": 2020,
-    "to": 2020
+    "years": [
+      2005,
+      2020
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

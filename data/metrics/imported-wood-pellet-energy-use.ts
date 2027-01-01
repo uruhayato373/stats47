@@ -19,13 +19,32 @@ export const importedWoodPelletEnergyUse: MetricConfig = {
     "displayName": "木質バイオマスエネルギー利用動向調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004045594"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004045564",
+        "cdCat02": "1025",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "木質バイオマスエネルギー利用動向調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004045564"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "woody-biomass-energy-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
+    "from": 2023,
     "to": 2024
   },
   "yearFormat": "calendar",

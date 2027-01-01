@@ -158,6 +158,28 @@ export const communityFarmingPaddyVillageShare: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003370162",
+        "axisRatio": {
+          "axis": "cat01",
+          "denominatorCodes": [
+            "100"
+          ],
+          "numeratorCodes": [
+            "220",
+            "250"
+          ]
+        },
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003370162"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -166,7 +188,7 @@ export const communityFarmingPaddyVillageShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2019,
+    "from": 2018,
     "to": 2024
   },
   "yearFormat": "calendar",

@@ -104,6 +104,26 @@ export const generalBedTreatmentRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003027530"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003072831",
+        "cdCat01": "09",
+        "cdTab": "45",
+        "cdCat02": "1",
+        "cdCat03": "1",
+        "areaAxis": {
+          "axis": "cat04",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003072831"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -112,6 +132,7 @@ export const generalBedTreatmentRate: MetricConfig = {
   "years": {
     "years": [
       2008,
+      2011,
       2014,
       2017,
       2020,

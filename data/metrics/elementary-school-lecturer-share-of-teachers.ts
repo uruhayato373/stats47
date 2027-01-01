@@ -149,23 +149,93 @@ export const elementarySchoolLecturerShareOfTeachers: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003103403",
-        "cdTab": "0000000130",
-        "cdCat01": "00000",
+        "statsDataId": "0003103457",
+        "cdCat03": "00000",
         "axisRatio": {
-          "axis": "cat03",
+          "axis": "cat02",
           "numeratorCodes": [
-            "0000001910",
-            "0000001920"
+            "0000000044",
+            "0000000045"
           ],
           "denominatorCodes": [
-            "0000000400"
+            "0000000010"
           ]
         },
         "displayName": "学校基本調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003103403"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003020774",
+        "cdCat02": "010",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "350",
+            "360"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003020774"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065495",
+        "cdTab": "0000000190",
+        "cdCat03": "00000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "0000000044",
+            "0000000045"
+          ],
+          "denominatorCodes": [
+            "0000000010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065495"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003018018",
+        "cdCat02": "010",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "350",
+            "360"
+          ],
+          "denominatorCodes": [
+            "010"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003018018"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -179,6 +249,10 @@ export const elementarySchoolLecturerShareOfTeachers: MetricConfig = {
     "years": [
       2006,
       2007,
+      2009,
+      2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

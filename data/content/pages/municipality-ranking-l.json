@@ -130,6 +130,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:laptop-pc-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "laptop-pc-household-ownership-rate",
+      "title": "ノートパソコンの普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/laptop-pc-household-ownership-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:laptop-pc-ownership-multi-person-households",
       "kind": "municipality-ranking",
       "key": "laptop-pc-ownership-multi-person-households",
@@ -218,6 +226,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:laundry-beauty-bath-industry-employees",
+      "kind": "municipality-ranking",
+      "key": "laundry-beauty-bath-industry-employees",
+      "title": "洗濯・理容・美容・浴場業の従業者数の市区町村ランキング",
+      "href": "/municipalities/ranking/laundry-beauty-bath-industry-employees",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:laundry-beauty-bath-industry-establishments",
+      "kind": "municipality-ranking",
+      "key": "laundry-beauty-bath-industry-establishments",
+      "title": "洗濯・理容・美容・浴場業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/laundry-beauty-bath-industry-establishments",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:laundry-detergent-special-sale-price",
       "kind": "municipality-ranking",
       "key": "laundry-detergent-special-sale-price",
@@ -231,6 +255,22 @@
       "key": "laundry-shop-workers",
       "title": "クリーニング店などの洗濯業の事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/laundry-shop-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:law-office-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "law-office-establishments-census",
+      "title": "法律事務所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/law-office-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:law-office-workers",
+      "kind": "municipality-ranking",
+      "key": "law-office-workers",
+      "title": "法律事務所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/law-office-workers",
       "published": false
     },
     {
@@ -298,6 +338,22 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:led-lighting-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "led-lighting-household-ownership-rate",
+      "title": "LED照明器具の普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/led-lighting-household-ownership-rate",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:legal-professional-count",
+      "kind": "municipality-ranking",
+      "key": "legal-professional-count",
+      "title": "法律の専門職の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/legal-professional-count",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:lent-orchard-area",
       "kind": "municipality-ranking",
       "key": "lent-orchard-area",
@@ -343,6 +399,14 @@
       "key": "lettuce-growing-farm-entity-count",
       "title": "レタスを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/lettuce-growing-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:leukemia-death-count",
+      "kind": "municipality-ranking",
+      "key": "leukemia-death-count",
+      "title": "白血病による死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/leukemia-death-count",
       "published": false
     },
     {
@@ -450,6 +514,30 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:lighting-equipment-manufacturing-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "lighting-equipment-manufacturing-establishment-count",
+      "title": "電球・電気照明器具製造業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/lighting-equipment-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:linen-supply-establishments-census",
+      "kind": "municipality-ranking",
+      "key": "linen-supply-establishments-census",
+      "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）の数の市区町村ランキング",
+      "href": "/municipalities/ranking/linen-supply-establishments-census",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:linen-supply-workers",
+      "kind": "municipality-ranking",
+      "key": "linen-supply-workers",
+      "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/linen-supply-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:liquid-hair-styling-price",
       "kind": "municipality-ranking",
       "key": "liquid-hair-styling-price",
@@ -495,6 +583,54 @@
       "key": "liquor-retail-item-sales",
       "title": "酒類の小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/liquor-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:liquor-store-establishments",
+      "kind": "municipality-ranking",
+      "key": "liquor-store-establishments",
+      "title": "酒屋の数の市区町村ランキング",
+      "href": "/municipalities/ranking/liquor-store-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:liquor-store-floor-area",
+      "kind": "municipality-ranking",
+      "key": "liquor-store-floor-area",
+      "title": "酒屋の売場面積の市区町村ランキング",
+      "href": "/municipalities/ranking/liquor-store-floor-area",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:liquor-store-sales",
+      "kind": "municipality-ranking",
+      "key": "liquor-store-sales",
+      "title": "酒屋の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/liquor-store-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:liquor-store-workers",
+      "kind": "municipality-ranking",
+      "key": "liquor-store-workers",
+      "title": "酒屋で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/liquor-store-workers",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:liver-cancer-death-count",
+      "kind": "municipality-ranking",
+      "key": "liver-cancer-death-count",
+      "title": "肝臓がんによる死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/liver-cancer-death-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:liver-disease-death-count",
+      "kind": "municipality-ranking",
+      "key": "liver-disease-death-count",
+      "title": "肝疾患による死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/liver-disease-death-count",
       "published": false
     },
     {
@@ -586,6 +722,14 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:local-government-employed-persons",
+      "kind": "municipality-ranking",
+      "key": "local-government-employed-persons",
+      "title": "都道府県や市区町村の役所などで働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/local-government-employed-persons",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:local-museum-admission-fee",
       "kind": "municipality-ranking",
       "key": "local-museum-admission-fee",
@@ -655,6 +799,14 @@
       "key": "log-production-entrusted-share",
       "title": "丸太生産のうち請負や立木買いの割合の市区町村ランキング",
       "href": "/municipalities/ranking/log-production-entrusted-share",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:log-production-establishment-count",
+      "kind": "municipality-ranking",
+      "key": "log-production-establishment-count",
+      "title": "丸太を切り出す林業の事業所数の市区町村ランキング",
+      "href": "/municipalities/ranking/log-production-establishment-count",
       "published": false
     },
     {
@@ -751,6 +903,14 @@
       "key": "lpg-wholesale-goods-seller-count",
       "title": "LPガスを扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/lpg-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:lung-cancer-death-count",
+      "kind": "municipality-ranking",
+      "key": "lung-cancer-death-count",
+      "title": "肺がんによる死亡者数の市区町村ランキング",
+      "href": "/municipalities/ranking/lung-cancer-death-count",
       "published": false
     }
   ]

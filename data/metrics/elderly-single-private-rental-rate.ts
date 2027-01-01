@@ -48,11 +48,129 @@ export const elderlySinglePrivateRentalRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003445169"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033855",
+        "cdCat01": "00700",
+        "cdCat03": "000",
+        "cdCat06": "001",
+        "cdCat02": "019",
+        "cdCat04": "017",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "005"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033855"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2000
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033017",
+        "cdCat01": "00700",
+        "cdCat03": "000",
+        "cdCat06": "001",
+        "cdCat02": "019",
+        "cdCat04": "017",
+        "axisRatio": {
+          "axis": "cat05",
+          "numeratorCodes": [
+            "005"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033017"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003038620",
+        "cdTab": "6",
+        "cdCat01": "0320",
+        "cdCat03": "565",
+        "cdCat04": "000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "008"
+          ],
+          "denominatorCodes": [
+            "013"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003038620"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003154901",
+        "cdTab": "6",
+        "cdCat01": "0310",
+        "cdCat04": "1770",
+        "cdCat05": "0000",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "0100"
+          ],
+          "denominatorCodes": [
+            "0010"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003154901"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2000,
+      2005,
+      2010,
+      2015,
       2020,
       2025
     ]

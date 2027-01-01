@@ -36,6 +36,36 @@ export const careServiceWorkerAverageAge: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003222947"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003037459",
+        "cdCat01": "014",
+        "cdCat02": "000",
+        "cdTab": "002",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003037459"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003090188",
+        "cdCat01": "436",
+        "cdCat02": "000",
+        "cdTab": "038",
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003090188"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -43,6 +73,8 @@ export const careServiceWorkerAverageAge: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
+      2012,
       2017,
       2022
     ]

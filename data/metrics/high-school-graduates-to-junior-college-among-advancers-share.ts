@@ -114,6 +114,73 @@ export const highSchoolGraduatesToJuniorCollegeAmongAdvancersShare: MetricConfig
         "url": "https://www.e-stat.go.jp/dbview?sid=0003047706"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023774",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "140"
+          ],
+          "denominatorCodes": [
+            "080"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023774"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066047",
+        "cdTab": "0000000510",
+        "cdCat01": "00011",
+        "cdCat03": "0000000010",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "0000002000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066047"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003022703",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "140"
+          ],
+          "denominatorCodes": [
+            "080"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003022703"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -126,6 +193,10 @@ export const highSchoolGraduatesToJuniorCollegeAmongAdvancersShare: MetricConfig
   "years": {
     "years": [
       2007,
+      2009,
+      2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

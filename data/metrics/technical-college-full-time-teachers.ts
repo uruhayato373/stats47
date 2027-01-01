@@ -88,6 +88,48 @@ export const technicalCollegeFullTimeTeachers: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003010631"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023967",
+        "cdCat02": "470",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023967"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003074093",
+        "cdTab": "0000000190",
+        "cdCat03": "0000000010",
+        "cdCat04": "00000",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003074093"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003023029",
+        "cdCat02": "470",
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003023029"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -98,14 +140,8 @@ export const technicalCollegeFullTimeTeachers: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2007,
-      2008,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2007,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

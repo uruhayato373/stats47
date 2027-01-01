@@ -15,6 +15,31 @@ export const dwarfAppleRootstockArea: MetricConfig = {
     "displayName": "特産果樹生産動態等調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003408332"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1984,
+        1985,
+        1986,
+        1987,
+        1988,
+        1989,
+        1997,
+        1998,
+        1999,
+        2000,
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003408351",
+        "cdTab": "100",
+        "displayName": "特産果樹生産動態等調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003408351"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "special-fruit-production-survey",
   "seriesEnd": {
@@ -24,10 +49,7 @@ export const dwarfAppleRootstockArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2006
-  },
+  "years": {"years": [1984, 1985, 1986, 1987, 1988, 1989, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

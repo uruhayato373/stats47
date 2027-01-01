@@ -1,0 +1,2289 @@
+{
+  "schemaVersion": 1,
+  "observedAt": "2027-01-01",
+  "excluded": [
+    {
+      "id": "barley-partial-years",
+      "kind": "value-mismatch",
+      "reason": "前後の年と値がつながらない",
+      "recheck": true,
+      "metrics": {
+        "naked-barley-yield-per-10a": [
+          2010,
+          2012
+        ],
+        "six-row-barley-harvest-volume": [
+          2012
+        ],
+        "six-row-barley-planted-area": [
+          2012
+        ]
+      }
+    },
+    {
+      "id": "construction-workers-before-2020",
+      "kind": "different-definition",
+      "reason": "2019年度以前は調べ方が違い、2020年度以降の値とつなげられない",
+      "metrics": {
+        "construction-engineer-count": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "construction-engineer-share": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "construction-site-worker-count": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ],
+        "construction-site-worker-share": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017,
+          2018,
+          2019
+        ]
+      }
+    },
+    {
+      "id": "crops-main-producers-only",
+      "kind": "partial-prefectures",
+      "reason": "主な産地の県だけを調べた年で、全県の順位と混ぜられない",
+      "metrics": {
+        "bedding-plant-area": [
+          2005,
+          2006,
+          2008,
+          2009,
+          2011,
+          2012,
+          2014,
+          2015,
+          2017
+        ],
+        "bedding-plant-grower-count": [
+          2005,
+          2006
+        ],
+        "begonia-potted-area": [
+          2005,
+          2006
+        ],
+        "begonia-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "begonia-potted-shipment": [
+          2005,
+          2006
+        ],
+        "bulb-cut-flower-area": [
+          2005,
+          2006
+        ],
+        "bulb-cut-flower-shipment": [
+          2005,
+          2006
+        ],
+        "cactus-succulent-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "carnation-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "cut-branch-grower-count": [
+          2005,
+          2006
+        ],
+        "cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "cut-foliage-grower-count": [
+          2005,
+          2006
+        ],
+        "cyclamen-potted-grower-count": [
+          1995,
+          2005,
+          2006
+        ],
+        "cymbidium-potted-area": [
+          2005,
+          2006
+        ],
+        "cymbidium-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "cymbidium-potted-shipment": [
+          2005,
+          2006
+        ],
+        "dendrobium-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "flower-bulb-area": [
+          2008
+        ],
+        "flower-bulb-grower-count": [
+          2005,
+          2006
+        ],
+        "flower-bulb-shipment": [
+          2008
+        ],
+        "flowering-tree-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "foliage-plant-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "gerbera-cut-flower-area": [
+          2005,
+          2006
+        ],
+        "gerbera-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "gerbera-cut-flower-shipment": [
+          2005,
+          2006
+        ],
+        "ginger-planted-area": [
+          2004
+        ],
+        "ginger-shipment-volume": [
+          2004
+        ],
+        "grape-campbell-early-bearing-tree-area": [
+          2003
+        ],
+        "grape-campbell-early-harvest-volume": [
+          2003
+        ],
+        "grape-campbell-early-shipment-volume": [
+          2003
+        ],
+        "grape-campbell-early-yield-per-10a": [
+          2003
+        ],
+        "grape-delaware-bearing-tree-area": [
+          2003
+        ],
+        "grape-delaware-harvest-volume": [
+          2003
+        ],
+        "grape-delaware-shipment-volume": [
+          2003
+        ],
+        "grape-delaware-yield-per-10a": [
+          2003
+        ],
+        "grape-kyoho-bearing-tree-area": [
+          2003
+        ],
+        "grape-kyoho-harvest-volume": [
+          2003
+        ],
+        "grape-kyoho-shipment-volume": [
+          2003
+        ],
+        "grape-kyoho-yield-per-10a": [
+          2003
+        ],
+        "grape-muscat-bailey-a-bearing-tree-area": [
+          2003
+        ],
+        "grape-muscat-bailey-a-harvest-volume": [
+          2003
+        ],
+        "grape-muscat-bailey-a-shipment-volume": [
+          2003
+        ],
+        "grape-muscat-bailey-a-yield-per-10a": [
+          2003
+        ],
+        "grape-pione-bearing-tree-area": [
+          2003
+        ],
+        "grape-pione-harvest-volume": [
+          2003
+        ],
+        "grape-pione-shipment-volume": [
+          2003
+        ],
+        "grape-pione-yield-per-10a": [
+          2003
+        ],
+        "green-onion-shipment-volume": [
+          2004
+        ],
+        "gypsophila-cut-flower-area": [
+          2008
+        ],
+        "gypsophila-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "gypsophila-cut-flower-shipment": [
+          2008
+        ],
+        "hassaku-bearing-tree-area": [
+          2003
+        ],
+        "hassaku-harvest-volume": [
+          2003
+        ],
+        "hassaku-shipment-volume": [
+          2003
+        ],
+        "hassaku-yield-per-10a": [
+          2003
+        ],
+        "japanese-pear-hosui-bearing-tree-area": [
+          2002,
+          2003
+        ],
+        "japanese-pear-hosui-harvest-volume": [
+          2002,
+          2003
+        ],
+        "japanese-pear-hosui-shipment-volume": [
+          2002,
+          2003
+        ],
+        "japanese-pear-hosui-yield-per-10a": [
+          2003
+        ],
+        "japanese-pear-kosui-bearing-tree-area": [
+          2002,
+          2003
+        ],
+        "japanese-pear-kosui-harvest-volume": [
+          2002,
+          2003
+        ],
+        "japanese-pear-kosui-shipment-volume": [
+          2002,
+          2003
+        ],
+        "japanese-pear-kosui-yield-per-10a": [
+          2003
+        ],
+        "japanese-pear-niitaka-bearing-tree-area": [
+          2003
+        ],
+        "japanese-pear-niitaka-harvest-volume": [
+          2003
+        ],
+        "japanese-pear-niitaka-shipment-volume": [
+          2003
+        ],
+        "japanese-pear-niitaka-yield-per-10a": [
+          2003
+        ],
+        "japanese-pear-nijisseiki-bearing-tree-area": [
+          2003
+        ],
+        "japanese-pear-nijisseiki-harvest-volume": [
+          2003
+        ],
+        "japanese-pear-nijisseiki-shipment-volume": [
+          2003
+        ],
+        "japanese-pear-nijisseiki-yield-per-10a": [
+          2003
+        ],
+        "lily-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "lisianthus-cut-flower-grower-count": [
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "marigold-bedding-plant-area": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "marigold-bedding-plant-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "marigold-bedding-plant-shipment": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "orchid-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "pansy-bedding-plant-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "peach-akatsuki-bearing-tree-area": [
+          2003
+        ],
+        "peach-akatsuki-harvest-volume": [
+          2003
+        ],
+        "peach-akatsuki-shipment-volume": [
+          2003
+        ],
+        "peach-akatsuki-yield-per-10a": [
+          2003
+        ],
+        "peach-hakuho-bearing-tree-area": [
+          2003
+        ],
+        "peach-hakuho-harvest-volume": [
+          2003
+        ],
+        "peach-hakuho-shipment-volume": [
+          2003
+        ],
+        "peach-hakuho-yield-per-10a": [
+          2003
+        ],
+        "peach-hikawa-hakuho-bearing-tree-area": [
+          2003
+        ],
+        "peach-hikawa-hakuho-harvest-volume": [
+          2003
+        ],
+        "peach-hikawa-hakuho-shipment-volume": [
+          2003
+        ],
+        "peach-hikawa-hakuho-yield-per-10a": [
+          2003
+        ],
+        "peach-kawanakajima-bearing-tree-area": [
+          2003
+        ],
+        "peach-kawanakajima-harvest-volume": [
+          2003
+        ],
+        "peach-kawanakajima-shipment-volume": [
+          2003
+        ],
+        "peach-kawanakajima-yield-per-10a": [
+          2003
+        ],
+        "periwinkle-bedding-plant-area": [
+          2005,
+          2006
+        ],
+        "periwinkle-bedding-plant-grower-count": [
+          2005,
+          2006
+        ],
+        "periwinkle-bedding-plant-shipment": [
+          2005,
+          2006
+        ],
+        "persimmon-fuyu-bearing-tree-area": [
+          2003
+        ],
+        "persimmon-fuyu-harvest-volume": [
+          2003
+        ],
+        "persimmon-fuyu-shipment-volume": [
+          2003
+        ],
+        "persimmon-fuyu-yield-per-10a": [
+          2003
+        ],
+        "persimmon-hiratanenashi-bearing-tree-area": [
+          2003
+        ],
+        "persimmon-hiratanenashi-harvest-volume": [
+          2003
+        ],
+        "persimmon-hiratanenashi-shipment-volume": [
+          2003
+        ],
+        "persimmon-hiratanenashi-yield-per-10a": [
+          2003
+        ],
+        "persimmon-jiro-bearing-tree-area": [
+          2003
+        ],
+        "persimmon-jiro-harvest-volume": [
+          2003
+        ],
+        "persimmon-jiro-shipment-volume": [
+          2003
+        ],
+        "persimmon-jiro-yield-per-10a": [
+          2003
+        ],
+        "persimmon-nishimurawase-bearing-tree-area": [
+          2003
+        ],
+        "persimmon-nishimurawase-harvest-volume": [
+          2003
+        ],
+        "persimmon-nishimurawase-shipment-volume": [
+          2003
+        ],
+        "persimmon-nishimurawase-yield-per-10a": [
+          2003
+        ],
+        "persimmon-tonewase-bearing-tree-area": [
+          2003
+        ],
+        "persimmon-tonewase-harvest-volume": [
+          2003
+        ],
+        "persimmon-tonewase-yield-per-10a": [
+          2003
+        ],
+        "petunia-bedding-plant-area": [
+          2005,
+          2006
+        ],
+        "petunia-bedding-plant-grower-count": [
+          2005,
+          2006
+        ],
+        "petunia-bedding-plant-shipment": [
+          2005,
+          2006
+        ],
+        "phalaenopsis-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "potted-flower-area": [
+          2005,
+          2006,
+          2008,
+          2009,
+          2011,
+          2012,
+          2014,
+          2015,
+          2017
+        ],
+        "potted-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "primula-potted-area": [
+          2005,
+          2006
+        ],
+        "primula-potted-grower-count": [
+          2005,
+          2006
+        ],
+        "primula-potted-shipment": [
+          2005,
+          2006
+        ],
+        "rose-cut-flower-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "salad-lettuce-harvest-volume": [
+          2011,
+          2012
+        ],
+        "salad-lettuce-shipment-volume": [
+          2011,
+          2012
+        ],
+        "salad-lettuce-yield-per-10a": [
+          2011,
+          2012
+        ],
+        "salvia-bedding-plant-area": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "salvia-bedding-plant-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "salvia-bedding-plant-shipment": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "small-chrysanthemum-cut-flower-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "spray-chrysanthemum-cut-flower-area": [
+          1995,
+          1996,
+          1998
+        ],
+        "spray-chrysanthemum-cut-flower-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "standard-chrysanthemum-cut-flower-grower-count": [
+          1995,
+          1996,
+          1998,
+          2005,
+          2006
+        ],
+        "statice-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "tomato-processing-shipment": [
+          2003
+        ],
+        "tulip-cut-flower-area": [
+          2005,
+          2006
+        ],
+        "tulip-cut-flower-grower-count": [
+          2005,
+          2006
+        ],
+        "tulip-cut-flower-shipment": [
+          2005,
+          2006
+        ],
+        "ume-nanko-bearing-tree-area": [
+          2003
+        ],
+        "ume-nanko-shipment-volume": [
+          2003
+        ],
+        "ume-nanko-yield-per-10a": [
+          2003
+        ],
+        "ume-shirakaga-bearing-tree-area": [
+          2003
+        ],
+        "ume-shirakaga-shipment-volume": [
+          2003
+        ],
+        "ume-shirakaga-yield-per-10a": [
+          2003
+        ]
+      }
+    },
+    {
+      "id": "cut-2026-12-31",
+      "kind": "reason-not-recorded",
+      "reason": "2026-12-31 の点検で外した年。指標ごとの根拠が残っていないので、戻すか決める前に県の数と前後の年の値を測り直す",
+      "recheck": true,
+      "metrics": {
+        "beef-grazing-area": [
+          2004,
+          2005
+        ],
+        "bungo-ume-harvest-volume": [
+          2013
+        ],
+        "bungo-ume-pickling-use-volume": [
+          2002,
+          2003
+        ],
+        "charcoal-production": [
+          2020,
+          2024
+        ],
+        "construction-cost-labor-share": [
+          2011
+        ],
+        "corporate-non-building-land-share": [
+          2003
+        ],
+        "dairy-grazing-area": [
+          2004,
+          2005
+        ],
+        "dried-persimmon-production": [
+          1991,
+          1997,
+          1999,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "dried-persimmon-raw-fruit-volume": [
+          1988,
+          1989,
+          1991,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "dried-persimmon-shipment": [
+          1989,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "dwarf-apple-rootstock-area": [
+          1991,
+          1993,
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "farmed-shellfish-output-value": [
+          2009
+        ],
+        "farmland-act-loan-for-use-transfer-area": [
+          2014,
+          2015
+        ],
+        "farmland-promotion-act-gratuitous-transfer-area": [
+          2014,
+          2015
+        ],
+        "farmland-superficies-area": [
+          2014
+        ],
+        "fiscal-adjustment-fund-withdrawal-prefecture": [
+          1988,
+          1989,
+          1990
+        ],
+        "fishery-production-cooperative-count": [
+          2021
+        ],
+        "fishery-species-catch-atka-mackerel": [
+          2015
+        ],
+        "fishery-species-catch-butterfish": [
+          1975,
+          1976,
+          1977,
+          1978,
+          1979,
+          1980,
+          1981,
+          1982
+        ],
+        "fishery-species-catch-spanish-mackerel": [
+          1964
+        ],
+        "forestry-own-forest-tree-planting-entity-count": [
+          2005
+        ],
+        "game-facility-waste-cost-per-facility": [
+          2022
+        ],
+        "high-school-graduates-employed-in-other-services-share": [
+          2007
+        ],
+        "home-center-store-count": [
+          2025
+        ],
+        "inland-fishery-cooperative-count": [
+          2021
+        ],
+        "junior-high-school-integrated-with-high-school": [
+          2010
+        ],
+        "koshu-saisho-ume-harvest-volume": [
+          2002,
+          2003,
+          2004,
+          2011,
+          2012
+        ],
+        "m26-apple-rootstock-area": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "m9-apple-rootstock-area": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "nanko-ume-green-fruit-use-volume": [
+          2007,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "nanko-ume-harvest-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "nanko-ume-pickling-use-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "national-disaster-prevention-bond-balance-prefecture": [
+          2013
+        ],
+        "national-forest-cedar-stock": [
+          2015
+        ],
+        "national-forest-cypress-stock": [
+          2015
+        ],
+        "new-hire-count-manufacturing": [
+          2020
+        ],
+        "oshuku-ume-green-fruit-use-volume": [
+          2011,
+          2012,
+          2013,
+          2015
+        ],
+        "oshuku-ume-harvest-volume": [
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "owner-home-bought-new-ratio": [
+          1998
+        ],
+        "owner-home-newly-built-ratio": [
+          1998
+        ],
+        "owner-home-rebuilt-ratio": [
+          1998
+        ],
+        "part-time-hourly-wage-compound-services": [
+          2020
+        ],
+        "pasture-act-rights-transfer-area": [
+          2014
+        ],
+        "pref-extra-legal-earmarked-tax-revenue": [
+          2002,
+          2003,
+          2004
+        ],
+        "pref-library-running-cost": [
+          2003,
+          2008,
+          2010,
+          2011,
+          2013,
+          2016
+        ],
+        "publicly-offered-local-bond-balance": [
+          1989,
+          1990,
+          1991,
+          1992,
+          1993,
+          1994,
+          1995,
+          1996,
+          1997,
+          1998,
+          1999,
+          2000,
+          2001
+        ],
+        "regional-revitalization-temporary-grant-prefecture": [
+          2014
+        ],
+        "ryukyo-koume-harvest-volume": [
+          2011,
+          2012,
+          2013
+        ],
+        "shirakaga-ume-green-fruit-use-volume": [
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "shirakaga-ume-harvest-volume": [
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "shirakaga-ume-liqueur-use-volume": [
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "shirakaga-ume-pickling-use-volume": [
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "small-ume-green-fruit-use-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "small-ume-harvest-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "small-ume-pickling-use-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015
+        ],
+        "thoracotomy-preoperative-length-of-stay": [
+          2008
+        ],
+        "ume-green-fruit-use-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "ume-liqueur-use-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ],
+        "ume-pickling-use-volume": [
+          2007,
+          2008,
+          2009,
+          2010,
+          2011,
+          2012,
+          2013,
+          2014,
+          2015,
+          2016,
+          2017
+        ]
+      }
+    },
+    {
+      "id": "ict-usage-respondent-base",
+      "kind": "different-definition",
+      "reason": "2010〜2016年の一部の回は、割合の分母にした回答者の範囲か選択肢が違う",
+      "metrics": {
+        "app-permission-check-user-rate": [
+          2012
+        ],
+        "carrier-security-service-user-rate": [
+          2012
+        ],
+        "corporate-government-website-user-rate": [
+          2011,
+          2012
+        ],
+        "data-broadcasting-participation-use-household-rate": [
+          2012
+        ],
+        "harmful-information-concern-household-rate": [
+          2010,
+          2011,
+          2012
+        ],
+        "home-pc-main-internet-device-rate": [
+          2014
+        ],
+        "intellectual-property-concern-household-rate": [
+          2010,
+          2011,
+          2012
+        ],
+        "internet-anxiety-household-rate": [
+          2010,
+          2011,
+          2012
+        ],
+        "internet-use-at-school-user-rate": [
+          2014
+        ],
+        "internet-use-at-work-user-rate": [
+          2014
+        ],
+        "internet-use-away-user-rate": [
+          2014
+        ],
+        "internet-use-hotel-user-rate": [
+          2014
+        ],
+        "internet-use-in-transit-user-rate": [
+          2014
+        ],
+        "internet-use-public-facility-user-rate": [
+          2014
+        ],
+        "internet-use-restaurant-cafe-user-rate": [
+          2014
+        ],
+        "internet-use-station-airport-user-rate": [
+          2014
+        ],
+        "narrowband-home-line-household-rate": [
+          2013,
+          2014,
+          2015,
+          2016
+        ],
+        "no-security-measures-household-rate": [
+          2010,
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "no-spam-email-countermeasures-household-rate": [
+          2010
+        ],
+        "online-game-user-rate": [
+          2011,
+          2012
+        ],
+        "online-purchase-map-info-service-rate": [
+          2011,
+          2012
+        ],
+        "online-purchase-software-rate": [
+          2011,
+          2012
+        ],
+        "outside-pc-internet-access-household-rate": [
+          2010,
+          2011,
+          2012
+        ],
+        "own-website-blog-publishing-user-rate": [
+          2011,
+          2012
+        ],
+        "personal-website-blog-user-rate": [
+          2011,
+          2012
+        ],
+        "security-measure-extent-concern-household-rate": [
+          2010,
+          2011,
+          2012
+        ],
+        "smartphone-antivirus-software-user-rate": [
+          2012
+        ],
+        "smartphone-password-lock-user-rate": [
+          2012
+        ],
+        "smartphone-software-update-user-rate": [
+          2012
+        ],
+        "sns-purpose-information-search-rate": [
+          2011,
+          2012
+        ],
+        "sns-purpose-keeping-acquaintances-rate": [
+          2011,
+          2012
+        ],
+        "sns-purpose-same-interest-rate": [
+          2011,
+          2012
+        ],
+        "sns-via-pc-user-rate": [
+          2011,
+          2012
+        ],
+        "sns-via-smartphone-user-rate": [
+          2012
+        ],
+        "sns-via-tablet-user-rate": [
+          2012
+        ],
+        "social-networking-service-user-rate": [
+          2011,
+          2012
+        ],
+        "trusted-app-market-only-user-rate": [
+          2012
+        ],
+        "unknown-wifi-avoidance-user-rate": [
+          2012
+        ],
+        "video-sharing-live-viewer-rate": [
+          2011,
+          2012
+        ],
+        "video-sharing-site-user-rate": [
+          2011,
+          2012
+        ],
+        "website-blog-use-user-rate": [
+          2011,
+          2012
+        ]
+      }
+    },
+    {
+      "id": "industry-before-2009-range",
+      "kind": "different-definition",
+      "reason": "2009年より前の産業分類では業種の範囲が違い、値が前後の回とつながらない",
+      "metrics": {
+        "audio-production-establishment-count": [
+          2001,
+          2004
+        ],
+        "business-cooperative-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "business-cooperative-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "contract-trucking-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "contract-trucking-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "electronic-applied-equipment-manufacturing-employee-count": [
+          2001
+        ],
+        "financial-agency-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "financial-agency-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "fixed-telecommunications-employee-count": [
+          2001
+        ],
+        "food-retail-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "forest-specialty-production-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "forestry-service-employee-count": [
+          2004,
+          2006
+        ],
+        "general-merchandise-retail-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "humanities-social-science-institute-employee-count": [
+          2001,
+          2004
+        ],
+        "humanities-social-science-institute-establishment-count": [
+          2001,
+          2004
+        ],
+        "inland-fishery-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "internet-service-employee-count": [
+          2001
+        ],
+        "mobile-telecommunications-establishment-count": [
+          2004
+        ],
+        "nonferrous-primary-smelting-employee-count": [
+          2001,
+          2004
+        ],
+        "portrait-photo-studio-establishments": [
+          2001,
+          2004,
+          2006,
+          2009,
+          2014
+        ],
+        "portrait-photo-studio-workers": [
+          2001,
+          2004,
+          2006,
+          2009,
+          2014
+        ],
+        "post-office-industry-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "postal-and-mail-delivery-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "postal-and-mail-delivery-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "printing-related-service-employee-count": [
+          2001
+        ],
+        "silviculture-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "silviculture-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "special-needs-school-employee-count": [
+          2001,
+          2004
+        ],
+        "takeout-delivery-food-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "takeout-delivery-food-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "water-supply-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "water-supply-establishment-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "water-supply-sewerage-employee-count": [
+          2001,
+          2004,
+          2006
+        ],
+        "water-supply-sewerage-establishment-count": [
+          2001,
+          2004,
+          2006
+        ]
+      }
+    },
+    {
+      "id": "iptv-2012",
+      "kind": "different-definition",
+      "reason": "2012年は選択肢の範囲が違い、前後の年とつながらない",
+      "metrics": {
+        "iptv-tuner-household-ownership-rate": [
+          2012
+        ]
+      }
+    },
+    {
+      "id": "junior-high-2017",
+      "kind": "wrong-table",
+      "reason": "2017年として当てていた表は小学校の値。中学校の2017年の表は見当たらない",
+      "metrics": {
+        "junior-high-school-lecturer-share-of-teachers": [
+          2017
+        ],
+        "junior-high-school-office-staff": [
+          2017
+        ],
+        "junior-high-school-remote-area-designated-schools": [
+          2017
+        ],
+        "junior-high-school-school-custodians": [
+          2017
+        ],
+        "junior-high-school-senior-and-advanced-skill-teachers": [
+          2017
+        ]
+      }
+    },
+    {
+      "id": "level-gap",
+      "kind": "value-mismatch",
+      "reason": "前後の年と値の水準がつながらない",
+      "metrics": {
+        "cultivated-land-per-farm-entity": [
+          2005
+        ],
+        "elementary-school-class-20-or-fewer-share": [
+          2008
+        ],
+        "elementary-school-school-nutrition-staff": [
+          2016
+        ],
+        "high-school-teachers-on-childcare-leave": [
+          2008
+        ],
+        "junior-high-school-class-20-or-fewer-share": [
+          2008
+        ],
+        "junior-high-school-librarian-teachers": [
+          2008
+        ],
+        "junior-high-school-special-needs-class-teacher-license-rate": [
+          2008
+        ],
+        "milk-store-floor-area": [
+          2014
+        ],
+        "private-kindergarten-teacher-average-age": [
+          2013
+        ],
+        "public-kindergarten-teacher-average-age": [
+          2013
+        ],
+        "tobacco-store-floor-area": [
+          2014
+        ],
+        "vocational-college-entrants": [
+          2013
+        ]
+      }
+    },
+    {
+      "id": "local-civil-servant-skilled-2013",
+      "kind": "value-mismatch",
+      "reason": "2013年の表 0003133023 は技能労務職員の値が前後の年とつながらない",
+      "metrics": {
+        "avg-age-skilled-labor-prefecture": [
+          2013
+        ],
+        "avg-base-salary-skilled-labor-prefecture": [
+          2013
+        ],
+        "avg-salary-skilled-labor-prefecture": [
+          2013
+        ],
+        "bonus-skilled-labor-prefecture": [
+          2013
+        ]
+      }
+    },
+    {
+      "id": "patient-survey-1996",
+      "kind": "wrong-table",
+      "reason": "1996年の値を載せた表が無い。当てていた表は2008年の調査の値",
+      "metrics": {
+        "arthrosis-average-length-of-stay": [
+          1996
+        ],
+        "cataract-average-length-of-stay": [
+          1996
+        ],
+        "eye-disease-average-length-of-stay": [
+          1996
+        ],
+        "hospital-death-discharge-rate": [
+          1996
+        ],
+        "hospital-inpatient-referral-rate": [
+          1996
+        ],
+        "long-stay-over-one-year-rate": [
+          1996
+        ],
+        "outpatients-treated-outside-prefecture-rate": [
+          1996
+        ],
+        "short-stay-within-14days-rate": [
+          1996
+        ],
+        "treatment-rate-diabetes-outpatient": [
+          1996
+        ],
+        "treatment-rate-mental-disorder-outpatient": [
+          1996
+        ],
+        "treatment-rate-schizophrenia-outpatient": [
+          1996
+        ]
+      }
+    },
+    {
+      "id": "pharma-industry-2016-2017",
+      "kind": "value-mismatch",
+      "reason": "2016年と2017年は前後の年とつながらない",
+      "metrics": {
+        "medical-device-factory-count": [
+          2016,
+          2017
+        ],
+        "pharmaceutical-factory-count": [
+          2016,
+          2017
+        ],
+        "pharmaceutical-factory-employee-count": [
+          2016,
+          2017
+        ],
+        "pharmaceutical-factory-female-employee-share": [
+          2016,
+          2017
+        ]
+      }
+    },
+    {
+      "id": "post-office-2009-2012",
+      "kind": "different-definition",
+      "reason": "2009年と2012年は郵便局の区分が違い、前後の回の約10倍になる",
+      "metrics": {
+        "post-office-industry-employee-count": [
+          2009,
+          2012
+        ],
+        "postal-and-mail-delivery-employee-count": [
+          2009,
+          2012
+        ],
+        "postal-and-mail-delivery-establishment-count": [
+          2009,
+          2012
+        ]
+      }
+    },
+    {
+      "id": "retail-store-type-2012",
+      "kind": "different-definition",
+      "reason": "2012年は売場面積と営業時間を答えた店だけの割合で、ほかの回と対象が違う",
+      "metrics": {
+        "retail-24-hour-store-share": [
+          2012
+        ],
+        "retail-large-floor-store-share": [
+          2012
+        ],
+        "retail-small-floor-store-share": [
+          2012
+        ],
+        "retail-store-open-12-hours-share": [
+          2012
+        ]
+      }
+    },
+    {
+      "id": "service-survey-museum-photo",
+      "kind": "value-mismatch",
+      "reason": "古い回の値が2004年の1.5〜3倍で、つながらない",
+      "metrics": {
+        "museum-art-museum-revenue": [
+          1999
+        ],
+        "photo-studio-revenue": [
+          1989,
+          1994,
+          1999
+        ]
+      }
+    },
+    {
+      "id": "smoke-facilities-2011",
+      "kind": "value-mismatch",
+      "reason": "2011年は前後の回と施設の数がつながらない",
+      "metrics": {
+        "laundry-smoke-facility-count": [
+          2011
+        ],
+        "machinery-smoke-facility-count": [
+          2011
+        ],
+        "medical-education-smoke-facility-count": [
+          2011
+        ],
+        "metal-products-smoke-facility-count": [
+          2011
+        ],
+        "mining-smoke-facility-count": [
+          2011
+        ],
+        "nonferrous-metal-smoke-facility-count": [
+          2011
+        ],
+        "petroleum-coal-products-smoke-facility-count": [
+          2011
+        ],
+        "pulp-paper-smoke-facility-count": [
+          2011
+        ],
+        "restaurant-lodging-smoke-facility-count": [
+          2011
+        ],
+        "rubber-leather-smoke-facility-count": [
+          2011
+        ],
+        "textile-smoke-facility-count": [
+          2011
+        ],
+        "transport-communication-smoke-facility-count": [
+          2011
+        ],
+        "waste-treatment-smoke-facility-count": [
+          2011
+        ],
+        "wood-products-smoke-facility-count": [
+          2011
+        ]
+      }
+    },
+    {
+      "id": "social-education-between-surveys",
+      "kind": "wrong-table",
+      "reason": "時間の軸が無い「前年度間」の表を、調査の年と前の年の二つに入れていた。調査の前の年の値として一度だけ載せる",
+      "metrics": {
+        "education-board-civic-class-count": [
+          2005,
+          2008
+        ],
+        "education-board-culture-class-count": [
+          2008
+        ],
+        "education-board-hobby-class-count": [
+          2008
+        ],
+        "education-board-home-education-class-count": [
+          2005,
+          2008
+        ],
+        "education-board-leader-training-class-count": [
+          2008
+        ],
+        "education-board-private-provider-collaboration-count": [
+          2011
+        ],
+        "education-board-sports-class-count": [
+          2005,
+          2008
+        ],
+        "education-board-vocational-class-count": [
+          2008
+        ],
+        "elementary-school-hired-teacher-under-30-rate": [
+          2010
+        ],
+        "governor-mayor-office-class-participants": [
+          2011
+        ],
+        "governor-mayor-office-class-venue-facilities": [
+          2011
+        ],
+        "governor-mayor-office-hobby-class-count": [
+          2011
+        ],
+        "governor-mayor-office-sports-class-count": [
+          2011
+        ],
+        "governor-mayor-office-vocational-class-count": [
+          2011
+        ],
+        "high-school-hired-teacher-under-30-rate": [
+          2010
+        ],
+        "junior-high-school-hired-teacher-under-30-rate": [
+          2010
+        ],
+        "kindergarten-hired-teacher-under-30-rate": [
+          2010
+        ],
+        "kindergarten-teacher-leaver-under-30-rate": [
+          2010
+        ],
+        "library-briefing-information-rate": [
+          2011
+        ],
+        "library-old-building-rate": [
+          2011
+        ],
+        "museum-like-facility-old-building-rate": [
+          2008,
+          2011
+        ],
+        "museum-like-facility-research-meeting-participants": [
+          2011
+        ],
+        "museum-special-exhibition-visitors": [
+          2008
+        ],
+        "private-sports-facility-briefing-information-rate": [
+          2008
+        ],
+        "private-sports-facility-consultation-count": [
+          2011
+        ],
+        "private-sports-facility-public-newsletter-information-rate": [
+          2008
+        ],
+        "public-hall-culture-class-count": [
+          2011
+        ],
+        "public-hall-home-education-class-count": [
+          2005
+        ],
+        "public-hall-home-education-class-participants": [
+          2005
+        ],
+        "public-hall-vocational-class-count": [
+          2011
+        ],
+        "public-hall-vocational-class-participants": [
+          2011
+        ],
+        "public-sports-facility-fitness-test-count": [
+          2011
+        ],
+        "youth-education-facility-youth-group-training-count": [
+          2011
+        ],
+        "youth-education-facility-youth-group-training-participants": [
+          2011
+        ]
+      }
+    },
+    {
+      "id": "soybean-mutual-2017",
+      "kind": "partial-scope",
+      "reason": "2017年の表は共済の種類ごとの行だけで、全体の値が無い",
+      "metrics": {
+        "soybean-mutual-aid-amount-damage-rate": [
+          2017
+        ],
+        "soybean-mutual-aid-area-damage-rate": [
+          2017
+        ],
+        "soybean-mutual-aid-paid-farm-count": [
+          2017
+        ],
+        "soybean-mutual-aid-payout-amount": [
+          2017
+        ]
+      }
+    },
+    {
+      "id": "worker-dispatch-1991",
+      "kind": "empty",
+      "reason": "1991年は全県が0",
+      "metrics": {
+        "worker-dispatch-employee-count": [
+          1991
+        ],
+        "worker-dispatch-establishment-count": [
+          1991
+        ]
+      }
+    }
+  ],
+  "notAdopted": [
+    {
+      "area": "卸売・小売",
+      "what": "業態の「中心店」「その他の小売店」「その他のスーパー」「無店舗販売」、大型・中型の細区分、来客用駐車場の業態別",
+      "reason": "区分の意味が題で伝わらない"
+    },
+    {
+      "area": "卸売・小売",
+      "what": "電気機器など47県のそろわない業態別の販売額・売場面積 (商業動態)",
+      "reason": "17県だけの公表"
+    },
+    {
+      "area": "経済センサス・事業所企業統計",
+      "what": "旧産業分類と範囲が一致しない139業種の過去の年、同名でも再編された 56・58・76B・77・78A",
+      "reason": "範囲が違い値がつながらない"
+    },
+    {
+      "area": "経済センサス・事業所企業統計",
+      "what": "産業細分類の2009年・2014年と2006年以前",
+      "reason": "県別の表が無い"
+    },
+    {
+      "area": "経済センサス・事業所企業統計",
+      "what": "本所の所在地で数えた会社の2012年以前を今の指標に足すこと",
+      "reason": "外国の会社を除く会社だけの表で対象が違う。別の指標にした"
+    },
+    {
+      "area": "サービス業基本調査",
+      "what": "1989年の営業開始時刻・営業時間・収入額の一部、1999年の経費総額と給与総額",
+      "reason": "対象か区分が2004年と違う"
+    },
+    {
+      "area": "特定サービス産業実態調査",
+      "what": "2009・2010・2014年の「事業従事者5人以上」だけの表",
+      "reason": "対象が一部。同じ業種のほかの指標が注記つきで使う年だけ採った"
+    },
+    {
+      "area": "農林業センサス",
+      "what": "個別の作物の作付面積・水稲受託の作業別・田の作物別の経営体数、所有別の林野面積、年齢の細かい区切り、寄り合い回数の細区分",
+      "reason": "区分の掛け合わせで1つの順位として伝わらない"
+    },
+    {
+      "area": "作物統計",
+      "what": "水稲の途中時点の見込みと平年収量、その他のかんきつ類、てんさい、露地・施設×品目、果樹の細かい品種別",
+      "reason": "途中の値か、県の少ない区分"
+    },
+    {
+      "area": "作物統計",
+      "what": "りんご・日本なしの10〜31県の年、花の中間年、野菜季節別の2017・2018・2020・2021・2023・2024年、果樹の2021〜2024年",
+      "reason": "主な産地だけを調べた年"
+    },
+    {
+      "area": "畜産統計",
+      "what": "肉用牛の種×性×年齢、規模別の細区分、採卵鶏の戸数・1戸当たり羽数の1998年より前",
+      "reason": "掛け合わせか、調べる範囲が違う"
+    },
+    {
+      "area": "漁業",
+      "what": "魚種別の2019〜2022年、ニシン・みなみまぐろ・きちじ・いかなご・おきあみ・あかいか、漁業産出額の2019年以降、湖沼漁業、海面養殖の経営体数の一部",
+      "reason": "値のある県が足りない"
+    },
+    {
+      "area": "農協・漁協",
+      "what": "農業倉庫・低温倉庫の容量、初任給4種の過去の年、専門農協・連合会の表",
+      "reason": "県の表が一部の年だけか、県の単位でない"
+    },
+    {
+      "area": "共済",
+      "what": "方式別・ハウスの類別の内訳、大豆の2019・2020年",
+      "reason": "全体の値が無いか読めない表"
+    },
+    {
+      "area": "特用林産",
+      "what": "木炭・木酢液の用途別内訳、しいたけの月別・規模別、木質粒状燃料の原料別、竹の用途別、10県未満の年、県の合計が全国の8割未満の年",
+      "reason": "内訳が細かいか秘匿が多い"
+    },
+    {
+      "area": "家計",
+      "what": "全国消費実態調査の品目別支出、遡及集計の2009年の表3種、一人暮らしの酒代・弁当惣菜代の2004〜2014年",
+      "reason": "標本が小さく年どうしの順位がそろわない"
+    },
+    {
+      "area": "物価",
+      "what": "小売物価の旧規格で1〜2年しか続かない区間、43市に満たない年、過半の市で同額の年、全国物価の地域差指数の旧年",
+      "reason": "つながらないか順位にならない"
+    },
+    {
+      "area": "保健・医療",
+      "what": "インフルエンザ死亡の2021・2022年、がんの発見率、食品営業許可の業種別施設数、麻しん風しん・インフルエンザ・肺炎球菌の接種率",
+      "reason": "県が足りないか数が小さく順位が安定しない"
+    },
+    {
+      "area": "保健・医療",
+      "what": "国民生活基礎調査の2004・2006年の悩みの分類違い、K6 の2007年、がん検診の2004・2007・2013年の区分違い",
+      "reason": "設問か区分が違う"
+    },
+    {
+      "area": "人口",
+      "what": "国勢調査の職業の1980〜2000年のうち中分類・小分類の名前が一致しないもの、`-upto2005` の系列54指標への新しい年",
+      "reason": "分類が違い別の系列"
+    },
+    {
+      "area": "教育",
+      "what": "学校基本調査の2017年の中学校13指標と幼稚園の育休、就職先別の 0003040809・0003190471、地方教育費の2017年",
+      "reason": "表が無いか小学校の値"
+    },
+    {
+      "area": "通信",
+      "what": "放送以外の2010〜2016年の選択肢違い、IPTV の2012年",
+      "reason": "回答者か選択肢が違う"
+    },
+    {
+      "area": "司法・国際",
+      "what": "国籍別の被疑事件の数",
+      "reason": "特定の国籍と犯罪を結び付ける順位になる"
+    },
+    {
+      "area": "交通・観光",
+      "what": "鉄道の索道、港湾のガソリン・その他の石油の2017年以前と石油製品の2018年以降、沖縄の1972年以前の渡航者数、訪日外国人の訪問率の2014年",
+      "reason": "区分が変わったか県がそろわない"
+    },
+    {
+      "area": "住宅",
+      "what": "居住面積水準の2008年より前、一戸建と長屋建を合わせた表、賃貸又は売却用の空き家の1998年",
+      "reason": "水準の基準か対象が違う"
+    },
+    {
+      "area": "災害",
+      "what": "水害統計基本表3種、台風・豪雨・降雪の被害概況",
+      "reason": "水害ごとの明細で県の年の値でない"
+    },
+    {
+      "area": "市区町村",
+      "what": "2010年より前の市区町村の値、小地域の束56種",
+      "reason": "合併前の市区町村で今の市区町村と比べられない"
+    }
+  ],
+  "noTable": [
+    {
+      "survey": "農林水産関係試験研究機関基礎調査",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "survey": "青果物卸売市場調査",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "survey": "水産業協同組合年次報告 (職員)",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "survey": "水産物流通調査",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "survey": "木質バイオマスエネルギー利用動向調査",
+      "years": [
+        2019
+      ]
+    },
+    {
+      "survey": "農業協同組合等現在数",
+      "years": [
+        2018
+      ]
+    },
+    {
+      "survey": "花木等生産状況調査",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "survey": "学校保健統計調査",
+      "years": [
+        2020
+      ]
+    },
+    {
+      "survey": "特用林産物生産統計調査 (きのこの合計・生産者数)",
+      "years": [
+        2018,
+        2023
+      ]
+    },
+    {
+      "survey": "特用林産物生産統計調査 (竹・木炭)",
+      "years": [
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013
+      ]
+    },
+    {
+      "survey": "学校基本調査 (中学校の職員・へき地)",
+      "years": [
+        2017
+      ]
+    },
+    {
+      "survey": "工業統計調査",
+      "years": [
+        2015
+      ]
+    }
+  ],
+  "falseMatches": [
+    {
+      "table": "なつみかん",
+      "target": "みかん"
+    },
+    {
+      "table": "典型7公害以外の計・低周波",
+      "target": "騒音"
+    },
+    {
+      "table": "廃棄物投棄_産業系・農業系",
+      "target": "不法投棄"
+    },
+    {
+      "table": "外来処方の同一項目",
+      "target": "2014年の外来処方"
+    },
+    {
+      "table": "回復期リハビリの病床数",
+      "target": "施設数"
+    },
+    {
+      "table": "常勤換算",
+      "target": "人数"
+    },
+    {
+      "table": "管理栄養士",
+      "target": "栄養士"
+    },
+    {
+      "table": "遠隔在宅",
+      "target": "在宅"
+    },
+    {
+      "table": "ウズベキスタン",
+      "target": "パキスタン"
+    },
+    {
+      "table": "せき柱・四肢",
+      "target": "せき柱"
+    },
+    {
+      "table": "主幹教諭・指導教諭",
+      "target": "教諭"
+    },
+    {
+      "table": "おう版・とっ版印刷",
+      "target": "オフセット印刷"
+    },
+    {
+      "table": "はん用・業務用・生産用機械",
+      "target": "輸送用機械"
+    },
+    {
+      "table": "建築着工の「サービス業用」",
+      "target": "その他のサービス業"
+    },
+    {
+      "table": "脂質異常症・慢性腎臓病・予防接種",
+      "target": "章の合計"
+    },
+    {
+      "table": "森林組合の販売高 (金額)",
+      "target": "数量"
+    },
+    {
+      "table": "特定サービス産業の2010年の業種",
+      "target": "同じ並びの別業種"
+    },
+    {
+      "table": "（再掲）65歳以上",
+      "target": "70歳以上"
+    },
+    {
+      "table": "にんにく",
+      "target": "にんじん"
+    },
+    {
+      "table": "二輪自動車の卸売",
+      "target": "小売"
+    },
+    {
+      "table": "65歳以上のいる世帯の表",
+      "target": "全世帯の表"
+    },
+    {
+      "table": "建築面積",
+      "target": "延べ面積"
+    },
+    {
+      "table": "複数事業所企業",
+      "target": "企業の総数"
+    },
+    {
+      "table": "小学校・中学校・高校の同名の表",
+      "target": "ほかの学校の種類"
+    },
+    {
+      "table": "竹酢液の経営体数",
+      "target": "竹炭"
+    },
+    {
+      "table": "人口集中地区だけの表",
+      "target": "県全体"
+    },
+    {
+      "table": "しいたけの法人合計",
+      "target": "生しいたけの法人"
+    },
+    {
+      "table": "正組合員数を引くときの組合員数",
+      "target": "正組合員数"
+    },
+    {
+      "table": "4麦計",
+      "target": "小麦"
+    }
+  ],
+  "pending": [
+    {
+      "id": "mixed-use-dwelling-city",
+      "next": "表 0003114542 の市区町村の値 (2011〜2024年) を足す",
+      "metricKeys": [
+        "mixed-use-dwelling-housing-starts"
+      ],
+      "tables": [
+        "0003114542"
+      ]
+    },
+    {
+      "id": "fishery-self-employed-2008",
+      "next": "表の軸を読み、2008年の自営の漁業就業者が同じ項目かを確かめる",
+      "metricKeys": [
+        "fishery-self-employed-worker-count"
+      ],
+      "tables": [
+        "0003114741"
+      ]
+    },
+    {
+      "id": "beef-breeding-2017-2019",
+      "next": "2017〜2019年の繁殖経営の戸数の表を探す (2016年は全国計 44,300 戸で照合済み)",
+      "metricKeys": [
+        "beef-breeding-farm-count"
+      ]
+    },
+    {
+      "id": "other-game-2021",
+      "next": "令和3年度の「その他の鳥獣」の解体頭数の表を探す",
+      "metricKeys": [
+        "other-wild-game-processed-count"
+      ]
+    },
+    {
+      "id": "census-occupation-1995",
+      "next": "国勢調査1995年の職業小分類のうち名前が完全に一致する19職業に1995年を足す。1985年と並びが続くかを値で確かめる",
+      "tables": [
+        "0000032560"
+      ]
+    },
+    {
+      "id": "census-nationality-2000",
+      "next": "国勢調査2000年の国籍別人口を、同じ国籍の指標に足せるか確かめる",
+      "tables": [
+        "0000033606"
+      ]
+    },
+    {
+      "id": "rural-settlement-households",
+      "next": "平均戸数が総戸数か農家数かを原表の項目名で確かめる",
+      "metricKeys": [
+        "rural-settlement-average-household-count"
+      ]
+    },
+    {
+      "id": "game-meat-restaurant-2020",
+      "next": "外食と宿泊の合計 (項目 005/1015 と 006/1016) で2020〜2024年を足せるか確かめる",
+      "metricKeys": [
+        "game-meat-sales-share-to-restaurant"
+      ],
+      "tables": [
+        "0001919685",
+        "0002017376",
+        "0002119715",
+        "0002119996",
+        "0004046295"
+      ]
+    },
+    {
+      "id": "game-contract-price-2023",
+      "next": "2023・2024年度の委託単価の表があるか探す",
+      "metricKeys": [
+        "game-processing-contract-unit-price"
+      ]
+    },
+    {
+      "id": "wild-game-price-2022",
+      "next": "2022年の値は前の年との順位の相関が0.19。原表の項目を見て、外すかを決める",
+      "metricKeys": [
+        "wild-game-carcass-purchase-price"
+      ]
+    },
+    {
+      "id": "ssds-ended-series",
+      "next": "社会・人口統計体系で2019年以前に終わる指標のうち、元の統計に新しい年があるものを探す (`-upto2005` の54指標は除く)"
+    },
+    {
+      "id": "census-2025-household",
+      "next": "国勢調査2025年の世帯の表に、ひとり親・共働き・65歳以上のいる世帯の値があるか確かめる",
+      "metricKeys": [
+        "avg-general-household-size"
+      ],
+      "tables": [
+        "0004065949"
+      ]
+    },
+    {
+      "id": "company-subsidiaries",
+      "next": "関連会社・合併・分社・持株会社・子会社の数を指標にするか決める",
+      "tables": [
+        "0000041527",
+        "0003043096"
+      ]
+    },
+    {
+      "id": "service-survey-unused",
+      "next": "サービス業基本調査の未使用の項目を採否判断する",
+      "tables": [
+        "0000120299",
+        "0000120291",
+        "0000120262",
+        "0000120244"
+      ]
+    },
+    {
+      "id": "area-table-sets-unused",
+      "next": "1県1枚の表の束のうち使っていない86束の中身を点検する"
+    },
+    {
+      "id": "farm-successor-city",
+      "next": "市区町村の値を1県1枚の束から足せるか確かめる",
+      "metricKeys": [
+        "farm-successor-secured-rate"
+      ]
+    },
+    {
+      "id": "ssds-146-candidates",
+      "next": "社会・人口統計体系の残り146候補に不採用の理由を書く"
+    },
+    {
+      "id": "file-only-surveys",
+      "next": "表計算ファイルだけの統計で「2020年より後の表が無い」とした187調査を、古い年も対象にして見直す。ファイルの取得にはオーナーの許可が要る"
+    },
+    {
+      "id": "non-estat-planned",
+      "next": "data/open-data/expansion.json の planned (薬局の日曜開店・学力調査・道路交通センサス・熱中症搬送・交通事故) を進める。ファイルの取得にはオーナーの許可が要る"
+    },
+    {
+      "id": "stale-snapshots",
+      "next": "古い写しのため「pushed」に戻した22表の写しを CI で取り直す"
+    },
+    {
+      "id": "recheck-years",
+      "next": "`recheck` の印が付いた束の年について、県の数と前後の年の値を測り、戻すか理由を書くかを決める"
+    },
+    {
+      "id": "duplicate-metrics",
+      "next": "同じ表・同じ項目を指す指標の組 (samecell の24組ほか) を統合するか決める",
+      "metricKeys": [
+        "material-production"
+      ]
+    },
+    {
+      "id": "retail-price-0003420453",
+      "next": "小売物価の表 0003420453 の2000年と2025年の並びの崩れを確かめる",
+      "tables": [
+        "0003420453"
+      ]
+    }
+  ]
+}

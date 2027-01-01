@@ -25,8 +25,18 @@ export const generalHouseholdsInDwellings: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2025,
+    "years": [
+      1980,
+      1985,
+      1990,
+      1995,
+      2000,
+      2005,
+      2010,
+      2015,
+      2020,
+      2025
+    ]
   },
   "supplementalSources": [
     {
@@ -40,6 +50,23 @@ export const generalHouseholdsInDwellings: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0004065964",
       },
       "reason": "社会・人口統計体系に令和7年国勢調査（2026-09-29公表）が未反映のため、国勢調査の表（0004065964）から直接取る (単一の分類)。2020年は旧表 0003445123 の同じ分類で社会・人口統計体系の値と市区町村 1909/1911 一致を確認済み (2026-12-17)。残りは 2020年が 0 で表が「-」の 1 地域と浜松市天竜区 (22140) の 1 地域 (2020年の表に同じコードが無い)。",
+    },
+    {
+      "years": [
+        1985
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000030387",
+        "cdCat01": "001",
+        "cdCat02": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000030387"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
   ],
   "yearFormat": "calendar",

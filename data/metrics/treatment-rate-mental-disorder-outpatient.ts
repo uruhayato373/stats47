@@ -120,16 +120,7 @@ export const treatmentRateMentalDisorderOutpatient: MetricConfig = {
     "colorScheme": "interpolateBlues",
     "colorSchemeType": "sequential",
   },
-  "years": {
-    "years": [
-      2008,
-      2011,
-      2014,
-      2017,
-      2020,
-      2023
-    ]
-  },
+  "years": {"years": [2008, 2011, 2014, 2017, 2020, 2023]},
   "yearFormat": "calendar",
   "calculation": {
     "isCalculated": false,

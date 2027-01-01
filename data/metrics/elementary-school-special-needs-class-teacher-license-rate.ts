@@ -181,6 +181,53 @@ export const elementarySchoolSpecialNeedsClassTeacherLicenseRate: MetricConfig =
         "url": "https://www.e-stat.go.jp/dbview?sid=0003020781"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065502",
+        "cdTab": "0000000310",
+        "cdCat02": "02000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "100"
+          ],
+          "denominatorCodes": [
+            "100",
+            "110"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065502"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061533",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "111"
+          ],
+          "denominatorCodes": [
+            "111",
+            "112"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061533"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -192,9 +239,12 @@ export const elementarySchoolSpecialNeedsClassTeacherLicenseRate: MetricConfig =
   ],
   "years": {
     "years": [
+      2006,
       2007,
       2009,
       2010,
+      2011,
+      2012,
       2013,
       2014,
       2015,

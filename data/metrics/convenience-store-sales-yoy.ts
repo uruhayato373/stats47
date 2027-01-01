@@ -18,7 +18,7 @@ export const convenienceStoreSalesYoy: MetricConfig = {
     "prefecture",
   ],
   "years": {
-    "from": 2013,
+    "from": 2016,
     "to": 2019,
   },
   "yearFormat": "fiscal",

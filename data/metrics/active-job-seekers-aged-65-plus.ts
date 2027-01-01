@@ -24,7 +24,7 @@ export const activeJobSeekersAged65Plus: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1985,
+    "from": 1979,
     "to": 2018
   },
   "yearFormat": "fiscal",

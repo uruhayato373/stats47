@@ -28,14 +28,43 @@ export const female3544NonWorkerJobWishRate: MetricConfig = {
     "displayName": "就業構造基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004008499"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003222902",
+        "cdCat01": "2",
+        "cdCat02": "3",
+        "cdTab": "001-2017",
+        "axisRatio": {
+          "axis": "cat03",
+          "denominatorCodes": [
+            "1",
+            "2"
+          ],
+          "numeratorCodes": [
+            "1"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003222902"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "employment-structure-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2022,
-    "to": 2022
+    "years": [
+      2017,
+      2022
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

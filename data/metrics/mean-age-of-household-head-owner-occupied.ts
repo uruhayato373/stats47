@@ -5,7 +5,7 @@ export const meanAgeOfHouseholdHeadOwnerOccupied: MetricConfig = {
   "key": "mean-age-of-household-head-owner-occupied",
   "title": "持ち家に住む世帯の家計を支える人の平均年齢",
   "description": "住宅・土地統計調査の持ち家に住む主世帯について、家計を主に支える人の年齢を平均した値。",
-  "note": "標本調査の推計値。年齢が分からない世帯は除く。",
+  "note": "標本調査の推計値。年齢が分からない世帯は除く。2003年は、住宅以外の建物に住む世帯なども含む「普通世帯」の値。",
   "unit": "歳",
   "category": "population",
   "source": {
@@ -35,6 +35,68 @@ export const meanAgeOfHouseholdHeadOwnerOccupied: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003355557"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083607",
+        "cdCat01": "002",
+        "cdCat02": "000",
+        "cdCat03": "001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083607"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003102692",
+        "cdTab": "65",
+        "cdCat01": "00001",
+        "cdCat02": "00000",
+        "cdCat03": "00001",
+        "cdCat04": "00000",
+        "cdCat05": "00027",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003102692"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000081786",
+        "cdCat01": "000",
+        "cdCat02": "900",
+        "cdCat03": "003",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000081786"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        1993
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000080762",
+        "cdCat02": "900",
+        "cdCat03": "003",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000080762"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -42,6 +104,10 @@ export const meanAgeOfHouseholdHeadOwnerOccupied: MetricConfig = {
   ],
   "years": {
     "years": [
+      1993,
+      1998,
+      2003,
+      2013,
       2018,
       2023
     ]

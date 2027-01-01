@@ -17,6 +17,36 @@ export const localRoadTemporaryGrantPrefecture: MetricConfig = {
     "displayName": "地方財政状況調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003173301"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2005
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003173180",
+        "cdCat01": "310",
+        "cdTab": "100100",
+        "displayName": "地方財政状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003173180"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003173180",
+        "cdCat01": "310",
+        "cdTab": "100100",
+        "displayName": "地方財政状況調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003173180"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "local-finance",
   "seriesEnd": {
@@ -27,7 +57,7 @@ export const localRoadTemporaryGrantPrefecture: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2007,
+    "from": 2005,
     "to": 2008
   },
   "yearFormat": "fiscal",

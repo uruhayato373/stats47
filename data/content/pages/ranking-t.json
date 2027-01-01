@@ -154,12 +154,28 @@
       "published": false
     },
     {
+      "id": "ranking:takuan-pickle-former-spec-price",
+      "kind": "ranking",
+      "key": "takuan-pickle-former-spec-price",
+      "title": "たくあん漬の価格",
+      "href": "/ranking/takuan-pickle-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:takuan-pickle-price",
       "kind": "ranking",
       "key": "takuan-pickle-price",
       "title": "たくあん漬の価格",
       "href": "/ranking/takuan-pickle-price",
       "published": true
+    },
+    {
+      "id": "ranking:tamogitake-producer-count",
+      "kind": "ranking",
+      "key": "tamogitake-producer-count",
+      "title": "たもぎたけの生産者の数",
+      "href": "/ranking/tamogitake-producer-count",
+      "published": false
     },
     {
       "id": "ranking:tanned-leather-wholesale-goods-seller-count",
@@ -1602,6 +1618,22 @@
       "published": false
     },
     {
+      "id": "ranking:tennis-court-rental-former-spec-fee",
+      "kind": "ranking",
+      "key": "tennis-court-rental-former-spec-fee",
+      "title": "テニスコートの使用料",
+      "href": "/ranking/tennis-court-rental-former-spec-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:tennis-racket-former-spec-price",
+      "kind": "ranking",
+      "key": "tennis-racket-former-spec-price",
+      "title": "テニスラケットの価格",
+      "href": "/ranking/tennis-racket-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:tennis-racket-price",
       "kind": "ranking",
       "key": "tennis-racket-price",
@@ -2858,6 +2890,14 @@
       "published": false
     },
     {
+      "id": "ranking:thermometer-former-spec-price",
+      "kind": "ranking",
+      "key": "thermometer-former-spec-price",
+      "title": "体温計の価格",
+      "href": "/ranking/thermometer-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:thermometer-price",
       "kind": "ranking",
       "key": "thermometer-price",
@@ -3024,6 +3064,14 @@
       "title": "軽自動車台数",
       "href": "/ranking/three-wheeled-light-vehicle-count",
       "published": true
+    },
+    {
+      "id": "ranking:throat-lozenge-candy-former-spec-price",
+      "kind": "ranking",
+      "key": "throat-lozenge-candy-former-spec-price",
+      "title": "のど飴の価格",
+      "href": "/ranking/throat-lozenge-candy-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:throat-lozenge-candy-price",
@@ -3250,6 +3298,14 @@
       "published": false
     },
     {
+      "id": "ranking:tofu-former-spec-price",
+      "kind": "ranking",
+      "key": "tofu-former-spec-price",
+      "title": "豆腐の価格",
+      "href": "/ranking/tofu-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:tofu-kamaboko-store-establishments",
       "kind": "ranking",
       "key": "tofu-kamaboko-store-establishments",
@@ -3314,6 +3370,14 @@
       "published": true
     },
     {
+      "id": "ranking:toilet-paper-former-spec-price",
+      "kind": "ranking",
+      "key": "toilet-paper-former-spec-price",
+      "title": "トイレットペーパーの価格",
+      "href": "/ranking/toilet-paper-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:toilet-paper-price",
       "kind": "ranking",
       "key": "toilet-paper-price",
@@ -3344,6 +3408,14 @@
       "title": "水道工事費",
       "href": "/ranking/toilet-plumbing-repair-fee",
       "published": true
+    },
+    {
+      "id": "ranking:toilet-plumbing-repair-former-spec-fee",
+      "kind": "ranking",
+      "key": "toilet-plumbing-repair-former-spec-fee",
+      "title": "水道工事費",
+      "href": "/ranking/toilet-plumbing-repair-former-spec-fee",
+      "published": false
     },
     {
       "id": "ranking:toll-road-fee-consumption-expenditure",
@@ -3504,6 +3576,14 @@
       "title": "歯磨き消費支出額",
       "href": "/ranking/toothpaste-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:toothpaste-former-spec-price",
+      "kind": "ranking",
+      "key": "toothpaste-former-spec-price",
+      "title": "歯磨き粉の価格",
+      "href": "/ranking/toothpaste-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:toothpaste-price",
@@ -4152,6 +4232,14 @@
       "title": "商標出願件数",
       "href": "/ranking/trademark-application-count",
       "published": true
+    },
+    {
+      "id": "ranking:trademark-international-application-count",
+      "kind": "ranking",
+      "key": "trademark-international-application-count",
+      "title": "商標の国際登録の出願件数",
+      "href": "/ranking/trademark-international-application-count",
+      "published": false
     },
     {
       "id": "ranking:trademark-registration-count",
@@ -6112,6 +6200,14 @@
       "title": "津波避難タワー等数",
       "href": "/ranking/tsunami-evacuation-tower-count",
       "published": true
+    },
+    {
+      "id": "ranking:tsuwabuki-production",
+      "kind": "ranking",
+      "key": "tsuwabuki-production",
+      "title": "つわぶきの生産量",
+      "href": "/ranking/tsuwabuki-production",
+      "published": false
     },
     {
       "id": "ranking:tsuyu-tare-consumption-expenditure",

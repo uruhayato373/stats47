@@ -84,6 +84,28 @@ export const correspondenceHighSchoolWithdrawals: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003071520"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003071520",
+        "cdTab": "0000000760",
+        "cdCat03": "250",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "02000",
+            "03000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003071520"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -94,7 +116,7 @@ export const correspondenceHighSchoolWithdrawals: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
+    "from": 2011,
     "to": 2016
   },
   "yearFormat": "fiscal",

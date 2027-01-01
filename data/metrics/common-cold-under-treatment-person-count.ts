@@ -5,7 +5,7 @@ export const commonColdUnderTreatmentPersonCount: MetricConfig = {
   "key": "common-cold-under-treatment-person-count",
   "title": "かぜで通院している人の数",
   "description": "「急性鼻咽頭炎（かぜ）」で病院や診療所などに通っている人の推計数。",
-  "note": "2019年の大規模調査の値。抽出調査で、推計値。入院している人は含まない。複数回答。",
+  "note": "3年に1度の大規模調査の値。抽出調査で、推計値。入院している人は含まない。複数回答。",
   "unit": "千人",
   "category": "socialsecurity",
   "source": {
@@ -49,20 +49,127 @@ export const commonColdUnderTreatmentPersonCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0004061936"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004050540",
+        "cdCat02": "270",
+        "cdTab": "4780",
+        "cdCat01": "1",
+        "cdCat03": "100",
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004050540"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004050661",
+        "cdCat03": "270",
+        "cdTab": "4780",
+        "cdCat01": "100",
+        "cdCat02": "1",
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004050661"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004051462",
+        "cdCat03": "270",
+        "cdTab": "4780",
+        "cdCat01": "010",
+        "cdCat02": "1",
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004051462"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003026877",
+        "cdCat02": "1",
+        "cdCat03": "16",
+        "cdTab": "4780",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003026877"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004055443",
+        "cdCat02": "1",
+        "cdCat03": "16",
+        "cdTab": "4780",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004055443"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002041079",
+        "cdTab": "1840",
+        "cdCat01": "100",
+        "cdCat02": "260",
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002041079"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の県別の表が無い"
+    "lastYear": 2022,
+    "reason": "e-Stat のデータベースに2022年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
     "years": [
+      1998,
+      2001,
+      2004,
+      2007,
+      2010,
       2013,
       2016,
-      2019
+      2019,
+      2022
     ]
   },
   "yearFormat": "calendar",

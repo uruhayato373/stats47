@@ -54,6 +54,56 @@ export const femaleUniversityGraduateEmploymentRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003222800"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003004494",
+        "cdTab": "001",
+        "cdCat03": "002",
+        "cdCat01": "007",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003004494"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003086448",
+        "cdTab": "001",
+        "cdCat01": "002",
+        "cdCat02": "007",
+        "cdCat03": "000",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "001"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "就業構造基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003086448"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -61,6 +111,8 @@ export const femaleUniversityGraduateEmploymentRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2007,
+      2012,
       2017,
       2022
     ]

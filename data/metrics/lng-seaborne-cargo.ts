@@ -29,10 +29,7 @@ export const lngSeaborneCargo: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2017,
-    "to": 2023
-  },
+  "years": {"from": 2005, "to": 2023},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

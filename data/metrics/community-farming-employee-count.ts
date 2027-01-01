@@ -19,6 +19,13 @@ export const communityFarmingEmployeeCount: MetricConfig = {
     "displayName": "集落営農実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0001871508"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003365845",
+    "cdCat01": "140",
+    "displayName": "集落営農実態調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003365845"
+  },
   "denominator": "none",
   "surveyId": "community-farming-survey",
   "supplementalSources": [
@@ -37,7 +44,10 @@ export const communityFarmingEmployeeCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003427240"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -50,7 +60,10 @@ export const communityFarmingEmployeeCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003321237"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -63,19 +76,51 @@ export const communityFarmingEmployeeCount: MetricConfig = {
         "displayName": "集落営農実態調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003217775"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365845",
+        "cdCat01": "140",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365845"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003365845",
+        "cdCat01": "140",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003365845"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
-    "years": [
-      2016,
-      2017,
-      2019,
-      2020
-    ]
+    "from": 2015,
+    "to": 2020
   },
   "yearFormat": "calendar",
   "visualization": {

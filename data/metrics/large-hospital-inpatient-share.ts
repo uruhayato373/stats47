@@ -149,6 +149,35 @@ export const largeHospitalInpatientShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003028004"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003072806",
+        "cdCat04": "1",
+        "cdTab": "19",
+        "cdCat01": "1",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "8",
+            "9"
+          ],
+          "denominatorCodes": [
+            "1"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat03",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003072806"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -157,6 +186,7 @@ export const largeHospitalInpatientShare: MetricConfig = {
   "years": {
     "years": [
       2008,
+      2011,
       2014,
       2017,
       2020,

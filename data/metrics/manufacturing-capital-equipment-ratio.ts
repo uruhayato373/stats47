@@ -32,6 +32,24 @@ export const manufacturingCapitalEquipmentRatio: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003131538"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003097942",
+        "cdCat01": "060020000",
+        "cdCat02": "00",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "工業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003097942"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -42,7 +60,7 @@ export const manufacturingCapitalEquipmentRatio: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2013,
+    "from": 2012,
     "to": 2014
   },
   "yearFormat": "calendar",

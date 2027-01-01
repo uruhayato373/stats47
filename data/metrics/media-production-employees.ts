@@ -5,7 +5,7 @@ export const mediaProductionEmployees: MetricConfig = {
   "key": "media-production-employees",
   "title": "映像・音声・文字情報制作業の従業者数",
   "description": "映像・音声・文字情報制作業の従業者数を都道府県別に比較します。値は事業所所在地別です。",
-  "note": "調査日現在の民営事業所（外国の会社及び法人でない団体を除く）。事業所所在地別で、企業本所所在地別の経理表とは集計単位が異なります。従業者数は男女不詳を含むため男女の既知内訳だけの合計とは一致しません。日本標準産業分類の中分類41を対象とし、文化産業全体や地域GDPではありません。",
+  "note": "調査日現在の民営事業所（外国の会社及び法人でない団体を除く）。事業所所在地別で、企業本所所在地別の経理表とは集計単位が異なります。従業者数は男女不詳を含むため男女の既知内訳だけの合計とは一致しません。日本標準産業分類の中分類41を対象とし、文化産業全体や地域GDPではありません。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。",
   "unit": "人",
   "category": "economy",
   "source": {
@@ -16,6 +16,14 @@ export const mediaProductionEmployees: MetricConfig = {
     "cdCat02": "0",
     "displayName": "経済センサス‐活動調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004005665"
+  },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003218646",
+    "cdCat01": "09780",
+    "cdTab": "005",
+    "displayName": "経済センサス‐活動調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003218646"
   },
   "supplementalSources": [
     {
@@ -30,7 +38,10 @@ export const mediaProductionEmployees: MetricConfig = {
         "displayName": "経済センサス-活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003218646"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     },
     {
       "years": [
@@ -44,11 +55,147 @@ export const mediaProductionEmployees: MetricConfig = {
         "displayName": "経済センサス-活動調査",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003085536"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003032533",
+        "cdCat01": "308",
+        "cdTab": "004",
+        "cdCat02": "001",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003032533"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003111057",
+        "cdCat02": "3060",
+        "cdTab": "004",
+        "cdCat01": "007",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003111057"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2006
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "010",
+        "cdCat02": "308",
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2004
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "013",
+        "cdCat02": "308",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -2
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2001
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003005450",
+        "cdCat01": "016",
+        "cdCat02": "308",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name",
+          "yearOffset": -5
+        },
+        "displayName": "事業所・企業統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003005450"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003353932",
+        "cdCat01": "3060",
+        "cdCat02": "000",
+        "cdTab": "189",
+        "displayName": "経済センサス-基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    },
+    {
+      "years": [
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003085536",
+        "cdCat02": "11770",
+        "cdTab": "005",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003085536"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -57,7 +204,12 @@ export const mediaProductionEmployees: MetricConfig = {
   },
   "years": {
     "years": [
+      2001,
+      2004,
+      2006,
+      2009,
       2012,
+      2014,
       2016,
       2021
     ]

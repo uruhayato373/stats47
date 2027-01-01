@@ -295,7 +295,7 @@ jobs:
                 const config = getMetricConfig(key);
                 if (!config?.isActive || !config.entities.includes("city")) throw new Error("Not an active city metric: " + key);
                 if (KNOWN_MUNICIPALITY_RANKING_KEYS.has(key)) throw new Error("Already a published municipality ranking: " + key);
-                if (config.source.kind !== "estat") throw new Error("No e-Stat fetch path: " + key);
+                if ((config.citySource ?? config.source).kind !== "estat") throw new Error("No e-Stat fetch path: " + key);
               }
               console.log("Validated city-values refresh scope: " + keys.length);
             '
@@ -312,7 +312,7 @@ jobs:
                 const config = getMetricConfig(key);
                 if (!config?.isActive || !config.entities.includes("city")) throw new Error("Not an active city metric: " + key);
                 if (!KNOWN_MUNICIPALITY_RANKING_KEYS.has(key)) throw new Error("Not a published municipality ranking: " + key);
-                if (config.source.kind !== "estat") throw new Error("No e-Stat fetch path: " + key);
+                if ((config.citySource ?? config.source).kind !== "estat") throw new Error("No e-Stat fetch path: " + key);
               }
               console.log("Validated municipality refresh scope: " + keys.length);
             '

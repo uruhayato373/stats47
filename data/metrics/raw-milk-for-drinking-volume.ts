@@ -108,18 +108,129 @@ export const rawMilkForDrinkingVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003300032"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002111761",
+        "cdCat02": "1015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002111761"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003419818",
+        "cdTab": "",
+        "cdCat01": "010",
+        "cdCat02": "020",
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003419818"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002116941",
+        "cdCat02": "1015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002116941"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004043994",
+        "cdCat02": "1001",
+        "cdCat03": "1020",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004043994"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001724718",
+        "cdCat01": "001",
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001724718"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001997340",
+        "cdCat02": "1015",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "牛乳乳製品統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001997340"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに2014年より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2010,
-    "to": 2017
+    "years": [
+      2010,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

@@ -37,8 +37,8 @@ export const milkBeverageProduction: MetricConfig = {
   "denominator": "none",
   "surveyId": "milk-dairy-statistics",
   "seriesEnd": {
-    "lastYear": 2017,
-    "reason": "e-Stat のデータベースに2017年より後の県別の表が無い"
+    "lastYear": 2018,
+    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"

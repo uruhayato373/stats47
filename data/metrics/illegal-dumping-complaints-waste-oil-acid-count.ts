@@ -25,7 +25,7 @@ export const illegalDumpingComplaintsWasteOilAcidCount: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 2000,
+    "from": 1999,
     "to": 2003
   },
   "yearFormat": "fiscal",

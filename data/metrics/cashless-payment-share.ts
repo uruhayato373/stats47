@@ -57,6 +57,58 @@ export const cashlessPaymentShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003424735"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003424496",
+        "cdTab": "02-2019",
+        "cdCat01": "1",
+        "cdCat02": "000",
+        "cdCat03": "2",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "02",
+            "03"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        },
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003424496"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003459750",
+        "cdTab": "02-2019",
+        "cdCat01": "1",
+        "cdCat02": "000",
+        "cdCat03": "2",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "02",
+            "03"
+          ],
+          "denominatorCodes": [
+            "00"
+          ]
+        },
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003459750"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -64,6 +116,8 @@ export const cashlessPaymentShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2009,
+      2014,
       2019,
       2024
     ]

@@ -28,7 +28,7 @@ export const accidentalCarryForwardAmountPrefecture: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "from": 1990,
+    "from": 1989,
     "to": 2017
   },
   "yearFormat": "fiscal",

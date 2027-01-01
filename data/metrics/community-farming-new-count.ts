@@ -45,15 +45,7 @@ export const communityFarmingNewCount: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2009,
-        2010,
-        2011,
-        2012,
-        2013,
-        2014,
-        2015
-      ],
+      "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003369951",
@@ -88,6 +80,7 @@ export const communityFarmingNewCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2008,
       2009,
       2010,
       2011,

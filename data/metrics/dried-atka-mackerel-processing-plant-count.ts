@@ -35,19 +35,33 @@ export const driedAtkaMackerelProcessingPlantCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003119019"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002146498",
+        "cdCat02": "1025",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002146498"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2018,
-    "reason": "e-Stat のデータベースに2018年より後の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
     "years": [
       2013,
-      2018
+      2018,
+      2023
     ]
   },
   "yearFormat": "calendar",

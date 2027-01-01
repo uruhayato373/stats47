@@ -23,10 +23,7 @@ export const beefGrazingArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2006,
-    "to": 2007
-  },
+  "years": {"years": [2006, 2007]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

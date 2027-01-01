@@ -19,13 +19,32 @@ export const gameProcessingContractFee: MetricConfig = {
     "displayName": "野生鳥獣資源利用実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0004046286"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119983",
+        "cdCat02": "1032",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119983"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "wildlife-resource-use-survey",
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2024,
+    "from": 2023,
     "to": 2024
   },
   "yearFormat": "fiscal",

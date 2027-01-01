@@ -26,8 +26,8 @@ export const golfCourseTaxGrantMunicipal: MetricConfig = {
     "city"
   ],
   "years": {
-    "from": 2000,
-    "to": 2022,
+    "from": 1997,
+    "to": 2022
   },
   "yearFormat": "fiscal",
   "visualization": {

@@ -100,6 +100,28 @@ export const elderlyToiletWorkOwnerHomeRate: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003010161"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083597",
+        "cdCat02": "000",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "005"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083597"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -107,6 +129,7 @@ export const elderlyToiletWorkOwnerHomeRate: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
       2008,
       2013,
       2018,

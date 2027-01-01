@@ -173,6 +173,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "brown-rice-farm-gate-price",
+        "title": "うるち玄米の農家の販売価格",
+        "readerLabel": "うるち玄米の農家の販売価格"
+      },
+      {
         "rankingKey": "cabbage-farm-gate-price",
         "title": "キャベツの農家の販売価格",
         "readerLabel": "キャベツの農家の販売価格"
@@ -181,11 +186,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "chinese-cabbage-farm-gate-price",
         "title": "はくさいの農家の販売価格",
         "readerLabel": "はくさいの農家の販売価格"
-      },
-      {
-        "rankingKey": "cucumber-farm-gate-price",
-        "title": "きゅうりの農家の販売価格",
-        "readerLabel": "きゅうりの農家の販売価格"
       }
     ]
   },
@@ -193,19 +193,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "agri-research-institute-total-expenditure",
-        "title": "農林水産の試験研究機関の支出総額",
-        "readerLabel": "農林水産の試験研究機関の支出総額"
+        "rankingKey": "agri-environment-researcher-count",
+        "title": "農業の環境を専門とする研究者数",
+        "readerLabel": "農業の環境を専門とする研究者数"
       },
       {
-        "rankingKey": "agri-research-institute-total-income",
-        "title": "農林水産の試験研究機関の収入総額",
-        "readerLabel": "農林水産の試験研究機関の収入総額"
+        "rankingKey": "agri-machinery-researcher-count",
+        "title": "農業機械を専門とする研究者数",
+        "readerLabel": "農業機械を専門とする研究者数"
       },
       {
-        "rankingKey": "agri-research-institute-administration-cost",
-        "title": "農林水産の試験研究機関の管理経費",
-        "readerLabel": "農林水産の試験研究機関の管理経費"
+        "rankingKey": "agri-researcher-count",
+        "title": "農林水産の公設試験場の研究職員数",
+        "readerLabel": "農林水産の公設試験場の研究職員数"
       }
     ]
   },
@@ -274,14 +274,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "農林漁業から出る窒素酸化物の量"
       },
       {
-        "rankingKey": "agriculture-forestry-fishery-smoke-facility-count",
-        "title": "農林漁業のばい煙発生施設の数",
-        "readerLabel": "農林漁業のばい煙発生施設の数"
-      },
-      {
         "rankingKey": "bathhouse-nitrogen-oxide-emissions",
         "title": "浴場業から出る窒素酸化物の量",
         "readerLabel": "浴場業から出る窒素酸化物の量"
+      },
+      {
+        "rankingKey": "bathhouse-soot-dust-emissions",
+        "title": "浴場業から出るばいじんの量",
+        "readerLabel": "浴場業から出るばいじんの量"
       }
     ]
   },
@@ -580,9 +580,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "農事組合法人の集落営農の数"
       },
       {
-        "rankingKey": "community-farming-count",
-        "title": "集落営農の数",
-        "readerLabel": "集落営農の数"
+        "rankingKey": "community-farming-corporation-count",
+        "title": "法人の集落営農の数",
+        "readerLabel": "法人の集落営農の数"
       }
     ]
   },
@@ -602,9 +602,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "社会・人口統計体系"
       },
       {
-        "rankingKey": "checkup-skipped-bothersome-count",
-        "title": "面倒で健診を受けなかった人の数",
-        "readerLabel": "面倒で健診を受けなかった人の数"
+        "rankingKey": "k6-score10plus-estimated-persons-12plus",
+        "title": "K6が10点以上の推計人数（12歳以上）",
+        "readerLabel": "K6が10点以上の推計人数（12歳以上）"
       }
     ]
   },
@@ -656,6 +656,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "construction",
     "representatives": [
       {
+        "rankingKey": "corporate-building-owner-count",
+        "title": "建物を所有する法人の数",
+        "readerLabel": "建物を所有する法人の数"
+      },
+      {
         "rankingKey": "corporate-farmland-owner-count",
         "title": "事業用の農地を所有する法人の数",
         "readerLabel": "事業用の農地を所有する法人の数"
@@ -664,11 +669,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "corporate-forest-owner-count",
         "title": "事業用の林地を所有する法人の数",
         "readerLabel": "事業用の林地を所有する法人の数"
-      },
-      {
-        "rankingKey": "corporate-landowner-count",
-        "title": "土地を所有する法人の数",
-        "readerLabel": "土地を所有する法人の数"
       }
     ]
   },
@@ -1119,14 +1119,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "あわび類の漁業産出額"
       },
       {
+        "rankingKey": "asari-clam-fishery-output-value",
+        "title": "あさり類の漁業産出額",
+        "readerLabel": "あさり類の漁業産出額"
+      },
+      {
         "rankingKey": "billfish-fishery-output-value",
         "title": "かじき類の漁業産出額",
         "readerLabel": "かじき類の漁業産出額"
-      },
-      {
-        "rankingKey": "black-sea-bream-fishery-output-value",
-        "title": "くろだい・へだいの漁業産出額",
-        "readerLabel": "くろだい・へだいの漁業産出額"
       }
     ]
   },
@@ -1347,11 +1347,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "energy",
     "representatives": [
       {
-        "rankingKey": "community-gas-sales-volume",
-        "title": "簡易ガスの販売量",
-        "readerLabel": "簡易ガスの販売量"
-      },
-      {
         "rankingKey": "community-gas-supply-group-count",
         "title": "簡易ガスを供給する団地などの数",
         "readerLabel": "簡易ガスを供給する団地などの数"
@@ -1360,6 +1355,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "community-gas-supply-point-count",
         "title": "簡易ガスの供給先の数",
         "readerLabel": "簡易ガスの供給先の数"
+      },
+      {
+        "rankingKey": "community-gas-sales-volume",
+        "title": "簡易ガスの販売量",
+        "readerLabel": "簡易ガスの販売量"
       }
     ]
   },
@@ -2219,6 +2219,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "boiled-dried-seafood-production",
+        "title": "煮干し品の生産量",
+        "readerLabel": "煮干し品の生産量"
+      },
+      {
         "rankingKey": "bonito-flakes-production",
         "title": "かつおのけずり節の生産量",
         "readerLabel": "かつおのけずり節の生産量"
@@ -2227,11 +2232,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "baked-fried-seafood-snack-production",
         "title": "水産物の焼き・揚げ加工品の生産量",
         "readerLabel": "水産物の焼き・揚げ加工品の生産量"
-      },
-      {
-        "rankingKey": "boiled-dried-seafood-production",
-        "title": "煮干し品の生産量",
-        "readerLabel": "煮干し品の生産量"
       }
     ]
   },
@@ -2479,14 +2479,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "national-forest-protection-forest-area",
-        "title": "国有林にある保安林の面積",
-        "readerLabel": "国有林にある保安林の面積"
-      },
-      {
         "rankingKey": "national-forest-land-area",
         "title": "国有林野の面積",
         "readerLabel": "国有林野の面積"
+      },
+      {
+        "rankingKey": "national-forest-protection-forest-area",
+        "title": "国有林にある保安林の面積",
+        "readerLabel": "国有林にある保安林の面積"
       }
     ]
   },
@@ -3677,6 +3677,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "dried-persimmon-shipment",
+        "title": "干し柿の出荷量",
+        "readerLabel": "干し柿の出荷量"
+      },
+      {
         "rankingKey": "dried-persimmon-production",
         "title": "干し柿の生産量",
         "readerLabel": "干し柿の生産量"
@@ -3685,11 +3690,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "dried-persimmon-raw-fruit-volume",
         "title": "干し柿の加工に回された柿の量",
         "readerLabel": "干し柿の加工に回された柿の量"
-      },
-      {
-        "rankingKey": "dried-persimmon-shipment",
-        "title": "干し柿の出荷量",
-        "readerLabel": "干し柿の出荷量"
       }
     ]
   },
@@ -3720,19 +3720,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "commercial",
     "representatives": [
       {
+        "rankingKey": "construction-machine-rental-sales",
+        "title": "土木・建設機械のレンタル売上高",
+        "readerLabel": "土木・建設機械のレンタル売上高"
+      },
+      {
         "rankingKey": "contract-software-development-sales",
         "title": "受注ソフトウェア開発の年間売上高",
         "readerLabel": "受注ソフトウェア開発の年間売上高"
       },
       {
-        "rankingKey": "admission-box-office-revenue",
-        "title": "興行の入場料収入",
-        "readerLabel": "興行の入場料収入"
-      },
-      {
-        "rankingKey": "air-quality-measurement-sales",
-        "title": "大気の測定の年間売上高",
-        "readerLabel": "大気の測定の年間売上高"
+        "rankingKey": "detailed-machine-design-sales",
+        "title": "機械の詳細設計の年間売上高",
+        "readerLabel": "機械の詳細設計の年間売上高"
       }
     ]
   },

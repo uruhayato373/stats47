@@ -92,7 +92,9 @@ export const communityFarmingSettlementCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003369982"
       },
       "areaRemap": "single-prefecture-region",
-      "entities": ["prefecture"],
+      "entities": [
+        "prefecture"
+      ],
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
@@ -248,6 +250,38 @@ export const communityFarmingSettlementCount: MetricConfig = {
       "entities": [
         "city"
       ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366039",
+        "cdCat01": "150",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366039"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003366039",
+        "cdCat01": "150",
+        "displayName": "集落営農実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003366039"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
     }
   ],
   "entities": [
@@ -255,23 +289,8 @@ export const communityFarmingSettlementCount: MetricConfig = {
     "city"
   ],
   "years": {
-    "years": [
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2014,
-      2015,
-      2016,
-      2017,
-      2019,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024
-    ]
+    "from": 2009,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

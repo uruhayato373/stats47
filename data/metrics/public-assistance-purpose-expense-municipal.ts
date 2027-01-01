@@ -27,8 +27,8 @@ export const publicAssistancePurposeExpenseMunicipal: MetricConfig = {
     "city",
   ],
   "years": {
-    "from": 2000,
-    "to": 2022,
+    "from": 1975,
+    "to": 2022
   },
   "yearFormat": "fiscal",
   "visualization": {

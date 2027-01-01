@@ -5,7 +5,7 @@ export const koshiaburaProduction: MetricConfig = {
   "key": "koshiabura-production",
   "title": "こしあぶらの生産量",
   "description": "1年間に生産されたこしあぶらの重さ。栽培と天然の合計。",
-  "note": "林野庁「特用林産基礎資料」の値。0の県は、0.1tに満たない量の県。生産量の計上がない21都道府県は、順位に含まない。",
+  "note": "林野庁「特用林産基礎資料」の値。0の県は、0.1tに満たない量の県。最新の年に生産量の計上がない21都道府県は、順位に含まない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -54,6 +54,115 @@ export const koshiaburaProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003447002"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014,
+        2015,
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003287947",
+        "cdTab": "200",
+        "cdCat01": "490",
+        "cdCat02": "100",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003287947"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2017
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003320840",
+        "cdCat01": "003",
+        "cdCat02": "009",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003320840"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2018
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001784588",
+        "cdCat02": "003",
+        "cdCat03": "009",
+        "areaAxis": {
+          "axis": "area",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001784588"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874329",
+        "cdCat02": "003",
+        "cdCat03": "009",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874329"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017118",
+        "cdCat02": "1039",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017118"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002065143",
+        "cdCat02": "1061",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002065143"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "denominator": "none",
@@ -62,11 +171,8 @@ export const koshiaburaProduction: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2020,
-      2023,
-      2024
-    ]
+    "from": 2014,
+    "to": 2024
   },
   "yearFormat": "calendar",
   "visualization": {

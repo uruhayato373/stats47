@@ -99,6 +99,25 @@ export const postoperativeLengthOfStay: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003027510"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003072844",
+        "cdTab": "11",
+        "cdCat02": "1",
+        "cdCat03": "1",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "患者調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003072844"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -107,6 +126,7 @@ export const postoperativeLengthOfStay: MetricConfig = {
   "years": {
     "years": [
       2008,
+      2011,
       2014,
       2017,
       2020,

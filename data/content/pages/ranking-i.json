@@ -434,6 +434,14 @@
       "published": false
     },
     {
+      "id": "ranking:imported-wine-former-spec-price",
+      "kind": "ranking",
+      "key": "imported-wine-former-spec-price",
+      "title": "輸入ワインの価格",
+      "href": "/ranking/imported-wine-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:imported-wine-price",
       "kind": "ranking",
       "key": "imported-wine-price",
@@ -479,6 +487,54 @@
       "key": "in-law-relationship-termination-notification-count",
       "title": "姻族関係終了の届出件数",
       "href": "/ranking/in-law-relationship-termination-notification-count",
+      "published": false
+    },
+    {
+      "id": "ranking:in-migration-rate-age-15to19",
+      "kind": "ranking",
+      "key": "in-migration-rate-age-15to19",
+      "title": "15〜19歳の転入率",
+      "href": "/ranking/in-migration-rate-age-15to19",
+      "published": false
+    },
+    {
+      "id": "ranking:in-migration-rate-age-20to24",
+      "kind": "ranking",
+      "key": "in-migration-rate-age-20to24",
+      "title": "20〜24歳の転入率",
+      "href": "/ranking/in-migration-rate-age-20to24",
+      "published": false
+    },
+    {
+      "id": "ranking:in-migration-rate-age-25to29",
+      "kind": "ranking",
+      "key": "in-migration-rate-age-25to29",
+      "title": "25〜29歳の転入率",
+      "href": "/ranking/in-migration-rate-age-25to29",
+      "published": false
+    },
+    {
+      "id": "ranking:in-migration-rate-age-30to34",
+      "kind": "ranking",
+      "key": "in-migration-rate-age-30to34",
+      "title": "30〜34歳の転入率",
+      "href": "/ranking/in-migration-rate-age-30to34",
+      "published": false
+    },
+    {
+      "id": "ranking:in-migration-rate-female",
+      "kind": "ranking",
+      "key": "in-migration-rate-female",
+      "title": "女性の転入率",
+      "href": "/ranking/in-migration-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:in-migration-rate-male",
+      "kind": "ranking",
+      "key": "in-migration-rate-male",
+      "title": "男性の転入率",
+      "href": "/ranking/in-migration-rate-male",
       "published": false
     },
     {
@@ -3274,6 +3330,14 @@
       "published": false
     },
     {
+      "id": "ranking:instant-coffee-former-spec-price",
+      "kind": "ranking",
+      "key": "instant-coffee-former-spec-price",
+      "title": "インスタントコーヒーの価格",
+      "href": "/ranking/instant-coffee-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:instant-coffee-price",
       "kind": "ranking",
       "key": "instant-coffee-price",
@@ -3287,6 +3351,14 @@
       "key": "instant-coffee-special-sale-price",
       "title": "インスタントコーヒーの特売価格",
       "href": "/ranking/instant-coffee-special-sale-price",
+      "published": false
+    },
+    {
+      "id": "ranking:instant-corn-soup-former-spec-price",
+      "kind": "ranking",
+      "key": "instant-corn-soup-former-spec-price",
+      "title": "粉末コーンクリームスープの価格",
+      "href": "/ranking/instant-corn-soup-former-spec-price",
       "published": false
     },
     {
@@ -4562,6 +4634,46 @@
       "published": false
     },
     {
+      "id": "ranking:intra-prefecture-moving-rate-age-25to29",
+      "kind": "ranking",
+      "key": "intra-prefecture-moving-rate-age-25to29",
+      "title": "県内で引っ越した25〜29歳の割合",
+      "href": "/ranking/intra-prefecture-moving-rate-age-25to29",
+      "published": false
+    },
+    {
+      "id": "ranking:intra-prefecture-moving-rate-age-30to34",
+      "kind": "ranking",
+      "key": "intra-prefecture-moving-rate-age-30to34",
+      "title": "県内で引っ越した30〜34歳の割合",
+      "href": "/ranking/intra-prefecture-moving-rate-age-30to34",
+      "published": false
+    },
+    {
+      "id": "ranking:intra-prefecture-moving-rate-age-85plus",
+      "kind": "ranking",
+      "key": "intra-prefecture-moving-rate-age-85plus",
+      "title": "県内で引っ越した85歳以上の割合",
+      "href": "/ranking/intra-prefecture-moving-rate-age-85plus",
+      "published": false
+    },
+    {
+      "id": "ranking:intra-prefecture-moving-rate-female",
+      "kind": "ranking",
+      "key": "intra-prefecture-moving-rate-female",
+      "title": "女性の県内移動率",
+      "href": "/ranking/intra-prefecture-moving-rate-female",
+      "published": false
+    },
+    {
+      "id": "ranking:intra-prefecture-moving-rate-male",
+      "kind": "ranking",
+      "key": "intra-prefecture-moving-rate-male",
+      "title": "男性の県内移動率",
+      "href": "/ranking/intra-prefecture-moving-rate-male",
+      "published": false
+    },
+    {
       "id": "ranking:intracerebral-hemorrhage-death-count",
       "kind": "ranking",
       "key": "intracerebral-hemorrhage-death-count",
@@ -4919,6 +5031,14 @@
       "key": "ischemic-heart-disease-death-count",
       "title": "虚血性心疾患による死亡者数",
       "href": "/ranking/ischemic-heart-disease-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ischemic-heart-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "ischemic-heart-disease-death-count-former-classification",
+      "title": "虚血性心疾患による死亡者数",
+      "href": "/ranking/ischemic-heart-disease-death-count-former-classification",
       "published": false
     },
     {

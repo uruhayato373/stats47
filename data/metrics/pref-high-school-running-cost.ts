@@ -20,7 +20,7 @@ export const prefHighSchoolRunningCost: MetricConfig = {
   "denominator": "none",
   "surveyId": "local-finance",
   "seriesEnd": {
-    "lastYear": 2009,
+    "lastYear": 2017,
     "reason": "2010年度以降の表は値が0の県があり、47都道府県がそろわない"
   },
   "entities": [
@@ -28,7 +28,7 @@ export const prefHighSchoolRunningCost: MetricConfig = {
   ],
   "years": {
     "from": 1989,
-    "to": 2009
+    "to": 2017
   },
   "yearFormat": "fiscal",
   "visualization": {

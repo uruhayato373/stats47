@@ -6,6 +6,7 @@ import {
   resolveBureauAxis,
   resolveCompoundAreaAxis,
   resolveSequentialMunicipalityAxis,
+  selectRowGroup,
   surveyYearFromTable,
   type AreaAxisMember,
 } from "../area-axis.js";
@@ -93,11 +94,11 @@ export async function fetchEstatAreaAxis(
     : await fetchAxisMembers(appId, config.statsDataId, areaAxis.axis);
   if (areaAxis.scheme === "bureau") return applyBureauAxis(config.statsDataId, areaAxis.axis, members, fetched, surveyYear);
   if (areaAxis.scheme === "compound-name") {
-    return applyCompoundAreaAxis(config.statsDataId, areaAxis, members, fetched);
+    return applyCompoundAreaAxis(config.statsDataId, areaAxis, members, fetched, undefined, surveyYear);
   }
   const mapping = areaAxis.scheme === "seq-municipality"
     ? { byCode: resolveSequentialMunicipalityAxis(members, fetchCities()), unresolved: [], missingPrefectures: [] }
-    : resolveAreaAxis(members, areaAxis.scheme);
+    : resolveAreaAxis("rowGroup" in areaAxis && areaAxis.rowGroup ? selectRowGroup(members, areaAxis.rowGroup) : members, areaAxis.scheme);
 
   // time 軸が無い表は値に @time が付かないので、調査年をメタから補う。
   // 推測はしない — 取り出せなければ fail する (年が違えば別の統計になってしまう)。
@@ -118,8 +119,9 @@ export async function fetchEstatAreaAxis(
   }
 
   const yearOffset = "yearOffset" in areaAxis ? (areaAxis.yearOffset ?? 0) : 0;
-  if (yearOffset && hasTimeAxis) {
-    throw new Error(`areaAxis.yearOffset は時間軸の無い表だけに書ける (statsDataId=${config.statsDataId})`);
+  // 時間軸が 1 時点だけの表 (過去の年を分類軸に並べ、時間軸には調査年だけを持つ) は、時間軸の無い表と同じく年が一つに決まる
+  if (yearOffset && hasTimeAxis && new Set(fetched.values.map((v) => v["@time"])).size > 1) {
+    throw new Error(`areaAxis.yearOffset は時間軸が 2 時点以上ある表には書けない (statsDataId=${config.statsDataId})`);
   }
   const attr = `@${areaAxis.axis}` as const;
 
@@ -182,8 +184,9 @@ export function applyCompoundAreaAxis(
   members: readonly AreaAxisMember[],
   fetched: EstatFetchResult,
   currentCityCodes: ReadonlySet<string> = new Set(fetchCities().map((c) => c.cityCode)),
+  surveyYear: string | null = null,
 ): EstatFetchResult {
-  const mapping = resolveCompoundAreaAxis(members, areaAxis, currentCityCodes);
+  const mapping = resolveCompoundAreaAxis(members, areaAxis, currentCityCodes, surveyYear);
   if (mapping.missingPrefectures.length > 0) {
     throw new Error(
       `areaAxis (${areaAxis.axis}/compound-name) の軸に県の行が欠ける (statsDataId=${statsDataId}): ` +

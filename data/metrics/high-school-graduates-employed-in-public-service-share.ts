@@ -136,6 +136,75 @@ export const highSchoolGraduatesEmployedInPublicServiceShare: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003022714"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003066058",
+        "cdTab": "0000000540",
+        "cdCat01": "0000000010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000080000"
+          ],
+          "denominatorCodes": [
+            "0000023000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003066058"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003016992",
+        "cdCat01": "0000000010",
+        "cdCat02": "0000000010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000019000"
+          ],
+          "denominatorCodes": [
+            "0000000000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003016992"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2007
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003047550",
+        "cdCat01": "0000000010",
+        "axisRatio": {
+          "axis": "cat03",
+          "numeratorCodes": [
+            "0000082100"
+          ],
+          "denominatorCodes": [
+            "0000023000"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003047550"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
@@ -146,14 +215,8 @@ export const highSchoolGraduatesEmployedInPublicServiceShare: MetricConfig = {
     "prefecture"
   ],
   "years": {
-    "years": [
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
+    "from": 2007,
+    "to": 2016
   },
   "yearFormat": "fiscal",
   "visualization": {

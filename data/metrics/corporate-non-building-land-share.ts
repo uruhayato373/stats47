@@ -24,6 +24,33 @@ export const corporateNonBuildingLandShare: MetricConfig = {
     "displayName": "法人土地・建物基本調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003185203"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        1998
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003013477",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "062"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "法人土地・建物基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003013477"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "areaRemap": "single-prefecture-region",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "corporate-land-building-survey",
   "seriesEnd": {
@@ -33,12 +60,7 @@ export const corporateNonBuildingLandShare: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2008,
-      2013
-    ]
-  },
+  "years": {"years": [1998, 2008, 2013]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

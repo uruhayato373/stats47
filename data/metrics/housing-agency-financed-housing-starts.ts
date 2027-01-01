@@ -18,10 +18,54 @@ export const housingAgencyFinancedHousingStarts: MetricConfig = {
     "displayName": "建築着工統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003114540"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0003114522",
+    "cdCat01": "10",
+    "cdCat02": "14",
+    "cdCat04": "10",
+    "cdTab": "19",
+    "displayName": "建築着工統計調査",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003114522"
+  },
+  "supplementalSources": [
+    {
+      "years": [
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003114522",
+        "cdCat01": "11",
+        "cdCat02": "14",
+        "cdCat04": "11",
+        "cdTab": "19",
+        "displayName": "建築着工統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003114522"
+      },
+      "reason": "市区町村の値は年ごとに別の表で公表される",
+      "entities": [
+        "city"
+      ]
+    }
+  ],
   "denominator": "none",
   "surveyId": "housing-starts-statistics",
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "from": 2011,

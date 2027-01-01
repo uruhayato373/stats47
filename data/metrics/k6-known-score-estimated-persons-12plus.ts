@@ -74,6 +74,127 @@ export const k6KnownScoreEstimatedPersons12plus: MetricConfig = {
       },
     },
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2022
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002041068",
+        "cdTab": "3130",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "170",
+            "240",
+            "250"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002041068"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003442401",
+        "cdTab": "3130",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "170",
+            "240",
+            "250"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003442401"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003201724",
+        "cdTab": "3130",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "170",
+            "240",
+            "250"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003201724"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003169411",
+        "cdTab": "3130",
+        "cdCat02": "110",
+        "cdCat03": "1",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "170",
+            "240",
+            "250"
+          ]
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003169411"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003055722",
+        "cdTab": "3130",
+        "cdCat03": "1",
+        "cdCat04": "1",
+        "axisSum": {
+          "axis": "cat01",
+          "codes": [
+            "2",
+            "3",
+            "4"
+          ]
+        },
+        "areaAxis": {
+          "axis": "cat02",
+          "scheme": "name"
+        },
+        "displayName": "国民生活基礎調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003055722"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   entities: ['prefecture'],
   visualization: {
     ...DEFAULT_METRIC_PRESENTATION,
@@ -81,8 +202,14 @@ export const k6KnownScoreEstimatedPersons12plus: MetricConfig = {
     "colorSchemeType": "sequential",
   },
   years: {
-    from: 2025,
-    to: 2025,
+    "years": [
+      2010,
+      2013,
+      2016,
+      2019,
+      2022,
+      2025
+    ]
   },
   yearFormat: 'calendar',
   display: {

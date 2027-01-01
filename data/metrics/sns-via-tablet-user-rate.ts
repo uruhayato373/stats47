@@ -29,10 +29,7 @@ export const snsViaTabletUserRate: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2013,
-    "to": 2015
-  },
+  "years": {"years": [2013, 2014, 2015]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -40,6 +40,33 @@ export const fisherySelfEmployedWorkerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001828542"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003262277",
+        "cdCat01": "100",
+        "cdCat02": "12",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003262277"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003122623",
+        "cdCat01": "12",
+        "displayName": "漁業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003122623"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
@@ -47,6 +74,8 @@ export const fisherySelfEmployedWorkerCount: MetricConfig = {
   ],
   "years": {
     "years": [
+      2003,
+      2013,
       2018,
       2023
     ]

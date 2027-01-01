@@ -14,6 +14,38 @@ export const shareOfNationalPopulation: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2020
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003448233",
+        "cdTab": "003",
+        "displayName": "人口推計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003448233"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015,
+        2016,
+        2017,
+        2018,
+        2019
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004021103",
+        "cdTab": "003",
+        "displayName": "人口推計",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004021103"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],

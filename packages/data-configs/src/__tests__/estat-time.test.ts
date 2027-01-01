@@ -7,7 +7,7 @@
  */
 import { describe, expect, it } from "vitest";
 
-import { fillMissingTimeFromSurveyDate, resolveSerialTimeCodes } from "../estat-time";
+import { fillMissingTimeFromSurveyDate, resolvePopulationYearTimeCodes, resolveSerialTimeCodes } from "../estat-time";
 
 describe("fillMissingTimeFromSurveyDate", () => {
   it("★@time が無い値を SURVEY_DATE の年で埋める", () => {
@@ -79,9 +79,39 @@ describe("resolveSerialTimeCodes", () => {
     expect(values[0]["@time"]).toBe("2020100000");
   });
 
+  it("「計」だけの名称は調査の期間が 1〜12 月の表だけその年とし、月の行は年計だけを採る指定で落とす", () => {
+    // 実測: 青果物卸売市場調査 0004044428 は code=10 / name=計 と、2024000101 / 2024年1月 が並ぶ
+    const cls = [{ "@id": "time", CLASS: [{ "@code": "10", "@name": "年計" }, { "@code": "000101", "@name": "１月" }] }];
+    const rows = () => [{ "@time": "10" }, { "@time": "000101" }];
+    const year = { tableInf: { SURVEY_DATE: "202401-202412" }, annualOnly: true };
+    expect(resolveSerialTimeCodes(rows(), cls, "x", year)).toEqual([{ "@time": "2024000000" }]);
+    expect(() => resolveSerialTimeCodes(rows(), cls, "x", { ...year, tableInf: { SURVEY_DATE: "202404-202503" } })).toThrow(/年を決められません/);
+    expect(() => resolveSerialTimeCodes(rows(), cls, "x", { ...year, annualOnly: false })).toThrow(/年を決められません/);
+  });
+
+  it("元号の年で始まる 8 桁のコード (27000000 = 平成27年) を西暦 2700 年と読まない", () => {
+    // 実測: 商業動態統計 0003147420。年度と月は年計ではないので落とす
+    const cls = [{ "@id": "time", CLASS: [{ "@code": "27000000", "@name": "平成27年" }, { "@code": "26010000", "@name": "平成26年度" }, { "@code": "27000101", "@name": "平成27年1月" }] }];
+    const rows = [{ "@time": "27000000" }, { "@time": "26010000" }, { "@time": "27000101" }];
+    expect(resolveSerialTimeCodes(rows, cls, "x", { annualOnly: true })).toEqual([{ "@time": "2015000000" }]);
+  });
+
   it("★名称から年を読めなければ throw (推測しない)", () => {
     for (const bad of [undefined, [], [{ "@id": "time", CLASS: { "@code": "15", "@name": "第15回" } }]]) {
       expect(() => resolveSerialTimeCodes([{ "@time": "15" }], bad, "x")).toThrow(/年を決められません/);
     }
+  });
+});
+
+describe("resolvePopulationYearTimeCodes", () => {
+  it("前年10月から当年9月までの期間は終わりの年の値とし、暦年や半端な期間はそのまま返す", () => {
+    const cls = [{ "@id": "time", CLASS: [
+      { "@code": "2020001011", "@name": "2020年10月～2021年9月" },
+      { "@code": "2015000000", "@name": "2015年" },
+      { "@code": "2002000208", "@name": "2002年8月～2003年1月" },
+    ] }];
+    const rows = ["2020001011", "2015000000", "2002000208"].map((t) => ({ "@time": t }));
+    expect(resolvePopulationYearTimeCodes(rows, cls).map((v) => v["@time"])).toEqual(["2021000000", "2015000000", "2002000208"]);
+    expect(resolvePopulationYearTimeCodes([{ "@time": "2015000000" }], undefined)).toEqual([{ "@time": "2015000000" }]);
   });
 });

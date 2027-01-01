@@ -66,6 +66,38 @@ export const largeFarmEntityCultivatedLandShare: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [
+        2005,
+        2010
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003061375",
+        "axisRatio": {
+          "axis": "cat01",
+          "numeratorCodes": [
+            "013",
+            "014",
+            "015",
+            "016",
+            "017",
+            "018",
+            "019",
+            "020"
+          ],
+          "denominatorCodes": [
+            "001"
+          ]
+        },
+        "displayName": "農林業センサス",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003061375"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "citySource": {
@@ -97,6 +129,8 @@ export const largeFarmEntityCultivatedLandShare: MetricConfig = {
   ],
   "years": {
     "years": [
+      2005,
+      2010,
       2015,
       2020
     ]

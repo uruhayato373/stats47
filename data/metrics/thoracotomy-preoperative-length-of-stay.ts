@@ -51,12 +51,7 @@ export const thoracotomyPreoperativeLengthOfStay: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2011,
-      2014
-    ]
-  },
+  "years": {"years": [2011, 2014]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

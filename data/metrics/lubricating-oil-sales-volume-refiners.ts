@@ -6,7 +6,7 @@ export const lubricatingOilSalesVolumeRefiners: MetricConfig = {
   "title": "潤滑油の販売量",
   "subtitle": "石油元売りの販売分",
   "description": "石油製品を作る会社と輸入する会社 (16社) が、都道府県ごとに販売した潤滑油の量。",
-  "note": "石油製品を作る会社と輸入する会社の16社が販売した分だけで、県内で売られた全部の量ではない。空港や工場が多い県に偏ることがある。2007年の1年間の値。北海道は元の表に都道府県としての値が載っていないため、順位に含まれない。",
+  "note": "石油製品を作る会社と輸入する会社の16社が販売した分だけで、県内で売られた全部の量ではない。空港や工場が多い県に偏ることがある。1年間の値。北海道は元の表に都道府県としての値が載っていないため、順位に含まれない。",
   "unit": "kl",
   "category": "energy",
   "source": {
@@ -20,18 +20,39 @@ export const lubricatingOilSalesVolumeRefiners: MetricConfig = {
     "displayName": "経済産業省生産動態統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003015511"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2009
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003015512",
+        "cdCat02": "020020000",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "経済産業省生産動態統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003015512"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "industrial-production-statistics",
   "seriesEnd": {
-    "lastYear": 2007,
-    "reason": "e-Stat のデータベースに、2007年より後の県別の表が無い"
+    "lastYear": 2009,
+    "reason": "e-Stat のデータベースに、2009年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2007,
-    "to": 2007
+    "years": [
+      2007,
+      2009
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

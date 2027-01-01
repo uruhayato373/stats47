@@ -10,6 +10,30 @@
       "published": true
     },
     {
+      "id": "municipality-ranking:vacant-housing-excluding-rental-sale-secondary",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-excluding-rental-sale-secondary",
+      "title": "賃貸・売却用及び二次的住宅を除く空き家の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-excluding-rental-sale-secondary",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vacant-housing-for-rent",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-for-rent",
+      "title": "賃貸用の空き家の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-for-rent",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vacant-housing-for-sale",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-for-sale",
+      "title": "売却用の空き家の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-for-sale",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:vacant-housing-rate-excluding-rental-sale-secondary",
       "kind": "municipality-ranking",
       "key": "vacant-housing-rate-excluding-rental-sale-secondary",
@@ -32,6 +56,22 @@
       "title": "空き家比率の市区町村ランキング",
       "href": "/municipalities/ranking/vacant-housing-ratio",
       "published": true
+    },
+    {
+      "id": "municipality-ranking:vacant-housing-secondary-residences",
+      "kind": "municipality-ranking",
+      "key": "vacant-housing-secondary-residences",
+      "title": "二次的住宅の市区町村ランキング",
+      "href": "/municipalities/ranking/vacant-housing-secondary-residences",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vacuum-cleaner-ownership-per-1000-households",
+      "kind": "municipality-ranking",
+      "key": "vacuum-cleaner-ownership-per-1000-households",
+      "title": "1000世帯当たりの掃除機の保有台数の市区町村ランキング",
+      "href": "/municipalities/ranking/vacuum-cleaner-ownership-per-1000-households",
+      "published": false
     },
     {
       "id": "municipality-ranking:value-added-per-worker-accommodation-food-census",
@@ -138,6 +178,14 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:vanity-washstand-household-ownership-rate",
+      "kind": "municipality-ranking",
+      "key": "vanity-washstand-household-ownership-rate",
+      "title": "洗髪できる洗面化粧台の普及率の市区町村ランキング",
+      "href": "/municipalities/ranking/vanity-washstand-household-ownership-rate",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:vcr-ownership-all-households",
       "kind": "municipality-ranking",
       "key": "vcr-ownership-all-households",
@@ -194,6 +242,38 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:vehicle-driver-count",
+      "kind": "municipality-ranking",
+      "key": "vehicle-driver-count",
+      "title": "トラック・バス・タクシーなどの運転手の人数の市区町村ランキング",
+      "href": "/municipalities/ranking/vehicle-driver-count",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vending-machine-retail-establishments",
+      "kind": "municipality-ranking",
+      "key": "vending-machine-retail-establishments",
+      "title": "自動販売機で売る事業所の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vending-machine-retail-establishments",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vending-machine-retail-sales",
+      "kind": "municipality-ranking",
+      "key": "vending-machine-retail-sales",
+      "title": "自動販売機で売る事業所の年間販売額の市区町村ランキング",
+      "href": "/municipalities/ranking/vending-machine-retail-sales",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:vending-machine-retail-workers",
+      "kind": "municipality-ranking",
+      "key": "vending-machine-retail-workers",
+      "title": "自動販売機で売る事業所で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/vending-machine-retail-workers",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:veterinary-practice-employee-count",
       "kind": "municipality-ranking",
       "key": "veterinary-practice-employee-count",
@@ -234,11 +314,35 @@
       "published": false
     },
     {
+      "id": "municipality-ranking:video-recorder-ownership-two-or-more-person-households",
+      "kind": "municipality-ranking",
+      "key": "video-recorder-ownership-two-or-more-person-households",
+      "title": "耐久消費財所有数量（二人以上の世帯）の市区町村ランキング",
+      "href": "/municipalities/ranking/video-recorder-ownership-two-or-more-person-households",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-rental-establishments",
+      "kind": "municipality-ranking",
+      "key": "video-rental-establishments",
+      "title": "CD・DVDなど音楽・映像ソフトのレンタル店の数の市区町村ランキング",
+      "href": "/municipalities/ranking/video-rental-establishments",
+      "published": false
+    },
+    {
       "id": "municipality-ranking:video-rental-fee",
       "kind": "municipality-ranking",
       "key": "video-rental-fee",
       "title": "ビデオソフトのレンタル料の市区町村ランキング",
       "href": "/municipalities/ranking/video-rental-fee",
+      "published": false
+    },
+    {
+      "id": "municipality-ranking:video-rental-workers",
+      "kind": "municipality-ranking",
+      "key": "video-rental-workers",
+      "title": "CD・DVDなど音楽・映像ソフトのレンタル店で働く人の数の市区町村ランキング",
+      "href": "/municipalities/ranking/video-rental-workers",
       "published": false
     },
     {

@@ -121,11 +121,11 @@ export const juniorHighSchoolSeniorAndAdvancedSkillTeachers: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0003104457",
+        "statsDataId": "0003104071",
+        "cdCat03": "00000",
         "cdTab": "0000000130",
-        "cdCat01": "006",
         "axisSum": {
-          "axis": "cat03",
+          "axis": "cat02",
           "codes": [
             "0000000023",
             "0000000024",
@@ -134,28 +134,43 @@ export const juniorHighSchoolSeniorAndAdvancedSkillTeachers: MetricConfig = {
           ]
         },
         "displayName": "学校基本調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003104457"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003104071"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [
+        2011,
+        2012
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003065536",
+        "cdTab": "0000000190",
+        "cdCat03": "00000",
+        "axisSum": {
+          "axis": "cat02",
+          "codes": [
+            "0000000023",
+            "0000000024",
+            "0000000026",
+            "0000000027"
+          ]
+        },
+        "displayName": "学校基本調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003065536"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2016,
+    "lastYear": 2017,
     "reason": "e-Stat のデータベースに2016年度より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2009,
-      2010,
-      2013,
-      2014,
-      2015,
-      2016
-    ]
-  },
+  "years": {"years": [2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

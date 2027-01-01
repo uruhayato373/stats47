@@ -426,6 +426,14 @@
       "published": false
     },
     {
+      "id": "ranking:madake-bamboo-production",
+      "kind": "ranking",
+      "key": "madake-bamboo-production",
+      "title": "まだけの生産量",
+      "href": "/ranking/madake-bamboo-production",
+      "published": false
+    },
+    {
       "id": "ranking:made-on-site-bread-retail-goods-seller-count",
       "kind": "ranking",
       "key": "made-on-site-bread-retail-goods-seller-count",
@@ -914,6 +922,14 @@
       "published": false
     },
     {
+      "id": "ranking:maitake-producer-count",
+      "kind": "ranking",
+      "key": "maitake-producer-count",
+      "title": "まいたけの生産者の数",
+      "href": "/ranking/maitake-producer-count",
+      "published": false
+    },
+    {
       "id": "ranking:maitake-production",
       "kind": "ranking",
       "key": "maitake-production",
@@ -1127,6 +1143,14 @@
       "key": "male-non-worker-job-wish-rate",
       "title": "仕事をしていない男性のうち働きたい人の割合",
       "href": "/ranking/male-non-worker-job-wish-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:male-nurse-share",
+      "kind": "ranking",
+      "key": "male-nurse-share",
+      "title": "看護師に占める男性の割合",
+      "href": "/ranking/male-nurse-share",
       "published": false
     },
     {
@@ -2002,6 +2026,14 @@
       "published": true
     },
     {
+      "id": "ranking:margarine-former-spec-price",
+      "kind": "ranking",
+      "key": "margarine-former-spec-price",
+      "title": "マーガリンの価格",
+      "href": "/ranking/margarine-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:margarine-price",
       "kind": "ranking",
       "key": "margarine-price",
@@ -2818,6 +2850,22 @@
       "published": true
     },
     {
+      "id": "ranking:matsutake-producer-count",
+      "kind": "ranking",
+      "key": "matsutake-producer-count",
+      "title": "まつたけの生産者の数",
+      "href": "/ranking/matsutake-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:matsutake-production",
+      "kind": "ranking",
+      "key": "matsutake-production",
+      "title": "まつたけの生産量",
+      "href": "/ranking/matsutake-production",
+      "published": false
+    },
+    {
       "id": "ranking:mattress-pad-price",
       "kind": "ranking",
       "key": "mattress-pad-price",
@@ -2856,6 +2904,14 @@
       "title": "マヨネーズ・マヨネーズ風調味料消費量",
       "href": "/ranking/mayonnaise-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:mayonnaise-former-spec-price",
+      "kind": "ranking",
+      "key": "mayonnaise-former-spec-price",
+      "title": "マヨネーズの価格",
+      "href": "/ranking/mayonnaise-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:mayonnaise-price",
@@ -3202,6 +3258,14 @@
       "published": false
     },
     {
+      "id": "ranking:meat-sauce-pasta-sauce-former-spec-price",
+      "kind": "ranking",
+      "key": "meat-sauce-pasta-sauce-former-spec-price",
+      "title": "ミートソースの価格",
+      "href": "/ranking/meat-sauce-pasta-sauce-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:meat-sauce-pasta-sauce-price",
       "kind": "ranking",
       "key": "meat-sauce-pasta-sauce-price",
@@ -3328,6 +3392,14 @@
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "href": "/ranking/media-avg-time-unemployed-male",
       "published": true
+    },
+    {
+      "id": "ranking:media-daily-participation-rate",
+      "kind": "ranking",
+      "key": "media-daily-participation-rate",
+      "title": "1日のうちにテレビや新聞を見る人の割合",
+      "href": "/ranking/media-daily-participation-rate",
+      "published": false
     },
     {
       "id": "ranking:media-participation-rate-age-15-over",
@@ -3898,6 +3970,22 @@
       "published": false
     },
     {
+      "id": "ranking:medical-protection-admission-count",
+      "kind": "ranking",
+      "key": "medical-protection-admission-count",
+      "title": "医療保護入院の届出数",
+      "href": "/ranking/medical-protection-admission-count",
+      "published": false
+    },
+    {
+      "id": "ranking:medical-protection-admission-mayor-consent-share",
+      "kind": "ranking",
+      "key": "medical-protection-admission-mayor-consent-share",
+      "title": "医療保護入院のうち市区町村長が同意した割合",
+      "href": "/ranking/medical-protection-admission-mayor-consent-share",
+      "published": false
+    },
+    {
       "id": "ranking:medical-services-group-consumption-expenditure",
       "kind": "ranking",
       "key": "medical-services-group-consumption-expenditure",
@@ -4080,6 +4168,22 @@
       "title": "売上金額",
       "href": "/ranking/medical-welfare-private-sales",
       "published": true
+    },
+    {
+      "id": "ranking:medicated-patch-former-spec-2-price",
+      "kind": "ranking",
+      "key": "medicated-patch-former-spec-2-price",
+      "title": "はり薬の価格",
+      "href": "/ranking/medicated-patch-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:medicated-patch-former-spec-price",
+      "kind": "ranking",
+      "key": "medicated-patch-former-spec-price",
+      "title": "はり薬の価格",
+      "href": "/ranking/medicated-patch-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:medicated-patch-price",
@@ -4530,12 +4634,28 @@
       "published": true
     },
     {
+      "id": "ranking:mens-polo-shirt-long-sleeve-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-polo-shirt-long-sleeve-former-spec-price",
+      "title": "男性用ポロシャツの価格",
+      "href": "/ranking/mens-polo-shirt-long-sleeve-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:mens-polo-shirt-long-sleeve-price",
       "kind": "ranking",
       "key": "mens-polo-shirt-long-sleeve-price",
       "title": "男性用ポロシャツの価格",
       "href": "/ranking/mens-polo-shirt-long-sleeve-price",
       "published": true
+    },
+    {
+      "id": "ranking:mens-polo-shirt-short-sleeve-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-polo-shirt-short-sleeve-former-spec-price",
+      "title": "男性用ポロシャツの価格",
+      "href": "/ranking/mens-polo-shirt-short-sleeve-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:mens-polo-shirt-short-sleeve-price",
@@ -4658,6 +4778,14 @@
       "published": true
     },
     {
+      "id": "ranking:mens-suit-spring-summer-mid-grade-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-suit-spring-summer-mid-grade-former-spec-price",
+      "title": "男性用スーツの価格",
+      "href": "/ranking/mens-suit-spring-summer-mid-grade-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:mens-suit-spring-summer-mid-grade-price",
       "kind": "ranking",
       "key": "mens-suit-spring-summer-mid-grade-price",
@@ -4722,6 +4850,14 @@
       "published": true
     },
     {
+      "id": "ranking:mens-underpants-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-underpants-former-spec-price",
+      "title": "男性用パンツ（下着）の価格",
+      "href": "/ranking/mens-underpants-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:mens-underpants-price",
       "kind": "ranking",
       "key": "mens-underpants-price",
@@ -4743,6 +4879,14 @@
       "key": "mens-undershirt-domestic-price",
       "title": "国産の男子シャツの価格",
       "href": "/ranking/mens-undershirt-domestic-price",
+      "published": false
+    },
+    {
+      "id": "ranking:mens-undershirt-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-undershirt-former-spec-price",
+      "title": "男性用シャツ（肌着）の価格",
+      "href": "/ranking/mens-undershirt-former-spec-price",
       "published": false
     },
     {
@@ -4794,6 +4938,14 @@
       "published": false
     },
     {
+      "id": "ranking:mens-wristwatch-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-wristwatch-former-spec-price",
+      "title": "男性用の腕時計の価格",
+      "href": "/ranking/mens-wristwatch-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:mens-wristwatch-price",
       "kind": "ranking",
       "key": "mens-wristwatch-price",
@@ -4823,6 +4975,30 @@
       "key": "mental-behavioral-disorder-death-count",
       "title": "精神や行動の障害による死亡者数",
       "href": "/ranking/mental-behavioral-disorder-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:mental-behavioral-disorder-death-count-former-classification",
+      "kind": "ranking",
+      "key": "mental-behavioral-disorder-death-count-former-classification",
+      "title": "精神や行動の障害による死亡者数",
+      "href": "/ranking/mental-behavioral-disorder-death-count-former-classification",
+      "published": false
+    },
+    {
+      "id": "ranking:mental-disability-certificate-grade1-share",
+      "kind": "ranking",
+      "key": "mental-disability-certificate-grade1-share",
+      "title": "精神障害者保健福祉手帳を持つ人のうち1級の割合",
+      "href": "/ranking/mental-disability-certificate-grade1-share",
+      "published": false
+    },
+    {
+      "id": "ranking:mental-disability-certificate-grade3-share",
+      "kind": "ranking",
+      "key": "mental-disability-certificate-grade3-share",
+      "title": "精神障害者保健福祉手帳を持つ人のうち3級の割合",
+      "href": "/ranking/mental-disability-certificate-grade3-share",
       "published": false
     },
     {
@@ -5362,6 +5538,14 @@
       "published": false
     },
     {
+      "id": "ranking:microsd-card-former-spec-price",
+      "kind": "ranking",
+      "key": "microsd-card-former-spec-price",
+      "title": "メモリーカードの価格",
+      "href": "/ranking/microsd-card-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:microsd-card-price",
       "kind": "ranking",
       "key": "microsd-card-price",
@@ -5384,6 +5568,22 @@
       "title": "電子レンジ購入数量",
       "href": "/ranking/microwave-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:microwave-oven-former-spec-2-price",
+      "kind": "ranking",
+      "key": "microwave-oven-former-spec-2-price",
+      "title": "電子レンジの価格",
+      "href": "/ranking/microwave-oven-former-spec-2-price",
+      "published": false
+    },
+    {
+      "id": "ranking:microwave-oven-former-spec-price",
+      "kind": "ranking",
+      "key": "microwave-oven-former-spec-price",
+      "title": "電子レンジの価格",
+      "href": "/ranking/microwave-oven-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:microwave-oven-price",
@@ -5578,6 +5778,14 @@
       "published": false
     },
     {
+      "id": "ranking:milk-chocolate-bar-former-spec-price",
+      "kind": "ranking",
+      "key": "milk-chocolate-bar-former-spec-price",
+      "title": "板チョコレートの価格",
+      "href": "/ranking/milk-chocolate-bar-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:milk-chocolate-bar-price",
       "kind": "ranking",
       "key": "milk-chocolate-bar-price",
@@ -5695,6 +5903,14 @@
       "key": "milky-lotion-price",
       "title": "乳液の価格",
       "href": "/ranking/milky-lotion-price",
+      "published": false
+    },
+    {
+      "id": "ranking:milky-lotion-self-select-former-spec-price",
+      "kind": "ranking",
+      "key": "milky-lotion-self-select-former-spec-price",
+      "title": "セルフ向け乳液の価格",
+      "href": "/ranking/milky-lotion-self-select-former-spec-price",
       "published": false
     },
     {
@@ -6154,6 +6370,14 @@
       "published": true
     },
     {
+      "id": "ranking:miso-former-spec-price",
+      "kind": "ranking",
+      "key": "miso-former-spec-price",
+      "title": "みその価格",
+      "href": "/ranking/miso-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:miso-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "miso-manufacturing-industry-employee-count",
@@ -6568,6 +6792,14 @@
       "title": "もち消費量",
       "href": "/ranking/mochi-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:mochi-former-spec-price",
+      "kind": "ranking",
+      "key": "mochi-former-spec-price",
+      "title": "もちの価格",
+      "href": "/ranking/mochi-former-spec-price",
+      "published": false
     },
     {
       "id": "ranking:mochi-price",
@@ -7378,6 +7610,14 @@
       "published": true
     },
     {
+      "id": "ranking:moso-bamboo-production",
+      "kind": "ranking",
+      "key": "moso-bamboo-production",
+      "title": "もうそうちくの生産量",
+      "href": "/ranking/moso-bamboo-production",
+      "published": false
+    },
+    {
       "id": "ranking:mother-and-children-household-ratio",
       "kind": "ranking",
       "key": "mother-and-children-household-ratio",
@@ -8090,6 +8330,14 @@
       "published": false
     },
     {
+      "id": "ranking:municipal-dietitian-count",
+      "kind": "ranking",
+      "key": "municipal-dietitian-count",
+      "title": "保健所と市区町村で働く常勤の管理栄養士の数",
+      "href": "/ranking/municipal-dietitian-count",
+      "published": false
+    },
+    {
       "id": "ranking:municipal-farm-road-length",
       "kind": "ranking",
       "key": "municipal-farm-road-length",
@@ -8112,6 +8360,14 @@
       "title": "一般行政部門職員数",
       "href": "/ranking/municipal-general-administration-staff",
       "published": true
+    },
+    {
+      "id": "ranking:municipal-health-nurse-count",
+      "kind": "ranking",
+      "key": "municipal-health-nurse-count",
+      "title": "保健所と市区町村で働く常勤の保健師の数",
+      "href": "/ranking/municipal-health-nurse-count",
+      "published": false
     },
     {
       "id": "ranking:municipal-intellectual-disability-consultations",
@@ -8280,6 +8536,14 @@
       "title": "骨・関節・筋肉の病気による死亡者数",
       "href": "/ranking/musculoskeletal-disease-death-count",
       "published": true
+    },
+    {
+      "id": "ranking:musculoskeletal-disease-death-count-former-classification",
+      "kind": "ranking",
+      "key": "musculoskeletal-disease-death-count-former-classification",
+      "title": "骨・関節・筋肉の病気による死亡者数",
+      "href": "/ranking/musculoskeletal-disease-death-count-former-classification",
+      "published": false
     },
     {
       "id": "ranking:museum-art-museum-employees",

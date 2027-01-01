@@ -31,6 +31,68 @@ export const rentedHomeRent30PlusTatami: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003356444"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003104008",
+        "cdTab": "70",
+        "cdCat01": "00001",
+        "cdCat02": "00013",
+        "cdCat03": "00000",
+        "cdCat04": "00000",
+        "cdCat05": "00029",
+        "cdCat07": "00001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003104008"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2003
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000083789",
+        "cdCat01": "002",
+        "cdCat02": "001",
+        "cdCat03": "006",
+        "cdCat04": "001",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000083789"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [
+        2008
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003010771",
+        "cdCat05": "30",
+        "cdCat01": "01",
+        "cdCat03": "15",
+        "cdTab": "14",
+        "cdCat02": "00",
+        "cdCat04": "00",
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003010771"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "denominator": "none",
@@ -38,6 +100,9 @@ export const rentedHomeRent30PlusTatami: MetricConfig = {
   "entities": ["prefecture", "city"],
   "years": {
     "years": [
+      2003,
+      2008,
+      2013,
       2018,
       2023
     ]

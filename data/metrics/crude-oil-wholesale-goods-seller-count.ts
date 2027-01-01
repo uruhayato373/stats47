@@ -5,7 +5,7 @@ export const crudeOilWholesaleGoodsSellerCount: MetricConfig = {
   "key": "crude-oil-wholesale-goods-seller-count",
   "title": "原油を扱う卸売事業所の数",
   "description": "商業統計調査の品目別の集計で、「原油」を卸売で販売した事業所の数。業種を問わず数えている。",
-  "note": "1つの事業所が扱う品目の分だけ、複数の品目で数えられる。",
+  "note": "1つの事業所が扱う品目の分だけ、複数の品目で数えられる。2021年は経済センサス‐活動調査、2014年までは商業統計調査の値で、調査の方法が違うため前後をそのまま比べられない。",
   "unit": "事業所",
   "category": "commercial",
   "source": {
@@ -16,18 +16,36 @@ export const crudeOilWholesaleGoodsSellerCount: MetricConfig = {
     "displayName": "商業統計調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003149507"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2021
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004003265",
+        "cdCat01": "53311",
+        "cdTab": "701-2021",
+        "displayName": "経済センサス‐活動調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004003265"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "commercial-statistics",
   "seriesEnd": {
-    "lastYear": 2014,
-    "reason": "e-Stat のデータベースに、2014年より後の商業統計調査の県別の表が無い"
+    "lastYear": 2021,
+    "reason": "e-Stat のデータベースに、2021年より後の商業統計調査の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2014,
-    "to": 2014
+    "years": [
+      2014,
+      2021
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

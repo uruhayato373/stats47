@@ -24,18 +24,39 @@ export const heavyDebtOver3xIncomeHouseholdRatio: MetricConfig = {
     "displayName": "全国家計構造調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003440741"
   },
+  "supplementalSources": [
+    {
+      "years": [
+        2024
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004056255",
+        "axisRatio": {
+          "axis": "tab",
+          "numeratorCodes": [
+            "68-2024"
+          ],
+          "denominatorCodes": [
+            "67-2024"
+          ]
+        },
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004056255"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "denominator": "none",
   "surveyId": "national-household-survey",
-  "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースに2019年より後の負債保有世帯の各種指標の県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
   "years": {
-    "from": 2019,
-    "to": 2019
+    "years": [
+      2019,
+      2024
+    ]
   },
   "yearFormat": "calendar",
   "visualization": {

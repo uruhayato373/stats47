@@ -267,11 +267,37 @@
                             ]
                           },
                           "coverage": {
-                            "type": "string",
-                            "const": "coastal"
+                            "anyOf": [
+                              {
+                                "type": "string",
+                                "const": "coastal"
+                              },
+                              {
+                                "type": "string",
+                                "const": "except-okinawa"
+                              },
+                              {
+                                "type": "object",
+                                "properties": {
+                                  "missing": {
+                                    "type": "array",
+                                    "items": {
+                                      "type": "string"
+                                    }
+                                  }
+                                },
+                                "required": [
+                                  "missing"
+                                ],
+                                "additionalProperties": false
+                              }
+                            ]
                           },
                           "yearOffset": {
                             "type": "number"
+                          },
+                          "rowGroup": {
+                            "type": "string"
                           }
                         },
                         "required": [
@@ -397,7 +423,8 @@
                       "kakei-capital-city",
                       "capital-city-code",
                       "single-prefecture-region",
-                      "prefecture-code-offset-2"
+                      "prefecture-code-offset-2",
+                      "rice-cost-2016-order"
                     ]
                   },
                   "supplements": {
@@ -482,11 +509,37 @@
                                   ]
                                 },
                                 "coverage": {
-                                  "type": "string",
-                                  "const": "coastal"
+                                  "anyOf": [
+                                    {
+                                      "type": "string",
+                                      "const": "coastal"
+                                    },
+                                    {
+                                      "type": "string",
+                                      "const": "except-okinawa"
+                                    },
+                                    {
+                                      "type": "object",
+                                      "properties": {
+                                        "missing": {
+                                          "type": "array",
+                                          "items": {
+                                            "type": "string"
+                                          }
+                                        }
+                                      },
+                                      "required": [
+                                        "missing"
+                                      ],
+                                      "additionalProperties": false
+                                    }
+                                  ]
                                 },
                                 "yearOffset": {
                                   "type": "number"
+                                },
+                                "rowGroup": {
+                                  "type": "string"
                                 }
                               },
                               "required": [
@@ -607,6 +660,25 @@
                         "areaTables": {
                           "type": "string"
                         },
+                        "tabCombination": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "cdTab": {
+                                "type": "string"
+                              },
+                              "factor": {
+                                "type": "number"
+                              }
+                            },
+                            "required": [
+                              "cdTab",
+                              "factor"
+                            ],
+                            "additionalProperties": false
+                          }
+                        },
                         "axisSum": {
                           "type": "object",
                           "properties": {
@@ -685,11 +757,16 @@
                             "kakei-capital-city",
                             "capital-city-code",
                             "single-prefecture-region",
-                            "prefecture-code-offset-2"
+                            "prefecture-code-offset-2",
+                            "rice-cost-2016-order"
                           ]
                         },
                         "valueScale": {
                           "type": "number"
+                        },
+                        "valueNotation": {
+                          "type": "string",
+                          "const": "hours-minutes"
                         },
                         "entities": {
                           "type": "array",
