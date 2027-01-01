@@ -369,7 +369,9 @@ export async function processOne(
       const sample = sampleSpec && counts ? { counts, spec: sampleSpec } : undefined;
       const payload = shapeForPrefecture(config, values, sample, sourceEvidence([...fetched.sources, ...(counts?.sources ?? [])]));
       if (sample) notes.push(`reference=${payload.rows.filter((r) => r.reference).length}`);
-      const notEmpty = await gateEmpty("prefecture", values.length, payload.rows.length);
+      // 行があっても値がすべて欠測なら 0 件と同じ。送信の段 (data-refresh の検査) で束ごと止まる前に、ここで指標名を出す
+      const filled = payload.rows.filter((r) => Number.isFinite(r.value)).length;
+      const notEmpty = await gateEmpty("prefecture", values.length, filled);
       // 0 件なら形状は見ない (expected-empty の担当。二重に鳴らさない)
       const shapeOk = notEmpty
         ? await gateShape("prefecture", payload, fetched.raw)

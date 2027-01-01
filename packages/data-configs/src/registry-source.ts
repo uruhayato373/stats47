@@ -17525,6 +17525,7 @@ import { specialLawCriminalArrestCountPerPopulation } from "../../../data/metric
 import { specialLawCriminalArrestCount } from "../../../data/metrics/special-law-criminal-arrest-count";
 import { specialLawOffenseArrestees } from "../../../data/metrics/special-law-offense-arrestees";
 import { specialLawOffenseSuspectReceivedCount } from "../../../data/metrics/special-law-offense-suspect-received-count";
+import { specialLawProsecutionDispositionOver6MonthsRate } from "../../../data/metrics/special-law-prosecution-disposition-over-6-months-rate";
 import { specialLimitedCompanyDissolutionRegistrationCount } from "../../../data/metrics/special-limited-company-dissolution-registration-count";
 import { specialLocalAllocationTaxPrefecture } from "../../../data/metrics/special-local-allocation-tax-prefecture";
 import { specialLocalConsumptionTaxRevenue } from "../../../data/metrics/special-local-consumption-tax-revenue";
@@ -37849,6 +37850,7 @@ export const METRICS: readonly MetricConfig[] = [
   specialLawCriminalArrestCount,
   specialLawOffenseArrestees,
   specialLawOffenseSuspectReceivedCount,
+  specialLawProsecutionDispositionOver6MonthsRate,
   specialLimitedCompanyDissolutionRegistrationCount,
   specialLocalAllocationTaxPrefecture,
   specialLocalConsumptionTaxRevenue,

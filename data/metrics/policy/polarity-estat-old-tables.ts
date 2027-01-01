@@ -8730,6 +8730,7 @@ const NEUTRAL_KEYS: readonly string[] = [
   "property-sales-income-prefecture",
   "property-ward-forest-area",
   "prosecution-disposition-over-6-months-rate",
+  "special-law-prosecution-disposition-over-6-months-rate",
   "prostate-cancer-patient-count",
   "prostatic-hyperplasia-average-length-of-stay",
   "prostatic-hyperplasia-under-treatment-person-count",
