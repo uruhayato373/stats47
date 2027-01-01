@@ -3102,7 +3102,7 @@
     },
     {
       "metricKey": "deaths-age-70-74-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-70-74-male",
       "title": "死亡数",
       "sources": [
         {
@@ -3675,7 +3675,7 @@
     },
     {
       "metricKey": "farmland-bank-lease-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-bank-lease-area",
       "title": "農地バンクが賃貸した農地の面積",
       "sources": [
         {
@@ -3714,7 +3714,7 @@
     },
     {
       "metricKey": "final-education-population-university-age-40-49-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-university-age-40-49-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -3746,7 +3746,7 @@
     },
     {
       "metricKey": "fishery-cooperative-material-supply-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-material-supply-value",
       "title": "漁協の漁業資材の供給高",
       "sources": [
         {
@@ -3882,7 +3882,7 @@
     },
     {
       "metricKey": "fishery-new-worker-entity-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-new-worker-entity-share",
       "title": "新しく漁業に就いた人がいる経営体の割合",
       "sources": [
         {
@@ -3959,7 +3959,7 @@
     },
     {
       "metricKey": "fishery-species-catch-scad",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-scad",
       "title": "ムロアジ類漁獲量",
       "sources": [
         {
@@ -4401,7 +4401,7 @@
     },
     {
       "metricKey": "fixed-term-temporary-worker-share-living-amusement",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-temporary-worker-share-living-amusement",
       "title": "生活関連サービス業・娯楽業で働く人に占める有期雇用・臨時雇用の割合",
       "sources": [
         {
@@ -4447,7 +4447,7 @@
     },
     {
       "metricKey": "flood-damage-public-utilities",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-public-utilities",
       "title": "水害による公益事業の被害額",
       "sources": [
         {
@@ -4481,7 +4481,7 @@
     },
     {
       "metricKey": "flood-damage-quasi-river",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-quasi-river",
       "title": "準用河川の水害被害額",
       "sources": [
         {
@@ -4523,7 +4523,7 @@
     },
     {
       "metricKey": "flood-damaged-utility-municipality-count",
-      "pageId": null,
+      "pageId": "ranking:flood-damaged-utility-municipality-count",
       "title": "公益事業が水害を受けた市区町村の数",
       "sources": [
         {
@@ -4557,7 +4557,7 @@
     },
     {
       "metricKey": "flower-seedling-output-value",
-      "pageId": null,
+      "pageId": "ranking:flower-seedling-output-value",
       "title": "花の苗の産出額",
       "sources": [
         {
@@ -4654,7 +4654,7 @@
     },
     {
       "metricKey": "foreign-visitor-first-visit-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-first-visit-share",
       "title": "訪日外国人の訪問者のうち初来日の割合",
       "sources": [
         {
@@ -4696,7 +4696,7 @@
     },
     {
       "metricKey": "forest-product-selling-forestry-entity-share",
-      "pageId": null,
+      "pageId": "ranking:forest-product-selling-forestry-entity-share",
       "title": "林産物を販売した林業経営体の割合",
       "sources": [
         {
@@ -4810,7 +4810,7 @@
     },
     {
       "metricKey": "forestry-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-industry-employee-count",
       "title": "林業の従業者数",
       "sources": [
         {
@@ -5100,7 +5100,7 @@
     },
     {
       "metricKey": "fruit-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:fruit-wholesale-workers",
       "title": "果物の卸売事業所で働く人の数",
       "sources": [
         {
@@ -5205,7 +5205,7 @@
     },
     {
       "metricKey": "furniture-repair-workers",
-      "pageId": null,
+      "pageId": "ranking:furniture-repair-workers",
       "title": "家具の修理店で働く人の数",
       "sources": [
         {
@@ -5268,7 +5268,7 @@
     },
     {
       "metricKey": "graduate-school-female-student-share",
-      "pageId": null,
+      "pageId": "ranking:graduate-school-female-student-share",
       "title": "大学院生に占める女性の割合",
       "sources": [
         {
@@ -5536,7 +5536,7 @@
     },
     {
       "metricKey": "grain-bean-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:grain-bean-wholesale-workers",
       "title": "雑穀・豆の卸売事業所で働く人の数",
       "sources": [
         {
@@ -5641,7 +5641,7 @@
     },
     {
       "metricKey": "green-onion-planted-area",
-      "pageId": null,
+      "pageId": "ranking:green-onion-planted-area",
       "title": "ねぎの作付面積",
       "sources": [
         {
@@ -6069,7 +6069,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-pipe-house-count",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-pipe-house-count",
       "title": "パイプハウスの共済加入棟数",
       "sources": [
         {
@@ -6105,7 +6105,7 @@
     },
     {
       "metricKey": "high-lot-coverage-new-dwelling-share",
-      "pageId": null,
+      "pageId": "ranking:high-lot-coverage-new-dwelling-share",
       "title": "敷地の6割以上を建物が占める新築住宅の割合",
       "sources": [
         {
@@ -6155,7 +6155,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed-in-living-amusement-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed-in-living-amusement-share",
       "title": "高卒で就職した人のうち生活関連サービス業・娯楽業に就く割合",
       "sources": [
         {
@@ -6402,7 +6402,7 @@
     },
     {
       "metricKey": "high-school-technical-staff",
-      "pageId": null,
+      "pageId": "ranking:high-school-technical-staff",
       "title": "高校の技術職員の数",
       "sources": [
         {
@@ -6668,7 +6668,7 @@
     },
     {
       "metricKey": "industrial-waste-dust-output",
-      "pageId": null,
+      "pageId": "ranking:industrial-waste-dust-output",
       "title": "産業廃棄物のばいじんの排出量",
       "sources": [
         {
@@ -6700,7 +6700,7 @@
     },
     {
       "metricKey": "industry-information-services-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-information-services-scheduled-earnings",
       "title": "情報サービス業の月給（残業代を除く）",
       "sources": [
         {
@@ -6789,7 +6789,7 @@
     },
     {
       "metricKey": "integrated-school-affairs-system-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:integrated-school-affairs-system-rate-elementary",
       "title": "統合型校務支援システムの割合",
       "sources": [
         {
@@ -6835,7 +6835,7 @@
     },
     {
       "metricKey": "ja-building-mutual-aid-in-force",
-      "pageId": null,
+      "pageId": "ranking:ja-building-mutual-aid-in-force",
       "title": "農協の建物更生共済の保有契約高",
       "sources": [
         {
@@ -7283,7 +7283,7 @@
     },
     {
       "metricKey": "job-separation-count-services",
-      "pageId": null,
+      "pageId": "ranking:job-separation-count-services",
       "title": "廃棄物処理・警備・人材派遣などのサービス業を離職した人の数",
       "sources": [
         {
@@ -7319,7 +7319,7 @@
     },
     {
       "metricKey": "junior-high-school-class-over-35-share",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-class-over-35-share",
       "title": "36人以上の学級が占める割合",
       "sources": [
         {
@@ -7661,7 +7661,7 @@
     },
     {
       "metricKey": "lactic-acid-bacteria-beverage-production",
-      "pageId": null,
+      "pageId": "ranking:lactic-acid-bacteria-beverage-production",
       "title": "乳酸菌飲料の生産量",
       "sources": [
         {
@@ -7696,7 +7696,7 @@
     },
     {
       "metricKey": "land-acquisition-cost-from-municipalities",
-      "pageId": null,
+      "pageId": "ranking:land-acquisition-cost-from-municipalities",
       "title": "市町村などからの用地取得費",
       "sources": [
         {
@@ -7771,7 +7771,7 @@
     },
     {
       "metricKey": "medical-expense-per-day-home-visit-nursing",
-      "pageId": null,
+      "pageId": "ranking:medical-expense-per-day-home-visit-nursing",
       "title": "訪問看護の1日当たり医療費",
       "sources": [
         {
@@ -7850,7 +7850,7 @@
     },
     {
       "metricKey": "millwork-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:millwork-producer-establishment-count",
       "title": "内装用の木材（造作材）の生産事業所数",
       "sources": [
         {
@@ -8397,7 +8397,7 @@
     },
     {
       "metricKey": "monthly-rent-four-person-household",
-      "pageId": null,
+      "pageId": "ranking:monthly-rent-four-person-household",
       "title": "四人暮らしの借家の家賃",
       "sources": [
         {
@@ -8529,7 +8529,7 @@
     },
     {
       "metricKey": "monthly-spending-housekeeping-services-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-housekeeping-services-nsfie",
       "title": "家事サービスへの支出額",
       "sources": [
         {
@@ -8702,7 +8702,7 @@
     },
     {
       "metricKey": "museum-art-museum-revenue",
-      "pageId": null,
+      "pageId": "ranking:museum-art-museum-revenue",
       "title": "博物館・美術館の収入額",
       "sources": [
         {
@@ -8766,7 +8766,7 @@
     },
     {
       "metricKey": "mutual-aid-small-insurance-employee-count",
-      "pageId": null,
+      "pageId": "ranking:mutual-aid-small-insurance-employee-count",
       "title": "共済事業・少額短期保険業の従業者数",
       "sources": [
         {
@@ -9133,7 +9133,7 @@
     },
     {
       "metricKey": "naked-barley-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:naked-barley-yield-per-10a",
       "title": "はだか麦の10a当たり収量",
       "sources": [
         {
@@ -9778,7 +9778,7 @@
     },
     {
       "metricKey": "never-married-ratio-male-15-plus",
-      "pageId": null,
+      "pageId": "ranking:never-married-ratio-male-15-plus",
       "title": "未婚者の割合",
       "sources": [
         {
@@ -10198,7 +10198,7 @@
     },
     {
       "metricKey": "occupation-salespersons-male",
-      "pageId": null,
+      "pageId": "ranking:occupation-salespersons-male",
       "title": "販売人",
       "sources": [
         {
@@ -10230,7 +10230,7 @@
     },
     {
       "metricKey": "paper-product-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:paper-product-wholesale-sales",
       "title": "紙・紙製品の卸売の年間販売額",
       "sources": [
         {
@@ -10501,7 +10501,7 @@
     },
     {
       "metricKey": "persimmon-hiratanenashi-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:persimmon-hiratanenashi-shipment-volume",
       "title": "平核無(柿)の出荷量",
       "sources": [
         {
@@ -10721,7 +10721,7 @@
     },
     {
       "metricKey": "private-forest-share",
-      "pageId": null,
+      "pageId": "ranking:private-forest-share",
       "title": "森林のうち私有林の割合",
       "sources": [
         {
@@ -10840,7 +10840,7 @@
     },
     {
       "metricKey": "private-game-processing-facility-count",
-      "pageId": null,
+      "pageId": "ranking:private-game-processing-facility-count",
       "title": "民間が運営するジビエ処理施設の数",
       "sources": [
         {

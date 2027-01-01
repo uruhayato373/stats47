@@ -315,7 +315,7 @@
     },
     {
       "metricKey": "average-time-childcare-age-15-over-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-childcare-age-15-over-male",
       "title": "育児の平均時間",
       "sources": [
         {
@@ -651,7 +651,7 @@
     },
     {
       "metricKey": "births-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:births-age-35-39",
       "title": "出生数",
       "sources": [
         {
@@ -2240,7 +2240,7 @@
     },
     {
       "metricKey": "continuing-work-seekers-male",
-      "pageId": null,
+      "pageId": "ranking:continuing-work-seekers-male",
       "title": "男性の継続就業希望者数",
       "sources": [
         {
@@ -3321,7 +3321,7 @@
     },
     {
       "metricKey": "day-time-population-male",
-      "pageId": null,
+      "pageId": "ranking:day-time-population-male",
       "title": "男性の昼間人口",
       "sources": [
         {
@@ -3899,7 +3899,7 @@
     },
     {
       "metricKey": "dust-screening-machine-count",
-      "pageId": null,
+      "pageId": "ranking:dust-screening-machine-count",
       "title": "粉じんを出すふるいの数",
       "sources": [
         {
@@ -4214,7 +4214,7 @@
     },
     {
       "metricKey": "embroidery-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:embroidery-manufacturing-industry-employee-count",
       "title": "刺しゅう業の従業者数",
       "sources": [
         {
@@ -4797,7 +4797,7 @@
     },
     {
       "metricKey": "farmland-promotion-act-sale-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-promotion-act-sale-count",
       "title": "市町村の計画による農地の売買件数",
       "sources": [
         {
@@ -4836,7 +4836,7 @@
     },
     {
       "metricKey": "female-general-worker-average-tenure",
-      "pageId": null,
+      "pageId": "ranking:female-general-worker-average-tenure",
       "title": "女性労働者の平均勤続年数",
       "sources": [
         {
@@ -4964,7 +4964,7 @@
     },
     {
       "metricKey": "fishery-sales-over-10m-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-sales-over-10m-share",
       "title": "漁業の販売金額が1,000万円以上の経営体の割合",
       "sources": [
         {
@@ -5106,7 +5106,7 @@
     },
     {
       "metricKey": "formwork-carpenter-count",
-      "pageId": null,
+      "pageId": "ranking:formwork-carpenter-count",
       "title": "型枠大工の人数",
       "sources": [
         {
@@ -5217,7 +5217,7 @@
     },
     {
       "metricKey": "free-mail-magazine-user-rate",
-      "pageId": null,
+      "pageId": "ranking:free-mail-magazine-user-rate",
       "title": "無料のメールマガジンを受け取る人の割合",
       "sources": [
         {
@@ -5257,7 +5257,7 @@
     },
     {
       "metricKey": "fuel-store-sales",
-      "pageId": null,
+      "pageId": "ranking:fuel-store-sales",
       "title": "ガソリンスタンド・燃料店の年間販売額",
       "sources": [
         {
@@ -5457,7 +5457,7 @@
     },
     {
       "metricKey": "full-time-farm-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:full-time-farm-worker-average-age",
       "title": "農業専従者の平均年齢",
       "sources": [
         {
@@ -5566,7 +5566,7 @@
     },
     {
       "metricKey": "general-construction-contractor-count",
-      "pageId": null,
+      "pageId": "ranking:general-construction-contractor-count",
       "title": "総合工事業（土木・建築の全般）の建設業者数",
       "sources": [
         {
@@ -6313,7 +6313,7 @@
     },
     {
       "metricKey": "general-worker-scheduled-earnings-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:general-worker-scheduled-earnings-age-35-39",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "sources": [
         {
@@ -6402,7 +6402,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-member-premium-amount",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-member-premium-amount",
       "title": "園芸施設共済の農家負担の掛金",
       "sources": [
         {
@@ -6688,7 +6688,7 @@
     },
     {
       "metricKey": "hospital-long-term-inpatient-residents",
-      "pageId": null,
+      "pageId": "ranking:hospital-long-term-inpatient-residents",
       "title": "病院・療養所に長期入院している人の数",
       "sources": [
         {
@@ -6958,7 +6958,7 @@
     },
     {
       "metricKey": "hospital-outsourced-patient-transport-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-outsourced-patient-transport-rate",
       "title": "患者の搬送を外部に委託する病院の割合",
       "sources": [
         {
@@ -7360,7 +7360,7 @@
     },
     {
       "metricKey": "husband-childcare-time-child-under-6",
-      "pageId": null,
+      "pageId": "ranking:husband-childcare-time-child-under-6",
       "title": "6歳未満の子がいる夫の育児時間",
       "sources": [
         {
@@ -7468,7 +7468,7 @@
     },
     {
       "metricKey": "industry-education-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-education-scheduled-earnings",
       "title": "教育・学習支援業の月給（残業代を除く）",
       "sources": [
         {
@@ -7557,7 +7557,7 @@
     },
     {
       "metricKey": "inland-aquaculture-entity-count",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-entity-count",
       "title": "川や湖の地域で魚の養殖を営む経営体数",
       "sources": [
         {
@@ -7819,7 +7819,7 @@
     },
     {
       "metricKey": "inland-cooperative-direct-shop-visitors",
-      "pageId": null,
+      "pageId": "ranking:inland-cooperative-direct-shop-visitors",
       "title": "川や湖の漁協の直売所の利用者数",
       "sources": [
         {
@@ -7923,7 +7923,7 @@
     },
     {
       "metricKey": "jewelry-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:jewelry-store-floor-area",
       "title": "宝石店の売場面積",
       "sources": [
         {
@@ -8060,7 +8060,7 @@
     },
     {
       "metricKey": "laparoscopic-surgery-preoperative-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:laparoscopic-surgery-preoperative-length-of-stay",
       "title": "腹腔鏡手術の手術前の平均在院日数",
       "sources": [
         {
@@ -8194,7 +8194,7 @@
     },
     {
       "metricKey": "large-scale-retail-sales-share",
-      "pageId": null,
+      "pageId": "ranking:large-scale-retail-sales-share",
       "title": "小売の販売額に占める大型商業施設の割合",
       "sources": [
         {
@@ -8340,7 +8340,7 @@
     },
     {
       "metricKey": "lipstick-self-select-price",
-      "pageId": null,
+      "pageId": "ranking:lipstick-self-select-price",
       "title": "セルフ向け口紅の価格",
       "sources": [
         {
@@ -8379,7 +8379,7 @@
     },
     {
       "metricKey": "llc-incorporation-registration-count",
-      "pageId": null,
+      "pageId": "ranking:llc-incorporation-registration-count",
       "title": "合同会社の設立登記の件数",
       "sources": [
         {
@@ -8421,7 +8421,7 @@
     },
     {
       "metricKey": "local-consumption-tax-import-levy-revenue",
-      "pageId": null,
+      "pageId": "ranking:local-consumption-tax-import-levy-revenue",
       "title": "輸入品にかかる地方消費税の収入額（貨物割）",
       "sources": [
         {
@@ -8459,7 +8459,7 @@
     },
     {
       "metricKey": "machinery-installation-work-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:machinery-installation-work-establishment-count",
       "title": "エレベーターや機械の据え付け工事業の事業所数",
       "sources": [
         {
@@ -8746,7 +8746,7 @@
     },
     {
       "metricKey": "meat-egg-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:meat-egg-store-establishments",
       "title": "精肉店・卵の店の数",
       "sources": [
         {
@@ -8985,7 +8985,7 @@
     },
     {
       "metricKey": "monthly-spending-alcohol-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-alcohol-nsfie",
       "title": "お酒への支出額",
       "sources": [
         {
@@ -9158,7 +9158,7 @@
     },
     {
       "metricKey": "monthly-spending-gas-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-gas-nsfie",
       "title": "ガス代の支出額",
       "sources": [
         {
@@ -9482,7 +9482,7 @@
     },
     {
       "metricKey": "new-hire-count-manufacturing",
-      "pageId": null,
+      "pageId": "ranking:new-hire-count-manufacturing",
       "title": "製造業に就職・転職した人の数",
       "sources": [
         {
@@ -9518,7 +9518,7 @@
     },
     {
       "metricKey": "newspaper-publishing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:newspaper-publishing-employee-count",
       "title": "新聞の発行業の従業者数",
       "sources": [
         {
@@ -9936,7 +9936,7 @@
     },
     {
       "metricKey": "no-job-wish-reason-illness-injury-rate",
-      "pageId": null,
+      "pageId": "ranking:no-job-wish-reason-illness-injury-rate",
       "title": "病気やけがで働くつもりがない人の割合",
       "sources": [
         {
@@ -10361,7 +10361,7 @@
     },
     {
       "metricKey": "park-amusement-park-employee-count",
-      "pageId": null,
+      "pageId": "ranking:park-amusement-park-employee-count",
       "title": "公園・遊園地の従業者数",
       "sources": [
         {
@@ -10675,7 +10675,7 @@
     },
     {
       "metricKey": "pc-printer-price",
-      "pageId": null,
+      "pageId": "ranking:pc-printer-price",
       "title": "パソコン用プリンタの価格",
       "sources": [
         {
@@ -10831,7 +10831,7 @@
     },
     {
       "metricKey": "pouch-handbag-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:pouch-handbag-maker-establishments",
       "title": "袋物・ハンドバッグの製造所の数",
       "sources": [
         {
@@ -11125,7 +11125,7 @@
     },
     {
       "metricKey": "private-high-school-teacher-teacher-training-program-rate",
-      "pageId": null,
+      "pageId": "ranking:private-high-school-teacher-teacher-training-program-rate",
       "title": "私立高校の教員に占める教員養成系の学校の出身者の割合",
       "sources": [
         {
@@ -11255,7 +11255,7 @@
     },
     {
       "metricKey": "private-kindergarten-age4-fee",
-      "pageId": null,
+      "pageId": "ranking:private-kindergarten-age4-fee",
       "title": "私立幼稚園の4歳児保育料",
       "sources": [
         {
@@ -11294,7 +11294,7 @@
     },
     {
       "metricKey": "processed-broiler-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:processed-broiler-shipment-value",
       "title": "ブロイラー加工品の出荷額",
       "sources": [
         {

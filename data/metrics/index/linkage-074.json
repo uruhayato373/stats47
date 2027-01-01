@@ -3868,7 +3868,7 @@
     },
     {
       "metricKey": "equipment-purchase-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:equipment-purchase-expense-prefecture",
       "title": "備品購入費",
       "sources": [
         {
@@ -3906,7 +3906,7 @@
     },
     {
       "metricKey": "family-register-notification-count",
-      "pageId": null,
+      "pageId": "ranking:family-register-notification-count",
       "title": "戸籍の届出の件数",
       "sources": [
         {
@@ -3950,7 +3950,7 @@
     },
     {
       "metricKey": "farm-regular-employee-count",
-      "pageId": null,
+      "pageId": "ranking:farm-regular-employee-count",
       "title": "農業経営体の常雇いの人数",
       "sources": [
         {
@@ -4061,7 +4061,7 @@
     },
     {
       "metricKey": "female-entrepreneur-worker-ratio",
-      "pageId": null,
+      "pageId": "ranking:female-entrepreneur-worker-ratio",
       "title": "働く女性に占める起業者の割合",
       "sources": [
         {
@@ -4212,7 +4212,7 @@
     },
     {
       "metricKey": "female-manager-share",
-      "pageId": null,
+      "pageId": "ranking:female-manager-share",
       "title": "管理職に占める女性の割合",
       "sources": [
         {
@@ -4357,7 +4357,7 @@
     },
     {
       "metricKey": "fermented-milk-plant-count",
-      "pageId": null,
+      "pageId": "ranking:fermented-milk-plant-count",
       "title": "ヨーグルトなどのはっ酵乳を作る工場の数",
       "sources": [
         {
@@ -4889,7 +4889,7 @@
     },
     {
       "metricKey": "fixed-term-temporary-worker-share-accommodation-food",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-temporary-worker-share-accommodation-food",
       "title": "宿泊業・飲食サービス業で働く人に占める有期雇用・臨時雇用の割合",
       "sources": [
         {
@@ -4970,7 +4970,7 @@
     },
     {
       "metricKey": "full-size-car-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:full-size-car-household-ownership-rate",
       "title": "国産の普通車（3ナンバー）を持つ世帯の割合",
       "sources": [
         {
@@ -5006,7 +5006,7 @@
     },
     {
       "metricKey": "general-leasing-sales",
-      "pageId": null,
+      "pageId": "ranking:general-leasing-sales",
       "title": "総合リース会社の年間売上高",
       "sources": [
         {
@@ -5071,7 +5071,7 @@
     },
     {
       "metricKey": "general-merchandise-retail-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:general-merchandise-retail-annual-sales",
       "title": "百貨店・総合スーパーなど総合小売店の年間販売額",
       "sources": [
         {
@@ -5134,7 +5134,7 @@
     },
     {
       "metricKey": "general-museum-count",
-      "pageId": null,
+      "pageId": "ranking:general-museum-count",
       "title": "総合博物館の数",
       "sources": [
         {
@@ -5322,7 +5322,7 @@
     },
     {
       "metricKey": "hearing-loss-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hearing-loss-patient-count",
       "title": "難聴の患者数",
       "sources": [
         {
@@ -5457,7 +5457,7 @@
     },
     {
       "metricKey": "hobby-participation-rate-doll-making",
-      "pageId": null,
+      "pageId": "ranking:hobby-participation-rate-doll-making",
       "title": "人形作りをする人の割合",
       "sources": [
         {
@@ -6229,7 +6229,7 @@
     },
     {
       "metricKey": "hospital-occupational-therapist-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-occupational-therapist-count",
       "title": "病院で働く作業療法士の数",
       "sources": [
         {
@@ -6571,7 +6571,7 @@
     },
     {
       "metricKey": "imported-cooking-pot-price",
-      "pageId": null,
+      "pageId": "ranking:imported-cooking-pot-price",
       "title": "輸入鍋の価格",
       "sources": [
         {
@@ -6610,7 +6610,7 @@
     },
     {
       "metricKey": "in-prefecture-private-client-completed-construction",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-private-client-completed-construction",
       "title": "県内で施工された民間発注の元請工事高",
       "sources": [
         {
@@ -7261,7 +7261,7 @@
     },
     {
       "metricKey": "infant-care-by-licensed-nursery-rate",
-      "pageId": null,
+      "pageId": "ranking:infant-care-by-licensed-nursery-rate",
       "title": "認可保育所を利用する乳幼児の割合",
       "sources": [
         {
@@ -7490,7 +7490,7 @@
     },
     {
       "metricKey": "ja-life-mutual-aid-in-force",
-      "pageId": null,
+      "pageId": "ranking:ja-life-mutual-aid-in-force",
       "title": "農協の生命総合共済の保有契約高",
       "sources": [
         {
@@ -7726,7 +7726,7 @@
     },
     {
       "metricKey": "ja-retail-store-count",
-      "pageId": null,
+      "pageId": "ranking:ja-retail-store-count",
       "title": "農協の店舗の数",
       "sources": [
         {
@@ -8037,7 +8037,7 @@
     },
     {
       "metricKey": "kindergarten-attendance-age-5",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-attendance-age-5",
       "title": "幼稚園に通う5歳児の割合",
       "sources": [
         {
@@ -8210,7 +8210,7 @@
     },
     {
       "metricKey": "land-house-investigator-office-sales",
-      "pageId": null,
+      "pageId": "ranking:land-house-investigator-office-sales",
       "title": "土地家屋調査士事務所の年間売上高",
       "sources": [
         {
@@ -8296,7 +8296,7 @@
     },
     {
       "metricKey": "library-reading-group-count",
-      "pageId": null,
+      "pageId": "ranking:library-reading-group-count",
       "title": "図書館の読書会・研究会の件数",
       "sources": [
         {
@@ -8372,7 +8372,7 @@
     },
     {
       "metricKey": "lng-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:lng-seaborne-cargo",
       "title": "液化天然ガス（LNG）の海上出入貨物量",
       "sources": [
         {
@@ -8417,7 +8417,7 @@
     },
     {
       "metricKey": "lumber-hikiwari-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:lumber-hikiwari-shipment-value",
       "title": "製材の細い角材（ひき割類）の出荷額",
       "sources": [
         {
@@ -9032,7 +9032,7 @@
     },
     {
       "metricKey": "metal-press-product-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:metal-press-product-manufacturing-industry-employee-count",
       "title": "金属プレス製品製造業の従業者数",
       "sources": [
         {
@@ -9753,7 +9753,7 @@
     },
     {
       "metricKey": "monthly-rent-head-age-35-44",
-      "pageId": null,
+      "pageId": "ranking:monthly-rent-head-age-35-44",
       "title": "35〜44歳の世帯の借家の家賃",
       "sources": [
         {
@@ -9844,7 +9844,7 @@
     },
     {
       "metricKey": "monthly-spending-western-clothes-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-western-clothes-nsfie",
       "title": "洋服への支出額",
       "sources": [
         {
@@ -10116,7 +10116,7 @@
     },
     {
       "metricKey": "museum-like-facility-barrier-free-rate",
-      "pageId": null,
+      "pageId": "ranking:museum-like-facility-barrier-free-rate",
       "title": "バリアフリー設備がある博物館類似施設の割合",
       "sources": [
         {
@@ -10208,7 +10208,7 @@
     },
     {
       "metricKey": "museum-like-facility-volunteers",
-      "pageId": null,
+      "pageId": "ranking:museum-like-facility-volunteers",
       "title": "博物館類似施設の登録ボランティア数",
       "sources": [
         {
@@ -10302,7 +10302,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-general-services",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-general-services",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -10366,7 +10366,7 @@
     },
     {
       "metricKey": "nationality-acquisition-notification-count",
-      "pageId": null,
+      "pageId": "ranking:nationality-acquisition-notification-count",
       "title": "国籍取得の届出件数",
       "sources": [
         {
@@ -10672,7 +10672,7 @@
     },
     {
       "metricKey": "never-attended-school-population-male",
-      "pageId": null,
+      "pageId": "ranking:never-attended-school-population-male",
       "title": "未就学者数",
       "sources": [
         {
@@ -10704,7 +10704,7 @@
     },
     {
       "metricKey": "nurse-3year-male-entrant-share",
-      "pageId": null,
+      "pageId": "ranking:nurse-3year-male-entrant-share",
       "title": "看護師（3年課程）養成所の入学者に占める男性の割合",
       "sources": [
         {
@@ -10751,7 +10751,7 @@
     },
     {
       "metricKey": "nursery-school-completers",
-      "pageId": null,
+      "pageId": "ranking:nursery-school-completers",
       "title": "保育所等修了者数",
       "sources": [
         {
@@ -11012,7 +11012,7 @@
     },
     {
       "metricKey": "other-respiratory-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:other-respiratory-under-treatment-person-count",
       "title": "かぜ・喘息など以外の呼吸器の病気で通院している人の数",
       "sources": [
         {
@@ -11368,7 +11368,7 @@
     },
     {
       "metricKey": "precious-metal-jewelry-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:precious-metal-jewelry-maker-establishments",
       "title": "貴金属・宝石製品の製造所の数",
       "sources": [
         {
@@ -11648,7 +11648,7 @@
     },
     {
       "metricKey": "printing-machinery-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:printing-machinery-manufacturing-industry-employee-count",
       "title": "印刷・製本・紙工機械製造業の従業者数",
       "sources": [
         {
@@ -12098,7 +12098,7 @@
     },
     {
       "metricKey": "private-rented-household-average-size",
-      "pageId": null,
+      "pageId": "ranking:private-rented-household-average-size",
       "title": "民間の賃貸住宅に住む世帯の平均人数",
       "sources": [
         {
@@ -12356,7 +12356,7 @@
     },
     {
       "metricKey": "production-machinery-manufacturing-cash-wages",
-      "pageId": null,
+      "pageId": "ranking:production-machinery-manufacturing-cash-wages",
       "title": "生産用機械製造業の現金給与総額",
       "sources": [
         {

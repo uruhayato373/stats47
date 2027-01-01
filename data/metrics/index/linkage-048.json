@@ -3112,7 +3112,7 @@
     },
     {
       "metricKey": "enoki-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:enoki-wholesale-market-shipment-volume",
       "title": "えのきたけの市場出荷量",
       "sources": [
         {
@@ -3425,7 +3425,7 @@
     },
     {
       "metricKey": "enrolled-in-school-population-male",
-      "pageId": null,
+      "pageId": "ranking:enrolled-in-school-population-male",
       "title": "在学者数",
       "sources": [
         {
@@ -3496,7 +3496,7 @@
     },
     {
       "metricKey": "far-from-station-and-bus-stop-household-ratio",
-      "pageId": null,
+      "pageId": "ranking:far-from-station-and-bus-stop-household-ratio",
       "title": "駅もバス停も遠い世帯の割合",
       "sources": [
         {
@@ -3793,7 +3793,7 @@
     },
     {
       "metricKey": "farm-entity-sales-10-million-yen-share",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-sales-10-million-yen-share",
       "title": "販売額1000万円以上の農業経営体の割合",
       "sources": [
         {
@@ -3953,7 +3953,7 @@
     },
     {
       "metricKey": "farmland-use-right-expiry-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-use-right-expiry-count",
       "title": "貸し借りの期間が終わった農地の件数",
       "sources": [
         {
@@ -3990,7 +3990,7 @@
     },
     {
       "metricKey": "father-and-children-households",
-      "pageId": null,
+      "pageId": "ranking:father-and-children-households",
       "title": "父と子供の世帯数",
       "sources": [
         {
@@ -4151,7 +4151,7 @@
     },
     {
       "metricKey": "fishery-cooperative-marketing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-marketing-employee-count",
       "title": "漁協で水産物の販売を担当する職員数",
       "sources": [
         {
@@ -4285,7 +4285,7 @@
     },
     {
       "metricKey": "fishery-powered-vessel-tonnage",
-      "pageId": null,
+      "pageId": "ranking:fishery-powered-vessel-tonnage",
       "title": "動力漁船の総トン数",
       "sources": [
         {
@@ -4407,7 +4407,7 @@
     },
     {
       "metricKey": "fishmonger-workers",
-      "pageId": null,
+      "pageId": "ranking:fishmonger-workers",
       "title": "鮮魚店で働く人の数",
       "sources": [
         {
@@ -5074,7 +5074,7 @@
     },
     {
       "metricKey": "foliage-plant-potted-grower-count",
-      "pageId": null,
+      "pageId": "ranking:foliage-plant-potted-grower-count",
       "title": "鉢植えの観葉植物を栽培する農家の数",
       "sources": [
         {
@@ -5182,7 +5182,7 @@
     },
     {
       "metricKey": "fruit-vegetable-juice-price",
-      "pageId": null,
+      "pageId": "ranking:fruit-vegetable-juice-price",
       "title": "果実・野菜ジュースの価格",
       "sources": [
         {
@@ -5220,7 +5220,7 @@
     },
     {
       "metricKey": "gasoline-premium-price",
-      "pageId": null,
+      "pageId": "ranking:gasoline-premium-price",
       "title": "プレミアムガソリンの価格",
       "sources": [
         {
@@ -5293,7 +5293,7 @@
     },
     {
       "metricKey": "go-shogi-salon-establishments",
-      "pageId": null,
+      "pageId": "ranking:go-shogi-salon-establishments",
       "title": "囲碁・将棋の道場の数",
       "sources": [
         {
@@ -5356,7 +5356,7 @@
     },
     {
       "metricKey": "go-shogi-salon-workers",
-      "pageId": null,
+      "pageId": "ranking:go-shogi-salon-workers",
       "title": "囲碁・将棋の道場で働く人の数",
       "sources": [
         {
@@ -5451,7 +5451,7 @@
     },
     {
       "metricKey": "governor-mayor-office-class-venue-facilities",
-      "pageId": null,
+      "pageId": "ranking:governor-mayor-office-class-venue-facilities",
       "title": "知事や市町村長の部局が講座を開いた体育施設などの数",
       "sources": [
         {
@@ -5993,7 +5993,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-member-premium-per-area",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-member-premium-per-area",
       "title": "ハウス・温室1a当たりの共済掛金",
       "sources": [
         {
@@ -6073,7 +6073,7 @@
     },
     {
       "metricKey": "high-school-welfare-course-students",
-      "pageId": null,
+      "pageId": "ranking:high-school-welfare-course-students",
       "title": "福祉科で学ぶ高校生の数",
       "sources": [
         {
@@ -6372,7 +6372,7 @@
     },
     {
       "metricKey": "horse-carcass-production",
-      "pageId": null,
+      "pageId": "ranking:horse-carcass-production",
       "title": "馬肉(枝肉)の生産量",
       "sources": [
         {
@@ -6407,7 +6407,7 @@
     },
     {
       "metricKey": "hospital-autopsy-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-autopsy-rate",
       "title": "病院で亡くなった人の解剖の割合（剖検率）",
       "sources": [
         {
@@ -6505,7 +6505,7 @@
     },
     {
       "metricKey": "hospital-medical-data-sharing-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-medical-data-sharing-rate",
       "title": "医療データをほかの医療機関と共有する病院の割合",
       "sources": [
         {
@@ -6658,7 +6658,7 @@
     },
     {
       "metricKey": "housing-safety-human-rights-consultation-count",
-      "pageId": null,
+      "pageId": "ranking:housing-safety-human-rights-consultation-count",
       "title": "住まいと生活の安全の人権相談件数",
       "sources": [
         {
@@ -6706,7 +6706,7 @@
     },
     {
       "metricKey": "ict-equipment-repair-sales",
-      "pageId": null,
+      "pageId": "ranking:ict-equipment-repair-sales",
       "title": "情報通信機器の修理の年間売上高",
       "sources": [
         {
@@ -6900,7 +6900,7 @@
     },
     {
       "metricKey": "industrial-machinery-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:industrial-machinery-wholesale-workers",
       "title": "産業機械の卸売事業所で働く人の数",
       "sources": [
         {
@@ -7074,7 +7074,7 @@
     },
     {
       "metricKey": "international-divorce-rate",
-      "pageId": null,
+      "pageId": "ranking:international-divorce-rate",
       "title": "国際離婚の割合",
       "sources": [
         {
@@ -7108,7 +7108,7 @@
     },
     {
       "metricKey": "junior-high-school-teacher-leaver-under-30-rate",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-teacher-leaver-under-30-rate",
       "title": "中学校の離職教員に占める30歳未満の割合",
       "sources": [
         {
@@ -7352,7 +7352,7 @@
     },
     {
       "metricKey": "land-house-investigator-office-workers",
-      "pageId": null,
+      "pageId": "ranking:land-house-investigator-office-workers",
       "title": "土地家屋調査士事務所で働く人の数",
       "sources": [
         {
@@ -7438,7 +7438,7 @@
     },
     {
       "metricKey": "library-part-time-staff-rate",
-      "pageId": null,
+      "pageId": "ranking:library-part-time-staff-rate",
       "title": "図書館職員に占める非常勤職員の割合",
       "sources": [
         {
@@ -7517,7 +7517,7 @@
     },
     {
       "metricKey": "local-gasoline-transfer-tax-prefecture",
-      "pageId": null,
+      "pageId": "ranking:local-gasoline-transfer-tax-prefecture",
       "title": "地方揮発油譲与税",
       "sources": [
         {
@@ -7695,7 +7695,7 @@
     },
     {
       "metricKey": "machine-repair-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:machine-repair-establishment-count",
       "title": "機械・家具などの修理業の事業所数",
       "sources": [
         {
@@ -7985,7 +7985,7 @@
     },
     {
       "metricKey": "management-consulting-holding-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:management-consulting-holding-establishment-count",
       "title": "経営コンサルタント会社と持株会社の事業所数",
       "sources": [
         {
@@ -8357,7 +8357,7 @@
     },
     {
       "metricKey": "medical-corporation-building-floor-area",
-      "pageId": null,
+      "pageId": "ranking:medical-corporation-building-floor-area",
       "title": "医療法人が所有する建物の延べ床面積",
       "sources": [
         {
@@ -8696,7 +8696,7 @@
     },
     {
       "metricKey": "mental-disorder-revisit-interval-days",
-      "pageId": null,
+      "pageId": "ranking:mental-disorder-revisit-interval-days",
       "title": "精神の病気の再診の平均間隔",
       "sources": [
         {
@@ -8802,7 +8802,7 @@
     },
     {
       "metricKey": "mizuna-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:mizuna-wholesale-market-shipment-volume",
       "title": "みずなの市場出荷量",
       "sources": [
         {
@@ -9176,7 +9176,7 @@
     },
     {
       "metricKey": "musical-instrument-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:musical-instrument-store-floor-area",
       "title": "楽器店の売場面積",
       "sources": [
         {
@@ -9286,7 +9286,7 @@
     },
     {
       "metricKey": "neoplasm-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:neoplasm-average-length-of-stay",
       "title": "腫瘍の平均在院日数",
       "sources": [
         {
@@ -9384,7 +9384,7 @@
     },
     {
       "metricKey": "new-hire-count-female",
-      "pageId": null,
+      "pageId": "ranking:new-hire-count-female",
       "title": "1年間に就職・転職した人の数",
       "sources": [
         {
@@ -9420,7 +9420,7 @@
     },
     {
       "metricKey": "newly-opened-share-living-amusement-establishments",
-      "pageId": null,
+      "pageId": "ranking:newly-opened-share-living-amusement-establishments",
       "title": "生活関連サービス業・娯楽業の事業所のうち新しくできた事業所の割合",
       "sources": [
         {
@@ -9810,7 +9810,7 @@
     },
     {
       "metricKey": "onion-growing-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:onion-growing-farm-entity-count",
       "title": "たまねぎを作る農業経営体の数",
       "sources": [
         {
@@ -9880,7 +9880,7 @@
     },
     {
       "metricKey": "online-prize-survey-user-rate",
-      "pageId": null,
+      "pageId": "ranking:online-prize-survey-user-rate",
       "title": "ネットで懸賞応募やアンケート回答をする人の割合",
       "sources": [
         {
@@ -9957,7 +9957,7 @@
     },
     {
       "metricKey": "paddy-crop-planted-total-area",
-      "pageId": null,
+      "pageId": "ranking:paddy-crop-planted-total-area",
       "title": "田の作付延べ面積",
       "sources": [
         {
@@ -10043,7 +10043,7 @@
     },
     {
       "metricKey": "pear-mutual-aid-paid-farm-count",
-      "pageId": null,
+      "pageId": "ranking:pear-mutual-aid-paid-farm-count",
       "title": "なしの果樹共済で共済金の対象になった農家の数",
       "sources": [
         {
@@ -10170,7 +10170,7 @@
     },
     {
       "metricKey": "plumbing-work-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:plumbing-work-establishment-count",
       "title": "水道・空調などの配管工事業の事業所数",
       "sources": [
         {
@@ -10925,7 +10925,7 @@
     },
     {
       "metricKey": "private-kindergarten-teacher-transfers-in",
-      "pageId": null,
+      "pageId": "ranking:private-kindergarten-teacher-transfers-in",
       "title": "私立幼稚園への教員の転入数",
       "sources": [
         {

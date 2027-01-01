@@ -5438,7 +5438,7 @@
     },
     {
       "metricKey": "dwellings-per-row-house-building",
-      "pageId": null,
+      "pageId": "ranking:dwellings-per-row-house-building",
       "title": "長屋1棟あたりの住宅数",
       "sources": [
         {
@@ -5548,7 +5548,7 @@
     },
     {
       "metricKey": "dyeing-factory-establishments",
-      "pageId": null,
+      "pageId": "ranking:dyeing-factory-establishments",
       "title": "染色の工場・工房の数",
       "sources": [
         {
@@ -5796,7 +5796,7 @@
     },
     {
       "metricKey": "education-telework-rate",
-      "pageId": null,
+      "pageId": "ranking:education-telework-rate",
       "title": "教育の仕事のテレワーク実施率",
       "sources": [
         {
@@ -5885,7 +5885,7 @@
     },
     {
       "metricKey": "electric-measuring-instrument-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:electric-measuring-instrument-manufacturing-employee-count",
       "title": "電気計測器製造業の従業者数",
       "sources": [
         {
@@ -6303,7 +6303,7 @@
     },
     {
       "metricKey": "elementary-school-part-time-post-teachers",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-part-time-post-teachers",
       "title": "公立小学校の兼務や非常勤の教員の数",
       "sources": [
         {
@@ -6726,7 +6726,7 @@
     },
     {
       "metricKey": "factories-with-site-under-500m2",
-      "pageId": null,
+      "pageId": "ranking:factories-with-site-under-500m2",
       "title": "敷地が500m²未満の工場の数",
       "sources": [
         {
@@ -6918,7 +6918,7 @@
     },
     {
       "metricKey": "farm-machinery-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:farm-machinery-retail-goods-seller-count",
       "title": "農業機械を売る店の数",
       "sources": [
         {
@@ -7034,7 +7034,7 @@
     },
     {
       "metricKey": "farmland-act-loan-for-use-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-loan-for-use-area",
       "title": "農地法の許可で無償で貸し借りされた農地の面積",
       "sources": [
         {
@@ -7073,7 +7073,7 @@
     },
     {
       "metricKey": "fish-market-brought-in-volume",
-      "pageId": null,
+      "pageId": "ranking:fish-market-brought-in-volume",
       "title": "魚市場によそから運び込まれる水産物の量",
       "sources": [
         {
@@ -7409,7 +7409,7 @@
     },
     {
       "metricKey": "frozen-horse-mackerel-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:frozen-horse-mackerel-processing-plant-count",
       "title": "冷凍あじをつくる加工場の数",
       "sources": [
         {
@@ -7493,7 +7493,7 @@
     },
     {
       "metricKey": "game-meat-utilization-per-facility",
-      "pageId": null,
+      "pageId": "ranking:game-meat-utilization-per-facility",
       "title": "1施設当たりのジビエ利用量",
       "sources": [
         {
@@ -7690,7 +7690,7 @@
     },
     {
       "metricKey": "general-engine-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:general-engine-part-producer-establishment-count",
       "title": "自動車・船舶用以外のエンジンの部分品の生産事業所数",
       "sources": [
         {
@@ -8187,7 +8187,7 @@
     },
     {
       "metricKey": "health-supplement-price",
-      "pageId": null,
+      "pageId": "ranking:health-supplement-price",
       "title": "サプリメントの価格",
       "sources": [
         {
@@ -8261,7 +8261,7 @@
     },
     {
       "metricKey": "household-second-residential-land-parcel-average-area",
-      "pageId": null,
+      "pageId": "ranking:household-second-residential-land-parcel-average-area",
       "title": "世帯が持つ住まい以外の宅地の1件当たり面積",
       "sources": [
         {
@@ -8297,7 +8297,7 @@
     },
     {
       "metricKey": "household-with-children-under-18-ratio",
-      "pageId": null,
+      "pageId": "ranking:household-with-children-under-18-ratio",
       "title": "子供(18歳未満)がいる世帯の割合",
       "sources": [
         {
@@ -8471,7 +8471,7 @@
     },
     {
       "metricKey": "households-with-3plus-commuters-share",
-      "pageId": null,
+      "pageId": "ranking:households-with-3plus-commuters-share",
       "title": "通勤・通学する人が3人以上いる世帯の割合",
       "sources": [
         {
@@ -8733,7 +8733,7 @@
     },
     {
       "metricKey": "illegal-dumping-complaints-unburnable-waste-count",
-      "pageId": null,
+      "pageId": "ranking:illegal-dumping-complaints-unburnable-waste-count",
       "title": "焼却に向かないごみの不法投棄の苦情件数",
       "sources": [
         {
@@ -8767,7 +8767,7 @@
     },
     {
       "metricKey": "information-providing-service-revenue",
-      "pageId": null,
+      "pageId": "ranking:information-providing-service-revenue",
       "title": "データベースなどの情報提供サービス業の収入額",
       "sources": [
         {
@@ -8857,7 +8857,7 @@
     },
     {
       "metricKey": "ja-employee-count",
-      "pageId": null,
+      "pageId": "ranking:ja-employee-count",
       "title": "農協の職員数",
       "sources": [
         {
@@ -9129,7 +9129,7 @@
     },
     {
       "metricKey": "ja-fertilizer-supply-value",
-      "pageId": null,
+      "pageId": "ranking:ja-fertilizer-supply-value",
       "title": "農協の肥料の供給高",
       "sources": [
         {
@@ -9403,7 +9403,7 @@
     },
     {
       "metricKey": "ja-hamlet-organization-count",
-      "pageId": null,
+      "pageId": "ranking:ja-hamlet-organization-count",
       "title": "農協の集落組織の数",
       "sources": [
         {
@@ -9630,7 +9630,7 @@
     },
     {
       "metricKey": "japanese-clothing-accessory-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:japanese-clothing-accessory-manufacturing-employee-count",
       "title": "和装品・ネクタイ・帽子など身の回り品の製造業の従業者数",
       "sources": [
         {
@@ -10054,7 +10054,7 @@
     },
     {
       "metricKey": "juice-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:juice-producer-establishment-count",
       "title": "ジュースの生産事業所数",
       "sources": [
         {
@@ -10519,7 +10519,7 @@
     },
     {
       "metricKey": "machine-assembly-worker-count",
-      "pageId": null,
+      "pageId": "ranking:machine-assembly-worker-count",
       "title": "機械の組み立ての仕事をする人の人数",
       "sources": [
         {
@@ -10708,7 +10708,7 @@
     },
     {
       "metricKey": "mandarin-orange-early-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:mandarin-orange-early-yield-per-10a",
       "title": "早生温州(早生みかん)の10a当たり収量",
       "sources": [
         {
@@ -10811,7 +10811,7 @@
     },
     {
       "metricKey": "marine-aquaculture-harvest-shellfish",
-      "pageId": null,
+      "pageId": "ranking:marine-aquaculture-harvest-shellfish",
       "title": "養殖の貝類の収獲量",
       "sources": [
         {
@@ -11201,7 +11201,7 @@
     },
     {
       "metricKey": "melon-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:melon-shipment-volume",
       "title": "メロンの出荷量",
       "sources": [
         {
@@ -11389,7 +11389,7 @@
     },
     {
       "metricKey": "milky-lotion-price",
-      "pageId": null,
+      "pageId": "ranking:milky-lotion-price",
       "title": "乳液の価格",
       "sources": [
         {
@@ -11603,7 +11603,7 @@
     },
     {
       "metricKey": "municipal-waste-disposal-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:municipal-waste-disposal-establishment-count",
       "title": "家庭ごみなど一般廃棄物の処理業の事業所数",
       "sources": [
         {
@@ -12037,7 +12037,7 @@
     },
     {
       "metricKey": "new-hire-count-education",
-      "pageId": null,
+      "pageId": "ranking:new-hire-count-education",
       "title": "教育・学習支援業に就職・転職した人の数",
       "sources": [
         {
@@ -12568,7 +12568,7 @@
     },
     {
       "metricKey": "owner-family-worker-share-accommodation-food",
-      "pageId": null,
+      "pageId": "ranking:owner-family-worker-share-accommodation-food",
       "title": "宿泊業・飲食サービス業で働く人に占める個人業主と家族従業者の割合",
       "sources": [
         {
@@ -12777,7 +12777,7 @@
     },
     {
       "metricKey": "parkinson-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:parkinson-under-treatment-person-count",
       "title": "パーキンソン病で通院している人の数",
       "sources": [
         {
@@ -12982,7 +12982,7 @@
     },
     {
       "metricKey": "peach-orchard-area",
-      "pageId": null,
+      "pageId": "ranking:peach-orchard-area",
       "title": "桃の栽培面積",
       "sources": [
         {
@@ -13017,7 +13017,7 @@
     },
     {
       "metricKey": "photo-album-price",
-      "pageId": null,
+      "pageId": "ranking:photo-album-price",
       "title": "アルバムの価格",
       "sources": [
         {
@@ -13056,7 +13056,7 @@
     },
     {
       "metricKey": "political-organization-employee-count",
-      "pageId": null,
+      "pageId": "ranking:political-organization-employee-count",
       "title": "政治団体の従業者数",
       "sources": [
         {

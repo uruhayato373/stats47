@@ -2465,7 +2465,7 @@
     },
     {
       "metricKey": "dairy-cow-shipment-count",
-      "pageId": null,
+      "pageId": "ranking:dairy-cow-shipment-count",
       "title": "乳用めす牛の出荷頭数",
       "sources": [
         {
@@ -2690,7 +2690,7 @@
     },
     {
       "metricKey": "deaths-age-65-69",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-65-69",
       "title": "死亡数",
       "sources": [
         {
@@ -2771,7 +2771,7 @@
     },
     {
       "metricKey": "education-attainment-graduates-total-male",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-graduates-total-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -2848,7 +2848,7 @@
     },
     {
       "metricKey": "elderly-care-male-employment-rate",
-      "pageId": null,
+      "pageId": "ranking:elderly-care-male-employment-rate",
       "title": "家族を介護している男性のうち働いている人の割合",
       "sources": [
         {
@@ -3118,7 +3118,7 @@
     },
     {
       "metricKey": "farm-own-direct-store-share",
-      "pageId": null,
+      "pageId": "ranking:farm-own-direct-store-share",
       "title": "自前の直売所で売る農業経営体の割合",
       "sources": [
         {
@@ -3198,7 +3198,7 @@
     },
     {
       "metricKey": "feature-phone-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:feature-phone-household-ownership-rate",
       "title": "スマートフォン以外の携帯電話を持つ世帯の割合",
       "sources": [
         {
@@ -3232,7 +3232,7 @@
     },
     {
       "metricKey": "fishery-cooperative-paid-in-capital",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-paid-in-capital",
       "title": "漁協の出資金",
       "sources": [
         {
@@ -3368,7 +3368,7 @@
     },
     {
       "metricKey": "forestry-cooperative-lumber-sales-volume",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-lumber-sales-volume",
       "title": "森林組合の製材品の販売量",
       "sources": [
         {
@@ -3548,7 +3548,7 @@
     },
     {
       "metricKey": "forestry-own-forest-tree-planting-entity-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-own-forest-tree-planting-entity-count",
       "title": "自分の山で植林をした林業経営体の数",
       "sources": [
         {
@@ -3626,7 +3626,7 @@
     },
     {
       "metricKey": "four-or-more-air-conditioners-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:four-or-more-air-conditioners-household-ownership-rate",
       "title": "エアコンを4台以上持つ世帯の割合",
       "sources": [
         {
@@ -3953,7 +3953,7 @@
     },
     {
       "metricKey": "game-software-company-workers",
-      "pageId": null,
+      "pageId": "ranking:game-software-company-workers",
       "title": "ゲームソフト会社で働く人の数",
       "sources": [
         {
@@ -4016,7 +4016,7 @@
     },
     {
       "metricKey": "gelatin-adhesive-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:gelatin-adhesive-manufacturing-industry-employee-count",
       "title": "ゼラチン・接着剤製造業の従業者数",
       "sources": [
         {
@@ -4798,7 +4798,7 @@
     },
     {
       "metricKey": "gladiolus-bulb-shipment",
-      "pageId": null,
+      "pageId": "ranking:gladiolus-bulb-shipment",
       "title": "グラジオラスの球根の出荷量",
       "sources": [
         {
@@ -4869,7 +4869,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-pipe-house-area",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-pipe-house-area",
       "title": "パイプハウスの共済加入面積",
       "sources": [
         {
@@ -4905,7 +4905,7 @@
     },
     {
       "metricKey": "high-school-graduates-temporary-work-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-temporary-work-share",
       "title": "高校卒業後に一時的な仕事に就く人の割合",
       "sources": [
         {
@@ -5178,7 +5178,7 @@
     },
     {
       "metricKey": "high-school-students-public-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-students-public-male",
       "title": "高等学校生徒数",
       "sources": [
         {
@@ -5210,7 +5210,7 @@
     },
     {
       "metricKey": "homeownership-rate-head-age-25-34",
-      "pageId": null,
+      "pageId": "ranking:homeownership-rate-head-age-25-34",
       "title": "25〜34歳の世帯の持ち家率",
       "sources": [
         {
@@ -5388,7 +5388,7 @@
     },
     {
       "metricKey": "homicide-arrestee-count",
-      "pageId": null,
+      "pageId": "ranking:homicide-arrestee-count",
       "title": "殺人の検挙人員",
       "sources": [
         {
@@ -5424,7 +5424,7 @@
     },
     {
       "metricKey": "hospital-outpatient-referral-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-outpatient-referral-rate",
       "title": "病院の外来患者のうち紹介状がある人の割合",
       "sources": [
         {
@@ -5661,7 +5661,7 @@
     },
     {
       "metricKey": "industry-communication-equipment-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-communication-equipment-scheduled-earnings",
       "title": "情報通信機械器具製造業の月給（残業代を除く）",
       "sources": [
         {
@@ -5750,7 +5750,7 @@
     },
     {
       "metricKey": "industry-plastic-products-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-plastic-products-scheduled-earnings",
       "title": "プラスチック製品製造業の月給（残業代を除く）",
       "sources": [
         {
@@ -5839,7 +5839,7 @@
     },
     {
       "metricKey": "inland-trout-farm-count",
-      "pageId": null,
+      "pageId": "ranking:inland-trout-farm-count",
       "title": "にじます以外のますを養殖する経営体数",
       "sources": [
         {
@@ -5940,7 +5940,7 @@
     },
     {
       "metricKey": "internet-capable-tv-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-capable-tv-household-ownership-rate",
       "title": "ネット接続ができるテレビを持つ世帯の割合",
       "sources": [
         {
@@ -6041,7 +6041,7 @@
     },
     {
       "metricKey": "job-wisher-service-preference-rate",
-      "pageId": null,
+      "pageId": "ranking:job-wisher-service-preference-rate",
       "title": "サービスの仕事を希望する人の割合",
       "sources": [
         {
@@ -6103,7 +6103,7 @@
     },
     {
       "metricKey": "junior-college-graduate-share-female",
-      "pageId": null,
+      "pageId": "ranking:junior-college-graduate-share-female",
       "title": "短大・高専を卒業した女性の割合",
       "sources": [
         {
@@ -6591,7 +6591,7 @@
     },
     {
       "metricKey": "laundry-sulfur-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:laundry-sulfur-oxide-emissions",
       "title": "洗濯業から出る硫黄酸化物の量",
       "sources": [
         {
@@ -6625,7 +6625,7 @@
     },
     {
       "metricKey": "lesson-school-members",
-      "pageId": null,
+      "pageId": "ranking:lesson-school-members",
       "title": "習い事の教室に通う人の数",
       "sources": [
         {
@@ -6952,7 +6952,7 @@
     },
     {
       "metricKey": "library-stair-lift-rate",
-      "pageId": null,
+      "pageId": "ranking:library-stair-lift-rate",
       "title": "簡易昇降機がある図書館の割合",
       "sources": [
         {
@@ -7044,7 +7044,7 @@
     },
     {
       "metricKey": "lumber-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:lumber-wholesale-establishments",
       "title": "木材・竹材の卸売事業所の数",
       "sources": [
         {
@@ -7149,7 +7149,7 @@
     },
     {
       "metricKey": "managerial-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:managerial-worker-rate",
       "title": "管理職の割合",
       "sources": [
         {
@@ -7237,7 +7237,7 @@
     },
     {
       "metricKey": "media-production-support-employee-count",
-      "pageId": null,
+      "pageId": "ranking:media-production-support-employee-count",
       "title": "ニュース配信など映像・音声・文字情報の制作を支えるサービス業の従業者数",
       "sources": [
         {
@@ -7498,7 +7498,7 @@
     },
     {
       "metricKey": "medical-support-service-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:medical-support-service-establishment-count",
       "title": "歯科技工所など医療を支えるサービス業の事業所数",
       "sources": [
         {
@@ -7759,7 +7759,7 @@
     },
     {
       "metricKey": "miscellaneous-school-entrants",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-school-entrants",
       "title": "各種学校の入学者数",
       "sources": [
         {
@@ -8007,7 +8007,7 @@
     },
     {
       "metricKey": "new-inpatient-emergency-rate",
-      "pageId": null,
+      "pageId": "ranking:new-inpatient-emergency-rate",
       "title": "新しく入院した患者のうち救急で入院した人の割合",
       "sources": [
         {
@@ -8413,7 +8413,7 @@
     },
     {
       "metricKey": "nursing-university-male-entrant-share",
-      "pageId": null,
+      "pageId": "ranking:nursing-university-male-entrant-share",
       "title": "看護系大学の入学者に占める男性の割合",
       "sources": [
         {
@@ -8460,7 +8460,7 @@
     },
     {
       "metricKey": "outside-city-planning-area-housing-starts-share",
-      "pageId": null,
+      "pageId": "ranking:outside-city-planning-area-housing-starts-share",
       "title": "都市計画区域の外に建つ新築住宅の割合",
       "sources": [
         {
@@ -8509,7 +8509,7 @@
     },
     {
       "metricKey": "pachinko-hall-sales",
-      "pageId": null,
+      "pageId": "ranking:pachinko-hall-sales",
       "title": "パチンコホールの年間売上高",
       "sources": [
         {
@@ -8595,7 +8595,7 @@
     },
     {
       "metricKey": "parcel-delivery-fee",
-      "pageId": null,
+      "pageId": "ranking:parcel-delivery-fee",
       "title": "宅配便の運賃",
       "sources": [
         {
@@ -8670,7 +8670,7 @@
     },
     {
       "metricKey": "personal-goods-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:personal-goods-wholesale-workers",
       "title": "寝具・靴・かばんなど身の回り品の卸売事業所で働く人の数",
       "sources": [
         {
@@ -8844,7 +8844,7 @@
     },
     {
       "metricKey": "pharmaceutical-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:pharmaceutical-manufacturing-employee-count",
       "title": "医薬品製造業の従業者数",
       "sources": [
         {
@@ -9262,7 +9262,7 @@
     },
     {
       "metricKey": "pollution-complaints-caused-by-open-burning-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-caused-by-open-burning-count",
       "title": "野焼きが原因の公害苦情の件数",
       "sources": [
         {
@@ -9298,7 +9298,7 @@
     },
     {
       "metricKey": "pollution-complaints-source-food-beverage-manufacturing-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-source-food-beverage-manufacturing-count",
       "title": "食料品・飲料製造業が発生源の公害苦情の件数",
       "sources": [
         {

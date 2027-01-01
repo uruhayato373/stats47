@@ -4401,7 +4401,7 @@
     },
     {
       "metricKey": "electrical-work-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:electrical-work-establishment-count",
       "title": "電気工事業の事業所数",
       "sources": [
         {
@@ -4978,7 +4978,7 @@
     },
     {
       "metricKey": "farmland-use-right-lease-transfer-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-use-right-lease-transfer-area",
       "title": "市町村の計画で有償の借りる権利を別の人に移した農地の面積",
       "sources": [
         {
@@ -5017,7 +5017,7 @@
     },
     {
       "metricKey": "fishery-joint-management-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-joint-management-entity-count",
       "title": "共同経営で漁業を営む経営体数",
       "sources": [
         {
@@ -5141,7 +5141,7 @@
     },
     {
       "metricKey": "fishery-main-sea-urchin-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-main-sea-urchin-entity-count",
       "title": "うに類で最も稼ぐ漁業経営体数",
       "sources": [
         {
@@ -5203,7 +5203,7 @@
     },
     {
       "metricKey": "flowering-tree-potted-area",
-      "pageId": null,
+      "pageId": "ranking:flowering-tree-potted-area",
       "title": "鉢植えの花木類の収穫面積",
       "sources": [
         {
@@ -5394,7 +5394,7 @@
     },
     {
       "metricKey": "freshwater-day-fishing-license-count",
-      "pageId": null,
+      "pageId": "ranking:freshwater-day-fishing-license-count",
       "title": "川や湖の日釣り券の発行枚数",
       "sources": [
         {
@@ -5504,7 +5504,7 @@
     },
     {
       "metricKey": "frozen-mackerel-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:frozen-mackerel-processing-plant-count",
       "title": "冷凍さばをつくる加工場の数",
       "sources": [
         {
@@ -5588,7 +5588,7 @@
     },
     {
       "metricKey": "frozen-seafood-food-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:frozen-seafood-food-producer-establishment-count",
       "title": "冷凍水産食品の生産事業所数",
       "sources": [
         {
@@ -6088,7 +6088,7 @@
     },
     {
       "metricKey": "general-trucking-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:general-trucking-establishment-count",
       "title": "トラック運送業の事業所数",
       "sources": [
         {
@@ -6506,7 +6506,7 @@
     },
     {
       "metricKey": "generator-motor-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:generator-motor-manufacturing-industry-employee-count",
       "title": "発電機・電動機製造業の従業者数",
       "sources": [
         {
@@ -7206,7 +7206,7 @@
     },
     {
       "metricKey": "household-utensil-store-workers",
-      "pageId": null,
+      "pageId": "ranking:household-utensil-store-workers",
       "title": "金物・食器などの生活雑貨の店で働く人の数",
       "sources": [
         {
@@ -7380,7 +7380,7 @@
     },
     {
       "metricKey": "industrial-machinery-leasing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:industrial-machinery-leasing-employee-count",
       "title": "産業用機械のリース・レンタル業の従業者数",
       "sources": [
         {
@@ -7798,7 +7798,7 @@
     },
     {
       "metricKey": "industrial-water-from-wells",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-from-wells",
       "title": "工場が井戸からくみ上げる水の量",
       "sources": [
         {
@@ -8267,7 +8267,7 @@
     },
     {
       "metricKey": "industry-education-average-tenure",
-      "pageId": null,
+      "pageId": "ranking:industry-education-average-tenure",
       "title": "教育・学習支援業の平均勤続年数",
       "sources": [
         {
@@ -8356,7 +8356,7 @@
     },
     {
       "metricKey": "industry-other-services-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:industry-other-services-annual-bonus",
       "title": "警備・清掃・人材派遣などのサービス業の年間賞与",
       "sources": [
         {
@@ -8445,7 +8445,7 @@
     },
     {
       "metricKey": "japanese-overseas-departures-female",
-      "pageId": null,
+      "pageId": "ranking:japanese-overseas-departures-female",
       "title": "海外渡航した日本人女性の数",
       "sources": [
         {
@@ -8832,7 +8832,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-pig-death-head-count",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-pig-death-head-count",
       "title": "死亡などで家畜共済の対象になった豚の頭数",
       "sources": [
         {
@@ -8903,7 +8903,7 @@
     },
     {
       "metricKey": "lte-bwa-home-line-household-rate",
-      "pageId": null,
+      "pageId": "ranking:lte-bwa-home-line-household-rate",
       "title": "自宅のネット回線にLTE・BWAを使う世帯の割合",
       "sources": [
         {
@@ -8937,7 +8937,7 @@
     },
     {
       "metricKey": "manufacturing-establishments-300-plus-employees",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-establishments-300-plus-employees",
       "title": "従業者300人以上の工場の数",
       "sources": [
         {
@@ -9675,7 +9675,7 @@
     },
     {
       "metricKey": "masonry-tile-contractor-establishments",
-      "pageId": null,
+      "pageId": "ranking:masonry-tile-contractor-establishments",
       "title": "石工・タイル・ブロック工事の業者の数",
       "sources": [
         {
@@ -9841,7 +9841,7 @@
     },
     {
       "metricKey": "measurement-certification-industry-sales-per-establishment",
-      "pageId": null,
+      "pageId": "ranking:measurement-certification-industry-sales-per-establishment",
       "title": "計量証明・環境測定業の1事業所当たりの年間売上高",
       "sources": [
         {
@@ -10019,7 +10019,7 @@
     },
     {
       "metricKey": "medical-care-daily-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:medical-care-daily-participation-rate",
       "title": "1日のうちに受診・療養をする人の割合",
       "sources": [
         {
@@ -10169,7 +10169,7 @@
     },
     {
       "metricKey": "mens-clothing-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:mens-clothing-wholesale-workers",
       "title": "紳士服の卸売事業所で働く人の数",
       "sources": [
         {
@@ -10274,7 +10274,7 @@
     },
     {
       "metricKey": "milk-beverage-production",
-      "pageId": null,
+      "pageId": "ranking:milk-beverage-production",
       "title": "乳飲料の生産量",
       "sources": [
         {
@@ -10333,7 +10333,7 @@
     },
     {
       "metricKey": "mirror-picture-frame-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:mirror-picture-frame-manufacturing-industry-employee-count",
       "title": "鏡縁・額縁製造業の従業者数",
       "sources": [
         {
@@ -11158,7 +11158,7 @@
     },
     {
       "metricKey": "organic-farming-area",
-      "pageId": null,
+      "pageId": "ranking:organic-farming-area",
       "title": "有機農業の作付・栽培面積",
       "sources": [
         {
@@ -11196,7 +11196,7 @@
     },
     {
       "metricKey": "other-textile-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:other-textile-seaborne-cargo",
       "title": "糸以外の繊維工業品の海上出入貨物量",
       "sources": [
         {
@@ -11241,7 +11241,7 @@
     },
     {
       "metricKey": "paper-container-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:paper-container-manufacturing-employee-count",
       "title": "紙製容器製造業の従業者数",
       "sources": [
         {
@@ -11659,7 +11659,7 @@
     },
     {
       "metricKey": "pension-recipient-household-rate",
-      "pageId": null,
+      "pageId": "ranking:pension-recipient-household-rate",
       "title": "年金を受け取る人がいる世帯の割合",
       "sources": [
         {
@@ -11879,7 +11879,7 @@
     },
     {
       "metricKey": "pharmaceutical-factory-employee-count",
-      "pageId": null,
+      "pageId": "ranking:pharmaceutical-factory-employee-count",
       "title": "医薬品製造所の従業者数",
       "sources": [
         {
@@ -11917,7 +11917,7 @@
     },
     {
       "metricKey": "pickpocketing-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:pickpocketing-clearance-count",
       "title": "すりの検挙件数",
       "sources": [
         {
@@ -11953,7 +11953,7 @@
     },
     {
       "metricKey": "pollution-complaints-caused-by-incinerator-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-caused-by-incinerator-count",
       "title": "焼却施設が原因の公害苦情の件数",
       "sources": [
         {
@@ -12191,7 +12191,7 @@
     },
     {
       "metricKey": "pref-tax-uncollectible-written-off",
-      "pageId": null,
+      "pageId": "ranking:pref-tax-uncollectible-written-off",
       "title": "徴収できないと確定した県税の額（不納欠損額）",
       "sources": [
         {
@@ -12257,7 +12257,7 @@
     },
     {
       "metricKey": "preschool-child-household-income-under-5m-yen-rate",
-      "pageId": null,
+      "pageId": "ranking:preschool-child-household-income-under-5m-yen-rate",
       "title": "世帯年収500万円未満の子育て世帯の割合(6歳未満)",
       "sources": [
         {
@@ -12427,7 +12427,7 @@
     },
     {
       "metricKey": "private-outdoor-tennis-court-count",
-      "pageId": null,
+      "pageId": "ranking:private-outdoor-tennis-court-count",
       "title": "民間の屋外テニスコートの数",
       "sources": [
         {

@@ -312,7 +312,7 @@
     },
     {
       "metricKey": "broiler-count-distribution-survey",
-      "pageId": null,
+      "pageId": "ranking:broiler-count-distribution-survey",
       "title": "ブロイラーの飼養羽数",
       "sources": [
         {
@@ -1974,7 +1974,7 @@
     },
     {
       "metricKey": "egg-poultry-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:egg-poultry-store-floor-area",
       "title": "卵・鶏肉の専門店の売場面積",
       "sources": [
         {
@@ -2079,7 +2079,7 @@
     },
     {
       "metricKey": "elementary-school-under-100-students-share",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-under-100-students-share",
       "title": "児童100人未満の公立小学校の割合",
       "sources": [
         {
@@ -3055,7 +3055,7 @@
     },
     {
       "metricKey": "fabricated-metal-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:fabricated-metal-manufacturing-capital-investment",
       "title": "金属製品製造業の設備投資額",
       "sources": [
         {
@@ -3500,7 +3500,7 @@
     },
     {
       "metricKey": "farm-restaurant-large-sales-share",
-      "pageId": null,
+      "pageId": "ranking:farm-restaurant-large-sales-share",
       "title": "年間売上5,000万円以上の農家レストランの割合",
       "sources": [
         {
@@ -3735,7 +3735,7 @@
     },
     {
       "metricKey": "farm-road-bridge-count",
-      "pageId": null,
+      "pageId": "ranking:farm-road-bridge-count",
       "title": "農道にかかる橋の数",
       "sources": [
         {
@@ -3930,7 +3930,7 @@
     },
     {
       "metricKey": "farmland-bank-lease-to-individual-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-bank-lease-to-individual-area",
       "title": "農地バンクから個人が借りた農地の面積",
       "sources": [
         {
@@ -4163,7 +4163,7 @@
     },
     {
       "metricKey": "fishery-main-octopus-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-main-octopus-entity-count",
       "title": "たこ類で最も稼ぐ漁業経営体数",
       "sources": [
         {
@@ -4230,7 +4230,7 @@
     },
     {
       "metricKey": "fishery-method-catch-coastal-squid-jigging",
-      "pageId": null,
+      "pageId": "ranking:fishery-method-catch-coastal-squid-jigging",
       "title": "沿岸いか釣漁業の漁獲量",
       "sources": [
         {
@@ -4455,7 +4455,7 @@
     },
     {
       "metricKey": "fishmonger-establishments",
-      "pageId": null,
+      "pageId": "ranking:fishmonger-establishments",
       "title": "鮮魚店の数",
       "sources": [
         {
@@ -4655,7 +4655,7 @@
     },
     {
       "metricKey": "food-poisoning-campylobacter-incident-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-campylobacter-incident-count",
       "title": "カンピロバクターによる食中毒の件数",
       "sources": [
         {
@@ -4691,7 +4691,7 @@
     },
     {
       "metricKey": "foreign-population-ukraine",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-ukraine",
       "title": "外国人人口",
       "sources": [
         {
@@ -4729,7 +4729,7 @@
     },
     {
       "metricKey": "game-facility-operating-days",
-      "pageId": null,
+      "pageId": "ranking:game-facility-operating-days",
       "title": "ジビエ処理施設の年間稼働日数",
       "sources": [
         {
@@ -4926,7 +4926,7 @@
     },
     {
       "metricKey": "garden-hose-price",
-      "pageId": null,
+      "pageId": "ranking:garden-hose-price",
       "title": "散水ホースの価格",
       "sources": [
         {
@@ -4965,7 +4965,7 @@
     },
     {
       "metricKey": "general-workers-age-55-over-upto2019",
-      "pageId": null,
+      "pageId": "ranking:general-workers-age-55-over-upto2019",
       "title": "一般労働者数",
       "sources": [
         {
@@ -5031,7 +5031,7 @@
     },
     {
       "metricKey": "hamburger-price",
-      "pageId": null,
+      "pageId": "ranking:hamburger-price",
       "title": "ハンバーガーの価格",
       "sources": [
         {
@@ -5535,7 +5535,7 @@
     },
     {
       "metricKey": "hobby-participation-rate-driving",
-      "pageId": null,
+      "pageId": "ranking:hobby-participation-rate-driving",
       "title": "趣味でドライブをする人の割合",
       "sources": [
         {
@@ -5662,7 +5662,7 @@
     },
     {
       "metricKey": "illegal-dumping-complaints-scrap-metal-count",
-      "pageId": null,
+      "pageId": "ranking:illegal-dumping-complaints-scrap-metal-count",
       "title": "金属くずの不法投棄の苦情件数",
       "sources": [
         {
@@ -5696,7 +5696,7 @@
     },
     {
       "metricKey": "import-container-throughput",
-      "pageId": null,
+      "pageId": "ranking:import-container-throughput",
       "title": "輸入コンテナの取扱個数",
       "sources": [
         {
@@ -5732,7 +5732,7 @@
     },
     {
       "metricKey": "industrial-water-recycled",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-recycled",
       "title": "工場で繰り返し使う水の量",
       "sources": [
         {
@@ -5943,7 +5943,7 @@
     },
     {
       "metricKey": "industry-electronic-parts-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-electronic-parts-scheduled-earnings",
       "title": "電子部品・電子回路製造業の月給（残業代を除く）",
       "sources": [
         {
@@ -6258,7 +6258,7 @@
     },
     {
       "metricKey": "interprefecture-movers-in-foreign",
-      "pageId": null,
+      "pageId": "ranking:interprefecture-movers-in-foreign",
       "title": "県外から転入した外国人の数",
       "sources": [
         {
@@ -6298,7 +6298,7 @@
     },
     {
       "metricKey": "iyokan-citrus-price",
-      "pageId": null,
+      "pageId": "ranking:iyokan-citrus-price",
       "title": "いよかんの価格",
       "sources": [
         {
@@ -6337,7 +6337,7 @@
     },
     {
       "metricKey": "judicial-scrivener-office-workers",
-      "pageId": null,
+      "pageId": "ranking:judicial-scrivener-office-workers",
       "title": "司法書士・土地家屋調査士などの事務所で働く人の数",
       "sources": [
         {
@@ -6503,7 +6503,7 @@
     },
     {
       "metricKey": "kiwifruit-bearing-tree-area",
-      "pageId": null,
+      "pageId": "ranking:kiwifruit-bearing-tree-area",
       "title": "キウイフルーツの結果樹面積",
       "sources": [
         {
@@ -6602,7 +6602,7 @@
     },
     {
       "metricKey": "lifelong-learning-center-class-participants",
-      "pageId": null,
+      "pageId": "ranking:lifelong-learning-center-class-participants",
       "title": "生涯学習センターの学級・講座の受講者数",
       "sources": [
         {
@@ -6684,7 +6684,7 @@
     },
     {
       "metricKey": "lifelong-learning-center-leader-training-participants",
-      "pageId": null,
+      "pageId": "ranking:lifelong-learning-center-leader-training-participants",
       "title": "生涯学習センターの指導者研修の参加者数",
       "sources": [
         {
@@ -7134,7 +7134,7 @@
     },
     {
       "metricKey": "miscellaneous-paper-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:miscellaneous-paper-producer-establishment-count",
       "title": "加工用の原紙など雑種紙の生産事業所数",
       "sources": [
         {
@@ -7599,7 +7599,7 @@
     },
     {
       "metricKey": "monthly-spending-confectionery-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-confectionery-nsfie",
       "title": "お菓子への支出額",
       "sources": [
         {
@@ -7772,7 +7772,7 @@
     },
     {
       "metricKey": "national-forest-recreation-forest-area",
-      "pageId": null,
+      "pageId": "ranking:national-forest-recreation-forest-area",
       "title": "国有林にあるレクリエーションの森の面積",
       "sources": [
         {
@@ -8054,7 +8054,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-petroleum-products",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-petroleum-products",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -8118,7 +8118,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-private-rental-households",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-private-rental-households",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -8200,7 +8200,7 @@
     },
     {
       "metricKey": "newspaper-agency-workers",
-      "pageId": null,
+      "pageId": "ranking:newspaper-agency-workers",
       "title": "新聞販売店で働く人の数",
       "sources": [
         {
@@ -8305,7 +8305,7 @@
     },
     {
       "metricKey": "non-residential-property-leasing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:non-residential-property-leasing-establishment-count",
       "title": "貸事務所・土地賃貸などの不動産賃貸業の事業所数",
       "sources": [
         {
@@ -8723,7 +8723,7 @@
     },
     {
       "metricKey": "online-purchase-tickets-rate",
-      "pageId": null,
+      "pageId": "ranking:online-purchase-tickets-rate",
       "title": "ネットでチケットや金券を買う人の割合",
       "sources": [
         {
@@ -8840,7 +8840,7 @@
     },
     {
       "metricKey": "out-of-prefecture-head-office-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:out-of-prefecture-head-office-establishment-share",
       "title": "県外に本社がある事業所の割合",
       "sources": [
         {
@@ -8977,7 +8977,7 @@
     },
     {
       "metricKey": "overseas-travel-participation-rate-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:overseas-travel-participation-rate-age-15-over-female",
       "title": "海外旅行行動者率",
       "sources": [
         {
@@ -9009,7 +9009,7 @@
     },
     {
       "metricKey": "overtime-hours-worked-male",
-      "pageId": null,
+      "pageId": "ranking:overtime-hours-worked-male",
       "title": "超過実労働時間数",
       "sources": [
         {
@@ -9041,7 +9041,7 @@
     },
     {
       "metricKey": "personal-goods-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:personal-goods-wholesale-sales",
       "title": "寝具・靴・かばんなど身の回り品の卸売の年間販売額",
       "sources": [
         {
@@ -9215,7 +9215,7 @@
     },
     {
       "metricKey": "pollution-complaints-household-waste-dumping-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-household-waste-dumping-count",
       "title": "生活ごみの投棄の苦情件数",
       "sources": [
         {
@@ -9280,7 +9280,7 @@
     },
     {
       "metricKey": "poor-vision-symptom-person-count",
-      "pageId": null,
+      "pageId": "ranking:poor-vision-symptom-person-count",
       "title": "物の見づらさの自覚症状がある人の数",
       "sources": [
         {
@@ -9648,7 +9648,7 @@
     },
     {
       "metricKey": "precious-metal-jewelry-maker-workers",
-      "pageId": null,
+      "pageId": "ranking:precious-metal-jewelry-maker-workers",
       "title": "貴金属・宝石製品の製造所で働く人の数",
       "sources": [
         {
@@ -9896,7 +9896,7 @@
     },
     {
       "metricKey": "precision-machinery-repair-sales",
-      "pageId": null,
+      "pageId": "ranking:precision-machinery-repair-sales",
       "title": "精密機械の修理の年間売上高",
       "sources": [
         {
@@ -10090,7 +10090,7 @@
     },
     {
       "metricKey": "pref-inhabitant-tax-individual-income-levy",
-      "pageId": null,
+      "pageId": "ranking:pref-inhabitant-tax-individual-income-levy",
       "title": "個人県民税の所得割収入額",
       "sources": [
         {
@@ -10757,7 +10757,7 @@
     },
     {
       "metricKey": "private-gymnasium-users",
-      "pageId": null,
+      "pageId": "ranking:private-gymnasium-users",
       "title": "民営の体育館の利用者数",
       "sources": [
         {

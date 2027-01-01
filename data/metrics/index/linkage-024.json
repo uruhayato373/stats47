@@ -2010,7 +2010,7 @@
     },
     {
       "metricKey": "deaths-age-0-4-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-0-4-female",
       "title": "死亡数",
       "sources": [
         {
@@ -2042,7 +2042,7 @@
     },
     {
       "metricKey": "deaths-age-45-49-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-45-49-male",
       "title": "死亡数",
       "sources": [
         {
@@ -2449,7 +2449,7 @@
     },
     {
       "metricKey": "education-attainment-graduates-total-female",
-      "pageId": null,
+      "pageId": "ranking:education-attainment-graduates-total-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -2526,7 +2526,7 @@
     },
     {
       "metricKey": "education-culture-sports-fund-balance-prefecture",
-      "pageId": null,
+      "pageId": "ranking:education-culture-sports-fund-balance-prefecture",
       "title": "教育・文化・スポーツの基金残高",
       "sources": [
         {
@@ -2562,7 +2562,7 @@
     },
     {
       "metricKey": "elderly-toilet-work-owner-home-rate",
-      "pageId": null,
+      "pageId": "ranking:elderly-toilet-work-owner-home-rate",
       "title": "高齢者向けにトイレを工事した持ち家の割合",
       "sources": [
         {
@@ -2797,7 +2797,7 @@
     },
     {
       "metricKey": "employed-persons-eating-lodging-upto2005-female",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-eating-lodging-upto2005-female",
       "title": "就業者数",
       "sources": [
         {
@@ -2962,7 +2962,7 @@
     },
     {
       "metricKey": "employed-persons-unclassifiable-upto2005-female",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-unclassifiable-upto2005-female",
       "title": "就業者数",
       "sources": [
         {
@@ -3026,7 +3026,7 @@
     },
     {
       "metricKey": "environment-conservation-fund-balance-prefecture",
-      "pageId": null,
+      "pageId": "ranking:environment-conservation-fund-balance-prefecture",
       "title": "環境保全の基金残高",
       "sources": [
         {
@@ -3062,7 +3062,7 @@
     },
     {
       "metricKey": "factory-type-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:factory-type-establishment-share",
       "title": "工場・作業所にあたる事業所の割合",
       "sources": [
         {
@@ -3193,7 +3193,7 @@
     },
     {
       "metricKey": "farm-household-member-child-share",
-      "pageId": null,
+      "pageId": "ranking:farm-household-member-child-share",
       "title": "農業を営む世帯の14歳以下の割合",
       "sources": [
         {
@@ -3313,7 +3313,7 @@
     },
     {
       "metricKey": "fishery-shellfish-seaweed-gathering-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-shellfish-seaweed-gathering-entity-count",
       "title": "貝や海藻を採る漁を営む経営体数",
       "sources": [
         {
@@ -3422,7 +3422,7 @@
     },
     {
       "metricKey": "fittings-store-sales",
-      "pageId": null,
+      "pageId": "ranking:fittings-store-sales",
       "title": "建具店の年間販売額",
       "sources": [
         {
@@ -3527,7 +3527,7 @@
     },
     {
       "metricKey": "food-poisoning-bacterial-incident-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-bacterial-incident-count",
       "title": "細菌による食中毒の件数",
       "sources": [
         {
@@ -3563,7 +3563,7 @@
     },
     {
       "metricKey": "food-processing-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:food-processing-researcher-count",
       "title": "食品の加工と流通を専門とする研究者数",
       "sources": [
         {
@@ -3760,7 +3760,7 @@
     },
     {
       "metricKey": "forestry-cooperative-marketing-sales-value",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-marketing-sales-value",
       "title": "森林組合が販売した木材やしいたけなどの金額",
       "sources": [
         {
@@ -3941,7 +3941,7 @@
     },
     {
       "metricKey": "forestry-cooperative-planting-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-planting-area",
       "title": "森林組合の植林面積",
       "sources": [
         {
@@ -4121,7 +4121,7 @@
     },
     {
       "metricKey": "forestry-entity-corporation-share",
-      "pageId": null,
+      "pageId": "ranking:forestry-entity-corporation-share",
       "title": "林業経営体のうち法人の割合",
       "sources": [
         {
@@ -4209,7 +4209,7 @@
     },
     {
       "metricKey": "forestry-entity-outsourced-forest-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-entity-outsourced-forest-area",
       "title": "作業や管理を人に任せている山林の面積",
       "sources": [
         {
@@ -4279,7 +4279,7 @@
     },
     {
       "metricKey": "fresh-sweets-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:fresh-sweets-maker-establishments",
       "title": "和菓子・洋菓子など生菓子の製造所の数",
       "sources": [
         {
@@ -4340,7 +4340,7 @@
     },
     {
       "metricKey": "game-facility-waste-volume",
-      "pageId": null,
+      "pageId": "ranking:game-facility-waste-volume",
       "title": "ジビエ処理施設の廃棄物の量",
       "sources": [
         {
@@ -4572,7 +4572,7 @@
     },
     {
       "metricKey": "general-sports-facility-establishments",
-      "pageId": null,
+      "pageId": "ranking:general-sports-facility-establishments",
       "title": "屋内練習場・プールなどのスポーツ施設（体育館やゴルフ場などを除く）の数",
       "sources": [
         {
@@ -4938,7 +4938,7 @@
     },
     {
       "metricKey": "heavy-oil-tank-truck-count",
-      "pageId": null,
+      "pageId": "ranking:heavy-oil-tank-truck-count",
       "title": "重油などを運ぶタンクローリーの台数",
       "sources": [
         {
@@ -5130,7 +5130,7 @@
     },
     {
       "metricKey": "homeownership-rate-income-under-3m",
-      "pageId": null,
+      "pageId": "ranking:homeownership-rate-income-under-3m",
       "title": "年収300万円未満の世帯の持ち家率",
       "sources": [
         {
@@ -5289,7 +5289,7 @@
     },
     {
       "metricKey": "hospital-sunday-morning-open-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-sunday-morning-open-rate",
       "title": "日曜の午前に診療する病院の割合",
       "sources": [
         {
@@ -5550,7 +5550,7 @@
     },
     {
       "metricKey": "individual-client-building-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:individual-client-building-floor-area-starts",
       "title": "個人が建築主の建物の着工床面積",
       "sources": [
         {
@@ -5611,7 +5611,7 @@
     },
     {
       "metricKey": "industry-utilities-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-utilities-scheduled-earnings",
       "title": "電気・ガス・水道業の月給（残業代を除く）",
       "sources": [
         {
@@ -5700,7 +5700,7 @@
     },
     {
       "metricKey": "information-providing-service-employees",
-      "pageId": null,
+      "pageId": "ranking:information-providing-service-employees",
       "title": "データベースなどの情報提供サービス業の従業者数",
       "sources": [
         {
@@ -5792,7 +5792,7 @@
     },
     {
       "metricKey": "inland-water-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:inland-water-researcher-count",
       "title": "河川や湖の水産を担当する公設試験場の研究者数",
       "sources": [
         {
@@ -5989,7 +5989,7 @@
     },
     {
       "metricKey": "ja-country-elevator-count",
-      "pageId": null,
+      "pageId": "ranking:ja-country-elevator-count",
       "title": "農協のカントリーエレベーターの数",
       "sources": [
         {
@@ -6476,7 +6476,7 @@
     },
     {
       "metricKey": "leisure-support-business-sales",
-      "pageId": null,
+      "pageId": "ranking:leisure-support-business-sales",
       "title": "プレイガイドなど娯楽を支えるサービス業の年間売上高",
       "sources": [
         {
@@ -6610,7 +6610,7 @@
     },
     {
       "metricKey": "livestock-carcass-weight",
-      "pageId": null,
+      "pageId": "ranking:livestock-carcass-weight",
       "title": "家畜の死体の量",
       "sources": [
         {
@@ -6642,7 +6642,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-beef-cattle-death-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-beef-cattle-death-payout-amount",
       "title": "肉用牛の死亡などに支払われた家畜共済の共済金",
       "sources": [
         {
@@ -6716,7 +6716,7 @@
     },
     {
       "metricKey": "loose-leaf-lettuce-planted-area",
-      "pageId": null,
+      "pageId": "ranking:loose-leaf-lettuce-planted-area",
       "title": "玉にならないレタスの作付面積",
       "sources": [
         {
@@ -6750,7 +6750,7 @@
     },
     {
       "metricKey": "manufacturing-depreciation",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-depreciation",
       "title": "製造業の減価償却額",
       "sources": [
         {
@@ -7195,7 +7195,7 @@
     },
     {
       "metricKey": "manufacturing-work-in-process-inventory",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-work-in-process-inventory",
       "title": "製造業の半製品・仕掛品の在庫額",
       "sources": [
         {
@@ -7779,7 +7779,7 @@
     },
     {
       "metricKey": "masonry-tile-contractor-workers",
-      "pageId": null,
+      "pageId": "ranking:masonry-tile-contractor-workers",
       "title": "石工・タイル・ブロック工事の業者で働く人の数",
       "sources": [
         {
@@ -7945,7 +7945,7 @@
     },
     {
       "metricKey": "metal-construction-product-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:metal-construction-product-manufacturing-industry-employee-count",
       "title": "建設用金属製品製造業の従業者数",
       "sources": [
         {
@@ -8399,7 +8399,7 @@
     },
     {
       "metricKey": "mixed-use-residential-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:mixed-use-residential-floor-area-starts",
       "title": "住まいと事業所を兼ねる建物の着工床面積",
       "sources": [
         {
@@ -8846,7 +8846,7 @@
     },
     {
       "metricKey": "non-regular-average-weekly-working-hours",
-      "pageId": null,
+      "pageId": "ranking:non-regular-average-weekly-working-hours",
       "title": "非正規雇用の1週間の平均労働時間",
       "sources": [
         {
@@ -8888,7 +8888,7 @@
     },
     {
       "metricKey": "non-residential-burglary-clearance-rate",
-      "pageId": null,
+      "pageId": "ranking:non-residential-burglary-clearance-rate",
       "title": "住宅以外への侵入盗の検挙率",
       "sources": [
         {
@@ -8922,7 +8922,7 @@
     },
     {
       "metricKey": "non-workers-housework-female",
-      "pageId": null,
+      "pageId": "ranking:non-workers-housework-female",
       "title": "女性の無業者数・家事をしている者",
       "sources": [
         {
@@ -8954,7 +8954,7 @@
     },
     {
       "metricKey": "norimaki-dish-price",
-      "pageId": null,
+      "pageId": "ranking:norimaki-dish-price",
       "title": "のり巻きの価格",
       "sources": [
         {
@@ -9449,7 +9449,7 @@
     },
     {
       "metricKey": "paint-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:paint-wholesale-sales",
       "title": "塗料の卸売の年間販売額",
       "sources": [
         {
@@ -9554,7 +9554,7 @@
     },
     {
       "metricKey": "painting-works-contractor-completed-construction",
-      "pageId": null,
+      "pageId": "ranking:painting-works-contractor-completed-construction",
       "title": "塗装工事業の完成工事高",
       "sources": [
         {
@@ -9858,7 +9858,7 @@
     },
     {
       "metricKey": "part-time-worker-monthly-working-days",
-      "pageId": null,
+      "pageId": "ranking:part-time-worker-monthly-working-days",
       "title": "パートタイム労働者の月の出勤日数",
       "sources": [
         {
@@ -9926,7 +9926,7 @@
     },
     {
       "metricKey": "paving-work-employee-count",
-      "pageId": null,
+      "pageId": "ranking:paving-work-employee-count",
       "title": "舗装工事業の従業者数",
       "sources": [
         {
@@ -10387,7 +10387,7 @@
     },
     {
       "metricKey": "plywood-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:plywood-shipment-value",
       "title": "普通合板の出荷額",
       "sources": [
         {
@@ -10852,7 +10852,7 @@
     },
     {
       "metricKey": "pollution-complaints-caused-by-construction-work-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-caused-by-construction-work-count",
       "title": "工事・建設作業が原因の公害苦情の件数",
       "sources": [
         {
@@ -11251,7 +11251,7 @@
     },
     {
       "metricKey": "port-cargo-handler-annual-income",
-      "pageId": null,
+      "pageId": "ranking:port-cargo-handler-annual-income",
       "title": "港湾荷役（船内・沿岸の荷役）の平均年収",
       "sources": [
         {
@@ -11374,7 +11374,7 @@
     },
     {
       "metricKey": "pref-athletics-stadium-running-cost",
-      "pageId": null,
+      "pageId": "ranking:pref-athletics-stadium-running-cost",
       "title": "県立陸上競技場の運営費",
       "sources": [
         {
@@ -11410,7 +11410,7 @@
     },
     {
       "metricKey": "pref-tobacco-tax-revenue",
-      "pageId": null,
+      "pageId": "ranking:pref-tobacco-tax-revenue",
       "title": "県たばこ税の収入額",
       "sources": [
         {
@@ -11491,7 +11491,7 @@
     },
     {
       "metricKey": "processed-foam-frp-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:processed-foam-frp-shipment-value",
       "title": "発泡・強化プラスチックの加工品の出荷額",
       "sources": [
         {

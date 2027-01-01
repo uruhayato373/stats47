@@ -3242,7 +3242,7 @@
     },
     {
       "metricKey": "education-board-meeting-count",
-      "pageId": null,
+      "pageId": "ranking:education-board-meeting-count",
       "title": "教育委員会の集会や行事の開催件数",
       "sources": [
         {
@@ -3353,7 +3353,7 @@
     },
     {
       "metricKey": "education-expenditure-local-bond-share",
-      "pageId": null,
+      "pageId": "ranking:education-expenditure-local-bond-share",
       "title": "地方の教育費に占める借金（地方債）の割合",
       "sources": [
         {
@@ -3608,7 +3608,7 @@
     },
     {
       "metricKey": "employment-rate-15plus",
-      "pageId": null,
+      "pageId": "ranking:employment-rate-15plus",
       "title": "働いている人の割合",
       "sources": [
         {
@@ -3915,7 +3915,7 @@
     },
     {
       "metricKey": "factory-ict-income",
-      "pageId": null,
+      "pageId": "ranking:factory-ict-income",
       "title": "工場の情報通信業の収入",
       "sources": [
         {
@@ -4201,7 +4201,7 @@
     },
     {
       "metricKey": "female-employment-rate-15plus",
-      "pageId": null,
+      "pageId": "ranking:female-employment-rate-15plus",
       "title": "女性の働いている割合(有業率)",
       "sources": [
         {
@@ -4508,7 +4508,7 @@
     },
     {
       "metricKey": "female-share-of-private-establishment-workers",
-      "pageId": null,
+      "pageId": "ranking:female-share-of-private-establishment-workers",
       "title": "民営事業所で働く人に占める女性の割合",
       "sources": [
         {
@@ -4771,7 +4771,7 @@
     },
     {
       "metricKey": "fertilizer-feed-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:fertilizer-feed-retail-goods-seller-count",
       "title": "肥料・飼料を売る店の数",
       "sources": [
         {
@@ -4926,7 +4926,7 @@
     },
     {
       "metricKey": "fishery-cooperative-living-goods-supply-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-living-goods-supply-value",
       "title": "漁協の生活物資の供給高",
       "sources": [
         {
@@ -5061,7 +5061,7 @@
     },
     {
       "metricKey": "fishery-cooperative-sales-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-sales-value",
       "title": "漁協の水産物の販売取扱高",
       "sources": [
         {
@@ -5198,7 +5198,7 @@
     },
     {
       "metricKey": "flood-damage-houses",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-houses",
       "title": "水害による家屋の被害額",
       "sources": [
         {
@@ -5567,7 +5567,7 @@
     },
     {
       "metricKey": "gasoline-full-service-price",
-      "pageId": null,
+      "pageId": "ranking:gasoline-full-service-price",
       "title": "ガソリンの価格",
       "sources": [
         {
@@ -5742,7 +5742,7 @@
     },
     {
       "metricKey": "hardware-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:hardware-retail-item-sales",
       "title": "金物の小売販売額",
       "sources": [
         {
@@ -5866,7 +5866,7 @@
     },
     {
       "metricKey": "home-goods-supermarket-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:home-goods-supermarket-establishment-count",
       "title": "ホームセンターなど住関連の専門スーパーの事業所数",
       "sources": [
         {
@@ -5954,7 +5954,7 @@
     },
     {
       "metricKey": "hospital-scintigraphy-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-scintigraphy-patient-count",
       "title": "病院でRI検査（シンチグラム）を受けた患者数",
       "sources": [
         {
@@ -6135,7 +6135,7 @@
     },
     {
       "metricKey": "household-multiple-workers-rate",
-      "pageId": null,
+      "pageId": "ranking:household-multiple-workers-rate",
       "title": "2人以上が働いている世帯の割合",
       "sources": [
         {
@@ -6320,7 +6320,7 @@
     },
     {
       "metricKey": "hvac-home-appliance-part-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:hvac-home-appliance-part-shipment-value",
       "title": "空調・住宅関連機器の部分品の出荷額",
       "sources": [
         {
@@ -6785,7 +6785,7 @@
     },
     {
       "metricKey": "ice-cream-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:ice-cream-shipment-value",
       "title": "アイスクリームの出荷額",
       "sources": [
         {
@@ -7250,7 +7250,7 @@
     },
     {
       "metricKey": "imported-broccoli-1kg-price",
-      "pageId": null,
+      "pageId": "ranking:imported-broccoli-1kg-price",
       "title": "輸入ブロッコリーの価格",
       "sources": [
         {
@@ -7288,7 +7288,7 @@
     },
     {
       "metricKey": "infant-care-by-unlicensed-nursery-rate",
-      "pageId": null,
+      "pageId": "ranking:infant-care-by-unlicensed-nursery-rate",
       "title": "認可外の保育施設を利用する乳幼児の割合",
       "sources": [
         {
@@ -7552,7 +7552,7 @@
     },
     {
       "metricKey": "ja-farm-advisor-management-count",
-      "pageId": null,
+      "pageId": "ranking:ja-farm-advisor-management-count",
       "title": "農家の経営指導を担当する農協の営農指導員数",
       "sources": [
         {
@@ -7781,7 +7781,7 @@
     },
     {
       "metricKey": "ja-farm-product-export-value",
-      "pageId": null,
+      "pageId": "ranking:ja-farm-product-export-value",
       "title": "農協の農畜産物の輸出額",
       "sources": [
         {
@@ -7925,7 +7925,7 @@
     },
     {
       "metricKey": "japanese-pear-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:japanese-pear-yield-per-10a",
       "title": "日本なしの10a当たり収量",
       "sources": [
         {
@@ -8028,7 +8028,7 @@
     },
     {
       "metricKey": "japanese-turnip-price",
-      "pageId": null,
+      "pageId": "ranking:japanese-turnip-price",
       "title": "かぶの価格",
       "sources": [
         {
@@ -8067,7 +8067,7 @@
     },
     {
       "metricKey": "kawara-senbei-price",
-      "pageId": null,
+      "pageId": "ranking:kawara-senbei-price",
       "title": "瓦せんべいの価格",
       "sources": [
         {
@@ -8106,7 +8106,7 @@
     },
     {
       "metricKey": "kids-lunch-eating-out-price",
-      "pageId": null,
+      "pageId": "ranking:kids-lunch-eating-out-price",
       "title": "お子様ランチの価格",
       "sources": [
         {
@@ -8180,7 +8180,7 @@
     },
     {
       "metricKey": "kindergarten-teacher-leaver-under-30-rate",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-teacher-leaver-under-30-rate",
       "title": "幼稚園の離職教員に占める30歳未満の割合",
       "sources": [
         {
@@ -8366,7 +8366,7 @@
     },
     {
       "metricKey": "letter-paper-price",
-      "pageId": null,
+      "pageId": "ranking:letter-paper-price",
       "title": "便せんの価格",
       "sources": [
         {
@@ -8405,7 +8405,7 @@
     },
     {
       "metricKey": "linen-supply-establishments-census",
-      "pageId": null,
+      "pageId": "ranking:linen-supply-establishments-census",
       "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）の数",
       "sources": [
         {
@@ -8708,7 +8708,7 @@
     },
     {
       "metricKey": "liquid-seasoning-210g-price",
-      "pageId": null,
+      "pageId": "ranking:liquid-seasoning-210g-price",
       "title": "液体調味料の価格",
       "sources": [
         {
@@ -8746,7 +8746,7 @@
     },
     {
       "metricKey": "log-selling-forestry-entity-count",
-      "pageId": null,
+      "pageId": "ranking:log-selling-forestry-entity-count",
       "title": "丸太にして木を売った林業経営体の数",
       "sources": [
         {
@@ -8837,7 +8837,7 @@
     },
     {
       "metricKey": "low-elevation-10m-rural-settlement-share",
-      "pageId": null,
+      "pageId": "ranking:low-elevation-10m-rural-settlement-share",
       "title": "標高10m未満の低地にある農業集落の割合",
       "sources": [
         {
@@ -8877,7 +8877,7 @@
     },
     {
       "metricKey": "lpg-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:lpg-seaborne-cargo",
       "title": "液化石油ガス（LPG）の海上出入貨物量",
       "sources": [
         {
@@ -8973,7 +8973,7 @@
     },
     {
       "metricKey": "management-consulting-holding-employee-count",
-      "pageId": null,
+      "pageId": "ranking:management-consulting-holding-employee-count",
       "title": "経営コンサルタント会社と持株会社の従業者数",
       "sources": [
         {
@@ -9277,7 +9277,7 @@
     },
     {
       "metricKey": "measurement-certification-industry-part-time-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:measurement-certification-industry-part-time-worker-rate",
       "title": "計量証明・環境測定業で働く人のうちパート・アルバイトの割合",
       "sources": [
         {
@@ -9507,7 +9507,7 @@
     },
     {
       "metricKey": "metalworking-machinery-part-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:metalworking-machinery-part-shipment-value",
       "title": "金属加工機械の部分品の出荷額",
       "sources": [
         {
@@ -10265,7 +10265,7 @@
     },
     {
       "metricKey": "mouth-freshener-medicine-price",
-      "pageId": null,
+      "pageId": "ranking:mouth-freshener-medicine-price",
       "title": "口中清涼剤の価格",
       "sources": [
         {
@@ -10734,7 +10734,7 @@
     },
     {
       "metricKey": "overseas-travel-participation-rate-age-10-over-male",
-      "pageId": null,
+      "pageId": "ranking:overseas-travel-participation-rate-age-10-over-male",
       "title": "海外旅行行動者率",
       "sources": [
         {
@@ -10766,7 +10766,7 @@
     },
     {
       "metricKey": "painting-works-contractor-worker-count",
-      "pageId": null,
+      "pageId": "ranking:painting-works-contractor-worker-count",
       "title": "塗装工事業の業者で働く人の数",
       "sources": [
         {
@@ -11113,7 +11113,7 @@
     },
     {
       "metricKey": "passport-issuance-count-age-50s",
-      "pageId": null,
+      "pageId": "ranking:passport-issuance-count-age-50s",
       "title": "パスポートの発行数",
       "sources": [
         {
@@ -11266,7 +11266,7 @@
     },
     {
       "metricKey": "prefectural-solo-disaster-damage-site-count",
-      "pageId": null,
+      "pageId": "ranking:prefectural-solo-disaster-damage-site-count",
       "title": "国の補助なしで県が復旧する公共土木施設の被害箇所数",
       "sources": [
         {
@@ -11308,7 +11308,7 @@
     },
     {
       "metricKey": "prefecture-debt-service-ratio",
-      "pageId": null,
+      "pageId": "ranking:prefecture-debt-service-ratio",
       "title": "借金返済が財政に占める重さ（公債費比率）",
       "sources": [
         {
@@ -11379,7 +11379,7 @@
     },
     {
       "metricKey": "processed-meat-product-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:processed-meat-product-producer-establishment-count",
       "title": "肉製品（ハム・ソーセージなど）の生産事業所数",
       "sources": [
         {

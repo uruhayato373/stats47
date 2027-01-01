@@ -1967,7 +1967,7 @@
     },
     {
       "metricKey": "deaths-age-55-59-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-55-59-male",
       "title": "死亡数",
       "sources": [
         {
@@ -3043,7 +3043,7 @@
     },
     {
       "metricKey": "elementary-school-diet-and-nutrition-teachers",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-diet-and-nutrition-teachers",
       "title": "小学校の栄養教諭の数",
       "sources": [
         {
@@ -3332,7 +3332,7 @@
     },
     {
       "metricKey": "employees-temporary-employment-male",
-      "pageId": null,
+      "pageId": "ranking:employees-temporary-employment-male",
       "title": "雇用者数",
       "sources": [
         {
@@ -3791,7 +3791,7 @@
     },
     {
       "metricKey": "family-register-staff-count",
-      "pageId": null,
+      "pageId": "ranking:family-register-staff-count",
       "title": "戸籍事務を担当する職員の数",
       "sources": [
         {
@@ -3833,7 +3833,7 @@
     },
     {
       "metricKey": "female-side-job-rate",
-      "pageId": null,
+      "pageId": "ranking:female-side-job-rate",
       "title": "女性の副業率",
       "sources": [
         {
@@ -3996,7 +3996,7 @@
     },
     {
       "metricKey": "final-education-population-high-school-age-15-19-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-high-school-age-15-19-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -4131,7 +4131,7 @@
     },
     {
       "metricKey": "fishery-cooperative-ice-making-facility-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-ice-making-facility-count",
       "title": "漁協の製氷施設の数",
       "sources": [
         {
@@ -4267,7 +4267,7 @@
     },
     {
       "metricKey": "fishery-cooperative-young-employee-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-young-employee-share",
       "title": "漁協の職員に占める30歳未満の割合",
       "sources": [
         {
@@ -4372,7 +4372,7 @@
     },
     {
       "metricKey": "fishery-species-catch-bluefin-tuna",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-bluefin-tuna",
       "title": "クロマグロ漁獲量",
       "sources": [
         {
@@ -5281,7 +5281,7 @@
     },
     {
       "metricKey": "foreign-visitor-online-booking-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-online-booking-share",
       "title": "訪日外国人の訪問者のうちウェブで旅行を申し込んだ割合",
       "sources": [
         {
@@ -5323,7 +5323,7 @@
     },
     {
       "metricKey": "foreign-visitor-relative-home-stay-share",
-      "pageId": null,
+      "pageId": "ranking:foreign-visitor-relative-home-stay-share",
       "title": "訪日外国人の訪問者のうち親族・知人宅に泊まった割合",
       "sources": [
         {
@@ -6068,7 +6068,7 @@
     },
     {
       "metricKey": "forestry-cooperative-female-officer-share",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-female-officer-share",
       "title": "森林組合の役員に占める女性の割合",
       "sources": [
         {
@@ -7043,7 +7043,7 @@
     },
     {
       "metricKey": "hobby-participation-rate-mahjong",
-      "pageId": null,
+      "pageId": "ranking:hobby-participation-rate-mahjong",
       "title": "麻雀をする人の割合",
       "sources": [
         {
@@ -7131,7 +7131,7 @@
     },
     {
       "metricKey": "homeownership-rate-income-5m-7m",
-      "pageId": null,
+      "pageId": "ranking:homeownership-rate-income-5m-7m",
       "title": "年収500万〜700万円の世帯の持ち家率",
       "sources": [
         {
@@ -7394,7 +7394,7 @@
     },
     {
       "metricKey": "hospital-linac-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-linac-count",
       "title": "病院の放射線治療装置（リニアックなど）の台数",
       "sources": [
         {
@@ -8037,7 +8037,7 @@
     },
     {
       "metricKey": "industry-compound-services-scheduled-hours",
-      "pageId": null,
+      "pageId": "ranking:industry-compound-services-scheduled-hours",
       "title": "郵便局や協同組合の月の労働時間（残業を除く）",
       "sources": [
         {
@@ -8126,7 +8126,7 @@
     },
     {
       "metricKey": "job-change-seekers-male",
-      "pageId": null,
+      "pageId": "ranking:job-change-seekers-male",
       "title": "転職希望者数",
       "sources": [
         {
@@ -8158,7 +8158,7 @@
     },
     {
       "metricKey": "job-leavers-female",
-      "pageId": null,
+      "pageId": "ranking:job-leavers-female",
       "title": "女性の離職者数",
       "sources": [
         {
@@ -8457,7 +8457,7 @@
     },
     {
       "metricKey": "land-acquisition-area-from-national-government",
-      "pageId": null,
+      "pageId": "ranking:land-acquisition-area-from-national-government",
       "title": "国から取得した用地の面積",
       "sources": [
         {
@@ -8532,7 +8532,7 @@
     },
     {
       "metricKey": "livestock-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:livestock-expense-prefecture",
       "title": "畜産業費",
       "sources": [
         {
@@ -8570,7 +8570,7 @@
     },
     {
       "metricKey": "livestock-farming-industry-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:livestock-farming-industry-establishment-count",
       "title": "牛・豚・鶏などを飼う畜産業の事業所数",
       "sources": [
         {
@@ -8886,7 +8886,7 @@
     },
     {
       "metricKey": "machine-repair-worker-count",
-      "pageId": null,
+      "pageId": "ranking:machine-repair-worker-count",
       "title": "機械の整備・修理の仕事をする人の人数",
       "sources": [
         {
@@ -9417,7 +9417,7 @@
     },
     {
       "metricKey": "mobile-only-individual-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-only-individual-ownership-rate",
       "title": "パソコンを持たず携帯端末だけを持つ人の割合",
       "sources": [
         {
@@ -9457,7 +9457,7 @@
     },
     {
       "metricKey": "mobile-virus-anxiety-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-virus-anxiety-rate",
       "title": "スマホのウイルス感染が不安な人の割合",
       "sources": [
         {
@@ -9497,7 +9497,7 @@
     },
     {
       "metricKey": "national-commission-fees-prefecture",
-      "pageId": null,
+      "pageId": "ranking:national-commission-fees-prefecture",
       "title": "国庫委託金",
       "sources": [
         {
@@ -9533,7 +9533,7 @@
     },
     {
       "metricKey": "national-health-insurance-outpatient-neoplasm-cost-share",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-outpatient-neoplasm-cost-share",
       "title": "国保の通院医療費のうちがんなどの新生物の割合",
       "sources": [
         {
@@ -9578,7 +9578,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-clothing",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-clothing",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -9690,7 +9690,7 @@
     },
     {
       "metricKey": "non-wooden-building-contractor-workers",
-      "pageId": null,
+      "pageId": "ranking:non-wooden-building-contractor-workers",
       "title": "ビルなど木造以外の建築工事業者で働く人の数",
       "sources": [
         {
@@ -9938,7 +9938,7 @@
     },
     {
       "metricKey": "nonferrous-metal-smoke-facility-count",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-metal-smoke-facility-count",
       "title": "非鉄金属製造業のばい煙発生施設の数",
       "sources": [
         {
@@ -10097,7 +10097,7 @@
     },
     {
       "metricKey": "other-citrus-cultivated-area-census",
-      "pageId": null,
+      "pageId": "ranking:other-citrus-cultivated-area-census",
       "title": "温州みかん以外のかんきつの栽培面積",
       "sources": [
         {
@@ -10506,7 +10506,7 @@
     },
     {
       "metricKey": "pottery-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:pottery-maker-establishments",
       "title": "陶磁器の窯元・製造所の数",
       "sources": [
         {
@@ -10801,7 +10801,7 @@
     },
     {
       "metricKey": "production-machinery-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:production-machinery-manufacturing-capital-investment",
       "title": "生産用機械製造業の設備投資額",
       "sources": [
         {

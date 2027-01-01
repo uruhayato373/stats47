@@ -725,7 +725,7 @@
     },
     {
       "metricKey": "beef-dairy-breed-cattle-count",
-      "pageId": null,
+      "pageId": "ranking:beef-dairy-breed-cattle-count",
       "title": "肉用に飼う乳用種の牛の頭数",
       "sources": [
         {
@@ -3028,7 +3028,7 @@
     },
     {
       "metricKey": "deaths-age-80-84-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-80-84-male",
       "title": "死亡数",
       "sources": [
         {
@@ -3425,7 +3425,7 @@
     },
     {
       "metricKey": "electrical-equipment-repair-industry-sales-per-establishment",
-      "pageId": null,
+      "pageId": "ranking:electrical-equipment-repair-industry-sales-per-establishment",
       "title": "電気機器の修理業の1事業所当たりの年間売上高",
       "sources": [
         {
@@ -4241,7 +4241,7 @@
     },
     {
       "metricKey": "elementary-school-senior-and-advanced-skill-teachers",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-senior-and-advanced-skill-teachers",
       "title": "小学校の主幹教諭・指導教諭の数",
       "sources": [
         {
@@ -4635,7 +4635,7 @@
     },
     {
       "metricKey": "farmland-conversion-small-farm-facility-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-small-farm-facility-area",
       "title": "小さな農業用施設への農地転用面積",
       "sources": [
         {
@@ -4674,7 +4674,7 @@
     },
     {
       "metricKey": "ferry-borne-port-cargo",
-      "pageId": null,
+      "pageId": "ranking:ferry-borne-port-cargo",
       "title": "フェリーで運ばれる海上貨物の量",
       "sources": [
         {
@@ -4748,7 +4748,7 @@
     },
     {
       "metricKey": "final-education-population-university-age-20-29-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-university-age-20-29-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -4780,7 +4780,7 @@
     },
     {
       "metricKey": "fishery-production-cooperative-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-production-cooperative-count",
       "title": "漁業生産組合の数",
       "sources": [
         {
@@ -5227,7 +5227,7 @@
     },
     {
       "metricKey": "general-clerk-count",
-      "pageId": null,
+      "pageId": "ranking:general-clerk-count",
       "title": "一般事務員の人数",
       "sources": [
         {
@@ -5535,7 +5535,7 @@
     },
     {
       "metricKey": "governor-mayor-office-meeting-participants",
-      "pageId": null,
+      "pageId": "ranking:governor-mayor-office-meeting-participants",
       "title": "知事や市町村長の部局が主催する集会や行事の参加者数",
       "sources": [
         {
@@ -5629,7 +5629,7 @@
     },
     {
       "metricKey": "gravure-printed-matter-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:gravure-printed-matter-producer-establishment-count",
       "title": "グラビアなど凹版の印刷物の生産事業所数",
       "sources": [
         {
@@ -6010,7 +6010,7 @@
     },
     {
       "metricKey": "greengrocer-workers",
-      "pageId": null,
+      "pageId": "ranking:greengrocer-workers",
       "title": "八百屋で働く人の数",
       "sources": [
         {
@@ -6115,7 +6115,7 @@
     },
     {
       "metricKey": "greenhouse-vegetable-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-vegetable-farm-entity-count",
       "title": "ハウスや温室で野菜を作る農業経営体の数",
       "sources": [
         {
@@ -6246,7 +6246,7 @@
     },
     {
       "metricKey": "haberdashery-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:haberdashery-retail-goods-seller-count",
       "title": "帽子・ネクタイなどの洋品雑貨を売る店の数",
       "sources": [
         {
@@ -6815,7 +6815,7 @@
     },
     {
       "metricKey": "industry-information-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-information-scheduled-earnings",
       "title": "情報通信業の月給（残業代を除く）",
       "sources": [
         {
@@ -6904,7 +6904,7 @@
     },
     {
       "metricKey": "interactive-whiteboard-equipped-school-rate-all",
-      "pageId": null,
+      "pageId": "ranking:interactive-whiteboard-equipped-school-rate-all",
       "title": "電子黒板のある学校の割合",
       "sources": [
         {
@@ -6950,7 +6950,7 @@
     },
     {
       "metricKey": "iron-steel-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:iron-steel-seaborne-cargo",
       "title": "鉄鋼の海上出入貨物量",
       "sources": [
         {
@@ -6995,7 +6995,7 @@
     },
     {
       "metricKey": "ja-atm-count",
-      "pageId": null,
+      "pageId": "ranking:ja-atm-count",
       "title": "農協のATMの台数",
       "sources": [
         {
@@ -7218,7 +7218,7 @@
     },
     {
       "metricKey": "ja-deposit-balance",
-      "pageId": null,
+      "pageId": "ranking:ja-deposit-balance",
       "title": "農協の貯金残高",
       "sources": [
         {
@@ -7465,7 +7465,7 @@
     },
     {
       "metricKey": "junior-high-students-smartphone-3h-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:junior-high-students-smartphone-3h-plus-rate",
       "title": "スマホ・パソコンを1日3時間以上使う中学生の割合",
       "sources": [
         {
@@ -7516,7 +7516,7 @@
     },
     {
       "metricKey": "late-stage-elderly-inpatient-genitourinary-cost-share",
-      "pageId": null,
+      "pageId": "ranking:late-stage-elderly-inpatient-genitourinary-cost-share",
       "title": "後期高齢者の入院医療費のうち腎臓や尿路などの病気の割合",
       "sources": [
         {
@@ -7561,7 +7561,7 @@
     },
     {
       "metricKey": "leafy-nabana-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:leafy-nabana-harvest-volume",
       "title": "葉と茎を食べるなばなの収穫量",
       "sources": [
         {
@@ -7714,7 +7714,7 @@
     },
     {
       "metricKey": "library-email-magazine-information-rate",
-      "pageId": null,
+      "pageId": "ranking:library-email-magazine-information-rate",
       "title": "メールマガジンで情報を出す図書館の割合",
       "sources": [
         {
@@ -7754,7 +7754,7 @@
     },
     {
       "metricKey": "linen-supply-workers",
-      "pageId": null,
+      "pageId": "ranking:linen-supply-workers",
       "title": "リネンサプライ業（タオル・制服の貸し出し洗濯）で働く人の数",
       "sources": [
         {
@@ -8402,7 +8402,7 @@
     },
     {
       "metricKey": "manufacturing-cash-wages",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-cash-wages",
       "title": "製造業の現金給与総額",
       "sources": [
         {
@@ -8976,7 +8976,7 @@
     },
     {
       "metricKey": "medical-expense-per-day",
-      "pageId": null,
+      "pageId": "ranking:medical-expense-per-day",
       "title": "1日当たり医療費",
       "sources": [
         {
@@ -9010,7 +9010,7 @@
     },
     {
       "metricKey": "metal-ore-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:metal-ore-seaborne-cargo",
       "title": "金属鉱の海上出入貨物量",
       "sources": [
         {
@@ -9055,7 +9055,7 @@
     },
     {
       "metricKey": "mobile-phone-use-past-year-individual-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-phone-use-past-year-individual-rate",
       "title": "1年間に携帯電話を利用した人の割合",
       "sources": [
         {
@@ -9095,7 +9095,7 @@
     },
     {
       "metricKey": "monthly-spending-medicines-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-medicines-nsfie",
       "title": "医薬品への支出額",
       "sources": [
         {
@@ -9268,7 +9268,7 @@
     },
     {
       "metricKey": "monthly-spending-personal-effects-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-personal-effects-nsfie",
       "title": "かばんや時計などの身の回り品への支出額",
       "sources": [
         {
@@ -9441,7 +9441,7 @@
     },
     {
       "metricKey": "monthly-spending-rent-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-rent-nsfie",
       "title": "家賃・地代への支出額",
       "sources": [
         {
@@ -9639,7 +9639,7 @@
     },
     {
       "metricKey": "monthly-spending-tuition-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-tuition-nsfie",
       "title": "授業料などの学校教育費の支出額",
       "sources": [
         {
@@ -9812,7 +9812,7 @@
     },
     {
       "metricKey": "national-direct-project-contribution-prefecture",
-      "pageId": null,
+      "pageId": "ranking:national-direct-project-contribution-prefecture",
       "title": "国直轄事業負担金",
       "sources": [
         {
@@ -9850,7 +9850,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-interior-furnishings",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-interior-furnishings",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -9914,7 +9914,7 @@
     },
     {
       "metricKey": "natsumikan-orchard-area",
-      "pageId": null,
+      "pageId": "ranking:natsumikan-orchard-area",
       "title": "なつみかんの栽培面積",
       "sources": [
         {
@@ -10389,7 +10389,7 @@
     },
     {
       "metricKey": "non-refrigerated-warehousing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:non-refrigerated-warehousing-employee-count",
       "title": "倉庫業の従業者数",
       "sources": [
         {
@@ -11037,7 +11037,7 @@
     },
     {
       "metricKey": "occupation-group-managers-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:occupation-group-managers-scheduled-earnings",
       "title": "管理職の月給（残業代を除く）",
       "sources": [
         {
@@ -11122,7 +11122,7 @@
     },
     {
       "metricKey": "orchestra-dance-troupe-workers",
-      "pageId": null,
+      "pageId": "ranking:orchestra-dance-troupe-workers",
       "title": "楽団・舞踊団で働く人の数",
       "sources": [
         {
@@ -11348,7 +11348,7 @@
     },
     {
       "metricKey": "personal-computer-individual-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:personal-computer-individual-ownership-rate",
       "title": "パソコンを持つ人の割合",
       "sources": [
         {
@@ -11418,7 +11418,7 @@
     },
     {
       "metricKey": "poultry-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:poultry-researcher-count",
       "title": "鶏を担当する公設試験場の研究者数",
       "sources": [
         {
@@ -11615,7 +11615,7 @@
     },
     {
       "metricKey": "private-junior-college-home-economics-facility-fee",
-      "pageId": null,
+      "pageId": "ranking:private-junior-college-home-economics-facility-fee",
       "title": "私立短大の施設費",
       "sources": [
         {
@@ -11654,7 +11654,7 @@
     },
     {
       "metricKey": "production-forestry-cooperative-member-count",
-      "pageId": null,
+      "pageId": "ranking:production-forestry-cooperative-member-count",
       "title": "生産森林組合の組合員数",
       "sources": [
         {
@@ -11874,7 +11874,7 @@
     },
     {
       "metricKey": "production-forestry-cooperative-thinning-volume",
-      "pageId": null,
+      "pageId": "ranking:production-forestry-cooperative-thinning-volume",
       "title": "生産森林組合が間伐した木の量",
       "sources": [
         {

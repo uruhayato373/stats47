@@ -4056,7 +4056,7 @@
     },
     {
       "metricKey": "dairy-steer-shipment-count",
-      "pageId": null,
+      "pageId": "ranking:dairy-steer-shipment-count",
       "title": "乳用おす牛の出荷頭数",
       "sources": [
         {
@@ -4692,7 +4692,7 @@
     },
     {
       "metricKey": "education-consultation-staff-count",
-      "pageId": null,
+      "pageId": "ranking:education-consultation-staff-count",
       "title": "教育相談機関の教育相談員数",
       "sources": [
         {
@@ -4938,7 +4938,7 @@
     },
     {
       "metricKey": "employment-worker-dispatch-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:employment-worker-dispatch-establishment-count",
       "title": "職業紹介・労働者派遣業の事業所数",
       "sources": [
         {
@@ -5312,7 +5312,7 @@
     },
     {
       "metricKey": "farmland-act-lease-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-lease-count",
       "title": "農地法の許可で有償で貸し借りされた農地の件数",
       "sources": [
         {
@@ -5351,7 +5351,7 @@
     },
     {
       "metricKey": "farmland-owning-household-average-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-owning-household-average-area",
       "title": "農地を持つ世帯の1世帯当たり所有面積",
       "sources": [
         {
@@ -5387,7 +5387,7 @@
     },
     {
       "metricKey": "fever-symptom-person-count",
-      "pageId": null,
+      "pageId": "ranking:fever-symptom-person-count",
       "title": "熱の自覚症状がある人の数",
       "sources": [
         {
@@ -5627,7 +5627,7 @@
     },
     {
       "metricKey": "fishery-cooperative-employee-gender-pay-ratio",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-employee-gender-pay-ratio",
       "title": "漁協職員の男女の給与差（女性/男性）",
       "sources": [
         {
@@ -5702,7 +5702,7 @@
     },
     {
       "metricKey": "fishery-onshore-work-female-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-onshore-work-female-share",
       "title": "漁業の陸上作業で働く人に占める女性の割合",
       "sources": [
         {
@@ -5809,7 +5809,7 @@
     },
     {
       "metricKey": "forestry-entity-lent-forest-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-entity-lent-forest-area",
       "title": "林業経営体が貸している山林の面積",
       "sources": [
         {
@@ -6167,7 +6167,7 @@
     },
     {
       "metricKey": "furniture-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:furniture-maker-establishments",
       "title": "家具の製造所の数",
       "sources": [
         {
@@ -6415,7 +6415,7 @@
     },
     {
       "metricKey": "game-facility-wild-boar-meat-sales-value",
-      "pageId": null,
+      "pageId": "ranking:game-facility-wild-boar-meat-sales-value",
       "title": "イノシシ肉の販売金額",
       "sources": [
         {
@@ -6612,7 +6612,7 @@
     },
     {
       "metricKey": "general-valve-cock-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:general-valve-cock-producer-establishment-count",
       "title": "一般用のバルブ・コックの生産事業所数",
       "sources": [
         {
@@ -7400,7 +7400,7 @@
     },
     {
       "metricKey": "high-school-integrated-course-student-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-integrated-course-student-share",
       "title": "総合学科で学ぶ高校生の割合",
       "sources": [
         {
@@ -7667,7 +7667,7 @@
     },
     {
       "metricKey": "hobby-annual-days-photography",
-      "pageId": null,
+      "pageId": "ranking:hobby-annual-days-photography",
       "title": "写真を趣味にする人の撮影の年間日数",
       "sources": [
         {
@@ -8220,7 +8220,7 @@
     },
     {
       "metricKey": "hospital-holiday-morning-open-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-holiday-morning-open-rate",
       "title": "祝日の午前に診療する病院の割合",
       "sources": [
         {
@@ -8671,7 +8671,7 @@
     },
     {
       "metricKey": "illegal-dumping-complaints-kitchen-garbage-count",
-      "pageId": null,
+      "pageId": "ranking:illegal-dumping-complaints-kitchen-garbage-count",
       "title": "家庭の生ごみの不法投棄の苦情件数",
       "sources": [
         {
@@ -8705,7 +8705,7 @@
     },
     {
       "metricKey": "industrial-electrical-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:industrial-electrical-wholesale-sales",
       "title": "産業用の電気機器の卸売の年間販売額",
       "sources": [
         {
@@ -8884,7 +8884,7 @@
     },
     {
       "metricKey": "intra-prefecture-movers",
-      "pageId": null,
+      "pageId": "ranking:intra-prefecture-movers",
       "title": "県内のほかの市区町村へ引っ越した人の数",
       "sources": [
         {
@@ -9064,7 +9064,7 @@
     },
     {
       "metricKey": "ja-branch-office-count",
-      "pageId": null,
+      "pageId": "ranking:ja-branch-office-count",
       "title": "農協の支所・出張所数",
       "sources": [
         {
@@ -9285,7 +9285,7 @@
     },
     {
       "metricKey": "ja-certified-farmer-officer-share",
-      "pageId": null,
+      "pageId": "ranking:ja-certified-farmer-officer-share",
       "title": "農協の役員に占める認定農業者の割合",
       "sources": [
         {
@@ -9505,7 +9505,7 @@
     },
     {
       "metricKey": "ja-female-officer-share",
-      "pageId": null,
+      "pageId": "ranking:ja-female-officer-share",
       "title": "農協の役員に占める女性の割合",
       "sources": [
         {
@@ -9780,7 +9780,7 @@
     },
     {
       "metricKey": "ja-processed-product-sales",
-      "pageId": null,
+      "pageId": "ranking:ja-processed-product-sales",
       "title": "農協の加工事業の売上高",
       "sources": [
         {
@@ -10010,7 +10010,7 @@
     },
     {
       "metricKey": "junior-high-school-under-100-students-share",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-under-100-students-share",
       "title": "生徒100人未満の公立中学校の割合",
       "sources": [
         {
@@ -10328,7 +10328,7 @@
     },
     {
       "metricKey": "karaoke-box-sales",
-      "pageId": null,
+      "pageId": "ranking:karaoke-box-sales",
       "title": "カラオケボックスの年間売上高",
       "sources": [
         {
@@ -10414,7 +10414,7 @@
     },
     {
       "metricKey": "large-retail-department-store-employee-count",
-      "pageId": null,
+      "pageId": "ranking:large-retail-department-store-employee-count",
       "title": "百貨店で働く人の数",
       "sources": [
         {
@@ -10667,7 +10667,7 @@
     },
     {
       "metricKey": "library-child-registered-users",
-      "pageId": null,
+      "pageId": "ranking:library-child-registered-users",
       "title": "図書館の児童の登録者数",
       "sources": [
         {
@@ -10743,7 +10743,7 @@
     },
     {
       "metricKey": "library-evaluation-publication-rate",
-      "pageId": null,
+      "pageId": "ranking:library-evaluation-publication-rate",
       "title": "運営の評価結果を公表する図書館の割合",
       "sources": [
         {
@@ -11045,7 +11045,7 @@
     },
     {
       "metricKey": "manufacturing-establishments-20-29-employees",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-establishments-20-29-employees",
       "title": "従業者20〜29人の工場の数",
       "sources": [
         {
@@ -11490,7 +11490,7 @@
     },
     {
       "metricKey": "medical-education-nitrogen-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:medical-education-nitrogen-oxide-emissions",
       "title": "医療・教育・研究機関から出る窒素酸化物の量",
       "sources": [
         {
@@ -11524,7 +11524,7 @@
     },
     {
       "metricKey": "millwork-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:millwork-shipment-value",
       "title": "内装用の木材（造作材）の出荷額",
       "sources": [
         {
@@ -11968,7 +11968,7 @@
     },
     {
       "metricKey": "national-forest-growing-stock",
-      "pageId": null,
+      "pageId": "ranking:national-forest-growing-stock",
       "title": "国有林にある木の蓄積量",
       "sources": [
         {
@@ -12251,7 +12251,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-durable-goods",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-durable-goods",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -12321,7 +12321,7 @@
     },
     {
       "metricKey": "non-farm-household-abandoned-farmland-area",
-      "pageId": null,
+      "pageId": "ranking:non-farm-household-abandoned-farmland-area",
       "title": "非農家の耕作放棄地の面積",
       "sources": [
         {
@@ -12376,7 +12376,7 @@
     },
     {
       "metricKey": "nonferrous-casting-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-casting-establishment-count",
       "title": "非鉄金属の鋳物・鍛造品などの製造業の事業所数",
       "sources": [
         {
@@ -12788,7 +12788,7 @@
     },
     {
       "metricKey": "orchid-pot-output-value",
-      "pageId": null,
+      "pageId": "ranking:orchid-pot-output-value",
       "title": "鉢もののラン(洋ラン)の産出額",
       "sources": [
         {
@@ -13001,7 +13001,7 @@
     },
     {
       "metricKey": "outer-ear-disease-outpatient-count",
-      "pageId": null,
+      "pageId": "ranking:outer-ear-disease-outpatient-count",
       "title": "外耳の病気の外来患者数",
       "sources": [
         {
@@ -13194,7 +13194,7 @@
     },
     {
       "metricKey": "persimmon-nishimurawase-bearing-tree-area",
-      "pageId": null,
+      "pageId": "ranking:persimmon-nishimurawase-bearing-tree-area",
       "title": "西村早生(柿)の結果樹面積",
       "sources": [
         {
@@ -13228,7 +13228,7 @@
     },
     {
       "metricKey": "photo-print-shop-workers",
-      "pageId": null,
+      "pageId": "ranking:photo-print-shop-workers",
       "title": "写真プリント・現像の店で働く人の数",
       "sources": [
         {
@@ -13397,7 +13397,7 @@
     },
     {
       "metricKey": "pine-planted-forest-area",
-      "pageId": null,
+      "pageId": "ranking:pine-planted-forest-area",
       "title": "マツ類の人工林の面積",
       "sources": [
         {
@@ -13462,7 +13462,7 @@
     },
     {
       "metricKey": "pollution-complaints-from-public-service-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-from-public-service-count",
       "title": "公務が発生源の公害苦情の件数",
       "sources": [
         {
@@ -14035,7 +14035,7 @@
     },
     {
       "metricKey": "powder-metallurgy-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:powder-metallurgy-manufacturing-industry-employee-count",
       "title": "粉末冶金製品製造業の従業者数",
       "sources": [
         {
@@ -14517,7 +14517,7 @@
     },
     {
       "metricKey": "private-sports-foreign-language-sign-facility-count",
-      "pageId": null,
+      "pageId": "ranking:private-sports-foreign-language-sign-facility-count",
       "title": "外国人向けの表示がある民間スポーツ施設の数",
       "sources": [
         {

@@ -2218,7 +2218,7 @@
     },
     {
       "metricKey": "cineraria-potted-area",
-      "pageId": null,
+      "pageId": "ranking:cineraria-potted-area",
       "title": "シネラリア(鉢植え)の収穫面積",
       "sources": [
         {
@@ -3702,7 +3702,7 @@
     },
     {
       "metricKey": "deaths-age-40-44-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-40-44-male",
       "title": "死亡数",
       "sources": [
         {
@@ -4310,7 +4310,7 @@
     },
     {
       "metricKey": "eating-drinking-place-employee-count",
-      "pageId": null,
+      "pageId": "ranking:eating-drinking-place-employee-count",
       "title": "飲食店の従業者数",
       "sources": [
         {
@@ -4702,7 +4702,7 @@
     },
     {
       "metricKey": "electric-fan-price",
-      "pageId": null,
+      "pageId": "ranking:electric-fan-price",
       "title": "扇風機の価格",
       "sources": [
         {
@@ -4741,7 +4741,7 @@
     },
     {
       "metricKey": "electrical-machinery-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:electrical-machinery-manufacturing-capital-investment",
       "title": "電気機械製造業の設備投資額",
       "sources": [
         {
@@ -5186,7 +5186,7 @@
     },
     {
       "metricKey": "electrical-plastic-part-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:electrical-plastic-part-manufacturing-industry-employee-count",
       "title": "電気機器用プラスチック製品製造業の従業者数",
       "sources": [
         {
@@ -5654,7 +5654,7 @@
     },
     {
       "metricKey": "factory-planned-building-area",
-      "pageId": null,
+      "pageId": "ranking:factory-planned-building-area",
       "title": "新しく立地する工場の建築予定面積",
       "sources": [
         {
@@ -5688,7 +5688,7 @@
     },
     {
       "metricKey": "farm-entity-stock-company-count",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-stock-company-count",
       "title": "株式会社の農業経営体の数",
       "sources": [
         {
@@ -5808,7 +5808,7 @@
     },
     {
       "metricKey": "farm-household-successor-average-age",
-      "pageId": null,
+      "pageId": "ranking:farm-household-successor-average-age",
       "title": "農家の同居後継ぎの平均年齢",
       "sources": [
         {
@@ -5917,7 +5917,7 @@
     },
     {
       "metricKey": "female-regular-employee-share",
-      "pageId": null,
+      "pageId": "ranking:female-regular-employee-share",
       "title": "正社員に占める女性の割合",
       "sources": [
         {
@@ -6189,7 +6189,7 @@
     },
     {
       "metricKey": "firearms-and-swords-suspect-received-count",
-      "pageId": null,
+      "pageId": "ranking:firearms-and-swords-suspect-received-count",
       "title": "銃刀法違反で検察が受理した人員",
       "sources": [
         {
@@ -6231,7 +6231,7 @@
     },
     {
       "metricKey": "fishery-cooperative-employee-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-employee-annual-bonus",
       "title": "漁協の職員の年間賞与額",
       "sources": [
         {
@@ -6295,7 +6295,7 @@
     },
     {
       "metricKey": "flood-damage-manufacturing-business-assets",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-manufacturing-business-assets",
       "title": "水害による製造業の事業所の資産被害額",
       "sources": [
         {
@@ -6329,7 +6329,7 @@
     },
     {
       "metricKey": "flower-bulb-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:flower-bulb-farm-entity-count",
       "title": "花の球根を作る農業経営体の数",
       "sources": [
         {
@@ -6697,7 +6697,7 @@
     },
     {
       "metricKey": "frozen-sardine-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:frozen-sardine-processing-plant-count",
       "title": "冷凍いわしをつくる加工場の数",
       "sources": [
         {
@@ -6781,7 +6781,7 @@
     },
     {
       "metricKey": "fruit-main-farm-entity-share",
-      "pageId": null,
+      "pageId": "ranking:fruit-main-farm-entity-share",
       "title": "果樹が稼ぎ頭の農業経営体の割合",
       "sources": [
         {
@@ -6919,7 +6919,7 @@
     },
     {
       "metricKey": "fruit-tree-cultivated-area-census",
-      "pageId": null,
+      "pageId": "ranking:fruit-tree-cultivated-area-census",
       "title": "果樹の栽培面積",
       "sources": [
         {
@@ -7026,7 +7026,7 @@
     },
     {
       "metricKey": "fruit-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:fruit-wholesale-establishments",
       "title": "果物の卸売事業所の数",
       "sources": [
         {
@@ -7166,7 +7166,7 @@
     },
     {
       "metricKey": "general-leasing-office-equipment-rental-sales",
-      "pageId": null,
+      "pageId": "ranking:general-leasing-office-equipment-rental-sales",
       "title": "総合リース業が扱う事務用機器のレンタル売上高",
       "sources": [
         {
@@ -7277,7 +7277,7 @@
     },
     {
       "metricKey": "general-merchandise-supermarket-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:general-merchandise-supermarket-annual-sales",
       "title": "総合スーパーの年間商品販売額",
       "sources": [
         {
@@ -7452,7 +7452,7 @@
     },
     {
       "metricKey": "goods-rental-leasing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:goods-rental-leasing-employee-count",
       "title": "物品のレンタル・リース業の従業者数",
       "sources": [
         {
@@ -7742,7 +7742,7 @@
     },
     {
       "metricKey": "hardware-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:hardware-wholesale-establishments",
       "title": "金物の卸売事業所の数",
       "sources": [
         {
@@ -7985,7 +7985,7 @@
     },
     {
       "metricKey": "hospital-clinical-laboratory-technologist-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-clinical-laboratory-technologist-count",
       "title": "病院で働く臨床検査技師の数",
       "sources": [
         {
@@ -8085,7 +8085,7 @@
     },
     {
       "metricKey": "house-call-patient-count",
-      "pageId": null,
+      "pageId": "ranking:house-call-patient-count",
       "title": "往診を受けた患者数",
       "sources": [
         {
@@ -8527,7 +8527,7 @@
     },
     {
       "metricKey": "industry-chemical-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-chemical-scheduled-earnings",
       "title": "化学工業の月給（残業代を除く）",
       "sources": [
         {
@@ -8616,7 +8616,7 @@
     },
     {
       "metricKey": "industry-finance-average-tenure",
-      "pageId": null,
+      "pageId": "ranking:industry-finance-average-tenure",
       "title": "金融業・保険業の平均勤続年数",
       "sources": [
         {
@@ -8705,7 +8705,7 @@
     },
     {
       "metricKey": "industry-wholesale-retail-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:industry-wholesale-retail-annual-bonus",
       "title": "卸売業・小売業の年間賞与",
       "sources": [
         {
@@ -9055,7 +9055,7 @@
     },
     {
       "metricKey": "internet-use-at-home-user-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-use-at-home-user-rate",
       "title": "自宅でインターネットを使う人の割合",
       "sources": [
         {
@@ -9095,7 +9095,7 @@
     },
     {
       "metricKey": "junior-high-central-kitchen-lunch-share",
-      "pageId": null,
+      "pageId": "ranking:junior-high-central-kitchen-lunch-share",
       "title": "共同調理場の給食を食べている中学生の割合",
       "sources": [
         {
@@ -9140,7 +9140,7 @@
     },
     {
       "metricKey": "junior-high-graduates-to-technical-college-share",
-      "pageId": null,
+      "pageId": "ranking:junior-high-graduates-to-technical-college-share",
       "title": "中学卒業後に高専へ進む人の割合",
       "sources": [
         {
@@ -9396,7 +9396,7 @@
     },
     {
       "metricKey": "junior-high-school-teachers-on-sick-leave",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-teachers-on-sick-leave",
       "title": "病気などで休職中の公立中学校の教員の数",
       "sources": [
         {
@@ -9860,7 +9860,7 @@
     },
     {
       "metricKey": "lent-paddy-area",
-      "pageId": null,
+      "pageId": "ranking:lent-paddy-area",
       "title": "農業経営体が貸している田の面積",
       "sources": [
         {
@@ -9977,7 +9977,7 @@
     },
     {
       "metricKey": "liver-gallbladder-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:liver-gallbladder-under-treatment-person-count",
       "title": "肝臓や胆のうの病気で通院している人の数",
       "sources": [
         {
@@ -10142,7 +10142,7 @@
     },
     {
       "metricKey": "malaysian-guest-nights",
-      "pageId": null,
+      "pageId": "ranking:malaysian-guest-nights",
       "title": "マレーシアからの延べ宿泊者数",
       "sources": [
         {
@@ -10222,7 +10222,7 @@
     },
     {
       "metricKey": "mobile-lte-outside-connection-user-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-lte-outside-connection-user-rate",
       "title": "外でLTE回線を使ってネットにつなぐ人の割合",
       "sources": [
         {
@@ -10262,7 +10262,7 @@
     },
     {
       "metricKey": "mother-and-children-household-ratio",
-      "pageId": null,
+      "pageId": "ranking:mother-and-children-household-ratio",
       "title": "母と子供の世帯の割合",
       "sources": [
         {
@@ -10550,7 +10550,7 @@
     },
     {
       "metricKey": "new-workers-male",
-      "pageId": null,
+      "pageId": "ranking:new-workers-male",
       "title": "男性の新規就業者数",
       "sources": [
         {
@@ -10582,7 +10582,7 @@
     },
     {
       "metricKey": "no-online-shopping-reason-distrust-rate",
-      "pageId": null,
+      "pageId": "ranking:no-online-shopping-reason-distrust-rate",
       "title": "受け取りや返品を信用できずネットで買わない人の割合",
       "sources": [
         {
@@ -10622,7 +10622,7 @@
     },
     {
       "metricKey": "not-seeking-reason-illness-injury-rate",
-      "pageId": null,
+      "pageId": "ranking:not-seeking-reason-illness-injury-rate",
       "title": "病気やけがで仕事を探していない人の割合",
       "sources": [
         {
@@ -11004,7 +11004,7 @@
     },
     {
       "metricKey": "online-map-traffic-info-user-rate",
-      "pageId": null,
+      "pageId": "ranking:online-map-traffic-info-user-rate",
       "title": "ネットで地図や交通情報を使う人の割合",
       "sources": [
         {
@@ -11044,7 +11044,7 @@
     },
     {
       "metricKey": "organic-vegetable-area",
-      "pageId": null,
+      "pageId": "ranking:organic-vegetable-area",
       "title": "有機農業の野菜の作付面積",
       "sources": [
         {
@@ -11438,7 +11438,7 @@
     },
     {
       "metricKey": "part-time-hourly-wage-compound-services",
-      "pageId": null,
+      "pageId": "ranking:part-time-hourly-wage-compound-services",
       "title": "郵便局や農協など（複合サービス事業）のパートタイムの時給",
       "sources": [
         {
@@ -11510,7 +11510,7 @@
     },
     {
       "metricKey": "pet-supplies-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:pet-supplies-retail-goods-seller-count",
       "title": "ペット用品を売る店の数",
       "sources": [
         {
@@ -11675,7 +11675,7 @@
     },
     {
       "metricKey": "plastic-film-sheet-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:plastic-film-sheet-manufacturing-employee-count",
       "title": "プラスチックフィルム・シート・床材・合成皮革製造業の従業者数",
       "sources": [
         {
@@ -12071,7 +12071,7 @@
     },
     {
       "metricKey": "plum-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:plum-shipment-volume",
       "title": "すももの出荷量",
       "sources": [
         {
@@ -12299,7 +12299,7 @@
     },
     {
       "metricKey": "pollution-complaints-from-medical-welfare-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-from-medical-welfare-count",
       "title": "医療・福祉が発生源の公害苦情の件数",
       "sources": [
         {
@@ -12921,7 +12921,7 @@
     },
     {
       "metricKey": "portrait-photo-studio-workers",
-      "pageId": null,
+      "pageId": "ranking:portrait-photo-studio-workers",
       "title": "写真館（商業写真を除く写真業）で働く人の数",
       "sources": [
         {
@@ -13007,7 +13007,7 @@
     },
     {
       "metricKey": "prefectural-board-of-education-office-staff",
-      "pageId": null,
+      "pageId": "ranking:prefectural-board-of-education-office-staff",
       "title": "都道府県の教育委員会事務局の職員数",
       "sources": [
         {

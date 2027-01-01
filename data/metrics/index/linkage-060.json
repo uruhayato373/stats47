@@ -2429,7 +2429,7 @@
     },
     {
       "metricKey": "eel-farm-count",
-      "pageId": null,
+      "pageId": "ranking:eel-farm-count",
       "title": "うなぎを養殖する経営体数",
       "sources": [
         {
@@ -2494,7 +2494,7 @@
     },
     {
       "metricKey": "electric-signboard-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:electric-signboard-shipment-value",
       "title": "看板・展示装置の出荷額",
       "sources": [
         {
@@ -3468,7 +3468,7 @@
     },
     {
       "metricKey": "factories-with-transport-income-count",
-      "pageId": null,
+      "pageId": "ranking:factories-with-transport-income-count",
       "title": "運輸業・郵便業の収入がある工場の数",
       "sources": [
         {
@@ -3853,7 +3853,7 @@
     },
     {
       "metricKey": "farmers-market-processed-farm-product-sales",
-      "pageId": null,
+      "pageId": "ranking:farmers-market-processed-farm-product-sales",
       "title": "農産物直売所の農産加工品の販売金額",
       "sources": [
         {
@@ -4088,7 +4088,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-government-hospital-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-government-hospital-area",
       "title": "官公署や病院に転用した農地の面積",
       "sources": [
         {
@@ -4125,7 +4125,7 @@
     },
     {
       "metricKey": "final-education-population-all-graduates-age-30-39",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-all-graduates-age-30-39",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -4196,7 +4196,7 @@
     },
     {
       "metricKey": "fishery-district-local-event-meeting-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-district-local-event-meeting-share",
       "title": "祭りやイベントを話し合った漁業地区の割合",
       "sources": [
         {
@@ -4241,7 +4241,7 @@
     },
     {
       "metricKey": "fishery-district-meeting-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-district-meeting-share",
       "title": "会合や集会を開いた漁業地区の割合",
       "sources": [
         {
@@ -4286,7 +4286,7 @@
     },
     {
       "metricKey": "fishery-multi-generation-household-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-multi-generation-household-share",
       "title": "親子など複数の世代で漁業を営む個人経営体の割合",
       "sources": [
         {
@@ -4430,7 +4430,7 @@
     },
     {
       "metricKey": "fixed-term-temporary-worker-share-medical-welfare",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-temporary-worker-share-medical-welfare",
       "title": "医療・福祉で働く人に占める有期雇用・臨時雇用の割合",
       "sources": [
         {
@@ -4476,7 +4476,7 @@
     },
     {
       "metricKey": "floor-area-per-dwelling-child-under-3-household",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-dwelling-child-under-3-household",
       "title": "3歳未満の子がいる夫婦世帯の住宅の広さ",
       "sources": [
         {
@@ -4566,7 +4566,7 @@
     },
     {
       "metricKey": "food-supermarket-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:food-supermarket-establishment-count",
       "title": "食料品スーパーの事業所数",
       "sources": [
         {
@@ -4654,7 +4654,7 @@
     },
     {
       "metricKey": "foreign-animation-film-admissions",
-      "pageId": null,
+      "pageId": "ranking:foreign-animation-film-admissions",
       "title": "外国のアニメ映画の入場者数",
       "sources": [
         {
@@ -4834,7 +4834,7 @@
     },
     {
       "metricKey": "forestry-cooperative-new-worker-count",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-new-worker-count",
       "title": "森林組合の新規採用の作業員数",
       "sources": [
         {
@@ -4991,7 +4991,7 @@
     },
     {
       "metricKey": "free-digital-content-user-rate",
-      "pageId": null,
+      "pageId": "ranking:free-digital-content-user-rate",
       "title": "無料のデジタルコンテンツを入手する人の割合",
       "sources": [
         {
@@ -5549,7 +5549,7 @@
     },
     {
       "metricKey": "general-incorporated-association-dissolution-registration-count",
-      "pageId": null,
+      "pageId": "ranking:general-incorporated-association-dissolution-registration-count",
       "title": "一般社団法人の解散登記の件数",
       "sources": [
         {
@@ -5591,7 +5591,7 @@
     },
     {
       "metricKey": "general-machinery-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:general-machinery-manufacturing-capital-investment",
       "title": "はん用機械製造業の設備投資額",
       "sources": [
         {
@@ -6049,7 +6049,7 @@
     },
     {
       "metricKey": "guard-fence-installation-expenditure-prefecture",
-      "pageId": null,
+      "pageId": "ranking:guard-fence-installation-expenditure-prefecture",
       "title": "防護柵の設置費",
       "sources": [
         {
@@ -6219,7 +6219,7 @@
     },
     {
       "metricKey": "hot-dip-galvanizing-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:hot-dip-galvanizing-manufacturing-industry-employee-count",
       "title": "溶融めっき業の従業者数",
       "sources": [
         {
@@ -6669,7 +6669,7 @@
     },
     {
       "metricKey": "hypertensive-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:hypertensive-disease-average-length-of-stay",
       "title": "高血圧の病気の平均在院日数",
       "sources": [
         {
@@ -6848,7 +6848,7 @@
     },
     {
       "metricKey": "imported-beer-price",
-      "pageId": null,
+      "pageId": "ranking:imported-beer-price",
       "title": "輸入ビールの価格",
       "sources": [
         {
@@ -6887,7 +6887,7 @@
     },
     {
       "metricKey": "industrial-electrical-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:industrial-electrical-wholesale-workers",
       "title": "産業用の電気機器の卸売事業所で働く人の数",
       "sources": [
         {
@@ -6992,7 +6992,7 @@
     },
     {
       "metricKey": "injury-suspect-received-count",
-      "pageId": null,
+      "pageId": "ranking:injury-suspect-received-count",
       "title": "傷害事件で検察が受理した人員",
       "sources": [
         {
@@ -7034,7 +7034,7 @@
     },
     {
       "metricKey": "inland-reservoir-farm-count",
-      "pageId": null,
+      "pageId": "ranking:inland-reservoir-farm-count",
       "title": "ため池で魚を養殖する経営体数",
       "sources": [
         {
@@ -7199,7 +7199,7 @@
     },
     {
       "metricKey": "junior-high-school-childcare-leave-substitute-teachers",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-childcare-leave-substitute-teachers",
       "title": "公立中学校の育休代替の教員の数",
       "sources": [
         {
@@ -7540,7 +7540,7 @@
     },
     {
       "metricKey": "land-acquisition-area-from-land-development-corporation",
-      "pageId": null,
+      "pageId": "ranking:land-acquisition-area-from-land-development-corporation",
       "title": "土地開発公社から取得した用地の面積",
       "sources": [
         {
@@ -7576,7 +7576,7 @@
     },
     {
       "metricKey": "large-company-share-of-job-separations",
-      "pageId": null,
+      "pageId": "ranking:large-company-share-of-job-separations",
       "title": "離職した人のうち大企業を離れた人の割合",
       "sources": [
         {
@@ -7621,7 +7621,7 @@
     },
     {
       "metricKey": "leaf-green-onion-1kg-price",
-      "pageId": null,
+      "pageId": "ranking:leaf-green-onion-1kg-price",
       "title": "葉ねぎの価格",
       "sources": [
         {
@@ -7659,7 +7659,7 @@
     },
     {
       "metricKey": "live-entertainment-industry-part-time-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:live-entertainment-industry-part-time-worker-rate",
       "title": "劇場・劇団・プロスポーツなどの興行業で働く人のうちパート・アルバイトの割合",
       "sources": [
         {
@@ -7763,7 +7763,7 @@
     },
     {
       "metricKey": "livestock-work-contractor-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:livestock-work-contractor-farm-entity-count",
       "title": "畜産の作業を請け負う農業経営体の数",
       "sources": [
         {
@@ -7888,7 +7888,7 @@
     },
     {
       "metricKey": "loan-balance-education",
-      "pageId": null,
+      "pageId": "ranking:loan-balance-education",
       "title": "教育関係の貸付金残高",
       "sources": [
         {
@@ -7926,7 +7926,7 @@
     },
     {
       "metricKey": "machine-tool-rental-sales",
-      "pageId": null,
+      "pageId": "ranking:machine-tool-rental-sales",
       "title": "工作機械のレンタル売上高",
       "sources": [
         {
@@ -8037,7 +8037,7 @@
     },
     {
       "metricKey": "manufacturing-materials-fuel-inventory",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-materials-fuel-inventory",
       "title": "製造業の原材料・燃料の在庫額",
       "sources": [
         {
@@ -8510,7 +8510,7 @@
     },
     {
       "metricKey": "mobile-network-home-line-household-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-network-home-line-household-rate",
       "title": "自宅のネット回線に携帯電話回線を使う世帯の割合",
       "sources": [
         {
@@ -8579,7 +8579,7 @@
     },
     {
       "metricKey": "musical-instrument-maker-establishments",
-      "pageId": null,
+      "pageId": "ranking:musical-instrument-maker-establishments",
       "title": "楽器の製造所の数",
       "sources": [
         {
@@ -8916,7 +8916,7 @@
     },
     {
       "metricKey": "niboshi-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:niboshi-processing-plant-count",
       "title": "煮干し品をつくる加工場の数",
       "sources": [
         {
@@ -9038,7 +9038,7 @@
     },
     {
       "metricKey": "non-worker-job-wish-rate",
-      "pageId": null,
+      "pageId": "ranking:non-worker-job-wish-rate",
       "title": "仕事をしていない人のうち働きたい人の割合",
       "sources": [
         {
@@ -9280,7 +9280,7 @@
     },
     {
       "metricKey": "nonferrous-metal-manufacturing-cash-wages",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-metal-manufacturing-cash-wages",
       "title": "非鉄金属製造業の現金給与総額",
       "sources": [
         {
@@ -9752,7 +9752,7 @@
     },
     {
       "metricKey": "nursing-university-capacity-fill-rate",
-      "pageId": null,
+      "pageId": "ranking:nursing-university-capacity-fill-rate",
       "title": "看護系大学の定員充足率",
       "sources": [
         {
@@ -9799,7 +9799,7 @@
     },
     {
       "metricKey": "occupation-personal-service-male",
-      "pageId": null,
+      "pageId": "ranking:occupation-personal-service-male",
       "title": "個人サービス人",
       "sources": [
         {
@@ -9831,7 +9831,7 @@
     },
     {
       "metricKey": "office-machinery-leasing-industry-female-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:office-machinery-leasing-industry-female-worker-rate",
       "title": "事務用機器のリース・レンタル業で働く人のうち女性の割合",
       "sources": [
         {
@@ -9935,7 +9935,7 @@
     },
     {
       "metricKey": "ornamental-fish-farm-count",
-      "pageId": null,
+      "pageId": "ranking:ornamental-fish-farm-count",
       "title": "観賞魚を養殖する経営体数",
       "sources": [
         {
@@ -10112,7 +10112,7 @@
     },
     {
       "metricKey": "packaging-machinery-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:packaging-machinery-part-producer-establishment-count",
       "title": "包装・荷造機械の部分品の生産事業所数",
       "sources": [
         {
@@ -10577,7 +10577,7 @@
     },
     {
       "metricKey": "persimmon-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:persimmon-farm-entity-count",
       "title": "柿を栽培する農業経営体の数",
       "sources": [
         {
@@ -10696,7 +10696,7 @@
     },
     {
       "metricKey": "pollution-complaint-counselor-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaint-counselor-count",
       "title": "公害苦情相談員の人数",
       "sources": [
         {
@@ -10730,7 +10730,7 @@
     },
     {
       "metricKey": "pollution-complaints-quasi-industrial-zone-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-quasi-industrial-zone-count",
       "title": "準工業地域で起きた公害苦情の件数",
       "sources": [
         {
@@ -11000,7 +11000,7 @@
     },
     {
       "metricKey": "pref-inhabitant-tax-corporate-per-capita-levy",
-      "pageId": null,
+      "pageId": "ranking:pref-inhabitant-tax-corporate-per-capita-levy",
       "title": "法人県民税の均等割収入額",
       "sources": [
         {

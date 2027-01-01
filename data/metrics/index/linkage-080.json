@@ -484,7 +484,7 @@
     },
     {
       "metricKey": "average-time-hobbies-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-hobbies-age-15-over-female",
       "title": "趣味・娯楽の平均時間",
       "sources": [
         {
@@ -2999,7 +2999,7 @@
     },
     {
       "metricKey": "deaths-age-45-49-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-45-49-female",
       "title": "死亡数",
       "sources": [
         {
@@ -3031,7 +3031,7 @@
     },
     {
       "metricKey": "deaths-age-50-54-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-50-54-male",
       "title": "死亡数",
       "sources": [
         {
@@ -3336,7 +3336,7 @@
     },
     {
       "metricKey": "education-employed-ratio",
-      "pageId": null,
+      "pageId": "ranking:education-employed-ratio",
       "title": "教育・学習支援業で働く人の割合",
       "sources": [
         {
@@ -3671,7 +3671,7 @@
     },
     {
       "metricKey": "farmland-promotion-act-gratuitous-transfer-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-promotion-act-gratuitous-transfer-area",
       "title": "市町村の計画で無償譲渡された農地の面積",
       "sources": [
         {
@@ -3710,7 +3710,7 @@
     },
     {
       "metricKey": "female-household-head-ratio",
-      "pageId": null,
+      "pageId": "ranking:female-household-head-ratio",
       "title": "世帯主が女性の世帯の割合",
       "sources": [
         {
@@ -4015,7 +4015,7 @@
     },
     {
       "metricKey": "female-worker-share-construction-establishments",
-      "pageId": null,
+      "pageId": "ranking:female-worker-share-construction-establishments",
       "title": "建設業で働く人に占める女性の割合",
       "sources": [
         {
@@ -4543,7 +4543,7 @@
     },
     {
       "metricKey": "fish-local-wholesale-market-count",
-      "pageId": null,
+      "pageId": "ranking:fish-local-wholesale-market-count",
       "title": "水産物の地方卸売市場の数",
       "sources": [
         {
@@ -4673,7 +4673,7 @@
     },
     {
       "metricKey": "fishery-foreign-worker-entity-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-foreign-worker-entity-share",
       "title": "外国人が海上作業で働く漁業経営体の割合",
       "sources": [
         {
@@ -5014,7 +5014,7 @@
     },
     {
       "metricKey": "furniture-household-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:furniture-household-wholesale-sales",
       "title": "家具・建具・食器などの卸売の年間販売額",
       "sources": [
         {
@@ -5270,7 +5270,7 @@
     },
     {
       "metricKey": "game-pet-food-facility-count",
-      "pageId": null,
+      "pageId": "ranking:game-pet-food-facility-count",
       "title": "ジビエのペットフードを販売する施設の数",
       "sources": [
         {
@@ -5491,7 +5491,7 @@
     },
     {
       "metricKey": "general-worker-scheduled-earnings-age-45-49",
-      "pageId": null,
+      "pageId": "ranking:general-worker-scheduled-earnings-age-45-49",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "sources": [
         {
@@ -5580,7 +5580,7 @@
     },
     {
       "metricKey": "gypsum-product-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:gypsum-product-manufacturing-industry-employee-count",
       "title": "石こう製品製造業の従業者数",
       "sources": [
         {
@@ -6073,7 +6073,7 @@
     },
     {
       "metricKey": "high-school-graduates-homemaker-overseas-or-undecided-male",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-homemaker-overseas-or-undecided-male",
       "title": "男性の高等学校卒業者のうち家事手伝い・外国の大学入学者・進路未定者数",
       "sources": [
         {
@@ -6365,7 +6365,7 @@
     },
     {
       "metricKey": "household-owned-home-site-average-area",
-      "pageId": null,
+      "pageId": "ranking:household-owned-home-site-average-area",
       "title": "持っている住まいの敷地の1世帯当たり面積",
       "sources": [
         {
@@ -6637,7 +6637,7 @@
     },
     {
       "metricKey": "household-utensil-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:household-utensil-store-floor-area",
       "title": "金物・食器などの生活雑貨の店の売場面積",
       "sources": [
         {
@@ -6878,7 +6878,7 @@
     },
     {
       "metricKey": "in-prefecture-prime-completed-construction",
-      "pageId": null,
+      "pageId": "ranking:in-prefecture-prime-completed-construction",
       "title": "県内で施工された元請完成工事高",
       "sources": [
         {
@@ -7296,7 +7296,7 @@
     },
     {
       "metricKey": "independent-disaster-recovery-spending",
-      "pageId": null,
+      "pageId": "ranking:independent-disaster-recovery-spending",
       "title": "国の補助を受けずに行う災害復旧の支出額",
       "sources": [
         {
@@ -7340,7 +7340,7 @@
     },
     {
       "metricKey": "industrial-water-for-processing-washing",
-      "pageId": null,
+      "pageId": "ranking:industrial-water-for-processing-washing",
       "title": "工場の製品処理と洗浄で使う水の量",
       "sources": [
         {
@@ -7504,7 +7504,7 @@
     },
     {
       "metricKey": "inland-aquaculture-successor-secured-share",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-successor-secured-share",
       "title": "川や湖の地域の養殖で後継者がいる個人経営体の割合",
       "sources": [
         {
@@ -7629,7 +7629,7 @@
     },
     {
       "metricKey": "inpatient-treatment-rate-age-75plus",
-      "pageId": null,
+      "pageId": "ranking:inpatient-treatment-rate-age-75plus",
       "title": "後期高齢者（75歳以上）の入院受療率",
       "sources": [
         {
@@ -7820,7 +7820,7 @@
     },
     {
       "metricKey": "institutional-catering-employee-count",
-      "pageId": null,
+      "pageId": "ranking:institutional-catering-employee-count",
       "title": "学校・病院・会社などの給食業の従業者数",
       "sources": [
         {
@@ -7858,7 +7858,7 @@
     },
     {
       "metricKey": "internet-trouble-experience-household-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-trouble-experience-household-rate",
       "title": "インターネット利用で被害を受けた世帯の割合",
       "sources": [
         {
@@ -7920,7 +7920,7 @@
     },
     {
       "metricKey": "ja-daily-goods-supply-value",
-      "pageId": null,
+      "pageId": "ranking:ja-daily-goods-supply-value",
       "title": "農協の日用雑貨の供給高",
       "sources": [
         {
@@ -8194,7 +8194,7 @@
     },
     {
       "metricKey": "ja-operating-profit",
-      "pageId": null,
+      "pageId": "ranking:ja-operating-profit",
       "title": "農協の事業利益",
       "sources": [
         {
@@ -8477,7 +8477,7 @@
     },
     {
       "metricKey": "junior-high-school-employee-count",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-employee-count",
       "title": "中学校・義務教育学校（公立を除く）で働く人の数",
       "sources": [
         {
@@ -8879,7 +8879,7 @@
     },
     {
       "metricKey": "kasuzuke-fish-100g-price",
-      "pageId": null,
+      "pageId": "ranking:kasuzuke-fish-100g-price",
       "title": "魚のかす漬の価格",
       "sources": [
         {
@@ -8917,7 +8917,7 @@
     },
     {
       "metricKey": "kindergarten-female-principal-share",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-female-principal-share",
       "title": "幼稚園の女性園長の割合",
       "sources": [
         {
@@ -9349,7 +9349,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-dairy-cattle-insured-head-count",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-dairy-cattle-insured-head-count",
       "title": "家畜共済に加入した乳用牛の頭数",
       "sources": [
         {
@@ -9422,7 +9422,7 @@
     },
     {
       "metricKey": "local-travel-time-travelers",
-      "pageId": null,
+      "pageId": "ranking:local-travel-time-travelers",
       "title": "移動した人の移動時間（通勤・通学を除く）",
       "sources": [
         {
@@ -9666,7 +9666,7 @@
     },
     {
       "metricKey": "male-non-worker-job-wish-rate",
-      "pageId": null,
+      "pageId": "ranking:male-non-worker-job-wish-rate",
       "title": "仕事をしていない男性のうち働きたい人の割合",
       "sources": [
         {
@@ -10189,7 +10189,7 @@
     },
     {
       "metricKey": "meal-time-all",
-      "pageId": null,
+      "pageId": "ranking:meal-time-all",
       "title": "食事の平均時間",
       "sources": [
         {
@@ -10422,7 +10422,7 @@
     },
     {
       "metricKey": "medical-welfare-corporation-land-area",
-      "pageId": null,
+      "pageId": "ranking:medical-welfare-corporation-land-area",
       "title": "医療・福祉の法人が所有する土地の面積",
       "sources": [
         {
@@ -10779,7 +10779,7 @@
     },
     {
       "metricKey": "musculoskeletal-disease-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:musculoskeletal-disease-average-length-of-stay",
       "title": "骨や関節、筋肉の病気の平均在院日数",
       "sources": [
         {
@@ -10958,7 +10958,7 @@
     },
     {
       "metricKey": "niboshi-sardine-processing-plant-count",
-      "pageId": null,
+      "pageId": "ranking:niboshi-sardine-processing-plant-count",
       "title": "煮干しいわしをつくる加工場の数",
       "sources": [
         {
@@ -11112,7 +11112,7 @@
     },
     {
       "metricKey": "organic-chemical-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:organic-chemical-manufacturing-employee-count",
       "title": "有機化学工業製品製造業の従業者数",
       "sources": [
         {
@@ -11530,7 +11530,7 @@
     },
     {
       "metricKey": "outflow-population-within-prefecture-male",
-      "pageId": null,
+      "pageId": "ranking:outflow-population-within-prefecture-male",
       "title": "県内他市区町村で従業・通学している人口・男性の流出人口",
       "sources": [
         {
@@ -11800,7 +11800,7 @@
     },
     {
       "metricKey": "plasterer-worker-count",
-      "pageId": null,
+      "pageId": "ranking:plasterer-worker-count",
       "title": "左官の人数",
       "sources": [
         {
@@ -12469,7 +12469,7 @@
     },
     {
       "metricKey": "pottery-glassware-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:pottery-glassware-retail-item-sales",
       "title": "陶磁器・ガラス器の小売販売額",
       "sources": [
         {
@@ -12561,7 +12561,7 @@
     },
     {
       "metricKey": "private-sports-barrier-free-facility-count",
-      "pageId": null,
+      "pageId": "ranking:private-sports-barrier-free-facility-count",
       "title": "バリアフリー設備がある民間スポーツ施設の数",
       "sources": [
         {

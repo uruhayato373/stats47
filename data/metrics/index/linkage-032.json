@@ -975,7 +975,7 @@
     },
     {
       "metricKey": "average-time-secondary-activities-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-secondary-activities-age-15-over-female",
       "title": "2次活動の平均時間",
       "sources": [
         {
@@ -3429,7 +3429,7 @@
     },
     {
       "metricKey": "deaths-age-90-94",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-90-94",
       "title": "死亡数",
       "sources": [
         {
@@ -4007,7 +4007,7 @@
     },
     {
       "metricKey": "elementary-school-teachers-on-childcare-leave",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-teachers-on-childcare-leave",
       "title": "育児休業中の公立小学校の教員の数",
       "sources": [
         {
@@ -4404,7 +4404,7 @@
     },
     {
       "metricKey": "factory-production-base-location-count",
-      "pageId": null,
+      "pageId": "ranking:factory-production-base-location-count",
       "title": "製造の拠点となる工場の立地件数",
       "sources": [
         {
@@ -4438,7 +4438,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-housing-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-housing-area",
       "title": "住宅用地に転用した農地の面積",
       "sources": [
         {
@@ -4475,7 +4475,7 @@
     },
     {
       "metricKey": "felt-nonwoven-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:felt-nonwoven-manufacturing-industry-employee-count",
       "title": "フェルト・不織布製造業の従業者数",
       "sources": [
         {
@@ -4925,7 +4925,7 @@
     },
     {
       "metricKey": "female-25-34-non-worker-job-wish-rate",
-      "pageId": null,
+      "pageId": "ranking:female-25-34-non-worker-job-wish-rate",
       "title": "仕事をしていない25〜34歳の女性のうち働きたい人の割合",
       "sources": [
         {
@@ -5010,7 +5010,7 @@
     },
     {
       "metricKey": "female-worker-share-other-services-establishments",
-      "pageId": null,
+      "pageId": "ranking:female-worker-share-other-services-establishments",
       "title": "廃棄物処理・警備・人材派遣などのサービス業で働く人に占める女性の割合",
       "sources": [
         {
@@ -5342,7 +5342,7 @@
     },
     {
       "metricKey": "final-education-population-high-school-age-20-29-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-high-school-age-20-29-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5374,7 +5374,7 @@
     },
     {
       "metricKey": "fishery-cooperative-high-school-graduate-starting-salary",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-high-school-graduate-starting-salary",
       "title": "漁協の高卒職員の初任給",
       "sources": [
         {
@@ -5438,7 +5438,7 @@
     },
     {
       "metricKey": "fishery-main-mackerel-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-main-mackerel-entity-count",
       "title": "さば類で最も稼ぐ漁業経営体数",
       "sources": [
         {
@@ -5802,7 +5802,7 @@
     },
     {
       "metricKey": "fishing-net-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:fishing-net-manufacturing-industry-employee-count",
       "title": "漁網製造業の従業者数",
       "sources": [
         {
@@ -6512,7 +6512,7 @@
     },
     {
       "metricKey": "fruit-wine-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:fruit-wine-manufacturing-industry-employee-count",
       "title": "果実酒製造業の従業者数",
       "sources": [
         {
@@ -7200,7 +7200,7 @@
     },
     {
       "metricKey": "furniture-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:furniture-retail-item-sales",
       "title": "家具の小売販売額",
       "sources": [
         {
@@ -7292,7 +7292,7 @@
     },
     {
       "metricKey": "game-meat-sales-share-to-wholesale",
-      "pageId": null,
+      "pageId": "ranking:game-meat-sales-share-to-wholesale",
       "title": "ジビエの食肉販売に占める卸売業者向けの割合",
       "sources": [
         {
@@ -7585,7 +7585,7 @@
     },
     {
       "metricKey": "goods-rental-industry-sales",
-      "pageId": null,
+      "pageId": "ranking:goods-rental-industry-sales",
       "title": "物品のレンタル・リース業の年間売上高",
       "sources": [
         {
@@ -8006,7 +8006,7 @@
     },
     {
       "metricKey": "hospital-house-call-provider-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-house-call-provider-rate",
       "title": "往診をする病院の割合",
       "sources": [
         {
@@ -8193,7 +8193,7 @@
     },
     {
       "metricKey": "hospital-midwife-outpatient-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-midwife-outpatient-rate",
       "title": "助産師外来がある病院の割合",
       "sources": [
         {
@@ -8380,7 +8380,7 @@
     },
     {
       "metricKey": "household-residential-land-average-area",
-      "pageId": null,
+      "pageId": "ranking:household-residential-land-average-area",
       "title": "宅地を持つ世帯の1世帯当たり所有面積",
       "sources": [
         {
@@ -8663,7 +8663,7 @@
     },
     {
       "metricKey": "information-processing-service-industry-sales-per-worker",
-      "pageId": null,
+      "pageId": "ranking:information-processing-service-industry-sales-per-worker",
       "title": "情報処理・提供サービス業の従業者1人当たりの年間売上高",
       "sources": [
         {
@@ -9030,7 +9030,7 @@
     },
     {
       "metricKey": "japanese-instruction-students-portuguese-speaking",
-      "pageId": null,
+      "pageId": "ranking:japanese-instruction-students-portuguese-speaking",
       "title": "日本語の指導が必要なポルトガル語を母語とする児童生徒数",
       "sources": [
         {
@@ -9105,7 +9105,7 @@
     },
     {
       "metricKey": "kimono-fabric-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:kimono-fabric-retail-item-sales",
       "title": "呉服・服地の小売販売額",
       "sources": [
         {
@@ -9197,7 +9197,7 @@
     },
     {
       "metricKey": "late-stage-elderly-three-or-more-providers-share",
-      "pageId": null,
+      "pageId": "ranking:late-stage-elderly-three-or-more-providers-share",
       "title": "後期高齢者のうち3か所以上の医療機関にかかる人の割合",
       "sources": [
         {
@@ -10289,7 +10289,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-dairy-cattle-death-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-dairy-cattle-death-payout-amount",
       "title": "乳用牛の死亡などに支払われた家畜共済の共済金",
       "sources": [
         {
@@ -10637,7 +10637,7 @@
     },
     {
       "metricKey": "machinery-installation-work-employee-count",
-      "pageId": null,
+      "pageId": "ranking:machinery-installation-work-employee-count",
       "title": "エレベーターや機械の据え付け工事業の従業者数",
       "sources": [
         {
@@ -10898,7 +10898,7 @@
     },
     {
       "metricKey": "mandarin-orange-orchard-area",
-      "pageId": null,
+      "pageId": "ranking:mandarin-orange-orchard-area",
       "title": "みかんの栽培面積",
       "sources": [
         {
@@ -10933,7 +10933,7 @@
     },
     {
       "metricKey": "manufacturing-site-building-area",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-site-building-area",
       "title": "工場の建築面積",
       "sources": [
         {
@@ -11328,7 +11328,7 @@
     },
     {
       "metricKey": "medicine-store-workers",
-      "pageId": null,
+      "pageId": "ranking:medicine-store-workers",
       "title": "薬店（調剤薬局を除く医薬品の店）で働く人の数",
       "sources": [
         {
@@ -11449,7 +11449,7 @@
     },
     {
       "metricKey": "metalworking-machinery-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:metalworking-machinery-wholesale-workers",
       "title": "工作機械など金属加工機械の卸売事業所で働く人の数",
       "sources": [
         {
@@ -11772,7 +11772,7 @@
     },
     {
       "metricKey": "new-hire-count-transport",
-      "pageId": null,
+      "pageId": "ranking:new-hire-count-transport",
       "title": "運輸業・郵便業に就職・転職した人の数",
       "sources": [
         {
@@ -11808,7 +11808,7 @@
     },
     {
       "metricKey": "new-job-applications-general-female",
-      "pageId": null,
+      "pageId": "ranking:new-job-applications-general-female",
       "title": "新規求職申込件数",
       "sources": [
         {
@@ -11879,7 +11879,7 @@
     },
     {
       "metricKey": "nonferrous-scrap-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-scrap-wholesale-sales",
       "title": "非鉄金属スクラップの卸売の年間販売額",
       "sources": [
         {
@@ -11984,7 +11984,7 @@
     },
     {
       "metricKey": "opened-before-1985-share-manufacturing-establishments",
-      "pageId": null,
+      "pageId": "ranking:opened-before-1985-share-manufacturing-establishments",
       "title": "古くから続く製造業の事業所の割合",
       "sources": [
         {
@@ -12287,7 +12287,7 @@
     },
     {
       "metricKey": "organic-fruit-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:organic-fruit-farm-entity-count",
       "title": "有機農業で果樹を作る農業経営体の数",
       "sources": [
         {
@@ -12413,7 +12413,7 @@
     },
     {
       "metricKey": "outflow-commuter-student-population-male",
-      "pageId": null,
+      "pageId": "ranking:outflow-commuter-student-population-male",
       "title": "他県で従業・通学している人口・男性の流出人口",
       "sources": [
         {
@@ -12445,7 +12445,7 @@
     },
     {
       "metricKey": "part-time-worker-share-manufacturing-1999",
-      "pageId": null,
+      "pageId": "ranking:part-time-worker-share-manufacturing-1999",
       "title": "製造業で働く人に占めるパート・アルバイトの割合",
       "sources": [
         {
@@ -12563,7 +12563,7 @@
     },
     {
       "metricKey": "plywood-building-material-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:plywood-building-material-manufacturing-employee-count",
       "title": "造作材・合板・建築用組立材料製造業の従業者数",
       "sources": [
         {
@@ -13008,7 +13008,7 @@
     },
     {
       "metricKey": "private-high-school-teacher-weekly-teaching-hours",
-      "pageId": null,
+      "pageId": "ranking:private-high-school-teacher-weekly-teaching-hours",
       "title": "私立高校の教員の週の担当授業時数",
       "sources": [
         {

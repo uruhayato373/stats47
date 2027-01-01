@@ -1898,7 +1898,7 @@
     },
     {
       "metricKey": "deaths-age-35-39-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-35-39-male",
       "title": "死亡数",
       "sources": [
         {
@@ -2315,7 +2315,7 @@
     },
     {
       "metricKey": "divorced-ratio-age-65-over-female",
-      "pageId": null,
+      "pageId": "ranking:divorced-ratio-age-65-over-female",
       "title": "離別者割合",
       "sources": [
         {
@@ -2401,7 +2401,7 @@
     },
     {
       "metricKey": "domestic-travel-participation-rate-age-15-over-male",
-      "pageId": null,
+      "pageId": "ranking:domestic-travel-participation-rate-age-15-over-male",
       "title": "国内旅行行動者率",
       "sources": [
         {
@@ -2578,7 +2578,7 @@
     },
     {
       "metricKey": "elementary-school-11-or-fewer-classes-share",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-11-or-fewer-classes-share",
       "title": "11学級以下の小規模な公立小学校の割合",
       "sources": [
         {
@@ -3130,7 +3130,7 @@
     },
     {
       "metricKey": "employment-worker-dispatch-employee-count",
-      "pageId": null,
+      "pageId": "ranking:employment-worker-dispatch-employee-count",
       "title": "職業紹介・労働者派遣業の従業者数",
       "sources": [
         {
@@ -3430,7 +3430,7 @@
     },
     {
       "metricKey": "factories-with-construction-income-count",
-      "pageId": null,
+      "pageId": "ranking:factories-with-construction-income-count",
       "title": "建設業の収入がある工場の数",
       "sources": [
         {
@@ -3800,7 +3800,7 @@
     },
     {
       "metricKey": "farmland-act-sale-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-sale-area",
       "title": "農地法の許可で売買された農地の面積",
       "sources": [
         {
@@ -3839,7 +3839,7 @@
     },
     {
       "metricKey": "fertilizer-feed-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:fertilizer-feed-wholesale-establishments",
       "title": "肥料・飼料の卸売事業所の数",
       "sources": [
         {
@@ -3944,7 +3944,7 @@
     },
     {
       "metricKey": "food-supermarket-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:food-supermarket-annual-sales",
       "title": "食料品スーパーの年間商品販売額",
       "sources": [
         {
@@ -4144,7 +4144,7 @@
     },
     {
       "metricKey": "funeral-handling-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:funeral-handling-establishment-count",
       "title": "葬儀を扱う冠婚葬祭業の事業所数",
       "sources": [
         {
@@ -4324,7 +4324,7 @@
     },
     {
       "metricKey": "greenhouse-fruit-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-fruit-farm-entity-count",
       "title": "ハウスで果樹を栽培する農業経営体の数",
       "sources": [
         {
@@ -4934,7 +4934,7 @@
     },
     {
       "metricKey": "industrial-crop-planted-area-census",
-      "pageId": null,
+      "pageId": "ranking:industrial-crop-planted-area-census",
       "title": "工芸作物の作付面積",
       "sources": [
         {
@@ -5525,7 +5525,7 @@
     },
     {
       "metricKey": "japanese-overseas-departures-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:japanese-overseas-departures-age-35-39",
       "title": "海外渡航した日本人の数",
       "sources": [
         {
@@ -5644,7 +5644,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-employed-male",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-employed-male",
       "title": "男性の中学校卒業者のうち就職者数",
       "sources": [
         {
@@ -5910,7 +5910,7 @@
     },
     {
       "metricKey": "local-consumption-tax-revenue-prefecture",
-      "pageId": null,
+      "pageId": "ranking:local-consumption-tax-revenue-prefecture",
       "title": "地方消費税の収入額",
       "sources": [
         {
@@ -5948,7 +5948,7 @@
     },
     {
       "metricKey": "male-regular-employee-income-5m-yen-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:male-regular-employee-income-5m-yen-plus-rate",
       "title": "年収500万円以上の男性正社員の割合",
       "sources": [
         {
@@ -6432,7 +6432,7 @@
     },
     {
       "metricKey": "mobile-only-internet-user-rate",
-      "pageId": null,
+      "pageId": "ranking:mobile-only-internet-user-rate",
       "title": "携帯端末だけでインターネットを使う人の割合",
       "sources": [
         {
@@ -6583,7 +6583,7 @@
     },
     {
       "metricKey": "new-hire-count-services",
-      "pageId": null,
+      "pageId": "ranking:new-hire-count-services",
       "title": "廃棄物処理・警備・人材派遣などのサービス業に就職・転職した人の数",
       "sources": [
         {
@@ -7077,7 +7077,7 @@
     },
     {
       "metricKey": "open-field-flower-planted-area",
-      "pageId": null,
+      "pageId": "ranking:open-field-flower-planted-area",
       "title": "露地で作る花や花木の面積",
       "sources": [
         {
@@ -7198,7 +7198,7 @@
     },
     {
       "metricKey": "parking-business-workers",
-      "pageId": null,
+      "pageId": "ranking:parking-business-workers",
       "title": "駐車場業の事業所で働く人の数",
       "sources": [
         {
@@ -7446,7 +7446,7 @@
     },
     {
       "metricKey": "pasture-act-rights-transfer-area",
-      "pageId": null,
+      "pageId": "ranking:pasture-act-rights-transfer-area",
       "title": "農地法の許可で権利が移った採草放牧地の面積",
       "sources": [
         {
@@ -7485,7 +7485,7 @@
     },
     {
       "metricKey": "pollution-complaints-transferred-to-national-agencies-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-transferred-to-national-agencies-count",
       "title": "国などの機関へ移送した公害苦情の件数",
       "sources": [
         {
@@ -7742,7 +7742,7 @@
     },
     {
       "metricKey": "private-high-school-teacher-aged-50-plus-rate",
-      "pageId": null,
+      "pageId": "ranking:private-high-school-teacher-aged-50-plus-rate",
       "title": "私立高校の教員に占める50歳以上の割合",
       "sources": [
         {
@@ -7893,7 +7893,7 @@
     },
     {
       "metricKey": "processed-meat-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:processed-meat-manufacturing-industry-employee-count",
       "title": "肉加工品製造業の従業者数",
       "sources": [
         {

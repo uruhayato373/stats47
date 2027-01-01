@@ -138,7 +138,7 @@ export const nationalForestProtectedAreaCount: MetricConfig = {
           "axis": "cat01",
           "scheme": "name"
         },
-        "displayName": "国有林野事業統計",
+        "displayName": "国有林野事業統計書",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003365574"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
@@ -157,7 +157,7 @@ export const nationalForestProtectedAreaCount: MetricConfig = {
           "axis": "cat01",
           "scheme": "name"
         },
-        "displayName": "国有林野事業統計",
+        "displayName": "国有林野事業統計書",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003365608"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
@@ -176,7 +176,7 @@ export const nationalForestProtectedAreaCount: MetricConfig = {
           "axis": "cat01",
           "scheme": "name"
         },
-        "displayName": "国有林野事業統計",
+        "displayName": "国有林野事業統計書",
         "url": "https://www.e-stat.go.jp/dbview?sid=0003295749"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"

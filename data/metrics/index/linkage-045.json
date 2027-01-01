@@ -5162,7 +5162,7 @@
     },
     {
       "metricKey": "deaths-respiratory-diseases-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-respiratory-diseases-female",
       "title": "女性の呼吸器系の疾患による死亡者数",
       "sources": [
         {
@@ -5976,7 +5976,7 @@
     },
     {
       "metricKey": "edamame-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:edamame-shipment-volume",
       "title": "えだまめの出荷量",
       "sources": [
         {
@@ -6104,7 +6104,7 @@
     },
     {
       "metricKey": "edamame-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:edamame-wholesale-market-shipment-volume",
       "title": "えだまめの市場出荷量",
       "sources": [
         {
@@ -6417,7 +6417,7 @@
     },
     {
       "metricKey": "egg-poultry-store-sales",
-      "pageId": null,
+      "pageId": "ranking:egg-poultry-store-sales",
       "title": "卵・鶏肉の専門店の年間販売額",
       "sources": [
         {
@@ -6522,7 +6522,7 @@
     },
     {
       "metricKey": "elementary-school-600-or-more-students-share",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-600-or-more-students-share",
       "title": "児童600人以上の公立小学校の割合",
       "sources": [
         {
@@ -7363,7 +7363,7 @@
     },
     {
       "metricKey": "factory-soot-dust-emissions",
-      "pageId": null,
+      "pageId": "ranking:factory-soot-dust-emissions",
       "title": "工場などから出るばいじんの量",
       "sources": [
         {
@@ -7397,7 +7397,7 @@
     },
     {
       "metricKey": "farmers-market-vegetable-sales",
-      "pageId": null,
+      "pageId": "ranking:farmers-market-vegetable-sales",
       "title": "農産物直売所の野菜の販売金額",
       "sources": [
         {
@@ -7632,7 +7632,7 @@
     },
     {
       "metricKey": "fertilizer-feed-store-sales",
-      "pageId": null,
+      "pageId": "ranking:fertilizer-feed-store-sales",
       "title": "肥料・飼料の店の年間販売額",
       "sources": [
         {
@@ -7737,7 +7737,7 @@
     },
     {
       "metricKey": "final-education-population-compulsory-age-15-19",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-compulsory-age-15-19",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -7769,7 +7769,7 @@
     },
     {
       "metricKey": "fishery-main-flatfish-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-main-flatfish-entity-count",
       "title": "ひらめ・かれい類で最も稼ぐ漁業経営体数",
       "sources": [
         {
@@ -7836,7 +7836,7 @@
     },
     {
       "metricKey": "fishery-side-business-charter-boat-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-side-business-charter-boat-count",
       "title": "釣り船（遊漁船）業も営む漁業経営体数",
       "sources": [
         {
@@ -8441,7 +8441,7 @@
     },
     {
       "metricKey": "foreign-population-mexico",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-mexico",
       "title": "外国人人口",
       "sources": [
         {
@@ -8546,7 +8546,7 @@
     },
     {
       "metricKey": "fresh-fish-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:fresh-fish-retail-item-sales",
       "title": "鮮魚の小売販売額",
       "sources": [
         {
@@ -8677,7 +8677,7 @@
     },
     {
       "metricKey": "gini-coefficient-financial-debt",
-      "pageId": null,
+      "pageId": "ranking:gini-coefficient-financial-debt",
       "title": "借金の偏り（負債のジニ係数）",
       "sources": [
         {
@@ -8736,7 +8736,7 @@
     },
     {
       "metricKey": "glass-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:glass-manufacturing-employee-count",
       "title": "ガラス・ガラス製品製造業の従業者数",
       "sources": [
         {
@@ -9589,7 +9589,7 @@
     },
     {
       "metricKey": "hospital-bed-reduction-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-bed-reduction-count",
       "title": "1年間に減った病院の病床数",
       "sources": [
         {
@@ -10578,7 +10578,7 @@
     },
     {
       "metricKey": "intellectual-property-concern-household-rate",
-      "pageId": null,
+      "pageId": "ranking:intellectual-property-concern-household-rate",
       "title": "知らずに知的財産権を侵害しないか不安な世帯の割合",
       "sources": [
         {
@@ -10944,7 +10944,7 @@
     },
     {
       "metricKey": "library-audiovisual-room-rate",
-      "pageId": null,
+      "pageId": "ranking:library-audiovisual-room-rate",
       "title": "視聴覚室がある図書館の割合",
       "sources": [
         {
@@ -11036,7 +11036,7 @@
     },
     {
       "metricKey": "library-elevator-rate",
-      "pageId": null,
+      "pageId": "ranking:library-elevator-rate",
       "title": "エレベーターがある図書館の割合",
       "sources": [
         {
@@ -11128,7 +11128,7 @@
     },
     {
       "metricKey": "library-wooden-rate",
-      "pageId": null,
+      "pageId": "ranking:library-wooden-rate",
       "title": "木造の図書館の割合",
       "sources": [
         {
@@ -11229,7 +11229,7 @@
     },
     {
       "metricKey": "living-with-parents-ratio-age-35-39",
-      "pageId": null,
+      "pageId": "ranking:living-with-parents-ratio-age-35-39",
       "title": "親と同居している人の割合",
       "sources": [
         {
@@ -11467,7 +11467,7 @@
     },
     {
       "metricKey": "mens-wool-trousers-price",
-      "pageId": null,
+      "pageId": "ranking:mens-wool-trousers-price",
       "title": "男子ウールズボンの価格",
       "sources": [
         {
@@ -11553,7 +11553,7 @@
     },
     {
       "metricKey": "motor-vehicle-and-parts-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:motor-vehicle-and-parts-manufacturing-establishment-count",
       "title": "自動車と部品の製造業の事業所数",
       "sources": [
         {
@@ -11971,7 +11971,7 @@
     },
     {
       "metricKey": "municipal-checkup-share-among-recipients",
-      "pageId": null,
+      "pageId": "ranking:municipal-checkup-share-among-recipients",
       "title": "健診を受けた人のうち市区町村の健診を受けた人の割合",
       "sources": [
         {
@@ -12218,7 +12218,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-automobile-costs",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-automobile-costs",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -12282,7 +12282,7 @@
     },
     {
       "metricKey": "national-price-regional-difference-index-medical-supplies",
-      "pageId": null,
+      "pageId": "ranking:national-price-regional-difference-index-medical-supplies",
       "title": "全国物価地域差指数",
       "sources": [
         {
@@ -12585,7 +12585,7 @@
     },
     {
       "metricKey": "nonferrous-forging-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-forging-manufacturing-industry-employee-count",
       "title": "非鉄金属鍛造品製造業の従業者数",
       "sources": [
         {
@@ -13014,7 +13014,7 @@
     },
     {
       "metricKey": "occupation-group-carrying-cleaning-annual-bonus",
-      "pageId": null,
+      "pageId": "ranking:occupation-group-carrying-cleaning-annual-bonus",
       "title": "運搬・清掃・包装の仕事の年間賞与",
       "sources": [
         {
@@ -13050,7 +13050,7 @@
     },
     {
       "metricKey": "okra-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:okra-harvest-volume",
       "title": "オクラの収穫量",
       "sources": [
         {
@@ -13203,7 +13203,7 @@
     },
     {
       "metricKey": "open-system-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:open-system-hospital-count",
       "title": "地域の開業医が設備を使える開放型病院の数",
       "sources": [
         {
@@ -13425,7 +13425,7 @@
     },
     {
       "metricKey": "out-of-prefecture-schooling-share",
-      "pageId": null,
+      "pageId": "ranking:out-of-prefecture-schooling-share",
       "title": "他の都道府県の学校に通う通学者の割合",
       "sources": [
         {
@@ -13502,7 +13502,7 @@
     },
     {
       "metricKey": "outpatient-chemotherapy-room-bed-count",
-      "pageId": null,
+      "pageId": "ranking:outpatient-chemotherapy-room-bed-count",
       "title": "外来で抗がん剤治療を受けるための病床数",
       "sources": [
         {
@@ -13683,7 +13683,7 @@
     },
     {
       "metricKey": "packaged-mochi-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:packaged-mochi-producer-establishment-count",
       "title": "切り餅・包装餅の生産事業所数",
       "sources": [
         {
@@ -14148,7 +14148,7 @@
     },
     {
       "metricKey": "pasture-grass-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:pasture-grass-harvest-volume",
       "title": "牧草の収穫量",
       "sources": [
         {
@@ -14390,7 +14390,7 @@
     },
     {
       "metricKey": "pending-criminal-suspect-count",
-      "pageId": null,
+      "pageId": "ranking:pending-criminal-suspect-count",
       "title": "検察で未処理の刑事事件の人員",
       "sources": [
         {
@@ -14664,7 +14664,7 @@
     },
     {
       "metricKey": "petroleum-mineral-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:petroleum-mineral-wholesale-workers",
       "title": "石油・鉱物の卸売事業所で働く人の数",
       "sources": [
         {

@@ -199,7 +199,7 @@
       "key": "dairy-breed-carcass-production",
       "title": "乳牛(枝肉)の生産量",
       "href": "/ranking/dairy-breed-carcass-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-breed-shipment-count",
@@ -231,7 +231,7 @@
       "key": "dairy-calf-only-farm-count",
       "title": "育成中の乳牛だけを飼う農家の数",
       "href": "/ranking/dairy-calf-only-farm-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-calf-slaughter-count",
@@ -239,7 +239,7 @@
       "key": "dairy-calf-slaughter-count",
       "title": "乳用種の子牛のと畜頭数",
       "href": "/ranking/dairy-calf-slaughter-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-calved-cow-count",
@@ -247,7 +247,7 @@
       "key": "dairy-calved-cow-count",
       "title": "子を産んだことのある乳牛の頭数",
       "href": "/ranking/dairy-calved-cow-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-carcass-weight",
@@ -271,7 +271,7 @@
       "key": "dairy-cattle-farm-entity-count",
       "title": "乳牛を飼う農業経営体の数",
       "href": "/ranking/dairy-cattle-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-head-count-census",
@@ -279,7 +279,7 @@
       "key": "dairy-cattle-head-count-census",
       "title": "農業経営体が飼う乳牛の頭数",
       "href": "/ranking/dairy-cattle-head-count-census",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cattle-holdings",
@@ -335,7 +335,7 @@
       "key": "dairy-cattle-two-years-and-over-count",
       "title": "2歳以上の乳牛の頭数",
       "href": "/ranking/dairy-cattle-two-years-and-over-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-cooperative-corporation-count",
@@ -367,7 +367,7 @@
       "key": "dairy-cow-shipment-count",
       "title": "乳用めす牛の出荷頭数",
       "href": "/ranking/dairy-cow-shipment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-eggs-group-consumption-expenditure",
@@ -447,7 +447,7 @@
       "key": "dairy-helper-farm-entity-count",
       "title": "酪農ヘルパーをする農業経営体の数",
       "href": "/ranking/dairy-helper-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-main-farm-entity-count",
@@ -527,7 +527,7 @@
       "key": "dairy-steer-shipment-count",
       "title": "乳用おす牛の出荷頭数",
       "href": "/ranking/dairy-steer-shipment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-uncalved-heifer-count",
@@ -535,7 +535,7 @@
       "key": "dairy-uncalved-heifer-count",
       "title": "2歳以上で子を産んでいない乳牛の頭数",
       "href": "/ranking/dairy-uncalved-heifer-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dairy-wholesale-establishments",
@@ -575,7 +575,7 @@
       "key": "daisy-bedding-plant-area",
       "title": "デージー(花壇用の苗)の作付面積",
       "href": "/ranking/daisy-bedding-plant-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daisy-bedding-plant-shipment",
@@ -583,7 +583,7 @@
       "key": "daisy-bedding-plant-shipment",
       "title": "デージー(花壇用の苗)の出荷量",
       "href": "/ranking/daisy-bedding-plant-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dam-count",
@@ -871,7 +871,7 @@
       "key": "day-time-population-female",
       "title": "女性の昼間人口",
       "href": "/ranking/day-time-population-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:day-time-population-male",
@@ -879,7 +879,7 @@
       "key": "day-time-population-male",
       "title": "男性の昼間人口",
       "href": "/ranking/day-time-population-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:day-time-population-ratio",
@@ -903,7 +903,7 @@
       "key": "day-trip-participation-rate-age-10-over",
       "title": "行楽行動者率",
       "href": "/ranking/day-trip-participation-rate-age-10-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:day-trip-participation-rate-age-15-over",
@@ -911,7 +911,7 @@
       "key": "day-trip-participation-rate-age-15-over",
       "title": "行楽行動者率",
       "href": "/ranking/day-trip-participation-rate-age-15-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:day-trip-participation-rate-age-15-over-female",
@@ -919,7 +919,7 @@
       "key": "day-trip-participation-rate-age-15-over-female",
       "title": "行楽行動者率",
       "href": "/ranking/day-trip-participation-rate-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:day-trip-participation-rate-age-15-over-male",
@@ -927,7 +927,7 @@
       "key": "day-trip-participation-rate-age-15-over-male",
       "title": "行楽行動者率",
       "href": "/ranking/day-trip-participation-rate-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:daytime-nighttime-population-ratio-age-15-19",
@@ -999,7 +999,7 @@
       "key": "death-accident-female",
       "title": "不慮の事故による死亡者数",
       "href": "/ranking/death-accident-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:death-accident-male-persons",
@@ -1007,7 +1007,7 @@
       "key": "death-accident-male-persons",
       "title": "不慮の事故による死亡者数",
       "href": "/ranking/death-accident-male-persons",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:death-age-90-or-older-rate",
@@ -1111,7 +1111,7 @@
       "key": "deaths-age-0-4-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-0-4-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-0-4-male",
@@ -1119,7 +1119,7 @@
       "key": "deaths-age-0-4-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-0-4-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-10-14",
@@ -1127,7 +1127,7 @@
       "key": "deaths-age-10-14",
       "title": "死亡数",
       "href": "/ranking/deaths-age-10-14",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-10-14-female",
@@ -1135,7 +1135,7 @@
       "key": "deaths-age-10-14-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-10-14-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-10-14-male",
@@ -1143,7 +1143,7 @@
       "key": "deaths-age-10-14-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-10-14-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-100-over",
@@ -1151,7 +1151,7 @@
       "key": "deaths-age-100-over",
       "title": "死亡数",
       "href": "/ranking/deaths-age-100-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-100-over-female",
@@ -1159,7 +1159,7 @@
       "key": "deaths-age-100-over-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-100-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-100-over-male",
@@ -1167,7 +1167,7 @@
       "key": "deaths-age-100-over-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-100-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-15-19",
@@ -1175,7 +1175,7 @@
       "key": "deaths-age-15-19",
       "title": "死亡数",
       "href": "/ranking/deaths-age-15-19",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-15-19-female",
@@ -1183,7 +1183,7 @@
       "key": "deaths-age-15-19-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-15-19-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-15-19-male",
@@ -1191,7 +1191,7 @@
       "key": "deaths-age-15-19-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-15-19-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-20-24",
@@ -1199,7 +1199,7 @@
       "key": "deaths-age-20-24",
       "title": "死亡数",
       "href": "/ranking/deaths-age-20-24",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-20-24-female",
@@ -1207,7 +1207,7 @@
       "key": "deaths-age-20-24-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-20-24-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-20-24-male",
@@ -1215,7 +1215,7 @@
       "key": "deaths-age-20-24-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-20-24-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-25-29",
@@ -1223,7 +1223,7 @@
       "key": "deaths-age-25-29",
       "title": "死亡数",
       "href": "/ranking/deaths-age-25-29",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-25-29-female",
@@ -1231,7 +1231,7 @@
       "key": "deaths-age-25-29-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-25-29-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-25-29-male",
@@ -1239,7 +1239,7 @@
       "key": "deaths-age-25-29-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-25-29-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-30-34",
@@ -1247,7 +1247,7 @@
       "key": "deaths-age-30-34",
       "title": "死亡数",
       "href": "/ranking/deaths-age-30-34",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-30-34-female",
@@ -1255,7 +1255,7 @@
       "key": "deaths-age-30-34-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-30-34-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-30-34-male",
@@ -1263,7 +1263,7 @@
       "key": "deaths-age-30-34-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-30-34-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-35-39",
@@ -1271,7 +1271,7 @@
       "key": "deaths-age-35-39",
       "title": "死亡数",
       "href": "/ranking/deaths-age-35-39",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-35-39-female",
@@ -1279,7 +1279,7 @@
       "key": "deaths-age-35-39-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-35-39-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-35-39-male",
@@ -1287,7 +1287,7 @@
       "key": "deaths-age-35-39-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-35-39-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-40-44",
@@ -1295,7 +1295,7 @@
       "key": "deaths-age-40-44",
       "title": "死亡数",
       "href": "/ranking/deaths-age-40-44",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-40-44-female",
@@ -1303,7 +1303,7 @@
       "key": "deaths-age-40-44-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-40-44-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-40-44-male",
@@ -1311,7 +1311,7 @@
       "key": "deaths-age-40-44-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-40-44-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-45-49",
@@ -1319,7 +1319,7 @@
       "key": "deaths-age-45-49",
       "title": "死亡数",
       "href": "/ranking/deaths-age-45-49",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-45-49-female",
@@ -1327,7 +1327,7 @@
       "key": "deaths-age-45-49-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-45-49-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-45-49-male",
@@ -1335,7 +1335,7 @@
       "key": "deaths-age-45-49-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-45-49-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-5-9",
@@ -1343,7 +1343,7 @@
       "key": "deaths-age-5-9",
       "title": "死亡数",
       "href": "/ranking/deaths-age-5-9",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-5-9-female",
@@ -1351,7 +1351,7 @@
       "key": "deaths-age-5-9-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-5-9-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-5-9-male",
@@ -1359,7 +1359,7 @@
       "key": "deaths-age-5-9-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-5-9-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-50-54",
@@ -1367,7 +1367,7 @@
       "key": "deaths-age-50-54",
       "title": "死亡数",
       "href": "/ranking/deaths-age-50-54",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-50-54-female",
@@ -1375,7 +1375,7 @@
       "key": "deaths-age-50-54-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-50-54-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-50-54-male",
@@ -1383,7 +1383,7 @@
       "key": "deaths-age-50-54-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-50-54-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-55-59",
@@ -1391,7 +1391,7 @@
       "key": "deaths-age-55-59",
       "title": "死亡数",
       "href": "/ranking/deaths-age-55-59",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-55-59-female",
@@ -1399,7 +1399,7 @@
       "key": "deaths-age-55-59-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-55-59-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-55-59-male",
@@ -1407,7 +1407,7 @@
       "key": "deaths-age-55-59-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-55-59-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-60-64",
@@ -1415,7 +1415,7 @@
       "key": "deaths-age-60-64",
       "title": "死亡数",
       "href": "/ranking/deaths-age-60-64",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-60-64-female",
@@ -1423,7 +1423,7 @@
       "key": "deaths-age-60-64-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-60-64-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-60-64-male",
@@ -1431,7 +1431,7 @@
       "key": "deaths-age-60-64-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-60-64-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-65-69",
@@ -1439,7 +1439,7 @@
       "key": "deaths-age-65-69",
       "title": "死亡数",
       "href": "/ranking/deaths-age-65-69",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-65-69-female",
@@ -1447,7 +1447,7 @@
       "key": "deaths-age-65-69-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-65-69-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-65-69-male",
@@ -1455,7 +1455,7 @@
       "key": "deaths-age-65-69-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-65-69-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-70-74",
@@ -1463,7 +1463,7 @@
       "key": "deaths-age-70-74",
       "title": "死亡数",
       "href": "/ranking/deaths-age-70-74",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-70-74-female",
@@ -1471,7 +1471,7 @@
       "key": "deaths-age-70-74-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-70-74-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-70-74-male",
@@ -1479,7 +1479,7 @@
       "key": "deaths-age-70-74-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-70-74-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-75-79",
@@ -1487,7 +1487,7 @@
       "key": "deaths-age-75-79",
       "title": "死亡数",
       "href": "/ranking/deaths-age-75-79",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-75-79-female",
@@ -1495,7 +1495,7 @@
       "key": "deaths-age-75-79-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-75-79-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-75-79-male",
@@ -1503,7 +1503,7 @@
       "key": "deaths-age-75-79-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-75-79-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-80-84",
@@ -1511,7 +1511,7 @@
       "key": "deaths-age-80-84",
       "title": "死亡数",
       "href": "/ranking/deaths-age-80-84",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-80-84-female",
@@ -1519,7 +1519,7 @@
       "key": "deaths-age-80-84-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-80-84-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-80-84-male",
@@ -1527,7 +1527,7 @@
       "key": "deaths-age-80-84-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-80-84-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-85-89",
@@ -1535,7 +1535,7 @@
       "key": "deaths-age-85-89",
       "title": "死亡数",
       "href": "/ranking/deaths-age-85-89",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-85-89-female",
@@ -1543,7 +1543,7 @@
       "key": "deaths-age-85-89-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-85-89-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-85-89-male",
@@ -1551,7 +1551,7 @@
       "key": "deaths-age-85-89-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-85-89-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-90-94",
@@ -1559,7 +1559,7 @@
       "key": "deaths-age-90-94",
       "title": "死亡数",
       "href": "/ranking/deaths-age-90-94",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-90-94-female",
@@ -1567,7 +1567,7 @@
       "key": "deaths-age-90-94-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-90-94-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-90-94-male",
@@ -1575,7 +1575,7 @@
       "key": "deaths-age-90-94-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-90-94-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-95-99",
@@ -1583,7 +1583,7 @@
       "key": "deaths-age-95-99",
       "title": "死亡数",
       "href": "/ranking/deaths-age-95-99",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-95-99-female",
@@ -1591,7 +1591,7 @@
       "key": "deaths-age-95-99-female",
       "title": "死亡数",
       "href": "/ranking/deaths-age-95-99-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-age-95-99-male",
@@ -1599,7 +1599,7 @@
       "key": "deaths-age-95-99-male",
       "title": "死亡数",
       "href": "/ranking/deaths-age-95-99-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-cerebral-infarction-per-100k",
@@ -1623,7 +1623,7 @@
       "key": "deaths-cerebrovascular-disease-female",
       "title": "脳血管疾患による死亡者数",
       "href": "/ranking/deaths-cerebrovascular-disease-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-cerebrovascular-disease-male",
@@ -1631,7 +1631,7 @@
       "key": "deaths-cerebrovascular-disease-male",
       "title": "脳血管疾患による死亡者数",
       "href": "/ranking/deaths-cerebrovascular-disease-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-cerebrovascular-disease-per-100k",
@@ -1671,7 +1671,7 @@
       "key": "deaths-digestive-diseases-female",
       "title": "女性の消化器系の疾患による死亡者数",
       "href": "/ranking/deaths-digestive-diseases-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-digestive-diseases-male",
@@ -1679,7 +1679,7 @@
       "key": "deaths-digestive-diseases-male",
       "title": "男性の消化器系の疾患による死亡者数",
       "href": "/ranking/deaths-digestive-diseases-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-heart-disease-excl-hypertensive",
@@ -1695,7 +1695,7 @@
       "key": "deaths-heart-disease-excl-hypertensive-female",
       "title": "心疾患による死亡者数",
       "href": "/ranking/deaths-heart-disease-excl-hypertensive-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-heart-disease-excl-hypertensive-male",
@@ -1703,7 +1703,7 @@
       "key": "deaths-heart-disease-excl-hypertensive-male",
       "title": "心疾患による死亡者数",
       "href": "/ranking/deaths-heart-disease-excl-hypertensive-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-heart-disease-excl-hypertensive-per-100k",
@@ -1727,7 +1727,7 @@
       "key": "deaths-hypertensive-diseases-female",
       "title": "高血圧性疾患による死亡者数",
       "href": "/ranking/deaths-hypertensive-diseases-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-hypertensive-diseases-male",
@@ -1735,7 +1735,7 @@
       "key": "deaths-hypertensive-diseases-male",
       "title": "高血圧性疾患による死亡者数",
       "href": "/ranking/deaths-hypertensive-diseases-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-hypertensive-diseases-per-100k",
@@ -1759,7 +1759,7 @@
       "key": "deaths-infectious-parasitic-diseases-female",
       "title": "女性の感染症及び寄生虫症による死亡者数",
       "href": "/ranking/deaths-infectious-parasitic-diseases-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-infectious-parasitic-diseases-male",
@@ -1767,7 +1767,7 @@
       "key": "deaths-infectious-parasitic-diseases-male",
       "title": "男性の感染症及び寄生虫症による死亡者数",
       "href": "/ranking/deaths-infectious-parasitic-diseases-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-lifestyle-diseases",
@@ -1783,7 +1783,7 @@
       "key": "deaths-lifestyle-diseases-female",
       "title": "生活習慣病による死亡者数",
       "href": "/ranking/deaths-lifestyle-diseases-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-lifestyle-diseases-male",
@@ -1791,7 +1791,7 @@
       "key": "deaths-lifestyle-diseases-male",
       "title": "生活習慣病による死亡者数",
       "href": "/ranking/deaths-lifestyle-diseases-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-lifestyle-diseases-per-100k",
@@ -1815,7 +1815,7 @@
       "key": "deaths-malignant-neoplasms-female",
       "title": "女性の悪性新生物による死亡者数",
       "href": "/ranking/deaths-malignant-neoplasms-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-malignant-neoplasms-male",
@@ -1823,7 +1823,7 @@
       "key": "deaths-malignant-neoplasms-male",
       "title": "男性の悪性新生物による死亡者数",
       "href": "/ranking/deaths-malignant-neoplasms-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-malignant-neoplasms-per-100k",
@@ -1855,7 +1855,7 @@
       "key": "deaths-respiratory-diseases-female",
       "title": "女性の呼吸器系の疾患による死亡者数",
       "href": "/ranking/deaths-respiratory-diseases-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-respiratory-diseases-male",
@@ -1863,7 +1863,7 @@
       "key": "deaths-respiratory-diseases-male",
       "title": "男性の呼吸器系の疾患による死亡者数",
       "href": "/ranking/deaths-respiratory-diseases-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-tuberculosis",
@@ -1879,7 +1879,7 @@
       "key": "deaths-tuberculosis-female",
       "title": "女性の結核による死亡者数",
       "href": "/ranking/deaths-tuberculosis-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deaths-tuberculosis-male",
@@ -1887,7 +1887,7 @@
       "key": "deaths-tuberculosis-male",
       "title": "男性の結核による死亡者数",
       "href": "/ranking/deaths-tuberculosis-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:debris-flow-special-warning-zone-count",
@@ -2031,7 +2031,7 @@
       "key": "dedicated-tea-field-area",
       "title": "茶だけを植えた畑の面積",
       "href": "/ranking/dedicated-tea-field-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:deep-fried-fish-cake-consumption-expenditure",
@@ -2311,7 +2311,7 @@
       "key": "dendrobium-potted-area",
       "title": "デンドロビウム(鉢植え)の収穫面積",
       "href": "/ranking/dendrobium-potted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dendrobium-potted-grower-count",
@@ -2327,7 +2327,7 @@
       "key": "dendrobium-potted-shipment",
       "title": "デンドロビウム(鉢植え)の出荷量",
       "href": "/ranking/dendrobium-potted-shipment",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:densely-inhabited-district-population",
@@ -3255,7 +3255,7 @@
       "key": "department-supermarket-employee-count",
       "title": "百貨店とスーパーで働く人の数",
       "href": "/ranking/department-supermarket-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-supermarket-food-sales",
@@ -3279,7 +3279,7 @@
       "key": "department-supermarket-sales-floor-area",
       "title": "百貨店とスーパーの売場面積",
       "href": "/ranking/department-supermarket-sales-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:department-supermarket-store-count",
@@ -3287,7 +3287,7 @@
       "key": "department-supermarket-store-count",
       "title": "百貨店とスーパーの店舗数",
       "href": "/ranking/department-supermarket-store-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:departures-abroad",
@@ -5367,7 +5367,7 @@
       "key": "divorced-ratio-age-15-64-female",
       "title": "離別者割合",
       "href": "/ranking/divorced-ratio-age-15-64-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-ratio-age-15-64-male",
@@ -5375,7 +5375,7 @@
       "key": "divorced-ratio-age-15-64-male",
       "title": "離別者割合",
       "href": "/ranking/divorced-ratio-age-15-64-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-ratio-age-65-over-female",
@@ -5383,7 +5383,7 @@
       "key": "divorced-ratio-age-65-over-female",
       "title": "離別者割合",
       "href": "/ranking/divorced-ratio-age-65-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-ratio-age-65-over-male",
@@ -5391,7 +5391,7 @@
       "key": "divorced-ratio-age-65-over-male",
       "title": "離別者割合",
       "href": "/ranking/divorced-ratio-age-65-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:divorced-ratio-female-15-plus",
@@ -5671,7 +5671,7 @@
       "key": "domestic-travel-participation-rate-age-10-over",
       "title": "国内旅行行動者率",
       "href": "/ranking/domestic-travel-participation-rate-age-10-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-travel-participation-rate-age-15-over",
@@ -5679,7 +5679,7 @@
       "key": "domestic-travel-participation-rate-age-15-over",
       "title": "国内旅行行動者率",
       "href": "/ranking/domestic-travel-participation-rate-age-15-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-travel-participation-rate-age-15-over-female",
@@ -5687,7 +5687,7 @@
       "key": "domestic-travel-participation-rate-age-15-over-female",
       "title": "国内旅行行動者率",
       "href": "/ranking/domestic-travel-participation-rate-age-15-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-travel-participation-rate-age-15-over-male",
@@ -5695,7 +5695,7 @@
       "key": "domestic-travel-participation-rate-age-15-over-male",
       "title": "国内旅行行動者率",
       "href": "/ranking/domestic-travel-participation-rate-age-15-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:domestic-travel-spending-per-visitor-by-destination",
@@ -6327,7 +6327,7 @@
       "key": "drinking-milk-total-production",
       "title": "飲用牛乳等の生産量",
       "href": "/ranking/drinking-milk-total-production",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:drinking-out-consumption-expenditure",
@@ -6647,7 +6647,7 @@
       "key": "dry-cow-count",
       "title": "乳を休ませている牛の頭数",
       "href": "/ranking/dry-cow-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dry-dog-food-former-spec-2-price",
@@ -6767,7 +6767,7 @@
       "key": "dual-income-households-child-under-18",
       "title": "共働き世帯数",
       "href": "/ranking/dual-income-households-child-under-18",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-income-households-child-under-6",
@@ -6775,7 +6775,7 @@
       "key": "dual-income-households-child-under-6",
       "title": "共働き世帯数",
       "href": "/ranking/dual-income-households-child-under-6",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dual-income-households-without-children",
@@ -6847,7 +6847,7 @@
       "key": "dust-facility-establishment-count",
       "title": "粉じん発生施設がある工場・事業場の数",
       "href": "/ranking/dust-facility-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-installation-notification-count",
@@ -6855,7 +6855,7 @@
       "key": "dust-facility-installation-notification-count",
       "title": "粉じんを出す施設の設置届出件数",
       "href": "/ranking/dust-facility-installation-notification-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-facility-mine-safety-law-count",
@@ -6863,7 +6863,7 @@
       "key": "dust-facility-mine-safety-law-count",
       "title": "鉱山の粉じん発生施設の数",
       "href": "/ranking/dust-facility-mine-safety-law-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-screening-machine-count",
@@ -6871,7 +6871,7 @@
       "key": "dust-screening-machine-count",
       "title": "粉じんを出すふるいの数",
       "href": "/ranking/dust-screening-machine-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dust-storage-yard-count",
@@ -6879,7 +6879,7 @@
       "key": "dust-storage-yard-count",
       "title": "粉じんを出す堆積場の数",
       "href": "/ranking/dust-storage-yard-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:duvet-cover-price",
@@ -6895,7 +6895,7 @@
       "key": "dvd-player-price",
       "title": "DVDプレーヤーの価格",
       "href": "/ranking/dvd-player-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dvd-recorder-price",
@@ -6903,7 +6903,7 @@
       "key": "dvd-recorder-price",
       "title": "DVDレコーダーの価格",
       "href": "/ranking/dvd-recorder-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dvd-rental-fee",
@@ -6919,7 +6919,7 @@
       "key": "dvd-software-price",
       "title": "DVDソフトの価格",
       "href": "/ranking/dvd-software-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwarf-apple-rootstock-area",
@@ -6927,7 +6927,7 @@
       "key": "dwarf-apple-rootstock-area",
       "title": "木を低く育てる台木(わい性台)のりんごの栽培面積",
       "href": "/ranking/dwarf-apple-rootstock-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-density",
@@ -6943,7 +6943,7 @@
       "key": "dwelling-elderly-couple-households-age-60-over",
       "title": "住宅に住む高齢夫婦世帯数",
       "href": "/ranking/dwelling-elderly-couple-households-age-60-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-elderly-single-households-age-60-over",
@@ -6951,7 +6951,7 @@
       "key": "dwelling-elderly-single-households-age-60-over",
       "title": "住宅に住む高齢単身世帯数",
       "href": "/ranking/dwelling-elderly-single-households-age-60-over",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-floor-area-100m2-or-more-household-ratio",
@@ -6959,7 +6959,7 @@
       "key": "dwelling-floor-area-100m2-or-more-household-ratio",
       "title": "延べ面積100㎡以上の住宅に住む世帯の割合",
       "href": "/ranking/dwelling-floor-area-100m2-or-more-household-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-floor-area-under-30m2-household-ratio",
@@ -6967,7 +6967,7 @@
       "key": "dwelling-floor-area-under-30m2-household-ratio",
       "title": "延べ面積30㎡未満の住宅に住む世帯の割合",
       "href": "/ranking/dwelling-floor-area-under-30m2-household-ratio",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwelling-per-floor-area",
@@ -7127,7 +7127,7 @@
       "key": "dwellings-demolished-for-rebuilding",
       "title": "建て替えのために取り壊された住宅の戸数",
       "href": "/ranking/dwellings-demolished-for-rebuilding",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwellings-facing-road-10m-plus",
@@ -7263,7 +7263,7 @@
       "key": "dwellings-per-apartment-building",
       "title": "共同住宅1棟あたりの住宅数",
       "href": "/ranking/dwellings-per-apartment-building",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwellings-per-household",
@@ -7279,7 +7279,7 @@
       "key": "dwellings-per-row-house-building",
       "title": "長屋1棟あたりの住宅数",
       "href": "/ranking/dwellings-per-row-house-building",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dwellings-repair-needed-ratio-0pct",
@@ -7551,7 +7551,7 @@
       "key": "dye-organic-pigment-manufacturing-industry-employee-count",
       "title": "合成染料・有機顔料製造業の従業者数",
       "href": "/ranking/dye-organic-pigment-manufacturing-industry-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-paint-synthetic-resin-seaborne-cargo",
@@ -7559,7 +7559,7 @@
       "key": "dye-paint-synthetic-resin-seaborne-cargo",
       "title": "染料・塗料・合成樹脂などの化学工業品の海上出入貨物量",
       "href": "/ranking/dye-paint-synthetic-resin-seaborne-cargo",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-pigment-wholesale-establishment-count",
@@ -7567,7 +7567,7 @@
       "key": "dye-pigment-wholesale-establishment-count",
       "title": "染料・顔料の卸売事業所の数",
       "href": "/ranking/dye-pigment-wholesale-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-pigment-wholesale-goods-sales",
@@ -7575,7 +7575,7 @@
       "key": "dye-pigment-wholesale-goods-sales",
       "title": "染料・顔料の卸売販売額",
       "href": "/ranking/dye-pigment-wholesale-goods-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dye-pigment-wholesale-goods-seller-count",
@@ -7583,7 +7583,7 @@
       "key": "dye-pigment-wholesale-goods-seller-count",
       "title": "染料・顔料を扱う卸売事業所の数",
       "href": "/ranking/dye-pigment-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyeing-factory-establishments",
@@ -7591,7 +7591,7 @@
       "key": "dyeing-factory-establishments",
       "title": "染色の工場・工房の数",
       "href": "/ranking/dyeing-factory-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyeing-factory-workers",
@@ -7599,7 +7599,7 @@
       "key": "dyeing-factory-workers",
       "title": "染色の工場・工房で働く人の数",
       "href": "/ranking/dyeing-factory-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyslipidemia-outpatient-count",
@@ -7607,7 +7607,7 @@
       "key": "dyslipidemia-outpatient-count",
       "title": "脂質異常症の外来患者数",
       "href": "/ranking/dyslipidemia-outpatient-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:dyslipidemia-under-treatment-person-count",
@@ -7615,7 +7615,7 @@
       "key": "dyslipidemia-under-treatment-person-count",
       "title": "脂質異常症で通院している人の数",
       "href": "/ranking/dyslipidemia-under-treatment-person-count",
-      "published": false
+      "published": true
     }
   ]
 }

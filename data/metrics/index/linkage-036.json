@@ -1308,7 +1308,7 @@
     },
     {
       "metricKey": "average-time-primary-activities-age-10-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-primary-activities-age-10-over-female",
       "title": "1次活動の平均時間",
       "sources": [
         {
@@ -3371,7 +3371,7 @@
     },
     {
       "metricKey": "deaths-age-85-89-male",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-85-89-male",
       "title": "死亡数",
       "sources": [
         {
@@ -3641,7 +3641,7 @@
     },
     {
       "metricKey": "elementary-pupils-sleep-time",
-      "pageId": null,
+      "pageId": "ranking:elementary-pupils-sleep-time",
       "title": "小学生の睡眠時間",
       "sources": [
         {
@@ -4127,7 +4127,7 @@
     },
     {
       "metricKey": "farm-household-average-size",
-      "pageId": null,
+      "pageId": "ranking:farm-household-average-size",
       "title": "販売農家の平均世帯人数",
       "sources": [
         {
@@ -4164,7 +4164,7 @@
     },
     {
       "metricKey": "farm-manager-aged-65-plus-share",
-      "pageId": null,
+      "pageId": "ranking:farm-manager-aged-65-plus-share",
       "title": "経営主が65歳以上の農業経営体の割合",
       "sources": [
         {
@@ -4221,7 +4221,7 @@
     },
     {
       "metricKey": "farm-temporary-worker-entity-count",
-      "pageId": null,
+      "pageId": "ranking:farm-temporary-worker-entity-count",
       "title": "臨時雇いを使う農業経営体の数",
       "sources": [
         {
@@ -4332,7 +4332,7 @@
     },
     {
       "metricKey": "farm-top-sales-agricultural-cooperative-share",
-      "pageId": null,
+      "pageId": "ranking:farm-top-sales-agricultural-cooperative-share",
       "title": "農協が一番の出荷先の農業経営体の割合",
       "sources": [
         {
@@ -4992,7 +4992,7 @@
     },
     {
       "metricKey": "flower-main-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:flower-main-farm-entity-count",
       "title": "花や花木づくりが稼ぎ頭の農業経営体の数",
       "sources": [
         {
@@ -5108,7 +5108,7 @@
     },
     {
       "metricKey": "food-manufacturing-capital-investment",
-      "pageId": null,
+      "pageId": "ranking:food-manufacturing-capital-investment",
       "title": "食料品製造業の設備投資額",
       "sources": [
         {
@@ -5553,7 +5553,7 @@
     },
     {
       "metricKey": "forest-management-researcher-count",
-      "pageId": null,
+      "pageId": "ranking:forest-management-researcher-count",
       "title": "森林の経営と管理を専門とする研究者数",
       "sources": [
         {
@@ -5750,7 +5750,7 @@
     },
     {
       "metricKey": "fruit-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:fruit-wholesale-sales",
       "title": "果物の卸売の年間販売額",
       "sources": [
         {
@@ -5895,7 +5895,7 @@
     },
     {
       "metricKey": "gas-station-retail-sales",
-      "pageId": null,
+      "pageId": "ranking:gas-station-retail-sales",
       "title": "ガソリンスタンドの年間販売額",
       "sources": [
         {
@@ -6000,7 +6000,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-coverage-per-household",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-coverage-per-household",
       "title": "園芸施設共済の1戸当たり補償額",
       "sources": [
         {
@@ -6109,7 +6109,7 @@
     },
     {
       "metricKey": "hemorrhoid-symptom-person-count",
-      "pageId": null,
+      "pageId": "ranking:hemorrhoid-symptom-person-count",
       "title": "痔の痛みや出血の自覚症状がある人の数",
       "sources": [
         {
@@ -6349,7 +6349,7 @@
     },
     {
       "metricKey": "high-school-dropout-reason-career-change-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-dropout-reason-career-change-share",
       "title": "高校の中途退学理由で進路の変更が占める割合",
       "sources": [
         {
@@ -6851,7 +6851,7 @@
     },
     {
       "metricKey": "household-unused-residential-land-share",
-      "pageId": null,
+      "pageId": "ranking:household-unused-residential-land-share",
       "title": "自宅の敷地以外に持つ宅地の面積のうち使っていない割合",
       "sources": [
         {
@@ -6896,7 +6896,7 @@
     },
     {
       "metricKey": "household-utensil-store-sales",
-      "pageId": null,
+      "pageId": "ranking:household-utensil-store-sales",
       "title": "金物・食器などの生活雑貨の店の年間販売額",
       "sources": [
         {
@@ -7321,7 +7321,7 @@
     },
     {
       "metricKey": "industrial-plastic-product-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:industrial-plastic-product-manufacturing-establishment-count",
       "title": "工業用プラスチック製品製造業の事業所数",
       "sources": [
         {
@@ -7787,7 +7787,7 @@
     },
     {
       "metricKey": "ja-credit-gross-profit",
-      "pageId": null,
+      "pageId": "ranking:ja-credit-gross-profit",
       "title": "農協の貯金・貸出し事業の総利益",
       "sources": [
         {
@@ -8017,7 +8017,7 @@
     },
     {
       "metricKey": "ja-funeral-center-count",
-      "pageId": null,
+      "pageId": "ranking:ja-funeral-center-count",
       "title": "農協の葬祭センターの数",
       "sources": [
         {
@@ -8246,7 +8246,7 @@
     },
     {
       "metricKey": "ja-pulses-sales-value",
-      "pageId": null,
+      "pageId": "ranking:ja-pulses-sales-value",
       "title": "農協の雑穀・豆類の販売取扱高",
       "sources": [
         {
@@ -8520,7 +8520,7 @@
     },
     {
       "metricKey": "judicial-scrivener-office-establishments",
-      "pageId": null,
+      "pageId": "ranking:judicial-scrivener-office-establishments",
       "title": "司法書士・土地家屋調査士などの事務所の数",
       "sources": [
         {
@@ -8686,7 +8686,7 @@
     },
     {
       "metricKey": "junior-college-and-university-entrants-female",
-      "pageId": null,
+      "pageId": "ranking:junior-college-and-university-entrants-female",
       "title": "女性の短期大学・大学入学者数",
       "sources": [
         {
@@ -8763,7 +8763,7 @@
     },
     {
       "metricKey": "layer-hen-manure-output",
-      "pageId": null,
+      "pageId": "ranking:layer-hen-manure-output",
       "title": "採卵鶏のふん尿の排出量",
       "sources": [
         {
@@ -8801,7 +8801,7 @@
     },
     {
       "metricKey": "lisianthus-cut-flower-grower-count",
-      "pageId": null,
+      "pageId": "ranking:lisianthus-cut-flower-grower-count",
       "title": "トルコギキョウ(切り花)を栽培する農家の数",
       "sources": [
         {
@@ -8909,7 +8909,7 @@
     },
     {
       "metricKey": "machinery-smoke-facility-count",
-      "pageId": null,
+      "pageId": "ranking:machinery-smoke-facility-count",
       "title": "機械器具製造業のばい煙発生施設の数",
       "sources": [
         {
@@ -8943,7 +8943,7 @@
     },
     {
       "metricKey": "mandarin-orange-standard-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:mandarin-orange-standard-shipment-volume",
       "title": "普通温州みかんの出荷量",
       "sources": [
         {
@@ -9042,7 +9042,7 @@
     },
     {
       "metricKey": "manufacturing-lease-payment-amount",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-lease-payment-amount",
       "title": "製造業のリース支払額",
       "sources": [
         {
@@ -9208,7 +9208,7 @@
     },
     {
       "metricKey": "mechanical-engineer-count",
-      "pageId": null,
+      "pageId": "ranking:mechanical-engineer-count",
       "title": "機械技術者の人数",
       "sources": [
         {
@@ -9383,7 +9383,7 @@
     },
     {
       "metricKey": "motor-vehicle-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:motor-vehicle-wholesale-sales",
       "title": "自動車・二輪車の車両の卸売の年間販売額",
       "sources": [
         {
@@ -9762,7 +9762,7 @@
     },
     {
       "metricKey": "music-school-workers",
-      "pageId": null,
+      "pageId": "ranking:music-school-workers",
       "title": "音楽教室で働く人の数",
       "sources": [
         {
@@ -10026,7 +10026,7 @@
     },
     {
       "metricKey": "nanko-ume-pickling-use-volume",
-      "pageId": null,
+      "pageId": "ranking:nanko-ume-pickling-use-volume",
       "title": "梅干し用の南高梅の量",
       "sources": [
         {
@@ -10062,7 +10062,7 @@
     },
     {
       "metricKey": "net-migration-male",
-      "pageId": null,
+      "pageId": "ranking:net-migration-male",
       "title": "男性の転入超過数",
       "sources": [
         {
@@ -10185,7 +10185,7 @@
     },
     {
       "metricKey": "oak-planted-forest-area",
-      "pageId": null,
+      "pageId": "ranking:oak-planted-forest-area",
       "title": "ナラ類の人工林の面積",
       "sources": [
         {
@@ -10223,7 +10223,7 @@
     },
     {
       "metricKey": "one-seg-receiver-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:one-seg-receiver-household-ownership-rate",
       "title": "ワンセグ受信機器を持つ世帯の割合",
       "sources": [
         {
@@ -10257,7 +10257,7 @@
     },
     {
       "metricKey": "online-shopping-reason-no-travel-rate",
-      "pageId": null,
+      "pageId": "ranking:online-shopping-reason-no-travel-rate",
       "title": "店へ行く手間がないからネットで買う人の割合",
       "sources": [
         {
@@ -10297,7 +10297,7 @@
     },
     {
       "metricKey": "other-goods-lease-contract-amount",
-      "pageId": null,
+      "pageId": "ranking:other-goods-lease-contract-amount",
       "title": "衣装・映像ソフトなどのリース契約高",
       "sources": [
         {
@@ -10362,7 +10362,7 @@
     },
     {
       "metricKey": "outflow-commuter-student-population-female",
-      "pageId": null,
+      "pageId": "ranking:outflow-commuter-student-population-female",
       "title": "他県で従業・通学している人口・女性の流出人口",
       "sources": [
         {
@@ -10634,7 +10634,7 @@
     },
     {
       "metricKey": "own-job-worry-person-count",
-      "pageId": null,
+      "pageId": "ranking:own-job-worry-person-count",
       "title": "自分の仕事の悩みやストレスがある人の数",
       "sources": [
         {
@@ -10815,7 +10815,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-under-18",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-under-18",
       "title": "身体障害者手帳を持つ18歳未満の子どもの数",
       "sources": [
         {
@@ -10910,7 +10910,7 @@
     },
     {
       "metricKey": "pollution-complaints-source-parking-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-source-parking-count",
       "title": "駐車場業が発生源の公害苦情の件数",
       "sources": [
         {
@@ -10946,7 +10946,7 @@
     },
     {
       "metricKey": "pollution-complaints-source-road-count",
-      "pageId": null,
+      "pageId": "ranking:pollution-complaints-source-road-count",
       "title": "道路が発生源の公害苦情の件数",
       "sources": [
         {

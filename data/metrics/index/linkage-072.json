@@ -3023,7 +3023,7 @@
     },
     {
       "metricKey": "deaths-age-40-44",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-40-44",
       "title": "死亡数",
       "sources": [
         {
@@ -3055,7 +3055,7 @@
     },
     {
       "metricKey": "deaths-age-55-59",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-55-59",
       "title": "死亡数",
       "sources": [
         {
@@ -3087,7 +3087,7 @@
     },
     {
       "metricKey": "deaths-age-90-94-female",
-      "pageId": null,
+      "pageId": "ranking:deaths-age-90-94-female",
       "title": "死亡数",
       "sources": [
         {
@@ -3158,7 +3158,7 @@
     },
     {
       "metricKey": "department-supermarket-store-count",
-      "pageId": null,
+      "pageId": "ranking:department-supermarket-store-count",
       "title": "百貨店とスーパーの店舗数",
       "sources": [
         {
@@ -3927,7 +3927,7 @@
     },
     {
       "metricKey": "dust-storage-yard-count",
-      "pageId": null,
+      "pageId": "ranking:dust-storage-yard-count",
       "title": "粉じんを出す堆積場の数",
       "sources": [
         {
@@ -3961,7 +3961,7 @@
     },
     {
       "metricKey": "electrical-equipment-repair-industry-part-time-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:electrical-equipment-repair-industry-part-time-worker-rate",
       "title": "電気機器の修理業で働く人のうちパート・アルバイトの割合",
       "sources": [
         {
@@ -4378,7 +4378,7 @@
     },
     {
       "metricKey": "farmers-market-livestock-product-sales",
-      "pageId": null,
+      "pageId": "ranking:farmers-market-livestock-product-sales",
       "title": "農産物直売所の畜産物の販売金額",
       "sources": [
         {
@@ -4613,7 +4613,7 @@
     },
     {
       "metricKey": "farmland-converted-by-non-farm-individual-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-converted-by-non-farm-individual-area",
       "title": "農家以外の個人が転用した農地の面積",
       "sources": [
         {
@@ -4654,7 +4654,7 @@
     },
     {
       "metricKey": "female-continuous-employment-years",
-      "pageId": null,
+      "pageId": "ranking:female-continuous-employment-years",
       "title": "女性が今の仕事を続けている平均年数",
       "sources": [
         {
@@ -4832,7 +4832,7 @@
     },
     {
       "metricKey": "final-education-population-high-school-age-15-19",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-high-school-age-15-19",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -4864,7 +4864,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-60-over-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-60-over-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5198,7 +5198,7 @@
     },
     {
       "metricKey": "fishery-cooperative-shellfish-sales-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-shellfish-sales-value",
       "title": "漁協の貝類の販売取扱高",
       "sources": [
         {
@@ -5335,7 +5335,7 @@
     },
     {
       "metricKey": "fishery-species-catch-turban-shell",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-turban-shell",
       "title": "サザエ漁獲量",
       "sources": [
         {
@@ -5575,7 +5575,7 @@
     },
     {
       "metricKey": "flood-damaged-business-worker-count",
-      "pageId": null,
+      "pageId": "ranking:flood-damaged-business-worker-count",
       "title": "水害で被災した事業所で働く人の数",
       "sources": [
         {
@@ -5613,7 +5613,7 @@
     },
     {
       "metricKey": "food-poisoning-incident-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-incident-count",
       "title": "食中毒の発生件数",
       "sources": [
         {
@@ -5649,7 +5649,7 @@
     },
     {
       "metricKey": "footwear-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:footwear-wholesale-establishments",
       "title": "靴・履物の卸売事業所の数",
       "sources": [
         {
@@ -5731,7 +5731,7 @@
     },
     {
       "metricKey": "foreign-population-bolivia",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-bolivia",
       "title": "外国人人口",
       "sources": [
         {
@@ -5888,7 +5888,7 @@
     },
     {
       "metricKey": "forestry-cooperative-final-felling-log-volume",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-final-felling-log-volume",
       "title": "森林組合の主伐による丸太の生産量",
       "sources": [
         {
@@ -6430,7 +6430,7 @@
     },
     {
       "metricKey": "general-food-store-sales",
-      "pageId": null,
+      "pageId": "ranking:general-food-store-sales",
       "title": "食料品スーパーなど総合的な食料品店の年間販売額",
       "sources": [
         {
@@ -6708,7 +6708,7 @@
     },
     {
       "metricKey": "general-industrial-machinery-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:general-industrial-machinery-manufacturing-establishment-count",
       "title": "エレベータ・運搬設備・冷凍機などの製造業の事業所数",
       "sources": [
         {
@@ -7435,7 +7435,7 @@
     },
     {
       "metricKey": "german-guest-nights",
-      "pageId": null,
+      "pageId": "ranking:german-guest-nights",
       "title": "ドイツからの延べ宿泊者数",
       "sources": [
         {
@@ -7470,7 +7470,7 @@
     },
     {
       "metricKey": "golf-range-ball-fee",
-      "pageId": null,
+      "pageId": "ranking:golf-range-ball-fee",
       "title": "ゴルフ練習場のボール代",
       "sources": [
         {
@@ -7548,7 +7548,7 @@
     },
     {
       "metricKey": "handrail-installation-owner-home-rate",
-      "pageId": null,
+      "pageId": "ranking:handrail-installation-owner-home-rate",
       "title": "手すりを取り付けた持ち家の割合",
       "sources": [
         {
@@ -7732,7 +7732,7 @@
     },
     {
       "metricKey": "high-school-female-principal-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-female-principal-share",
       "title": "高校の女性校長の割合",
       "sources": [
         {
@@ -7993,7 +7993,7 @@
     },
     {
       "metricKey": "high-school-graduates-employed-in-construction-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-employed-in-construction-share",
       "title": "高卒で就職した人のうち建設業に就く割合",
       "sources": [
         {
@@ -8732,7 +8732,7 @@
     },
     {
       "metricKey": "household-forest-asset-value",
-      "pageId": null,
+      "pageId": "ranking:household-forest-asset-value",
       "title": "世帯が持つ山林の資産額",
       "sources": [
         {
@@ -8769,7 +8769,7 @@
     },
     {
       "metricKey": "household-sundries-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:household-sundries-retail-goods-seller-count",
       "title": "荒物（台所・掃除の日用雑貨）を売る店の数",
       "sources": [
         {
@@ -8885,7 +8885,7 @@
     },
     {
       "metricKey": "illegal-dumping-complaints-waste-oil-acid-count",
-      "pageId": null,
+      "pageId": "ranking:illegal-dumping-complaints-waste-oil-acid-count",
       "title": "廃油・廃酸の不法投棄の苦情件数",
       "sources": [
         {
@@ -8919,7 +8919,7 @@
     },
     {
       "metricKey": "imported-roundwood-volume",
-      "pageId": null,
+      "pageId": "ranking:imported-roundwood-volume",
       "title": "工場に入る輸入丸太の量",
       "sources": [
         {
@@ -9829,7 +9829,7 @@
     },
     {
       "metricKey": "inland-aquaculture-area",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-area",
       "title": "川や湖の地域の養殖に使う池などの面積",
       "sources": [
         {
@@ -9930,7 +9930,7 @@
     },
     {
       "metricKey": "inpatient-treatment-rate-age-0-4",
-      "pageId": null,
+      "pageId": "ranking:inpatient-treatment-rate-age-0-4",
       "title": "0〜4歳の入院受療率",
       "sources": [
         {
@@ -10382,7 +10382,7 @@
     },
     {
       "metricKey": "internet-service-industry-female-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:internet-service-industry-female-worker-rate",
       "title": "サイト運営などのネットサービス業で働く人のうち女性の割合",
       "sources": [
         {
@@ -10486,7 +10486,7 @@
     },
     {
       "metricKey": "knit-outerwear-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:knit-outerwear-manufacturing-industry-employee-count",
       "title": "ニット製外衣製造業の従業者数",
       "sources": [
         {
@@ -10852,7 +10852,7 @@
     },
     {
       "metricKey": "laundry-worker-count",
-      "pageId": null,
+      "pageId": "ranking:laundry-worker-count",
       "title": "クリーニングの仕事をする人の人数",
       "sources": [
         {
@@ -10963,7 +10963,7 @@
     },
     {
       "metricKey": "lesson-school-part-time-worker-rate",
-      "pageId": null,
+      "pageId": "ranking:lesson-school-part-time-worker-rate",
       "title": "習い事の教室で働く人のうちパート・アルバイトの割合",
       "sources": [
         {
@@ -11154,7 +11154,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-beef-cattle-insured-amount",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-beef-cattle-insured-amount",
       "title": "肉用牛の死亡に備える家畜共済の補償の限度額",
       "sources": [
         {
@@ -11228,7 +11228,7 @@
     },
     {
       "metricKey": "loquat-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:loquat-farm-entity-count",
       "title": "びわを栽培する農業経営体の数",
       "sources": [
         {
@@ -11355,7 +11355,7 @@
     },
     {
       "metricKey": "master-course-graduates",
-      "pageId": null,
+      "pageId": "ranking:master-course-graduates",
       "title": "大学院の修士課程を修了した人の数",
       "sources": [
         {
@@ -11802,7 +11802,7 @@
     },
     {
       "metricKey": "monthly-rent-recent-movers",
-      "pageId": null,
+      "pageId": "ranking:monthly-rent-recent-movers",
       "title": "入居して間もない借家の家賃",
       "sources": [
         {
@@ -12009,7 +12009,7 @@
     },
     {
       "metricKey": "movie-theater-films-screened",
-      "pageId": null,
+      "pageId": "ranking:movie-theater-films-screened",
       "title": "映画館の年間公開本数",
       "sources": [
         {
@@ -12087,7 +12087,7 @@
     },
     {
       "metricKey": "negative-pressure-room-bed-count",
-      "pageId": null,
+      "pageId": "ranking:negative-pressure-room-bed-count",
       "title": "陰圧室の病床数",
       "sources": [
         {
@@ -12284,7 +12284,7 @@
     },
     {
       "metricKey": "olive-flounder-fishery-output-value",
-      "pageId": null,
+      "pageId": "ranking:olive-flounder-fishery-output-value",
       "title": "ひらめの漁業産出額",
       "sources": [
         {
@@ -12382,7 +12382,7 @@
     },
     {
       "metricKey": "oshuku-ume-green-fruit-use-volume",
-      "pageId": null,
+      "pageId": "ranking:oshuku-ume-green-fruit-use-volume",
       "title": "青梅用の「鶯宿」の量",
       "sources": [
         {
@@ -12418,7 +12418,7 @@
     },
     {
       "metricKey": "other-citrus-orchard-area",
-      "pageId": null,
+      "pageId": "ranking:other-citrus-orchard-area",
       "title": "温州みかん以外のかんきつ類の栽培面積",
       "sources": [
         {
@@ -12713,7 +12713,7 @@
     },
     {
       "metricKey": "other-corporation-establishment-registration-count",
-      "pageId": null,
+      "pageId": "ranking:other-corporation-establishment-registration-count",
       "title": "NPO法人や医療法人などの設立登記の件数",
       "sources": [
         {
@@ -12755,7 +12755,7 @@
     },
     {
       "metricKey": "other-manufactured-product-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:other-manufactured-product-seaborne-cargo",
       "title": "ほかの品目に入らない製造工業品の海上出入貨物量",
       "sources": [
         {
@@ -12845,7 +12845,7 @@
     },
     {
       "metricKey": "passenger-car-wholesale-goods-sales",
-      "pageId": null,
+      "pageId": "ranking:passenger-car-wholesale-goods-sales",
       "title": "乗用車の卸売販売額",
       "sources": [
         {
@@ -13110,7 +13110,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-limb-age-under-18",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-limb-age-under-18",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -13177,7 +13177,7 @@
     },
     {
       "metricKey": "plastic-extrusion-processing-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:plastic-extrusion-processing-manufacturing-industry-employee-count",
       "title": "プラスチック板・棒・管・継手・異形押出製品加工業の従業者数",
       "sources": [
         {
@@ -13627,7 +13627,7 @@
     },
     {
       "metricKey": "plastic-resin-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:plastic-resin-manufacturing-industry-employee-count",
       "title": "プラスチック原料（合成樹脂）製造業の従業者数",
       "sources": [
         {
@@ -14077,7 +14077,7 @@
     },
     {
       "metricKey": "pottery-glassware-store-sales",
-      "pageId": null,
+      "pageId": "ranking:pottery-glassware-store-sales",
       "title": "陶磁器・ガラス食器の店の年間販売額",
       "sources": [
         {
@@ -14182,7 +14182,7 @@
     },
     {
       "metricKey": "precision-measuring-instrument-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:precision-measuring-instrument-part-producer-establishment-count",
       "title": "精密測定器の部分品の生産事業所数",
       "sources": [
         {
@@ -14647,7 +14647,7 @@
     },
     {
       "metricKey": "prefecture-renewal-construction-cost",
-      "pageId": null,
+      "pageId": "ranking:prefecture-renewal-construction-cost",
       "title": "いまある施設の更新にかける建設事業費",
       "sources": [
         {
@@ -14694,7 +14694,7 @@
     },
     {
       "metricKey": "prepaid-emoney-share",
-      "pageId": null,
+      "pageId": "ranking:prepaid-emoney-share",
       "title": "プリペイド式の電子マネーで支払う割合",
       "sources": [
         {
@@ -14847,7 +14847,7 @@
     },
     {
       "metricKey": "private-sports-facility-consultation-count",
-      "pageId": null,
+      "pageId": "ranking:private-sports-facility-consultation-count",
       "title": "民間スポーツ施設のスポーツ相談の件数",
       "sources": [
         {
@@ -15041,7 +15041,7 @@
     },
     {
       "metricKey": "professional-worker-average-age",
-      "pageId": null,
+      "pageId": "ranking:professional-worker-average-age",
       "title": "専門・技術職の人の平均年齢",
       "sources": [
         {

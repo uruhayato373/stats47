@@ -5665,7 +5665,7 @@
     },
     {
       "metricKey": "drinking-milk-total-production",
-      "pageId": null,
+      "pageId": "ranking:drinking-milk-total-production",
       "title": "飲用牛乳等の生産量",
       "sources": [
         {
@@ -6457,7 +6457,7 @@
     },
     {
       "metricKey": "engineer-worker-count",
-      "pageId": null,
+      "pageId": "ranking:engineer-worker-count",
       "title": "技術者の人数",
       "sources": [
         {
@@ -6722,7 +6722,7 @@
     },
     {
       "metricKey": "farm-entity-processing-count",
-      "pageId": null,
+      "pageId": "ranking:farm-entity-processing-count",
       "title": "農産物の加工をする農業経営体の数",
       "sources": [
         {
@@ -6844,7 +6844,7 @@
     },
     {
       "metricKey": "farm-machinery-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:farm-machinery-retail-item-sales",
       "title": "農業機械の小売販売額",
       "sources": [
         {
@@ -6936,7 +6936,7 @@
     },
     {
       "metricKey": "farmland-long-term-use-right-lease-share",
-      "pageId": null,
+      "pageId": "ranking:farmland-long-term-use-right-lease-share",
       "title": "10年以上の期間で貸し借りした農地の割合",
       "sources": [
         {
@@ -6987,7 +6987,7 @@
     },
     {
       "metricKey": "feature-phone-only-internet-user-rate",
-      "pageId": null,
+      "pageId": "ranking:feature-phone-only-internet-user-rate",
       "title": "携帯電話・PHSだけでインターネットを使う人の割合",
       "sources": [
         {
@@ -7027,7 +7027,7 @@
     },
     {
       "metricKey": "fishery-cooperative-worker-member-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-worker-member-count",
       "title": "漁協の正組合員である漁業従事者の数",
       "sources": [
         {
@@ -7161,7 +7161,7 @@
     },
     {
       "metricKey": "fishmonger-sales",
-      "pageId": null,
+      "pageId": "ranking:fishmonger-sales",
       "title": "鮮魚店の年間販売額",
       "sources": [
         {
@@ -7361,7 +7361,7 @@
     },
     {
       "metricKey": "fixed-term-temporary-worker-share-education-support",
-      "pageId": null,
+      "pageId": "ranking:fixed-term-temporary-worker-share-education-support",
       "title": "教育・学習支援業で働く人に占める有期雇用・臨時雇用の割合",
       "sources": [
         {
@@ -7407,7 +7407,7 @@
     },
     {
       "metricKey": "flat-panel-display-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:flat-panel-display-manufacturing-industry-employee-count",
       "title": "液晶パネル・フラットパネル製造業の従業者数",
       "sources": [
         {
@@ -7872,7 +7872,7 @@
     },
     {
       "metricKey": "foreign-population-australia",
-      "pageId": null,
+      "pageId": "ranking:foreign-population-australia",
       "title": "外国人人口",
       "sources": [
         {
@@ -8143,7 +8143,7 @@
     },
     {
       "metricKey": "hardware-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:hardware-store-establishments",
       "title": "金物店の数",
       "sources": [
         {
@@ -8447,7 +8447,7 @@
     },
     {
       "metricKey": "heavy-oil-wholesale-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:heavy-oil-wholesale-goods-seller-count",
       "title": "重油を扱う卸売事業所の数",
       "sources": [
         {
@@ -8586,7 +8586,7 @@
     },
     {
       "metricKey": "high-school-graduates-out-of-prefecture-jobs-in-aichi-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-graduates-out-of-prefecture-jobs-in-aichi-share",
       "title": "高卒で県外に就職する人が愛知県へ行く割合",
       "sources": [
         {
@@ -9339,7 +9339,7 @@
     },
     {
       "metricKey": "independent-grant-agriculture",
-      "pageId": null,
+      "pageId": "ranking:independent-grant-agriculture",
       "title": "県独自の農林水産業関係の補助金",
       "sources": [
         {
@@ -9375,7 +9375,7 @@
     },
     {
       "metricKey": "industry-construction-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-construction-scheduled-earnings",
       "title": "建設業の月給（残業代を除く）",
       "sources": [
         {
@@ -9503,7 +9503,7 @@
     },
     {
       "metricKey": "internet-services-headquartered-company-count",
-      "pageId": null,
+      "pageId": "ranking:internet-services-headquartered-company-count",
       "title": "ポータルサイト運営などネットサービス業の本社企業数",
       "sources": [
         {
@@ -9915,7 +9915,7 @@
     },
     {
       "metricKey": "junior-high-school-expenditure-school-building-share",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-expenditure-school-building-share",
       "title": "公立中学校の費用に占める校舎などの建築費の割合",
       "sources": [
         {
@@ -10329,7 +10329,7 @@
     },
     {
       "metricKey": "kitchen-appliance-part-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:kitchen-appliance-part-producer-establishment-count",
       "title": "厨房機器の部分品の生産事業所数",
       "sources": [
         {
@@ -10794,7 +10794,7 @@
     },
     {
       "metricKey": "labor-force-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:labor-force-participation-rate",
       "title": "労働力人口比率",
       "sources": [
         {
@@ -11110,7 +11110,7 @@
     },
     {
       "metricKey": "livestock-mutual-aid-dairy-cattle-death-loss-ratio",
-      "pageId": null,
+      "pageId": "ranking:livestock-mutual-aid-dairy-cattle-death-loss-ratio",
       "title": "乳用牛の死亡に備える家畜共済の補償額に対する支払額の割合",
       "sources": [
         {
@@ -11193,7 +11193,7 @@
     },
     {
       "metricKey": "manufacturing-building-acquisition",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-building-acquisition",
       "title": "製造業の建物・構築物の取得額",
       "sources": [
         {
@@ -11638,7 +11638,7 @@
     },
     {
       "metricKey": "manufacturing-establishments-100-299-employees",
-      "pageId": null,
+      "pageId": "ranking:manufacturing-establishments-100-299-employees",
       "title": "従業者100〜299人の工場の数",
       "sources": [
         {
@@ -12194,7 +12194,7 @@
     },
     {
       "metricKey": "masters-agri-researcher-share",
-      "pageId": null,
+      "pageId": "ranking:masters-agri-researcher-share",
       "title": "公設試験場の修士の研究者の割合",
       "sources": [
         {
@@ -12630,7 +12630,7 @@
     },
     {
       "metricKey": "minor-cereal-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:minor-cereal-farm-entity-count",
       "title": "あわ・ひえなどの雑穀を作る農業経営体の数",
       "sources": [
         {
@@ -12916,7 +12916,7 @@
     },
     {
       "metricKey": "nationality-selection-notification-count",
-      "pageId": null,
+      "pageId": "ranking:nationality-selection-notification-count",
       "title": "国籍選択の届出件数",
       "sources": [
         {
@@ -13182,7 +13182,7 @@
     },
     {
       "metricKey": "never-married-ratio-female-50-54",
-      "pageId": null,
+      "pageId": "ranking:never-married-ratio-female-50-54",
       "title": "未婚者の割合",
       "sources": [
         {
@@ -13427,7 +13427,7 @@
     },
     {
       "metricKey": "not-seeking-reason-childbirth-childcare-rate",
-      "pageId": null,
+      "pageId": "ranking:not-seeking-reason-childbirth-childcare-rate",
       "title": "出産や育児で仕事を探していない人の割合",
       "sources": [
         {
@@ -13580,7 +13580,7 @@
     },
     {
       "metricKey": "organic-fruit-area",
-      "pageId": null,
+      "pageId": "ranking:organic-fruit-area",
       "title": "有機農業の果樹の栽培面積",
       "sources": [
         {
@@ -13692,7 +13692,7 @@
     },
     {
       "metricKey": "other-services-employed-ratio",
-      "pageId": null,
+      "pageId": "ranking:other-services-employed-ratio",
       "title": "廃棄物処理・警備・人材派遣などのサービス業で働く人の割合",
       "sources": [
         {
@@ -13955,7 +13955,7 @@
     },
     {
       "metricKey": "potato-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:potato-wholesale-market-shipment-volume",
       "title": "じゃがいもの市場出荷量",
       "sources": [
         {
@@ -14363,7 +14363,7 @@
     },
     {
       "metricKey": "potting-soil-14l-price",
-      "pageId": null,
+      "pageId": "ranking:potting-soil-14l-price",
       "title": "園芸用土の価格",
       "sources": [
         {

@@ -75,7 +75,7 @@
     },
     {
       "metricKey": "barley-planted-area",
-      "pageId": null,
+      "pageId": "ranking:barley-planted-area",
       "title": "大麦の作付面積",
       "sources": [
         {
@@ -877,7 +877,7 @@
     },
     {
       "metricKey": "broiler-shipment-head-count-census",
-      "pageId": null,
+      "pageId": "ranking:broiler-shipment-head-count-census",
       "title": "農業経営体が出荷したブロイラーの羽数",
       "sources": [
         {
@@ -3019,7 +3019,7 @@
     },
     {
       "metricKey": "elementary-school-intellectual-disability-class-student-share",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-intellectual-disability-class-student-share",
       "title": "知的障害の特別支援学級に在籍する児童の割合（公立小学校）",
       "sources": [
         {
@@ -3632,7 +3632,7 @@
     },
     {
       "metricKey": "farmland-conversion-to-apartment-housing-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-conversion-to-apartment-housing-area",
       "title": "集合住宅などに転用した農地の面積",
       "sources": [
         {
@@ -3669,7 +3669,7 @@
     },
     {
       "metricKey": "fishery-cooperative-ice-handling-value",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-ice-handling-value",
       "title": "漁協の氷の取扱高",
       "sources": [
         {
@@ -3804,7 +3804,7 @@
     },
     {
       "metricKey": "fishery-species-catch-abalone",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-abalone",
       "title": "アワビ類漁獲量",
       "sources": [
         {
@@ -4061,7 +4061,7 @@
     },
     {
       "metricKey": "flowering-tree-shipment",
-      "pageId": null,
+      "pageId": "ranking:flowering-tree-shipment",
       "title": "花木の出荷量",
       "sources": [
         {
@@ -4158,7 +4158,7 @@
     },
     {
       "metricKey": "forestry-cooperative-planned-final-felling-area",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-planned-final-felling-area",
       "title": "森林組合の森林経営計画の主伐面積",
       "sources": [
         {
@@ -4315,7 +4315,7 @@
     },
     {
       "metricKey": "forestry-family-officer-female-share",
-      "pageId": null,
+      "pageId": "ranking:forestry-family-officer-female-share",
       "title": "林業をする家族や役員に占める女性の割合",
       "sources": [
         {
@@ -4368,7 +4368,7 @@
     },
     {
       "metricKey": "frigate-tuna-fishery-output-value",
-      "pageId": null,
+      "pageId": "ranking:frigate-tuna-fishery-output-value",
       "title": "そうだがつお類の漁業産出額",
       "sources": [
         {
@@ -4505,7 +4505,7 @@
     },
     {
       "metricKey": "golf-range-users",
-      "pageId": null,
+      "pageId": "ranking:golf-range-users",
       "title": "ゴルフ練習場の利用者数",
       "sources": [
         {
@@ -4587,7 +4587,7 @@
     },
     {
       "metricKey": "greengrocer-sales",
-      "pageId": null,
+      "pageId": "ranking:greengrocer-sales",
       "title": "八百屋の年間販売額",
       "sources": [
         {
@@ -4692,7 +4692,7 @@
     },
     {
       "metricKey": "health-care-professional-count",
-      "pageId": null,
+      "pageId": "ranking:health-care-professional-count",
       "title": "保健医療の専門職の人数",
       "sources": [
         {
@@ -5039,7 +5039,7 @@
     },
     {
       "metricKey": "industrial-chemicals-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:industrial-chemicals-seaborne-cargo",
       "title": "化学薬品の海上出入貨物量",
       "sources": [
         {
@@ -5084,7 +5084,7 @@
     },
     {
       "metricKey": "industry-other-education-scheduled-earnings",
-      "pageId": null,
+      "pageId": "ranking:industry-other-education-scheduled-earnings",
       "title": "学習支援業（学校教育を除く）の月給（残業代を除く）",
       "sources": [
         {
@@ -5173,7 +5173,7 @@
     },
     {
       "metricKey": "industry-utilities-overtime-hours",
-      "pageId": null,
+      "pageId": "ranking:industry-utilities-overtime-hours",
       "title": "電気・ガス・熱供給・水道業の残業時間",
       "sources": [
         {
@@ -5262,7 +5262,7 @@
     },
     {
       "metricKey": "japanese-pear-kosui-bearing-tree-area",
-      "pageId": null,
+      "pageId": "ranking:japanese-pear-kosui-bearing-tree-area",
       "title": "幸水(日本なし)の結果樹面積",
       "sources": [
         {
@@ -5823,7 +5823,7 @@
     },
     {
       "metricKey": "job-separation-count-accommodation-food",
-      "pageId": null,
+      "pageId": "ranking:job-separation-count-accommodation-food",
       "title": "宿泊業・飲食サービス業を離職した人の数",
       "sources": [
         {
@@ -5859,7 +5859,7 @@
     },
     {
       "metricKey": "junior-high-school-graduates-entering-vocational-school-female",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-graduates-entering-vocational-school-female",
       "title": "女性の中学校卒業者のうち専修学校等入学者数",
       "sources": [
         {
@@ -5930,7 +5930,7 @@
     },
     {
       "metricKey": "kimono-fabric-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:kimono-fabric-retail-goods-seller-count",
       "title": "呉服・服地を売る店の数",
       "sources": [
         {
@@ -6046,7 +6046,7 @@
     },
     {
       "metricKey": "laptop-pc-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:laptop-pc-household-ownership-rate",
       "title": "ノートパソコンの普及率",
       "sources": [
         {
@@ -6095,7 +6095,7 @@
     },
     {
       "metricKey": "late-stage-elderly-outpatient-neoplasm-cost-share",
-      "pageId": null,
+      "pageId": "ranking:late-stage-elderly-outpatient-neoplasm-cost-share",
       "title": "後期高齢者の通院医療費のうちがんなどの新生物の割合",
       "sources": [
         {
@@ -6140,7 +6140,7 @@
     },
     {
       "metricKey": "machinery-installation-works-contractor-completed-construction",
-      "pageId": null,
+      "pageId": "ranking:machinery-installation-works-contractor-completed-construction",
       "title": "機械器具設置工事業の完成工事高",
       "sources": [
         {
@@ -6429,7 +6429,7 @@
     },
     {
       "metricKey": "market-milk-plant-capacity",
-      "pageId": null,
+      "pageId": "ranking:market-milk-plant-capacity",
       "title": "飲用牛乳の製造能力(1時間当たり)",
       "sources": [
         {
@@ -7077,7 +7077,7 @@
     },
     {
       "metricKey": "microwave-stand-rack-price",
-      "pageId": null,
+      "pageId": "ranking:microwave-stand-rack-price",
       "title": "レンジ台の価格",
       "sources": [
         {
@@ -7151,7 +7151,7 @@
     },
     {
       "metricKey": "monthly-spending-bedding-nsfie",
-      "pageId": null,
+      "pageId": "ranking:monthly-spending-bedding-nsfie",
       "title": "寝具への支出額",
       "sources": [
         {
@@ -7324,7 +7324,7 @@
     },
     {
       "metricKey": "motor-vehicle-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:motor-vehicle-wholesale-workers",
       "title": "自動車・二輪車の車両の卸売事業所で働く人の数",
       "sources": [
         {
@@ -7406,7 +7406,7 @@
     },
     {
       "metricKey": "nagaimo-planted-area",
-      "pageId": null,
+      "pageId": "ranking:nagaimo-planted-area",
       "title": "ながいもの作付面積",
       "sources": [
         {
@@ -7537,7 +7537,7 @@
     },
     {
       "metricKey": "nerve-disease-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:nerve-disease-under-treatment-person-count",
       "title": "神経痛や麻痺などの神経の病気で通院している人の数",
       "sources": [
         {
@@ -7702,7 +7702,7 @@
     },
     {
       "metricKey": "no-road-access-dwelling-rate",
-      "pageId": null,
+      "pageId": "ranking:no-road-access-dwelling-rate",
       "title": "敷地が道路に接していない住宅の割合",
       "sources": [
         {
@@ -7915,7 +7915,7 @@
     },
     {
       "metricKey": "nurse-3year-school-capacity",
-      "pageId": null,
+      "pageId": "ranking:nurse-3year-school-capacity",
       "title": "看護師の学校養成所の学年定員",
       "sources": [
         {
@@ -8224,7 +8224,7 @@
     },
     {
       "metricKey": "okonomiyaki-takoyaki-shop-sales",
-      "pageId": null,
+      "pageId": "ranking:okonomiyaki-takoyaki-shop-sales",
       "title": "お好み焼き・焼きそば・たこ焼き店の年間売上高",
       "sources": [
         {
@@ -8310,7 +8310,7 @@
     },
     {
       "metricKey": "opened-before-1985-share-accommodation-food-establishments",
-      "pageId": null,
+      "pageId": "ranking:opened-before-1985-share-accommodation-food-establishments",
       "title": "古くから続く宿泊業・飲食サービス業の事業所の割合",
       "sources": [
         {
@@ -8577,7 +8577,7 @@
     },
     {
       "metricKey": "other-circulatory-under-treatment-person-count",
-      "pageId": null,
+      "pageId": "ranking:other-circulatory-under-treatment-person-count",
       "title": "高血圧・脳卒中・狭心症など以外の循環器の病気で通院している人の数",
       "sources": [
         {
@@ -8854,7 +8854,7 @@
     },
     {
       "metricKey": "pansy-bedding-plant-shipment",
-      "pageId": null,
+      "pageId": "ranking:pansy-bedding-plant-shipment",
       "title": "パンジーの花壇用苗の出荷量",
       "sources": [
         {
@@ -9308,7 +9308,7 @@
     },
     {
       "metricKey": "photo-print-shop-sales",
-      "pageId": null,
+      "pageId": "ranking:photo-print-shop-sales",
       "title": "写真プリント・現像の店の年間売上高",
       "sources": [
         {
@@ -9688,7 +9688,7 @@
     },
     {
       "metricKey": "prefecture-national-disbursement-civil-engineering",
-      "pageId": null,
+      "pageId": "ranking:prefecture-national-disbursement-civil-engineering",
       "title": "土木の事業に国が出した支出金",
       "sources": [
         {

@@ -198,7 +198,7 @@
     },
     {
       "metricKey": "average-time-primary-activities-age-15-over-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-primary-activities-age-15-over-female",
       "title": "1次活動の平均時間",
       "sources": [
         {
@@ -785,7 +785,7 @@
     },
     {
       "metricKey": "beef-cattle-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:beef-cattle-farm-entity-count",
       "title": "肉用牛を飼う農業経営体の数",
       "sources": [
         {
@@ -3487,7 +3487,7 @@
     },
     {
       "metricKey": "dwellings-per-apartment-building",
-      "pageId": null,
+      "pageId": "ranking:dwellings-per-apartment-building",
       "title": "共同住宅1棟あたりの住宅数",
       "sources": [
         {
@@ -3633,7 +3633,7 @@
     },
     {
       "metricKey": "elementary-school-expenditure-management-share",
-      "pageId": null,
+      "pageId": "ranking:elementary-school-expenditure-management-share",
       "title": "公立小学校の費用に占める管理費の割合",
       "sources": [
         {
@@ -4299,7 +4299,7 @@
     },
     {
       "metricKey": "fish-market-floor-area",
-      "pageId": null,
+      "pageId": "ranking:fish-market-floor-area",
       "title": "魚市場の売場面積",
       "sources": [
         {
@@ -4410,7 +4410,7 @@
     },
     {
       "metricKey": "fishery-main-bonito-tuna-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-main-bonito-tuna-entity-count",
       "title": "かつお・まぐろ類で最も稼ぐ漁業経営体数",
       "sources": [
         {
@@ -4477,7 +4477,7 @@
     },
     {
       "metricKey": "fishery-species-catch-asari-clam",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-asari-clam",
       "title": "アサリ類漁獲量",
       "sources": [
         {
@@ -4757,7 +4757,7 @@
     },
     {
       "metricKey": "floor-area-per-dwelling-couple-only-household",
-      "pageId": null,
+      "pageId": "ranking:floor-area-per-dwelling-couple-only-household",
       "title": "夫婦のみの世帯の住宅の広さ",
       "sources": [
         {
@@ -4893,7 +4893,7 @@
     },
     {
       "metricKey": "flooring-board-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:flooring-board-manufacturing-industry-employee-count",
       "title": "床板製造業の従業者数",
       "sources": [
         {
@@ -5317,7 +5317,7 @@
     },
     {
       "metricKey": "foreign-language-school-establishments",
-      "pageId": null,
+      "pageId": "ranking:foreign-language-school-establishments",
       "title": "英会話など外国語の教室の数",
       "sources": [
         {
@@ -5552,7 +5552,7 @@
     },
     {
       "metricKey": "foreign-language-school-members",
-      "pageId": null,
+      "pageId": "ranking:foreign-language-school-members",
       "title": "外国語会話の教室に通う人の数",
       "sources": [
         {
@@ -5634,7 +5634,7 @@
     },
     {
       "metricKey": "foreign-resident-under-15-ratio",
-      "pageId": null,
+      "pageId": "ranking:foreign-resident-under-15-ratio",
       "title": "外国人の子供の割合",
       "sources": [
         {
@@ -5913,7 +5913,7 @@
     },
     {
       "metricKey": "forestry-cooperative-female-member-share",
-      "pageId": null,
+      "pageId": "ranking:forestry-cooperative-female-member-share",
       "title": "森林組合の組合員に占める女性の割合",
       "sources": [
         {
@@ -6109,7 +6109,7 @@
     },
     {
       "metricKey": "game-meat-sales-share-to-restaurant",
-      "pageId": null,
+      "pageId": "ranking:game-meat-sales-share-to-restaurant",
       "title": "ジビエの食肉販売に占める外食や宿泊施設向けの割合",
       "sources": [
         {
@@ -6226,7 +6226,7 @@
     },
     {
       "metricKey": "general-leasing-office-equipment-lease-contract-amount",
-      "pageId": null,
+      "pageId": "ranking:general-leasing-office-equipment-lease-contract-amount",
       "title": "総合リース業が扱う事務用機器のリース契約高",
       "sources": [
         {
@@ -6392,7 +6392,7 @@
     },
     {
       "metricKey": "general-worker-scheduled-earnings-age-70-plus",
-      "pageId": null,
+      "pageId": "ranking:general-worker-scheduled-earnings-age-70-plus",
       "title": "フルタイムで働く人の月給（残業代を除く）",
       "sources": [
         {
@@ -6562,7 +6562,7 @@
     },
     {
       "metricKey": "hair-cosmetics-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:hair-cosmetics-manufacturing-industry-employee-count",
       "title": "頭髪用化粧品製造業の従業者数",
       "sources": [
         {
@@ -7016,7 +7016,7 @@
     },
     {
       "metricKey": "heating-plumbing-equipment-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:heating-plumbing-equipment-manufacturing-employee-count",
       "title": "暖房・調理装置と配管部品の製造業の従業者数",
       "sources": [
         {
@@ -7434,7 +7434,7 @@
     },
     {
       "metricKey": "high-efficiency-water-heater-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:high-efficiency-water-heater-household-ownership-rate",
       "title": "高効率給湯器（エコキュートなど）の普及率",
       "sources": [
         {
@@ -7483,7 +7483,7 @@
     },
     {
       "metricKey": "hobby-participation-rate-billiards",
-      "pageId": null,
+      "pageId": "ranking:hobby-participation-rate-billiards",
       "title": "ビリヤードをする人の割合",
       "sources": [
         {
@@ -7571,7 +7571,7 @@
     },
     {
       "metricKey": "hobby-time-all",
-      "pageId": null,
+      "pageId": "ranking:hobby-time-all",
       "title": "趣味・娯楽の平均時間",
       "sources": [
         {
@@ -7804,7 +7804,7 @@
     },
     {
       "metricKey": "home-appliance-wholesale-workers",
-      "pageId": null,
+      "pageId": "ranking:home-appliance-wholesale-workers",
       "title": "家電の卸売事業所で働く人の数",
       "sources": [
         {
@@ -7909,7 +7909,7 @@
     },
     {
       "metricKey": "hospital-death-discharge-rate",
-      "pageId": null,
+      "pageId": "ranking:hospital-death-discharge-rate",
       "title": "病院を死亡退院する患者の割合",
       "sources": [
         {
@@ -8130,7 +8130,7 @@
     },
     {
       "metricKey": "hospital-radiological-technologist-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-radiological-technologist-count",
       "title": "病院で働く診療放射線技師の数",
       "sources": [
         {
@@ -8230,7 +8230,7 @@
     },
     {
       "metricKey": "household-with-members-85plus-ratio",
-      "pageId": null,
+      "pageId": "ranking:household-with-members-85plus-ratio",
       "title": "超高齢者(85歳以上)がいる世帯の割合",
       "sources": [
         {
@@ -8406,7 +8406,7 @@
     },
     {
       "metricKey": "households-with-debt-rate",
-      "pageId": null,
+      "pageId": "ranking:households-with-debt-rate",
       "title": "借金（負債）がある世帯の割合",
       "sources": [
         {
@@ -8583,7 +8583,7 @@
     },
     {
       "metricKey": "imported-golf-club-price",
-      "pageId": null,
+      "pageId": "ranking:imported-golf-club-price",
       "title": "輸入ゴルフクラブの価格",
       "sources": [
         {
@@ -8622,7 +8622,7 @@
     },
     {
       "metricKey": "industry-utilities-scheduled-hours",
-      "pageId": null,
+      "pageId": "ranking:industry-utilities-scheduled-hours",
       "title": "電気・ガス・水道業の月の労働時間（残業を除く）",
       "sources": [
         {
@@ -8711,7 +8711,7 @@
     },
     {
       "metricKey": "ja-regular-member-household-count",
-      "pageId": null,
+      "pageId": "ranking:ja-regular-member-household-count",
       "title": "農協の正組合員戸数",
       "sources": [
         {
@@ -8933,7 +8933,7 @@
     },
     {
       "metricKey": "junior-high-school-11-or-fewer-classes-share",
-      "pageId": null,
+      "pageId": "ranking:junior-high-school-11-or-fewer-classes-share",
       "title": "11学級以下の小規模な公立中学校の割合",
       "sources": [
         {
@@ -9341,7 +9341,7 @@
     },
     {
       "metricKey": "kindergarten-pupils-age-5",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-pupils-age-5",
       "title": "幼稚園在園者数",
       "sources": [
         {
@@ -9604,7 +9604,7 @@
     },
     {
       "metricKey": "long-term-job-seeker-rate",
-      "pageId": null,
+      "pageId": "ranking:long-term-job-seeker-rate",
       "title": "1年以上仕事を探している人の割合",
       "sources": [
         {
@@ -9735,7 +9735,7 @@
     },
     {
       "metricKey": "mandarin-orange-early-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:mandarin-orange-early-harvest-volume",
       "title": "早生温州(早生みかん)の収穫量",
       "sources": [
         {
@@ -10036,7 +10036,7 @@
     },
     {
       "metricKey": "mens-long-sleeve-undershirt-price",
-      "pageId": null,
+      "pageId": "ranking:mens-long-sleeve-undershirt-price",
       "title": "男性用の長袖肌着の価格",
       "sources": [
         {
@@ -10166,7 +10166,7 @@
     },
     {
       "metricKey": "miso-soy-sauce-wholesale-goods-sales",
-      "pageId": null,
+      "pageId": "ranking:miso-soy-sauce-wholesale-goods-sales",
       "title": "みそ・しょうゆの卸売販売額",
       "sources": [
         {
@@ -10258,7 +10258,7 @@
     },
     {
       "metricKey": "museum-like-facility-accessible-parking-rate",
-      "pageId": null,
+      "pageId": "ranking:museum-like-facility-accessible-parking-rate",
       "title": "障害者用駐車場がある博物館類似施設の割合",
       "sources": [
         {
@@ -10350,7 +10350,7 @@
     },
     {
       "metricKey": "museum-like-facility-research-meeting-count",
-      "pageId": null,
+      "pageId": "ranking:museum-like-facility-research-meeting-count",
       "title": "博物館類似施設の研究会の開催件数",
       "sources": [
         {
@@ -10430,7 +10430,7 @@
     },
     {
       "metricKey": "national-health-insurance-premium-per-household",
-      "pageId": null,
+      "pageId": "ranking:national-health-insurance-premium-per-household",
       "title": "1世帯当たりの国民健康保険料",
       "sources": [
         {
@@ -10522,7 +10522,7 @@
     },
     {
       "metricKey": "newly-opened-share-transport-postal-establishments",
-      "pageId": null,
+      "pageId": "ranking:newly-opened-share-transport-postal-establishments",
       "title": "運輸業・郵便業の事業所のうち新しくできた事業所の割合",
       "sources": [
         {
@@ -10605,7 +10605,7 @@
     },
     {
       "metricKey": "nonferrous-rolling-employee-count",
-      "pageId": null,
+      "pageId": "ranking:nonferrous-rolling-employee-count",
       "title": "アルミニウムや銅など非鉄金属の圧延・押出加工業の従業者数",
       "sources": [
         {
@@ -11394,7 +11394,7 @@
     },
     {
       "metricKey": "on-demand-broadcast-user-rate",
-      "pageId": null,
+      "pageId": "ranking:on-demand-broadcast-user-rate",
       "title": "番組や映画のオンデマンド配信を使う人の割合",
       "sources": [
         {
@@ -11512,7 +11512,7 @@
     },
     {
       "metricKey": "painting-contractor-establishments",
-      "pageId": null,
+      "pageId": "ranking:painting-contractor-establishments",
       "title": "塗装工事の業者の数",
       "sources": [
         {
@@ -11792,7 +11792,7 @@
     },
     {
       "metricKey": "pig-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:pig-farm-entity-count",
       "title": "豚を飼う農業経営体の数",
       "sources": [
         {
@@ -11951,7 +11951,7 @@
     },
     {
       "metricKey": "prefab-detached-housing-starts",
-      "pageId": null,
+      "pageId": "ranking:prefab-detached-housing-starts",
       "title": "プレハブ一戸建て住宅の着工戸数",
       "sources": [
         {
@@ -11995,7 +11995,7 @@
     },
     {
       "metricKey": "processed-industrial-plastic-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:processed-industrial-plastic-producer-establishment-count",
       "title": "工業用プラスチック製品の加工品の生産事業所数",
       "sources": [
         {

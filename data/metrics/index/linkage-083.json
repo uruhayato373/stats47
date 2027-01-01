@@ -997,7 +997,7 @@
     },
     {
       "metricKey": "average-time-media-not-employed-male",
-      "pageId": null,
+      "pageId": "ranking:average-time-media-not-employed-male",
       "title": "テレビ・ラジオ・新聞・雑誌の平均時間",
       "sources": [
         {
@@ -1029,7 +1029,7 @@
     },
     {
       "metricKey": "average-time-nursing-care-not-employed-female",
-      "pageId": null,
+      "pageId": "ranking:average-time-nursing-care-not-employed-female",
       "title": "介護・看護の平均時間",
       "sources": [
         {
@@ -2112,7 +2112,7 @@
     },
     {
       "metricKey": "broiler-shipment-weight",
-      "pageId": null,
+      "pageId": "ranking:broiler-shipment-weight",
       "title": "ブロイラーの出荷量",
       "sources": [
         {
@@ -2182,7 +2182,7 @@
     },
     {
       "metricKey": "calendula-bedding-plant-shipment",
-      "pageId": null,
+      "pageId": "ranking:calendula-bedding-plant-shipment",
       "title": "きんせんか(花壇用の苗)の出荷量",
       "sources": [
         {
@@ -3892,7 +3892,7 @@
     },
     {
       "metricKey": "education-board-home-education-class-count",
-      "pageId": null,
+      "pageId": "ranking:education-board-home-education-class-count",
       "title": "教育委員会が開いた家庭教育・家庭生活の講座数",
       "sources": [
         {
@@ -4040,7 +4040,7 @@
     },
     {
       "metricKey": "elderly-with-unmarried-child-only-household-ratio",
-      "pageId": null,
+      "pageId": "ranking:elderly-with-unmarried-child-only-household-ratio",
       "title": "高齢者と独身の子の世帯の割合",
       "sources": [
         {
@@ -4281,7 +4281,7 @@
     },
     {
       "metricKey": "employed-persons-utilities-upto2005-male",
-      "pageId": null,
+      "pageId": "ranking:employed-persons-utilities-upto2005-male",
       "title": "就業者数",
       "sources": [
         {
@@ -4395,7 +4395,7 @@
     },
     {
       "metricKey": "esthetic-salon-establishments",
-      "pageId": null,
+      "pageId": "ranking:esthetic-salon-establishments",
       "title": "エステサロンの数",
       "sources": [
         {
@@ -4538,7 +4538,7 @@
     },
     {
       "metricKey": "family-register-office-count",
-      "pageId": null,
+      "pageId": "ranking:family-register-office-count",
       "title": "戸籍の事務を扱う役所の窓口の数",
       "sources": [
         {
@@ -4578,7 +4578,7 @@
     },
     {
       "metricKey": "farm-hired-worker-count",
-      "pageId": null,
+      "pageId": "ranking:farm-hired-worker-count",
       "title": "農業経営体に雇われた人の数",
       "sources": [
         {
@@ -4689,7 +4689,7 @@
     },
     {
       "metricKey": "farm-product-export-entity-count",
-      "pageId": null,
+      "pageId": "ranking:farm-product-export-entity-count",
       "title": "農産物を海外へ輸出する農業経営体の数",
       "sources": [
         {
@@ -4778,7 +4778,7 @@
     },
     {
       "metricKey": "farm-road-length",
-      "pageId": null,
+      "pageId": "ranking:farm-road-length",
       "title": "農道の延長距離",
       "sources": [
         {
@@ -4973,7 +4973,7 @@
     },
     {
       "metricKey": "female-average-weekly-working-hours",
-      "pageId": null,
+      "pageId": "ranking:female-average-weekly-working-hours",
       "title": "女性の1週間の平均労働時間",
       "sources": [
         {
@@ -5015,7 +5015,7 @@
     },
     {
       "metricKey": "final-education-population-all-graduates-age-50-59-female",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-all-graduates-age-50-59-female",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5047,7 +5047,7 @@
     },
     {
       "metricKey": "final-education-population-junior-college-age-40-49-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-junior-college-age-40-49-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5079,7 +5079,7 @@
     },
     {
       "metricKey": "final-education-population-university-age-30-39-male",
-      "pageId": null,
+      "pageId": "ranking:final-education-population-university-age-30-39-male",
       "title": "最終学歴人口",
       "sources": [
         {
@@ -5111,7 +5111,7 @@
     },
     {
       "metricKey": "fishery-boat-seine-entity-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-boat-seine-entity-count",
       "title": "船びき網漁を営む経営体数",
       "sources": [
         {
@@ -5241,7 +5241,7 @@
     },
     {
       "metricKey": "fishery-female-owner-share",
-      "pageId": null,
+      "pageId": "ranking:fishery-female-owner-share",
       "title": "女性が経営主の個人漁業経営体の割合",
       "sources": [
         {
@@ -5320,7 +5320,7 @@
     },
     {
       "metricKey": "flood-damage-transport-utility",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-transport-utility",
       "title": "水害による運輸の被害額",
       "sources": [
         {
@@ -5354,7 +5354,7 @@
     },
     {
       "metricKey": "food-poisoning-anisakis-patient-count",
-      "pageId": null,
+      "pageId": "ranking:food-poisoning-anisakis-patient-count",
       "title": "アニサキスによる食中毒の患者数",
       "sources": [
         {
@@ -5390,7 +5390,7 @@
     },
     {
       "metricKey": "foreign-resident-count-male",
-      "pageId": null,
+      "pageId": "ranking:foreign-resident-count-male",
       "title": "外国人人口",
       "sources": [
         {
@@ -5459,7 +5459,7 @@
     },
     {
       "metricKey": "game-meat-sales-share-to-processor",
-      "pageId": null,
+      "pageId": "ranking:game-meat-sales-share-to-processor",
       "title": "ジビエの食肉販売に占める加工品の製造業者向けの割合",
       "sources": [
         {
@@ -5949,7 +5949,7 @@
     },
     {
       "metricKey": "gasoline-wholesale-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:gasoline-wholesale-goods-seller-count",
       "title": "ガソリンを扱う卸売事業所の数",
       "sources": [
         {
@@ -6080,7 +6080,7 @@
     },
     {
       "metricKey": "ginger-wholesale-market-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:ginger-wholesale-market-shipment-volume",
       "title": "しょうがの市場出荷量",
       "sources": [
         {
@@ -6446,7 +6446,7 @@
     },
     {
       "metricKey": "greenhouse-insurance-insured-value",
-      "pageId": null,
+      "pageId": "ranking:greenhouse-insurance-insured-value",
       "title": "共済に加入した園芸施設の評価額",
       "sources": [
         {
@@ -6556,7 +6556,7 @@
     },
     {
       "metricKey": "high-school-nursing-course-student-share",
-      "pageId": null,
+      "pageId": "ranking:high-school-nursing-course-student-share",
       "title": "看護科で学ぶ高校生の割合",
       "sources": [
         {
@@ -6791,7 +6791,7 @@
     },
     {
       "metricKey": "hospital-pet-patient-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-pet-patient-count",
       "title": "病院でPET検査を受けた患者数",
       "sources": [
         {
@@ -7002,7 +7002,7 @@
     },
     {
       "metricKey": "ict-equipment-manufacturing-raw-material-cost",
-      "pageId": null,
+      "pageId": "ranking:ict-equipment-manufacturing-raw-material-cost",
       "title": "情報通信機械製造業の原材料使用額",
       "sources": [
         {
@@ -8405,7 +8405,7 @@
     },
     {
       "metricKey": "invested-agri-cooperative-count",
-      "pageId": null,
+      "pageId": "ranking:invested-agri-cooperative-count",
       "title": "出資制の農業協同組合の数",
       "sources": [
         {
@@ -8613,7 +8613,7 @@
     },
     {
       "metricKey": "ip-phone-household-use-rate",
-      "pageId": null,
+      "pageId": "ranking:ip-phone-household-use-rate",
       "title": "IP電話を利用する世帯の割合",
       "sources": [
         {
@@ -8686,7 +8686,7 @@
     },
     {
       "metricKey": "kindergarten-male-teacher-share",
-      "pageId": null,
+      "pageId": "ranking:kindergarten-male-teacher-share",
       "title": "幼稚園の男性教員の割合",
       "sources": [
         {
@@ -8987,7 +8987,7 @@
     },
     {
       "metricKey": "koji-malt-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:koji-malt-shipment-value",
       "title": "こうじ・麦芽の出荷額",
       "sources": [
         {
@@ -9452,7 +9452,7 @@
     },
     {
       "metricKey": "large-retail-restaurant-sales",
-      "pageId": null,
+      "pageId": "ranking:large-retail-restaurant-sales",
       "title": "百貨店・スーパーの食堂・喫茶の売上",
       "sources": [
         {
@@ -9705,7 +9705,7 @@
     },
     {
       "metricKey": "law-office-sales",
-      "pageId": null,
+      "pageId": "ranking:law-office-sales",
       "title": "法律事務所の年間売上高",
       "sources": [
         {
@@ -9791,7 +9791,7 @@
     },
     {
       "metricKey": "liquor-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:liquor-store-establishments",
       "title": "酒屋の数",
       "sources": [
         {
@@ -9991,7 +9991,7 @@
     },
     {
       "metricKey": "mandarin-orange-bearing-tree-area",
-      "pageId": null,
+      "pageId": "ranking:mandarin-orange-bearing-tree-area",
       "title": "みかんの結果樹面積",
       "sources": [
         {
@@ -10430,7 +10430,7 @@
     },
     {
       "metricKey": "natural-population-change",
-      "pageId": null,
+      "pageId": "ranking:natural-population-change",
       "title": "自然増減数",
       "sources": [
         {
@@ -10639,7 +10639,7 @@
     },
     {
       "metricKey": "night-soil-collection-sales",
-      "pageId": null,
+      "pageId": "ranking:night-soil-collection-sales",
       "title": "し尿の収集運搬業者の年間売上高",
       "sources": [
         {
@@ -10774,7 +10774,7 @@
     },
     {
       "metricKey": "other-manufacturing-building-floor-area-starts",
-      "pageId": null,
+      "pageId": "ranking:other-manufacturing-building-floor-area-starts",
       "title": "食料品・化学・金属・機械以外の製造業用の建築物の着工床面積",
       "sources": [
         {
@@ -11216,7 +11216,7 @@
     },
     {
       "metricKey": "photo-print-fee",
-      "pageId": null,
+      "pageId": "ranking:photo-print-fee",
       "title": "写真プリント代",
       "sources": [
         {
@@ -11255,7 +11255,7 @@
     },
     {
       "metricKey": "physical-disability-certificates-limb-age-18-over",
-      "pageId": null,
+      "pageId": "ranking:physical-disability-certificates-limb-age-18-over",
       "title": "身体障害者手帳交付数",
       "sources": [
         {
@@ -11287,7 +11287,7 @@
     },
     {
       "metricKey": "pickpocketing-arrestee-count",
-      "pageId": null,
+      "pageId": "ranking:pickpocketing-arrestee-count",
       "title": "すりの検挙人員",
       "sources": [
         {
@@ -11323,7 +11323,7 @@
     },
     {
       "metricKey": "plateau-terrain-rural-settlement-share",
-      "pageId": null,
+      "pageId": "ranking:plateau-terrain-rural-settlement-share",
       "title": "高原にある農業集落の割合",
       "sources": [
         {
@@ -11585,7 +11585,7 @@
     },
     {
       "metricKey": "private-high-school-teacher-average-monthly-salary",
-      "pageId": null,
+      "pageId": "ranking:private-high-school-teacher-average-monthly-salary",
       "title": "私立高校の教員の平均給料月額",
       "sources": [
         {
@@ -11700,7 +11700,7 @@
     },
     {
       "metricKey": "private-high-school-teacher-female-hire-rate",
-      "pageId": null,
+      "pageId": "ranking:private-high-school-teacher-female-hire-rate",
       "title": "私立高校の採用教員に占める女性の割合",
       "sources": [
         {
