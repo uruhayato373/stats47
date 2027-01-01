@@ -2,6 +2,14 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:ibuki-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "ibuki-chestnut-cultivated-area",
+      "title": "伊吹(栗)の栽培面積",
+      "href": "/ranking/ibuki-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:ice-cream-price",
       "kind": "ranking",
       "key": "ice-cream-price",
@@ -330,6 +338,14 @@
       "published": true
     },
     {
+      "id": "ranking:imported-black-tea-price",
+      "kind": "ranking",
+      "key": "imported-black-tea-price",
+      "title": "輸入品の紅茶の価格",
+      "href": "/ranking/imported-black-tea-price",
+      "published": false
+    },
+    {
       "id": "ranking:imported-broccoli-1kg-price",
       "kind": "ranking",
       "key": "imported-broccoli-1kg-price",
@@ -370,6 +386,14 @@
       "published": true
     },
     {
+      "id": "ranking:imported-eyeglass-frames-price",
+      "kind": "ranking",
+      "key": "imported-eyeglass-frames-price",
+      "title": "輸入品の眼鏡フレームの価格",
+      "href": "/ranking/imported-eyeglass-frames-price",
+      "published": false
+    },
+    {
       "id": "ranking:imported-golf-club-price",
       "kind": "ranking",
       "key": "imported-golf-club-price",
@@ -378,12 +402,28 @@
       "published": true
     },
     {
+      "id": "ranking:imported-handbag-price",
+      "kind": "ranking",
+      "key": "imported-handbag-price",
+      "title": "輸入品のハンドバッグの価格",
+      "href": "/ranking/imported-handbag-price",
+      "published": false
+    },
+    {
       "id": "ranking:imported-necktie-price",
       "kind": "ranking",
       "key": "imported-necktie-price",
       "title": "輸入ネクタイの価格",
       "href": "/ranking/imported-necktie-price",
       "published": true
+    },
+    {
+      "id": "ranking:imported-rice-price",
+      "kind": "ranking",
+      "key": "imported-rice-price",
+      "title": "外国産米の価格",
+      "href": "/ranking/imported-rice-price",
+      "published": false
     },
     {
       "id": "ranking:imported-roundwood-volume",
@@ -728,6 +768,22 @@
       "title": "県外からの所得",
       "href": "/ranking/income-from-outside-prefecture-real",
       "published": true
+    },
+    {
+      "id": "ranking:incorporated-association-registration-count",
+      "kind": "ranking",
+      "key": "incorporated-association-registration-count",
+      "title": "社団法人の登記の件数",
+      "href": "/ranking/incorporated-association-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:incorporated-foundation-registration-count",
+      "kind": "ranking",
+      "key": "incorporated-foundation-registration-count",
+      "title": "財団法人の登記の件数",
+      "href": "/ranking/incorporated-foundation-registration-count",
+      "published": false
     },
     {
       "id": "ranking:indecent-assault-arrestee-count",
@@ -1210,6 +1266,22 @@
       "published": true
     },
     {
+      "id": "ranking:industrial-leather-goods-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "industrial-leather-goods-manufacturing-employee-count",
+      "title": "工業用革製品製造業の従業者数",
+      "href": "/ranking/industrial-leather-goods-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-leather-goods-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-leather-goods-manufacturing-establishment-count",
+      "title": "工業用革製品製造業の事業所数",
+      "href": "/ranking/industrial-leather-goods-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:industrial-machinery-assembler-annual-income",
       "kind": "ranking",
       "key": "industrial-machinery-assembler-annual-income",
@@ -1648,6 +1720,22 @@
       "title": "工場で繰り返し使う水の量",
       "href": "/ranking/industrial-water-recycled",
       "published": true
+    },
+    {
+      "id": "ranking:industrial-water-supply-business-employee-count",
+      "kind": "ranking",
+      "key": "industrial-water-supply-business-employee-count",
+      "title": "工業用水道業の従業者数",
+      "href": "/ranking/industrial-water-supply-business-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:industrial-water-supply-business-establishment-count",
+      "kind": "ranking",
+      "key": "industrial-water-supply-business-establishment-count",
+      "title": "工業用水道業の事業所数",
+      "href": "/ranking/industrial-water-supply-business-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:industrial-water-usage",
@@ -2920,6 +3008,46 @@
       "title": "内水面養殖業収獲量",
       "href": "/ranking/inland-aquaculture-harvest",
       "published": true
+    },
+    {
+      "id": "ranking:inland-aquaculture-harvest-ayu",
+      "kind": "ranking",
+      "key": "inland-aquaculture-harvest-ayu",
+      "title": "養殖あゆの収獲量",
+      "href": "/ranking/inland-aquaculture-harvest-ayu",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-harvest-carp",
+      "kind": "ranking",
+      "key": "inland-aquaculture-harvest-carp",
+      "title": "養殖こいの収獲量",
+      "href": "/ranking/inland-aquaculture-harvest-carp",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-harvest-eel",
+      "kind": "ranking",
+      "key": "inland-aquaculture-harvest-eel",
+      "title": "養殖うなぎの収獲量",
+      "href": "/ranking/inland-aquaculture-harvest-eel",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-harvest-other-trout",
+      "kind": "ranking",
+      "key": "inland-aquaculture-harvest-other-trout",
+      "title": "にじます以外の養殖ますの収獲量",
+      "href": "/ranking/inland-aquaculture-harvest-other-trout",
+      "published": false
+    },
+    {
+      "id": "ranking:inland-aquaculture-harvest-rainbow-trout",
+      "kind": "ranking",
+      "key": "inland-aquaculture-harvest-rainbow-trout",
+      "title": "養殖にじますの収獲量",
+      "href": "/ranking/inland-aquaculture-harvest-rainbow-trout",
+      "published": false
     },
     {
       "id": "ranking:inland-aquaculture-pond-count",
@@ -4794,6 +4922,14 @@
       "published": true
     },
     {
+      "id": "ranking:investment-corporation-registration-count",
+      "kind": "ranking",
+      "key": "investment-corporation-registration-count",
+      "title": "投資法人の登記の件数",
+      "href": "/ranking/investment-corporation-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:investment-expenditure-municipal",
       "kind": "ranking",
       "key": "investment-expenditure-municipal",
@@ -4816,6 +4952,22 @@
       "title": "投資的経費",
       "href": "/ranking/investment-expenses-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:investment-limited-partnership-new-registration-count",
+      "kind": "ranking",
+      "key": "investment-limited-partnership-new-registration-count",
+      "title": "新しくできた投資事業の組合の登記の件数",
+      "href": "/ranking/investment-limited-partnership-new-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:investment-limited-partnership-registration-count",
+      "kind": "ranking",
+      "key": "investment-limited-partnership-registration-count",
+      "title": "投資事業の組合の登記の件数",
+      "href": "/ranking/investment-limited-partnership-registration-count",
+      "published": false
     },
     {
       "id": "ranking:investment-trust-holdings-per-household",
@@ -4986,6 +5138,22 @@
       "published": true
     },
     {
+      "id": "ranking:ironmaking-employee-count",
+      "kind": "ranking",
+      "key": "ironmaking-employee-count",
+      "title": "製鉄業の従業者数",
+      "href": "/ranking/ironmaking-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:ironmaking-establishment-count",
+      "kind": "ranking",
+      "key": "ironmaking-establishment-count",
+      "title": "製鉄業の事業所数",
+      "href": "/ranking/ironmaking-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:ironworker-can-maker-count",
       "kind": "ranking",
       "key": "ironworker-can-maker-count",
@@ -5040,6 +5208,22 @@
       "title": "虚血性心疾患による死亡者数",
       "href": "/ranking/ischemic-heart-disease-death-count-former-classification",
       "published": true
+    },
+    {
+      "id": "ranking:ishiji-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "ishiji-satsuma-mandarin-cultivated-area",
+      "title": "石地(みかん)の栽培面積",
+      "href": "/ranking/ishiji-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:ishizuchi-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "ishizuchi-chestnut-cultivated-area",
+      "title": "石鎚(栗)の栽培面積",
+      "href": "/ranking/ishizuchi-chestnut-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:island-count",
@@ -5106,6 +5290,14 @@
       "published": true
     },
     {
+      "id": "ranking:iwasaki-wase-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "iwasaki-wase-satsuma-mandarin-cultivated-area",
+      "title": "岩崎早生(みかん)の栽培面積",
+      "href": "/ranking/iwasaki-wase-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:iyokan-citrus-price",
       "kind": "ranking",
       "key": "iyokan-citrus-price",
@@ -5152,6 +5344,14 @@
       "title": "居酒屋のやきとりの価格",
       "href": "/ranking/izakaya-yakitori-price",
       "published": true
+    },
+    {
+      "id": "ranking:izumo-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "izumo-chestnut-cultivated-area",
+      "title": "出雲(栗)の栽培面積",
+      "href": "/ranking/izumo-chestnut-cultivated-area",
+      "published": false
     }
   ]
 }

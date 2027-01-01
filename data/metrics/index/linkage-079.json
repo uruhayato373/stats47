@@ -1477,6 +1477,156 @@
         },
         {
           "role": "supplemental",
+          "statsDataId": "0004045970",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            2024
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002122525",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002006965",
+          "filters": {
+            "cdCat02": "1001"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001922213",
+          "filters": {
+            "cdCat02": "001"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001799352",
+          "filters": {
+            "cdCat02": "001"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289898",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003171515",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003127367",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003093008",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003079009",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003048537",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003018543",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003011975",
+          "filters": {
+            "cdCat01": "01"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003006969",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003001143",
+          "filters": {
+            "cdCat01": "01"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
           "statsDataId": "0003423836",
           "filters": {
             "cdTab": "01",
@@ -1545,6 +1695,201 @@
           "supplements": [
             {
               "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004045970",
+                "cdCat02": "1001"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0002122525",
+                "cdCat02": "1001"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002006965",
+                "cdCat02": "1001"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001922213",
+                "cdCat02": "001"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001799352",
+                "cdCat02": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289898",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003171515",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003127367",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003093008",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003079009",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003048537",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003018543",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003011975",
+                "cdCat01": "01"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003006969",
+                "cdCat01": "001"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003001143",
+                "cdCat01": "01"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
                 2019
               ],
               "estatParams": {
@@ -1604,7 +1949,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e63257096c011a3e"
+        "configHash": "81ad77e603690169"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4476,6 +4821,115 @@
       "themes": []
     },
     {
+      "metricKey": "gibier-bear-processed-count",
+      "pageId": null,
+      "title": "食肉処理施設で解体したクマの数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001919661",
+          "filters": {
+            "cdCat02": "005"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001879281",
+          "filters": {
+            "cdCat02": "005"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001876655",
+          "filters": {
+            "cdCat02": "005"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003324396",
+          "filters": {
+            "cdCat01": "005"
+          },
+          "years": [
+            2017
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001919661",
+          "cdCat02": "005"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001879281",
+                "cdCat02": "005"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001876655",
+                "cdCat02": "005"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003324396",
+                "cdCat01": "005"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "373b793e70898aad"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:gibier-bear-processed-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "gizzard-shad-fishery-output-value",
       "pageId": "ranking:gizzard-shad-fishery-output-value",
       "title": "このしろの漁業産出額",
@@ -4585,6 +5039,26 @@
             "cdCat01": "130",
             "cdCat02": "0940"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022205",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022401",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -4595,10 +5069,30 @@
           "cdCat02": "0940"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022205",
+                "cdCat01": "002"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022401",
+                "cdCat01": "002"
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "b1f0fee6405f269d"
+        "configHash": "626942172f6bf322"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4621,6 +5115,16 @@
           "filters": {
             "cdCat02": "1004"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003001149",
+          "filters": {
+            "cdCat01": "04"
+          },
+          "years": [
+            2005
+          ]
         },
         {
           "role": "supplemental",
@@ -4848,6 +5352,19 @@
           "supplements": [
             {
               "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003001149",
+                "cdCat01": "04"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
                 2016
               ],
               "estatParams": {
@@ -5072,7 +5589,7 @@
           ]
         },
         "derived": true,
-        "configHash": "62706c76af323c9d"
+        "configHash": "320d24e4cc8d54af"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8986,6 +9503,432 @@
       "themes": []
     },
     {
+      "metricKey": "marine-aquaculture-harvest-pearl",
+      "pageId": null,
+      "title": "真珠の生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004043326",
+          "filters": {
+            "cdCat02": "1033"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002118107",
+          "filters": {
+            "cdCat02": "1033"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002066971",
+          "filters": {
+            "cdCat02": "1033"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002018390",
+          "filters": {
+            "cdCat02": "1033"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003425256",
+          "filters": {
+            "cdTab": "120",
+            "cdCat01": "420"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001803976",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003322147",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003216660",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003132196",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003133395",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094552",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094108",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003073370",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003061312",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003049155",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003020376",
+          "filters": {
+            "cdCat01": "033"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003013100",
+          "filters": {
+            "cdCat01": "31"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003008149",
+          "filters": {
+            "cdCat01": "034"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003001700",
+          "filters": {
+            "cdCat01": "34"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003238561",
+          "filters": {
+            "cdTab": "120",
+            "cdCat01": "440"
+          },
+          "years": [
+            2003
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004043326",
+          "cdCat02": "1033"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name",
+            "coverage": "coastal"
+          },
+          "supplements": [
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002118107",
+                "cdCat02": "1033"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002066971",
+                "cdCat02": "1033"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002018390",
+                "cdCat02": "1033"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003425256",
+                "cdCat01": "420",
+                "cdTab": "120"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001803976",
+                "cdCat01": "033"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name",
+                "coverage": "coastal"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003322147",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003216660",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003132196",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003133395",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003094552",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003094108",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003073370",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003061312",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003049155",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003020376",
+                "cdCat01": "033"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003013100",
+                "cdCat01": "31"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003008149",
+                "cdCat01": "034"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003001700",
+                "cdCat01": "34"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003238561",
+                "cdCat01": "440",
+                "cdTab": "120"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "da9dca4e9a5a442d"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:marine-aquaculture-harvest-pearl",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "medical-care-avg-time-male-nonworking",
       "pageId": null,
       "title": "受診・療養の平均時間",
@@ -9483,6 +10426,754 @@
       "themes": []
     },
     {
+      "metricKey": "miyamoto-wase-satsuma-mandarin-cultivated-area",
+      "pageId": null,
+      "title": "宮本早生(みかん)の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408599",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0130"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003408600",
+          "cdCat01": "0130",
+          "cdTab": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0003408599",
+                "cdCat01": "0130",
+                "cdTab": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8b130ac3f1914718"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:miyamoto-wase-satsuma-mandarin-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "moriwase-chestnut-cultivated-area",
+      "pageId": null,
+      "title": "森早生(栗)の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "250"
+          },
+          "years": [
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408671",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003408695",
+          "cdCat01": "250",
+          "cdTab": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "250",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0003408671",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "ed585f6dc81fc568"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:moriwase-chestnut-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "motorcycle-wholesale-goods-seller-count",
       "pageId": "ranking:motorcycle-wholesale-goods-seller-count",
       "title": "バイクを扱う卸売事業所の数",
@@ -9900,6 +11591,26 @@
             "cdCat01": "100",
             "cdCat02": "0610"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022178",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022372",
+          "filters": {
+            "cdCat01": "001"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -9909,8 +11620,30 @@
           "cdCat01": "100",
           "cdCat02": "0610"
         },
-        "derived": false,
-        "configHash": "b00466f36c07b2d6"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022178",
+                "cdCat01": "001"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022372",
+                "cdCat01": "001"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "f8ea4b0148e8453a"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13978,6 +15711,380 @@
       "themes": []
     },
     {
+      "metricKey": "tamba-chestnut-cultivated-area",
+      "pageId": null,
+      "title": "丹波(栗)の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408695",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "680"
+          },
+          "years": [
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408671",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "480"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003408695",
+          "cdCat01": "680",
+          "cdTab": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0003408695",
+                "cdCat01": "680",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0003408671",
+                "cdCat01": "480",
+                "cdTab": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d69f26e012380ae3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:tamba-chestnut-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "theme-population-pyramid-80-plus-female",
       "pageId": null,
       "title": "5歳階級別人口",
@@ -14392,6 +16499,42 @@
         },
         {
           "pageId": "ranking:treatment-rate-mood-disorder-inpatient",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "undeveloped-farmland-rights-transfer-area",
+      "pageId": null,
+      "title": "これから農地にする土地の権利を移した面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003386439",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "100",
+            "cdCat02": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003386439",
+          "cdCat01": "100",
+          "cdCat02": "110",
+          "cdTab": "110"
+        },
+        "derived": false,
+        "configHash": "b72815b15fe622a2"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:undeveloped-farmland-rights-transfer-area",
           "kind": "ranking"
         }
       ],
@@ -15539,6 +17682,97 @@
         },
         {
           "role": "supplemental",
+          "statsDataId": "0003423835",
+          "filters": {
+            "cdCat01": "002",
+            "cdCat02": "0370"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004045957",
+          "filters": {
+            "cdCat02": "1029"
+          },
+          "years": [
+            2024
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002122512",
+          "filters": {
+            "cdCat02": "1029"
+          },
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002006952",
+          "filters": {
+            "cdCat02": "1029"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001922190",
+          "filters": {
+            "cdCat02": "002"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001799329",
+          "filters": {
+            "cdCat02": "002"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289875",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003171607",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003127344",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
           "statsDataId": "0003079020",
           "filters": {
             "cdCat01": "002"
@@ -15664,6 +17898,124 @@
           "supplements": [
             {
               "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003423835",
+                "cdCat01": "002",
+                "cdCat02": "0370"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004045957",
+                "cdCat02": "1029"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0002122512",
+                "cdCat02": "1029"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002006952",
+                "cdCat02": "1029"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001922190",
+                "cdCat02": "002"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001799329",
+                "cdCat02": "002"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289875",
+                "cdCat01": "002"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003171607",
+                "cdCat01": "002"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003127344",
+                "cdCat01": "002"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
                 2011
               ],
               "estatParams": {
@@ -15770,7 +18122,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b1de5c4f2d668342"
+        "configHash": "7acbe458ceefd60b"
       },
       "dependencies": [],
       "normalizationDependencies": [],

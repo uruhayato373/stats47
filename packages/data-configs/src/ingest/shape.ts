@@ -177,6 +177,11 @@ export function shapeForPrefecture(
 ) {
   const masters = loadAreaMasters();
   const scale = valueScaleOf(config);
+  const zeroAsMissing = config.source.kind === "estat" && config.source.zeroAsMissing === true;
+  const readValue = (raw: string) => {
+    const value = applyValueScale(parseEstatValue(raw), scale);
+    return zeroAsMissing && value === 0 ? null : value;
+  };
   const shaped: ShapedRow[] = values
     .filter((v) => isPrefectureAreaCode(v["@area"]) && inYearRange((typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4)), config))
     .map((v) => {
@@ -186,7 +191,7 @@ export function shapeForPrefecture(
         areaName: masters.pref.get(v["@area"]) ?? "",
         yearCode,
         yearName: yearNameOf(yearCode, config),
-        value: applyValueScale(parseEstatValue(v.$), scale),
+        value: readValue(v.$),
         unit: config.unit,
         rank: null as number | null,
       };

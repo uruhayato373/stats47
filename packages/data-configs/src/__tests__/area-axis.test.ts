@@ -379,9 +379,36 @@ describe("resolveAreaAxis: 県 1 つだけの地方と 2 段の接頭辞", () =>
     expect(resolveAreaAxis([...members, { code: "9", name: "北海道" }], "name").byCode.has("0100")).toBe(false);
   });
 
+  it("北海道の行が「北海道地方」しか無い表は、その行を北海道にする", () => {
+    const region = { code: "42", name: "北海道地方" };
+    expect(resolveAreaAxis([region, { code: "43", name: "東北地方" }, ...others, { code: "3", name: "沖縄県" }], "name").byCode.get("42")).toBe("01000");
+  });
+
+  it("「関東経済産業局 13 東京都 (百万円)」のように局の名前と単位が付く表を、番号の通しで県と読む", () => {
+    const rows = PREFECTURES.map((p, i) => ({ code: `A${i + 1}`, name: `${i === 46 ? "沖縄総合事務局" : "関東経済産業局"} ${i + 1} ${p.name} (百万円)` }));
+    const { byCode } = resolveAreaAxis([{ code: "A0", name: "関東経済産業局 計 (百万円)" }, ...rows], "name");
+    expect(byCode.size).toBe(47);
+    expect([byCode.get("A13"), byCode.get("A47"), byCode.has("A0")]).toEqual(["13000", "47000", false]);
+  });
+
   it("接頭辞が 2 段の名前は最後の部分で県を決める", () => {
     const { byCode } = resolveAreaAxis([{ code: "1", name: "市町村認定_東北_青森" }, { code: "2", name: "01_00_北海道" }, { code: "3", name: "10_00_東北" }], "name");
     expect([...byCode]).toEqual([["1", "02000"], ["2", "01000"]]);
+  });
+
+  it("「全国_千葉」は、ほかに県の行が無い表だけで県として読む (ふつうの表では全国の内訳の行を県と取り違える)", () => {
+    const national = [{ code: "1", name: "全国" }, { code: "2", name: "全国_千葉" }, { code: "3", name: "全国_静岡" }];
+    expect([...resolveAreaAxis(national, "name").byCode]).toEqual([["2", "12000"], ["3", "22000"]]);
+    expect([...resolveAreaAxis([...national, { code: "4", name: "青森" }], "name").byCode]).toEqual([["4", "02000"]]);
+  });
+});
+
+describe("年ごとの全国の行 (共済統計の 2017・2018 年産)", () => {
+  it("「2014年」「平成25」「計_2014年」は県名の不明として数えず、県の行だけを読む", () => {
+    const members = ["2014年", "平成25", "計_2014年", "北海道", "岩手", "どこか"].map((name, i) => ({ code: String(i), name }));
+    const { byCode, unresolved } = resolveAreaAxis(members, "name");
+    expect([...byCode.values()]).toEqual(["01000", "03000"]);
+    expect(unresolved.map((m) => m.name)).toEqual(["どこか"]);
   });
 });
 

@@ -1,0 +1,185 @@
+{
+  "statsDataId": "0001918659",
+  "title": "都道府県別統計表 被害・支払 共済目的の種類別 そば",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(R010-30-2-012)共済目的の種類別",
+      "valueCount": 16,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "2014年",
+          "unit": null
+        },
+        {
+          "code": "002",
+          "name": "2015年",
+          "unit": null
+        },
+        {
+          "code": "003",
+          "name": "2016年",
+          "unit": null
+        },
+        {
+          "code": "004",
+          "name": "2017年",
+          "unit": null
+        },
+        {
+          "code": "005",
+          "name": "2018年",
+          "unit": null
+        },
+        {
+          "code": "006",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "007",
+          "name": "岩手",
+          "unit": null
+        },
+        {
+          "code": "008",
+          "name": "山形",
+          "unit": null
+        },
+        {
+          "code": "009",
+          "name": "福島",
+          "unit": null
+        },
+        {
+          "code": "010",
+          "name": "新潟",
+          "unit": null
+        },
+        {
+          "code": "011",
+          "name": "福井",
+          "unit": null
+        },
+        {
+          "code": "012",
+          "name": "長野",
+          "unit": null
+        },
+        {
+          "code": "013",
+          "name": "兵庫",
+          "unit": null
+        },
+        {
+          "code": "014",
+          "name": "鳥取",
+          "unit": null
+        },
+        {
+          "code": "015",
+          "name": "島根",
+          "unit": null
+        },
+        {
+          "code": "016",
+          "name": "愛媛",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(R010-30-1-011)共済目的_被害支払",
+      "valueCount": 17,
+      "sampleValues": [
+        {
+          "code": "001",
+          "name": "引受組合等実数",
+          "unit": null
+        },
+        {
+          "code": "002",
+          "name": "引受戸数",
+          "unit": "戸"
+        },
+        {
+          "code": "003",
+          "name": "引受戸数_実数",
+          "unit": "戸"
+        },
+        {
+          "code": "004",
+          "name": "引受面積",
+          "unit": "ａ"
+        },
+        {
+          "code": "005",
+          "name": "引受収量",
+          "unit": "kg"
+        },
+        {
+          "code": "006",
+          "name": "共済金額",
+          "unit": "円"
+        },
+        {
+          "code": "007",
+          "name": "共済金支払対象被害_組合等実数",
+          "unit": null
+        },
+        {
+          "code": "008",
+          "name": "共済金支払対象被害_戸数_延数",
+          "unit": "戸"
+        },
+        {
+          "code": "009",
+          "name": "共済金支払対象被害_戸数_実数",
+          "unit": "戸"
+        },
+        {
+          "code": "010",
+          "name": "共済金支払対象被害_面積",
+          "unit": "ａ"
+        },
+        {
+          "code": "011",
+          "name": "共済金支払対象被害_共済減収量",
+          "unit": "kg"
+        },
+        {
+          "code": "012",
+          "name": "共済金",
+          "unit": "円"
+        },
+        {
+          "code": "013",
+          "name": "保険金",
+          "unit": "円"
+        },
+        {
+          "code": "014",
+          "name": "被害率_延戸数",
+          "unit": "％"
+        },
+        {
+          "code": "015",
+          "name": "被害率_実戸数",
+          "unit": "％"
+        },
+        {
+          "code": "016",
+          "name": "被害率_面積",
+          "unit": "％"
+        },
+        {
+          "code": "017",
+          "name": "被害率_金額",
+          "unit": "％"
+        }
+      ]
+    }
+  ]
+}

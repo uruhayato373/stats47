@@ -20,6 +20,12 @@ export const japanesePearHarvestVolume: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0001931836"
   },
   "supplementalSources": [
+    {"years": [2024], "source": {"kind": "estat", "statsDataId": "0004046680", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "山梨県", "静岡県", "三重県", "大阪府", "奈良県", "和歌山県", "島根県", "岡山県", "愛媛県", "高知県", "長崎県", "宮崎県", "鹿児島県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0004046680"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2023], "source": {"kind": "estat", "statsDataId": "0002119819", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "山梨県", "静岡県", "三重県", "大阪府", "奈良県", "和歌山県", "島根県", "岡山県", "愛媛県", "高知県", "長崎県", "宮崎県", "鹿児島県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002119819"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2022], "source": {"kind": "estat", "statsDataId": "0002117443", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "山梨県", "静岡県", "三重県", "大阪府", "奈良県", "和歌山県", "島根県", "岡山県", "愛媛県", "高知県", "長崎県", "宮崎県", "鹿児島県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002117443"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2021], "source": {"kind": "estat", "statsDataId": "0002018857", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "山梨県", "静岡県", "三重県", "大阪府", "奈良県", "和歌山県", "島根県", "岡山県", "愛媛県", "高知県", "長崎県", "宮崎県", "鹿児島県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002018857"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2018], "source": {"kind": "estat", "statsDataId": "0001791206", "cdCat02": "003", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001791206"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2017], "source": {"kind": "estat", "statsDataId": "0003287616", "cdCat01": "003", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003287616"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {
       "years": [
         2014
@@ -60,7 +66,7 @@ export const japanesePearHarvestVolume: MetricConfig = {
     }
   ],
   "entities": ["prefecture"],
-  "years": {"years": [1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2020]},
+  "years": {"years": [1973, 1974, 1975, 1976, 1977, 1978, 1979, 1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

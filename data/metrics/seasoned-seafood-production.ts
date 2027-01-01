@@ -34,7 +34,7 @@ export const seasonedSeafoodProduction: MetricConfig = {
   ],
   "seriesEnd": {
     "lastYear": 2017,
-    "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
+    "reason": "2019年の調査から、調味加工品の合計を調べていない"
   },
   "entities": [
     "prefecture"

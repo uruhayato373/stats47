@@ -162,6 +162,14 @@
       "published": true
     },
     {
+      "id": "ranking:hakuho-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "hakuho-peach-cultivated-area",
+      "title": "白鳳(桃)の栽培面積",
+      "href": "/ranking/hakuho-peach-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:hakusai-pickle-former-spec-price",
       "kind": "ranking",
       "key": "hakusai-pickle-former-spec-price",
@@ -176,6 +184,14 @@
       "title": "はくさい漬の価格",
       "href": "/ranking/hakusai-pickle-price",
       "published": true
+    },
+    {
+      "id": "ranking:hakuto-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "hakuto-peach-cultivated-area",
+      "title": "白桃(桃)の栽培面積",
+      "href": "/ranking/hakuto-peach-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:ham-consumption-expenditure",
@@ -266,6 +282,30 @@
       "published": true
     },
     {
+      "id": "ranking:hanabiratake-mushroom-producer-count",
+      "kind": "ranking",
+      "key": "hanabiratake-mushroom-producer-count",
+      "title": "はなびらたけの生産者の数",
+      "href": "/ranking/hanabiratake-mushroom-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hanabiratake-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "hanabiratake-mushroom-production-volume",
+      "title": "はなびらたけの生産量",
+      "href": "/ranking/hanabiratake-mushroom-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:hanayome-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "hanayome-peach-cultivated-area",
+      "title": "はなよめ(桃)の栽培面積",
+      "href": "/ranking/hanayome-peach-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:handbag-consumption-expenditure",
       "kind": "ranking",
       "key": "handbag-consumption-expenditure",
@@ -352,6 +392,14 @@
       "title": "発泡酒の価格",
       "href": "/ranking/happoshu-price",
       "published": true
+    },
+    {
+      "id": "ranking:haraguchi-wase-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "haraguchi-wase-satsuma-mandarin-cultivated-area",
+      "title": "原口早生(みかん)の栽培面積",
+      "href": "/ranking/haraguchi-wase-satsuma-mandarin-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:hard-of-hearing-symptom-person-count",
@@ -512,6 +560,38 @@
       "title": "帽子製造業の従業者数",
       "href": "/ranking/hat-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:hatakeshimeji-mushroom-producer-count",
+      "kind": "ranking",
+      "key": "hatakeshimeji-mushroom-producer-count",
+      "title": "はたけしめじの生産者の数",
+      "href": "/ranking/hatakeshimeji-mushroom-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hatakeshimeji-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "hatakeshimeji-mushroom-production-volume",
+      "title": "はたけしめじの生産量",
+      "href": "/ranking/hatakeshimeji-mushroom-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:hayashi-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "hayashi-satsuma-mandarin-cultivated-area",
+      "title": "林温州(みかん)の栽培面積",
+      "href": "/ranking/hayashi-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:hayward-kiwifruit-cultivated-area",
+      "kind": "ranking",
+      "key": "hayward-kiwifruit-cultivated-area",
+      "title": "ヘイワード(キウイフルーツ)の栽培面積",
+      "href": "/ranking/hayward-kiwifruit-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:hazardous-substance-establishment-count",
@@ -1184,6 +1264,22 @@
       "title": "胃もたれや胸やけの自覚症状がある人の数",
       "href": "/ranking/heartburn-symptom-person-count",
       "published": true
+    },
+    {
+      "id": "ranking:heat-supply-business-employee-count",
+      "kind": "ranking",
+      "key": "heat-supply-business-employee-count",
+      "title": "熱供給業の従業者数",
+      "href": "/ranking/heat-supply-business-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:heat-supply-business-establishment-count",
+      "kind": "ranking",
+      "key": "heat-supply-business-establishment-count",
+      "title": "熱供給業の事業所数",
+      "href": "/ranking/heat-supply-business-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:heat-supply-industry-employee-count",
@@ -4674,6 +4770,46 @@
       "published": true
     },
     {
+      "id": "ranking:honshimeji-mushroom-producer-count",
+      "kind": "ranking",
+      "key": "honshimeji-mushroom-producer-count",
+      "title": "ほんしめじの生産者の数",
+      "href": "/ranking/honshimeji-mushroom-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hop-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "hop-mutual-aid-coverage-rate",
+      "title": "ホップの共済の加入率(面積)",
+      "href": "/ranking/hop-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:hop-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "hop-mutual-aid-insured-area",
+      "title": "ホップの共済に加入する畑の面積",
+      "href": "/ranking/hop-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:hop-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "hop-mutual-aid-insured-farm-count",
+      "title": "ホップの共済に加入する農家の数",
+      "href": "/ranking/hop-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hop-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "hop-mutual-aid-payout-amount",
+      "title": "ホップの共済で支払われた共済金",
+      "href": "/ranking/hop-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:horse-carcass-production",
       "kind": "ranking",
       "key": "horse-carcass-production",
@@ -4826,6 +4962,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-bed-increase-count",
+      "kind": "ranking",
+      "key": "hospital-bed-increase-count",
+      "title": "1年間に増えた病院の病床数",
+      "href": "/ranking/hospital-bed-increase-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-bed-reduction-count",
       "kind": "ranking",
       "key": "hospital-bed-reduction-count",
@@ -4928,6 +5072,22 @@
       "title": "病院で働く臨床検査技師の数",
       "href": "/ranking/hospital-clinical-laboratory-technologist-count",
       "published": true
+    },
+    {
+      "id": "ranking:hospital-closure-bed-count",
+      "kind": "ranking",
+      "key": "hospital-closure-bed-count",
+      "title": "廃止した病院のベッドの数",
+      "href": "/ranking/hospital-closure-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-closure-count",
+      "kind": "ranking",
+      "key": "hospital-closure-count",
+      "title": "廃止した病院の数",
+      "href": "/ranking/hospital-closure-count",
+      "published": false
     },
     {
       "id": "ranking:hospital-cloud-medical-data-rate",
@@ -5410,6 +5570,22 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-opening-bed-count",
+      "kind": "ranking",
+      "key": "hospital-opening-bed-count",
+      "title": "新しく開設した病院のベッドの数",
+      "href": "/ranking/hospital-opening-bed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:hospital-opening-count",
+      "kind": "ranking",
+      "key": "hospital-opening-count",
+      "title": "新しく開設した病院の数",
+      "href": "/ranking/hospital-opening-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-ordering-system-rate",
       "kind": "ranking",
       "key": "hospital-ordering-system-rate",
@@ -5682,6 +5858,14 @@
       "published": true
     },
     {
+      "id": "ranking:hospital-suspension-count",
+      "kind": "ranking",
+      "key": "hospital-suspension-count",
+      "title": "休止した病院の数",
+      "href": "/ranking/hospital-suspension-count",
+      "published": false
+    },
+    {
       "id": "ranking:hospital-telepathology-rate",
       "kind": "ranking",
       "key": "hospital-telepathology-rate",
@@ -5872,6 +6056,14 @@
       "title": "負債現在高",
       "href": "/ranking/household-debt-balance",
       "published": true
+    },
+    {
+      "id": "ranking:household-delivery-medicine-production-value",
+      "kind": "ranking",
+      "key": "household-delivery-medicine-production-value",
+      "title": "置き薬の生産金額",
+      "href": "/ranking/household-delivery-medicine-production-value",
+      "published": false
     },
     {
       "id": "ranking:household-durables-group-consumption-expenditure",

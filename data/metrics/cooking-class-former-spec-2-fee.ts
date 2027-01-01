@@ -21,17 +21,10 @@ export const cookingClassFormerSpec2Fee: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "retail-price-trend-survey",
-  "seriesEnd": {
-    "lastYear": 2009,
-    "reason": "小売物価統計調査で調べる規格や価格の単位が、次の年に変わった"
-  },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2009
-  },
+  "years": {"years": [2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

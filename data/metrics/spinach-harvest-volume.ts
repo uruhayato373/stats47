@@ -5,7 +5,7 @@ export const spinachHarvestVolume: MetricConfig = {
   "key": "spinach-harvest-volume",
   "title": "ほうれんそうの収穫量",
   "description": "1年間に収穫されたほうれんそうの重さ。",
-  "note": "農林水産省「作物統計調査」の野菜の値。47都道府県すべてを調べる年は限られる。主な産地だけを調べた年は除き、全県を調べた年だけを載せる。",
+  "note": "農林水産省「作物統計調査」の野菜の値。47都道府県すべてを調べる年は限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -28,6 +28,13 @@ export const spinachHarvestVolume: MetricConfig = {
     "url": "https://www.e-stat.go.jp/dbview?sid=0002017433"
   },
   "supplementalSources": [
+    {"years": [2019], "source": {"kind": "estat", "statsDataId": "0003423835", "cdCat01": "003", "cdCat02": "0390", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003423835"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2021], "source": {"kind": "estat", "statsDataId": "0002006954", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002006954"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2020], "source": {"kind": "estat", "statsDataId": "0001922192", "cdCat02": "003", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001922192"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2018], "source": {"kind": "estat", "statsDataId": "0001799331", "cdCat02": "003", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001799331"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2017], "source": {"kind": "estat", "statsDataId": "0003289877", "cdCat01": "003", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003289877"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2024], "source": {"kind": "estat", "statsDataId": "0004045959", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0004045959"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2023], "source": {"kind": "estat", "statsDataId": "0002122514", "cdCat02": "1003", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002122514"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {
       "years": [
         2016
@@ -279,10 +286,7 @@ export const spinachHarvestVolume: MetricConfig = {
     "prefecture",
     "city"
   ],
-  "years": {
-    "from": 2003,
-    "to": 2022
-  },
+  "years": {"years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

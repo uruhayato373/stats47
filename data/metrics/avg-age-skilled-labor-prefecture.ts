@@ -13,19 +13,34 @@ export const avgAgeSkilledLaborPrefecture: MetricConfig = {
     "statsDataId": "0003131761",
     "cdTab": "530",
     "cdCat01": "10",
+    "zeroAsMissing": true,
     "displayName": "地方公務員給与実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003131761"
   },
   "denominator": "none",
   "surveyId": "local-public-employee-salary",
   "seriesEnd": {
-    "lastYear": 2008,
-    "reason": "2013年の表は岡山県の値が0で、47都道府県がそろうのは2008年の調査まで"
+    "lastYear": 2013,
+    "reason": "e-Stat のデータベースに、技能労務職員の県別の表は2013年の調査までしか無い"
   },
+  "supplementalSources": [
+    {
+      "years": [2013],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003133023",
+        "cdTab": "530",
+        "cdCat01": "10",
+        "displayName": "地方公務員給与実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003133023"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2008]},
+  "years": {"years": [2008, 2013]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

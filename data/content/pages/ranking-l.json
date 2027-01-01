@@ -2,6 +2,14 @@
   "version": 1,
   "pages": [
     {
+      "id": "ranking:la-france-european-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "la-france-european-pear-cultivated-area",
+      "title": "ラ・フランス(西洋なし)の栽培面積",
+      "href": "/ranking/la-france-european-pear-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:labor-accident-severity-rate",
       "kind": "ranking",
       "key": "labor-accident-severity-rate",
@@ -248,6 +256,22 @@
       "title": "湖沼数",
       "href": "/ranking/lake-count",
       "published": true
+    },
+    {
+      "id": "ranking:lake-fishery-catch",
+      "kind": "ranking",
+      "key": "lake-fishery-catch",
+      "title": "湖沼の漁獲量",
+      "href": "/ranking/lake-fishery-catch",
+      "published": false
+    },
+    {
+      "id": "ranking:lake-fishery-management-entity-count",
+      "kind": "ranking",
+      "key": "lake-fishery-management-entity-count",
+      "title": "湖で漁業をする経営体の数",
+      "href": "/ranking/lake-fishery-management-entity-count",
+      "published": false
     },
     {
       "id": "ranking:laminated-wood-manufacturing-industry-employee-count",
@@ -1162,6 +1186,30 @@
       "published": true
     },
     {
+      "id": "ranking:large-supermarket-food-sales",
+      "kind": "ranking",
+      "key": "large-supermarket-food-sales",
+      "title": "大きなスーパーの飲食料品の販売額",
+      "href": "/ranking/large-supermarket-food-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-supermarket-sales",
+      "kind": "ranking",
+      "key": "large-supermarket-sales",
+      "title": "大きなスーパーの販売額",
+      "href": "/ranking/large-supermarket-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:large-supermarket-sales-floor-area",
+      "kind": "ranking",
+      "key": "large-supermarket-sales-floor-area",
+      "title": "大きなスーパーの売場面積",
+      "href": "/ranking/large-supermarket-sales-floor-area",
+      "published": false
+    },
+    {
       "id": "ranking:laryngeal-cancer-death-count",
       "kind": "ranking",
       "key": "laryngeal-cancer-death-count",
@@ -1602,12 +1650,28 @@
       "published": true
     },
     {
+      "id": "ranking:layer-chick-hatched-count",
+      "kind": "ranking",
+      "key": "layer-chick-hatched-count",
+      "title": "採卵用のひなのふ化羽数",
+      "href": "/ranking/layer-chick-hatched-count",
+      "published": false
+    },
+    {
       "id": "ranking:layer-chick-introduction-count",
       "kind": "ranking",
       "key": "layer-chick-introduction-count",
       "title": "採卵用のひなの導入羽数",
       "href": "/ranking/layer-chick-introduction-count",
       "published": true
+    },
+    {
+      "id": "ranking:layer-chick-placed-count",
+      "kind": "ranking",
+      "key": "layer-chick-placed-count",
+      "title": "採卵用のひなのえ付け羽数",
+      "href": "/ranking/layer-chick-placed-count",
+      "published": false
     },
     {
       "id": "ranking:layer-farm-count",
@@ -1698,6 +1762,30 @@
       "published": true
     },
     {
+      "id": "ranking:leaf-ginger-harvest-volume",
+      "kind": "ranking",
+      "key": "leaf-ginger-harvest-volume",
+      "title": "葉しょうがの収穫量",
+      "href": "/ranking/leaf-ginger-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:leaf-ginger-planted-area",
+      "kind": "ranking",
+      "key": "leaf-ginger-planted-area",
+      "title": "葉しょうがの作付面積",
+      "href": "/ranking/leaf-ginger-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:leaf-ginger-shipment-volume",
+      "kind": "ranking",
+      "key": "leaf-ginger-shipment-volume",
+      "title": "葉しょうがの出荷量",
+      "href": "/ranking/leaf-ginger-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:leaf-green-onion-1kg-price",
       "kind": "ranking",
       "key": "leaf-green-onion-1kg-price",
@@ -1728,6 +1816,14 @@
       "title": "葉と茎を食べるなばなの作付面積",
       "href": "/ranking/leafy-nabana-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:leafy-nabana-shipment-volume",
+      "kind": "ranking",
+      "key": "leafy-nabana-shipment-volume",
+      "title": "葉と茎を食べるなばなの出荷量",
+      "href": "/ranking/leafy-nabana-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:leafy-vegetables-group-consumption-expenditure",
@@ -1818,6 +1914,38 @@
       "published": true
     },
     {
+      "id": "ranking:leather-footwear-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-employee-count",
+      "title": "革製履物製造業の従業者数",
+      "href": "/ranking/leather-footwear-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "leather-footwear-manufacturing-establishment-count",
+      "title": "革製履物製造業の事業所数",
+      "href": "/ranking/leather-footwear-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-parts-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "leather-footwear-parts-manufacturing-employee-count",
+      "title": "革製履物用材料・同附属品製造業の従業者数",
+      "href": "/ranking/leather-footwear-parts-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-footwear-parts-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "leather-footwear-parts-manufacturing-establishment-count",
+      "title": "革製履物用材料・同附属品製造業の事業所数",
+      "href": "/ranking/leather-footwear-parts-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:leather-fur-manufacturing-cash-wages",
       "kind": "ranking",
       "key": "leather-fur-manufacturing-cash-wages",
@@ -1864,6 +1992,22 @@
       "title": "革製品・毛皮製造業の付加価値額",
       "href": "/ranking/leather-fur-manufacturing-value-added",
       "published": true
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-employee-count",
+      "title": "革製手袋製造業の従業者数",
+      "href": "/ranking/leather-glove-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:leather-glove-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "leather-glove-manufacturing-establishment-count",
+      "title": "革製手袋製造業の事業所数",
+      "href": "/ranking/leather-glove-manufacturing-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:leather-handbag-price",
@@ -3282,6 +3426,22 @@
       "published": true
     },
     {
+      "id": "ranking:limited-liability-intermediate-corporation-establishment-count",
+      "kind": "ranking",
+      "key": "limited-liability-intermediate-corporation-establishment-count",
+      "title": "有限責任中間法人の設立登記の件数",
+      "href": "/ranking/limited-liability-intermediate-corporation-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:limited-liability-intermediate-corporation-registration-count",
+      "kind": "ranking",
+      "key": "limited-liability-intermediate-corporation-registration-count",
+      "title": "有限責任中間法人の登記の件数",
+      "href": "/ranking/limited-liability-intermediate-corporation-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:limited-liability-partnership-formation-registration-count",
       "kind": "ranking",
       "key": "limited-liability-partnership-formation-registration-count",
@@ -3482,6 +3642,14 @@
       "published": true
     },
     {
+      "id": "ranking:lisianthus-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "lisianthus-cut-flower-output-value",
+      "title": "トルコギキョウ(切り花)の産出額",
+      "href": "/ranking/lisianthus-cut-flower-output-value",
+      "published": false
+    },
+    {
       "id": "ranking:lisianthus-cut-flower-shipment",
       "kind": "ranking",
       "key": "lisianthus-cut-flower-shipment",
@@ -3496,6 +3664,14 @@
       "title": "上場企業が所有する土地の面積",
       "href": "/ranking/listed-company-land-area",
       "published": true
+    },
+    {
+      "id": "ranking:live-bait-anchovy-sales-volume",
+      "kind": "ranking",
+      "key": "live-bait-anchovy-sales-volume",
+      "title": "漁のえさ用のかたくちいわしの販売量",
+      "href": "/ranking/live-bait-anchovy-sales-volume",
+      "published": false
     },
     {
       "id": "ranking:live-entertainment-industry-female-worker-rate",
@@ -5050,6 +5226,22 @@
       "published": true
     },
     {
+      "id": "ranking:lpg-tank-truck-capacity",
+      "kind": "ranking",
+      "key": "lpg-tank-truck-capacity",
+      "title": "LPガスを運ぶタンクローリーの積める量",
+      "href": "/ranking/lpg-tank-truck-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:lpg-tank-truck-count",
+      "kind": "ranking",
+      "key": "lpg-tank-truck-count",
+      "title": "LPガスを運ぶタンクローリーの台数",
+      "href": "/ranking/lpg-tank-truck-count",
+      "published": false
+    },
+    {
       "id": "ranking:lpg-transfer-tax-prefecture",
       "kind": "ranking",
       "key": "lpg-transfer-tax-prefecture",
@@ -5080,6 +5272,22 @@
       "title": "自宅のネット回線にLTE・BWAを使う世帯の割合",
       "href": "/ranking/lte-bwa-home-line-household-rate",
       "published": true
+    },
+    {
+      "id": "ranking:lubricating-oil-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "lubricating-oil-manufacturing-employee-count",
+      "title": "潤滑油・グリース製造業の従業者数",
+      "href": "/ranking/lubricating-oil-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:lubricating-oil-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "lubricating-oil-manufacturing-establishment-count",
+      "title": "潤滑油・グリース製造業の事業所数",
+      "href": "/ranking/lubricating-oil-manufacturing-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:lubricating-oil-sales-volume-refiners",

@@ -572,6 +572,77 @@
         },
         {
           "role": "supplemental",
+          "statsDataId": "0003423835",
+          "filters": {
+            "cdCat01": "004",
+            "cdCat02": "0130"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002006942",
+          "filters": {
+            "cdCat02": "1031"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001922166",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001799306",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003289851",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004045947",
+          "filters": {
+            "cdCat02": "1031"
+          },
+          "years": [
+            2024
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002122482",
+          "filters": {
+            "cdCat02": "1031"
+          },
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
           "statsDataId": "0003078934",
           "filters": {
             "cdCat01": "004"
@@ -759,6 +830,113 @@
             "scheme": "name"
           },
           "supplements": [
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003423835",
+                "cdCat01": "004",
+                "cdCat02": "0130"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002006942",
+                "cdCat02": "1031"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001922166",
+                "cdCat02": "004"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001799306",
+                "cdCat02": "004"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003289851",
+                "cdCat01": "004"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004045947",
+                "cdCat02": "1031"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0002122482",
+                "cdCat02": "1031"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
             {
               "years": [
                 2011
@@ -956,7 +1134,7 @@
           ]
         },
         "derived": true,
-        "configHash": "127fc91faef8749a"
+        "configHash": "769ccb67fa76e3ec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1475,6 +1653,296 @@
       "consumers": [
         {
           "pageId": "ranking:beef-farm-forage-crop-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "benisayaka-cherry-cultivated-area",
+      "pageId": null,
+      "title": "紅さやか(さくらんぼ)の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003405305",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003400291",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "130"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003405305",
+          "cdCat01": "150",
+          "cdTab": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0003405305",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0003400291",
+                "cdCat01": "130",
+                "cdTab": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "8c18e7f5b3e2df9c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:benisayaka-cherry-cultivated-area",
           "kind": "ranking"
         }
       ],
@@ -7442,6 +7910,26 @@
             "cdCat01": "170",
             "cdCat02": "0890"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022202",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022397",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -7452,10 +7940,30 @@
           "cdCat02": "0890"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022202",
+                "cdCat01": "004"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022397",
+                "cdCat01": "004"
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "09e430ece611b64f"
+        "configHash": "161139f028a6e68b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9497,6 +10005,42 @@
       "themes": []
     },
     {
+      "metricKey": "lpg-tank-truck-count",
+      "pageId": null,
+      "title": "LPガスを運ぶタンクローリーの台数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003169782",
+          "filters": {
+            "cdTab": "020",
+            "cdCat01": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003169782",
+          "cdCat01": "100",
+          "cdTab": "020"
+        },
+        "derived": false,
+        "configHash": "b2ef6f9021e7ed2b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:lpg-tank-truck-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "medical-supplies-product-producer-establishment-count",
       "pageId": "ranking:medical-supplies-product-producer-establishment-count",
       "title": "医療用品の生産事業所数",
@@ -11143,6 +11687,380 @@
       "themes": []
     },
     {
+      "metricKey": "okitsu-wase-satsuma-mandarin-cultivated-area",
+      "pageId": null,
+      "title": "興津早生(みかん)の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408600",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0640"
+          },
+          "years": [
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003408599",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "0440"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003408600",
+          "cdCat01": "0640",
+          "cdTab": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0003408600",
+                "cdCat01": "0640",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0003408599",
+                "cdCat01": "0440",
+                "cdTab": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "b486008fa70fe52c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:okitsu-wase-satsuma-mandarin-cultivated-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "organic-chemical-manufacturing-establishment-count",
       "pageId": "ranking:organic-chemical-manufacturing-establishment-count",
       "title": "有機化学工業製品製造業の事業所数",
@@ -11616,6 +12534,26 @@
             "cdCat01": "170",
             "cdCat02": "0750"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022190",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022385",
+          "filters": {
+            "cdCat01": "004"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -11626,10 +12564,30 @@
           "cdCat02": "0750"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022190",
+                "cdCat01": "004"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022385",
+                "cdCat01": "004"
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "00589a69d693c400"
+        "configHash": "570079529e26e371"
       },
       "dependencies": [],
       "normalizationDependencies": [],

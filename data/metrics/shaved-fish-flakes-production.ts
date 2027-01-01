@@ -5,7 +5,7 @@ export const shavedFishFlakesProduction: MetricConfig = {
   "key": "shaved-fish-flakes-production",
   "title": "けずり節の生産量",
   "description": "かつお節などを削ったけずり節の生産量。",
-  "note": "県内の加工場で生産した量。値が公表されない県は載せていない。",
+  "note": "県内の加工場で生産した量。2020年から調べる県が減り、値のある県が少ない。値が公表されない県は載せていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -47,24 +47,61 @@ export const shavedFishFlakesProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001871346"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [2020],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001901011",
+        "cdCat02": "042",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001901011"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [2021],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001995543",
+        "cdCat02": "1042",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001995543"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [2022],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002063717",
+        "cdCat02": "1042",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002063717"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
     }
   ],
   "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
+    "lastYear": 2022,
+    "reason": "2022年の次の調査からは、値のある県が5県に満たない"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2017,
-      2019
-    ]
-  },
+  "years": {"years": [2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

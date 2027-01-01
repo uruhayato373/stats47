@@ -602,6 +602,14 @@
       "published": true
     },
     {
+      "id": "ranking:pansy-seedling-output-value",
+      "kind": "ranking",
+      "key": "pansy-seedling-output-value",
+      "title": "パンジーの苗の産出額",
+      "href": "/ranking/pansy-seedling-output-value",
+      "published": false
+    },
+    {
       "id": "ranking:pantyhose-price",
       "kind": "ranking",
       "key": "pantyhose-price",
@@ -802,6 +810,22 @@
       "published": true
     },
     {
+      "id": "ranking:paprika-planted-area",
+      "kind": "ranking",
+      "key": "paprika-planted-area",
+      "title": "パプリカの作付面積",
+      "href": "/ranking/paprika-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:paprika-shipment-volume",
+      "kind": "ranking",
+      "key": "paprika-shipment-volume",
+      "title": "パプリカの出荷量",
+      "href": "/ranking/paprika-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:parcel-delivery-fee",
       "kind": "ranking",
       "key": "parcel-delivery-fee",
@@ -960,6 +984,22 @@
       "title": "パセリの収穫量",
       "href": "/ranking/parsley-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:parsley-planted-area",
+      "kind": "ranking",
+      "key": "parsley-planted-area",
+      "title": "パセリの作付面積",
+      "href": "/ranking/parsley-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:parsley-shipment-volume",
+      "kind": "ranking",
+      "key": "parsley-shipment-volume",
+      "title": "パセリの出荷量",
+      "href": "/ranking/parsley-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:part-time-arbeit-employee-ratio",
@@ -1298,6 +1338,22 @@
       "published": true
     },
     {
+      "id": "ranking:pasture-conversion-area",
+      "kind": "ranking",
+      "key": "pasture-conversion-area",
+      "title": "採草放牧地を転用した面積",
+      "href": "/ranking/pasture-conversion-area",
+      "published": false
+    },
+    {
+      "id": "ranking:pasture-conversion-permit-count",
+      "kind": "ranking",
+      "key": "pasture-conversion-permit-count",
+      "title": "採草放牧地の転用を許可した件数",
+      "href": "/ranking/pasture-conversion-permit-count",
+      "published": false
+    },
+    {
       "id": "ranking:pasture-grass-harvest-volume",
       "kind": "ranking",
       "key": "pasture-grass-harvest-volume",
@@ -1320,6 +1376,14 @@
       "title": "牧草の10a当たり収量",
       "href": "/ranking/pasture-grass-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:pasture-lease-termination-count",
+      "kind": "ranking",
+      "key": "pasture-lease-termination-count",
+      "title": "採草放牧地の貸し借りを解約した件数",
+      "href": "/ranking/pasture-lease-termination-count",
+      "published": false
     },
     {
       "id": "ranking:pasture-only-field-area",
@@ -2016,6 +2080,38 @@
       "title": "川中島白桃の10a当たり収量",
       "href": "/ranking/peach-kawanakajima-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:peach-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "peach-mutual-aid-coverage-rate",
+      "title": "ももの果樹共済の加入率(面積)",
+      "href": "/ranking/peach-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:peach-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "peach-mutual-aid-insured-area",
+      "title": "ももの果樹共済に加入する園地の面積",
+      "href": "/ranking/peach-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:peach-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "peach-mutual-aid-insured-farm-count",
+      "title": "ももの果樹共済に加入する農家の数",
+      "href": "/ranking/peach-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:peach-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "peach-mutual-aid-payout-amount",
+      "title": "ももの果樹共済で支払われた共済金",
+      "href": "/ranking/peach-mutual-aid-payout-amount",
+      "published": false
     },
     {
       "id": "ranking:peach-orchard-area",
@@ -2810,6 +2906,38 @@
       "published": true
     },
     {
+      "id": "ranking:persimmon-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "persimmon-mutual-aid-coverage-rate",
+      "title": "かきの果樹共済の加入率(面積)",
+      "href": "/ranking/persimmon-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:persimmon-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "persimmon-mutual-aid-insured-area",
+      "title": "かきの果樹共済に加入する園地の面積",
+      "href": "/ranking/persimmon-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:persimmon-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "persimmon-mutual-aid-insured-farm-count",
+      "title": "かきの果樹共済に加入する農家の数",
+      "href": "/ranking/persimmon-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:persimmon-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "persimmon-mutual-aid-payout-amount",
+      "title": "かきの果樹共済で支払われた共済金",
+      "href": "/ranking/persimmon-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:persimmon-nishimurawase-bearing-tree-area",
       "kind": "ranking",
       "key": "persimmon-nishimurawase-bearing-tree-area",
@@ -3352,6 +3480,22 @@
       "title": "石油製品の海上出入貨物量",
       "href": "/ranking/petroleum-products-seaborne-cargo",
       "published": true
+    },
+    {
+      "id": "ranking:petroleum-refining-employee-count",
+      "kind": "ranking",
+      "key": "petroleum-refining-employee-count",
+      "title": "石油精製業の従業者数",
+      "href": "/ranking/petroleum-refining-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:petroleum-refining-establishment-count",
+      "kind": "ranking",
+      "key": "petroleum-refining-establishment-count",
+      "title": "石油精製業の事業所数",
+      "href": "/ranking/petroleum-refining-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:petroleum-tank-truck-count",
@@ -4290,12 +4434,36 @@
       "published": true
     },
     {
+      "id": "ranking:pickling-greens-shipment-volume",
+      "kind": "ranking",
+      "key": "pickling-greens-shipment-volume",
+      "title": "漬け菜の出荷量",
+      "href": "/ranking/pickling-greens-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:pickling-melon-harvest-volume",
       "kind": "ranking",
       "key": "pickling-melon-harvest-volume",
       "title": "しろうりの収穫量",
       "href": "/ranking/pickling-melon-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:pickling-melon-planted-area",
+      "kind": "ranking",
+      "key": "pickling-melon-planted-area",
+      "title": "しろうりの作付面積",
+      "href": "/ranking/pickling-melon-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:pickling-melon-shipment-volume",
+      "kind": "ranking",
+      "key": "pickling-melon-shipment-volume",
+      "title": "しろうりの出荷量",
+      "href": "/ranking/pickling-melon-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:pickpocketing-arrestee-count",
@@ -7634,6 +7802,14 @@
       "published": true
     },
     {
+      "id": "ranking:porotan-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "porotan-chestnut-cultivated-area",
+      "title": "ぽろたん(栗)の栽培面積",
+      "href": "/ranking/porotan-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:port-cargo-coastal-in",
       "kind": "ranking",
       "key": "port-cargo-coastal-in",
@@ -8058,6 +8234,38 @@
       "published": true
     },
     {
+      "id": "ranking:potato-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "potato-mutual-aid-coverage-rate",
+      "title": "ばれいしょの共済の加入率(面積)",
+      "href": "/ranking/potato-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "potato-mutual-aid-insured-area",
+      "title": "ばれいしょの共済に加入する畑の面積",
+      "href": "/ranking/potato-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "potato-mutual-aid-insured-farm-count",
+      "title": "ばれいしょの共済に加入する農家の数",
+      "href": "/ranking/potato-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:potato-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "potato-mutual-aid-payout-amount",
+      "title": "ばれいしょの共済で支払われた共済金",
+      "href": "/ranking/potato-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:potato-output-national-share",
       "kind": "ranking",
       "key": "potato-output-national-share",
@@ -8146,6 +8354,14 @@
       "published": true
     },
     {
+      "id": "ranking:potted-cyclamen-output-value",
+      "kind": "ranking",
+      "key": "potted-cyclamen-output-value",
+      "title": "鉢植えのシクラメンの産出額",
+      "href": "/ranking/potted-cyclamen-output-value",
+      "published": false
+    },
+    {
       "id": "ranking:potted-flower-area",
       "kind": "ranking",
       "key": "potted-flower-area",
@@ -8184,6 +8400,22 @@
       "title": "鉢植えの花・植物(鉢もの)の出荷量",
       "href": "/ranking/potted-flower-total-shipment",
       "published": true
+    },
+    {
+      "id": "ranking:potted-flowering-tree-output-value",
+      "kind": "ranking",
+      "key": "potted-flowering-tree-output-value",
+      "title": "鉢植えの花木の産出額",
+      "href": "/ranking/potted-flowering-tree-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:potted-foliage-plant-output-value",
+      "kind": "ranking",
+      "key": "potted-foliage-plant-output-value",
+      "title": "鉢植えの観葉植物の産出額",
+      "href": "/ranking/potted-foliage-plant-output-value",
+      "published": false
     },
     {
       "id": "ranking:potted-pothos-price",
@@ -9120,6 +9352,14 @@
       "title": "国の標準額に対する都道府県の高校の教育費の割合",
       "href": "/ranking/prefectural-high-school-spending-to-standard-need-ratio",
       "published": true
+    },
+    {
+      "id": "ranking:prefectural-housing-corporation-rent-fee",
+      "kind": "ranking",
+      "key": "prefectural-housing-corporation-rent-fee",
+      "title": "都道府県の住宅供給公社の家賃",
+      "href": "/ranking/prefectural-housing-corporation-rent-fee",
+      "published": false
     },
     {
       "id": "ranking:prefectural-income-growth-rate-h17",
@@ -10490,6 +10730,38 @@
       "published": true
     },
     {
+      "id": "ranking:private-commercial-high-school-admission-fee",
+      "kind": "ranking",
+      "key": "private-commercial-high-school-admission-fee",
+      "title": "私立高校の入学金",
+      "href": "/ranking/private-commercial-high-school-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-commercial-high-school-facility-fee",
+      "kind": "ranking",
+      "key": "private-commercial-high-school-facility-fee",
+      "title": "私立高校の施設費",
+      "href": "/ranking/private-commercial-high-school-facility-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-commercial-high-school-tuition-fee",
+      "kind": "ranking",
+      "key": "private-commercial-high-school-tuition-fee",
+      "title": "私立高校の授業料",
+      "href": "/ranking/private-commercial-high-school-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-commercial-high-school-tuition-former-spec-fee",
+      "kind": "ranking",
+      "key": "private-commercial-high-school-tuition-former-spec-fee",
+      "title": "私立高校の授業料",
+      "href": "/ranking/private-commercial-high-school-tuition-former-spec-fee",
+      "published": false
+    },
+    {
       "id": "ranking:private-dance-performance-teacher-count",
       "kind": "ranking",
       "key": "private-dance-performance-teacher-count",
@@ -10954,6 +11226,38 @@
       "published": true
     },
     {
+      "id": "ranking:private-industrial-high-school-admission-fee",
+      "kind": "ranking",
+      "key": "private-industrial-high-school-admission-fee",
+      "title": "私立高校の入学金",
+      "href": "/ranking/private-industrial-high-school-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-industrial-high-school-facility-fee",
+      "kind": "ranking",
+      "key": "private-industrial-high-school-facility-fee",
+      "title": "私立高校の施設費",
+      "href": "/ranking/private-industrial-high-school-facility-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-industrial-high-school-tuition-fee",
+      "kind": "ranking",
+      "key": "private-industrial-high-school-tuition-fee",
+      "title": "私立高校の授業料",
+      "href": "/ranking/private-industrial-high-school-tuition-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:private-industrial-high-school-tuition-former-spec-fee",
+      "kind": "ranking",
+      "key": "private-industrial-high-school-tuition-former-spec-fee",
+      "title": "私立高校の授業料",
+      "href": "/ranking/private-industrial-high-school-tuition-former-spec-fee",
+      "published": false
+    },
+    {
       "id": "ranking:private-instructor-annual-income",
       "kind": "ranking",
       "key": "private-instructor-annual-income",
@@ -11000,6 +11304,14 @@
       "title": "私立短大の入学金",
       "href": "/ranking/private-junior-college-humanities-admission-fee",
       "published": true
+    },
+    {
+      "id": "ranking:private-junior-college-humanities-facility-fee",
+      "kind": "ranking",
+      "key": "private-junior-college-humanities-facility-fee",
+      "title": "私立短大の施設費",
+      "href": "/ranking/private-junior-college-humanities-facility-fee",
+      "published": false
     },
     {
       "id": "ranking:private-junior-college-humanities-tuition-fee",
@@ -11104,6 +11416,14 @@
       "title": "私立幼稚園の保育料",
       "href": "/ranking/private-kindergarten-childcare-fee",
       "published": true
+    },
+    {
+      "id": "ranking:private-kindergarten-entrance-fee",
+      "kind": "ranking",
+      "key": "private-kindergarten-entrance-fee",
+      "title": "私立幼稚園の入園料",
+      "href": "/ranking/private-kindergarten-entrance-fee",
+      "published": false
     },
     {
       "id": "ranking:private-kindergarten-facility-fee",
@@ -11752,6 +12072,14 @@
       "title": "私立大学の入学金",
       "href": "/ranking/private-university-science-admission-fee",
       "published": true
+    },
+    {
+      "id": "ranking:private-university-science-facility-fee",
+      "kind": "ranking",
+      "key": "private-university-science-facility-fee",
+      "title": "私立大学の施設費",
+      "href": "/ranking/private-university-science-facility-fee",
+      "published": false
     },
     {
       "id": "ranking:private-university-science-tuition-fee",
@@ -12802,6 +13130,14 @@
       "published": true
     },
     {
+      "id": "ranking:provisional-trade-name-registration-count",
+      "kind": "ranking",
+      "key": "provisional-trade-name-registration-count",
+      "title": "商号の仮登記の件数",
+      "href": "/ranking/provisional-trade-name-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:pruned-branch-fuel-chip-use",
       "kind": "ranking",
       "key": "pruned-branch-fuel-chip-use",
@@ -13048,6 +13384,14 @@
       "title": "公立美術館の入場料",
       "href": "/ranking/public-art-museum-admission-fee",
       "published": true
+    },
+    {
+      "id": "ranking:public-art-museum-special-exhibition-fee",
+      "kind": "ranking",
+      "key": "public-art-museum-special-exhibition-fee",
+      "title": "公立美術館の特別展の入館料",
+      "href": "/ranking/public-art-museum-special-exhibition-fee",
+      "published": false
     },
     {
       "id": "ranking:public-assistance-actual-households-elderly",
@@ -15106,6 +15450,38 @@
       "published": true
     },
     {
+      "id": "ranking:public-kindergarten-admission-fee",
+      "kind": "ranking",
+      "key": "public-kindergarten-admission-fee",
+      "title": "公立幼稚園の入園料",
+      "href": "/ranking/public-kindergarten-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:public-kindergarten-age4-fee",
+      "kind": "ranking",
+      "key": "public-kindergarten-age4-fee",
+      "title": "公立幼稚園の4歳児保育料",
+      "href": "/ranking/public-kindergarten-age4-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:public-kindergarten-age5-fee",
+      "kind": "ranking",
+      "key": "public-kindergarten-age5-fee",
+      "title": "公立幼稚園の5歳児保育料",
+      "href": "/ranking/public-kindergarten-age5-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:public-kindergarten-childcare-fee",
+      "kind": "ranking",
+      "key": "public-kindergarten-childcare-fee",
+      "title": "公立幼稚園の保育料",
+      "href": "/ranking/public-kindergarten-childcare-fee",
+      "published": false
+    },
+    {
       "id": "ranking:public-kindergarten-ratio",
       "kind": "ranking",
       "key": "public-kindergarten-ratio",
@@ -16010,6 +16386,22 @@
       "published": true
     },
     {
+      "id": "ranking:public-university-humanities-admission-fee",
+      "kind": "ranking",
+      "key": "public-university-humanities-admission-fee",
+      "title": "公立大学の入学金",
+      "href": "/ranking/public-university-humanities-admission-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:public-university-science-admission-fee",
+      "kind": "ranking",
+      "key": "public-university-science-admission-fee",
+      "title": "公立大学の入学金",
+      "href": "/ranking/public-university-science-admission-fee",
+      "published": false
+    },
+    {
       "id": "ranking:public-university-student-ratio",
       "kind": "ranking",
       "key": "public-university-student-ratio",
@@ -16170,6 +16562,14 @@
       "published": true
     },
     {
+      "id": "ranking:publishing-company-headquarters-count",
+      "kind": "ranking",
+      "key": "publishing-company-headquarters-count",
+      "title": "出版業の本社企業数",
+      "href": "/ranking/publishing-company-headquarters-count",
+      "published": false
+    },
+    {
       "id": "ranking:pudding-consumption-expenditure",
       "kind": "ranking",
       "key": "pudding-consumption-expenditure",
@@ -16184,6 +16584,22 @@
       "title": "ふぐ類の漁業産出額",
       "href": "/ranking/pufferfish-fishery-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:pulp-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "pulp-manufacturing-employee-count",
+      "title": "パルプ製造業の従業者数",
+      "href": "/ranking/pulp-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pulp-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "pulp-manufacturing-establishment-count",
+      "title": "パルプ製造業の事業所数",
+      "href": "/ranking/pulp-manufacturing-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:pulp-paper-manufacturing-capital-investment",
@@ -16448,6 +16864,22 @@
       "title": "仕入れた菓子を売る店の数",
       "href": "/ranking/purchased-confectionery-retail-goods-seller-count",
       "published": true
+    },
+    {
+      "id": "ranking:pure-holding-company-employee-count",
+      "kind": "ranking",
+      "key": "pure-holding-company-employee-count",
+      "title": "純粋持株会社の従業者数",
+      "href": "/ranking/pure-holding-company-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:pure-holding-company-establishment-count",
+      "kind": "ranking",
+      "key": "pure-holding-company-establishment-count",
+      "title": "純粋持株会社の事業所数",
+      "href": "/ranking/pure-holding-company-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:purpose-in-life-worry-person-count",

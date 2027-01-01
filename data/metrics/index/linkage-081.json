@@ -2930,6 +2930,115 @@
       "themes": []
     },
     {
+      "metricKey": "commodity-futures-trading-establishment-count",
+      "pageId": null,
+      "title": "商品先物取引業と商品投資顧問業の事業所数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004040101",
+          "filters": {
+            "cdCat01": "652"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004005689",
+          "filters": {
+            "cdTab": "102-2021",
+            "cdCat01": "652",
+            "cdCat02": "1"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003218645",
+          "filters": {
+            "cdTab": "832",
+            "cdCat01": "000",
+            "cdCat02": "000",
+            "cdCat03": "13690"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003353932",
+          "filters": {
+            "cdTab": "003",
+            "cdCat01": "4660",
+            "cdCat02": "001"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004040101",
+          "cdCat01": "652"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0004005689",
+                "cdCat01": "652",
+                "cdCat02": "1",
+                "cdTab": "102-2021"
+              }
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003218645",
+                "cdCat01": "000",
+                "cdCat02": "000",
+                "cdCat03": "13690",
+                "cdTab": "832"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003353932",
+                "cdCat01": "4660",
+                "cdCat02": "001",
+                "cdTab": "003"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "094d1fb6afa73859"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [
+        "total-population"
+      ],
+      "consumers": [
+        {
+          "pageId": "ranking:commodity-futures-trading-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "community-farming-profit-distribution-share",
       "pageId": "ranking:community-farming-profit-distribution-share",
       "title": "利益を参加農家に配る集落営農の割合",
@@ -5141,6 +5250,26 @@
             "cdCat01": "140",
             "cdCat02": "0940"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022205",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022401",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -5151,10 +5280,30 @@
           "cdCat02": "0940"
         },
         "ops": {
-          "areaRemap": "single-prefecture-region"
+          "areaRemap": "single-prefecture-region",
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022205",
+                "cdCat01": "003"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022401",
+                "cdCat01": "003"
+              }
+            }
+          ]
         },
         "derived": true,
-        "configHash": "5e77b7031db24dce"
+        "configHash": "642cfc46df7ea0a5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5878,6 +6027,26 @@
             "cdCat01": "130",
             "cdCat02": "0510"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022171",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022364",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -5887,8 +6056,30 @@
           "cdCat01": "130",
           "cdCat02": "0510"
         },
-        "derived": false,
-        "configHash": "53f09953ef312896"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022171",
+                "cdCat01": "002"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022364",
+                "cdCat01": "002"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "783b26592deaeb9e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7743,6 +7934,203 @@
       "consumers": [
         {
           "pageId": "ranking:national-health-insurance-share-age-0-19",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "nemagaritake-bamboo-shoot-production-volume",
+      "pageId": null,
+      "title": "ねまがりたけの生産量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004042782",
+          "filters": {
+            "cdCat02": "1004"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002114825",
+          "filters": {
+            "cdCat02": "1004"
+          },
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002065143",
+          "filters": {
+            "cdCat02": "1004"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002017118",
+          "filters": {
+            "cdCat02": "1002"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003446999",
+          "filters": {
+            "cdCat02": "004"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001874327",
+          "filters": {
+            "cdCat02": "002"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001784585",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003290694",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "002"
+          },
+          "years": [
+            2017
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004042782",
+          "cdCat02": "1004"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0002114825",
+                "cdCat02": "1004"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002065143",
+                "cdCat02": "1004"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002017118",
+                "cdCat02": "1002"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0003446999",
+                "cdCat02": "004"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001874327",
+                "cdCat02": "002"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001784585",
+                "cdCat02": "001",
+                "cdCat03": "002"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003290694",
+                "cdCat01": "001",
+                "cdCat02": "002"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "13bb5e60bdafe723"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:nemagaritake-bamboo-shoot-production-volume",
           "kind": "ranking"
         }
       ],
@@ -10951,6 +11339,143 @@
       "consumers": [
         {
           "pageId": "ranking:rice-barley-bran-producer-establishment-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "satsuma-mandarin-mutual-aid-payout-amount",
+      "pageId": null,
+      "title": "みかんの果樹共済で支払われた共済金",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003364043",
+          "filters": {
+            "cdCat01": "300",
+            "cdCat02": "110",
+            "cdCat03": "100"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364043",
+          "filters": {
+            "cdCat01": "300",
+            "cdCat02": "110",
+            "cdCat03": "100"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364043",
+          "filters": {
+            "cdCat01": "300",
+            "cdCat02": "110",
+            "cdCat03": "100"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364043",
+          "filters": {
+            "cdCat01": "300",
+            "cdCat02": "110",
+            "cdCat03": "100"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364043",
+          "filters": {
+            "cdCat01": "300",
+            "cdCat02": "110",
+            "cdCat03": "100"
+          },
+          "years": [
+            2013
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003364043",
+          "cdCat01": "300",
+          "cdCat02": "110",
+          "cdCat03": "100"
+        },
+        "ops": {
+          "valueScale": 0.0001,
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003364043",
+                "cdCat01": "300",
+                "cdCat02": "110",
+                "cdCat03": "100"
+              },
+              "valueScale": 0.0001
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003364043",
+                "cdCat01": "300",
+                "cdCat02": "110",
+                "cdCat03": "100"
+              },
+              "valueScale": 0.0001
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003364043",
+                "cdCat01": "300",
+                "cdCat02": "110",
+                "cdCat03": "100"
+              },
+              "valueScale": 0.0001
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003364043",
+                "cdCat01": "300",
+                "cdCat02": "110",
+                "cdCat03": "100"
+              },
+              "valueScale": 0.0001
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "68899c7a458c4d81"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:satsuma-mandarin-mutual-aid-payout-amount",
           "kind": "ranking"
         }
       ],

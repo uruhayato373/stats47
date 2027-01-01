@@ -5,7 +5,7 @@ export const frozenSeafoodIngredientProduction: MetricConfig = {
   "key": "frozen-seafood-ingredient-production",
   "title": "魚介類の冷凍食品の生産量",
   "description": "冷凍食品のうち、魚介類を冷凍したものの生産量。",
-  "note": "県内の加工場で生産した量。値が公表されない県は載せていない。",
+  "note": "県内の加工場で生産した量。2020年から調べる県が減り、値のある県が少ない。値が公表されない県は載せていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -51,20 +51,12 @@ export const frozenSeafoodIngredientProduction: MetricConfig = {
   ],
   "seriesEnd": {
     "lastYear": 2019,
-    "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
+    "reason": "2019年の次の調査からは、値のある県が5県に満たない"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2017,
-      2019
-    ]
-  },
+  "years": {"years": [2014, 2015, 2016, 2017, 2019]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

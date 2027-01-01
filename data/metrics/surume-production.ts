@@ -34,7 +34,7 @@ export const surumeProduction: MetricConfig = {
   "surveyId": "marine-products-distribution-survey",
   "seriesEnd": {
     "lastYear": 2017,
-    "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
+    "reason": "2020年の調査から、値のある県が1〜2県しか無い"
   },
   "entities": [
     "prefecture"

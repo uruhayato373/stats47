@@ -5,7 +5,7 @@ export const mandarinOrangeEarlyYieldPer10a: MetricConfig = {
   "key": "mandarin-orange-early-yield-per-10a",
   "title": "早生温州(早生みかん)の10a当たり収量",
   "description": "作物統計調査で調べた、早生温州(早生みかん)の結果樹面積10a(1000平方メートル)当たりの収穫量。",
-  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "kg",
   "category": "agriculture",
   "source": {
@@ -18,6 +18,22 @@ export const mandarinOrangeEarlyYieldPer10a: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "supplementalSources": [
+    {"years": [2024], "source": {"kind": "estat", "statsDataId": "0004046675", "cdCat02": "1002", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "東京都", "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "滋賀県", "京都府", "兵庫県", "奈良県", "鳥取県", "島根県", "岡山県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0004046675"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2023], "source": {"kind": "estat", "statsDataId": "0002119810", "cdCat02": "1002", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "東京都", "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "滋賀県", "京都府", "兵庫県", "奈良県", "鳥取県", "島根県", "岡山県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002119810"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2022], "source": {"kind": "estat", "statsDataId": "0002117434", "cdCat02": "1002", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "東京都", "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "滋賀県", "京都府", "兵庫県", "奈良県", "鳥取県", "島根県", "岡山県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002117434"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2021], "source": {"kind": "estat", "statsDataId": "0002018848", "cdCat02": "1002", "areaAxis": {"axis": "cat01", "scheme": "name", "coverage": {"missing": ["北海道", "青森県", "岩手県", "宮城県", "秋田県", "山形県", "福島県", "茨城県", "栃木県", "群馬県", "埼玉県", "東京都", "新潟県", "富山県", "石川県", "福井県", "山梨県", "長野県", "岐阜県", "滋賀県", "京都府", "兵庫県", "奈良県", "鳥取県", "島根県", "岡山県", "沖縄県"]}}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002018848"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2018], "source": {"kind": "estat", "statsDataId": "0001791197", "cdCat02": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001791197"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2017], "source": {"kind": "estat", "statsDataId": "0003287607", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003287607"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2016], "source": {"kind": "estat", "statsDataId": "0003216106", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003216106"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2015], "source": {"kind": "estat", "statsDataId": "0003169621", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003169621"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2013], "source": {"kind": "estat", "statsDataId": "0003103312", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003103312"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2012], "source": {"kind": "estat", "statsDataId": "0003093293", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003093293"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2011], "source": {"kind": "estat", "statsDataId": "0003078254", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003078254"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2010], "source": {"kind": "estat", "statsDataId": "0003072992", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003072992"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2008], "source": {"kind": "estat", "statsDataId": "0003023154", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003023154"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2007], "source": {"kind": "estat", "statsDataId": "0003021971", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003021971"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2006], "source": {"kind": "estat", "statsDataId": "0003022153", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003022153"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2005], "source": {"kind": "estat", "statsDataId": "0003022345", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003022345"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {
       "years": [
         2004
@@ -72,14 +88,7 @@ export const mandarinOrangeEarlyYieldPer10a: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2004,
-      2009,
-      2014,
-      2020
-    ]
-  },
+  "years": {"years": [2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

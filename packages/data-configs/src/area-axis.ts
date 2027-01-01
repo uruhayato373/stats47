@@ -264,7 +264,7 @@ const SINGLE_PREFECTURE_REGIONS = ["北海道", "沖縄県"] as const;
  *
  * - 地方の「北海道」と県の「北海道」が並ぶ表は、後ろにある県の行だけを残す (どちらも同じ値で、両方採ると重複行になる)。
  *   名前に別の区分が付いた行 (「営農活動不明_石川」のような行) が重なるときは直さず、重複の検査で止める。
- * - 北海道の行が「北海道経済産業局」しか無い表 (石油の販売量など) は、その行を北海道とする (管轄は北海道だけ)。
+ * - 北海道の行が「北海道経済産業局」(石油の販売量など) か「北海道地方」(法人建物調査) しか無い表は、その行を北海道とする (範囲は北海道だけ)。
  */
 function settleSinglePrefectureRegions(
   members: readonly AreaAxisMember[],
@@ -279,9 +279,12 @@ function settleSinglePrefectureRegions(
   }
   const hokkaido = BY_FULL.get("北海道")!;
   if ([...byCode.values()].includes(hokkaido)) return;
-  const bureau = unresolved.findIndex((m) => m.name.trim() === "北海道経済産業局");
+  const bureau = unresolved.findIndex((m) => /^北海道(?:経済産業局|地方)$/.test(m.name.trim()));
   if (bureau >= 0) byCode.set(unresolved.splice(bureau, 1)[0].code, hokkaido);
 }
+
+/** 県の軸に混ざる、全国の値を年ごとに並べた行 (「2014年」「平成25」「計_2014年」) */
+const YEAR_ONLY_ROW = /^(?:計_)?(?:\d{4}年|(?:昭和|平成|令和)(?:\d+|元)年?)(?:産)?$/;
 
 /**
  * 分類軸のメンバー一覧 → 都道府県コード写像。
@@ -314,7 +317,9 @@ export function resolveAreaAxis(
     const serial = new Map<string, string>();
     const serialNumbers = new Set<number>();
     for (const m of members) {
-      const parts = /^【?(\d{1,2})】?\s*([^\d\s].*)$/.exec(m.name.normalize("NFKC").replace(/^.*_/, "").trim());
+      // 生産動態統計の化粧品の表は「関東経済産業局 13 東京都 (百万円)」と、局の名前と単位まで名前に入れる
+      const label = m.name.normalize("NFKC").replace(/^.*(?:_|経済産業局|総合事務局)/, "").replace(/\([^()]*円\)\s*$/, "").trim();
+      const parts = /^【?(\d{1,2})】?\s*([^\d\s].*)$/.exec(label);
       const code = parts && lookupPrefectureCode(normalizeAreaName(parts[2]));
       if (!code) continue;
       serial.set(m.code, code);
@@ -335,6 +340,8 @@ export function resolveAreaAxis(
 
   for (const m of members) {
     if (isAggregateAreaName(m.name)) continue;
+    // 共済統計の「2014年」「平成25」「計_2014年」は県の行の上に並ぶ全国の年次で、県ではない
+    if (scheme === "name" && YEAR_ONLY_ROW.test(m.name.normalize("NFKC").trim())) continue;
     // 接頭辞が 2 段の名前 (「市町村認定_東北_青森」「01_00_北海道」) は最後の部分でもう一度引く
     const byName =
       lookupPrefectureCode(normalizeAreaName(m.name)) ??
@@ -353,6 +360,14 @@ export function resolveAreaAxis(
       Number.isInteger(n) && n >= 2 && n <= 48 ? `${String(n - 1).padStart(2, "0")}000` : undefined;
     if (seq && seq === byName) byCode.set(m.code, seq);
     else unresolved.push(m);
+  }
+
+  // みかんの収穫量 (2022〜2024 年) は「全国_千葉」のように県の前に全国を付ける。集計行と同じ語なので、ほかに県の行が 1 つも無い表だけで読む
+  if (scheme === "name" && byCode.size === 0) {
+    for (const m of members) {
+      const code = m.name.startsWith("全国_") && lookupPrefectureCode(normalizeAreaName(m.name));
+      if (code) byCode.set(m.code, code);
+    }
   }
 
   if (scheme === "name") settleSinglePrefectureRegions(members, byCode, unresolved);

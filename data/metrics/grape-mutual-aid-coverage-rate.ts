@@ -1,0 +1,105 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const grapeMutualAidCoverageRate: MetricConfig = {
+  "key": "grape-mutual-aid-coverage-rate",
+  "title": "ぶどうの果樹共済の加入率(面積)",
+  "description": "ぶどうの結果樹面積のうち、果樹共済に加入している面積の割合。",
+  "note": "加入する農家がある県だけの値。果樹共済の収穫共済（果実の収穫量の減少に共済金を支払う農業の公的な保険）の集計。産年（収穫の年）ごとの値。",
+  "unit": "％",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003364048",
+    "cdTab": "250",
+    "cdCat01": "160",
+    "displayName": "果樹共済統計表",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003364048"
+  },
+  "denominator": "none",
+  "surveyId": "fruit-tree-mutual-aid-statistics",
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003364048",
+        "cdTab": "250",
+        "cdCat01": "160",
+        "displayName": "果樹共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003364048"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2015
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003364048",
+        "cdTab": "250",
+        "cdCat01": "160",
+        "displayName": "果樹共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003364048"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2014
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003364048",
+        "cdTab": "250",
+        "cdCat01": "160",
+        "displayName": "果樹共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003364048"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [
+        2013
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003364048",
+        "cdTab": "250",
+        "cdCat01": "160",
+        "displayName": "果樹共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003364048"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2013,
+      2014,
+      2015,
+      2016,
+      2017
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 1
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

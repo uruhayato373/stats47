@@ -627,6 +627,69 @@
       "themes": []
     },
     {
+      "metricKey": "button-mushroom-harvest-volume",
+      "pageId": null,
+      "title": "マッシュルームの収穫量",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003366123",
+          "filters": {
+            "cdCat01": "003",
+            "cdCat02": "002",
+            "cdCat03": "310"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003366207",
+          "filters": {
+            "cdCat01": "003",
+            "cdCat02": "002",
+            "cdCat03": "310"
+          },
+          "years": [
+            2012
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003366123",
+          "cdCat01": "003",
+          "cdCat02": "002",
+          "cdCat03": "310"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003366207",
+                "cdCat01": "003",
+                "cdCat02": "002",
+                "cdCat03": "310"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e1cba10bcf706ace"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:button-mushroom-harvest-volume",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "chemical-manufacturing-establishment-count",
       "pageId": "ranking:chemical-manufacturing-establishment-count",
       "title": "化学工業の事業所数",
@@ -1123,6 +1186,66 @@
         },
         {
           "role": "supplemental",
+          "statsDataId": "0004046689",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            2024
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002119828",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002117472",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002018866",
+          "filters": {
+            "cdCat02": "1003"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001791215",
+          "filters": {
+            "cdCat02": "003"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003287625",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
           "statsDataId": "0003124956",
           "filters": {
             "cdCat01": "003"
@@ -1208,6 +1331,192 @@
           "supplements": [
             {
               "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004046689",
+                "cdCat02": "1003"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": {
+                  "missing": [
+                    "北海道",
+                    "青森県",
+                    "岩手県",
+                    "宮城県",
+                    "秋田県",
+                    "山形県",
+                    "福島県",
+                    "群馬県",
+                    "新潟県",
+                    "富山県",
+                    "福井県",
+                    "山梨県",
+                    "愛知県",
+                    "三重県",
+                    "滋賀県",
+                    "奈良県",
+                    "和歌山県",
+                    "鳥取県",
+                    "徳島県",
+                    "高知県",
+                    "福岡県",
+                    "佐賀県",
+                    "長崎県",
+                    "鹿児島県",
+                    "沖縄県"
+                  ]
+                }
+              }
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0002119828",
+                "cdCat02": "1003"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": {
+                  "missing": [
+                    "北海道",
+                    "青森県",
+                    "岩手県",
+                    "宮城県",
+                    "秋田県",
+                    "山形県",
+                    "福島県",
+                    "群馬県",
+                    "新潟県",
+                    "富山県",
+                    "福井県",
+                    "山梨県",
+                    "愛知県",
+                    "三重県",
+                    "滋賀県",
+                    "奈良県",
+                    "和歌山県",
+                    "鳥取県",
+                    "徳島県",
+                    "高知県",
+                    "福岡県",
+                    "佐賀県",
+                    "長崎県",
+                    "鹿児島県",
+                    "沖縄県"
+                  ]
+                }
+              }
+            },
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002117472",
+                "cdCat02": "1003"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": {
+                  "missing": [
+                    "北海道",
+                    "青森県",
+                    "岩手県",
+                    "宮城県",
+                    "秋田県",
+                    "山形県",
+                    "福島県",
+                    "群馬県",
+                    "新潟県",
+                    "富山県",
+                    "福井県",
+                    "山梨県",
+                    "愛知県",
+                    "三重県",
+                    "滋賀県",
+                    "奈良県",
+                    "和歌山県",
+                    "鳥取県",
+                    "徳島県",
+                    "高知県",
+                    "福岡県",
+                    "佐賀県",
+                    "長崎県",
+                    "鹿児島県",
+                    "沖縄県"
+                  ]
+                }
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002018866",
+                "cdCat02": "1003"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name",
+                "coverage": {
+                  "missing": [
+                    "北海道",
+                    "青森県",
+                    "岩手県",
+                    "宮城県",
+                    "秋田県",
+                    "山形県",
+                    "福島県",
+                    "群馬県",
+                    "新潟県",
+                    "富山県",
+                    "福井県",
+                    "山梨県",
+                    "愛知県",
+                    "三重県",
+                    "滋賀県",
+                    "奈良県",
+                    "和歌山県",
+                    "鳥取県",
+                    "徳島県",
+                    "高知県",
+                    "福岡県",
+                    "佐賀県",
+                    "長崎県",
+                    "鹿児島県",
+                    "沖縄県"
+                  ]
+                }
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001791215",
+                "cdCat02": "003"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003287625",
+                "cdCat01": "003"
+              }
+            },
+            {
+              "years": [
                 2014
               ],
               "estatParams": {
@@ -1278,7 +1587,7 @@
           ]
         },
         "derived": true,
-        "configHash": "0742e8ee50f30a9d"
+        "configHash": "e277401263a9a3d1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1772,6 +2081,98 @@
       "consumers": [
         {
           "pageId": "ranking:clerical-workers-upto2005-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "clinic-dental-chair-facility-count",
+      "pageId": null,
+      "title": "歯科の診療台がある一般診療所の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004002129",
+          "filters": {
+            "cdTab": "8",
+            "cdCat01": "2"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003300597",
+          "filters": {
+            "cdTab": "8",
+            "cdCat01": "2"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124770",
+          "filters": {
+            "cdTab": "8",
+            "cdCat02": "2"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004002129",
+          "cdCat01": "2",
+          "cdTab": "8"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat02",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003300597",
+                "cdCat01": "2",
+                "cdTab": "8"
+              },
+              "areaAxis": {
+                "axis": "cat02",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124770",
+                "cdCat02": "2",
+                "cdTab": "8"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5a712cf9e2f68298"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:clinic-dental-chair-facility-count",
           "kind": "ranking"
         }
       ],
@@ -2452,6 +2853,45 @@
       "consumers": [
         {
           "pageId": "ranking:dental-technician-annual-income",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "desktop-computer-city-price",
+      "pageId": null,
+      "title": "デスクトップパソコンの店頭価格",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003420453",
+          "filters": {
+            "cdTab": "10",
+            "cdCat01": "0020",
+            "cdCat02": "09076"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003420453",
+          "cdCat01": "0020",
+          "cdCat02": "09076",
+          "cdTab": "10"
+        },
+        "ops": {
+          "areaRemap": "capital-city-code"
+        },
+        "derived": true,
+        "configHash": "a1badecda2d7e378"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:desktop-computer-city-price",
           "kind": "ranking"
         }
       ],
@@ -4649,6 +5089,39 @@
         },
         {
           "role": "supplemental",
+          "statsDataId": "0002118031",
+          "filters": {
+            "cdCat01": "1001",
+            "cdCat02": "1025"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002066894",
+          "filters": {
+            "cdCat01": "1001",
+            "cdCat02": "1025"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002018313",
+          "filters": {
+            "cdCat01": "1001",
+            "cdCat02": "1025"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
           "statsDataId": "0001803958",
           "filters": {
             "cdCat01": "025"
@@ -5035,6 +5508,39 @@
           "supplements": [
             {
               "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002118031",
+                "cdCat01": "1001",
+                "cdCat02": "1025"
+              },
+              "areaTables": "marine-fishery-catch-2022"
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002066894",
+                "cdCat01": "1001",
+                "cdCat02": "1025"
+              },
+              "areaTables": "marine-fishery-catch-2021"
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002018313",
+                "cdCat01": "1001",
+                "cdCat02": "1025"
+              },
+              "areaTables": "marine-fishery-catch-2020"
+            },
+            {
+              "years": [
                 2018
               ],
               "estatParams": {
@@ -5381,13 +5887,52 @@
           ]
         },
         "derived": true,
-        "configHash": "67ee96635edfa1fa"
+        "configHash": "82862dd0e0704d93"
       },
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
         {
           "pageId": "ranking:fishery-species-catch-japanese-pilchard",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "flood-damage-park-urban-facilities",
+      "pageId": null,
+      "title": "水害による公園などの都市施設の被害額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003153048",
+          "filters": {
+            "cdTab": "0130",
+            "cdCat01": "100",
+            "cdCat02": "10"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003153048",
+          "cdCat01": "100",
+          "cdCat02": "10",
+          "cdTab": "0130"
+        },
+        "ops": {
+          "valueScale": 0.001
+        },
+        "derived": true,
+        "configHash": "d40dbe298ef53efa"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:flood-damage-park-urban-facilities",
           "kind": "ranking"
         }
       ],

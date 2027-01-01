@@ -230,6 +230,11 @@ export interface EstatSource {
    * 正典: `.claude/rules/unit-semantics-standards.md` / `packages/data-configs/src/money-unit.ts`
    */
   valueScale?: number;
+  /**
+   * 原表が「値が無い」を 0 で載せている表で、0 を欠測として読む (補完の表の行にも効く)。
+   * 0 円の平均給与や、全日制高校の運営費が 0 円の県のように、0 が実際の値になり得ない指標だけに書く。
+   */
+  zeroAsMissing?: true;
   /** 表示用 source 名 (UI ラベル) */
   displayName?: string;
   /** 出典 URL (UI リンク) */

@@ -5,7 +5,7 @@ export const japanesePearKosuiYieldPer10a: MetricConfig = {
   "key": "japanese-pear-kosui-yield-per-10a",
   "title": "幸水(日本なし)の10a当たり収量",
   "description": "作物統計調査で調べた、幸水(日本なし)の結果樹面積10a(1000平方メートル)当たりの収穫量。",
-  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "面積が小さい県は年による振れが大きい。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "kg",
   "category": "agriculture",
   "source": {
@@ -26,7 +26,11 @@ export const japanesePearKosuiYieldPer10a: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2003, 2004]},
+  "supplementalSources": [
+    {"years": [2006], "source": {"kind": "estat", "statsDataId": "0003022168", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003022168"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2005], "source": {"kind": "estat", "statsDataId": "0003022361", "cdCat01": "002", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003022361"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"}
+  ],
+  "years": {"years": [2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

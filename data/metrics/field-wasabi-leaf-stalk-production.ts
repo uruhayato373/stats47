@@ -110,7 +110,7 @@ export const fieldWasabiLeafStalkProduction: MetricConfig = {
   ],
   "seriesEnd": {
     "lastYear": 2023,
-    "reason": "e-Stat のデータベースに2023年より後の、多くの県の値がそろう県別の表が無い"
+    "reason": "e-Stat のデータベースに2023年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"

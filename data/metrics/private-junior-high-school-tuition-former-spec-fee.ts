@@ -28,10 +28,7 @@ export const privateJuniorHighSchoolTuitionFormerSpecFee: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2002,
-    "to": 2009
-  },
+  "years": {"years": [2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009]},
   "yearExclusions": [
     {
       "years": [2010, 2011],

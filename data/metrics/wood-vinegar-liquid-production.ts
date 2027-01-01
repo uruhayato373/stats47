@@ -109,27 +109,46 @@ export const woodVinegarLiquidProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003287466"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2019],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874346",
+        "cdCat02": "001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874346"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2021],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002017127",
+        "cdCat02": "1003",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002017127"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "seriesEnd": {
     "lastYear": 2023,
-    "reason": "e-Stat のデータベースに2023年より後の、多くの県の値がそろう県別の表が無い"
+    "reason": "e-Stat のデータベースに2023年より後の県別の表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2017,
-      2018,
-      2020,
-      2022,
-      2023
-    ]
-  },
+  "years": {"years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

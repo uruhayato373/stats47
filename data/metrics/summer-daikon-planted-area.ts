@@ -5,7 +5,7 @@ export const summerDaikonPlantedArea: MetricConfig = {
   "key": "summer-daikon-planted-area",
   "title": "夏だいこんの作付面積",
   "description": "作物統計調査で調べた、夏だいこんを作付けた面積。",
-  "note": "「夏だいこん」は作物統計調査が時期で分けた区分。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "「夏だいこん」は作物統計調査が時期で分けた区分。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "ha",
   "category": "agriculture",
   "source": {
@@ -30,6 +30,21 @@ export const summerDaikonPlantedArea: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "supplementalSources": [
+    {"years": [2021], "source": {"kind": "estat", "statsDataId": "0002006942", "cdCat02": "1019", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002006942"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2020], "source": {"kind": "estat", "statsDataId": "0001922165", "cdCat02": "001", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001922165"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2018], "source": {"kind": "estat", "statsDataId": "0001799305", "cdCat02": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0001799305"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2017], "source": {"kind": "estat", "statsDataId": "0003289850", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003289850"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)", "entities": ["prefecture"]},
+    {"years": [2024], "source": {"kind": "estat", "statsDataId": "0004045947", "cdCat02": "1019", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0004045947"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2023], "source": {"kind": "estat", "statsDataId": "0002122482", "cdCat02": "1019", "areaAxis": {"axis": "cat01", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0002122482"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2015], "source": {"kind": "estat", "statsDataId": "0003171503", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003171503"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2014], "source": {"kind": "estat", "statsDataId": "0003127355", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003127355"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2012], "source": {"kind": "estat", "statsDataId": "0003092936", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003092936"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2011], "source": {"kind": "estat", "statsDataId": "0003078997", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003078997"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2009], "source": {"kind": "estat", "statsDataId": "0003047435", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003047435"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2008], "source": {"kind": "estat", "statsDataId": "0003017643", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003017643"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2007], "source": {"kind": "estat", "statsDataId": "0003011928", "cdCat01": "01", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003011928"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2006], "source": {"kind": "estat", "statsDataId": "0003006922", "cdCat01": "001", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003006922"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2005], "source": {"kind": "estat", "statsDataId": "0003001097", "cdCat01": "01", "areaAxis": {"axis": "area", "scheme": "name"}, "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003001097"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {
       "years": [
         2010
@@ -192,21 +207,7 @@ export const summerDaikonPlantedArea: MetricConfig = {
     "prefecture",
     "city"
   ],
-  "years": {
-    "years": [
-      2003,
-      2004,
-      2010,
-      2013,
-      2016,
-      2017,
-      2018,
-      2019,
-      2020,
-      2021,
-      2022
-    ]
-  },
+  "years": {"years": [2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

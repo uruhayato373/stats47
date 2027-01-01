@@ -66,6 +66,22 @@
       "published": true
     },
     {
+      "id": "ranking:radish-planted-area",
+      "kind": "ranking",
+      "key": "radish-planted-area",
+      "title": "ラディッシュの作付面積",
+      "href": "/ranking/radish-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:radish-shipment-volume",
+      "kind": "ranking",
+      "key": "radish-shipment-volume",
+      "title": "ラディッシュの出荷量",
+      "href": "/ranking/radish-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:railway-car-part-producer-establishment-count",
       "kind": "ranking",
       "key": "railway-car-part-producer-establishment-count",
@@ -176,6 +192,14 @@
       "title": "鉄道車両用部分品製造業の従業者数",
       "href": "/ranking/railway-vehicle-part-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:rainbow-red-kiwifruit-cultivated-area",
+      "kind": "ranking",
+      "key": "rainbow-red-kiwifruit-cultivated-area",
+      "title": "レインボーレッド(キウイフルーツ)の栽培面積",
+      "href": "/ranking/rainbow-red-kiwifruit-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:rainbow-trout-stocking-count",
@@ -386,6 +410,30 @@
       "published": true
     },
     {
+      "id": "ranking:raw-lacquer-production-volume",
+      "kind": "ranking",
+      "key": "raw-lacquer-production-volume",
+      "title": "生うるしの生産量",
+      "href": "/ranking/raw-lacquer-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-lacquer-tree-area",
+      "kind": "ranking",
+      "key": "raw-lacquer-tree-area",
+      "title": "うるしの木の面積",
+      "href": "/ranking/raw-lacquer-tree-area",
+      "published": false
+    },
+    {
+      "id": "ranking:raw-lacquer-tree-planting-count",
+      "kind": "ranking",
+      "key": "raw-lacquer-tree-planting-count",
+      "title": "新しく植えたうるしの木",
+      "href": "/ranking/raw-lacquer-tree-planting-count",
+      "published": false
+    },
+    {
       "id": "ranking:raw-milk-agricultural-output-value",
       "kind": "ranking",
       "key": "raw-milk-agricultural-output-value",
@@ -424,6 +472,14 @@
       "title": "飲用牛乳向けの生乳の処理量",
       "href": "/ranking/raw-milk-for-drinking-volume",
       "published": true
+    },
+    {
+      "id": "ranking:raw-milk-processed-for-cheese-volume",
+      "kind": "ranking",
+      "key": "raw-milk-processed-for-cheese-volume",
+      "title": "チーズ用に使われた生乳の量",
+      "href": "/ranking/raw-milk-processed-for-cheese-volume",
+      "published": false
     },
     {
       "id": "ranking:raw-milk-processed-volume",
@@ -914,12 +970,44 @@
       "published": false
     },
     {
+      "id": "ranking:recorded-information-goods-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "recorded-information-goods-manufacturing-employee-count",
+      "title": "情報記録物製造業の従業者数",
+      "href": "/ranking/recorded-information-goods-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:recorded-information-goods-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "recorded-information-goods-manufacturing-establishment-count",
+      "title": "情報記録物製造業の事業所数",
+      "href": "/ranking/recorded-information-goods-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:recorded-media-consumption-expenditure",
       "kind": "ranking",
       "key": "recorded-media-consumption-expenditure",
       "title": "音楽・映像収録済メディア消費支出額",
       "href": "/ranking/recorded-media-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:recording-media-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "recording-media-manufacturing-employee-count",
+      "title": "記録メディア製造業の従業者数",
+      "href": "/ranking/recording-media-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:recording-media-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "recording-media-manufacturing-establishment-count",
+      "title": "記録メディア製造業の事業所数",
+      "href": "/ranking/recording-media-manufacturing-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:recovery-rehabilitation-ward-bed-count",
@@ -1159,6 +1247,14 @@
       "key": "red-sea-bream-fishery-output-value",
       "title": "まだいの漁業産出額",
       "href": "/ranking/red-sea-bream-fishery-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:red-seabream-fry-sales-volume",
+      "kind": "ranking",
+      "key": "red-seabream-fry-sales-volume",
+      "title": "まだいの稚魚の販売量",
+      "href": "/ranking/red-seabream-fry-sales-volume",
       "published": false
     },
     {
@@ -4722,6 +4818,14 @@
       "published": false
     },
     {
+      "id": "ranking:riheiguri-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "riheiguri-chestnut-cultivated-area",
+      "title": "利平ぐり(栗)の栽培面積",
+      "href": "/ranking/riheiguri-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:rinka-10ha-plus-share",
       "kind": "ranking",
       "key": "rinka-10ha-plus-share",
@@ -4759,6 +4863,22 @@
       "key": "river-coast-expense-prefecture",
       "title": "河川海岸費",
       "href": "/ranking/river-coast-expense-prefecture",
+      "published": false
+    },
+    {
+      "id": "ranking:river-disaster-related-national-subsidy",
+      "kind": "ranking",
+      "key": "river-disaster-related-national-subsidy",
+      "title": "川などの災害に関連する改良工事への国の補助金",
+      "href": "/ranking/river-disaster-related-national-subsidy",
+      "published": false
+    },
+    {
+      "id": "ranking:river-fishery-catch",
+      "kind": "ranking",
+      "key": "river-fishery-catch",
+      "title": "河川の漁獲量",
+      "href": "/ranking/river-fishery-catch",
       "published": false
     },
     {
@@ -5359,6 +5479,14 @@
       "key": "rope-net-lace-manufacturing-establishment-count",
       "title": "ロープ・網・レースなどの製造業の事業所数",
       "href": "/ranking/rope-net-lace-manufacturing-establishment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:rosario-bianco-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "rosario-bianco-grape-cultivated-area",
+      "title": "ロザリオビアンコ(ぶどう)の栽培面積",
+      "href": "/ranking/rosario-bianco-grape-cultivated-area",
       "published": false
     },
     {

@@ -5,7 +5,7 @@ export const nightSoilTreatmentPopulationRatioUntil2011: MetricConfig = {
   "isActive": true,
   "seriesEnd": {
     "lastYear": 2011,
-    "reason": "社会・人口統計体系の「し尿処理人口比率（－2011）」は 2011 年までの定義の系列で、2011 年は 44 県しか値が無いため 2010 年までを載せる"
+    "reason": "社会・人口統計体系の「し尿処理人口比率（－2011）」は 2011 年までの定義の系列で、定義の変わった後は別の系列に続く"
   },
   "key": "night-soil-treatment-population-ratio-until-2011",
   "title": "し尿処理人口比率の旧系列",

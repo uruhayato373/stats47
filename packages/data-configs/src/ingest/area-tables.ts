@@ -26,7 +26,8 @@ export interface AreaTableSet {
 }
 
 type EstatSourceConfig = Extract<SourceConfig, { kind: "estat" }>;
-type FetchTable = (statsDataId: string) => Promise<EstatFetchResult>;
+/** keepsTimeCodes: 束の台帳が時間軸のコードを年に対応づけるので、表の時間コードを書き換えずに返す */
+type FetchTable = (statsDataId: string, keepsTimeCodes: boolean) => Promise<EstatFetchResult>;
 
 const SETS = sets.sets as unknown as Readonly<Record<string, AreaTableSet>>;
 const AREA_MAPS = sets.areaMaps as unknown as Readonly<Record<string, Readonly<Record<string, Readonly<Record<string, string>>>>>>;
@@ -46,7 +47,7 @@ async function readSet(set: AreaTableSet, fetchTable: FetchTable) {
   const queue = Object.entries(set.tables);
   const out: Array<{ pref: string; result: EstatFetchResult }> = [];
   await Promise.all(Array.from({ length: TABLE_WORKERS }, async () => {
-    for (let next = queue.shift(); next; next = queue.shift()) out.push({ pref: next[0], result: await fetchTable(next[1]) });
+    for (let next = queue.shift(); next; next = queue.shift()) out.push({ pref: next[0], result: await fetchTable(next[1], set.year?.axis === "time") });
   }));
   return out.sort((a, b) => a.pref.localeCompare(b.pref));
 }

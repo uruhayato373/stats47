@@ -398,14 +398,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "ict",
     "representatives": [
       {
-        "rankingKey": "satellite-broadcast-reception-contracts",
-        "title": "衛星放送受信契約数",
-        "readerLabel": "衛星放送受信契約数"
-      },
-      {
         "rankingKey": "broadcast-reception-contracts",
         "title": "テレビ放送受信契約数",
         "readerLabel": "テレビ放送受信契約数"
+      },
+      {
+        "rankingKey": "satellite-broadcast-reception-contracts",
+        "title": "衛星放送受信契約数",
+        "readerLabel": "衛星放送受信契約数"
       }
     ]
   },
@@ -588,9 +588,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "商品手持額"
       },
       {
-        "rankingKey": "retail-goods-inventory-amount",
-        "title": "小売業商品手持額",
-        "readerLabel": "小売業商品手持額"
+        "rankingKey": "bookstore-stationery-retail-establishments",
+        "title": "書籍・文房具小売業事業所数",
+        "readerLabel": "書籍・文房具小売業事業所数"
       }
     ]
   },
@@ -650,9 +650,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "社会・人口統計体系"
       },
       {
-        "rankingKey": "k6-score10plus-estimated-persons-12plus",
-        "title": "K6が10点以上の推計人数（12歳以上）",
-        "readerLabel": "K6が10点以上の推計人数（12歳以上）"
+        "rankingKey": "stress-or-worry-rate-12plus",
+        "title": "悩みやストレスがある人の割合",
+        "readerLabel": "悩みやストレスがある人の割合",
+        "subtitle": "12歳以上"
       }
     ]
   },
@@ -770,6 +771,12 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "educationsports",
     "representatives": [
       {
+        "rankingKey": "national-treasure-count",
+        "title": "国宝の件数",
+        "readerLabel": "国宝の件数",
+        "subtitle": "美術工芸品と建造物"
+      },
+      {
         "rankingKey": "historic-site-scenic-natural-monument-count",
         "title": "史跡・名勝・天然記念物の件数",
         "readerLabel": "史跡・名勝・天然記念物の件数",
@@ -780,12 +787,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "重要文化財の件数",
         "readerLabel": "重要文化財の件数",
         "subtitle": "国宝を含む・美術工芸品と建造物"
-      },
-      {
-        "rankingKey": "national-treasure-count",
-        "title": "国宝の件数",
-        "readerLabel": "国宝の件数",
-        "subtitle": "美術工芸品と建造物"
       }
     ]
   },
@@ -2537,19 +2538,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "boiled-dried-seafood-production",
-        "title": "煮干し品の生産量",
-        "readerLabel": "煮干し品の生産量"
-      },
-      {
         "rankingKey": "bonito-flakes-production",
         "title": "かつおのけずり節の生産量",
         "readerLabel": "かつおのけずり節の生産量"
       },
       {
-        "rankingKey": "fish-paste-product-production",
-        "title": "水産ねり製品の生産量",
-        "readerLabel": "水産ねり製品の生産量"
+        "rankingKey": "frozen-mackerel-production",
+        "title": "冷凍さばの生産量",
+        "readerLabel": "冷凍さばの生産量"
+      },
+      {
+        "rankingKey": "frozen-sardine-production",
+        "title": "冷凍いわしの生産量",
+        "readerLabel": "冷凍いわしの生産量"
       }
     ]
   },
@@ -3099,14 +3100,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "tourism",
     "representatives": [
       {
-        "rankingKey": "onsen-flow-rate",
-        "title": "温泉の湧出量",
-        "readerLabel": "温泉の湧出量"
-      },
-      {
         "rankingKey": "onsen-annual-overnight-guest-count",
         "title": "温泉地の年度延宿泊利用人員",
         "readerLabel": "温泉地の年度延宿泊利用人員"
+      },
+      {
+        "rankingKey": "onsen-flow-rate",
+        "title": "温泉の湧出量",
+        "readerLabel": "温泉の湧出量"
       },
       {
         "rankingKey": "onsen-source-count",

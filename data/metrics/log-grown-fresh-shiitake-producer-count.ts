@@ -110,23 +110,49 @@ export const logGrownFreshShiitakeProducerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003288220"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2017],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003290658",
+        "cdCat01": "002",
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003290658"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2018],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001784549",
+        "cdCat02": "002",
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001784549"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2019],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001874290",
+        "cdCat02": "002",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001874290"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2020,
-      2021,
-      2022,
-      2023,
-      2024
-    ]
-  },
+  "years": {"years": [2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

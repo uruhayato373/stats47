@@ -31,6 +31,9 @@ export const fisheryMethodCatchLongline: MetricConfig = {
   "denominator": "none",
   "surveyId": "fishery-aquaculture-production",
   "supplementalSources": [
+    {"years": [2022], "source": {"kind": "estat", "statsDataId": "0002118031", "cdCat02": "1001", "axisSum": {"axis": "cat01", "codes": ["1019", "1020", "1021", "1022"]}, "areaTables": "marine-fishery-catch-2022", "displayName": "漁業・養殖業生産統計年報", "url": "https://www.e-stat.go.jp/dbview?sid=0002118031"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2021], "source": {"kind": "estat", "statsDataId": "0002066894", "cdCat02": "1001", "axisSum": {"axis": "cat01", "codes": ["1019", "1020", "1021", "1022"]}, "areaTables": "marine-fishery-catch-2021", "displayName": "漁業・養殖業生産統計年報", "url": "https://www.e-stat.go.jp/dbview?sid=0002066894"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
+    {"years": [2020], "source": {"kind": "estat", "statsDataId": "0002018313", "cdCat02": "1001", "axisSum": {"axis": "cat01", "codes": ["1019", "1020", "1021", "1022"]}, "areaTables": "marine-fishery-catch-2020", "displayName": "漁業・養殖業生産統計年報", "url": "https://www.e-stat.go.jp/dbview?sid=0002018313"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"},
     {
       "years": [
         2018
@@ -303,23 +306,7 @@ export const fisheryMethodCatchLongline: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2003,
-      2006,
-      2007,
-      2008,
-      2009,
-      2010,
-      2011,
-      2012,
-      2013,
-      2016,
-      2017,
-      2018,
-      2023
-    ]
-  },
+  "years": {"years": [2003, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2016, 2017, 2018, 2020, 2021, 2022, 2023]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

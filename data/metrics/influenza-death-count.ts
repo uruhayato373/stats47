@@ -5,7 +5,7 @@ export const influenzaDeathCount: MetricConfig = {
   "key": "influenza-death-count",
   "title": "インフルエンザによる死亡者数",
   "description": "人口動態調査の死因簡単分類で、死因が「インフルエンザ」に分類された人の数。",
-  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。流行の大きさで年ごとの差が大きい。2021年と2022年は死亡が0人の県が多いため載せていない。1995・2005・2010年は、その年の4月から翌年3月までに亡くなった15歳以上の人の数。",
+  "note": "亡くなった人の住所がある都道府県で数えた日本人の実数。年齢構成の違いは調整していない。流行の大きさで年ごとの差が大きい。2021年と2022年は、亡くなった人がいた14県だけの値。1995・2005・2010年は、その年の4月から翌年3月までに亡くなった15歳以上の人の数。",
   "unit": "人",
   "category": "socialsecurity",
   "source": {
@@ -71,19 +71,7 @@ export const influenzaDeathCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1995,
-      2005,
-      2010,
-      2017,
-      2018,
-      2019,
-      2020,
-      2023,
-      2024
-    ]
-  },
+  "years": {"years": [1995, 2005, 2010, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

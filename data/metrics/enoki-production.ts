@@ -72,23 +72,57 @@ export const enokiProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003290639"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2022],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002065136",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002065136"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2023],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002114817",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002114817"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2024],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004042775",
+        "cdCat02": "1001",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "特用林産物生産統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004042775"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     }
   ],
-  "seriesEnd": {
-    "lastYear": 2021,
-    "reason": "e-Stat のデータベースに2021年より後の、多くの県の値がそろう県別の表が無い"
-  },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2017,
-      2019,
-      2020,
-      2021
-    ]
-  },
+  "years": {"years": [2017, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

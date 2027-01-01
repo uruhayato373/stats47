@@ -346,6 +346,14 @@
       "published": true
     },
     {
+      "id": "ranking:ganne-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "ganne-chestnut-cultivated-area",
+      "title": "岸根(栗)の栽培面積",
+      "href": "/ranking/ganne-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:garbage-collection-establishments",
       "kind": "ranking",
       "key": "garbage-collection-establishments",
@@ -648,6 +656,22 @@
       "title": "ガステーブルの価格",
       "href": "/ranking/gas-stove-price",
       "published": true
+    },
+    {
+      "id": "ranking:gas-supply-business-employee-count",
+      "kind": "ranking",
+      "key": "gas-supply-business-employee-count",
+      "title": "ガス業の従業者数",
+      "href": "/ranking/gas-supply-business-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gas-supply-business-establishment-count",
+      "kind": "ranking",
+      "key": "gas-supply-business-establishment-count",
+      "title": "ガス業の事業所数",
+      "href": "/ranking/gas-supply-business-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:gas-supply-employee-count",
@@ -2578,6 +2602,22 @@
       "published": true
     },
     {
+      "id": "ranking:general-partnership-dissolution-registration-count",
+      "kind": "ranking",
+      "key": "general-partnership-dissolution-registration-count",
+      "title": "合名会社の解散登記の件数",
+      "href": "/ranking/general-partnership-dissolution-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:general-partnership-registration-count",
+      "kind": "ranking",
+      "key": "general-partnership-registration-count",
+      "title": "合名会社の登記の件数",
+      "href": "/ranking/general-partnership-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:general-passport-issuance-count",
       "kind": "ranking",
       "key": "general-passport-issuance-count",
@@ -2994,6 +3034,14 @@
       "published": true
     },
     {
+      "id": "ranking:gentian-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "gentian-cut-flower-output-value",
+      "title": "りんどう(切り花)の産出額",
+      "href": "/ranking/gentian-cut-flower-output-value",
+      "published": false
+    },
+    {
       "id": "ranking:gentian-cut-flower-shipment",
       "kind": "ranking",
       "key": "gentian-cut-flower-shipment",
@@ -3024,6 +3072,14 @@
       "title": "ガーベラ(切り花)を栽培する農家の数",
       "href": "/ranking/gerbera-cut-flower-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:gerbera-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "gerbera-cut-flower-output-value",
+      "title": "ガーベラ(切り花)の産出額",
+      "href": "/ranking/gerbera-cut-flower-output-value",
+      "published": false
     },
     {
       "id": "ranking:gerbera-cut-flower-shipment",
@@ -3111,6 +3167,238 @@
       "key": "gi-product-count",
       "title": "GI登録産品の数",
       "href": "/ranking/gi-product-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-badger-meat-price",
+      "kind": "ranking",
+      "key": "gibier-badger-meat-price",
+      "title": "アナグマの肉の販売単価",
+      "href": "/ranking/gibier-badger-meat-price",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-badger-meat-sales-value",
+      "kind": "ranking",
+      "key": "gibier-badger-meat-sales-value",
+      "title": "アナグマの肉の販売金額",
+      "href": "/ranking/gibier-badger-meat-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-badger-meat-sales-volume",
+      "kind": "ranking",
+      "key": "gibier-badger-meat-sales-volume",
+      "title": "アナグマの肉の販売量",
+      "href": "/ranking/gibier-badger-meat-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-badger-processed-count",
+      "kind": "ranking",
+      "key": "gibier-badger-processed-count",
+      "title": "食肉処理施設で解体したアナグマの数",
+      "href": "/ranking/gibier-badger-processed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-bear-meat-price",
+      "kind": "ranking",
+      "key": "gibier-bear-meat-price",
+      "title": "クマの肉の販売単価",
+      "href": "/ranking/gibier-bear-meat-price",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-bear-meat-sales-value",
+      "kind": "ranking",
+      "key": "gibier-bear-meat-sales-value",
+      "title": "クマの肉の販売金額",
+      "href": "/ranking/gibier-bear-meat-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-bear-meat-sales-volume",
+      "kind": "ranking",
+      "key": "gibier-bear-meat-sales-volume",
+      "title": "クマの肉の販売量",
+      "href": "/ranking/gibier-bear-meat-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-bear-processed-count",
+      "kind": "ranking",
+      "key": "gibier-bear-processed-count",
+      "title": "食肉処理施設で解体したクマの数",
+      "href": "/ranking/gibier-bear-processed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-boar-annual-processing-capacity",
+      "kind": "ranking",
+      "key": "gibier-boar-annual-processing-capacity",
+      "title": "イノシシの年間処理能力",
+      "href": "/ranking/gibier-boar-annual-processing-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-boar-gun-capture-share",
+      "kind": "ranking",
+      "key": "gibier-boar-gun-capture-share",
+      "title": "解体したイノシシのうち銃で捕った割合",
+      "href": "/ranking/gibier-boar-gun-capture-share",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-boar-trap-capture-share",
+      "kind": "ranking",
+      "key": "gibier-boar-trap-capture-share",
+      "title": "解体したイノシシのうちわなで捕った割合",
+      "href": "/ranking/gibier-boar-trap-capture-share",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-deer-annual-processing-capacity",
+      "kind": "ranking",
+      "key": "gibier-deer-annual-processing-capacity",
+      "title": "シカの年間処理能力",
+      "href": "/ranking/gibier-deer-annual-processing-capacity",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-deer-gun-capture-share",
+      "kind": "ranking",
+      "key": "gibier-deer-gun-capture-share",
+      "title": "解体したシカのうち銃で捕った割合",
+      "href": "/ranking/gibier-deer-gun-capture-share",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-deer-trap-capture-share",
+      "kind": "ranking",
+      "key": "gibier-deer-trap-capture-share",
+      "title": "解体したシカのうちわなで捕った割合",
+      "href": "/ranking/gibier-deer-trap-capture-share",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-facility-processing-badger-count",
+      "kind": "ranking",
+      "key": "gibier-facility-processing-badger-count",
+      "title": "アナグマを解体した施設の数",
+      "href": "/ranking/gibier-facility-processing-badger-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-facility-processing-bear-count",
+      "kind": "ranking",
+      "key": "gibier-facility-processing-bear-count",
+      "title": "クマを解体した施設の数",
+      "href": "/ranking/gibier-facility-processing-bear-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-facility-processing-boar-count",
+      "kind": "ranking",
+      "key": "gibier-facility-processing-boar-count",
+      "title": "イノシシを解体した施設の数",
+      "href": "/ranking/gibier-facility-processing-boar-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-facility-processing-deer-count",
+      "kind": "ranking",
+      "key": "gibier-facility-processing-deer-count",
+      "title": "シカを解体した施設の数",
+      "href": "/ranking/gibier-facility-processing-deer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-facility-processing-wild-bird-count",
+      "kind": "ranking",
+      "key": "gibier-facility-processing-wild-bird-count",
+      "title": "鳥類を解体した施設の数",
+      "href": "/ranking/gibier-facility-processing-wild-bird-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-facility-with-metal-detector-count",
+      "kind": "ranking",
+      "key": "gibier-facility-with-metal-detector-count",
+      "title": "金属探知機のあるジビエ処理施設の数",
+      "href": "/ranking/gibier-facility-with-metal-detector-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-net-capture-share",
+      "kind": "ranking",
+      "key": "gibier-net-capture-share",
+      "title": "解体した野生鳥獣のうち網で捕った割合",
+      "href": "/ranking/gibier-net-capture-share",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-online-sales-volume",
+      "kind": "ranking",
+      "key": "gibier-online-sales-volume",
+      "title": "インターネットで直接販売されたジビエの量",
+      "href": "/ranking/gibier-online-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-public-built-private-run-facility-count",
+      "kind": "ranking",
+      "key": "gibier-public-built-private-run-facility-count",
+      "title": "公設民営のジビエ処理施設の数",
+      "href": "/ranking/gibier-public-built-private-run-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-publicly-run-facility-count",
+      "kind": "ranking",
+      "key": "gibier-publicly-run-facility-count",
+      "title": "公設公営のジビエ処理施設の数",
+      "href": "/ranking/gibier-publicly-run-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-school-lunch-sales-volume",
+      "kind": "ranking",
+      "key": "gibier-school-lunch-sales-volume",
+      "title": "学校給食に販売されたジビエの量",
+      "href": "/ranking/gibier-school-lunch-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-wild-bird-meat-price",
+      "kind": "ranking",
+      "key": "gibier-wild-bird-meat-price",
+      "title": "鳥類の肉の販売単価",
+      "href": "/ranking/gibier-wild-bird-meat-price",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-wild-bird-meat-sales-value",
+      "kind": "ranking",
+      "key": "gibier-wild-bird-meat-sales-value",
+      "title": "鳥類の肉の販売金額",
+      "href": "/ranking/gibier-wild-bird-meat-sales-value",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-wild-bird-meat-sales-volume",
+      "kind": "ranking",
+      "key": "gibier-wild-bird-meat-sales-volume",
+      "title": "鳥類の肉の販売量",
+      "href": "/ranking/gibier-wild-bird-meat-sales-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:gibier-wild-bird-processed-count",
+      "kind": "ranking",
+      "key": "gibier-wild-bird-processed-count",
+      "title": "食肉処理施設で解体した鳥類の数",
+      "href": "/ranking/gibier-wild-bird-processed-count",
       "published": false
     },
     {
@@ -3248,6 +3536,14 @@
       "title": "働きと資産で得る所得の格差（第一次所得のジニ係数）",
       "href": "/ranking/gini-coefficient-primary-income",
       "published": true
+    },
+    {
+      "id": "ranking:ginyose-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "ginyose-chestnut-cultivated-area",
+      "title": "銀寄(栗)の栽培面積",
+      "href": "/ranking/ginyose-chestnut-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:girls-fall-winter-skirt-price",
@@ -3448,6 +3744,14 @@
       "title": "やぎのと畜頭数",
       "href": "/ranking/goat-slaughter-count",
       "published": true
+    },
+    {
+      "id": "ranking:gold-nijisseiki-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "gold-nijisseiki-japanese-pear-cultivated-area",
+      "title": "ゴールド二十世紀(日本なし)の栽培面積",
+      "href": "/ranking/gold-nijisseiki-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:gold-ring-k18-price",
@@ -3706,6 +4010,14 @@
       "published": false
     },
     {
+      "id": "ranking:gorby-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "gorby-grape-cultivated-area",
+      "title": "ゴルビー(ぶどう)の栽培面積",
+      "href": "/ranking/gorby-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:gout-under-treatment-person-count",
       "kind": "ranking",
       "key": "gout-under-treatment-person-count",
@@ -3928,6 +4240,14 @@
       "title": "知事部局の女性関連施設費",
       "href": "/ranking/governor-office-lifelong-learning-women-facility-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:governor-office-youth-facility-expenditure",
+      "kind": "ranking",
+      "key": "governor-office-youth-facility-expenditure",
+      "title": "知事部局の青少年施設費",
+      "href": "/ranking/governor-office-youth-facility-expenditure",
+      "published": false
     },
     {
       "id": "ranking:governor-salary-prefecture",
@@ -4282,6 +4602,38 @@
       "published": true
     },
     {
+      "id": "ranking:grape-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "grape-mutual-aid-coverage-rate",
+      "title": "ぶどうの果樹共済の加入率(面積)",
+      "href": "/ranking/grape-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:grape-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "grape-mutual-aid-insured-area",
+      "title": "ぶどうの果樹共済に加入する園地の面積",
+      "href": "/ranking/grape-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:grape-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "grape-mutual-aid-insured-farm-count",
+      "title": "ぶどうの果樹共済に加入する農家の数",
+      "href": "/ranking/grape-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:grape-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "grape-mutual-aid-payout-amount",
+      "title": "ぶどうの果樹共済で支払われた共済金",
+      "href": "/ranking/grape-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:grape-orchard-area",
       "kind": "ranking",
       "key": "grape-orchard-area",
@@ -4392,6 +4744,14 @@
       "title": "白髪染め（ヘアカラーリング剤）の価格",
       "href": "/ranking/gray-hair-dye-price",
       "published": true
+    },
+    {
+      "id": "ranking:grazing-forest-rights-transfer-area",
+      "kind": "ranking",
+      "key": "grazing-forest-rights-transfer-area",
+      "title": "家畜を放す林の権利を移した面積",
+      "href": "/ranking/grazing-forest-rights-transfer-area",
+      "published": false
     },
     {
       "id": "ranking:grazing-land-outside-farmland-area",
@@ -5850,6 +6210,22 @@
       "published": true
     },
     {
+      "id": "ranking:ground-cover-plant-output-value",
+      "kind": "ranking",
+      "key": "ground-cover-plant-output-value",
+      "title": "地被植物(地面を覆う草花)の産出額",
+      "href": "/ranking/ground-cover-plant-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:ground-cover-plant-planted-area",
+      "kind": "ranking",
+      "key": "ground-cover-plant-planted-area",
+      "title": "地被植物(地面を覆う草花)の作付面積",
+      "href": "/ranking/ground-cover-plant-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:ground-meat-consumption-expenditure",
       "kind": "ranking",
       "key": "ground-meat-consumption-expenditure",
@@ -5984,6 +6360,14 @@
       "title": "宿根かすみそう(切り花)を栽培する農家の数",
       "href": "/ranking/gypsophila-cut-flower-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:gypsophila-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "gypsophila-cut-flower-output-value",
+      "title": "かすみそう(切り花)の産出額",
+      "href": "/ranking/gypsophila-cut-flower-output-value",
+      "published": false
     },
     {
       "id": "ranking:gypsophila-cut-flower-shipment",

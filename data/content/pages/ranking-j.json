@@ -986,6 +986,14 @@
       "published": true
     },
     {
+      "id": "ranking:japan-wax-production-volume",
+      "kind": "ranking",
+      "key": "japan-wax-production-volume",
+      "title": "木ろうの生産量",
+      "href": "/ranking/japan-wax-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:japanese-anchovy-fishery-output-value",
       "kind": "ranking",
       "key": "japanese-anchovy-fishery-output-value",
@@ -2706,6 +2714,14 @@
       "published": true
     },
     {
+      "id": "ranking:juman-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "juman-satsuma-mandarin-cultivated-area",
+      "title": "十万温州(みかん)の栽培面積",
+      "href": "/ranking/juman-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:junior-college-and-university-entrants",
       "kind": "ranking",
       "key": "junior-college-and-university-entrants",
@@ -4138,12 +4154,36 @@
       "published": true
     },
     {
+      "id": "ranking:jutaro-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "jutaro-satsuma-mandarin-cultivated-area",
+      "title": "寿太郎温州(みかん)の栽培面積",
+      "href": "/ranking/jutaro-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:jute-mallow-harvest-volume",
       "kind": "ranking",
       "key": "jute-mallow-harvest-volume",
       "title": "モロヘイヤの収穫量",
       "href": "/ranking/jute-mallow-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:jute-mallow-planted-area",
+      "kind": "ranking",
+      "key": "jute-mallow-planted-area",
+      "title": "モロヘイヤの作付面積",
+      "href": "/ranking/jute-mallow-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:jute-mallow-shipment-volume",
+      "kind": "ranking",
+      "key": "jute-mallow-shipment-volume",
+      "title": "モロヘイヤの出荷量",
+      "href": "/ranking/jute-mallow-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:juvenile-criminal-arrest-person",

@@ -1,0 +1,330 @@
+{
+  "statsDataId": "0004044086",
+  "title": "沿海地区出資漁業協同組合 遊漁船業等の漁場利用事業 （２）受入漁場利用料及び資源管理規程の有無",
+  "dimensions": [
+    {
+      "id": "cat01",
+      "name": "(V002-05-2-003)都道府県別",
+      "valueCount": 53,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "全国計_元年",
+          "unit": null
+        },
+        {
+          "code": "1002",
+          "name": "全国計_２年",
+          "unit": null
+        },
+        {
+          "code": "1003",
+          "name": "全国計_３年",
+          "unit": null
+        },
+        {
+          "code": "1004",
+          "name": "全国計_４年",
+          "unit": null
+        },
+        {
+          "code": "1005",
+          "name": "全国計_５年",
+          "unit": null
+        },
+        {
+          "code": "1006",
+          "name": "全国計_一組合平均",
+          "unit": null
+        },
+        {
+          "code": "1007",
+          "name": "北海道",
+          "unit": null
+        },
+        {
+          "code": "1008",
+          "name": "青森",
+          "unit": null
+        },
+        {
+          "code": "1009",
+          "name": "岩手",
+          "unit": null
+        },
+        {
+          "code": "1010",
+          "name": "宮城",
+          "unit": null
+        },
+        {
+          "code": "1011",
+          "name": "秋田",
+          "unit": null
+        },
+        {
+          "code": "1012",
+          "name": "山形",
+          "unit": null
+        },
+        {
+          "code": "1013",
+          "name": "福島",
+          "unit": null
+        },
+        {
+          "code": "1014",
+          "name": "茨城",
+          "unit": null
+        },
+        {
+          "code": "1015",
+          "name": "栃木",
+          "unit": null
+        },
+        {
+          "code": "1016",
+          "name": "群馬",
+          "unit": null
+        },
+        {
+          "code": "1017",
+          "name": "埼玉",
+          "unit": null
+        },
+        {
+          "code": "1018",
+          "name": "千葉",
+          "unit": null
+        },
+        {
+          "code": "1019",
+          "name": "東京",
+          "unit": null
+        },
+        {
+          "code": "1020",
+          "name": "神奈川",
+          "unit": null
+        },
+        {
+          "code": "1021",
+          "name": "新潟",
+          "unit": null
+        },
+        {
+          "code": "1022",
+          "name": "富山",
+          "unit": null
+        },
+        {
+          "code": "1023",
+          "name": "石川",
+          "unit": null
+        },
+        {
+          "code": "1024",
+          "name": "福井",
+          "unit": null
+        },
+        {
+          "code": "1025",
+          "name": "山梨",
+          "unit": null
+        },
+        {
+          "code": "1026",
+          "name": "長野",
+          "unit": null
+        },
+        {
+          "code": "1027",
+          "name": "岐阜",
+          "unit": null
+        },
+        {
+          "code": "1028",
+          "name": "静岡",
+          "unit": null
+        },
+        {
+          "code": "1029",
+          "name": "愛知",
+          "unit": null
+        },
+        {
+          "code": "1030",
+          "name": "三重",
+          "unit": null
+        },
+        {
+          "code": "1031",
+          "name": "滋賀",
+          "unit": null
+        },
+        {
+          "code": "1032",
+          "name": "京都",
+          "unit": null
+        },
+        {
+          "code": "1033",
+          "name": "大阪",
+          "unit": null
+        },
+        {
+          "code": "1034",
+          "name": "兵庫",
+          "unit": null
+        },
+        {
+          "code": "1035",
+          "name": "奈良",
+          "unit": null
+        },
+        {
+          "code": "1036",
+          "name": "和歌山",
+          "unit": null
+        },
+        {
+          "code": "1037",
+          "name": "鳥取",
+          "unit": null
+        },
+        {
+          "code": "1038",
+          "name": "島根",
+          "unit": null
+        },
+        {
+          "code": "1039",
+          "name": "岡山",
+          "unit": null
+        },
+        {
+          "code": "1040",
+          "name": "広島",
+          "unit": null
+        },
+        {
+          "code": "1041",
+          "name": "山口",
+          "unit": null
+        },
+        {
+          "code": "1042",
+          "name": "徳島",
+          "unit": null
+        },
+        {
+          "code": "1043",
+          "name": "香川",
+          "unit": null
+        },
+        {
+          "code": "1044",
+          "name": "愛媛",
+          "unit": null
+        },
+        {
+          "code": "1045",
+          "name": "高知",
+          "unit": null
+        },
+        {
+          "code": "1046",
+          "name": "福岡",
+          "unit": null
+        },
+        {
+          "code": "1047",
+          "name": "佐賀",
+          "unit": null
+        },
+        {
+          "code": "1048",
+          "name": "長崎",
+          "unit": null
+        },
+        {
+          "code": "1049",
+          "name": "熊本",
+          "unit": null
+        },
+        {
+          "code": "1050",
+          "name": "大分",
+          "unit": null
+        },
+        {
+          "code": "1051",
+          "name": "宮崎",
+          "unit": null
+        },
+        {
+          "code": "1052",
+          "name": "鹿児島",
+          "unit": null
+        },
+        {
+          "code": "1053",
+          "name": "沖縄",
+          "unit": null
+        }
+      ]
+    },
+    {
+      "id": "cat02",
+      "name": "(V002-05-1-028)受入漁場利用料・資源管理規程の有無",
+      "valueCount": 9,
+      "sampleValues": [
+        {
+          "code": "1001",
+          "name": "調査組合数",
+          "unit": "組合"
+        },
+        {
+          "code": "1002",
+          "name": "実施組合数",
+          "unit": "組合"
+        },
+        {
+          "code": "1003",
+          "name": "受入漁場利用料_遊漁船業",
+          "unit": "千円"
+        },
+        {
+          "code": "1004",
+          "name": "受入漁場利用料_海釣り施設",
+          "unit": "千円"
+        },
+        {
+          "code": "1005",
+          "name": "受入漁場利用料_潮干狩り場",
+          "unit": "千円"
+        },
+        {
+          "code": "1006",
+          "name": "受入漁場利用料_ダイビング案内",
+          "unit": "千円"
+        },
+        {
+          "code": "1007",
+          "name": "受入漁場利用料_その他",
+          "unit": "千円"
+        },
+        {
+          "code": "1008",
+          "name": "受入漁場利用料_合計",
+          "unit": "千円"
+        },
+        {
+          "code": "1009",
+          "name": "資源管理規程を制定している組合数",
+          "unit": "組合"
+        }
+      ]
+    }
+  ]
+}

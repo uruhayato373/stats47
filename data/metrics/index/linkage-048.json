@@ -12903,6 +12903,103 @@
       "themes": []
     },
     {
+      "metricKey": "stock-cut-flower-output-value",
+      "pageId": null,
+      "title": "ストック(切り花)の産出額",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0001873371",
+          "filters": {
+            "cdCat02": "011"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003313604",
+          "filters": {
+            "cdCat01": "011"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003348668",
+          "filters": {
+            "cdCat01": "011"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003348655",
+          "filters": {
+            "cdCat01": "011"
+          },
+          "years": [
+            2014
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0001873371",
+          "cdCat02": "011"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003313604",
+                "cdCat01": "011"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003348668",
+                "cdCat01": "011"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003348655",
+                "cdCat01": "011"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "d0bb17429dc51d15"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:stock-cut-flower-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "stomach-duodenum-under-treatment-person-count",
       "pageId": null,
       "title": "胃や十二指腸の病気で通院している人の数",

@@ -27,6 +27,18 @@ describe("1 県 1 枚の表の束", () => {
     expect(() => placeAreaTableRows(set, "02", [], { m: { "01": {} } })).toThrow(/県 02/);
   });
 
+  it("年を時間軸のコードで対応づける束は、表の時間コードを書き換えさせない (平成 21 年 = 21000000 が捨てられ、過去の年が消えた)", async () => {
+    const set = areaTableSetOf("commercial-dynamics-2010");
+    const asked = new Set<boolean>();
+    const result = await fetchEstatAreaTables({ kind: "estat", statsDataId: set.tables["01"]! }, "commercial-dynamics-2010", async (_id, keepsTimeCodes) => {
+      asked.add(keepsTimeCodes);
+      return { values: [{ "@area": "", "@time": "21000000", $: "5" }], sources: [], raw: { totalNumber: 1, toNumber: 1 } };
+    });
+    expect([...asked]).toEqual([true]);
+    expect(result.values).toHaveLength(47);
+    expect(result.values[0]!["@time"]).toBe("2009");
+  });
+
   it("束に無い表番号と、台帳に無い束の名前は止める", async () => {
     const never = async () => {
       throw new Error("読まない");

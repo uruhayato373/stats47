@@ -85,6 +85,8 @@ export function resolveSerialTimeCodes<T extends { "@time"?: string }>(
     const code = v["@time"];
     if (code === undefined || !isSerial(code)) return true;
     const name = nameOf.get(code) ?? "";
+    // 全部の年を足した「合計」の行 (大気汚染防止法施行状況調査の 9000000000) は、どの年の値でもない
+    if (/^(?:合計|総計)$/.test(name)) return false;
     if (annualOnly && !/^年?計$/.test(name) && !/年(\(.*\))?$/.test(name)) return false;
     const year = /^年?計$/.test(name) ? calendarYear : yearFromTimeName(name);
     if (!year) {

@@ -1026,6 +1026,14 @@
       "published": true
     },
     {
+      "id": "ranking:advertising-production-company-headquarters-count",
+      "kind": "ranking",
+      "key": "advertising-production-company-headquarters-count",
+      "title": "広告制作業の本社企業数",
+      "href": "/ranking/advertising-production-company-headquarters-count",
+      "published": false
+    },
+    {
       "id": "ranking:advertising-production-employee-count",
       "kind": "ranking",
       "key": "advertising-production-employee-count",
@@ -1778,6 +1786,14 @@
       "published": true
     },
     {
+      "id": "ranking:agricultural-movable-mortgage-registration-count",
+      "kind": "ranking",
+      "key": "agricultural-movable-mortgage-registration-count",
+      "title": "農業用の機械などを担保にする登記の件数",
+      "href": "/ranking/agricultural-movable-mortgage-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:agricultural-output",
       "kind": "ranking",
       "key": "agricultural-output",
@@ -2266,6 +2282,14 @@
       "published": true
     },
     {
+      "id": "ranking:air-pollution-accident-notification-count",
+      "kind": "ranking",
+      "key": "air-pollution-accident-notification-count",
+      "title": "ばい煙を出す施設の事故の通報件数",
+      "href": "/ranking/air-pollution-accident-notification-count",
+      "published": false
+    },
+    {
       "id": "ranking:air-purifier-household-ownership-rate",
       "kind": "ranking",
       "key": "air-purifier-household-ownership-rate",
@@ -2370,12 +2394,28 @@
       "published": true
     },
     {
+      "id": "ranking:aki-queen-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "aki-queen-grape-cultivated-area",
+      "title": "安芸クイーン(ぶどう)の栽培面積",
+      "href": "/ranking/aki-queen-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:akitakomachi-rice-5kg-price",
       "kind": "ranking",
       "key": "akitakomachi-rice-5kg-price",
       "title": "あきたこまち（米）の価格",
       "href": "/ranking/akitakomachi-rice-5kg-price",
       "published": true
+    },
+    {
+      "id": "ranking:akizuki-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "akizuki-japanese-pear-cultivated-area",
+      "title": "あきづき(日本なし)の栽培面積",
+      "href": "/ranking/akizuki-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:albacore-fishery-output-value",
@@ -2528,6 +2568,14 @@
       "title": "アルストロメリア(切り花)を栽培する農家の数",
       "href": "/ranking/alstroemeria-cut-flower-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:alstroemeria-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "alstroemeria-cut-flower-output-value",
+      "title": "アルストロメリア(切り花)の産出額",
+      "href": "/ranking/alstroemeria-cut-flower-output-value",
+      "published": false
     },
     {
       "id": "ranking:alstroemeria-cut-flower-shipment",
@@ -2792,6 +2840,14 @@
       "title": "遊園地の入園料",
       "href": "/ranking/amusement-park-admission-fee",
       "published": true
+    },
+    {
+      "id": "ranking:amusement-park-child-admission-fee",
+      "kind": "ranking",
+      "key": "amusement-park-child-admission-fee",
+      "title": "遊園地の子どもの入園料",
+      "href": "/ranking/amusement-park-child-admission-fee",
+      "published": false
     },
     {
       "id": "ranking:amusement-park-consumption-expenditure",
@@ -3426,6 +3482,14 @@
       "published": true
     },
     {
+      "id": "ranking:aoshima-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "aoshima-satsuma-mandarin-cultivated-area",
+      "title": "青島温州(みかん)の栽培面積",
+      "href": "/ranking/aoshima-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:apartment-dormitory-manager-count",
       "kind": "ranking",
       "key": "apartment-dormitory-manager-count",
@@ -3664,6 +3728,38 @@
       "title": "ジョナゴールド(りんご)の10a当たり収量",
       "href": "/ranking/apple-jonagold-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:apple-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "apple-mutual-aid-coverage-rate",
+      "title": "りんごの果樹共済の加入率(面積)",
+      "href": "/ranking/apple-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:apple-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "apple-mutual-aid-insured-area",
+      "title": "りんごの果樹共済に加入する園地の面積",
+      "href": "/ranking/apple-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:apple-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "apple-mutual-aid-insured-farm-count",
+      "title": "りんごの果樹共済に加入する農家の数",
+      "href": "/ranking/apple-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:apple-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "apple-mutual-aid-payout-amount",
+      "title": "りんごの果樹共済で支払われた共済金",
+      "href": "/ranking/apple-mutual-aid-payout-amount",
+      "published": false
     },
     {
       "id": "ranking:apple-orchard-area",
@@ -3930,6 +4026,14 @@
       "published": true
     },
     {
+      "id": "ranking:arima-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "arima-chestnut-cultivated-area",
+      "title": "有磨(栗)の栽培面積",
+      "href": "/ranking/arima-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:arrhythmia-death-count",
       "kind": "ranking",
       "key": "arrhythmia-death-count",
@@ -3976,6 +4080,30 @@
       "title": "国外からの転入者数",
       "href": "/ranking/arrivals-from-abroad-japanese",
       "published": true
+    },
+    {
+      "id": "ranking:arrowhead-tuber-harvest-volume",
+      "kind": "ranking",
+      "key": "arrowhead-tuber-harvest-volume",
+      "title": "くわいの収穫量",
+      "href": "/ranking/arrowhead-tuber-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:arrowhead-tuber-planted-area",
+      "kind": "ranking",
+      "key": "arrowhead-tuber-planted-area",
+      "title": "くわいの作付面積",
+      "href": "/ranking/arrowhead-tuber-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:arrowhead-tuber-shipment-volume",
+      "kind": "ranking",
+      "key": "arrowhead-tuber-shipment-volume",
+      "title": "くわいの出荷量",
+      "href": "/ranking/arrowhead-tuber-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:arson-arrestee-count",
@@ -4072,6 +4200,38 @@
       "title": "アルバイトで働く人の割合",
       "href": "/ranking/arubaito-employee-share",
       "published": true
+    },
+    {
+      "id": "ranking:arugula-harvest-volume",
+      "kind": "ranking",
+      "key": "arugula-harvest-volume",
+      "title": "ルッコラの収穫量",
+      "href": "/ranking/arugula-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:arugula-planted-area",
+      "kind": "ranking",
+      "key": "arugula-planted-area",
+      "title": "ルッコラの作付面積",
+      "href": "/ranking/arugula-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:arugula-shipment-volume",
+      "kind": "ranking",
+      "key": "arugula-shipment-volume",
+      "title": "ルッコラの出荷量",
+      "href": "/ranking/arugula-shipment-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:asama-hakuto-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "asama-hakuto-peach-cultivated-area",
+      "title": "浅間白桃(桃)の栽培面積",
+      "href": "/ranking/asama-hakuto-peach-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:asari-clam-fishery-output-value",
@@ -4528,6 +4688,14 @@
       "title": "天体望遠鏡を持つ世帯の割合",
       "href": "/ranking/astronomical-telescope-household-ownership-rate",
       "published": true
+    },
+    {
+      "id": "ranking:atago-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "atago-japanese-pear-cultivated-area",
+      "title": "愛宕(日本なし)の栽培面積",
+      "href": "/ranking/atago-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:athletics-stadium-count-private",
@@ -6832,6 +7000,14 @@
       "title": "あゆ釣りの年間遊漁券の発行枚数",
       "href": "/ranking/ayu-annual-fishing-license-count",
       "published": true
+    },
+    {
+      "id": "ranking:ayu-fry-sales-count",
+      "kind": "ranking",
+      "key": "ayu-fry-sales-count",
+      "title": "あゆの稚魚の販売量",
+      "href": "/ranking/ayu-fry-sales-count",
+      "published": false
     },
     {
       "id": "ranking:ayu-stocking-count",

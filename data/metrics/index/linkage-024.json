@@ -330,6 +330,128 @@
       "themes": []
     },
     {
+      "metricKey": "apple-mutual-aid-coverage-rate",
+      "pageId": null,
+      "title": "りんごの果樹共済の加入率(面積)",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003364048",
+          "filters": {
+            "cdTab": "250",
+            "cdCat01": "150"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364048",
+          "filters": {
+            "cdTab": "250",
+            "cdCat01": "150"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364048",
+          "filters": {
+            "cdTab": "250",
+            "cdCat01": "150"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364048",
+          "filters": {
+            "cdTab": "250",
+            "cdCat01": "150"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003364048",
+          "filters": {
+            "cdTab": "250",
+            "cdCat01": "150"
+          },
+          "years": [
+            2013
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003364048",
+          "cdCat01": "150",
+          "cdTab": "250"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003364048",
+                "cdCat01": "150",
+                "cdTab": "250"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003364048",
+                "cdCat01": "150",
+                "cdTab": "250"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003364048",
+                "cdCat01": "150",
+                "cdTab": "250"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003364048",
+                "cdCat01": "150",
+                "cdTab": "250"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "9733aa173c56699e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:apple-mutual-aid-coverage-rate",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "asparagus-price",
       "pageId": "ranking:asparagus-price",
       "title": "アスパラガスの価格",
@@ -3338,6 +3460,161 @@
       "consumers": [
         {
           "pageId": "ranking:fire-insurance-amount-received-per-contract-alt",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishery-cooperative-registration-count",
+      "pageId": null,
+      "title": "漁協など水産業の協同組合の登記の件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003206246",
+          "filters": {
+            "cdTab": "100",
+            "cdCat01": "100",
+            "cdCat02": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003206246",
+          "cdCat01": "100",
+          "cdCat02": "110",
+          "cdTab": "100"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "bureau"
+          }
+        },
+        "derived": true,
+        "configHash": "7cd2fc0593d1cc7e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-cooperative-registration-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "fishery-cooperative-savings-balance",
+      "pageId": null,
+      "title": "漁協に預けられている貯金の残高",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004044072",
+          "filters": {
+            "cdCat02": "1006"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002123704",
+          "filters": {
+            "cdCat02": "1006"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002122338",
+          "filters": {
+            "cdCat02": "1006"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001996464",
+          "filters": {
+            "cdCat02": "1006"
+          },
+          "years": [
+            2020
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004044072",
+          "cdCat02": "1006"
+        },
+        "ops": {
+          "valueScale": 0.00001,
+          "areaAxis": {
+            "axis": "cat01",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002123704",
+                "cdCat02": "1006"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "valueScale": 0.00001
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002122338",
+                "cdCat02": "1006"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "valueScale": 0.00001
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001996464",
+                "cdCat02": "1006"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "valueScale": 0.00001
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "5926a778329faf63"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:fishery-cooperative-savings-balance",
           "kind": "ranking"
         }
       ],
@@ -11358,6 +11635,66 @@
             2015,
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001784594",
+          "filters": {
+            "cdCat02": "005"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001874337",
+          "filters": {
+            "cdCat02": "005"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003447013",
+          "filters": {
+            "cdCat02": "001"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002017120",
+          "filters": {
+            "cdCat02": "1021"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002065145",
+          "filters": {
+            "cdCat02": "1021"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004042792",
+          "filters": {
+            "cdCat02": "1021"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -11388,11 +11725,85 @@
                 "axis": "area",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0001784594",
+                "cdCat02": "005"
+              }
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0001874337",
+                "cdCat02": "005"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0003447013",
+                "cdCat02": "001"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002017120",
+                "cdCat02": "1021"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002065145",
+                "cdCat02": "1021"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004042792",
+                "cdCat02": "1021"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
             }
           ]
         },
         "derived": true,
-        "configHash": "349d1da0ab8d2fd3"
+        "configHash": "cbbd3ac45bcfc1b7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15286,6 +15697,380 @@
       "consumers": [
         {
           "pageId": "ranking:seamen-insurance-sickness-benefit-case-count-dependents",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "shinsui-japanese-pear-cultivated-area",
+      "pageId": null,
+      "title": "新水(日本なし)の栽培面積",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2005
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2004
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2003
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404875",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "210"
+          },
+          "years": [
+            2002
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003400283",
+          "filters": {
+            "cdTab": "110",
+            "cdCat01": "150"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003404875",
+          "cdCat01": "210",
+          "cdTab": "110"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2004
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2002
+              ],
+              "estatParams": {
+                "statsDataId": "0003404875",
+                "cdCat01": "210",
+                "cdTab": "110"
+              }
+            },
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0003400283",
+                "cdCat01": "150",
+                "cdTab": "110"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2f310f23468fa5f6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:shinsui-japanese-pear-cultivated-area",
           "kind": "ranking"
         }
       ],

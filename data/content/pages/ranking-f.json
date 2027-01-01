@@ -562,12 +562,252 @@
       "published": true
     },
     {
+      "id": "ranking:factory-leased-land-location-count",
+      "kind": "ranking",
+      "key": "factory-leased-land-location-count",
+      "title": "土地を借りて工場が立地した件数",
+      "href": "/ranking/factory-leased-land-location-count",
+      "published": false
+    },
+    {
       "id": "ranking:factory-location-area-annual",
       "kind": "ranking",
       "key": "factory-location-area-annual",
       "title": "工場立地敷地面積（都道府県別・年次）",
       "href": "/ranking/factory-location-area-annual",
       "published": true
+    },
+    {
+      "id": "ranking:factory-location-beverage-tobacco-feed-count",
+      "kind": "ranking",
+      "key": "factory-location-beverage-tobacco-feed-count",
+      "title": "飲料・たばこ・飼料の工場が立地した件数",
+      "href": "/ranking/factory-location-beverage-tobacco-feed-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-business-machinery-count",
+      "kind": "ranking",
+      "key": "factory-location-business-machinery-count",
+      "title": "業務用機械の工場が立地した件数",
+      "href": "/ranking/factory-location-business-machinery-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-ceramics-stone-clay-count",
+      "kind": "ranking",
+      "key": "factory-location-ceramics-stone-clay-count",
+      "title": "窯業・土石製品の工場が立地した件数",
+      "href": "/ranking/factory-location-ceramics-stone-clay-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-chemical-count",
+      "kind": "ranking",
+      "key": "factory-location-chemical-count",
+      "title": "化学の工場が立地した件数",
+      "href": "/ranking/factory-location-chemical-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-electrical-machinery-count",
+      "kind": "ranking",
+      "key": "factory-location-electrical-machinery-count",
+      "title": "電気機械の工場が立地した件数",
+      "href": "/ranking/factory-location-electrical-machinery-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-electronic-parts-count",
+      "kind": "ranking",
+      "key": "factory-location-electronic-parts-count",
+      "title": "電子部品の工場が立地した件数",
+      "href": "/ranking/factory-location-electronic-parts-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-fabricated-metal-count",
+      "kind": "ranking",
+      "key": "factory-location-fabricated-metal-count",
+      "title": "金属製品の工場が立地した件数",
+      "href": "/ranking/factory-location-fabricated-metal-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-food-count",
+      "kind": "ranking",
+      "key": "factory-location-food-count",
+      "title": "食料品の工場が立地した件数",
+      "href": "/ranking/factory-location-food-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-furniture-count",
+      "kind": "ranking",
+      "key": "factory-location-furniture-count",
+      "title": "家具・装備品の工場が立地した件数",
+      "href": "/ranking/factory-location-furniture-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-general-purpose-machinery-count",
+      "kind": "ranking",
+      "key": "factory-location-general-purpose-machinery-count",
+      "title": "はん用機械の工場が立地した件数",
+      "href": "/ranking/factory-location-general-purpose-machinery-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-information-communication-equipment-count",
+      "kind": "ranking",
+      "key": "factory-location-information-communication-equipment-count",
+      "title": "情報通信機械の工場が立地した件数",
+      "href": "/ranking/factory-location-information-communication-equipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-iron-steel-count",
+      "kind": "ranking",
+      "key": "factory-location-iron-steel-count",
+      "title": "鉄鋼の工場が立地した件数",
+      "href": "/ranking/factory-location-iron-steel-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-non-ferrous-metal-count",
+      "kind": "ranking",
+      "key": "factory-location-non-ferrous-metal-count",
+      "title": "非鉄金属の工場が立地した件数",
+      "href": "/ranking/factory-location-non-ferrous-metal-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-dry-field-count",
+      "kind": "ranking",
+      "key": "factory-location-on-dry-field-count",
+      "title": "畑に工場が立地した件数",
+      "href": "/ranking/factory-location-on-dry-field-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-forest-count",
+      "kind": "ranking",
+      "key": "factory-location-on-forest-count",
+      "title": "山林に工場が立地した件数",
+      "href": "/ranking/factory-location-on-forest-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-former-factory-site-count",
+      "kind": "ranking",
+      "key": "factory-location-on-former-factory-site-count",
+      "title": "工場の跡地に工場が立地した件数",
+      "href": "/ranking/factory-location-on-former-factory-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-paddy-field-count",
+      "kind": "ranking",
+      "key": "factory-location-on-paddy-field-count",
+      "title": "田に工場が立地した件数",
+      "href": "/ranking/factory-location-on-paddy-field-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-reclaimed-land-count",
+      "kind": "ranking",
+      "key": "factory-location-on-reclaimed-land-count",
+      "title": "埋立地に工場が立地した件数",
+      "href": "/ranking/factory-location-on-reclaimed-land-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-residential-land-count",
+      "kind": "ranking",
+      "key": "factory-location-on-residential-land-count",
+      "title": "宅地に工場が立地した件数",
+      "href": "/ranking/factory-location-on-residential-land-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-on-wasteland-count",
+      "kind": "ranking",
+      "key": "factory-location-on-wasteland-count",
+      "title": "原野に工場が立地した件数",
+      "href": "/ranking/factory-location-on-wasteland-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-paper-count",
+      "kind": "ranking",
+      "key": "factory-location-paper-count",
+      "title": "紙・パルプの工場が立地した件数",
+      "href": "/ranking/factory-location-paper-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-petroleum-coal-count",
+      "kind": "ranking",
+      "key": "factory-location-petroleum-coal-count",
+      "title": "石油・石炭製品の工場が立地した件数",
+      "href": "/ranking/factory-location-petroleum-coal-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-plastic-count",
+      "kind": "ranking",
+      "key": "factory-location-plastic-count",
+      "title": "プラスチック製品の工場が立地した件数",
+      "href": "/ranking/factory-location-plastic-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-printing-count",
+      "kind": "ranking",
+      "key": "factory-location-printing-count",
+      "title": "印刷の工場が立地した件数",
+      "href": "/ranking/factory-location-printing-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-production-machinery-count",
+      "kind": "ranking",
+      "key": "factory-location-production-machinery-count",
+      "title": "生産用機械の工場が立地した件数",
+      "href": "/ranking/factory-location-production-machinery-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-rubber-count",
+      "kind": "ranking",
+      "key": "factory-location-rubber-count",
+      "title": "ゴム製品の工場が立地した件数",
+      "href": "/ranking/factory-location-rubber-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-textile-count",
+      "kind": "ranking",
+      "key": "factory-location-textile-count",
+      "title": "繊維の工場が立地した件数",
+      "href": "/ranking/factory-location-textile-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-transport-equipment-count",
+      "kind": "ranking",
+      "key": "factory-location-transport-equipment-count",
+      "title": "輸送用機械の工場が立地した件数",
+      "href": "/ranking/factory-location-transport-equipment-count",
+      "published": false
+    },
+    {
+      "id": "ranking:factory-location-wood-products-count",
+      "kind": "ranking",
+      "key": "factory-location-wood-products-count",
+      "title": "木材・木製品の工場が立地した件数",
+      "href": "/ranking/factory-location-wood-products-count",
+      "published": false
     },
     {
       "id": "ranking:factory-manufacturing-retail-income",
@@ -2482,6 +2722,14 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-act-lease-right-transfer-count",
+      "kind": "ranking",
+      "key": "farmland-act-lease-right-transfer-count",
+      "title": "農地を借りる権利を移した件数",
+      "href": "/ranking/farmland-act-lease-right-transfer-count",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-act-lease-to-general-corporation-area",
       "kind": "ranking",
       "key": "farmland-act-lease-to-general-corporation-area",
@@ -2520,6 +2768,22 @@
       "title": "農地法の許可で無償の借りる権利を別の人に移した農地の面積",
       "href": "/ranking/farmland-act-loan-for-use-transfer-area",
       "published": true
+    },
+    {
+      "id": "ranking:farmland-act-notification-transfer-area",
+      "kind": "ranking",
+      "key": "farmland-act-notification-transfer-area",
+      "title": "農地中間管理機構などが届け出て取得した農地の面積",
+      "href": "/ranking/farmland-act-notification-transfer-area",
+      "published": false
+    },
+    {
+      "id": "ranking:farmland-act-other-use-right-count",
+      "kind": "ranking",
+      "key": "farmland-act-other-use-right-count",
+      "title": "農地を使うその他の権利を設定・移転した件数",
+      "href": "/ranking/farmland-act-other-use-right-count",
+      "published": false
     },
     {
       "id": "ranking:farmland-act-rights-transfer-area",
@@ -2562,6 +2826,14 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-act-tenanted-land-ownership-transfer-count",
+      "kind": "ranking",
+      "key": "farmland-act-tenanted-land-ownership-transfer-count",
+      "title": "人に貸している農地の持ち主が替わった件数",
+      "href": "/ranking/farmland-act-tenanted-land-ownership-transfer-count",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-asset-value",
       "kind": "ranking",
       "key": "farmland-asset-value",
@@ -2592,6 +2864,14 @@
       "title": "農地バンクが賃借権を設定した件数",
       "href": "/ranking/farmland-bank-lease-count",
       "published": true
+    },
+    {
+      "id": "ranking:farmland-bank-lease-expiry-area",
+      "kind": "ranking",
+      "key": "farmland-bank-lease-expiry-area",
+      "title": "農地中間管理事業の貸し借りが期限で終わった面積",
+      "href": "/ranking/farmland-bank-lease-expiry-area",
+      "published": false
     },
     {
       "id": "ranking:farmland-bank-lease-to-individual-area",
@@ -2978,6 +3258,14 @@
       "published": true
     },
     {
+      "id": "ranking:farmland-lease-termination-permit-count",
+      "kind": "ranking",
+      "key": "farmland-lease-termination-permit-count",
+      "title": "農地の貸し借りの解約を許可した件数",
+      "href": "/ranking/farmland-lease-termination-permit-count",
+      "published": false
+    },
+    {
       "id": "ranking:farmland-long-term-use-right-lease-share",
       "kind": "ranking",
       "key": "farmland-long-term-use-right-lease-share",
@@ -3008,6 +3296,14 @@
       "title": "農地を持てる農業法人の経営耕地面積",
       "href": "/ranking/farmland-owning-qualified-corporation-cultivated-area",
       "published": true
+    },
+    {
+      "id": "ranking:farmland-promotion-act-farm-facility-conversion-count",
+      "kind": "ranking",
+      "key": "farmland-promotion-act-farm-facility-conversion-count",
+      "title": "農業用の施設のために農地を移した件数",
+      "href": "/ranking/farmland-promotion-act-farm-facility-conversion-count",
+      "published": false
     },
     {
       "id": "ranking:farmland-promotion-act-gratuitous-transfer-area",
@@ -4344,6 +4640,14 @@
       "title": "畑わさびの出荷量",
       "href": "/ranking/field-wasabi-shipment",
       "published": true
+    },
+    {
+      "id": "ranking:field-wasabi-shipment-for-processing",
+      "kind": "ranking",
+      "key": "field-wasabi-shipment-for-processing",
+      "title": "加工用に出荷された畑わさびの量",
+      "href": "/ranking/field-wasabi-shipment-for-processing",
+      "published": false
     },
     {
       "id": "ranking:file-backup-household-rate",
@@ -5906,6 +6210,14 @@
       "published": true
     },
     {
+      "id": "ranking:firewood-boiler-count",
+      "kind": "ranking",
+      "key": "firewood-boiler-count",
+      "title": "薪ボイラーの数",
+      "href": "/ranking/firewood-boiler-count",
+      "published": false
+    },
+    {
       "id": "ranking:firewood-charcoal-output-value",
       "kind": "ranking",
       "key": "firewood-charcoal-output-value",
@@ -6594,6 +6906,22 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-cooperative-fishing-boat-business-count",
+      "kind": "ranking",
+      "key": "fishery-cooperative-fishing-boat-business-count",
+      "title": "遊漁船業を行う漁協の数",
+      "href": "/ranking/fishery-cooperative-fishing-boat-business-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-cooperative-fishing-ground-fee-income",
+      "kind": "ranking",
+      "key": "fishery-cooperative-fishing-ground-fee-income",
+      "title": "漁協が受け取った漁場の利用料",
+      "href": "/ranking/fishery-cooperative-fishing-ground-fee-income",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-cooperative-fresh-fish-sales-value",
       "kind": "ranking",
       "key": "fishery-cooperative-fresh-fish-sales-value",
@@ -6664,6 +6992,14 @@
       "title": "漁協の生活物資の供給高",
       "href": "/ranking/fishery-cooperative-living-goods-supply-value",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-cooperative-loan-balance",
+      "kind": "ranking",
+      "key": "fishery-cooperative-loan-balance",
+      "title": "漁協が貸し出しているお金の残高",
+      "href": "/ranking/fishery-cooperative-loan-balance",
+      "published": false
     },
     {
       "id": "ranking:fishery-cooperative-long-term-mutual-aid",
@@ -6762,6 +7098,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-cooperative-registration-count",
+      "kind": "ranking",
+      "key": "fishery-cooperative-registration-count",
+      "title": "漁協など水産業の協同組合の登記の件数",
+      "href": "/ranking/fishery-cooperative-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-cooperative-regular-member-count",
       "kind": "ranking",
       "key": "fishery-cooperative-regular-member-count",
@@ -6800,6 +7144,22 @@
       "title": "漁協の水産物の販売取扱高",
       "href": "/ranking/fishery-cooperative-sales-value",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-cooperative-savings-balance",
+      "kind": "ranking",
+      "key": "fishery-cooperative-savings-balance",
+      "title": "漁協に預けられている貯金の残高",
+      "href": "/ranking/fishery-cooperative-savings-balance",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-cooperative-sea-fishing-facility-count",
+      "kind": "ranking",
+      "key": "fishery-cooperative-sea-fishing-facility-count",
+      "title": "海釣り施設を運営する漁協の数",
+      "href": "/ranking/fishery-cooperative-sea-fishing-facility-count",
+      "published": false
     },
     {
       "id": "ranking:fishery-cooperative-seaweed-sales-value",
@@ -6848,6 +7208,14 @@
       "title": "漁協の総資産",
       "href": "/ranking/fishery-cooperative-total-assets",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-cooperative-with-female-officer-count",
+      "kind": "ranking",
+      "key": "fishery-cooperative-with-female-officer-count",
+      "title": "女性の役員がいる漁協の数",
+      "href": "/ranking/fishery-cooperative-with-female-officer-count",
+      "published": false
     },
     {
       "id": "ranking:fishery-cooperative-worker-member-count",
@@ -7594,12 +7962,44 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-method-catch-coastal-skipjack-pole",
+      "kind": "ranking",
+      "key": "fishery-method-catch-coastal-skipjack-pole",
+      "title": "沿岸かつお一本釣漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-coastal-skipjack-pole",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-method-catch-coastal-squid-jigging",
       "kind": "ranking",
       "key": "fishery-method-catch-coastal-squid-jigging",
       "title": "沿岸いか釣漁業の漁獲量",
       "href": "/ranking/fishery-method-catch-coastal-squid-jigging",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-method-catch-coastal-tuna-longline",
+      "kind": "ranking",
+      "key": "fishery-method-catch-coastal-tuna-longline",
+      "title": "沿岸まぐろはえ縄漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-coastal-tuna-longline",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-method-catch-distant-skipjack-pole",
+      "kind": "ranking",
+      "key": "fishery-method-catch-distant-skipjack-pole",
+      "title": "遠洋かつお一本釣漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-distant-skipjack-pole",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-method-catch-distant-tuna-longline",
+      "kind": "ranking",
+      "key": "fishery-method-catch-distant-tuna-longline",
+      "title": "遠洋まぐろはえ縄漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-distant-tuna-longline",
+      "published": false
     },
     {
       "id": "ranking:fishery-method-catch-gillnet",
@@ -7610,6 +8010,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-method-catch-large-set-net",
+      "kind": "ranking",
+      "key": "fishery-method-catch-large-set-net",
+      "title": "大型定置網漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-large-set-net",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-method-catch-longline",
       "kind": "ranking",
       "key": "fishery-method-catch-longline",
@@ -7618,12 +8026,60 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-method-catch-offshore-trawl",
+      "kind": "ranking",
+      "key": "fishery-method-catch-offshore-trawl",
+      "title": "沖合底びき網漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-offshore-trawl",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-method-catch-offshore-tuna-longline",
+      "kind": "ranking",
+      "key": "fishery-method-catch-offshore-tuna-longline",
+      "title": "近海まぐろはえ縄漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-offshore-tuna-longline",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-method-catch-saury-stick-held-net",
+      "kind": "ranking",
+      "key": "fishery-method-catch-saury-stick-held-net",
+      "title": "さんま棒受網漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-saury-stick-held-net",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-method-catch-set-net",
       "kind": "ranking",
       "key": "fishery-method-catch-set-net",
       "title": "定置網漁業の漁獲量",
       "href": "/ranking/fishery-method-catch-set-net",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-method-catch-small-purse-seine",
+      "kind": "ranking",
+      "key": "fishery-method-catch-small-purse-seine",
+      "title": "中・小型まき網漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-small-purse-seine",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-method-catch-small-set-net",
+      "kind": "ranking",
+      "key": "fishery-method-catch-small-set-net",
+      "title": "小型定置網漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-small-set-net",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-method-catch-small-trawl",
+      "kind": "ranking",
+      "key": "fishery-method-catch-small-trawl",
+      "title": "小型底びき網漁業の漁獲量",
+      "href": "/ranking/fishery-method-catch-small-trawl",
+      "published": false
     },
     {
       "id": "ranking:fishery-method-catch-trolling",
@@ -8186,6 +8642,22 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-black-sea-bream-only",
+      "kind": "ranking",
+      "key": "fishery-species-catch-black-sea-bream-only",
+      "title": "クロダイ漁獲量",
+      "href": "/ranking/fishery-species-catch-black-sea-bream-only",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-species-catch-blue-marlin",
+      "kind": "ranking",
+      "key": "fishery-species-catch-blue-marlin",
+      "title": "クロカジキ類漁獲量",
+      "href": "/ranking/fishery-species-catch-blue-marlin",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-bluefin-tuna",
       "kind": "ranking",
       "key": "fishery-species-catch-bluefin-tuna",
@@ -8218,6 +8690,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-cod-all",
+      "kind": "ranking",
+      "key": "fishery-species-catch-cod-all",
+      "title": "タラ類漁獲量",
+      "href": "/ranking/fishery-species-catch-cod-all",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-conger-eel",
       "kind": "ranking",
       "key": "fishery-species-catch-conger-eel",
@@ -8232,6 +8712,14 @@
       "title": "カニ類漁獲量",
       "href": "/ranking/fishery-species-catch-crab",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-species-catch-crimson-sea-bream",
+      "kind": "ranking",
+      "key": "fishery-species-catch-crimson-sea-bream",
+      "title": "チダイ漁獲量",
+      "href": "/ranking/fishery-species-catch-crimson-sea-bream",
+      "published": false
     },
     {
       "id": "ranking:fishery-species-catch-crimson-yellowback-sea-bream",
@@ -8274,6 +8762,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-flatfish-all",
+      "kind": "ranking",
+      "key": "fishery-species-catch-flatfish-all",
+      "title": "ヒラメ・カレイ類漁獲量",
+      "href": "/ranking/fishery-species-catch-flatfish-all",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-flying-fish",
       "kind": "ranking",
       "key": "fishery-species-catch-flying-fish",
@@ -8298,12 +8794,28 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-goldlined-sea-bream",
+      "kind": "ranking",
+      "key": "fishery-species-catch-goldlined-sea-bream",
+      "title": "ヘダイ漁獲量",
+      "href": "/ranking/fishery-species-catch-goldlined-sea-bream",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-gurnard",
       "kind": "ranking",
       "key": "fishery-species-catch-gurnard",
       "title": "ホウボウ類漁獲量",
       "href": "/ranking/fishery-species-catch-gurnard",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-species-catch-herring",
+      "kind": "ranking",
+      "key": "fishery-species-catch-herring",
+      "title": "ニシン漁獲量",
+      "href": "/ranking/fishery-species-catch-herring",
+      "published": false
     },
     {
       "id": "ranking:fishery-species-catch-horse-mackerel-all",
@@ -8354,6 +8866,14 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-kichiji-rockfish",
+      "kind": "ranking",
+      "key": "fishery-species-catch-kichiji-rockfish",
+      "title": "キチジ漁獲量",
+      "href": "/ranking/fishery-species-catch-kichiji-rockfish",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-kuruma-prawn",
       "kind": "ranking",
       "key": "fishery-species-catch-kuruma-prawn",
@@ -8378,12 +8898,28 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-marine-mammal",
+      "kind": "ranking",
+      "key": "fishery-species-catch-marine-mammal",
+      "title": "海産ほ乳類漁獲量",
+      "href": "/ranking/fishery-species-catch-marine-mammal",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-mullet",
       "kind": "ranking",
       "key": "fishery-species-catch-mullet",
       "title": "ボラ類漁獲量",
       "href": "/ranking/fishery-species-catch-mullet",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-species-catch-neon-flying-squid",
+      "kind": "ranking",
+      "key": "fishery-species-catch-neon-flying-squid",
+      "title": "アカイカ漁獲量",
+      "href": "/ranking/fishery-species-catch-neon-flying-squid",
+      "published": false
     },
     {
       "id": "ranking:fishery-species-catch-octopus",
@@ -8498,6 +9034,22 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-salmon-trout-all",
+      "kind": "ranking",
+      "key": "fishery-species-catch-salmon-trout-all",
+      "title": "サケ・マス類漁獲量",
+      "href": "/ranking/fishery-species-catch-salmon-trout-all",
+      "published": false
+    },
+    {
+      "id": "ranking:fishery-species-catch-sand-lance",
+      "kind": "ranking",
+      "key": "fishery-species-catch-sand-lance",
+      "title": "イカナゴ漁獲量",
+      "href": "/ranking/fishery-species-catch-sand-lance",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-sandfish",
       "kind": "ranking",
       "key": "fishery-species-catch-sandfish",
@@ -8602,12 +9154,28 @@
       "published": true
     },
     {
+      "id": "ranking:fishery-species-catch-skipjack-all",
+      "kind": "ranking",
+      "key": "fishery-species-catch-skipjack-all",
+      "title": "カツオ類漁獲量",
+      "href": "/ranking/fishery-species-catch-skipjack-all",
+      "published": false
+    },
+    {
       "id": "ranking:fishery-species-catch-snow-crab",
       "kind": "ranking",
       "key": "fishery-species-catch-snow-crab",
       "title": "ズワイガニ漁獲量",
       "href": "/ranking/fishery-species-catch-snow-crab",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-species-catch-southern-bluefin-tuna",
+      "kind": "ranking",
+      "key": "fishery-species-catch-southern-bluefin-tuna",
+      "title": "ミナミマグロ漁獲量",
+      "href": "/ranking/fishery-species-catch-southern-bluefin-tuna",
+      "published": false
     },
     {
       "id": "ranking:fishery-species-catch-spanish-mackerel",
@@ -8712,6 +9280,14 @@
       "title": "天然ワカメ類漁獲量",
       "href": "/ranking/fishery-species-catch-wakame",
       "published": true
+    },
+    {
+      "id": "ranking:fishery-species-catch-yellowback-sea-bream",
+      "kind": "ranking",
+      "key": "fishery-species-catch-yellowback-sea-bream",
+      "title": "キダイ漁獲量",
+      "href": "/ranking/fishery-species-catch-yellowback-sea-bream",
+      "published": false
     },
     {
       "id": "ranking:fishery-species-catch-yellowfin-tuna",
@@ -9466,6 +10042,14 @@
       "published": true
     },
     {
+      "id": "ranking:flood-affected-passenger-count",
+      "kind": "ranking",
+      "key": "flood-affected-passenger-count",
+      "title": "水害で足止めされた旅客の数",
+      "href": "/ranking/flood-affected-passenger-count",
+      "published": false
+    },
+    {
       "id": "ranking:flood-affected-rivers",
       "kind": "ranking",
       "key": "flood-affected-rivers",
@@ -9554,6 +10138,14 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-coast-port-facilities",
+      "kind": "ranking",
+      "key": "flood-damage-coast-port-facilities",
+      "title": "水害による海岸や港湾の施設の被害額",
+      "href": "/ranking/flood-damage-coast-port-facilities",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-electric-utility",
       "kind": "ranking",
       "key": "flood-damage-electric-utility",
@@ -9602,6 +10194,14 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-landslide-prevention-facilities",
+      "kind": "ranking",
+      "key": "flood-damage-landslide-prevention-facilities",
+      "title": "水害による地すべり防止の施設の被害額",
+      "href": "/ranking/flood-damage-landslide-prevention-facilities",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-manufacturing-business-assets",
       "kind": "ranking",
       "key": "flood-damage-manufacturing-business-assets",
@@ -9624,6 +10224,14 @@
       "title": "堤防のない所からの氾濫による水害被害額",
       "href": "/ranking/flood-damage-overflow-without-levee",
       "published": true
+    },
+    {
+      "id": "ranking:flood-damage-park-urban-facilities",
+      "kind": "ranking",
+      "key": "flood-damage-park-urban-facilities",
+      "title": "水害による公園などの都市施設の被害額",
+      "href": "/ranking/flood-damage-park-urban-facilities",
+      "published": false
     },
     {
       "id": "ranking:flood-damage-public-infrastructure",
@@ -9682,12 +10290,28 @@
       "published": true
     },
     {
+      "id": "ranking:flood-damage-sewerage-facilities",
+      "kind": "ranking",
+      "key": "flood-damage-sewerage-facilities",
+      "title": "水害による下水道の被害額",
+      "href": "/ranking/flood-damage-sewerage-facilities",
+      "published": false
+    },
+    {
       "id": "ranking:flood-damage-steep-slope-failure",
       "kind": "ranking",
       "key": "flood-damage-steep-slope-failure",
       "title": "がけ崩れによる水害被害額",
       "href": "/ranking/flood-damage-steep-slope-failure",
       "published": true
+    },
+    {
+      "id": "ranking:flood-damage-steep-slope-prevention-facilities",
+      "kind": "ranking",
+      "key": "flood-damage-steep-slope-prevention-facilities",
+      "title": "水害によるがけ崩れ防止の施設の被害額",
+      "href": "/ranking/flood-damage-steep-slope-prevention-facilities",
+      "published": false
     },
     {
       "id": "ranking:flood-damage-total",
@@ -9800,6 +10424,62 @@
       "title": "水害で浸水した宅地などの面積",
       "href": "/ranking/flood-inundated-residential-land-area",
       "published": true
+    },
+    {
+      "id": "ranking:flood-power-outage-household-count",
+      "kind": "ranking",
+      "key": "flood-power-outage-household-count",
+      "title": "水害で停電した世帯の数",
+      "href": "/ranking/flood-power-outage-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-power-suspension-days",
+      "kind": "ranking",
+      "key": "flood-power-suspension-days",
+      "title": "水害で電力の供給が止まった日数",
+      "href": "/ranking/flood-power-suspension-days",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-telecom-outage-line-count",
+      "kind": "ranking",
+      "key": "flood-telecom-outage-line-count",
+      "title": "水害で止まった通信の回線数",
+      "href": "/ranking/flood-telecom-outage-line-count",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-telecom-suspension-days",
+      "kind": "ranking",
+      "key": "flood-telecom-suspension-days",
+      "title": "水害で通信が止まった日数",
+      "href": "/ranking/flood-telecom-suspension-days",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-transport-suspension-days",
+      "kind": "ranking",
+      "key": "flood-transport-suspension-days",
+      "title": "水害で交通機関が止まった日数",
+      "href": "/ranking/flood-transport-suspension-days",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-water-outage-household-count",
+      "kind": "ranking",
+      "key": "flood-water-outage-household-count",
+      "title": "水害で断水した世帯の数",
+      "href": "/ranking/flood-water-outage-household-count",
+      "published": false
+    },
+    {
+      "id": "ranking:flood-water-suspension-days",
+      "kind": "ranking",
+      "key": "flood-water-suspension-days",
+      "title": "水害で水道が止まった日数",
+      "href": "/ranking/flood-water-suspension-days",
+      "published": false
     },
     {
       "id": "ranking:flood-zone-population-share",
@@ -10138,6 +10818,14 @@
       "published": true
     },
     {
+      "id": "ranking:flounder-fry-sales-volume",
+      "kind": "ranking",
+      "key": "flounder-fry-sales-volume",
+      "title": "ひらめの稚魚の販売量",
+      "href": "/ranking/flounder-fry-sales-volume",
+      "published": false
+    },
+    {
       "id": "ranking:flounder-price",
       "kind": "ranking",
       "key": "flounder-price",
@@ -10176,6 +10864,14 @@
       "title": "花の球根を栽培する農家の数",
       "href": "/ranking/flower-bulb-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:flower-bulb-output-value",
+      "kind": "ranking",
+      "key": "flower-bulb-output-value",
+      "title": "花の球根の産出額",
+      "href": "/ranking/flower-bulb-output-value",
+      "published": false
     },
     {
       "id": "ranking:flower-bulb-shipment",
@@ -10336,6 +11032,14 @@
       "title": "花を食べるなばなの作付面積",
       "href": "/ranking/flowering-nabana-planted-area",
       "published": true
+    },
+    {
+      "id": "ranking:flowering-nabana-shipment-volume",
+      "kind": "ranking",
+      "key": "flowering-nabana-shipment-volume",
+      "title": "花を食べるなばなの出荷量",
+      "href": "/ranking/flowering-nabana-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:flowering-tree-cultivation-area",
@@ -11362,6 +12066,14 @@
       "published": true
     },
     {
+      "id": "ranking:foreign-general-partnership-registration-count",
+      "kind": "ranking",
+      "key": "foreign-general-partnership-registration-count",
+      "title": "外国の合名会社の登記の件数",
+      "href": "/ranking/foreign-general-partnership-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:foreign-guest-nights-china",
       "kind": "ranking",
       "key": "foreign-guest-nights-china",
@@ -11432,6 +12144,22 @@
       "title": "英会話など外国語の教室で働く人の数",
       "href": "/ranking/foreign-language-school-workers",
       "published": true
+    },
+    {
+      "id": "ranking:foreign-limited-company-registration-count",
+      "kind": "ranking",
+      "key": "foreign-limited-company-registration-count",
+      "title": "外国の有限会社の登記の件数",
+      "href": "/ranking/foreign-limited-company-registration-count",
+      "published": false
+    },
+    {
+      "id": "ranking:foreign-limited-liability-company-registration-count",
+      "kind": "ranking",
+      "key": "foreign-limited-liability-company-registration-count",
+      "title": "外国の合同会社の登記の件数",
+      "href": "/ranking/foreign-limited-liability-company-registration-count",
+      "published": false
     },
     {
       "id": "ranking:foreign-population-afghanistan",
@@ -13698,12 +14426,36 @@
       "published": true
     },
     {
+      "id": "ranking:fresh-shiitake-log-inoculation-count",
+      "kind": "ranking",
+      "key": "fresh-shiitake-log-inoculation-count",
+      "title": "生しいたけの原木の伏せ込み本数",
+      "href": "/ranking/fresh-shiitake-log-inoculation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fresh-shiitake-other-prefecture-bed-production-volume",
+      "kind": "ranking",
+      "key": "fresh-shiitake-other-prefecture-bed-production-volume",
+      "title": "県外で作った菌床による生しいたけの生産量",
+      "href": "/ranking/fresh-shiitake-other-prefecture-bed-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:fresh-shiitake-output-value",
       "kind": "ranking",
       "key": "fresh-shiitake-output-value",
       "title": "生しいたけの産出額",
       "href": "/ranking/fresh-shiitake-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:fresh-shiitake-own-prefecture-bed-production-volume",
+      "kind": "ranking",
+      "key": "fresh-shiitake-own-prefecture-bed-production-volume",
+      "title": "県内で作った菌床による生しいたけの生産量",
+      "href": "/ranking/fresh-shiitake-own-prefecture-bed-production-volume",
+      "published": false
     },
     {
       "id": "ranking:fresh-shiitake-price",
@@ -14514,6 +15266,14 @@
       "published": true
     },
     {
+      "id": "ranking:fujiminori-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "fujiminori-grape-cultivated-area",
+      "title": "藤稔(ぶどう)の栽培面積",
+      "href": "/ranking/fujiminori-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:fuki-production",
       "kind": "ranking",
       "key": "fuki-production",
@@ -14712,6 +15472,22 @@
       "title": "葬儀会社などが扱った葬儀の件数",
       "href": "/ranking/funerals-handled-count",
       "published": true
+    },
+    {
+      "id": "ranking:fur-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "fur-manufacturing-employee-count",
+      "title": "毛皮製造業の従業者数",
+      "href": "/ranking/fur-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:fur-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "fur-manufacturing-establishment-count",
+      "title": "毛皮製造業の事業所数",
+      "href": "/ranking/fur-manufacturing-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:furikake-consumption-expenditure",

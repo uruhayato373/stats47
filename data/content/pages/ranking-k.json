@@ -26,6 +26,22 @@
       "published": true
     },
     {
+      "id": "ranking:kaizuka-juniper-planted-area",
+      "kind": "ranking",
+      "key": "kaizuka-juniper-planted-area",
+      "title": "カイヅカイブキの作付面積",
+      "href": "/ranking/kaizuka-juniper-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kaizuka-juniper-shipment-value",
+      "kind": "ranking",
+      "key": "kaizuka-juniper-shipment-value",
+      "title": "カイヅカイブキの出荷額",
+      "href": "/ranking/kaizuka-juniper-shipment-value",
+      "published": false
+    },
+    {
       "id": "ranking:kamaboko-price",
       "kind": "ranking",
       "key": "kamaboko-price",
@@ -72,6 +88,14 @@
       "title": "漢方薬の価格",
       "href": "/ranking/kampo-medicine-price",
       "published": true
+    },
+    {
+      "id": "ranking:kanoiwa-hakuto-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "kanoiwa-hakuto-peach-cultivated-area",
+      "title": "加納岩白桃(桃)の栽培面積",
+      "href": "/ranking/kanoiwa-hakuto-peach-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:kanpyo-roll-sushi-eating-out-price",
@@ -200,6 +224,14 @@
       "title": "かつお節の価格",
       "href": "/ranking/katsuobushi-flakes-price",
       "published": true
+    },
+    {
+      "id": "ranking:kawanakajima-hakuto-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "kawanakajima-hakuto-peach-cultivated-area",
+      "title": "川中島白桃(桃)の栽培面積",
+      "href": "/ranking/kawanakajima-hakuto-peach-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:kawara-senbei-price",
@@ -1194,6 +1226,38 @@
       "published": true
     },
     {
+      "id": "ranking:kiwifruit-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "kiwifruit-mutual-aid-coverage-rate",
+      "title": "キウイフルーツの果樹共済の加入率(面積)",
+      "href": "/ranking/kiwifruit-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:kiwifruit-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "kiwifruit-mutual-aid-insured-area",
+      "title": "キウイフルーツの果樹共済に加入する園地の面積",
+      "href": "/ranking/kiwifruit-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kiwifruit-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "kiwifruit-mutual-aid-insured-farm-count",
+      "title": "キウイフルーツの果樹共済に加入する農家の数",
+      "href": "/ranking/kiwifruit-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:kiwifruit-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "kiwifruit-mutual-aid-payout-amount",
+      "title": "キウイフルーツの果樹共済で支払われた共済金",
+      "href": "/ranking/kiwifruit-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:kiwifruit-orchard-area",
       "kind": "ranking",
       "key": "kiwifruit-orchard-area",
@@ -1216,6 +1280,14 @@
       "title": "キウイフルーツの10a当たり収量",
       "href": "/ranking/kiwifruit-yield-per-10a",
       "published": true
+    },
+    {
+      "id": "ranking:kiyo-japanese-plum-cultivated-area",
+      "kind": "ranking",
+      "key": "kiyo-japanese-plum-cultivated-area",
+      "title": "貴陽(すもも)の栽培面積",
+      "href": "/ranking/kiyo-japanese-plum-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:knee-supporter-price",
@@ -1522,12 +1594,52 @@
       "published": true
     },
     {
+      "id": "ranking:kunimi-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "kunimi-chestnut-cultivated-area",
+      "title": "国見(栗)の栽培面積",
+      "href": "/ranking/kunimi-chestnut-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kuno-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "kuno-satsuma-mandarin-cultivated-area",
+      "title": "久能温州(みかん)の栽培面積",
+      "href": "/ranking/kuno-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:kuritake-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "kuritake-mushroom-production-volume",
+      "title": "くりたけの生産量",
+      "href": "/ranking/kuritake-mushroom-production-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:kuroawabitake-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "kuroawabitake-mushroom-production-volume",
+      "title": "くろあわびたけの生産量",
+      "href": "/ranking/kuroawabitake-mushroom-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:kuruma-prawn-fishery-output-value",
       "kind": "ranking",
       "key": "kuruma-prawn-fishery-output-value",
       "title": "くるまえびの漁業産出額",
       "href": "/ranking/kuruma-prawn-fishery-output-value",
       "published": true
+    },
+    {
+      "id": "ranking:kyoho-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "kyoho-grape-cultivated-area",
+      "title": "巨峰(ぶどう)の栽培面積",
+      "href": "/ranking/kyoho-grape-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:kyoho-grape-price",

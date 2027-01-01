@@ -106,6 +106,22 @@
       "published": true
     },
     {
+      "id": "ranking:daikon-sprout-harvest-volume",
+      "kind": "ranking",
+      "key": "daikon-sprout-harvest-volume",
+      "title": "かいわれだいこんの収穫量",
+      "href": "/ranking/daikon-sprout-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:daikon-sprout-shipment-volume",
+      "kind": "ranking",
+      "key": "daikon-sprout-shipment-volume",
+      "title": "かいわれだいこんの出荷量",
+      "href": "/ranking/daikon-sprout-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:daikon-wholesale-market-shipment-volume",
       "kind": "ranking",
       "key": "daikon-wholesale-market-shipment-volume",
@@ -2082,6 +2098,14 @@
       "published": true
     },
     {
+      "id": "ranking:delaware-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "delaware-grape-cultivated-area",
+      "title": "デラウエア(ぶどう)の栽培面積",
+      "href": "/ranking/delaware-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:delaware-grape-price",
       "kind": "ranking",
       "key": "delaware-grape-price",
@@ -2690,6 +2714,14 @@
       "published": true
     },
     {
+      "id": "ranking:dental-clinic-long-closed-count",
+      "kind": "ranking",
+      "key": "dental-clinic-long-closed-count",
+      "title": "1年以上休診している歯科診療所の数",
+      "href": "/ranking/dental-clinic-long-closed-count",
+      "published": false
+    },
+    {
       "id": "ranking:dental-clinic-monday-after-19-open-rate",
       "kind": "ranking",
       "key": "dental-clinic-monday-after-19-open-rate",
@@ -2776,6 +2808,14 @@
       "title": "日曜の午前に診療する歯科診療所の割合",
       "href": "/ranking/dental-clinic-sunday-morning-open-rate",
       "published": true
+    },
+    {
+      "id": "ranking:dental-clinic-suspended-count",
+      "kind": "ranking",
+      "key": "dental-clinic-suspended-count",
+      "title": "休止している歯科診療所の数",
+      "href": "/ranking/dental-clinic-suspended-count",
+      "published": false
     },
     {
       "id": "ranking:dental-clinic-treatment-rate",
@@ -3170,6 +3210,14 @@
       "published": true
     },
     {
+      "id": "ranking:department-store-food-sales",
+      "kind": "ranking",
+      "key": "department-store-food-sales",
+      "title": "百貨店の飲食料品の販売額",
+      "href": "/ranking/department-store-food-sales",
+      "published": false
+    },
+    {
       "id": "ranking:department-store-format-annual-sales",
       "kind": "ranking",
       "key": "department-store-format-annual-sales",
@@ -3208,6 +3256,22 @@
       "title": "百貨店・総合スーパーで働く人の数",
       "href": "/ranking/department-store-gms-workers",
       "published": true
+    },
+    {
+      "id": "ranking:department-store-sales",
+      "kind": "ranking",
+      "key": "department-store-sales",
+      "title": "百貨店の販売額",
+      "href": "/ranking/department-store-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:department-store-sales-floor-area",
+      "kind": "ranking",
+      "key": "department-store-sales-floor-area",
+      "title": "従業者50人以上の百貨店の売場面積",
+      "href": "/ranking/department-store-sales-floor-area",
+      "published": false
     },
     {
       "id": "ranking:department-store-share-of-consumption",
@@ -3530,6 +3594,38 @@
       "published": true
     },
     {
+      "id": "ranking:designated-citrus-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "designated-citrus-mutual-aid-coverage-rate",
+      "title": "いよかん・はっさくなどのかんきつの果樹共済の加入率(面積)",
+      "href": "/ranking/designated-citrus-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:designated-citrus-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "designated-citrus-mutual-aid-insured-area",
+      "title": "いよかん・はっさくなどのかんきつの果樹共済に加入する園地の面積",
+      "href": "/ranking/designated-citrus-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:designated-citrus-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "designated-citrus-mutual-aid-insured-farm-count",
+      "title": "いよかん・はっさくなどのかんきつの果樹共済に加入する農家の数",
+      "href": "/ranking/designated-citrus-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:designated-citrus-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "designated-citrus-mutual-aid-payout-amount",
+      "title": "いよかん・はっさくなどのかんきつの果樹共済で支払われた共済金",
+      "href": "/ranking/designated-citrus-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:designated-difficult-disease",
       "kind": "ranking",
       "key": "designated-difficult-disease",
@@ -3616,6 +3712,14 @@
       "title": "デザイナーの人数",
       "href": "/ranking/designer-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:desktop-computer-city-price",
+      "kind": "ranking",
+      "key": "desktop-computer-city-price",
+      "title": "デスクトップパソコンの店頭価格",
+      "href": "/ranking/desktop-computer-city-price",
+      "published": false
     },
     {
       "id": "ranking:desktop-pc-household-ownership-rate",
@@ -4354,6 +4458,22 @@
       "published": true
     },
     {
+      "id": "ranking:disaster-bridge-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-bridge-restoration-cost",
+      "title": "橋の災害復旧工事の金額",
+      "href": "/ranking/disaster-bridge-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-bridge-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-bridge-restoration-site-count",
+      "title": "橋の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-bridge-restoration-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:disaster-damage-amount",
       "kind": "ranking",
       "key": "disaster-damage-amount",
@@ -4370,12 +4490,28 @@
       "published": false
     },
     {
+      "id": "ranking:disaster-damaged-bridge-site-count",
+      "kind": "ranking",
+      "key": "disaster-damaged-bridge-site-count",
+      "title": "災害で壊れた橋の数",
+      "href": "/ranking/disaster-damaged-bridge-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:disaster-damaged-non-residential-building-count",
       "kind": "ranking",
       "key": "disaster-damaged-non-residential-building-count",
       "title": "災害で被害を受けた住宅以外の建物の棟数",
       "href": "/ranking/disaster-damaged-non-residential-building-count",
       "published": true
+    },
+    {
+      "id": "ranking:disaster-damaged-railway-site-count",
+      "kind": "ranking",
+      "key": "disaster-damaged-railway-site-count",
+      "title": "災害で被害を受けた鉄道の箇所数",
+      "href": "/ranking/disaster-damaged-railway-site-count",
+      "published": false
     },
     {
       "id": "ranking:disaster-damaged-river-site-count",
@@ -4394,6 +4530,54 @@
       "published": true
     },
     {
+      "id": "ranking:disaster-damaged-ship-count",
+      "kind": "ranking",
+      "key": "disaster-damaged-ship-count",
+      "title": "災害で被害を受けた船の数",
+      "href": "/ranking/disaster-damaged-ship-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-damaged-telecom-line-count",
+      "kind": "ranking",
+      "key": "disaster-damaged-telecom-line-count",
+      "title": "災害で被害を受けた通信の回線数",
+      "href": "/ranking/disaster-damaged-telecom-line-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-death-count",
+      "kind": "ranking",
+      "key": "disaster-death-count",
+      "title": "災害の死者の数",
+      "href": "/ranking/disaster-death-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-destroyed-building-count",
+      "kind": "ranking",
+      "key": "disaster-destroyed-building-count",
+      "title": "災害で全壊・流失した建物の数",
+      "href": "/ranking/disaster-destroyed-building-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-dry-field-flooded-area",
+      "kind": "ranking",
+      "key": "disaster-dry-field-flooded-area",
+      "title": "災害で水につかった畑の面積",
+      "href": "/ranking/disaster-dry-field-flooded-area",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-dry-field-washed-away-area",
+      "kind": "ranking",
+      "key": "disaster-dry-field-washed-away-area",
+      "title": "災害で流されたり埋まったりした畑の面積",
+      "href": "/ranking/disaster-dry-field-washed-away-area",
+      "published": false
+    },
+    {
       "id": "ranking:disaster-emergency-work-cost",
       "kind": "ranking",
       "key": "disaster-emergency-work-cost",
@@ -4410,12 +4594,28 @@
       "published": true
     },
     {
+      "id": "ranking:disaster-half-destroyed-building-count",
+      "kind": "ranking",
+      "key": "disaster-half-destroyed-building-count",
+      "title": "災害で半壊した建物の数",
+      "href": "/ranking/disaster-half-destroyed-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:disaster-housing-loss-count",
       "kind": "ranking",
       "key": "disaster-housing-loss-count",
       "title": "災害住宅戸数",
       "href": "/ranking/disaster-housing-loss-count",
       "published": true
+    },
+    {
+      "id": "ranking:disaster-injured-person-count",
+      "kind": "ranking",
+      "key": "disaster-injured-person-count",
+      "title": "災害の負傷者の数",
+      "href": "/ranking/disaster-injured-person-count",
+      "published": false
     },
     {
       "id": "ranking:disaster-inundated-above-floor-building-count",
@@ -4426,12 +4626,100 @@
       "published": true
     },
     {
+      "id": "ranking:disaster-inundated-below-floor-building-count",
+      "kind": "ranking",
+      "key": "disaster-inundated-below-floor-building-count",
+      "title": "災害による床下浸水の棟数",
+      "href": "/ranking/disaster-inundated-below-floor-building-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-landslide-prevention-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-landslide-prevention-restoration-cost",
+      "title": "地すべり防止の施設の災害復旧工事の金額",
+      "href": "/ranking/disaster-landslide-prevention-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-landslide-prevention-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-landslide-prevention-restoration-site-count",
+      "title": "地すべり防止の施設の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-landslide-prevention-restoration-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-landslide-site-count",
+      "kind": "ranking",
+      "key": "disaster-landslide-site-count",
+      "title": "災害による山くずれ・がけくずれの数",
+      "href": "/ranking/disaster-landslide-site-count",
+      "published": false
+    },
+    {
       "id": "ranking:disaster-national-subsidy-granted-amount",
       "kind": "ranking",
       "key": "disaster-national-subsidy-granted-amount",
       "title": "災害復旧の国庫負担金の交付決定額",
       "href": "/ranking/disaster-national-subsidy-granted-amount",
       "published": true
+    },
+    {
+      "id": "ranking:disaster-paddy-field-flooded-area",
+      "kind": "ranking",
+      "key": "disaster-paddy-field-flooded-area",
+      "title": "災害で水につかった田の面積",
+      "href": "/ranking/disaster-paddy-field-flooded-area",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-paddy-field-washed-away-area",
+      "kind": "ranking",
+      "key": "disaster-paddy-field-washed-away-area",
+      "title": "災害で流されたり埋まったりした田の面積",
+      "href": "/ranking/disaster-paddy-field-washed-away-area",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-park-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-park-restoration-cost",
+      "title": "公園の災害復旧工事の金額",
+      "href": "/ranking/disaster-park-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-park-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-park-restoration-site-count",
+      "title": "公園の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-park-restoration-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-partly-damaged-building-count",
+      "kind": "ranking",
+      "key": "disaster-partly-damaged-building-count",
+      "title": "災害で一部が壊れた建物の数",
+      "href": "/ranking/disaster-partly-damaged-building-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-port-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-port-restoration-cost",
+      "title": "港湾の災害復旧工事の金額",
+      "href": "/ranking/disaster-port-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-port-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-port-restoration-site-count",
+      "title": "港湾の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-port-restoration-site-count",
+      "published": false
     },
     {
       "id": "ranking:disaster-prevention-expense-prefecture",
@@ -4522,6 +4810,14 @@
       "published": true
     },
     {
+      "id": "ranking:disaster-related-improvement-project-cost",
+      "kind": "ranking",
+      "key": "disaster-related-improvement-project-cost",
+      "title": "災害復旧に合わせた改良工事の金額",
+      "href": "/ranking/disaster-related-improvement-project-cost",
+      "published": false
+    },
+    {
       "id": "ranking:disaster-relief-expense-municipal",
       "kind": "ranking",
       "key": "disaster-relief-expense-municipal",
@@ -4536,6 +4832,14 @@
       "title": "災害救助費",
       "href": "/ranking/disaster-relief-expenses-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:disaster-restoration-national-burden-rate",
+      "kind": "ranking",
+      "key": "disaster-restoration-national-burden-rate",
+      "title": "災害復旧の費用のうち国が負担する割合",
+      "href": "/ranking/disaster-restoration-national-burden-rate",
+      "published": false
     },
     {
       "id": "ranking:disaster-restoration-site-count",
@@ -4608,6 +4912,54 @@
       "title": "道路の災害復旧工事の箇所数",
       "href": "/ranking/disaster-road-restoration-site-count",
       "published": true
+    },
+    {
+      "id": "ranking:disaster-sabo-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-sabo-restoration-cost",
+      "title": "砂防の施設の災害復旧工事の金額",
+      "href": "/ranking/disaster-sabo-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-sabo-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-sabo-restoration-site-count",
+      "title": "砂防の施設の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-sabo-restoration-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-sewerage-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-sewerage-restoration-cost",
+      "title": "下水道の災害復旧工事の金額",
+      "href": "/ranking/disaster-sewerage-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-sewerage-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-sewerage-restoration-site-count",
+      "title": "下水道の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-sewerage-restoration-site-count",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-steep-slope-restoration-cost",
+      "kind": "ranking",
+      "key": "disaster-steep-slope-restoration-cost",
+      "title": "がけ崩れ防止の施設の災害復旧工事の金額",
+      "href": "/ranking/disaster-steep-slope-restoration-cost",
+      "published": false
+    },
+    {
+      "id": "ranking:disaster-steep-slope-restoration-site-count",
+      "kind": "ranking",
+      "key": "disaster-steep-slope-restoration-site-count",
+      "title": "がけ崩れ防止の施設の災害復旧工事の箇所数",
+      "href": "/ranking/disaster-steep-slope-restoration-site-count",
+      "published": false
     },
     {
       "id": "ranking:discharge-planning-staff-count",
@@ -5546,6 +5898,14 @@
       "published": true
     },
     {
+      "id": "ranking:dolphin-capture-count",
+      "kind": "ranking",
+      "key": "dolphin-capture-count",
+      "title": "いるか類の捕獲頭数",
+      "href": "/ranking/dolphin-capture-count",
+      "published": false
+    },
+    {
       "id": "ranking:domestic-bank-deposit-balance",
       "kind": "ranking",
       "key": "domestic-bank-deposit-balance",
@@ -6232,6 +6592,14 @@
       "title": "干ししいたけ消費量",
       "href": "/ranking/dried-shiitake-consumption-quantity",
       "published": true
+    },
+    {
+      "id": "ranking:dried-shiitake-log-inoculation-count",
+      "kind": "ranking",
+      "key": "dried-shiitake-log-inoculation-count",
+      "title": "乾しいたけの原木の伏せ込み本数",
+      "href": "/ranking/dried-shiitake-log-inoculation-count",
+      "published": false
     },
     {
       "id": "ranking:dried-shiitake-output-value",

@@ -1010,6 +1010,22 @@
       "published": true
     },
     {
+      "id": "ranking:malabar-spinach-planted-area",
+      "kind": "ranking",
+      "key": "malabar-spinach-planted-area",
+      "title": "つるむらさきの作付面積",
+      "href": "/ranking/malabar-spinach-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:malabar-spinach-shipment-volume",
+      "kind": "ranking",
+      "key": "malabar-spinach-shipment-volume",
+      "title": "つるむらさきの出荷量",
+      "href": "/ranking/malabar-spinach-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:malaysian-guest-nights",
       "kind": "ranking",
       "key": "malaysian-guest-nights",
@@ -2106,6 +2122,14 @@
       "published": true
     },
     {
+      "id": "ranking:marine-aquaculture-formula-feed-use",
+      "kind": "ranking",
+      "key": "marine-aquaculture-formula-feed-use",
+      "title": "海の養殖で使う配合飼料の量",
+      "href": "/ranking/marine-aquaculture-formula-feed-use",
+      "published": false
+    },
+    {
       "id": "ranking:marine-aquaculture-harvest",
       "kind": "ranking",
       "key": "marine-aquaculture-harvest",
@@ -2114,12 +2138,108 @@
       "published": true
     },
     {
+      "id": "ranking:marine-aquaculture-harvest-black-nori",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-black-nori",
+      "title": "板のりにする黒のりの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-black-nori",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-bluefin-tuna",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-bluefin-tuna",
+      "title": "養殖くろまぐろの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-bluefin-tuna",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-fish",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-fish",
+      "title": "養殖の魚の収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-fish",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-flounder",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-flounder",
+      "title": "養殖ひらめの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-flounder",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-greater-amberjack",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-greater-amberjack",
+      "title": "養殖かんぱちの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-greater-amberjack",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-horse-mackerel",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-horse-mackerel",
+      "title": "養殖まあじの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-horse-mackerel",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-kelp",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-kelp",
+      "title": "養殖こんぶの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-kelp",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-loose-nori",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-loose-nori",
+      "title": "ばらのりの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-loose-nori",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-nori",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-nori",
+      "title": "養殖のりの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-nori",
+      "published": false
+    },
+    {
       "id": "ranking:marine-aquaculture-harvest-oyster",
       "kind": "ranking",
       "key": "marine-aquaculture-harvest-oyster",
       "title": "養殖かきの収獲量",
       "href": "/ranking/marine-aquaculture-harvest-oyster",
       "published": true
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-pearl",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-pearl",
+      "title": "真珠の生産量",
+      "href": "/ranking/marine-aquaculture-harvest-pearl",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-pufferfish",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-pufferfish",
+      "title": "養殖ふぐの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-pufferfish",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-red-seabream",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-red-seabream",
+      "title": "養殖まだいの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-red-seabream",
+      "published": false
     },
     {
       "id": "ranking:marine-aquaculture-harvest-seaweed",
@@ -2138,6 +2258,14 @@
       "published": true
     },
     {
+      "id": "ranking:marine-aquaculture-harvest-striped-jack",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-striped-jack",
+      "title": "養殖しまあじの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-striped-jack",
+      "published": false
+    },
+    {
       "id": "ranking:marine-aquaculture-harvest-wakame",
       "kind": "ranking",
       "key": "marine-aquaculture-harvest-wakame",
@@ -2146,11 +2274,35 @@
       "published": true
     },
     {
+      "id": "ranking:marine-aquaculture-harvest-yellowtail",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-yellowtail",
+      "title": "養殖ぶりの収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-yellowtail",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-harvest-yellowtail-family",
+      "kind": "ranking",
+      "key": "marine-aquaculture-harvest-yellowtail-family",
+      "title": "養殖ぶり類の収獲量",
+      "href": "/ranking/marine-aquaculture-harvest-yellowtail-family",
+      "published": false
+    },
+    {
       "id": "ranking:marine-aquaculture-output",
       "kind": "ranking",
       "key": "marine-aquaculture-output",
       "title": "海面養殖業産出額",
       "href": "/ranking/marine-aquaculture-output",
+      "published": false
+    },
+    {
+      "id": "ranking:marine-aquaculture-raw-feed-use",
+      "kind": "ranking",
+      "key": "marine-aquaculture-raw-feed-use",
+      "title": "海の養殖で使う生餌の量",
+      "href": "/ranking/marine-aquaculture-raw-feed-use",
       "published": false
     },
     {
@@ -2770,6 +2922,14 @@
       "published": true
     },
     {
+      "id": "ranking:masu-salmon-catch",
+      "kind": "ranking",
+      "key": "masu-salmon-catch",
+      "title": "さくらますの漁獲量",
+      "href": "/ranking/masu-salmon-catch",
+      "published": false
+    },
+    {
       "id": "ranking:material-handling-equipment-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "material-handling-equipment-manufacturing-industry-employee-count",
@@ -3280,6 +3440,14 @@
       "title": "外食のスパゲッティの価格",
       "href": "/ranking/meat-sauce-spaghetti-eating-out-price",
       "published": true
+    },
+    {
+      "id": "ranking:meat-seller-notified-count",
+      "kind": "ranking",
+      "key": "meat-seller-notified-count",
+      "title": "届け出をした食肉販売業者の数",
+      "href": "/ranking/meat-seller-notified-count",
+      "published": false
     },
     {
       "id": "ranking:meat-wholesale-establishments",
@@ -4762,6 +4930,14 @@
       "published": true
     },
     {
+      "id": "ranking:mens-suit-fall-winter-mid-grade-former-spec-price",
+      "kind": "ranking",
+      "key": "mens-suit-fall-winter-mid-grade-former-spec-price",
+      "title": "男性用スーツの価格",
+      "href": "/ranking/mens-suit-fall-winter-mid-grade-former-spec-price",
+      "published": false
+    },
+    {
       "id": "ranking:mens-suit-fall-winter-mid-grade-price",
       "kind": "ranking",
       "key": "mens-suit-fall-winter-mid-grade-price",
@@ -5274,6 +5450,22 @@
       "published": true
     },
     {
+      "id": "ranking:metal-mining-employee-count",
+      "kind": "ranking",
+      "key": "metal-mining-employee-count",
+      "title": "金属鉱業の従業者数",
+      "href": "/ranking/metal-mining-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:metal-mining-establishment-count",
+      "kind": "ranking",
+      "key": "metal-mining-establishment-count",
+      "title": "金属鉱業の事業所数",
+      "href": "/ranking/metal-mining-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:metal-mold-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "metal-mold-manufacturing-industry-employee-count",
@@ -5722,6 +5914,22 @@
       "published": true
     },
     {
+      "id": "ranking:midwifery-home-industry-employee-count",
+      "kind": "ranking",
+      "key": "midwifery-home-industry-employee-count",
+      "title": "助産所の従業者数",
+      "href": "/ranking/midwifery-home-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:midwifery-home-industry-establishment-count",
+      "kind": "ranking",
+      "key": "midwifery-home-industry-establishment-count",
+      "title": "助産所の事業所数",
+      "href": "/ranking/midwifery-home-industry-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:midwifery-nursing-business-revenue",
       "kind": "ranking",
       "key": "midwifery-nursing-business-revenue",
@@ -6034,6 +6242,22 @@
       "published": true
     },
     {
+      "id": "ranking:mini-pumpkin-planted-area",
+      "kind": "ranking",
+      "key": "mini-pumpkin-planted-area",
+      "title": "ミニかぼちゃの作付面積",
+      "href": "/ranking/mini-pumpkin-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:mini-pumpkin-shipment-volume",
+      "kind": "ranking",
+      "key": "mini-pumpkin-shipment-volume",
+      "title": "ミニかぼちゃの出荷量",
+      "href": "/ranking/mini-pumpkin-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:mini-tomato-wholesale-market-shipment-volume",
       "kind": "ranking",
       "key": "mini-tomato-wholesale-market-shipment-volume",
@@ -6162,6 +6386,14 @@
       "published": true
     },
     {
+      "id": "ranking:minor-business-registration-count",
+      "kind": "ranking",
+      "key": "minor-business-registration-count",
+      "title": "未成年者が商売をするための登記の件数",
+      "href": "/ranking/minor-business-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:minor-cereal-farm-entity-count",
       "kind": "ranking",
       "key": "minor-cereal-farm-entity-count",
@@ -6200,6 +6432,14 @@
       "title": "鏡縁・額縁製造業の従業者数",
       "href": "/ranking/mirror-picture-frame-manufacturing-industry-employee-count",
       "published": true
+    },
+    {
+      "id": "ranking:misaka-hakuho-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "misaka-hakuho-peach-cultivated-area",
+      "title": "みさか白鳳(桃)の栽培面積",
+      "href": "/ranking/misaka-hakuho-peach-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:miscellaneous-group-consumption-expenditure",
@@ -6528,6 +6768,22 @@
       "title": "住まいと事業所を兼ねる建物の着工床面積",
       "href": "/ranking/mixed-use-residential-floor-area-starts",
       "published": true
+    },
+    {
+      "id": "ranking:miyagawa-wase-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "miyagawa-wase-satsuma-mandarin-cultivated-area",
+      "title": "宮川早生(みかん)の栽培面積",
+      "href": "/ranking/miyagawa-wase-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:miyamoto-wase-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "miyamoto-wase-satsuma-mandarin-cultivated-area",
+      "title": "宮本早生(みかん)の栽培面積",
+      "href": "/ranking/miyamoto-wase-satsuma-mandarin-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:mizuna-harvest-volume",
@@ -7602,6 +7858,14 @@
       "published": true
     },
     {
+      "id": "ranking:moriwase-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "moriwase-chestnut-cultivated-area",
+      "title": "森早生(栗)の栽培面積",
+      "href": "/ranking/moriwase-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:morning-coat-rental-fee",
       "kind": "ranking",
       "key": "morning-coat-rental-fee",
@@ -7850,6 +8114,30 @@
       "published": true
     },
     {
+      "id": "ranking:mountain-burdock-harvest-volume",
+      "kind": "ranking",
+      "key": "mountain-burdock-harvest-volume",
+      "title": "山ごぼうの収穫量",
+      "href": "/ranking/mountain-burdock-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:mountain-burdock-planted-area",
+      "kind": "ranking",
+      "key": "mountain-burdock-planted-area",
+      "title": "山ごぼうの作付面積",
+      "href": "/ranking/mountain-burdock-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:mountain-burdock-shipment-volume",
+      "kind": "ranking",
+      "key": "mountain-burdock-shipment-volume",
+      "title": "山ごぼうの出荷量",
+      "href": "/ranking/mountain-burdock-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:mountain-foot-terrain-rural-settlement-share",
       "kind": "ranking",
       "key": "mountain-foot-terrain-rural-settlement-share",
@@ -7912,6 +8200,14 @@
       "title": "口中清涼剤の価格",
       "href": "/ranking/mouth-freshener-medicine-price",
       "published": true
+    },
+    {
+      "id": "ranking:movable-transfer-registration-notice-count",
+      "kind": "ranking",
+      "key": "movable-transfer-registration-notice-count",
+      "title": "動産譲渡登記の通知の件数",
+      "href": "/ranking/movable-transfer-registration-notice-count",
+      "published": false
     },
     {
       "id": "ranking:move-reason-child-education-rate",
@@ -8234,6 +8530,14 @@
       "published": true
     },
     {
+      "id": "ranking:mukitake-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "mukitake-mushroom-production-volume",
+      "title": "むきたけの生産量",
+      "href": "/ranking/mukitake-mushroom-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:multi-layer-managed-forest-area",
       "kind": "ranking",
       "key": "multi-layer-managed-forest-area",
@@ -8368,6 +8672,14 @@
       "title": "保健所と市区町村で働く常勤の保健師の数",
       "href": "/ranking/municipal-health-nurse-count",
       "published": true
+    },
+    {
+      "id": "ranking:municipal-housing-corporation-rent-fee",
+      "kind": "ranking",
+      "key": "municipal-housing-corporation-rent-fee",
+      "title": "市の住宅供給公社の家賃",
+      "href": "/ranking/municipal-housing-corporation-rent-fee",
+      "published": false
     },
     {
       "id": "ranking:municipal-intellectual-disability-consultations",
@@ -9264,6 +9576,22 @@
       "title": "みょうがの収穫量",
       "href": "/ranking/myoga-harvest-volume",
       "published": true
+    },
+    {
+      "id": "ranking:myoga-planted-area",
+      "kind": "ranking",
+      "key": "myoga-planted-area",
+      "title": "みょうがの作付面積",
+      "href": "/ranking/myoga-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:myoga-shipment-volume",
+      "kind": "ranking",
+      "key": "myoga-shipment-volume",
+      "title": "みょうがの出荷量",
+      "href": "/ranking/myoga-shipment-volume",
+      "published": false
     }
   ]
 }

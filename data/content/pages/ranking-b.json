@@ -194,6 +194,14 @@
       "published": true
     },
     {
+      "id": "ranking:bailing-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "bailing-mushroom-production-volume",
+      "title": "バイリングの生産量",
+      "href": "/ranking/bailing-mushroom-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:baked-fried-seafood-snack-production",
       "kind": "ranking",
       "key": "baked-fried-seafood-snack-production",
@@ -352,6 +360,14 @@
       "title": "たけのこの生産量",
       "href": "/ranking/bamboo-shoot-production",
       "published": true
+    },
+    {
+      "id": "ranking:bamboo-shoot-shipment-volume",
+      "kind": "ranking",
+      "key": "bamboo-shoot-shipment-volume",
+      "title": "たけのこの出荷量",
+      "href": "/ranking/bamboo-shoot-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:bamboo-shoot-wholesale-market-shipment-volume",
@@ -1250,6 +1266,14 @@
       "published": true
     },
     {
+      "id": "ranking:beef-breeding-bull-insured-count",
+      "kind": "ranking",
+      "key": "beef-breeding-bull-insured-count",
+      "title": "共済に入った肉牛の種雄牛の頭数",
+      "href": "/ranking/beef-breeding-bull-insured-count",
+      "published": false
+    },
+    {
       "id": "ranking:beef-breeding-cow-count",
       "kind": "ranking",
       "key": "beef-breeding-cow-count",
@@ -1792,6 +1816,30 @@
       "title": "良性腫瘍などの患者数",
       "href": "/ranking/benign-tumor-patient-count",
       "published": true
+    },
+    {
+      "id": "ranking:beniizu-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "beniizu-grape-cultivated-area",
+      "title": "紅伊豆(ぶどう)の栽培面積",
+      "href": "/ranking/beniizu-grape-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:benisayaka-cherry-cultivated-area",
+      "kind": "ranking",
+      "key": "benisayaka-cherry-cultivated-area",
+      "title": "紅さやか(さくらんぼ)の栽培面積",
+      "href": "/ranking/benisayaka-cherry-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:benishuho-cherry-cultivated-area",
+      "kind": "ranking",
+      "key": "benishuho-cherry-cultivated-area",
+      "title": "紅秀峰(さくらんぼ)の栽培面積",
+      "href": "/ranking/benishuho-cherry-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:bento-consumption-expenditure",
@@ -2386,6 +2434,14 @@
       "published": true
     },
     {
+      "id": "ranking:black-beat-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "black-beat-grape-cultivated-area",
+      "title": "ブラックビート(ぶどう)の栽培面積",
+      "href": "/ranking/black-beat-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:black-charcoal-entity-count",
       "kind": "ranking",
       "key": "black-charcoal-entity-count",
@@ -2416,6 +2472,14 @@
       "title": "黒炭を作る人の数",
       "href": "/ranking/black-charcoal-worker-count",
       "published": true
+    },
+    {
+      "id": "ranking:black-olympia-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "black-olympia-grape-cultivated-area",
+      "title": "ブラックオリンピア(ぶどう)の栽培面積",
+      "href": "/ranking/black-olympia-grape-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:black-sea-bream-fishery-output-value",
@@ -3834,6 +3898,14 @@
       "published": true
     },
     {
+      "id": "ranking:breeding-stallion-insured-count",
+      "kind": "ranking",
+      "key": "breeding-stallion-insured-count",
+      "title": "共済に入った種雄馬の頭数",
+      "href": "/ranking/breeding-stallion-insured-count",
+      "published": false
+    },
+    {
       "id": "ranking:brewery-industry-workers",
       "kind": "ranking",
       "key": "brewery-industry-workers",
@@ -4050,6 +4122,22 @@
       "published": true
     },
     {
+      "id": "ranking:broiler-chick-hatched-count",
+      "kind": "ranking",
+      "key": "broiler-chick-hatched-count",
+      "title": "肉用(ブロイラー)のひなのふ化羽数",
+      "href": "/ranking/broiler-chick-hatched-count",
+      "published": false
+    },
+    {
+      "id": "ranking:broiler-chick-placed-count",
+      "kind": "ranking",
+      "key": "broiler-chick-placed-count",
+      "title": "肉用(ブロイラー)のひなのえ付け羽数",
+      "href": "/ranking/broiler-chick-placed-count",
+      "published": false
+    },
+    {
       "id": "ranking:broiler-count",
       "kind": "ranking",
       "key": "broiler-count",
@@ -4194,12 +4282,60 @@
       "published": true
     },
     {
+      "id": "ranking:brussels-sprout-harvest-volume",
+      "kind": "ranking",
+      "key": "brussels-sprout-harvest-volume",
+      "title": "芽キャベツの収穫量",
+      "href": "/ranking/brussels-sprout-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:brussels-sprout-shipment-volume",
+      "kind": "ranking",
+      "key": "brussels-sprout-shipment-volume",
+      "title": "芽キャベツの出荷量",
+      "href": "/ranking/brussels-sprout-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:buckwheat-farm-entity-count",
       "kind": "ranking",
       "key": "buckwheat-farm-entity-count",
       "title": "そばを作る農業経営体の数",
       "href": "/ranking/buckwheat-farm-entity-count",
       "published": true
+    },
+    {
+      "id": "ranking:buckwheat-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "buckwheat-mutual-aid-coverage-rate",
+      "title": "そばの共済の加入率(面積)",
+      "href": "/ranking/buckwheat-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:buckwheat-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "buckwheat-mutual-aid-insured-area",
+      "title": "そばの共済に加入する畑の面積",
+      "href": "/ranking/buckwheat-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:buckwheat-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "buckwheat-mutual-aid-insured-farm-count",
+      "title": "そばの共済に加入する農家の数",
+      "href": "/ranking/buckwheat-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:buckwheat-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "buckwheat-mutual-aid-payout-amount",
+      "title": "そばの共済で支払われた共済金",
+      "href": "/ranking/buckwheat-mutual-aid-payout-amount",
+      "published": false
     },
     {
       "id": "ranking:buddhist-believers-count",
@@ -4906,6 +5042,14 @@
       "published": true
     },
     {
+      "id": "ranking:bunaharitake-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "bunaharitake-mushroom-production-volume",
+      "title": "ぶなはりたけの生産量",
+      "href": "/ranking/bunaharitake-mushroom-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:bunashimeji-producer-count",
       "kind": "ranking",
       "key": "bunashimeji-producer-count",
@@ -5456,6 +5600,30 @@
       "title": "ふきの市場出荷量",
       "href": "/ranking/butterbur-wholesale-market-shipment-volume",
       "published": true
+    },
+    {
+      "id": "ranking:button-mushroom-harvest-volume",
+      "kind": "ranking",
+      "key": "button-mushroom-harvest-volume",
+      "title": "マッシュルームの収穫量",
+      "href": "/ranking/button-mushroom-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:button-mushroom-planted-area",
+      "kind": "ranking",
+      "key": "button-mushroom-planted-area",
+      "title": "マッシュルームの作付面積",
+      "href": "/ranking/button-mushroom-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:button-mushroom-shipment-volume",
+      "kind": "ranking",
+      "key": "button-mushroom-shipment-volume",
+      "title": "マッシュルームの出荷量",
+      "href": "/ranking/button-mushroom-shipment-volume",
+      "published": false
     }
   ]
 }

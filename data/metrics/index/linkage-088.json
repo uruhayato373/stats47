@@ -3534,6 +3534,74 @@
       "themes": []
     },
     {
+      "metricKey": "factory-location-furniture-count",
+      "pageId": null,
+      "title": "家具・装備品の工場が立地した件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411456",
+          "filters": {
+            "cdTab": "100",
+            "cdCat01": "0430"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411456",
+          "cdCat01": "0430",
+          "cdTab": "100"
+        },
+        "derived": false,
+        "configHash": "2e5c806b88788066"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:factory-location-furniture-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "factory-location-non-ferrous-metal-count",
+      "pageId": null,
+      "title": "非鉄金属の工場が立地した件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003411456",
+          "filters": {
+            "cdTab": "100",
+            "cdCat01": "1130"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003411456",
+          "cdCat01": "1130",
+          "cdTab": "100"
+        },
+        "derived": false,
+        "configHash": "9d2db209aa20518c"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:factory-location-non-ferrous-metal-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "factory-relocation-location-count",
       "pageId": "ranking:factory-relocation-location-count",
       "title": "移転にともなう工場立地の件数",
@@ -5929,6 +5997,482 @@
       "themes": []
     },
     {
+      "metricKey": "hospital-bed-increase-count",
+      "pageId": null,
+      "title": "1年間に増えた病院の病床数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0004048431",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004024831",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004012008",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002013773",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002013852",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003421841",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2019
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003404697",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2018
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003296001",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001455720",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2016
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003155520",
+          "filters": {
+            "cdTab": "49",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2015
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003124672",
+          "filters": {
+            "cdTab": "48",
+            "cdCat02": "1",
+            "cdCat03": "1"
+          },
+          "years": [
+            2014
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003104531",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2013
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003092773",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2012
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003078908",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003069749",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003027734",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003027649",
+          "filters": {
+            "cdTab": "48",
+            "cdCat01": "1",
+            "cdCat02": "1"
+          },
+          "years": [
+            2008
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0004048431",
+          "cdCat01": "1",
+          "cdCat02": "1",
+          "cdTab": "49"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "cat03",
+            "scheme": "name"
+          },
+          "supplements": [
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0004024831",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0004012008",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002013773",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0002013852",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2019
+              ],
+              "estatParams": {
+                "statsDataId": "0003421841",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2018
+              ],
+              "estatParams": {
+                "statsDataId": "0003404697",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0003296001",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0001455720",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2015
+              ],
+              "estatParams": {
+                "statsDataId": "0003155520",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "49"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2014
+              ],
+              "estatParams": {
+                "statsDataId": "0003124672",
+                "cdCat02": "1",
+                "cdCat03": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2013
+              ],
+              "estatParams": {
+                "statsDataId": "0003104531",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003092773",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003078908",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003069749",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003027734",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003027649",
+                "cdCat01": "1",
+                "cdCat02": "1",
+                "cdTab": "48"
+              },
+              "areaAxis": {
+                "axis": "cat03",
+                "scheme": "name"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "77fb9e8448fc362f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:hospital-bed-increase-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "housing-expense-municipal",
       "pageId": "ranking:housing-expense-municipal",
       "title": "住宅費",
@@ -6557,6 +7101,26 @@
             "cdCat01": "130",
             "cdCat02": "0490"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022169",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2006
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003022362",
+          "filters": {
+            "cdCat01": "002"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -6566,8 +7130,30 @@
           "cdCat01": "130",
           "cdCat02": "0490"
         },
-        "derived": false,
-        "configHash": "ca1200aa3902a8c5"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2006
+              ],
+              "estatParams": {
+                "statsDataId": "0003022169",
+                "cdCat01": "002"
+              }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003022362",
+                "cdCat01": "002"
+              }
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "83b499b535b2899e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7584,6 +8170,46 @@
       "themes": [
         "climate"
       ]
+    },
+    {
+      "metricKey": "minor-business-registration-count",
+      "pageId": null,
+      "title": "未成年者が商売をするための登記の件数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003206234",
+          "filters": {
+            "cdTab": "100",
+            "cdCat01": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003206234",
+          "cdCat01": "120",
+          "cdTab": "100"
+        },
+        "ops": {
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "bureau"
+          }
+        },
+        "derived": true,
+        "configHash": "8fb77813a91eb0e8"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:minor-business-registration-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
     },
     {
       "metricKey": "miso-consumption-quantity",

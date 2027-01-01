@@ -221,6 +221,10 @@
                   "valueScale": {
                     "type": "number"
                   },
+                  "zeroAsMissing": {
+                    "type": "boolean",
+                    "const": true
+                  },
                   "sampleCount": {
                     "type": "object",
                     "properties": {

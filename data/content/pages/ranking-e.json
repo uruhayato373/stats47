@@ -242,6 +242,30 @@
       "published": true
     },
     {
+      "id": "ranking:edible-chrysanthemum-harvest-volume",
+      "kind": "ranking",
+      "key": "edible-chrysanthemum-harvest-volume",
+      "title": "食用ぎくの収穫量",
+      "href": "/ranking/edible-chrysanthemum-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-chrysanthemum-planted-area",
+      "kind": "ranking",
+      "key": "edible-chrysanthemum-planted-area",
+      "title": "食用ぎくの作付面積",
+      "href": "/ranking/edible-chrysanthemum-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:edible-chrysanthemum-shipment-volume",
+      "kind": "ranking",
+      "key": "edible-chrysanthemum-shipment-volume",
+      "title": "食用ぎくの出荷量",
+      "href": "/ranking/edible-chrysanthemum-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:education-administration-expenditure-per-capita",
       "kind": "ranking",
       "key": "education-administration-expenditure-per-capita",
@@ -6488,6 +6512,30 @@
       "title": "砂防施設の維持補修費",
       "href": "/ranking/erosion-control-maintenance-expense-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:esharetto-harvest-volume",
+      "kind": "ranking",
+      "key": "esharetto-harvest-volume",
+      "title": "エシャレットの収穫量",
+      "href": "/ranking/esharetto-harvest-volume",
+      "published": false
+    },
+    {
+      "id": "ranking:esharetto-planted-area",
+      "kind": "ranking",
+      "key": "esharetto-planted-area",
+      "title": "エシャレットの作付面積",
+      "href": "/ranking/esharetto-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:esharetto-shipment-volume",
+      "kind": "ranking",
+      "key": "esharetto-shipment-volume",
+      "title": "エシャレットの出荷量",
+      "href": "/ranking/esharetto-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:esophageal-cancer-death-count",

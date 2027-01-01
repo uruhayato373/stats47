@@ -106,6 +106,14 @@
       "published": true
     },
     {
+      "id": "ranking:cable-broadcasting-company-headquarters-count",
+      "kind": "ranking",
+      "key": "cable-broadcasting-company-headquarters-count",
+      "title": "有線放送業の本社企業数",
+      "href": "/ranking/cable-broadcasting-company-headquarters-count",
+      "published": false
+    },
+    {
       "id": "ranking:cable-broadcasting-employee-count",
       "kind": "ranking",
       "key": "cable-broadcasting-employee-count",
@@ -344,6 +352,14 @@
       "title": "カルピスの価格",
       "href": "/ranking/calpis-drink-price",
       "published": true
+    },
+    {
+      "id": "ranking:camellia-oil-production-volume",
+      "kind": "ranking",
+      "key": "camellia-oil-production-volume",
+      "title": "つばき油の生産量",
+      "href": "/ranking/camellia-oil-production-volume",
+      "published": false
     },
     {
       "id": "ranking:camembert-cheese-imported-former-spec-price",
@@ -1288,6 +1304,14 @@
       "title": "カーネーション(切り花)を栽培する農家の数",
       "href": "/ranking/carnation-cut-flower-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:carnation-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "carnation-cut-flower-output-value",
+      "title": "カーネーション(切り花)の産出額",
+      "href": "/ranking/carnation-cut-flower-output-value",
+      "published": false
     },
     {
       "id": "ranking:carnation-cut-flower-shipment",
@@ -3338,6 +3362,38 @@
       "published": true
     },
     {
+      "id": "ranking:chestnut-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "chestnut-mutual-aid-coverage-rate",
+      "title": "くりの果樹共済の加入率(面積)",
+      "href": "/ranking/chestnut-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:chestnut-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "chestnut-mutual-aid-insured-area",
+      "title": "くりの果樹共済に加入する園地の面積",
+      "href": "/ranking/chestnut-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:chestnut-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "chestnut-mutual-aid-insured-farm-count",
+      "title": "くりの果樹共済に加入する農家の数",
+      "href": "/ranking/chestnut-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:chestnut-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "chestnut-mutual-aid-payout-amount",
+      "title": "くりの果樹共済で支払われた共済金",
+      "href": "/ranking/chestnut-mutual-aid-payout-amount",
+      "published": false
+    },
+    {
       "id": "ranking:chestnut-orchard-area",
       "kind": "ranking",
       "key": "chestnut-orchard-area",
@@ -5234,6 +5290,22 @@
       "published": true
     },
     {
+      "id": "ranking:chili-pepper-planted-area",
+      "kind": "ranking",
+      "key": "chili-pepper-planted-area",
+      "title": "辛いとうがらしの作付面積",
+      "href": "/ranking/chili-pepper-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:chili-pepper-shipment-volume",
+      "kind": "ranking",
+      "key": "chili-pepper-shipment-volume",
+      "title": "辛いとうがらしの出荷量",
+      "href": "/ranking/chili-pepper-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:chilled-gyoza-price",
       "kind": "ranking",
       "key": "chilled-gyoza-price",
@@ -5458,6 +5530,14 @@
       "published": true
     },
     {
+      "id": "ranking:chiyohime-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "chiyohime-peach-cultivated-area",
+      "title": "ちよひめ(桃)の栽培面積",
+      "href": "/ranking/chiyohime-peach-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:chocolate-consumption-expenditure",
       "kind": "ranking",
       "key": "chocolate-consumption-expenditure",
@@ -5488,6 +5568,14 @@
       "title": "チョコレート菓子消費支出額",
       "href": "/ranking/chocolate-snack-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:chojuro-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "chojuro-japanese-pear-cultivated-area",
+      "title": "長十郎(日本なし)の栽培面積",
+      "href": "/ranking/chojuro-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:christian-believers-count",
@@ -5632,6 +5720,14 @@
       "title": "チューハイの価格",
       "href": "/ranking/chuhai-price",
       "published": true
+    },
+    {
+      "id": "ranking:chum-salmon-catch",
+      "kind": "ranking",
+      "key": "chum-salmon-catch",
+      "title": "しろざけの漁獲量",
+      "href": "/ranking/chum-salmon-catch",
+      "published": false
     },
     {
       "id": "ranking:church-count",
@@ -6114,6 +6210,14 @@
       "published": true
     },
     {
+      "id": "ranking:claim-transfer-registration-notice-count",
+      "kind": "ranking",
+      "key": "claim-transfer-registration-notice-count",
+      "title": "債権譲渡登記の通知の件数",
+      "href": "/ranking/claim-transfer-registration-notice-count",
+      "published": false
+    },
+    {
       "id": "ranking:clam-consumption-expenditure",
       "kind": "ranking",
       "key": "clam-consumption-expenditure",
@@ -6498,6 +6602,14 @@
       "published": true
     },
     {
+      "id": "ranking:clinic-dental-chair-facility-count",
+      "kind": "ranking",
+      "key": "clinic-dental-chair-facility-count",
+      "title": "歯科の診療台がある一般診療所の数",
+      "href": "/ranking/clinic-dental-chair-facility-count",
+      "published": false
+    },
+    {
       "id": "ranking:clinic-dialysis-machine-count",
       "kind": "ranking",
       "key": "clinic-dialysis-machine-count",
@@ -6640,6 +6752,14 @@
       "title": "診療所で働く柔道整復師の数",
       "href": "/ranking/clinic-judo-therapist-count",
       "published": true
+    },
+    {
+      "id": "ranking:clinic-long-closed-count",
+      "kind": "ranking",
+      "key": "clinic-long-closed-count",
+      "title": "1年以上休診している一般診療所の数",
+      "href": "/ranking/clinic-long-closed-count",
+      "published": false
     },
     {
       "id": "ranking:clinic-malignant-tumor-surgery-count",
@@ -6874,6 +6994,22 @@
       "published": true
     },
     {
+      "id": "ranking:clinic-radiotherapy-facility-count",
+      "kind": "ranking",
+      "key": "clinic-radiotherapy-facility-count",
+      "title": "放射線治療を行う一般診療所の数",
+      "href": "/ranking/clinic-radiotherapy-facility-count",
+      "published": false
+    },
+    {
+      "id": "ranking:clinic-radiotherapy-patient-count",
+      "kind": "ranking",
+      "key": "clinic-radiotherapy-patient-count",
+      "title": "一般診療所で放射線治療を受けた人の数",
+      "href": "/ranking/clinic-radiotherapy-patient-count",
+      "published": false
+    },
+    {
       "id": "ranking:clinic-registered-dietitian-count",
       "kind": "ranking",
       "key": "clinic-registered-dietitian-count",
@@ -6944,6 +7080,14 @@
       "title": "日曜の午前に診療する診療所の割合",
       "href": "/ranking/clinic-sunday-morning-open-rate",
       "published": true
+    },
+    {
+      "id": "ranking:clinic-suspended-count",
+      "kind": "ranking",
+      "key": "clinic-suspended-count",
+      "title": "休止している一般診療所の数",
+      "href": "/ranking/clinic-suspended-count",
+      "published": false
     },
     {
       "id": "ranking:clinic-teleradiology-rate",
@@ -7586,6 +7730,22 @@
       "published": true
     },
     {
+      "id": "ranking:coke-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "coke-manufacturing-employee-count",
+      "title": "コークス製造業の従業者数",
+      "href": "/ranking/coke-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:coke-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "coke-manufacturing-establishment-count",
+      "title": "コークス製造業の事業所数",
+      "href": "/ranking/coke-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:coke-seaborne-cargo",
       "kind": "ranking",
       "key": "coke-seaborne-cargo",
@@ -8080,6 +8240,22 @@
       "title": "行政委員や非常勤職員などの報酬総額",
       "href": "/ranking/committee-member-remuneration-prefecture",
       "published": true
+    },
+    {
+      "id": "ranking:commodity-futures-trading-employee-count",
+      "kind": "ranking",
+      "key": "commodity-futures-trading-employee-count",
+      "title": "商品先物取引業と商品投資顧問業の従業者数",
+      "href": "/ranking/commodity-futures-trading-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:commodity-futures-trading-establishment-count",
+      "kind": "ranking",
+      "key": "commodity-futures-trading-establishment-count",
+      "title": "商品先物取引業と商品投資顧問業の事業所数",
+      "href": "/ranking/commodity-futures-trading-establishment-count",
+      "published": false
     },
     {
       "id": "ranking:commodity-inspection-revenue",
@@ -11074,6 +11250,14 @@
       "published": true
     },
     {
+      "id": "ranking:construction-machinery-registration-count",
+      "kind": "ranking",
+      "key": "construction-machinery-registration-count",
+      "title": "建設機械の登記の件数",
+      "href": "/ranking/construction-machinery-registration-count",
+      "published": false
+    },
+    {
       "id": "ranking:construction-machinery-repair-sales",
       "kind": "ranking",
       "key": "construction-machinery-repair-sales",
@@ -13314,6 +13498,14 @@
       "published": true
     },
     {
+      "id": "ranking:cosmetics-production-value",
+      "kind": "ranking",
+      "key": "cosmetics-production-value",
+      "title": "化粧品の生産額",
+      "href": "/ranking/cosmetics-production-value",
+      "published": false
+    },
+    {
       "id": "ranking:cosmetics-retail-goods-seller-count",
       "kind": "ranking",
       "key": "cosmetics-retail-goods-seller-count",
@@ -14298,6 +14490,22 @@
       "published": false
     },
     {
+      "id": "ranking:crude-oil-natural-gas-mining-employee-count",
+      "kind": "ranking",
+      "key": "crude-oil-natural-gas-mining-employee-count",
+      "title": "原油・天然ガス鉱業の従業者数",
+      "href": "/ranking/crude-oil-natural-gas-mining-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:crude-oil-natural-gas-mining-establishment-count",
+      "kind": "ranking",
+      "key": "crude-oil-natural-gas-mining-establishment-count",
+      "title": "原油・天然ガス鉱業の事業所数",
+      "href": "/ranking/crude-oil-natural-gas-mining-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:crude-oil-wholesale-goods-sales",
       "kind": "ranking",
       "key": "crude-oil-wholesale-goods-sales",
@@ -14610,6 +14818,14 @@
       "published": true
     },
     {
+      "id": "ranking:cultivated-taranome-planted-area",
+      "kind": "ranking",
+      "key": "cultivated-taranome-planted-area",
+      "title": "栽培たらのめの作付面積",
+      "href": "/ranking/cultivated-taranome-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:cultivated-taranome-production",
       "kind": "ranking",
       "key": "cultivated-taranome-production",
@@ -14618,12 +14834,28 @@
       "published": true
     },
     {
+      "id": "ranking:cultivated-taranome-shipment-volume",
+      "kind": "ranking",
+      "key": "cultivated-taranome-shipment-volume",
+      "title": "栽培たらのめの出荷量",
+      "href": "/ranking/cultivated-taranome-shipment-volume",
+      "published": false
+    },
+    {
       "id": "ranking:cultivated-warabi-production",
       "kind": "ranking",
       "key": "cultivated-warabi-production",
       "title": "栽培わらびの生産量",
       "href": "/ranking/cultivated-warabi-production",
       "published": true
+    },
+    {
+      "id": "ranking:cultivated-warabi-shipment-volume",
+      "kind": "ranking",
+      "key": "cultivated-warabi-shipment-volume",
+      "title": "栽培わらびの出荷量",
+      "href": "/ranking/cultivated-warabi-shipment-volume",
+      "published": false
     },
     {
       "id": "ranking:cultivation-physiology-researcher-count",
@@ -15112,6 +15344,14 @@
       "title": "生け花などに使う切り葉を栽培する農家の数",
       "href": "/ranking/cut-foliage-grower-count",
       "published": true
+    },
+    {
+      "id": "ranking:cut-foliage-output-value",
+      "kind": "ranking",
+      "key": "cut-foliage-output-value",
+      "title": "切り葉の産出額",
+      "href": "/ranking/cut-foliage-output-value",
+      "published": false
     },
     {
       "id": "ranking:cut-foliage-shipment",

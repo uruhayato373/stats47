@@ -114,6 +114,30 @@
       "published": false
     },
     {
+      "id": "ranking:taguchi-wase-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "taguchi-wase-satsuma-mandarin-cultivated-area",
+      "title": "田口早生(みかん)の栽培面積",
+      "href": "/ranking/taguchi-wase-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:taiyo-japanese-plum-cultivated-area",
+      "kind": "ranking",
+      "key": "taiyo-japanese-plum-cultivated-area",
+      "title": "太陽(すもも)の栽培面積",
+      "href": "/ranking/taiyo-japanese-plum-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:takasago-cherry-cultivated-area",
+      "kind": "ranking",
+      "key": "takasago-cherry-cultivated-area",
+      "title": "高砂(さくらんぼ)の栽培面積",
+      "href": "/ranking/takasago-cherry-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:takeout-delivery-food-employee-count",
       "kind": "ranking",
       "key": "takeout-delivery-food-employee-count",
@@ -170,6 +194,22 @@
       "published": true
     },
     {
+      "id": "ranking:tamba-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "tamba-chestnut-cultivated-area",
+      "title": "丹波(栗)の栽培面積",
+      "href": "/ranking/tamba-chestnut-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tamogitake-mushroom-production-volume",
+      "kind": "ranking",
+      "key": "tamogitake-mushroom-production-volume",
+      "title": "たもぎたけの生産量",
+      "href": "/ranking/tamogitake-mushroom-production-volume",
+      "published": false
+    },
+    {
       "id": "ranking:tamogitake-producer-count",
       "kind": "ranking",
       "key": "tamogitake-producer-count",
@@ -178,11 +218,35 @@
       "published": false
     },
     {
+      "id": "ranking:tanned-leather-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "tanned-leather-manufacturing-employee-count",
+      "title": "なめし革製造業の従業者数",
+      "href": "/ranking/tanned-leather-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:tanned-leather-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "tanned-leather-manufacturing-establishment-count",
+      "title": "なめし革製造業の事業所数",
+      "href": "/ranking/tanned-leather-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:tanned-leather-wholesale-goods-seller-count",
       "kind": "ranking",
       "key": "tanned-leather-wholesale-goods-seller-count",
       "title": "なめし革を扱う卸売事業所の数",
       "href": "/ranking/tanned-leather-wholesale-goods-seller-count",
+      "published": false
+    },
+    {
+      "id": "ranking:tanzawa-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "tanzawa-chestnut-cultivated-area",
+      "title": "丹沢(栗)の栽培面積",
+      "href": "/ranking/tanzawa-chestnut-cultivated-area",
       "published": false
     },
     {
@@ -783,6 +847,38 @@
       "key": "tea-leaves-coffee-beans-retail-item-sales",
       "title": "茶葉・コーヒー豆などの小売販売額",
       "href": "/ranking/tea-leaves-coffee-beans-retail-item-sales",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "tea-mutual-aid-coverage-rate",
+      "title": "お茶の共済の加入率(面積)",
+      "href": "/ranking/tea-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "tea-mutual-aid-insured-area",
+      "title": "お茶の共済に加入する畑の面積",
+      "href": "/ranking/tea-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "tea-mutual-aid-insured-farm-count",
+      "title": "お茶の共済に加入する農家の数",
+      "href": "/ranking/tea-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:tea-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "tea-mutual-aid-payout-amount",
+      "title": "お茶の共済で支払われた共済金",
+      "href": "/ranking/tea-mutual-aid-payout-amount",
       "published": false
     },
     {
@@ -3146,6 +3242,22 @@
       "published": false
     },
     {
+      "id": "ranking:tire-tube-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "tire-tube-manufacturing-employee-count",
+      "title": "タイヤ・チューブ製造業の従業者数",
+      "href": "/ranking/tire-tube-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:tire-tube-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "tire-tube-manufacturing-establishment-count",
+      "title": "タイヤ・チューブ製造業の事業所数",
+      "href": "/ranking/tire-tube-manufacturing-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:tissue-paper-consumption-expenditure",
       "kind": "ranking",
       "key": "tissue-paper-consumption-expenditure",
@@ -3183,6 +3295,22 @@
       "key": "tobacco-leaf-planted-area",
       "title": "葉たばこの作付面積",
       "href": "/ranking/tobacco-leaf-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:tobacco-manufacturing-employee-count",
+      "kind": "ranking",
+      "key": "tobacco-manufacturing-employee-count",
+      "title": "たばこ製造業の従業者数",
+      "href": "/ranking/tobacco-manufacturing-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:tobacco-manufacturing-establishment-count",
+      "kind": "ranking",
+      "key": "tobacco-manufacturing-establishment-count",
+      "title": "たばこ製造業の事業所数",
+      "href": "/ranking/tobacco-manufacturing-establishment-count",
       "published": false
     },
     {
@@ -3247,6 +3375,14 @@
       "key": "tobacco-wholesale-workers",
       "title": "たばこの卸売事業所で働く人の数",
       "href": "/ranking/tobacco-wholesale-workers",
+      "published": false
+    },
+    {
+      "id": "ranking:todo-fir-planted-forest-area",
+      "kind": "ranking",
+      "key": "todo-fir-planted-forest-area",
+      "title": "トドマツの人工林面積",
+      "href": "/ranking/todo-fir-planted-forest-area",
       "published": false
     },
     {
@@ -6122,6 +6258,14 @@
       "published": true
     },
     {
+      "id": "ranking:trout-egg-sales-count",
+      "kind": "ranking",
+      "key": "trout-egg-sales-count",
+      "title": "ます類の卵の販売量",
+      "href": "/ranking/trout-egg-sales-count",
+      "published": false
+    },
+    {
       "id": "ranking:trout-fry-sales-count",
       "kind": "ranking",
       "key": "trout-fry-sales-count",
@@ -6162,6 +6306,22 @@
       "published": false
     },
     {
+      "id": "ranking:trust-business-employee-count",
+      "kind": "ranking",
+      "key": "trust-business-employee-count",
+      "title": "信託業の従業者数",
+      "href": "/ranking/trust-business-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:trust-business-establishment-count",
+      "kind": "ranking",
+      "key": "trust-business-establishment-count",
+      "title": "信託業の事業所数",
+      "href": "/ranking/trust-business-establishment-count",
+      "published": false
+    },
+    {
       "id": "ranking:trusted-app-market-only-user-rate",
       "kind": "ranking",
       "key": "trusted-app-market-only-user-rate",
@@ -6175,6 +6335,14 @@
       "key": "tsugaru-apple-price",
       "title": "つがる（りんご）の価格",
       "href": "/ranking/tsugaru-apple-price",
+      "published": false
+    },
+    {
+      "id": "ranking:tsukuba-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "tsukuba-chestnut-cultivated-area",
+      "title": "筑波(栗)の栽培面積",
+      "href": "/ranking/tsukuba-chestnut-cultivated-area",
       "published": false
     },
     {
@@ -6338,6 +6506,22 @@
       "published": false
     },
     {
+      "id": "ranking:turf-output-value",
+      "kind": "ranking",
+      "key": "turf-output-value",
+      "title": "芝の産出額",
+      "href": "/ranking/turf-output-value",
+      "published": false
+    },
+    {
+      "id": "ranking:turf-planted-area",
+      "kind": "ranking",
+      "key": "turf-planted-area",
+      "title": "芝の作付面積",
+      "href": "/ranking/turf-planted-area",
+      "published": false
+    },
+    {
       "id": "ranking:turnip-harvest-volume",
       "kind": "ranking",
       "key": "turnip-harvest-volume",
@@ -6431,6 +6615,14 @@
       "key": "tv-program-info-interest-household-rate",
       "title": "視聴中の番組の関連情報を取得したい世帯の割合",
       "href": "/ranking/tv-program-info-interest-household-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:tv-radio-program-production-company-headquarters-count",
+      "kind": "ranking",
+      "key": "tv-radio-program-production-company-headquarters-count",
+      "title": "テレビ・ラジオ番組制作業の本社企業数",
+      "href": "/ranking/tv-radio-program-production-company-headquarters-count",
       "published": false
     },
     {

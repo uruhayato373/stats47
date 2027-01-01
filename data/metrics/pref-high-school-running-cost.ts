@@ -14,6 +14,7 @@ export const prefHighSchoolRunningCost: MetricConfig = {
     "statsDataId": "0003173120",
     "cdTab": "178000",
     "cdCat03": "100",
+    "zeroAsMissing": true,
     "displayName": "地方財政状況調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003173120"
   },
@@ -21,7 +22,7 @@ export const prefHighSchoolRunningCost: MetricConfig = {
   "surveyId": "local-finance",
   "seriesEnd": {
     "lastYear": 2017,
-    "reason": "2010年度以降の表は値が0の県があり、47都道府県がそろわない"
+    "reason": "e-Stat のデータベースに、2017年度より後の県別の表が無い"
   },
   "entities": [
     "prefecture"

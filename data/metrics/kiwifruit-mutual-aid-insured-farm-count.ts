@@ -1,0 +1,62 @@
+import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
+import type { MetricConfig } from "../../packages/data-configs/src/types";
+
+export const kiwifruitMutualAidInsuredFarmCount: MetricConfig = {
+  "key": "kiwifruit-mutual-aid-insured-farm-count",
+  "title": "キウイフルーツの果樹共済に加入する農家の数",
+  "description": "キウイフルーツの収穫共済に加入した農家の実戸数。",
+  "note": "加入する農家がある県だけの値。果樹共済の収穫共済（果実の収穫量の減少に共済金を支払う農業の公的な保険）の集計。産年（収穫の年）ごとの値。",
+  "unit": "戸",
+  "category": "agriculture",
+  "source": {
+    "kind": "estat",
+    "statsDataId": "0003364041",
+    "cdCat01": "130",
+    "cdCat02": "250",
+    "cdCat03": "100",
+    "displayName": "果樹共済統計表",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003364041"
+  },
+  "denominator": "none",
+  "surveyId": "fruit-tree-mutual-aid-statistics",
+  "supplementalSources": [
+    {
+      "years": [
+        2016
+      ],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003364041",
+        "cdCat01": "130",
+        "cdCat02": "250",
+        "cdCat03": "100",
+        "displayName": "果樹共済統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003364041"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    }
+  ],
+  "entities": [
+    "prefecture"
+  ],
+  "years": {
+    "years": [
+      2016,
+      2017
+    ]
+  },
+  "yearFormat": "calendar",
+  "visualization": {
+    ...DEFAULT_METRIC_PRESENTATION,
+    "colorScheme": "interpolateGreens",
+    "colorSchemeType": "sequential",
+  },
+  "display": {
+    "conversionFactor": 1,
+    "decimalPlaces": 0
+  },
+  "calculation": {
+    "isCalculated": false
+  },
+  "isActive": true
+};

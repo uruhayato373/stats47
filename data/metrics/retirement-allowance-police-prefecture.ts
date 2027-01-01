@@ -13,6 +13,7 @@ export const retirementAllowancePolicePrefecture: MetricConfig = {
     "statsDataId": "0003131759",
     "cdTab": "840",
     "cdCat01": "50",
+    "zeroAsMissing": true,
     "displayName": "地方公務員給与実態調査",
     "url": "https://www.e-stat.go.jp/dbview?sid=0003131759"
   },
@@ -40,7 +41,7 @@ export const retirementAllowancePolicePrefecture: MetricConfig = {
   "surveyId": "local-public-employee-salary",
   "seriesEnd": {
     "lastYear": 2013,
-    "reason": "2013年の表は値が0の県があり、47都道府県がそろうのは2008年の調査まで"
+    "reason": "e-Stat のデータベースに、退職手当の県別の表は2013年の調査までしか無い"
   },
   "entities": [
     "prefecture"

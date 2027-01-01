@@ -25,7 +25,10 @@ export const persimmonNishimurawaseBearingTreeArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2003, 2004]},
+  "supplementalSources": [
+    {"years": [2005], "source": {"kind": "estat", "statsDataId": "0003022374", "cdCat01": "001", "displayName": "作物統計調査", "url": "https://www.e-stat.go.jp/dbview?sid=0003022374"}, "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"}
+  ],
+  "years": {"years": [2003, 2004, 2005]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

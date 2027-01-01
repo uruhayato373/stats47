@@ -265,6 +265,8 @@ export async function fetchEstatData(
   forceApi = false,
   /** 地域軸のコードをそのまま県のコードとして使うか。名前で県を決める areaAxis (axis: area) だけが false を渡す */
   usesAreaCodes = true,
+  /** 時間軸のコードを年に直さずに返す。コードと年の対応を自分で持つ束 (areaTables) だけが true を渡す */
+  keepsTimeCodes = false,
 ): Promise<EstatFetchResult> {
   if (config.tabCombination && config.tabCombination.length > 0) {
     return fetchEstatCombination(appId, config, config.tabCombination);
@@ -276,7 +278,7 @@ export async function fetchEstatData(
     return fetchEstatAxisSum(appId, config, config.axisSum);
   }
   if (config.areaTables) {
-    return fetchEstatAreaTables(config, config.areaTables, (statsDataId) => fetchEstatData(appId, { kind: "estat", statsDataId }));
+    return fetchEstatAreaTables(config, config.areaTables, (statsDataId, keepsTimeCodes) => fetchEstatData(appId, { kind: "estat", statsDataId }, false, true, keepsTimeCodes));
   }
   if (config.areaAxis) {
     return fetchEstatAreaAxis(appId, config, config.areaAxis);
@@ -397,6 +399,7 @@ export async function fetchEstatData(
     stat.TABLE_INF,
     config.statsDataId,
   );
+  if (keepsTimeCodes) return { values, raw, sources };
   const dated = resolveSerialTimeCodes(
     resolvePopulationYearTimeCodes(values, classObj),
     classObj,

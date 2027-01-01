@@ -5,7 +5,7 @@ export const frozenSardineProduction: MetricConfig = {
   "key": "frozen-sardine-production",
   "title": "冷凍いわしの生産量",
   "description": "生鮮冷凍水産物のうち、いわし類の生産量。",
-  "note": "県内の加工場で生産した量。値が公表されない県は載せていない。",
+  "note": "県内の加工場で生産した量。2020年から調べる県が減り、値のある県が少ない。値が公表されない県は載せていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -46,26 +46,74 @@ export const frozenSardineProduction: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003321443"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2020],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001901012",
+        "cdCat02": "005",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001901012"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [2021],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0001995543",
+        "cdCat02": "1056",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0001995543"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [2022],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002063717",
+        "cdCat02": "1056",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002063717"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
+    },
+    {
+      "years": [2024],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004047180",
+        "cdCat02": "1056",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産物流通調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004047180"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う"
     }
   ],
   "denominator": "none",
   "surveyId": "marine-products-distribution-survey",
-  "seriesEnd": {
-    "lastYear": 2019,
-    "reason": "e-Stat のデータベースの2020年の表は、多くの県の値が公表されず、値のある県が25に満たない"
-  },
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2014,
-      2015,
-      2016,
-      2017,
-      2019
-    ]
-  },
+  "years": {"years": [2014, 2015, 2016, 2017, 2019, 2020, 2021, 2022, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

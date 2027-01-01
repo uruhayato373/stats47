@@ -125,3 +125,11 @@ describe("resolvePopulationYearTimeCodes", () => {
     expect(resolvePopulationYearTimeCodes([{ "@time": "2015000000" }], undefined)).toEqual([{ "@time": "2015000000" }]);
   });
 });
+
+describe("resolveSerialTimeCodes の全年の合計", () => {
+  it("全部の年を足した「合計」の行は落とし、年の行は残す (大気汚染防止法施行状況調査)", () => {
+    const cls = [{ "@id": "time", CLASS: [{ "@code": "9000000000", "@name": "合計" }, { "@code": "2016100000", "@name": "2016年度" }] }];
+    const rows = [{ "@time": "9000000000" }, { "@time": "2016100000" }];
+    expect(resolveSerialTimeCodes(rows, cls, "0003363360").map((v) => v["@time"])).toEqual(["2016100000"]);
+  });
+});

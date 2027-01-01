@@ -602,6 +602,14 @@
       "published": true
     },
     {
+      "id": "ranking:santa-rosa-japanese-plum-cultivated-area",
+      "kind": "ranking",
+      "key": "santa-rosa-japanese-plum-cultivated-area",
+      "title": "サンタローザ(すもも)の栽培面積",
+      "href": "/ranking/santa-rosa-japanese-plum-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:sarcoidosis-recipient-count",
       "kind": "ranking",
       "key": "sarcoidosis-recipient-count",
@@ -674,6 +682,30 @@
       "published": true
     },
     {
+      "id": "ranking:satonishiki-cherry-cultivated-area",
+      "kind": "ranking",
+      "key": "satonishiki-cherry-cultivated-area",
+      "title": "佐藤錦(さくらんぼ)の栽培面積",
+      "href": "/ranking/satonishiki-cherry-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:satsuki-azalea-planted-area",
+      "kind": "ranking",
+      "key": "satsuki-azalea-planted-area",
+      "title": "サツキの作付面積",
+      "href": "/ranking/satsuki-azalea-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:satsuki-azalea-shipment-value",
+      "kind": "ranking",
+      "key": "satsuki-azalea-shipment-value",
+      "title": "サツキの出荷額",
+      "href": "/ranking/satsuki-azalea-shipment-value",
+      "published": false
+    },
+    {
       "id": "ranking:satsuma-age-price",
       "kind": "ranking",
       "key": "satsuma-age-price",
@@ -695,6 +727,38 @@
       "key": "satsuma-mandarin-farm-entity-count",
       "title": "温州みかんを栽培する農業経営体の数",
       "href": "/ranking/satsuma-mandarin-farm-entity-count",
+      "published": false
+    },
+    {
+      "id": "ranking:satsuma-mandarin-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "satsuma-mandarin-mutual-aid-coverage-rate",
+      "title": "みかんの果樹共済の加入率(面積)",
+      "href": "/ranking/satsuma-mandarin-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:satsuma-mandarin-mutual-aid-insured-area",
+      "kind": "ranking",
+      "key": "satsuma-mandarin-mutual-aid-insured-area",
+      "title": "みかんの果樹共済に加入する園地の面積",
+      "href": "/ranking/satsuma-mandarin-mutual-aid-insured-area",
+      "published": false
+    },
+    {
+      "id": "ranking:satsuma-mandarin-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "satsuma-mandarin-mutual-aid-insured-farm-count",
+      "title": "みかんの果樹共済に加入する農家の数",
+      "href": "/ranking/satsuma-mandarin-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:satsuma-mandarin-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "satsuma-mandarin-mutual-aid-payout-amount",
+      "title": "みかんの果樹共済で支払われた共済金",
+      "href": "/ranking/satsuma-mandarin-mutual-aid-payout-amount",
       "published": false
     },
     {
@@ -824,6 +888,38 @@
       "title": "調理パン消費支出額",
       "href": "/ranking/savory-bread-consumption-expenditure",
       "published": true
+    },
+    {
+      "id": "ranking:sawdust-boiler-count",
+      "kind": "ranking",
+      "key": "sawdust-boiler-count",
+      "title": "おが粉ボイラーの数",
+      "href": "/ranking/sawdust-boiler-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sawdust-charcoal-factory-count",
+      "kind": "ranking",
+      "key": "sawdust-charcoal-factory-count",
+      "title": "オガ炭の工場数",
+      "href": "/ranking/sawdust-charcoal-factory-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sawdust-charcoal-producer-count",
+      "kind": "ranking",
+      "key": "sawdust-charcoal-producer-count",
+      "title": "オガ炭の生産者数",
+      "href": "/ranking/sawdust-charcoal-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:sawdust-charcoal-production-volume",
+      "kind": "ranking",
+      "key": "sawdust-charcoal-production-volume",
+      "title": "オガ炭の生産量",
+      "href": "/ranking/sawdust-charcoal-production-volume",
+      "published": false
     },
     {
       "id": "ranking:sawdust-energy-use",
@@ -1423,6 +1519,14 @@
       "key": "school-affairs-support-system-adoption-rate-special-needs",
       "title": "校務支援システムの整備率",
       "href": "/ranking/school-affairs-support-system-adoption-rate-special-needs",
+      "published": false
+    },
+    {
+      "id": "ranking:school-age-children-whereabouts-unknown-count",
+      "kind": "ranking",
+      "key": "school-age-children-whereabouts-unknown-count",
+      "title": "1年以上居場所が分からない小中学生の年齢の子どもの数",
+      "href": "/ranking/school-age-children-whereabouts-unknown-count",
       "published": false
     },
     {
@@ -2962,6 +3066,22 @@
       "published": true
     },
     {
+      "id": "ranking:securitized-building-corporation-count",
+      "kind": "ranking",
+      "key": "securitized-building-corporation-count",
+      "title": "証券化した建物がある法人の数",
+      "href": "/ranking/securitized-building-corporation-count",
+      "published": false
+    },
+    {
+      "id": "ranking:securitized-building-count",
+      "kind": "ranking",
+      "key": "securitized-building-count",
+      "title": "証券化した建物の数",
+      "href": "/ranking/securitized-building-count",
+      "published": false
+    },
+    {
       "id": "ranking:security-camera-elevator-apartment-rate",
       "kind": "ranking",
       "key": "security-camera-elevator-apartment-rate",
@@ -4370,6 +4490,14 @@
       "published": true
     },
     {
+      "id": "ranking:setogiants-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "setogiants-grape-cultivated-area",
+      "title": "瀬戸ジャイアンツ(ぶどう)の栽培面積",
+      "href": "/ranking/setogiants-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:seven-or-more-person-household-ratio",
       "kind": "ranking",
       "key": "seven-or-more-person-household-ratio",
@@ -4383,6 +4511,14 @@
       "key": "seven-or-more-room-dwelling-rate",
       "title": "居室が7室以上ある住宅の割合",
       "href": "/ranking/seven-or-more-room-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:severe-disaster-municipal-public-works-cost",
+      "kind": "ranking",
+      "key": "severe-disaster-municipal-public-works-cost",
+      "title": "激甚災害になった市町村の災害復旧の金額",
+      "href": "/ranking/severe-disaster-municipal-public-works-cost",
       "published": false
     },
     {
@@ -4471,6 +4607,22 @@
       "key": "sewerage-excess-charge-tier2-fee",
       "title": "下水道の超過料金（第2区分）",
       "href": "/ranking/sewerage-excess-charge-tier2-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:sewerage-excess-charge-tier3-fee",
+      "kind": "ranking",
+      "key": "sewerage-excess-charge-tier3-fee",
+      "title": "下水道の超過料金",
+      "href": "/ranking/sewerage-excess-charge-tier3-fee",
+      "published": false
+    },
+    {
+      "id": "ranking:sewerage-excess-charge-tier4-fee",
+      "kind": "ranking",
+      "key": "sewerage-excess-charge-tier4-fee",
+      "title": "下水道の超過料金",
+      "href": "/ranking/sewerage-excess-charge-tier4-fee",
       "published": false
     },
     {
@@ -4946,11 +5098,27 @@
       "published": true
     },
     {
+      "id": "ranking:shiho-chestnut-cultivated-area",
+      "kind": "ranking",
+      "key": "shiho-chestnut-cultivated-area",
+      "title": "紫峰(栗)の栽培面積",
+      "href": "/ranking/shiho-chestnut-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:shiitake-corporate-producer-count",
       "kind": "ranking",
       "key": "shiitake-corporate-producer-count",
       "title": "しいたけを生産する法人の数",
       "href": "/ranking/shiitake-corporate-producer-count",
+      "published": false
+    },
+    {
+      "id": "ranking:shiitake-log-inoculation-count",
+      "kind": "ranking",
+      "key": "shiitake-log-inoculation-count",
+      "title": "しいたけの原木の伏せ込み本数",
+      "href": "/ranking/shiitake-log-inoculation-count",
       "published": false
     },
     {
@@ -5010,6 +5178,22 @@
       "published": false
     },
     {
+      "id": "ranking:shimizu-hakuto-peach-cultivated-area",
+      "kind": "ranking",
+      "key": "shimizu-hakuto-peach-cultivated-area",
+      "title": "清水白桃(桃)の栽培面積",
+      "href": "/ranking/shimizu-hakuto-peach-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:shine-muscat-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "shine-muscat-grape-cultivated-area",
+      "title": "シャインマスカット(ぶどう)の栽培面積",
+      "href": "/ranking/shine-muscat-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:shine-muscat-grape-price",
       "kind": "ranking",
       "key": "shine-muscat-grape-price",
@@ -5024,6 +5208,22 @@
       "title": "新幹線の駅まで30km超に住む人の割合",
       "href": "/ranking/shinkansen-station-over-30km-population-share",
       "published": true
+    },
+    {
+      "id": "ranking:shinko-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "shinko-japanese-pear-cultivated-area",
+      "title": "新興(日本なし)の栽培面積",
+      "href": "/ranking/shinko-japanese-pear-cultivated-area",
+      "published": false
+    },
+    {
+      "id": "ranking:shinsui-japanese-pear-cultivated-area",
+      "kind": "ranking",
+      "key": "shinsui-japanese-pear-cultivated-area",
+      "title": "新水(日本なし)の栽培面積",
+      "href": "/ranking/shinsui-japanese-pear-cultivated-area",
+      "published": false
     },
     {
       "id": "ranking:shinto-believers-count",
@@ -5271,6 +5471,14 @@
       "key": "shiso-planted-area",
       "title": "しその作付面積",
       "href": "/ranking/shiso-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:shiso-shipment-volume",
+      "kind": "ranking",
+      "key": "shiso-shipment-volume",
+      "title": "しその出荷量",
+      "href": "/ranking/shiso-shipment-volume",
       "published": false
     },
     {
@@ -5903,6 +6111,30 @@
       "key": "signboard-manufacturing-industry-employee-count",
       "title": "看板・標識製造業の従業者数",
       "href": "/ranking/signboard-manufacturing-industry-employee-count",
+      "published": false
+    },
+    {
+      "id": "ranking:silk-cocoon-mutual-aid-coverage-rate",
+      "kind": "ranking",
+      "key": "silk-cocoon-mutual-aid-coverage-rate",
+      "title": "繭の共済の加入率",
+      "href": "/ranking/silk-cocoon-mutual-aid-coverage-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:silk-cocoon-mutual-aid-insured-farm-count",
+      "kind": "ranking",
+      "key": "silk-cocoon-mutual-aid-insured-farm-count",
+      "title": "繭の共済に加入する農家の数",
+      "href": "/ranking/silk-cocoon-mutual-aid-insured-farm-count",
+      "published": false
+    },
+    {
+      "id": "ranking:silk-cocoon-mutual-aid-payout-amount",
+      "kind": "ranking",
+      "key": "silk-cocoon-mutual-aid-payout-amount",
+      "title": "繭の共済で支払われた共済金",
+      "href": "/ranking/silk-cocoon-mutual-aid-payout-amount",
       "published": false
     },
     {
@@ -7266,6 +7498,14 @@
       "published": false
     },
     {
+      "id": "ranking:small-establishment-monthly-cash-earnings-compound-services",
+      "kind": "ranking",
+      "key": "small-establishment-monthly-cash-earnings-compound-services",
+      "title": "従業員1〜4人の事業所の月給",
+      "href": "/ranking/small-establishment-monthly-cash-earnings-compound-services",
+      "published": false
+    },
+    {
       "id": "ranking:small-establishment-monthly-cash-earnings-construction",
       "kind": "ranking",
       "key": "small-establishment-monthly-cash-earnings-construction",
@@ -7287,6 +7527,14 @@
       "key": "small-establishment-monthly-cash-earnings-female",
       "title": "従業員1〜4人の事業所の月給",
       "href": "/ranking/small-establishment-monthly-cash-earnings-female",
+      "published": false
+    },
+    {
+      "id": "ranking:small-establishment-monthly-cash-earnings-finance-insurance",
+      "kind": "ranking",
+      "key": "small-establishment-monthly-cash-earnings-finance-insurance",
+      "title": "従業員1〜4人の事業所の月給",
+      "href": "/ranking/small-establishment-monthly-cash-earnings-finance-insurance",
       "published": false
     },
     {
@@ -7343,6 +7591,14 @@
       "key": "small-establishment-monthly-cash-earnings-services",
       "title": "従業員1〜4人の事業所の月給",
       "href": "/ranking/small-establishment-monthly-cash-earnings-services",
+      "published": false
+    },
+    {
+      "id": "ranking:small-establishment-monthly-cash-earnings-transport-postal",
+      "kind": "ranking",
+      "key": "small-establishment-monthly-cash-earnings-transport-postal",
+      "title": "従業員1〜4人の事業所の月給",
+      "href": "/ranking/small-establishment-monthly-cash-earnings-transport-postal",
       "published": false
     },
     {
@@ -7767,6 +8023,14 @@
       "key": "snap-pea-planted-area",
       "title": "スナップえんどうの作付面積",
       "href": "/ranking/snap-pea-planted-area",
+      "published": false
+    },
+    {
+      "id": "ranking:snap-pea-shipment-volume",
+      "kind": "ranking",
+      "key": "snap-pea-shipment-volume",
+      "title": "スナップえんどうの出荷量",
+      "href": "/ranking/snap-pea-shipment-volume",
       "published": false
     },
     {
@@ -8690,6 +8954,14 @@
       "published": false
     },
     {
+      "id": "ranking:soldam-japanese-plum-cultivated-area",
+      "kind": "ranking",
+      "key": "soldam-japanese-plum-cultivated-area",
+      "title": "ソルダム(すもも)の栽培面積",
+      "href": "/ranking/soldam-japanese-plum-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:sole-proprietor-aged-70-plus-rate",
       "kind": "ranking",
       "key": "sole-proprietor-aged-70-plus-rate",
@@ -9159,6 +9431,14 @@
       "key": "sorghum-yield-per-10a",
       "title": "飼料用ソルゴーの10a当たり収量",
       "href": "/ranking/sorghum-yield-per-10a",
+      "published": false
+    },
+    {
+      "id": "ranking:sound-information-production-company-headquarters-count",
+      "kind": "ranking",
+      "key": "sound-information-production-company-headquarters-count",
+      "title": "音声情報制作業の本社企業数",
+      "href": "/ranking/sound-information-production-company-headquarters-count",
       "published": false
     },
     {
@@ -10231,6 +10511,14 @@
       "key": "specified-juvenile-suspect-received-count",
       "title": "18・19歳の被疑者を検察が受理した人員",
       "href": "/ranking/specified-juvenile-suspect-received-count",
+      "published": false
+    },
+    {
+      "id": "ranking:specified-purpose-company-registration-count",
+      "kind": "ranking",
+      "key": "specified-purpose-company-registration-count",
+      "title": "特定目的会社の登記の件数",
+      "href": "/ranking/specified-purpose-company-registration-count",
       "published": false
     },
     {
@@ -12106,6 +12394,14 @@
       "published": true
     },
     {
+      "id": "ranking:standard-price-rice-price",
+      "kind": "ranking",
+      "key": "standard-price-rice-price",
+      "title": "指定標準米の価格",
+      "href": "/ranking/standard-price-rice-price",
+      "published": false
+    },
+    {
       "id": "ranking:standard-tax-revenue-for-disaster-subsidy",
       "kind": "ranking",
       "key": "standard-tax-revenue-for-disaster-subsidy",
@@ -12167,6 +12463,14 @@
       "key": "standing-long-jump-junior-high2-male",
       "title": "立ち幅跳びの平均記録",
       "href": "/ranking/standing-long-jump-junior-high2-male",
+      "published": false
+    },
+    {
+      "id": "ranking:standing-timber-registration-count",
+      "kind": "ranking",
+      "key": "standing-timber-registration-count",
+      "title": "立木の登記の件数",
+      "href": "/ranking/standing-timber-registration-count",
       "published": false
     },
     {
@@ -12375,6 +12679,14 @@
       "key": "statice-cut-flower-grower-count",
       "title": "スターチス(切り花)を栽培する農家の数",
       "href": "/ranking/statice-cut-flower-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:statice-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "statice-cut-flower-output-value",
+      "title": "スターチス(切り花)の産出額",
+      "href": "/ranking/statice-cut-flower-output-value",
       "published": false
     },
     {
@@ -12842,6 +13154,14 @@
       "published": true
     },
     {
+      "id": "ranking:steuben-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "steuben-grape-cultivated-area",
+      "title": "スチューベン(ぶどう)の栽培面積",
+      "href": "/ranking/steuben-grape-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:stevedore-count",
       "kind": "ranking",
       "key": "stevedore-count",
@@ -12959,6 +13279,14 @@
       "key": "stock-cut-flower-grower-count",
       "title": "ストック(切り花)を栽培する農家の数",
       "href": "/ranking/stock-cut-flower-grower-count",
+      "published": false
+    },
+    {
+      "id": "ranking:stock-cut-flower-output-value",
+      "kind": "ranking",
+      "key": "stock-cut-flower-output-value",
+      "title": "ストック(切り花)の産出額",
+      "href": "/ranking/stock-cut-flower-output-value",
       "published": false
     },
     {
@@ -13842,6 +14170,14 @@
       "published": false
     },
     {
+      "id": "ranking:sugiyama-satsuma-mandarin-cultivated-area",
+      "kind": "ranking",
+      "key": "sugiyama-satsuma-mandarin-cultivated-area",
+      "title": "杉山温州(みかん)の栽培面積",
+      "href": "/ranking/sugiyama-satsuma-mandarin-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:suicide-count",
       "kind": "ranking",
       "key": "suicide-count",
@@ -14298,6 +14634,14 @@
       "published": false
     },
     {
+      "id": "ranking:sun-prune-prune-cultivated-area",
+      "kind": "ranking",
+      "key": "sun-prune-prune-cultivated-area",
+      "title": "サンプルーン(プルーン)の栽培面積",
+      "href": "/ranking/sun-prune-prune-cultivated-area",
+      "published": false
+    },
+    {
       "id": "ranking:sundry-goods-retail-item-sales",
       "kind": "ranking",
       "key": "sundry-goods-retail-item-sales",
@@ -14367,6 +14711,14 @@
       "key": "sunny-5hours-or-more-dwelling-rate",
       "title": "日当たりが1日5時間以上の住宅の割合",
       "href": "/ranking/sunny-5hours-or-more-dwelling-rate",
+      "published": false
+    },
+    {
+      "id": "ranking:sunny-rouge-grape-cultivated-area",
+      "kind": "ranking",
+      "key": "sunny-rouge-grape-cultivated-area",
+      "title": "サニールージュ(ぶどう)の栽培面積",
+      "href": "/ranking/sunny-rouge-grape-cultivated-area",
       "published": false
     },
     {

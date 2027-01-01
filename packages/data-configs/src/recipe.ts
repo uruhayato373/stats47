@@ -106,6 +106,8 @@ export interface RecipeOps {
    * 宣言を直せば configHash が動き、監査 (検査 k) が「R2 が stale」と自動検出する。
    */
   valueScale?: number;
+  /** 0 を欠測として読む (`EstatSource.zeroAsMissing`)。配信値を変えるので載せる */
+  zeroAsMissing?: true;
   /**
    * 推計の人数で順位から外す県・年を決める (`EstatSource.sampleCount`)。
    * 配信される順位と参考値が変わるのでレシピに載せる (宣言を足すと configHash が動き、再取得の対象になる)。
@@ -408,6 +410,7 @@ function buildOps(config: MetricConfig): RecipeOps | undefined {
     if (typeof s.valueScale === "number" && Number.isFinite(s.valueScale) && s.valueScale !== 1) {
       ops.valueScale = s.valueScale;
     }
+    if (s.zeroAsMissing) ops.zeroAsMissing = true;
     if (s.areaAxis) ops.areaAxis = buildAreaAxisOp(s.areaAxis);
     if (s.areaTables) ops.areaTables = s.areaTables;
     if (s.areaRemap) ops.areaRemap = s.areaRemap;
@@ -608,6 +611,7 @@ function parseOps(value: unknown): RecipeOps | undefined {
   if (typeof value.valueScale === "number" && Number.isFinite(value.valueScale) && value.valueScale !== 1) {
     ops.valueScale = value.valueScale;
   }
+  if (value.zeroAsMissing === true) ops.zeroAsMissing = true;
 
   if (isRecord(value.areaAxis)) {
     const areaAxis = parseAreaAxisOp(value.areaAxis);
