@@ -6909,7 +6909,7 @@
       "statName": "牛乳乳製品統計調査",
       "match": "工場",
       "decision": "implemented",
-      "reason": "牛乳・乳製品と飲用牛乳・はっ酵乳・乳製品の工場の数を指標にした(ほかは値の種類か県が少ない)",
+      "reason": "牛乳・乳製品と飲用牛乳・はっ酵乳・乳製品の工場の数を指標にした(ほかは値の種類が少ない)",
       "metricKeys": [
         "dairy-plant-count",
         "market-milk-plant-count",
@@ -8507,9 +8507,19 @@
       "statCode": "00600590",
       "statName": "水害統計調査",
       "match": "表-9-2",
-      "decision": "excluded",
-      "reason": "事業ごとの停止の状況で、値のある県が少ない。",
-      "count": 1
+      "decision": "implemented",
+      "reason": "交通・電力・水道・通信が水害で止まった日数や影響を受けた世帯数を指標にした。",
+      "count": 1,
+      "metricKeys": [
+        "flood-affected-passenger-count",
+        "flood-power-outage-household-count",
+        "flood-power-suspension-days",
+        "flood-telecom-outage-line-count",
+        "flood-telecom-suspension-days",
+        "flood-transport-suspension-days",
+        "flood-water-outage-household-count",
+        "flood-water-suspension-days"
+      ]
     },
     {
       "statCode": "00600590",
@@ -12307,7 +12317,7 @@
       "statCode": "00500210",
       "statName": "漁業センサス",
       "decision": "excluded",
-      "reason": "2003年の漁業地区の数を環境や埋め立ての区分で数えた表で、内陸県が無く区分も細かい。藻場・干潟を守る取組は公開中の指標で扱う。",
+      "reason": "2003年の漁業地区の数を環境や埋め立ての区分で細かく分けた表で、1つの順位として題を付けると読み手に伝わらない。藻場・干潟を守る取組は公開中の指標で扱う。",
       "count": 1162
     },
     {
