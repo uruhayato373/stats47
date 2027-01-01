@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2027-01-01
- * 件数: 19602
+ * 件数: 19622
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "aa-alkaline-battery-price",
@@ -4075,6 +4075,10 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "disaster-road-restoration-site-count",
   "disaster-sabo-restoration-cost",
   "disaster-sabo-restoration-site-count",
+  "disaster-sewerage-restoration-cost",
+  "disaster-sewerage-restoration-site-count",
+  "disaster-steep-slope-restoration-cost",
+  "disaster-steep-slope-restoration-site-count",
   "discharge-planning-staff-count",
   "dischargeable-inpatient-rate",
   "discharged-patient-average-length-of-stay",
@@ -4154,6 +4158,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "dog-toilet-sheet-price",
   "doll-maker-establishments",
   "doll-manufacturing-industry-employee-count",
+  "dolphin-capture-count",
   "domestic-bank-deposit-balance",
   "domestic-beef-loin-100g-price",
   "domestic-beef-loin-100g-special-sale-price",
@@ -4240,6 +4245,7 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "dried-saury-processing-plant-count",
   "dried-shiitake-consumption-expenditure",
   "dried-shiitake-consumption-quantity",
+  "dried-shiitake-log-inoculation-count",
   "dried-shiitake-output-value",
   "dried-shiitake-price",
   "dried-shiitake-production",
@@ -4440,6 +4446,9 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "edamame-shipment-volume",
   "edamame-wholesale-market-shipment-volume",
   "edamame-yield-per-10a",
+  "edible-chrysanthemum-harvest-volume",
+  "edible-chrysanthemum-planted-area",
+  "edible-chrysanthemum-shipment-volume",
   "education-administration-expenditure-per-capita",
   "education-aid-recipients-elementary-junior-high",
   "education-assistance-cost-prefecture",
@@ -5151,6 +5160,9 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "eringi-producer-count",
   "eringi-production",
   "erosion-control-maintenance-expense-prefecture",
+  "esharetto-harvest-volume",
+  "esharetto-planted-area",
+  "esharetto-shipment-volume",
   "esophageal-cancer-death-count",
   "establishment-density",
   "establishment-ratio-1-4-employees-private",
@@ -5289,7 +5301,15 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "factory-industrial-park-rate",
   "factory-industrial-park-site-area",
   "factory-land-acquisition-cost",
+  "factory-leased-land-location-count",
   "factory-location-area-annual",
+  "factory-location-beverage-tobacco-feed-count",
+  "factory-location-business-machinery-count",
+  "factory-location-ceramics-stone-clay-count",
+  "factory-location-chemical-count",
+  "factory-location-electrical-machinery-count",
+  "factory-location-electronic-parts-count",
+  "factory-location-fabricated-metal-count",
   "factory-manufacturing-retail-income",
   "factory-new-establishment-location-count",
   "factory-nitrogen-oxide-emissions",

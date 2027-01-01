@@ -5997,7 +5997,7 @@
     },
     {
       "metricKey": "factory-location-business-machinery-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-business-machinery-count",
       "title": "業務用機械の工場が立地した件数",
       "sources": [
         {
@@ -6031,7 +6031,7 @@
     },
     {
       "metricKey": "factory-location-chemical-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-chemical-count",
       "title": "化学の工場が立地した件数",
       "sources": [
         {

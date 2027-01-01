@@ -181,7 +181,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 3166,
+    "count": 3174,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -226,7 +226,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 1184,
+    "count": 1192,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -594,7 +594,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 841,
+    "count": 845,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
