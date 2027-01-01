@@ -3134,16 +3134,16 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "植生自然度9"
       },
       {
-        "rankingKey": "vegetation-natural-grassland-share",
-        "title": "自然草原と湿原の割合",
-        "readerLabel": "自然草原と湿原の割合",
-        "subtitle": "植生自然度10"
+        "rankingKey": "vegetation-planted-forest-share",
+        "title": "植林地の割合",
+        "readerLabel": "植林地の割合",
+        "subtitle": "植生自然度6"
       },
       {
-        "rankingKey": "vegetation-near-natural-secondary-forest-share",
-        "title": "自然林に近い二次林の割合",
-        "readerLabel": "自然林に近い二次林の割合",
-        "subtitle": "植生自然度8"
+        "rankingKey": "vegetation-paddy-and-field-share",
+        "title": "水田と畑の割合",
+        "readerLabel": "水田と畑の割合",
+        "subtitle": "植生自然度2"
       }
     ]
   },

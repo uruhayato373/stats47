@@ -73,7 +73,8 @@ export const farmSuccessorSecuredRate: MetricConfig = {
         "displayName": "農林水産省「2025年農林業センサス」",
         "url": "https://www.e-stat.go.jp/dbview?sid=0001926067"
       },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": ["prefecture"]
     }
   ],
   "entities": [

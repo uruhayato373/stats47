@@ -5536,6 +5536,37 @@
         "給付件数は、労働災害の発生件数や被災した人の数ではありません。",
         "適用労働者数などの実数は、事業場や働く人の多い県ほど大きくなります。"
       ]
+    },
+    {
+      "surveyId": "natural-environment-vegetation-survey",
+      "summary": "自然環境保全基礎調査（植生調査）は、環境省が全国の植生を調べ、人の影響の受け方で10段階に分けた調査です。都道府県別に、市街地・農地・植林地・自然林などの割合を比べられます。",
+      "whatYouCanLearn": [
+        "自然林や自然草原が残る割合の地域差",
+        "植林地・二次林・農地が占める割合",
+        "1988年と1997年の割合の違い"
+      ],
+      "readerQuestions": [
+        {
+          "question": "自然林の割合が高い都道府県は？",
+          "rankingKey": "vegetation-natural-forest-share"
+        },
+        {
+          "question": "植林地の割合が高い都道府県は？",
+          "rankingKey": "vegetation-planted-forest-share"
+        },
+        {
+          "question": "水田と畑の割合が高い都道府県は？",
+          "rankingKey": "vegetation-paddy-and-field-share"
+        },
+        {
+          "question": "市街地や造成地の割合が高い都道府県は？",
+          "rankingKey": "vegetation-urban-and-developed-share"
+        }
+      ],
+      "caveats": [
+        "1988年と1997年の値で、いまの割合ではありません。",
+        "植生自然度は人の影響の受け方の区分で、自然の価値の順位ではありません。"
+      ]
     }
   ]
 }
