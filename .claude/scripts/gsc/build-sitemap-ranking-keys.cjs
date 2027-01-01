@@ -109,9 +109,9 @@ function previousLastmod() {
   const map = new Map();
   if (!fs.existsSync(LASTMOD_OUT_FILE)) return map;
   const text = fs.readFileSync(LASTMOD_OUT_FILE, "utf8");
-  const re = /^ {2}\["([a-z0-9][a-z0-9-]*)", "(\d{4}-\d{2}-\d{2})"\],$/gm;
+  const re = /^ {2}\["(\d{4}-\d{2}-\d{2})", `([^`]*)`\],$/gm;
   let m;
-  while ((m = re.exec(text))) map.set(m[1], m[2]);
+  while ((m = re.exec(text))) for (const key of m[2].split(/\s+/).filter(Boolean)) map.set(key, m[1]);
   return map;
 }
 
@@ -237,6 +237,14 @@ ${sorted.map((k) => `  "${k}",`).join("\n")}
 
   fs.writeFileSync(OUT_FILE, header);
 
+  // 日付ごとにキーをまとめる。1 キー 1 行で日付を繰り返すと、約 1.8 万キーで 1 MB (repo hygiene の上限) を超える
+  const keysByDay = new Map();
+  for (const key of sorted) {
+    const day = lastmod.result.get(key);
+    if (day) keysByDay.set(day, [...(keysByDay.get(day) ?? []), key]);
+  }
+  const days = [...keysByDay.keys()].sort();
+
   const lastmodHeader = `/**
  * SITEMAP_RANKING_LASTMOD — sitemap の /ranking の lastmod の出所 (自動生成・手動編集禁止)
  *
@@ -246,10 +254,15 @@ ${sorted.map((k) => `  "${k}",`).join("\n")}
  * values.json の中身が最後に変わった日を表す。取得できなかったキーは前回の値を据え置き、前回も無ければ載せない。
  * 生成日・取得件数の行は書かない (日付が変わらない限り差分を作らないため)。
  * sitemap-ranking-keys.ts と分けているのは、あちらが middleware (Edge) の束に入るため。
+ * 日付ごとにキーを並べて持つ (1 行 1 キー)。
  */
-export const SITEMAP_RANKING_LASTMOD: ReadonlyMap<string, string> = new Map<string, string>([
-${sorted.filter((k) => lastmod.result.has(k)).map((k) => `  ["${k}", "${lastmod.result.get(k)}"],`).join("\n")}
-]);
+const KEYS_BY_DAY: readonly (readonly [day: string, keys: string])[] = [
+${days.map((day) => `  ["${day}", \`\n${keysByDay.get(day).join("\n")}\n\`],`).join("\n")}
+];
+
+export const SITEMAP_RANKING_LASTMOD: ReadonlyMap<string, string> = new Map(
+  KEYS_BY_DAY.flatMap(([day, keys]) => keys.trim().split("\\n").map((key): [string, string] => [key, day])),
+);
 `;
   fs.writeFileSync(LASTMOD_OUT_FILE, lastmodHeader);
   console.log(

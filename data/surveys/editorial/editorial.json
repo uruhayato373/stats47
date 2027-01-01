@@ -4746,16 +4746,24 @@
     },
     {
       "surveyId": "monthly-labour-survey",
-      "summary": "毎月勤労統計調査は、厚生労働省が賃金・労働時間・雇用の動きを毎月調べる調査です。このページでは、労働日数の男女計の値を都道府県別に比べられます。",
+      "summary": "毎月勤労統計調査は、厚生労働省が賃金・労働時間・雇用の動きを毎月調べる調査です。このページでは、労働日数と、従業員1〜4人の小さな事業所の月給・賞与・出勤日数を都道府県別に比べられます。",
       "whatYouCanLearn": [
         "労働日数の地域差と2005年からの推移",
-        "男性と女性の労働日数の違い",
-        "労働日数が多い都道府県と少ない都道府県"
+        "従業員1〜4人の事業所の月給や賞与の地域差",
+        "小さな事業所の月給の、男女や業種による違い"
       ],
       "readerQuestions": [
         {
           "question": "労働日数が多い都道府県は？",
           "rankingKey": "monthly-working-days"
+        },
+        {
+          "question": "小さな事業所の月給が高い都道府県は？",
+          "rankingKey": "small-establishment-monthly-cash-earnings"
+        },
+        {
+          "question": "小さな事業所の賞与が多い都道府県は？",
+          "rankingKey": "small-establishment-annual-special-pay"
         }
       ],
       "caveats": [

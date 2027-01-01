@@ -2737,15 +2737,15 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "男女計"
       },
       {
-        "rankingKey": "small-establishment-annual-special-pay",
-        "title": "従業員1〜4人の事業所の賞与",
-        "readerLabel": "従業員1〜4人の事業所の賞与",
-        "subtitle": "男女計"
-      },
-      {
         "rankingKey": "small-establishment-monthly-cash-earnings",
         "title": "従業員1〜4人の事業所の月給",
         "readerLabel": "従業員1〜4人の事業所の月給",
+        "subtitle": "男女計"
+      },
+      {
+        "rankingKey": "small-establishment-annual-special-pay",
+        "title": "従業員1〜4人の事業所の賞与",
+        "readerLabel": "従業員1〜4人の事業所の賞与",
         "subtitle": "男女計"
       }
     ]

@@ -50,7 +50,7 @@ describe("internal-link-lint の key 集合", () => {
     const { rankingUnpublished } = __loadKeySetsForTest();
     expect(rankingUnpublished.has("total-population")).toBe(false);
     const blockersOf = (key: string) => lintInternalLinks(`[x](/ranking/${key})`).blockers;
-    expect(blockersOf("volunteer-activity-international-cooperation-15plus")).toHaveLength(1);
+    expect(blockersOf("apparel-retail-store-count-per-1000-alt")).toHaveLength(1);
     expect(blockersOf("foreign-resident-count-per-100k")).toHaveLength(0);
     expect(blockersOf("total-population")).toHaveLength(0);
   });
