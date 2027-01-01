@@ -672,7 +672,7 @@
     },
     {
       "metricKey": "arrivals-from-abroad-japanese",
-      "pageId": null,
+      "pageId": "ranking:arrivals-from-abroad-japanese",
       "title": "国外からの転入者数",
       "sources": [
         {
@@ -2723,7 +2723,7 @@
     },
     {
       "metricKey": "companies-50plus-ordinary-profit",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-ordinary-profit",
       "title": "従業者50人以上の企業の経常利益",
       "sources": [
         {
@@ -8526,7 +8526,7 @@
     },
     {
       "metricKey": "large-building-count",
-      "pageId": null,
+      "pageId": "ranking:large-building-count",
       "title": "大きなビル(特定建築物)の数",
       "sources": [
         {

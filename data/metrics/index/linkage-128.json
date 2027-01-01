@@ -2454,7 +2454,7 @@
     },
     {
       "metricKey": "dwelling-density",
-      "pageId": null,
+      "pageId": "ranking:dwelling-density",
       "title": "住宅の密度",
       "sources": [
         {
@@ -7495,7 +7495,7 @@
     },
     {
       "metricKey": "kitchen-paper-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:kitchen-paper-former-spec-price",
       "title": "キッチンペーパーの価格",
       "sources": [
         {

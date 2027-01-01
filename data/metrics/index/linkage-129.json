@@ -992,7 +992,7 @@
     },
     {
       "metricKey": "bamboo-charcoal-kiln-count",
-      "pageId": null,
+      "pageId": "ranking:bamboo-charcoal-kiln-count",
       "title": "竹炭の窯の数",
       "sources": [
         {
@@ -1176,7 +1176,7 @@
     },
     {
       "metricKey": "bamboo-forest-share",
-      "pageId": null,
+      "pageId": "ranking:bamboo-forest-share",
       "title": "森林のうち竹林の割合",
       "sources": [
         {
@@ -7238,7 +7238,7 @@
     },
     {
       "metricKey": "fishery-species-catch-trout",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-trout",
       "title": "マス類漁獲量",
       "sources": [
         {

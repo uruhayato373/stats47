@@ -1410,7 +1410,7 @@
     },
     {
       "metricKey": "bunashimeji-producer-count",
-      "pageId": null,
+      "pageId": "ranking:bunashimeji-producer-count",
       "title": "ぶなしめじの生産者の数",
       "sources": [
         {
@@ -8515,7 +8515,7 @@
     },
     {
       "metricKey": "home-center-format-employee-count",
-      "pageId": null,
+      "pageId": "ranking:home-center-format-employee-count",
       "title": "ホームセンターの従業者数",
       "sources": [
         {
@@ -10602,7 +10602,7 @@
     },
     {
       "metricKey": "media-daily-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:media-daily-participation-rate",
       "title": "1日のうちにテレビや新聞を見る人の割合",
       "sources": [
         {
@@ -12828,7 +12828,7 @@
     },
     {
       "metricKey": "out-migration-rate-age-25to29",
-      "pageId": null,
+      "pageId": "ranking:out-migration-rate-age-25to29",
       "title": "25〜29歳の転出率",
       "sources": [
         {

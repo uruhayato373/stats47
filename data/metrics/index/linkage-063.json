@@ -1296,7 +1296,7 @@
     },
     {
       "metricKey": "clinic-home-care-management-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-home-care-management-count",
       "title": "診療所の居宅療養管理指導の件数",
       "sources": [
         {
@@ -4151,7 +4151,7 @@
     },
     {
       "metricKey": "field-wasabi-rhizome-shipment",
-      "pageId": null,
+      "pageId": "ranking:field-wasabi-rhizome-shipment",
       "title": "畑わさびの根茎の出荷量",
       "sources": [
         {

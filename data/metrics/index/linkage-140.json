@@ -2578,7 +2578,7 @@
     },
     {
       "metricKey": "cedar-timber-output-value",
-      "pageId": null,
+      "pageId": "ranking:cedar-timber-output-value",
       "title": "すぎの木材産出額",
       "sources": [
         {
@@ -8400,7 +8400,7 @@
     },
     {
       "metricKey": "in-migration-rate-female",
-      "pageId": null,
+      "pageId": "ranking:in-migration-rate-female",
       "title": "女性の転入率",
       "sources": [
         {
@@ -10625,7 +10625,7 @@
     },
     {
       "metricKey": "meat-sauce-pasta-sauce-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:meat-sauce-pasta-sauce-former-spec-price",
       "title": "ミートソースの価格",
       "sources": [
         {

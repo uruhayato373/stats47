@@ -2247,7 +2247,7 @@
     },
     {
       "metricKey": "clinic-visiting-nurse-instruction-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-visiting-nurse-instruction-count",
       "title": "診療所が訪問看護ステーションに出した指示書の件数",
       "sources": [
         {
@@ -7280,7 +7280,7 @@
     },
     {
       "metricKey": "hair-tonic-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:hair-tonic-former-spec-price",
       "title": "養毛剤の価格",
       "sources": [
         {
@@ -10924,7 +10924,7 @@
     },
     {
       "metricKey": "net-migration-rate-age-30to34",
-      "pageId": null,
+      "pageId": "ranking:net-migration-rate-age-30to34",
       "title": "30〜34歳の転入超過率",
       "sources": [
         {

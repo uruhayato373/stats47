@@ -1894,7 +1894,7 @@
     },
     {
       "metricKey": "clinic-home-medical-visit-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-home-medical-visit-count",
       "title": "診療所の訪問診療の件数",
       "sources": [
         {
@@ -2157,7 +2157,7 @@
     },
     {
       "metricKey": "companies-50plus-net-profit",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-net-profit",
       "title": "従業者50人以上の企業の純利益",
       "sources": [
         {
@@ -9344,7 +9344,7 @@
     },
     {
       "metricKey": "mochi-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:mochi-former-spec-price",
       "title": "もちの価格",
       "sources": [
         {

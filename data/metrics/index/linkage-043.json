@@ -6601,7 +6601,7 @@
     },
     {
       "metricKey": "in-migration-rate-age-15to19",
-      "pageId": null,
+      "pageId": "ranking:in-migration-rate-age-15to19",
       "title": "15〜19歳の転入率",
       "sources": [
         {
@@ -7622,7 +7622,7 @@
     },
     {
       "metricKey": "konjac-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:konjac-former-spec-price",
       "title": "こんにゃくの価格",
       "sources": [
         {

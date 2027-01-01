@@ -4678,7 +4678,7 @@
     },
     {
       "metricKey": "foreign-entries-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-entries-count",
       "title": "外国人の入国者数",
       "sources": [
         {
@@ -6543,7 +6543,7 @@
     },
     {
       "metricKey": "in-migration-rate-age-30to34",
-      "pageId": null,
+      "pageId": "ranking:in-migration-rate-age-30to34",
       "title": "30〜34歳の転入率",
       "sources": [
         {
@@ -6888,7 +6888,7 @@
     },
     {
       "metricKey": "intra-prefecture-moving-rate-age-85plus",
-      "pageId": null,
+      "pageId": "ranking:intra-prefecture-moving-rate-age-85plus",
       "title": "県内で引っ越した85歳以上の割合",
       "sources": [
         {
@@ -9891,7 +9891,7 @@
     },
     {
       "metricKey": "nurse-regular-employment-share",
-      "pageId": null,
+      "pageId": "ranking:nurse-regular-employment-share",
       "title": "正規雇用で働く看護師の割合",
       "sources": [
         {

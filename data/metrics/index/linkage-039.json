@@ -1397,7 +1397,7 @@
     },
     {
       "metricKey": "breast-cancer-detailed-exam-need-rate",
-      "pageId": null,
+      "pageId": "ranking:breast-cancer-detailed-exam-need-rate",
       "title": "乳がん検診(マンモグラフィ)で要精密検査となった人の割合",
       "sources": [
         {
@@ -2849,7 +2849,7 @@
     },
     {
       "metricKey": "cervical-cancer-detailed-exam-need-rate",
-      "pageId": null,
+      "pageId": "ranking:cervical-cancer-detailed-exam-need-rate",
       "title": "子宮頸がん検診で要精密検査となった人の割合",
       "sources": [
         {
@@ -7829,7 +7829,7 @@
     },
     {
       "metricKey": "food-specialty-shop-employee-count",
-      "pageId": null,
+      "pageId": "ranking:food-specialty-shop-employee-count",
       "title": "食料品専門店の従業者数",
       "sources": [
         {
@@ -9065,7 +9065,7 @@
     },
     {
       "metricKey": "home-game-console-former-spec-2-price",
-      "pageId": null,
+      "pageId": "ranking:home-game-console-former-spec-2-price",
       "title": "据え置き型ゲーム機の価格",
       "sources": [
         {
@@ -12643,7 +12643,7 @@
     },
     {
       "metricKey": "photo-print-former-spec-fee",
-      "pageId": null,
+      "pageId": "ranking:photo-print-former-spec-fee",
       "title": "写真プリント代",
       "sources": [
         {

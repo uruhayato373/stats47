@@ -5076,7 +5076,7 @@
     },
     {
       "metricKey": "drugstore-format-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:drugstore-format-annual-sales",
       "title": "ドラッグストアの年間商品販売額",
       "sources": [
         {
@@ -7483,7 +7483,7 @@
     },
     {
       "metricKey": "gas-water-heater-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:gas-water-heater-former-spec-price",
       "title": "給湯器の価格",
       "sources": [
         {
@@ -12801,7 +12801,7 @@
     },
     {
       "metricKey": "nursery-teacher-count-former-coverage",
-      "pageId": null,
+      "pageId": "ranking:nursery-teacher-count-former-coverage",
       "title": "保育所等の保育士数",
       "sources": [
         {
@@ -14056,7 +14056,7 @@
     },
     {
       "metricKey": "plate-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:plate-former-spec-price",
       "title": "皿の価格",
       "sources": [
         {

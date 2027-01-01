@@ -501,7 +501,7 @@
     },
     {
       "metricKey": "arrhythmia-death-count-former-classification",
-      "pageId": null,
+      "pageId": "ranking:arrhythmia-death-count-former-classification",
       "title": "不整脈による死亡者数",
       "sources": [
         {
@@ -934,7 +934,7 @@
     },
     {
       "metricKey": "body-soap-refill-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:body-soap-refill-former-spec-price",
       "title": "ボディーソープの価格",
       "sources": [
         {
@@ -2976,7 +2976,7 @@
     },
     {
       "metricKey": "commute-daily-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:commute-daily-participation-rate",
       "title": "1日のうちに通勤・通学をする人の割合",
       "sources": [
         {
@@ -5469,7 +5469,7 @@
     },
     {
       "metricKey": "eringi-producer-count",
-      "pageId": null,
+      "pageId": "ranking:eringi-producer-count",
       "title": "エリンギの生産者の数",
       "sources": [
         {

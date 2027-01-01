@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abortion-count-under20",
-      "pageId": null,
+      "pageId": "ranking:abortion-count-under20",
       "title": "20歳未満の人工妊娠中絶の件数",
       "sources": [
         {
@@ -5074,7 +5074,7 @@
     },
     {
       "metricKey": "fishery-species-catch-pacific-cod",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-pacific-cod",
       "title": "マダラ漁獲量",
       "sources": [
         {
@@ -7149,7 +7149,7 @@
     },
     {
       "metricKey": "home-goods-specialty-shop-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:home-goods-specialty-shop-annual-sales",
       "title": "住関連専門店の年間商品販売額",
       "sources": [
         {
@@ -7260,7 +7260,7 @@
     },
     {
       "metricKey": "hospital-care-insurance-home-nursing-provider-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-care-insurance-home-nursing-provider-count",
       "title": "介護保険の訪問看護をする病院数",
       "sources": [
         {
@@ -8133,7 +8133,7 @@
     },
     {
       "metricKey": "katsuobushi-flakes-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:katsuobushi-flakes-former-spec-price",
       "title": "かつお節の価格",
       "sources": [
         {

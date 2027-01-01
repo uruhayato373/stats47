@@ -3861,7 +3861,7 @@
     },
     {
       "metricKey": "companies-50plus-employee-count",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-employee-count",
       "title": "従業者50人以上の企業で働く人の数",
       "sources": [
         {
@@ -7228,7 +7228,7 @@
     },
     {
       "metricKey": "foam-hand-soap-refill-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:foam-hand-soap-refill-former-spec-price",
       "title": "泡ハンドソープの価格",
       "sources": [
         {
@@ -8969,7 +8969,7 @@
     },
     {
       "metricKey": "in-migration-rate-male",
-      "pageId": null,
+      "pageId": "ranking:in-migration-rate-male",
       "title": "男性の転入率",
       "sources": [
         {
