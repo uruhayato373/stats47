@@ -18341,7 +18341,7 @@
     },
     {
       "metricKey": "wakasagi-egg-stocking-count",
-      "pageId": null,
+      "pageId": "ranking:wakasagi-egg-stocking-count",
       "title": "湖や川に放流するわかさぎの卵の数",
       "sources": [
         {
@@ -18449,7 +18449,7 @@
     },
     {
       "metricKey": "wireless-lan-unused-unnecessary-household-rate",
-      "pageId": null,
+      "pageId": "ranking:wireless-lan-unused-unnecessary-household-rate",
       "title": "必要がないので無線LANを使わない世帯の割合",
       "sources": [
         {
@@ -18483,7 +18483,7 @@
     },
     {
       "metricKey": "wood-products-sulfur-oxide-emissions",
-      "pageId": null,
+      "pageId": "ranking:wood-products-sulfur-oxide-emissions",
       "title": "木材・木製品製造業から出る硫黄酸化物の量",
       "sources": [
         {

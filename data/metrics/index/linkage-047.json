@@ -20551,7 +20551,7 @@
     },
     {
       "metricKey": "vinegar-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:vinegar-shipment-value",
       "title": "食酢の出荷額",
       "sources": [
         {
@@ -21016,7 +21016,7 @@
     },
     {
       "metricKey": "western-noodle-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:western-noodle-producer-establishment-count",
       "title": "洋風めんの生産事業所数",
       "sources": [
         {

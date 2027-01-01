@@ -17225,7 +17225,7 @@
     },
     {
       "metricKey": "waste-management-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:waste-management-establishment-count",
       "title": "廃棄物処理業の事業所数",
       "sources": [
         {
@@ -18002,7 +18002,7 @@
     },
     {
       "metricKey": "work-daily-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:work-daily-participation-rate",
       "title": "1日のうちに仕事をする人の割合",
       "sources": [
         {
@@ -18325,7 +18325,7 @@
     },
     {
       "metricKey": "worker-seminar-attendance-rate",
-      "pageId": null,
+      "pageId": "ranking:worker-seminar-attendance-rate",
       "title": "講習会やセミナーに自分で参加する人の割合",
       "sources": [
         {
@@ -18439,7 +18439,7 @@
     },
     {
       "metricKey": "yam-planted-area",
-      "pageId": null,
+      "pageId": "ranking:yam-planted-area",
       "title": "やまのいもの作付面積",
       "sources": [
         {

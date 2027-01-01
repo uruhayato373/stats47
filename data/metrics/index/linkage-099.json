@@ -14864,7 +14864,7 @@
     },
     {
       "metricKey": "underwear-store-establishments",
-      "pageId": null,
+      "pageId": "ranking:underwear-store-establishments",
       "title": "下着の店の数",
       "sources": [
         {
@@ -15425,7 +15425,7 @@
     },
     {
       "metricKey": "vegetable-wholesale-sales",
-      "pageId": null,
+      "pageId": "ranking:vegetable-wholesale-sales",
       "title": "野菜の卸売の年間販売額",
       "sources": [
         {
@@ -15562,7 +15562,7 @@
     },
     {
       "metricKey": "warehouse-worker-count",
-      "pageId": null,
+      "pageId": "ranking:warehouse-worker-count",
       "title": "倉庫作業の仕事をする人の人数",
       "sources": [
         {
@@ -15673,7 +15673,7 @@
     },
     {
       "metricKey": "wholesale-direct-import-share",
-      "pageId": null,
+      "pageId": "ranking:wholesale-direct-import-share",
       "title": "卸売の仕入れに占める直接輸入の割合",
       "sources": [
         {

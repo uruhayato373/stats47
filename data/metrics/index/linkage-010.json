@@ -15996,7 +15996,7 @@
     },
     {
       "metricKey": "used-bookstore-establishments",
-      "pageId": null,
+      "pageId": "ranking:used-bookstore-establishments",
       "title": "古本屋の数",
       "sources": [
         {
@@ -16078,7 +16078,7 @@
     },
     {
       "metricKey": "vcr-price",
-      "pageId": null,
+      "pageId": "ranking:vcr-price",
       "title": "ビデオデッキの価格",
       "sources": [
         {
@@ -16117,7 +16117,7 @@
     },
     {
       "metricKey": "wheat-barley-mutual-aid-premium-amount",
-      "pageId": null,
+      "pageId": "ranking:wheat-barley-mutual-aid-premium-amount",
       "title": "麦共済の掛金の総額",
       "sources": [
         {
@@ -16486,7 +16486,7 @@
     },
     {
       "metricKey": "zucchini-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:zucchini-harvest-volume",
       "title": "ズッキーニの収穫量",
       "sources": [
         {

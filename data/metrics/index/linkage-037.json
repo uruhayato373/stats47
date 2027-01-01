@@ -15446,7 +15446,7 @@
     },
     {
       "metricKey": "upland-crop-planted-total-area",
-      "pageId": null,
+      "pageId": "ranking:upland-crop-planted-total-area",
       "title": "畑の作付延べ面積",
       "sources": [
         {
@@ -15532,7 +15532,7 @@
     },
     {
       "metricKey": "upland-rice-yield-per-10a",
-      "pageId": null,
+      "pageId": "ranking:upland-rice-yield-per-10a",
       "title": "陸稲の10a当たり収量",
       "sources": [
         {
@@ -15647,7 +15647,7 @@
     },
     {
       "metricKey": "vhs-tape-3pack-price",
-      "pageId": null,
+      "pageId": "ranking:vhs-tape-3pack-price",
       "title": "VHSビデオテープの価格",
       "sources": [
         {
@@ -15686,7 +15686,7 @@
     },
     {
       "metricKey": "video-purpose-favorite-artist-rate",
-      "pageId": null,
+      "pageId": "ranking:video-purpose-favorite-artist-rate",
       "title": "好きなアーティストの動画を見る人の割合",
       "sources": [
         {

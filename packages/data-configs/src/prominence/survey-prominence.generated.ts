@@ -2749,6 +2749,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "motor-vehicle-fuel-consumption-survey": {
+    "categoryKey": "energy",
+    "representatives": [
+      {
+        "rankingKey": "vehicle-diesel-consumption",
+        "title": "自動車が使う軽油の量",
+        "readerLabel": "自動車が使う軽油の量"
+      },
+      {
+        "rankingKey": "vehicle-distance-all",
+        "title": "自動車の走行距離の合計",
+        "readerLabel": "自動車の走行距離の合計"
+      },
+      {
+        "rankingKey": "vehicle-distance-bus",
+        "title": "バスの走行距離の合計",
+        "readerLabel": "バスの走行距離の合計"
+      }
+    ]
+  },
   "motor-vehicle-transport-statistics": {
     "categoryKey": "tourism",
     "representatives": [
@@ -3275,6 +3295,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "national-pension-payment-rate",
         "title": "国民年金保険料納付率",
         "readerLabel": "国民年金保険料納付率"
+      }
+    ]
+  },
+  "periodic-health-checkup-report": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "worker-health-checkup-establishments",
+        "title": "定期健康診断を実施した事業場数",
+        "readerLabel": "定期健康診断を実施した事業場数"
+      },
+      {
+        "rankingKey": "worker-health-checkup-recipients",
+        "title": "職場の定期健康診断の受診者数",
+        "readerLabel": "職場の定期健康診断の受診者数"
+      },
+      {
+        "rankingKey": "worker-health-checkup-twice-yearly-establishment-rate",
+        "title": "年2回以上の定期健康診断をする事業場の割合",
+        "readerLabel": "年2回以上の定期健康診断をする事業場の割合"
       }
     ]
   },
@@ -4049,6 +4089,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "economy",
     "representatives": [
       {
+        "rankingKey": "writer-artist-business-establishments",
+        "title": "著述・芸術家業の事業所数",
+        "readerLabel": "著述・芸術家業の事業所数"
+      },
+      {
         "rankingKey": "advertising-agency-employees",
         "title": "広告代理業の従業者数",
         "readerLabel": "広告代理業の従業者数"
@@ -4057,11 +4102,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "advertising-agency-establishments",
         "title": "広告代理業の事業所数",
         "readerLabel": "広告代理業の事業所数"
-      },
-      {
-        "rankingKey": "boarding-house-revenue",
-        "title": "下宿業の収入額",
-        "readerLabel": "下宿業の収入額"
       }
     ]
   },

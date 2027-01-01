@@ -15281,7 +15281,7 @@
     },
     {
       "metricKey": "vehicle-lpg-consumption",
-      "pageId": null,
+      "pageId": "ranking:vehicle-lpg-consumption",
       "title": "自動車が使うLPGの量",
       "sources": [
         {
@@ -15319,7 +15319,7 @@
     },
     {
       "metricKey": "venison-thigh-unit-price",
-      "pageId": null,
+      "pageId": "ranking:venison-thigh-unit-price",
       "title": "シカのモモ肉の販売単価",
       "sources": [
         {
@@ -15516,7 +15516,7 @@
     },
     {
       "metricKey": "vinegar-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:vinegar-manufacturing-industry-employee-count",
       "title": "食酢製造業の従業者数",
       "sources": [
         {
@@ -16485,7 +16485,7 @@
     },
     {
       "metricKey": "web-album-user-rate",
-      "pageId": null,
+      "pageId": "ranking:web-album-user-rate",
       "title": "ウェブアルバムを使う人の割合",
       "sources": [
         {
@@ -16561,7 +16561,7 @@
     },
     {
       "metricKey": "wood-chip-plant-count",
-      "pageId": null,
+      "pageId": "ranking:wood-chip-plant-count",
       "title": "木材チップ工場の数",
       "sources": [
         {
@@ -17063,7 +17063,7 @@
     },
     {
       "metricKey": "word-processor-household-ownership-rate",
-      "pageId": null,
+      "pageId": "ranking:word-processor-household-ownership-rate",
       "title": "ワープロ専用機を持つ世帯の割合",
       "sources": [
         {

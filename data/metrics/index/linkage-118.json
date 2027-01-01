@@ -13336,7 +13336,7 @@
     },
     {
       "metricKey": "venue-rental-revenue",
-      "pageId": null,
+      "pageId": "ranking:venue-rental-revenue",
       "title": "劇場・ホールなどの貸し出し収入",
       "sources": [
         {
@@ -13378,7 +13378,7 @@
     },
     {
       "metricKey": "visit-rate-taiwanese-visitors",
-      "pageId": null,
+      "pageId": "ranking:visit-rate-taiwanese-visitors",
       "title": "訪日台湾人旅行者の訪問率",
       "sources": [
         {
@@ -13453,7 +13453,7 @@
     },
     {
       "metricKey": "weekday-breakfast-8-or-later-ratio",
-      "pageId": null,
+      "pageId": "ranking:weekday-breakfast-8-or-later-ratio",
       "title": "平日の朝8時以降に朝食を食べ始める人の割合",
       "sources": [
         {
@@ -13688,7 +13688,7 @@
     },
     {
       "metricKey": "wire-spring-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:wire-spring-producer-establishment-count",
       "title": "線ばねの生産事業所数",
       "sources": [
         {
@@ -14153,7 +14153,7 @@
     },
     {
       "metricKey": "workers-per-establishment-accommodation-food",
-      "pageId": null,
+      "pageId": "ranking:workers-per-establishment-accommodation-food",
       "title": "宿泊業・飲食サービス業の1事業所当たりの従業者数",
       "sources": [
         {

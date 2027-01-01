@@ -17591,7 +17591,7 @@
     },
     {
       "metricKey": "underwear-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:underwear-store-floor-area",
       "title": "下着の店の売場面積",
       "sources": [
         {
@@ -17870,7 +17870,7 @@
     },
     {
       "metricKey": "value-added-per-worker-transport-postal-census",
-      "pageId": null,
+      "pageId": "ranking:value-added-per-worker-transport-postal-census",
       "title": "運輸業・郵便業の働く人1人当たりの付加価値額",
       "sources": [
         {
@@ -18011,7 +18011,7 @@
     },
     {
       "metricKey": "wild-boar-processed-count",
-      "pageId": null,
+      "pageId": "ranking:wild-boar-processed-count",
       "title": "食肉処理施設で解体したイノシシの頭数",
       "sources": [
         {
@@ -18208,7 +18208,7 @@
     },
     {
       "metricKey": "wild-zenmai-production",
-      "pageId": null,
+      "pageId": "ranking:wild-zenmai-production",
       "title": "天然の乾ぜんまいの生産量",
       "sources": [
         {

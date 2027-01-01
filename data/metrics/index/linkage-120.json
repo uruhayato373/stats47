@@ -17818,7 +17818,7 @@
     },
     {
       "metricKey": "worker-average-age-other-services",
-      "pageId": null,
+      "pageId": "ranking:worker-average-age-other-services",
       "title": "廃棄物処理・警備・人材派遣などのサービス業で働く人の平均年齢",
       "sources": [
         {
@@ -17989,7 +17989,7 @@
     },
     {
       "metricKey": "working-caregiver-six-days-rate",
-      "pageId": null,
+      "pageId": "ranking:working-caregiver-six-days-rate",
       "title": "週6日以上介護しながら働く人の割合",
       "sources": [
         {

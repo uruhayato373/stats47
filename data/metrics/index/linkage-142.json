@@ -18026,7 +18026,7 @@
     },
     {
       "metricKey": "unclassified-symptoms-average-length-of-stay",
-      "pageId": null,
+      "pageId": "ranking:unclassified-symptoms-average-length-of-stay",
       "title": "診断名が定まらない症状の平均在院日数",
       "sources": [
         {
@@ -18205,7 +18205,7 @@
     },
     {
       "metricKey": "voc-emission-facility-count",
-      "pageId": null,
+      "pageId": "ranking:voc-emission-facility-count",
       "title": "揮発性有機化合物を排出する施設の数",
       "sources": [
         {
@@ -18476,7 +18476,7 @@
     },
     {
       "metricKey": "watermelon-agricultural-output-value",
-      "pageId": null,
+      "pageId": "ranking:watermelon-agricultural-output-value",
       "title": "すいかの農業産出額",
       "sources": [
         {

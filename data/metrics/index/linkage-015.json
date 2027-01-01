@@ -16626,7 +16626,7 @@
     },
     {
       "metricKey": "wagyu-carcass-production",
-      "pageId": null,
+      "pageId": "ranking:wagyu-carcass-production",
       "title": "和牛(枝肉)の生産量",
       "sources": [
         {
@@ -16933,7 +16933,7 @@
     },
     {
       "metricKey": "workers-per-establishment-manufacturing",
-      "pageId": null,
+      "pageId": "ranking:workers-per-establishment-manufacturing",
       "title": "製造業の1事業所当たりの従業者数",
       "sources": [
         {

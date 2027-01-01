@@ -16578,7 +16578,7 @@
     },
     {
       "metricKey": "wagyu-steer-shipment-count",
-      "pageId": null,
+      "pageId": "ranking:wagyu-steer-shipment-count",
       "title": "去勢和牛の出荷頭数",
       "sources": [
         {
@@ -16907,7 +16907,7 @@
     },
     {
       "metricKey": "winter-spring-cucumber-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:winter-spring-cucumber-harvest-volume",
       "title": "冬春きゅうりの収穫量",
       "sources": [
         {
@@ -17515,7 +17515,7 @@
     },
     {
       "metricKey": "wood-waste-boiler-count",
-      "pageId": null,
+      "pageId": "ranking:wood-waste-boiler-count",
       "title": "木くずを燃やすボイラーの数",
       "sources": [
         {

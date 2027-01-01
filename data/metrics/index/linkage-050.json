@@ -16454,7 +16454,7 @@
     },
     {
       "metricKey": "university-expense-prefecture",
-      "pageId": null,
+      "pageId": "ranking:university-expense-prefecture",
       "title": "大学費",
       "sources": [
         {
@@ -16492,7 +16492,7 @@
     },
     {
       "metricKey": "video-production-headquartered-company-count",
-      "pageId": null,
+      "pageId": "ranking:video-production-headquartered-company-count",
       "title": "映画・テレビ番組などの映像制作・配給会社の本社数",
       "sources": [
         {
@@ -16560,7 +16560,7 @@
     },
     {
       "metricKey": "work-suspension-seekers-male",
-      "pageId": null,
+      "pageId": "ranking:work-suspension-seekers-male",
       "title": "男性の就業休止希望者数",
       "sources": [
         {
@@ -16592,7 +16592,7 @@
     },
     {
       "metricKey": "workers-living-in-other-prefecture-female",
-      "pageId": null,
+      "pageId": "ranking:workers-living-in-other-prefecture-female",
       "title": "女性の他県に常住している就業者数",
       "sources": [
         {
