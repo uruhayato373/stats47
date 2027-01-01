@@ -11,24 +11,27 @@ interface SurveyCityRanking {
   title: string;
 }
 
-// 調査ハブと同じ別名統合・系列終了の扱い。市区町村だけの指標もあるので県の一覧から推定しない。
+// 調査ハブと同じ別名統合・系列終了の扱い (終わった系列は出さない。その調査の全部が終わっているときだけ出す)。市区町村だけの指標もあるので県の一覧から推定しない。
 function buildIndex() {
   const subtitles = buildMunicipalityRankingSubtitles();
   const bySurvey = new Map<string, SurveyCityRanking[]>();
+  const ended = new Map<string, SurveyCityRanking[]>();
   for (const rankingKey of KNOWN_MUNICIPALITY_RANKING_KEYS) {
     const metric = METRICS_REGISTRY[rankingKey];
-    if (metric.seriesEnd || metric.isActive === false) continue;
+    if (metric.isActive === false) continue;
     const { surveyIds } = resolveSurveyLinkage(
       metric.citySource ? { ...metric, source: metric.citySource } : metric,
       METRICS_REGISTRY,
     );
     const title = municipalityRankingDisplayTitle({ title: metric.title, subtitle: subtitles.get(rankingKey) });
     for (const id of new Set(surveyIds.map(canonicalSurveyHubKey))) {
-      const list = bySurvey.get(id) ?? [];
+      const target = metric.seriesEnd ? ended : bySurvey;
+      const list = target.get(id) ?? [];
       list.push({ rankingKey, title });
-      bySurvey.set(id, list);
+      target.set(id, list);
     }
   }
+  for (const [id, list] of ended) if (!bySurvey.has(id)) bySurvey.set(id, list);
   return bySurvey;
 }
 

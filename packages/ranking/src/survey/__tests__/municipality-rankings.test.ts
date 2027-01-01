@@ -30,6 +30,9 @@ describe('調査別の市区町村ランキング', () => {
     for (const survey of surveys) {
       const keys = municipalityRankingsForSurvey(survey.id).map(x => x.rankingKey);
       expect(new Set(keys).size, survey.id).toBe(keys.length);
+      // 終わった系列は、続いている系列と並べない (県の調査ページと同じ)。全部が終わった調査だけが出す
+      const ended = keys.filter(key => METRICS_REGISTRY[key].seriesEnd).length;
+      expect([0, keys.length], survey.id).toContain(ended);
       for (const key of keys) all.add(key);
     }
     // 統計調査ではない行政の集計 (ふるさと納税) は調査ハブを持たない。理由付きで宣言した指標だけを除く
@@ -37,6 +40,11 @@ describe('調査別の市区町村ランキング', () => {
       const metric = METRICS_REGISTRY[key];
       return !(metric.surveyScope === 'not-applicable' && metric.surveyScopeReason);
     });
-    expect(all).toEqual(new Set(fromSurvey));
+    expect([...all].filter(key => !fromSurvey.includes(key))).toEqual([]);
+    expect(fromSurvey.filter(key => !all.has(key) && !METRICS_REGISTRY[key].seriesEnd)).toEqual([]);
+  });
+
+  it('終わった調査の指標も、調査のページから届く', () => {
+    expect(municipalityRankingsForSurvey('commercial-statistics').length).toBeGreaterThan(0);
   });
 });
