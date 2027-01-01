@@ -1,45 +1,43 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T22:41:00.636Z",
-  "runId": "1798238172000",
+  "generatedAt": "2027-01-01T22:40:48.355Z",
+  "runId": "1798842951000",
   "sources": [
     {
       "source": "a8",
       "capability": "site-outcomes",
-      "observedAt": "2026-12-25T22:36:37.200Z",
+      "observedAt": "2027-01-01T22:36:23.440Z",
       "activated": true,
-      "status": "pass",
-      "code": null,
-      "runId": "1798238172000",
+      "status": "failed",
+      "code": "auth_required",
+      "runId": "1798842951000",
       "runAttempt": 1,
-      "metricsAvailable": true,
+      "metricsAvailable": false,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "0c50bd4778f2c1b2c726a54b64b165b5e16892093aaa053d9e607462685a1a91",
-        "bytes": 459202
+        "sha256": "537b708c4cc55e8c48461549465957e2c548e0f3907fe4df11985ab964ef36a1",
+        "bytes": 1095
       },
-      "quality": {
-        "dailyRows": 0
-      },
+      "quality": null,
       "knownIncomplete": null,
       "remaining": null
     },
     {
       "source": "note",
       "capability": "dashboard-metrics",
-      "observedAt": "2026-12-25T22:36:51.711Z",
+      "observedAt": "2027-01-01T22:36:29.323Z",
       "activated": true,
       "status": "failed",
       "code": "report_incomplete",
-      "runId": "1798238172000",
+      "runId": "1798842951000",
       "runAttempt": 1,
       "metricsAvailable": false,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "1b8962674ecdd471babcc2180c7b90af5bcb9c07431a9f6cdc5fe146cd143d1c",
-        "bytes": 1396279
+        "sha256": "70cae39d2c900de3f3e030816cb24d481a6febf353232c57cfa2b04125b5845e",
+        "bytes": 1405078
       },
       "quality": {
         "expectedRows": null,
@@ -48,8 +46,8 @@
         "totalsMatched": false,
         "paginationComplete": false,
         "revenue": {
-          "date": "2026-12-26",
-          "month": "2026-12",
+          "date": "2027-01-02",
+          "month": "2027-01",
           "monthToDateYen": 0,
           "closedMonths": {
             "2026-07": 300,
@@ -67,18 +65,18 @@
     {
       "source": "gsc",
       "capability": "verified-coverage-export",
-      "observedAt": "2026-12-25T22:37:23.943Z",
+      "observedAt": "2027-01-01T22:37:02.995Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1798238172000",
+      "runId": "1798842951000",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "5aa4aa99e9dfe7c4a643c58bfeec22f896ae405701bea91c338ed615a87d1cd6",
-        "bytes": 4896068
+        "sha256": "5f84e4155bbd7aef9aa7a08721394ba4aa79d544571b03f8b3ce62babb4faa06",
+        "bytes": 4945316
       },
       "quality": null,
       "knownIncomplete": null,
@@ -87,25 +85,25 @@
     {
       "source": "kdp",
       "capability": "publication-daily-and-monthly-royalties",
-      "observedAt": "2026-12-25T22:38:27.303Z",
+      "observedAt": "2027-01-01T22:38:11.823Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1798238172000",
+      "runId": "1798842951000",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "50db6786211a1d1382f2355873868bce0af58ff6478701e5b008dc15311cdcbc",
-        "bytes": 45028
+        "sha256": "cd4d48336485811699b623515c38de33bb8f3246ec154edacd22571ba500e3ab",
+        "bytes": 43124
       },
       "quality": {
         "monthlyPeriod": "2026-11",
         "monthlyRows": 0,
         "monthlyComplete": true,
         "revenue": {
-          "date": "2026-12-25",
+          "date": "2027-01-01",
           "royaltyYen": 0,
           "paidOrders": 0
         },
@@ -136,7 +134,7 @@
             ],
             "evidencePath": "vault:kdp/monthly/month-10",
             "evidenceSha256": "fb8ab0d8215111067554e9d149661f32d2b9ad72e5be57ff1b43ffa556f53d2a",
-            "recordedAt": "2026-12-25T22:38:27.303Z"
+            "recordedAt": "2027-01-01T22:38:11.823Z"
           }
         },
         "dailyRows": 0
@@ -147,21 +145,21 @@
     {
       "source": "rakuten",
       "capability": "monthly-outcomes",
-      "observedAt": "2026-12-25T22:40:54.425Z",
+      "observedAt": "2027-01-01T22:40:41.791Z",
       "activated": true,
       "status": "pass",
       "code": null,
-      "runId": "1798238172000",
+      "runId": "1798842951000",
       "runAttempt": 1,
       "metricsAvailable": true,
       "inventoryAvailable": false,
       "collectionAttempted": true,
       "evidence": {
-        "sha256": "380cdb3c7968b0ad6475360bc570758b815078b9f84138dc29fd7f9c72c21d98",
-        "bytes": 1705
+        "sha256": "0195e18f7947d94ef37afabda9d4c1b28069ee587028554ef4fa6617c8d96b4f",
+        "bytes": 2037
       },
       "quality": {
-        "dailyRows": 10
+        "dailyRows": 3
       },
       "knownIncomplete": null,
       "remaining": null
@@ -178,32 +176,25 @@
   },
   "revenueDaily": [
     {
-      "channel": "a8",
-      "status": "pass",
-      "start": "2026-12-01",
-      "end": "2026-12-25",
-      "rows": 0
-    },
-    {
       "channel": "note",
       "status": "pass",
-      "start": "2026-11-01",
-      "end": "2026-12-25",
+      "start": "2026-12-01",
+      "end": "2027-01-01",
       "rows": 0
     },
     {
       "channel": "kdp",
       "status": "pass",
-      "start": "2026-11-21",
-      "end": "2026-12-25",
+      "start": "2026-11-28",
+      "end": "2027-01-01",
       "rows": 0
     },
     {
       "channel": "rakuten",
       "status": "pass",
-      "start": "2026-11-01",
-      "end": "2026-12-25",
-      "rows": 10
+      "start": "2026-12-01",
+      "end": "2027-01-01",
+      "rows": 3
     }
   ],
   "status": "action_required"

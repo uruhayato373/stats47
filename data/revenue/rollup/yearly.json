@@ -52,11 +52,11 @@
       "channel": "note",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 365,
-      "coveredDays": 359,
-      "revenueYen": null,
-      "orders": null,
+      "coveredDays": 365,
+      "revenueYen": 900,
+      "orders": 3,
       "provisional": false,
       "kinds": {
         "sales": {
@@ -86,7 +86,7 @@
       "end": "2026-12-31",
       "status": "partial",
       "expectedDays": 365,
-      "coveredDays": 114,
+      "coveredDays": 120,
       "revenueYen": null,
       "orders": null,
       "provisional": true,
@@ -130,18 +130,60 @@
       "channel": "rakuten",
       "start": "2026-01-01",
       "end": "2026-12-31",
-      "status": "partial",
+      "status": "ok",
       "expectedDays": 365,
-      "coveredDays": 359,
-      "revenueYen": null,
+      "coveredDays": 365,
+      "revenueYen": 0,
       "orders": null,
       "provisional": false,
       "kinds": {
         "clicks": {
-          "quantity": 59,
+          "quantity": 60,
           "amountYen": 0
         }
       },
+      "products": {}
+    },
+    {
+      "period": "2027",
+      "channel": "note",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2027",
+      "channel": "kdp",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
+      "products": {}
+    },
+    {
+      "period": "2027",
+      "channel": "rakuten",
+      "start": "2027-01-01",
+      "end": "2027-12-31",
+      "status": "partial",
+      "expectedDays": 365,
+      "coveredDays": 1,
+      "revenueYen": null,
+      "orders": null,
+      "provisional": false,
+      "kinds": {},
       "products": {}
     }
   ]

@@ -5,9 +5,9 @@
   "coverage": [
     {
       "start": "2026-12-01",
-      "end": "2026-12-25",
-      "observedAt": "2026-12-25T22:40:54.425Z",
-      "evidenceSha256": "380cdb3c7968b0ad6475360bc570758b815078b9f84138dc29fd7f9c72c21d98"
+      "end": "2026-12-31",
+      "observedAt": "2027-01-01T22:40:41.791Z",
+      "evidenceSha256": "0195e18f7947d94ef37afabda9d4c1b28069ee587028554ef4fa6617c8d96b4f"
     }
   ],
   "rows": [
@@ -18,7 +18,7 @@
       "kind": "clicks",
       "quantity": 2,
       "finality": "provisional",
-      "observedAt": "2026-12-25T22:40:59.125Z"
+      "observedAt": "2027-01-01T22:40:46.817Z"
     },
     {
       "date": "2026-12-20",
@@ -27,7 +27,16 @@
       "kind": "clicks",
       "quantity": 1,
       "finality": "provisional",
-      "observedAt": "2026-12-25T22:40:59.125Z"
+      "observedAt": "2027-01-01T22:40:46.817Z"
+    },
+    {
+      "date": "2026-12-26",
+      "channel": "rakuten",
+      "productId": null,
+      "kind": "clicks",
+      "quantity": 1,
+      "finality": "provisional",
+      "observedAt": "2027-01-01T22:40:46.817Z"
     }
   ]
 }
