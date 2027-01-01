@@ -15203,7 +15203,7 @@
     },
     {
       "metricKey": "rice-seaborne-cargo",
-      "pageId": null,
+      "pageId": "ranking:rice-seaborne-cargo",
       "title": "米の海上出入貨物量",
       "sources": [
         {
@@ -15248,7 +15248,7 @@
     },
     {
       "metricKey": "rice-transplanter-owning-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:rice-transplanter-owning-farm-entity-count",
       "title": "田植機を持つ農業経営体の数",
       "sources": [
         {
@@ -15310,7 +15310,7 @@
     },
     {
       "metricKey": "sawtooth-oak-planted-forest-area",
-      "pageId": null,
+      "pageId": "ranking:sawtooth-oak-planted-forest-area",
       "title": "クヌギの人工林の面積",
       "sources": [
         {

@@ -13412,7 +13412,7 @@
     },
     {
       "metricKey": "recordable-disc-price",
-      "pageId": null,
+      "pageId": "ranking:recordable-disc-price",
       "title": "録画用ディスクの価格",
       "sources": [
         {
@@ -13451,7 +13451,7 @@
     },
     {
       "metricKey": "retail-internet-sales-share",
-      "pageId": null,
+      "pageId": "ranking:retail-internet-sales-share",
       "title": "小売業の販売額に占めるインターネット販売の割合",
       "sources": [
         {
@@ -13558,7 +13558,7 @@
     },
     {
       "metricKey": "rice-grains-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:rice-grains-retail-item-sales",
       "title": "米穀類の小売販売額",
       "sources": [
         {
@@ -13707,7 +13707,7 @@
     },
     {
       "metricKey": "rural-settlement-did-car-30min-share",
-      "pageId": null,
+      "pageId": "ranking:rural-settlement-did-car-30min-share",
       "title": "市街地まで車で30分以上の農業集落の割合",
       "sources": [
         {
@@ -13897,7 +13897,7 @@
     },
     {
       "metricKey": "self-study-time-all",
-      "pageId": null,
+      "pageId": "ranking:self-study-time-all",
       "title": "学習・自己啓発の平均時間",
       "sources": [
         {

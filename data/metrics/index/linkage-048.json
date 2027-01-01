@@ -11800,7 +11800,7 @@
     },
     {
       "metricKey": "rice-store-floor-area",
-      "pageId": null,
+      "pageId": "ranking:rice-store-floor-area",
       "title": "米屋の売場面積",
       "sources": [
         {
@@ -12439,7 +12439,7 @@
     },
     {
       "metricKey": "salted-seafood-production",
-      "pageId": null,
+      "pageId": "ranking:salted-seafood-production",
       "title": "塩蔵品の生産量",
       "sources": [
         {
@@ -12517,7 +12517,7 @@
     },
     {
       "metricKey": "school-violence-property-damage-count",
-      "pageId": null,
+      "pageId": "ranking:school-violence-property-damage-count",
       "title": "学校の器物を壊す行為の件数",
       "sources": [
         {

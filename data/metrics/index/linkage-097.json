@@ -15850,7 +15850,7 @@
     },
     {
       "metricKey": "rental-car-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:rental-car-annual-sales",
       "title": "レンタカーの年間売上高",
       "sources": [
         {
@@ -16264,7 +16264,7 @@
     },
     {
       "metricKey": "retail-internet-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:retail-internet-establishment-share",
       "title": "インターネット販売をしている小売の事業所の割合",
       "sources": [
         {
@@ -16309,7 +16309,7 @@
     },
     {
       "metricKey": "rice-cracker-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:rice-cracker-shipment-value",
       "title": "せんべい・あられなど米菓の出荷額",
       "sources": [
         {
@@ -16774,7 +16774,7 @@
     },
     {
       "metricKey": "rice-farm-household-harvest",
-      "pageId": null,
+      "pageId": "ranking:rice-farm-household-harvest",
       "title": "米農家1戸当たりの米の脱穀量",
       "sources": [
         {
@@ -16848,7 +16848,7 @@
     },
     {
       "metricKey": "route-bus-operator-employee-count",
-      "pageId": null,
+      "pageId": "ranking:route-bus-operator-employee-count",
       "title": "路線バスの運行業の従業者数",
       "sources": [
         {
@@ -17197,7 +17197,7 @@
     },
     {
       "metricKey": "school-30mbps-internet-connection-rate-high-school",
-      "pageId": null,
+      "pageId": "ranking:school-30mbps-internet-connection-rate-high-school",
       "title": "学校の30Mbps以上回線の接続率",
       "sources": [
         {

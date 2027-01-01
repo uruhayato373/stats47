@@ -11267,7 +11267,7 @@
     },
     {
       "metricKey": "recycled-resource-wholesale-establishments",
-      "pageId": null,
+      "pageId": "ranking:recycled-resource-wholesale-establishments",
       "title": "再生資源（スクラップ・古紙など）の卸売事業所の数",
       "sources": [
         {
@@ -11467,7 +11467,7 @@
     },
     {
       "metricKey": "registered-foreigners-medical-services-status",
-      "pageId": null,
+      "pageId": "ranking:registered-foreigners-medical-services-status",
       "title": "在留資格が「医療」の外国人登録者数",
       "sources": [
         {
@@ -11503,7 +11503,7 @@
     },
     {
       "metricKey": "rice-contract-work-entity-count",
-      "pageId": null,
+      "pageId": "ranking:rice-contract-work-entity-count",
       "title": "稲作の作業を請け負う農業経営体の数",
       "sources": [
         {
@@ -11612,7 +11612,7 @@
     },
     {
       "metricKey": "rice-mutual-aid-insured-area",
-      "pageId": null,
+      "pageId": "ranking:rice-mutual-aid-insured-area",
       "title": "水稲共済に加入する田の面積",
       "sources": [
         {
@@ -11804,7 +11804,7 @@
     },
     {
       "metricKey": "rice-mutual-aid-insured-farm-count",
-      "pageId": null,
+      "pageId": "ranking:rice-mutual-aid-insured-farm-count",
       "title": "水稲共済に加入する農家の数",
       "sources": [
         {
@@ -12163,7 +12163,7 @@
     },
     {
       "metricKey": "security-camera-elevator-apartment-rate",
-      "pageId": null,
+      "pageId": "ranking:security-camera-elevator-apartment-rate",
       "title": "エレベーターに防犯カメラがある共同住宅の割合",
       "sources": [
         {

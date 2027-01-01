@@ -13850,7 +13850,7 @@
     },
     {
       "metricKey": "retirement-allowance-all-retirees-admin-prefecture",
-      "pageId": null,
+      "pageId": "ranking:retirement-allowance-all-retirees-admin-prefecture",
       "title": "一般行政職 全退職者の平均退職手当",
       "sources": [
         {
@@ -13909,7 +13909,7 @@
     },
     {
       "metricKey": "robot-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:robot-manufacturing-industry-employee-count",
       "title": "ロボット製造業の従業者数",
       "sources": [
         {
@@ -14363,7 +14363,7 @@
     },
     {
       "metricKey": "roundwood-larch-production-volume",
-      "pageId": null,
+      "pageId": "ranking:roundwood-larch-production-volume",
       "title": "からまつの丸太の生産量",
       "sources": [
         {
@@ -15266,7 +15266,7 @@
     },
     {
       "metricKey": "rural-settlement-airport-car-60min-share",
-      "pageId": null,
+      "pageId": "ranking:rural-settlement-airport-car-60min-share",
       "title": "空港まで車で1時間以上の農業集落の割合",
       "sources": [
         {
@@ -15311,7 +15311,7 @@
     },
     {
       "metricKey": "rural-settlement-municipal-office-transit-30min-share",
-      "pageId": null,
+      "pageId": "ranking:rural-settlement-municipal-office-transit-30min-share",
       "title": "役所まで公共交通で30分以上の集落の割合",
       "sources": [
         {
@@ -15389,7 +15389,7 @@
     },
     {
       "metricKey": "school-30mbps-internet-connection-rate-all",
-      "pageId": null,
+      "pageId": "ranking:school-30mbps-internet-connection-rate-all",
       "title": "学校の30Mbps以上回線の接続率",
       "sources": [
         {
@@ -15435,7 +15435,7 @@
     },
     {
       "metricKey": "school-nonattendance-never-attended-share",
-      "pageId": null,
+      "pageId": "ranking:school-nonattendance-never-attended-share",
       "title": "不登校の小・中学生のうち一度も出席しなかった割合",
       "sources": [
         {
@@ -15549,7 +15549,7 @@
     },
     {
       "metricKey": "sepsis-death-count-former-classification",
-      "pageId": null,
+      "pageId": "ranking:sepsis-death-count-former-classification",
       "title": "敗血症による死亡者数",
       "sources": [
         {

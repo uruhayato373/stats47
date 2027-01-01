@@ -12020,7 +12020,7 @@
     },
     {
       "metricKey": "residential-land-asset-value-per-household",
-      "pageId": null,
+      "pageId": "ranking:residential-land-asset-value-per-household",
       "title": "1世帯が持つ自宅の土地の資産額",
       "sources": [
         {
@@ -12154,7 +12154,7 @@
     },
     {
       "metricKey": "retail-parking-space-count",
-      "pageId": null,
+      "pageId": "ranking:retail-parking-space-count",
       "title": "小売店の専用駐車場の収容台数",
       "sources": [
         {
@@ -12217,7 +12217,7 @@
     },
     {
       "metricKey": "seedlings-seeds-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:seedlings-seeds-retail-item-sales",
       "title": "苗・種子の小売販売額",
       "sources": [
         {

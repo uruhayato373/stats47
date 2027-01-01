@@ -270,7 +270,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "agriculture-management-survey": {
-    "categoryKey": "economy",
+    "categoryKey": "agriculture",
     "representatives": [
       {
         "rankingKey": "total-farm-household-income",
@@ -740,6 +740,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "消費者物価指数変化率",
         "readerLabel": "消費者物価指数変化率",
         "subtitle": "光熱・水道"
+      }
+    ]
+  },
+  "crop-mutual-aid-statistics": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "rice-mutual-aid-insured-amount",
+        "title": "水稲共済の補償の限度額",
+        "readerLabel": "水稲共済の補償の限度額"
+      },
+      {
+        "rankingKey": "rice-mutual-aid-insured-area",
+        "title": "水稲共済に加入する田の面積",
+        "readerLabel": "水稲共済に加入する田の面積"
+      },
+      {
+        "rankingKey": "rice-mutual-aid-insured-farm-count",
+        "title": "水稲共済に加入する農家の数",
+        "readerLabel": "水稲共済に加入する農家の数"
       }
     ]
   },
@@ -3526,6 +3546,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "教育費割合",
         "readerLabel": "教育費割合",
         "subtitle": "都道府県財政"
+      }
+    ]
+  },
+  "producer-rice-stock-survey": {
+    "categoryKey": "agriculture",
+    "representatives": [
+      {
+        "rankingKey": "rice-farm-household-consumption",
+        "title": "米農家1戸当たりの米の消費量",
+        "readerLabel": "米農家1戸当たりの米の消費量"
+      },
+      {
+        "rankingKey": "rice-farm-household-glutinous-rice-consumption",
+        "title": "米農家1戸当たりのもち米の消費量",
+        "readerLabel": "米農家1戸当たりのもち米の消費量"
+      },
+      {
+        "rankingKey": "rice-farm-household-glutinous-rice-harvest",
+        "title": "米農家1戸当たりのもち米の脱穀量",
+        "readerLabel": "米農家1戸当たりのもち米の脱穀量"
       }
     ]
   },

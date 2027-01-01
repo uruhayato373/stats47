@@ -9790,7 +9790,7 @@
     },
     {
       "metricKey": "retail-24-hour-store-share",
-      "pageId": null,
+      "pageId": "ranking:retail-24-hour-store-share",
       "title": "24時間営業の小売店の割合",
       "sources": [
         {
@@ -9867,7 +9867,7 @@
     },
     {
       "metricKey": "retail-door-to-door-sales-share",
-      "pageId": null,
+      "pageId": "ranking:retail-door-to-door-sales-share",
       "title": "小売業の販売額に占める訪問販売の割合",
       "sources": [
         {
@@ -9974,7 +9974,7 @@
     },
     {
       "metricKey": "rice-farm-household-glutinous-rice-harvest",
-      "pageId": null,
+      "pageId": "ranking:rice-farm-household-glutinous-rice-harvest",
       "title": "米農家1戸当たりのもち米の脱穀量",
       "sources": [
         {
@@ -10087,7 +10087,7 @@
     },
     {
       "metricKey": "sales-worker-continuous-employment-years",
-      "pageId": null,
+      "pageId": "ranking:sales-worker-continuous-employment-years",
       "title": "販売の仕事をする人の平均勤続年数",
       "sources": [
         {

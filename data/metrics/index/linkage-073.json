@@ -11329,7 +11329,7 @@
     },
     {
       "metricKey": "sanitation-assistance-cost-prefecture",
-      "pageId": null,
+      "pageId": "ranking:sanitation-assistance-cost-prefecture",
       "title": "衛生分野の扶助費",
       "sources": [
         {
@@ -11367,7 +11367,7 @@
     },
     {
       "metricKey": "second-residential-land-without-user-share",
-      "pageId": null,
+      "pageId": "ranking:second-residential-land-without-user-share",
       "title": "自宅の敷地以外に持つ宅地のうち使う人がいない割合",
       "sources": [
         {
@@ -11412,7 +11412,7 @@
     },
     {
       "metricKey": "securities-balance-per-household-all",
-      "pageId": null,
+      "pageId": "ranking:securities-balance-per-household-all",
       "title": "単身を含む全世帯の有価証券の保有額",
       "sources": [
         {

@@ -14654,7 +14654,7 @@
     },
     {
       "metricKey": "rebar-worker-count",
-      "pageId": null,
+      "pageId": "ranking:rebar-worker-count",
       "title": "鉄筋工の人数",
       "sources": [
         {
@@ -14765,7 +14765,7 @@
     },
     {
       "metricKey": "rope-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:rope-manufacturing-industry-employee-count",
       "title": "ロープ・綱製造業の従業者数",
       "sources": [
         {

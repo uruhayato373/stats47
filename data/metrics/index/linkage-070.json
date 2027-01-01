@@ -14324,7 +14324,7 @@
     },
     {
       "metricKey": "relaxation-time-all",
-      "pageId": null,
+      "pageId": "ranking:relaxation-time-all",
       "title": "休養・くつろぎの平均時間",
       "sources": [
         {
@@ -14557,7 +14557,7 @@
     },
     {
       "metricKey": "retail-large-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:retail-large-establishment-share",
       "title": "従業者50人以上の小売業の事業所の割合",
       "sources": [
         {
@@ -14634,7 +14634,7 @@
     },
     {
       "metricKey": "rice-drying-contract-area",
-      "pageId": null,
+      "pageId": "ranking:rice-drying-contract-area",
       "title": "もみの乾燥を請け負った面積",
       "sources": [
         {
@@ -14725,7 +14725,7 @@
     },
     {
       "metricKey": "rice-farm-household-glutinous-rice-giveaway",
-      "pageId": null,
+      "pageId": "ranking:rice-farm-household-glutinous-rice-giveaway",
       "title": "米農家1戸当たりの無償で譲ったもち米の量",
       "sources": [
         {
@@ -14799,7 +14799,7 @@
     },
     {
       "metricKey": "robbery-clearance-count",
-      "pageId": null,
+      "pageId": "ranking:robbery-clearance-count",
       "title": "強盗の検挙件数",
       "sources": [
         {
@@ -14874,7 +14874,7 @@
     },
     {
       "metricKey": "school-cio-appointment-rate-all",
-      "pageId": null,
+      "pageId": "ranking:school-cio-appointment-rate-all",
       "title": "学校の情報化責任者（学校CIO）の設置率",
       "sources": [
         {

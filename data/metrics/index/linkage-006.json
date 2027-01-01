@@ -12334,7 +12334,7 @@
     },
     {
       "metricKey": "rice-mutual-aid-insured-amount",
-      "pageId": null,
+      "pageId": "ranking:rice-mutual-aid-insured-amount",
       "title": "水稲共済の補償の限度額",
       "sources": [
         {
@@ -12616,7 +12616,7 @@
     },
     {
       "metricKey": "scarf-handkerchief-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:scarf-handkerchief-manufacturing-industry-employee-count",
       "title": "スカーフ・マフラー・ハンカチーフ製造業の従業者数",
       "sources": [
         {
@@ -13045,7 +13045,7 @@
     },
     {
       "metricKey": "self-farm-engaged-member-count",
-      "pageId": null,
+      "pageId": "ranking:self-farm-engaged-member-count",
       "title": "自分の家の農業をした世帯員の数",
       "sources": [
         {

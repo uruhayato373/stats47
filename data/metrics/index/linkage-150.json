@@ -14585,7 +14585,7 @@
     },
     {
       "metricKey": "receptionist-worker-count",
-      "pageId": null,
+      "pageId": "ranking:receptionist-worker-count",
       "title": "受付・案内の事務員の人数",
       "sources": [
         {
@@ -15183,7 +15183,7 @@
     },
     {
       "metricKey": "rural-settlement-meeting-festival-agenda-share",
-      "pageId": null,
+      "pageId": "ranking:rural-settlement-meeting-festival-agenda-share",
       "title": "祭りや行事を寄り合いで話した集落の割合",
       "sources": [
         {
@@ -15257,7 +15257,7 @@
     },
     {
       "metricKey": "rural-settlement-welfare-activity-count",
-      "pageId": null,
+      "pageId": "ranking:rural-settlement-welfare-activity-count",
       "title": "高齢者などの福祉活動をする集落の数",
       "sources": [
         {
@@ -15306,7 +15306,7 @@
     },
     {
       "metricKey": "scheduled-cash-earnings-size-100-999-female",
-      "pageId": null,
+      "pageId": "ranking:scheduled-cash-earnings-size-100-999-female",
       "title": "所定内給与額",
       "sources": [
         {
@@ -15338,7 +15338,7 @@
     },
     {
       "metricKey": "secondary-industry-workers-female",
-      "pageId": null,
+      "pageId": "ranking:secondary-industry-workers-female",
       "title": "女性の第2次産業就業者数",
       "sources": [
         {
@@ -15370,7 +15370,7 @@
     },
     {
       "metricKey": "self-sufficient-farm-household-lent-land-area",
-      "pageId": null,
+      "pageId": "ranking:self-sufficient-farm-household-lent-land-area",
       "title": "自給的農家が貸している耕地の面積",
       "sources": [
         {

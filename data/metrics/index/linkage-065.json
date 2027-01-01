@@ -13392,7 +13392,7 @@
     },
     {
       "metricKey": "securities-commodity-trading-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:securities-commodity-trading-establishment-count",
       "title": "証券会社などの金融商品・先物取引業の事業所数",
       "sources": [
         {
@@ -13653,7 +13653,7 @@
     },
     {
       "metricKey": "self-employed-continuous-business-years",
-      "pageId": null,
+      "pageId": "ranking:self-employed-continuous-business-years",
       "title": "自営業主が今の事業を続けている平均年数",
       "sources": [
         {

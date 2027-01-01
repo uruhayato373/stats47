@@ -13572,7 +13572,7 @@
     },
     {
       "metricKey": "retail-cash-sales-share",
-      "pageId": null,
+      "pageId": "ranking:retail-cash-sales-share",
       "title": "小売の販売額に占める現金販売の割合",
       "sources": [
         {
@@ -13649,7 +13649,7 @@
     },
     {
       "metricKey": "retail-over-the-counter-sales-share",
-      "pageId": null,
+      "pageId": "ranking:retail-over-the-counter-sales-share",
       "title": "小売業の販売額に占める店頭での販売の割合",
       "sources": [
         {
@@ -13756,7 +13756,7 @@
     },
     {
       "metricKey": "retort-food-manufacturing-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:retort-food-manufacturing-industry-employee-count",
       "title": "レトルト食品製造業の従業者数",
       "sources": [
         {
@@ -14185,7 +14185,7 @@
     },
     {
       "metricKey": "sawmill-roundwood-demand-volume",
-      "pageId": null,
+      "pageId": "ranking:sawmill-roundwood-demand-volume",
       "title": "製材工場に入る丸太の量",
       "sources": [
         {
@@ -14670,7 +14670,7 @@
     },
     {
       "metricKey": "scheduled-cash-earnings-size-10-99-male",
-      "pageId": null,
+      "pageId": "ranking:scheduled-cash-earnings-size-10-99-male",
       "title": "所定内給与額",
       "sources": [
         {
@@ -14702,7 +14702,7 @@
     },
     {
       "metricKey": "security-company-sales",
-      "pageId": null,
+      "pageId": "ranking:security-company-sales",
       "title": "警備会社の年間売上高",
       "sources": [
         {

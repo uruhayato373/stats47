@@ -12481,7 +12481,7 @@
     },
     {
       "metricKey": "retirement-allowance-total-prefecture",
-      "pageId": null,
+      "pageId": "ranking:retirement-allowance-total-prefecture",
       "title": "職員の退職金総額",
       "sources": [
         {
@@ -12517,7 +12517,7 @@
     },
     {
       "metricKey": "rice-farm-household-glutinous-rice-sales-volume",
-      "pageId": null,
+      "pageId": "ranking:rice-farm-household-glutinous-rice-sales-volume",
       "title": "米農家1戸当たりのもち米の販売量",
       "sources": [
         {
@@ -12672,7 +12672,7 @@
     },
     {
       "metricKey": "sawnwood-board-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:sawnwood-board-shipment-volume",
       "title": "建築に使う板材の出荷量",
       "sources": [
         {

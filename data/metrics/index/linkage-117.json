@@ -11956,7 +11956,7 @@
     },
     {
       "metricKey": "real-estate-sales-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:real-estate-sales-establishment-count",
       "title": "建物・土地の売買業の事業所数",
       "sources": [
         {
@@ -12450,7 +12450,7 @@
     },
     {
       "metricKey": "religious-goods-retail-goods-seller-count",
-      "pageId": null,
+      "pageId": "ranking:religious-goods-retail-goods-seller-count",
       "title": "仏具などの宗教用具を売る店の数",
       "sources": [
         {
@@ -12805,7 +12805,7 @@
     },
     {
       "metricKey": "retail-branch-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:retail-branch-establishment-share",
       "title": "小売業の事業所に占める支店の割合",
       "sources": [
         {
@@ -13248,7 +13248,7 @@
     },
     {
       "metricKey": "rice-farm-household-table-rice-consumption",
-      "pageId": null,
+      "pageId": "ranking:rice-farm-household-table-rice-consumption",
       "title": "米農家1戸当たりのご飯用の米の消費量",
       "sources": [
         {

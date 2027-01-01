@@ -14382,7 +14382,7 @@
     },
     {
       "metricKey": "road-concrete-product-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:road-concrete-product-shipment-value",
       "title": "道路用コンクリート製品の出荷額",
       "sources": [
         {
@@ -16463,7 +16463,7 @@
     },
     {
       "metricKey": "school-fiber-internet-connection-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:school-fiber-internet-connection-rate-elementary",
       "title": "学校の光ファイバー回線接続率",
       "sources": [
         {

@@ -10303,7 +10303,7 @@
     },
     {
       "metricKey": "rental-car-fleet-count",
-      "pageId": null,
+      "pageId": "ranking:rental-car-fleet-count",
       "title": "レンタカーの保有台数",
       "sources": [
         {
@@ -10871,7 +10871,7 @@
     },
     {
       "metricKey": "roofer-worker-count",
-      "pageId": null,
+      "pageId": "ranking:roofer-worker-count",
       "title": "屋根ふき職人の人数",
       "sources": [
         {
@@ -11465,7 +11465,7 @@
     },
     {
       "metricKey": "salad-lettuce-planted-area",
-      "pageId": null,
+      "pageId": "ranking:salad-lettuce-planted-area",
       "title": "サラダ菜の作付面積",
       "sources": [
         {
@@ -11566,7 +11566,7 @@
     },
     {
       "metricKey": "secondhand-goods-retail-item-sales",
-      "pageId": null,
+      "pageId": "ranking:secondhand-goods-retail-item-sales",
       "title": "中古品（骨董品を除く）の小売販売額",
       "sources": [
         {

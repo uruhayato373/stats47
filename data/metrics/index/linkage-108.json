@@ -12237,7 +12237,7 @@
     },
     {
       "metricKey": "real-balance-amount-prefecture",
-      "pageId": null,
+      "pageId": "ranking:real-balance-amount-prefecture",
       "title": "実質収支",
       "sources": [
         {
@@ -12273,7 +12273,7 @@
     },
     {
       "metricKey": "rice-cracker-producer-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:rice-cracker-producer-establishment-count",
       "title": "せんべい・あられなど米菓の生産事業所数",
       "sources": [
         {
@@ -12738,7 +12738,7 @@
     },
     {
       "metricKey": "school-30mbps-internet-connection-rate-special-needs",
-      "pageId": null,
+      "pageId": "ranking:school-30mbps-internet-connection-rate-special-needs",
       "title": "学校の30Mbps以上回線の接続率",
       "sources": [
         {
@@ -12772,7 +12772,7 @@
     },
     {
       "metricKey": "school-support-counselor-regular-placement-rate-elementary",
-      "pageId": null,
+      "pageId": "ranking:school-support-counselor-regular-placement-rate-elementary",
       "title": "相談員を定期配置する学校の割合",
       "sources": [
         {

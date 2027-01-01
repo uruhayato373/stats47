@@ -13535,7 +13535,7 @@
     },
     {
       "metricKey": "registered-foreigners-professor-status",
-      "pageId": null,
+      "pageId": "ranking:registered-foreigners-professor-status",
       "title": "在留資格が「教授」の外国人登録者数",
       "sources": [
         {
@@ -13828,7 +13828,7 @@
     },
     {
       "metricKey": "retail-mail-order-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:retail-mail-order-establishment-share",
       "title": "通信・カタログ販売をしている小売の事業所の割合",
       "sources": [
         {

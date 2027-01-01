@@ -15723,7 +15723,7 @@
     },
     {
       "metricKey": "rice-farm-household-sales-volume",
-      "pageId": null,
+      "pageId": "ranking:rice-farm-household-sales-volume",
       "title": "米農家1戸当たりの米の販売量",
       "sources": [
         {
@@ -15836,7 +15836,7 @@
     },
     {
       "metricKey": "salvia-bedding-plant-shipment",
-      "pageId": null,
+      "pageId": "ranking:salvia-bedding-plant-shipment",
       "title": "サルビアの花壇用苗の出荷量",
       "sources": [
         {
@@ -15944,7 +15944,7 @@
     },
     {
       "metricKey": "sawmill-domestic-only-plant-share",
-      "pageId": null,
+      "pageId": "ranking:sawmill-domestic-only-plant-share",
       "title": "国産材だけを使う製材工場の割合",
       "sources": [
         {
