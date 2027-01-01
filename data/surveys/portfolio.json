@@ -3,8 +3,8 @@
   "generatedAt": "2027-01-01",
   "linkage": {
     "auditedAt": "2027-01-01",
-    "metrics": 20260,
-    "resolved": 19981,
+    "metrics": 20266,
+    "resolved": 19987,
     "unresolved": 0,
     "coveragePct": 100,
     "unresolvedByReason": {},
@@ -1423,6 +1423,40 @@
       "editorialStatus": "fallback",
       "itemCount": 67,
       "activeItemCount": 67,
+      "liveItemCount": null,
+      "latestDataYear": null,
+      "unresolvedItemCount": null,
+      "orphanStatus": false,
+      "editorialContentExists": false,
+      "readerQuestionCount": null,
+      "relatedArticleCount": null,
+      "gscSnapshotRef": null,
+      "ga4SnapshotRef": null,
+      "metrics": {
+        "gsc": {
+          "status": "insufficient-data"
+        },
+        "ga4": {
+          "status": "insufficient-data"
+        },
+        "internalNav": {
+          "status": "insufficient-data"
+        }
+      },
+      "currentHypothesis": null,
+      "evidenceRefs": [],
+      "lastReviewedAt": null,
+      "nextReviewAt": "2026-10-01"
+    },
+    {
+      "surveyId": "comprehensive-construction-statistics",
+      "name": "建設総合統計",
+      "organization": "国土交通省",
+      "lifecycleStatus": "observe",
+      "linkageStatus": "r2-drift",
+      "editorialStatus": "fallback",
+      "itemCount": 6,
+      "activeItemCount": 6,
       "liveItemCount": null,
       "latestDataYear": null,
       "unresolvedItemCount": null,

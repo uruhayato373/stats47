@@ -4980,6 +4980,40 @@
       ]
     },
     {
+      "metricKey": "construction-work-started-value",
+      "pageId": null,
+      "title": "着工した建設工事の工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003458561",
+          "filters": {
+            "cdCat01": "100",
+            "cdCat02": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003458561",
+          "cdCat01": "100",
+          "cdCat02": "100"
+        },
+        "derived": false,
+        "configHash": "c2641a008377cc3b"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-work-started-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "dementia-under-treatment-person-count",
       "pageId": "ranking:dementia-under-treatment-person-count",
       "title": "認知症で通院している人の数",

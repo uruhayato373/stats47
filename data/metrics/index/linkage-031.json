@@ -4175,6 +4175,40 @@
       "themes": []
     },
     {
+      "metricKey": "housing-work-started-value",
+      "pageId": null,
+      "title": "着工した民間の住宅の工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003458561",
+          "filters": {
+            "cdCat01": "120",
+            "cdCat02": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003458561",
+          "cdCat01": "120",
+          "cdCat02": "110"
+        },
+        "derived": false,
+        "configHash": "9d1d76b14a0ced1e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:housing-work-started-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "in-prefecture-building-prime-completed-construction",
       "pageId": "ranking:in-prefecture-building-prime-completed-construction",
       "title": "県内で施工された建築工事の元請完成工事高",

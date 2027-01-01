@@ -991,6 +991,40 @@
       "themes": []
     },
     {
+      "metricKey": "building-work-started-value",
+      "pageId": null,
+      "title": "着工した建物の工事の工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003458561",
+          "filters": {
+            "cdCat01": "110",
+            "cdCat02": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003458561",
+          "cdCat01": "110",
+          "cdCat02": "100"
+        },
+        "derived": false,
+        "configHash": "f5e2a3bb6a4a9474"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:building-work-started-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "caregiver-employee-leave-system-use-rate",
       "pageId": "ranking:caregiver-employee-leave-system-use-rate",
       "title": "介護をしながら勤める人の両立支援制度の利用率",

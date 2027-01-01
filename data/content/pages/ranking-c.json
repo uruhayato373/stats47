@@ -6050,6 +6050,14 @@
       "published": true
     },
     {
+      "id": "ranking:civil-engineering-work-started-value",
+      "kind": "ranking",
+      "key": "civil-engineering-work-started-value",
+      "title": "着工した土木工事の工事費",
+      "href": "/ranking/civil-engineering-work-started-value",
+      "published": false
+    },
+    {
       "id": "ranking:civil-engineering-works-contractor-completed-construction",
       "kind": "ranking",
       "key": "civil-engineering-works-contractor-completed-construction",
@@ -11280,6 +11288,30 @@
       "title": "建設廃材から作った燃料チップの量",
       "href": "/ranking/construction-waste-fuel-chip-use",
       "published": true
+    },
+    {
+      "id": "ranking:construction-work-started-value",
+      "kind": "ranking",
+      "key": "construction-work-started-value",
+      "title": "着工した建設工事の工事費",
+      "href": "/ranking/construction-work-started-value",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-work-started-value-private",
+      "kind": "ranking",
+      "key": "construction-work-started-value-private",
+      "title": "着工した民間の建設工事の工事費",
+      "href": "/ranking/construction-work-started-value-private",
+      "published": false
+    },
+    {
+      "id": "ranking:construction-work-started-value-public",
+      "kind": "ranking",
+      "key": "construction-work-started-value-public",
+      "title": "着工した公共の建設工事の工事費",
+      "href": "/ranking/construction-work-started-value-public",
+      "published": false
     },
     {
       "id": "ranking:consumer-consultation-accepted-cases",

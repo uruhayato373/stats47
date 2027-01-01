@@ -2075,6 +2075,40 @@
       "themes": []
     },
     {
+      "metricKey": "construction-work-started-value-private",
+      "pageId": null,
+      "title": "着工した民間の建設工事の工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003458561",
+          "filters": {
+            "cdCat01": "100",
+            "cdCat02": "110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003458561",
+          "cdCat01": "100",
+          "cdCat02": "110"
+        },
+        "derived": false,
+        "configHash": "81cb7bd7f962cd00"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-work-started-value-private",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "consumer-price-difference-index-furniture-household",
       "pageId": "ranking:consumer-price-difference-index-furniture-household",
       "title": "消費者物価地域差指数",

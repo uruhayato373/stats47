@@ -1447,6 +1447,7 @@ import { buildingResidenceManagerCount } from "../../../data/metrics/building-re
 import { buildingRevolvingMortgageRegistrationCount } from "../../../data/metrics/building-revolving-mortgage-registration-count";
 import { buildingSaleTransferRegistrationCount } from "../../../data/metrics/building-sale-transfer-registration-count";
 import { buildingTrustRegistrationCount } from "../../../data/metrics/building-trust-registration-count";
+import { buildingWorkStartedValue } from "../../../data/metrics/building-work-started-value";
 import { buildingWorksContractorCompletedConstruction } from "../../../data/metrics/building-works-contractor-completed-construction";
 import { buildingWorksContractorCount } from "../../../data/metrics/building-works-contractor-count";
 import { buildingWorksContractorWorkerCount } from "../../../data/metrics/building-works-contractor-worker-count";
@@ -2299,6 +2300,7 @@ import { civilEngineeringLaborerCount } from "../../../data/metrics/civil-engine
 import { civilEngineeringManagementExpensePrefecture } from "../../../data/metrics/civil-engineering-management-expense-prefecture";
 import { civilEngineeringWorkEmployeeCount } from "../../../data/metrics/civil-engineering-work-employee-count";
 import { civilEngineeringWorkEstablishmentCount } from "../../../data/metrics/civil-engineering-work-establishment-count";
+import { civilEngineeringWorkStartedValue } from "../../../data/metrics/civil-engineering-work-started-value";
 import { civilEngineeringWorksContractorCompletedConstruction } from "../../../data/metrics/civil-engineering-works-contractor-completed-construction";
 import { civilEngineeringWorksContractorCount } from "../../../data/metrics/civil-engineering-works-contractor-count";
 import { civilEngineeringWorksContractorWorkerCount } from "../../../data/metrics/civil-engineering-works-contractor-worker-count";
@@ -2953,6 +2955,9 @@ import { constructionSulfurOxideEmissions } from "../../../data/metrics/construc
 import { constructionTemporaryDayWorkerCount } from "../../../data/metrics/construction-temporary-day-worker-count";
 import { constructionWasteFuelChipShare } from "../../../data/metrics/construction-waste-fuel-chip-share";
 import { constructionWasteFuelChipUse } from "../../../data/metrics/construction-waste-fuel-chip-use";
+import { constructionWorkStartedValuePrivate } from "../../../data/metrics/construction-work-started-value-private";
+import { constructionWorkStartedValuePublic } from "../../../data/metrics/construction-work-started-value-public";
+import { constructionWorkStartedValue } from "../../../data/metrics/construction-work-started-value";
 import { consumerConsultationAcceptedCases } from "../../../data/metrics/consumer-consultation-accepted-cases";
 import { consumerIndustryMachineryManufacturingEmployeeCount } from "../../../data/metrics/consumer-industry-machinery-manufacturing-employee-count";
 import { consumerIndustryMachineryManufacturingEstablishmentCount } from "../../../data/metrics/consumer-industry-machinery-manufacturing-establishment-count";
@@ -8823,6 +8828,7 @@ import { housingRepairServicesGroupConsumptionExpenditure } from "../../../data/
 import { housingRepairsGroupConsumptionExpenditure } from "../../../data/metrics/housing-repairs-group-consumption-expenditure";
 import { housingSafetyHumanRightsConsultationCount } from "../../../data/metrics/housing-safety-human-rights-consultation-count";
 import { housingSiteValuePer33m2 } from "../../../data/metrics/housing-site-value-per-3-3m2";
+import { housingWorkStartedValue } from "../../../data/metrics/housing-work-started-value";
 import { housingWorkerHouseholds } from "../../../data/metrics/housing-worker-households";
 import { hpvVaccinationThirdDoseCount } from "../../../data/metrics/hpv-vaccination-third-dose-count";
 import { hrGeneralAffairsClerkAnnualIncome } from "../../../data/metrics/hr-general-affairs-clerk-annual-income";
@@ -21792,6 +21798,7 @@ export const METRICS: readonly MetricConfig[] = [
   buildingRevolvingMortgageRegistrationCount,
   buildingSaleTransferRegistrationCount,
   buildingTrustRegistrationCount,
+  buildingWorkStartedValue,
   buildingWorksContractorCompletedConstruction,
   buildingWorksContractorCount,
   buildingWorksContractorWorkerCount,
@@ -22644,6 +22651,7 @@ export const METRICS: readonly MetricConfig[] = [
   civilEngineeringManagementExpensePrefecture,
   civilEngineeringWorkEmployeeCount,
   civilEngineeringWorkEstablishmentCount,
+  civilEngineeringWorkStartedValue,
   civilEngineeringWorksContractorCompletedConstruction,
   civilEngineeringWorksContractorCount,
   civilEngineeringWorksContractorWorkerCount,
@@ -23298,6 +23306,9 @@ export const METRICS: readonly MetricConfig[] = [
   constructionTemporaryDayWorkerCount,
   constructionWasteFuelChipShare,
   constructionWasteFuelChipUse,
+  constructionWorkStartedValuePrivate,
+  constructionWorkStartedValuePublic,
+  constructionWorkStartedValue,
   consumerConsultationAcceptedCases,
   consumerIndustryMachineryManufacturingEmployeeCount,
   consumerIndustryMachineryManufacturingEstablishmentCount,
@@ -29168,6 +29179,7 @@ export const METRICS: readonly MetricConfig[] = [
   housingRepairsGroupConsumptionExpenditure,
   housingSafetyHumanRightsConsultationCount,
   housingSiteValuePer33m2,
+  housingWorkStartedValue,
   housingWorkerHouseholds,
   hpvVaccinationThirdDoseCount,
   hrGeneralAffairsClerkAnnualIncome,

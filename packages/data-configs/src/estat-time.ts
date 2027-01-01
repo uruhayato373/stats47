@@ -41,6 +41,24 @@ export function fillMissingTimeFromSurveyDate<T extends { "@time"?: string }>(
 }
 
 /**
+ * 年が時間軸でなく「調査年度」のような分類軸に入っている表 (建設総合統計の 0003458561) の年を、その軸の名称から補う。
+ * 全コードの名称が年だけの軸が 1 つに決まるときだけ使い、決まらなければ何もしない (後段の SURVEY_DATE の判定へ任せる)。
+ */
+export function fillMissingTimeFromYearAxis<T extends { "@time"?: string }>(values: T[], classObj: unknown): T[] {
+  if (!values.some((v) => v["@time"] === undefined)) return values;
+  const asArray = (x: unknown) => (Array.isArray(x) ? x : x ? [x] : []) as Record<string, unknown>[];
+  const axes = asArray(classObj).filter((axis) => /^(調査)?年度?$/.test(String(axis["@name"]).trim())
+    && asArray(axis.CLASS).length > 0 && asArray(axis.CLASS).every((c) => /^\d{4}年度?$/.test(String(c["@name"]).trim())));
+  if (axes.length !== 1) return values;
+  const yearOf = new Map(asArray(axes[0]!.CLASS).map((c) => [String(c["@code"]), String(c["@name"]).trim().slice(0, 4)]));
+  for (const v of values) {
+    const year = yearOf.get(String((v as Record<string, unknown>)[`@${axes[0]!["@id"]}`]));
+    if (v["@time"] === undefined && year) v["@time"] = `${year}000000`;
+  }
+  return values;
+}
+
+/**
  * 時間軸のコードが年でない表 (国民生活基礎調査の `15` = `2022年(令和4年)`、商業動態統計の `27000000` = `平成27年`) を、
  * 時間軸の**名称**の年に直す。
  *

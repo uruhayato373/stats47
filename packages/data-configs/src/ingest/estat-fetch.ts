@@ -1,5 +1,5 @@
 import { readSnapshot, assertLiveEstatAllowed, type SourceEvidence } from "../../scripts/lib/estat-table-reader.js";
-import { fillMissingTimeFromSurveyDate, resolvePopulationYearTimeCodes, resolveSerialTimeCodes } from "../estat-time.js";
+import { fillMissingTimeFromSurveyDate, fillMissingTimeFromYearAxis, resolvePopulationYearTimeCodes, resolveSerialTimeCodes } from "../estat-time.js";
 import { combineLinear, ratioPercent, round1, sumMembers, toEstatValue } from "../estat-transform.js";
 import type { SourceConfig } from "../types.js";
 import { readAppId } from "./batch-context.js";
@@ -390,12 +390,13 @@ export async function fetchEstatData(
   // 採らないのは、config は「どの年を採用するか」の希望であって出典ではないため
   // (実際この 8 件は config が 2018 なのに表は 2003 年調査で、config を年の根拠にすると
   //  2003 年のデータを 2018 年として配信してしまう)。取り出せなければ推測せず失敗させる。
+  const classObj = (stat.CLASS_INF as Record<string, unknown> | undefined)?.CLASS_OBJ;
+  fillMissingTimeFromYearAxis(values, classObj);
   fillMissingTimeFromSurveyDate(
     values,
     stat.TABLE_INF,
     config.statsDataId,
   );
-  const classObj = (stat.CLASS_INF as Record<string, unknown> | undefined)?.CLASS_OBJ;
   const dated = resolveSerialTimeCodes(
     resolvePopulationYearTimeCodes(values, classObj),
     classObj,

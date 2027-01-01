@@ -1933,6 +1933,40 @@
       "themes": []
     },
     {
+      "metricKey": "civil-engineering-work-started-value",
+      "pageId": null,
+      "title": "着工した土木工事の工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003458561",
+          "filters": {
+            "cdCat01": "170",
+            "cdCat02": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003458561",
+          "cdCat01": "170",
+          "cdCat02": "100"
+        },
+        "derived": false,
+        "configHash": "6e2d460187ce1ea6"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:civil-engineering-work-started-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "clinic-psychiatric-social-worker-count",
       "pageId": "ranking:clinic-psychiatric-social-worker-count",
       "title": "診療所で働く精神保健福祉士の数",

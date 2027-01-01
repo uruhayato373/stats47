@@ -2033,6 +2033,40 @@
       "themes": []
     },
     {
+      "metricKey": "construction-work-started-value-public",
+      "pageId": null,
+      "title": "着工した公共の建設工事の工事費",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003458561",
+          "filters": {
+            "cdCat01": "100",
+            "cdCat02": "120"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003458561",
+          "cdCat01": "100",
+          "cdCat02": "120"
+        },
+        "derived": false,
+        "configHash": "76501f6e73ec0005"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:construction-work-started-value-public",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-factory-warehouse-site-area",
       "pageId": "ranking:corporate-factory-warehouse-site-area",
       "title": "法人が所有する工場・倉庫用地の面積",

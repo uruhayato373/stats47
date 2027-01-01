@@ -7,7 +7,17 @@
  */
 import { describe, expect, it } from "vitest";
 
-import { fillMissingTimeFromSurveyDate, resolvePopulationYearTimeCodes, resolveSerialTimeCodes } from "../estat-time";
+import { fillMissingTimeFromSurveyDate, fillMissingTimeFromYearAxis, resolvePopulationYearTimeCodes, resolveSerialTimeCodes } from "../estat-time";
+
+describe("fillMissingTimeFromYearAxis", () => {
+  const axis = (id: string, name: string, ...names: string[]) => ({ "@id": id, "@name": name, CLASS: names.map((n) => ({ "@code": n.slice(0, 4), "@name": n })) });
+  it("調査年度の分類軸から年を採り、年の軸が決まらない表には触れない", () => {
+    const row = () => [{ "@cat03": "2025", "@cat01": "100" } as Record<string, string>];
+    expect(fillMissingTimeFromYearAxis(row(), [axis("cat01", "種類", "計"), axis("cat03", "調査年度", "2025年度")])[0]!["@time"]).toBe("2025000000");
+    expect(fillMissingTimeFromYearAxis(row(), [axis("cat03", "調査年度", "2025年度", "計")])[0]!["@time"]).toBeUndefined();
+    expect(fillMissingTimeFromYearAxis(row(), [axis("cat01", "年度", "2024年度"), axis("cat03", "調査年度", "2025年度")])[0]!["@time"]).toBeUndefined();
+  });
+});
 
 describe("fillMissingTimeFromSurveyDate", () => {
   it("★@time が無い値を SURVEY_DATE の年で埋める", () => {

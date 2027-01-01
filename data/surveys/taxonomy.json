@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "generatedAt": "2026-12-30T08:30:00.662Z",
-  "masterSurveyCount": 246,
+  "masterSurveyCount": 247,
   "ranking": {
-    "metrics": 20260,
-    "activeMetrics": 20090,
-    "applicableMetrics": 19981,
-    "activeApplicableMetrics": 19827,
+    "metrics": 20266,
+    "activeMetrics": 20096,
+    "applicableMetrics": 19987,
+    "activeApplicableMetrics": 19833,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 19981,
+    "resolved": 19987,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 19827,
+    "activeResolved": 19833,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -313,6 +313,7 @@
       "commercial-statistics": 267,
       "communications-usage-trend-survey": 286,
       "community-farming-survey": 67,
+      "comprehensive-construction-statistics": 6,
       "comprehensive-living-conditions-survey": 211,
       "construction-orders-statistics": 101,
       "construction-work-statistics": 17,
@@ -9591,6 +9592,12 @@
     {
       "surveyId": "community-farming-survey",
       "rankingCount": 67,
+      "themeKeys": [],
+      "blogSlugs": []
+    },
+    {
+      "surveyId": "comprehensive-construction-statistics",
+      "rankingCount": 6,
       "themeKeys": [],
       "blogSlugs": []
     },
