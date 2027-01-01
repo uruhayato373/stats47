@@ -1,0 +1,207 @@
+{
+  "site": "stats47.jp",
+  "periods": [
+    {
+      "periodStart": "2026-12-13",
+      "periodEnd": "2026-12-19",
+      "windowDays": 7
+    },
+    {
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "windowDays": 7
+    }
+  ],
+  "domestic": [
+    {
+      "periodStart": "2026-12-13",
+      "periodEnd": "2026-12-19",
+      "windowDays": 7,
+      "status": "ok",
+      "sessions": 471,
+      "byPage": {
+        "inbound-visitors-by-destination": 27,
+        "agricultural-output": 16,
+        "bread-consumption-quantity": 8,
+        "annual-sunshine-duration": 3,
+        "natto-consumption-expenditure": 3,
+        "coffee-consumption-quantity": 2
+      },
+      "byDate": {
+        "2026-12-13": 38,
+        "2026-12-14": 94,
+        "2026-12-15": 83,
+        "2026-12-16": 65,
+        "2026-12-17": 100,
+        "2026-12-18": 70,
+        "2026-12-19": 21
+      }
+    },
+    {
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "windowDays": 7,
+      "status": "ok",
+      "sessions": 369,
+      "byPage": {
+        "inbound-visitors-by-destination": 13,
+        "agricultural-output": 23,
+        "bread-consumption-quantity": 9,
+        "annual-sunshine-duration": 1,
+        "natto-consumption-expenditure": 9,
+        "coffee-consumption-quantity": 4
+      },
+      "byDate": {
+        "2026-12-20": 35,
+        "2026-12-21": 71,
+        "2026-12-22": 81,
+        "2026-12-23": 55,
+        "2026-12-24": 57,
+        "2026-12-25": 50,
+        "2026-12-26": 20
+      }
+    }
+  ],
+  "foreign": [
+    {
+      "periodStart": "2026-12-13",
+      "periodEnd": "2026-12-19",
+      "windowDays": 7,
+      "status": "ok",
+      "countries": {
+        "US": {
+          "pv": 688,
+          "ads": 36,
+          "direct": 659,
+          "unknown": 2,
+          "desktop": 456,
+          "mobile": 232,
+          "municipalities": 186,
+          "map": 0,
+          "municipalPc": 19,
+          "municipalMobile": 167
+        },
+        "CN": {
+          "pv": 2336,
+          "ads": 8,
+          "direct": 1779,
+          "unknown": 552,
+          "desktop": 2065,
+          "mobile": 269,
+          "municipalities": 1099,
+          "map": 0,
+          "municipalPc": 1097,
+          "municipalMobile": 2
+        },
+        "GB": {
+          "pv": 330,
+          "ads": 1,
+          "direct": 329,
+          "unknown": 1,
+          "desktop": 45,
+          "mobile": 285,
+          "municipalities": 216,
+          "map": 0,
+          "municipalPc": 8,
+          "municipalMobile": 208
+        },
+        "SG": {
+          "pv": 3280,
+          "ads": 10,
+          "direct": 3275,
+          "unknown": 0,
+          "desktop": 3278,
+          "mobile": 2,
+          "municipalities": 66,
+          "map": 0,
+          "municipalPc": 66,
+          "municipalMobile": 0
+        },
+        "HK": {
+          "pv": 6,
+          "ads": 0,
+          "direct": 5,
+          "unknown": 0,
+          "desktop": 6,
+          "mobile": 0,
+          "municipalities": 0,
+          "map": 0,
+          "municipalPc": 0,
+          "municipalMobile": 0
+        }
+      }
+    },
+    {
+      "periodStart": "2026-12-20",
+      "periodEnd": "2026-12-26",
+      "windowDays": 7,
+      "status": "ok",
+      "countries": {
+        "US": {
+          "pv": 1407,
+          "ads": 28,
+          "direct": 1360,
+          "unknown": 0,
+          "desktop": 1387,
+          "mobile": 20,
+          "municipalities": 147,
+          "map": 0,
+          "municipalPc": 145,
+          "municipalMobile": 2
+        },
+        "CN": {
+          "pv": 2493,
+          "ads": 2,
+          "direct": 2307,
+          "unknown": 185,
+          "desktop": 2215,
+          "mobile": 278,
+          "municipalities": 1096,
+          "map": 0,
+          "municipalPc": 1089,
+          "municipalMobile": 7
+        },
+        "GB": {
+          "pv": 299,
+          "ads": 6,
+          "direct": 299,
+          "unknown": 0,
+          "desktop": 293,
+          "mobile": 6,
+          "municipalities": 59,
+          "map": 0,
+          "municipalPc": 58,
+          "municipalMobile": 1
+        },
+        "SG": {
+          "pv": 9155,
+          "ads": 143,
+          "direct": 9155,
+          "unknown": 0,
+          "desktop": 9155,
+          "mobile": 0,
+          "municipalities": 824,
+          "map": 2,
+          "municipalPc": 824,
+          "municipalMobile": 0
+        },
+        "HK": {
+          "pv": 4,
+          "ads": 0,
+          "direct": 4,
+          "unknown": 0,
+          "desktop": 4,
+          "mobile": 0,
+          "municipalities": 0,
+          "map": 0,
+          "municipalPc": 0,
+          "municipalMobile": 0
+        }
+      }
+    }
+  ],
+  "bing": {
+    "status": "unavailable",
+    "reason": "missing-key"
+  }
+}

@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "week": "2026-W51",
-  "generatedAt": "2026-12-25T22:17:46.945Z",
+  "week": "2026-W52",
+  "generatedAt": "2027-01-01T23:12:32.240Z",
   "period": {
-    "periodStart": "2026-12-13",
-    "periodEnd": "2026-12-19",
+    "periodStart": "2026-12-20",
+    "periodEnd": "2026-12-26",
     "windowDays": 7
   },
-  "previousWeek": "2026-W50",
+  "previousWeek": "2026-W51",
   "limits": {
     "maxCandidates": 3,
     "activeWipLimit": 2,
@@ -19,40 +19,40 @@
       "id": "format-low-yield::ON_PAGE@Desktop",
       "rule": "format-low-yield",
       "key": "ON_PAGE@Desktop",
-      "score": 3.625,
+      "score": 2.2727,
       "evidence": [
         {
           "metric": "imp_rpm",
-          "current": 24,
-          "deviceMedian": 87
+          "current": 22,
+          "deviceMedian": 50
         },
         {
           "metric": "viewability",
-          "previous": 0.6113,
-          "current": 0.5905
+          "previous": 0.5905,
+          "current": 0.5597
         },
         {
           "metric": "ctr",
-          "previous": 0.0021,
-          "current": 0.0011
+          "previous": 0.0011,
+          "current": 0.001
         },
         {
           "metric": "impressions",
-          "current": 9496
+          "current": 7626
         }
       ],
       "sample": {
-        "impressions": 9496
+        "impressions": 7626
       },
       "confidence": 0.6,
       "expectedLever": "低収益 format の整理提案 (Auto ads 変更は allowlist 外・提案のみ)",
       "guardrail": "収益 guardrail。UX (INTERSTITIAL 頻度) を悪化させない",
       "rollback": "AdSense 管理画面設定を元に戻す (人間操作)",
-      "earliestDecisionDate": "2027-01-02",
+      "earliestDecisionDate": "2027-01-09",
       "judgment": {
-        "day14": "2027-01-02",
-        "day28": "2027-01-16",
-        "day56": "2027-02-13"
+        "day14": "2027-01-09",
+        "day28": "2027-01-23",
+        "day56": "2027-02-20"
       },
       "pastEffect": null,
       "confounders": [
@@ -62,93 +62,87 @@
       "externalActionFlag": false
     },
     {
-      "id": "format-low-yield::ON_PAGE@HighEndMobile",
-      "rule": "format-low-yield",
-      "key": "ON_PAGE@HighEndMobile",
-      "score": 2.7321,
+      "id": "device-regression::Desktop",
+      "rule": "device-regression",
+      "key": "Desktop",
+      "score": 1.5,
       "evidence": [
         {
-          "metric": "imp_rpm",
-          "current": 56,
-          "deviceMedian": 153
+          "metric": "page_rpm",
+          "previous": 54,
+          "current": 36
         },
         {
-          "metric": "viewability",
-          "previous": 0.392,
-          "current": 0.3716
-        },
-        {
-          "metric": "ctr",
-          "previous": 0.0059,
-          "current": 0.007
+          "metric": "earnings",
+          "previous": 293,
+          "current": 241
         },
         {
           "metric": "impressions",
-          "current": 8461
+          "previous": 10048,
+          "current": 8047
         }
       ],
       "sample": {
-        "impressions": 8461
+        "impressions": 8047
       },
-      "confidence": 0.6,
-      "expectedLever": "低収益 format の整理提案 (Auto ads 変更は allowlist 外・提案のみ)",
-      "guardrail": "収益 guardrail。UX (INTERSTITIAL 頻度) を悪化させない",
-      "rollback": "AdSense 管理画面設定を元に戻す (人間操作)",
-      "earliestDecisionDate": "2027-01-02",
+      "confidence": 0.7,
+      "expectedLever": "Desktop の広告密度/読み込み距離の見直し (1 レバーのみ)",
+      "guardrail": "他 device の収益・viewability を悪化させない",
+      "rollback": "変更 commit の revert",
+      "earliestDecisionDate": "2027-01-09",
       "judgment": {
-        "day14": "2027-01-02",
-        "day28": "2027-01-16",
-        "day56": "2027-02-13"
+        "day14": "2027-01-09",
+        "day28": "2027-01-23",
+        "day56": "2027-02-20"
       },
       "pastEffect": null,
       "confounders": [
-        "format 間の在庫シフト"
+        "traffic mix の変化 (query/ページ種別)",
+        "季節性"
       ],
       "notes": [],
       "externalActionFlag": false
     },
     {
-      "id": "format-low-yield::ON_PAGE@Tablet",
-      "rule": "format-low-yield",
-      "key": "ON_PAGE@Tablet",
-      "score": 2.1111,
+      "id": "device-regression::High-end mobile devices",
+      "rule": "device-regression",
+      "key": "High-end mobile devices",
+      "score": 1.3655,
       "evidence": [
         {
-          "metric": "imp_rpm",
-          "current": 18,
-          "deviceMedian": 38
+          "metric": "page_rpm",
+          "previous": 269,
+          "current": 197
         },
         {
-          "metric": "viewability",
-          "previous": 0.5527,
-          "current": 0.4919
-        },
-        {
-          "metric": "ctr",
-          "previous": 0.0012,
-          "current": 0.007
+          "metric": "earnings",
+          "previous": 945,
+          "current": 595
         },
         {
           "metric": "impressions",
-          "current": 573
+          "previous": 11403,
+          "current": 9739
         }
       ],
       "sample": {
-        "impressions": 573
+        "impressions": 9739
       },
-      "confidence": 0.6,
-      "expectedLever": "低収益 format の整理提案 (Auto ads 変更は allowlist 外・提案のみ)",
-      "guardrail": "収益 guardrail。UX (INTERSTITIAL 頻度) を悪化させない",
-      "rollback": "AdSense 管理画面設定を元に戻す (人間操作)",
-      "earliestDecisionDate": "2027-01-02",
+      "confidence": 0.7,
+      "expectedLever": "High-end mobile devices の広告密度/読み込み距離の見直し (1 レバーのみ)",
+      "guardrail": "他 device の収益・viewability を悪化させない",
+      "rollback": "変更 commit の revert",
+      "earliestDecisionDate": "2027-01-09",
       "judgment": {
-        "day14": "2027-01-02",
-        "day28": "2027-01-16",
-        "day56": "2027-02-13"
+        "day14": "2027-01-09",
+        "day28": "2027-01-23",
+        "day56": "2027-02-20"
       },
       "pastEffect": null,
       "confounders": [
-        "format 間の在庫シフト"
+        "traffic mix の変化 (query/ページ種別)",
+        "季節性"
       ],
       "notes": [],
       "externalActionFlag": false
