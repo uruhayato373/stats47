@@ -16,7 +16,7 @@
  *                 必ず git commit してからデプロイ。
  *
  * 最終生成日: 2027-01-01
- * 件数: 19622
+ * 件数: 19625
  */
 export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "aa-alkaline-battery-price",
@@ -5310,6 +5310,9 @@ export const KNOWN_RANKING_KEYS: ReadonlySet<string> = new Set([
   "factory-location-electrical-machinery-count",
   "factory-location-electronic-parts-count",
   "factory-location-fabricated-metal-count",
+  "factory-location-food-count",
+  "factory-location-furniture-count",
+  "factory-location-general-purpose-machinery-count",
   "factory-manufacturing-retail-income",
   "factory-new-establishment-location-count",
   "factory-nitrogen-oxide-emissions",

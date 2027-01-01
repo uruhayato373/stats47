@@ -16070,6 +16070,9 @@ factory-location-chemical-count
 factory-location-electrical-machinery-count
 factory-location-electronic-parts-count
 factory-location-fabricated-metal-count
+factory-location-food-count
+factory-location-furniture-count
+factory-location-general-purpose-machinery-count
 female-religious-teacher-share
 fence-installation-former-spec-fee
 field-wasabi-cultivated-area
