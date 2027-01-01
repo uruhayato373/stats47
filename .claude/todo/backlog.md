@@ -232,21 +232,16 @@ updated: 2026-12-15
 
 ## 🟡 中 — 2〜3ヶ月以内
 
-### [ESTAT-EXPANSION-FINISH-01] e-Stat の展開の仕上げ: 取り込み・市区町村の公開・画像・未判断の候補を終わらせる
+### [ESTAT-EXPANSION-FINISH-01] e-Stat の展開の残り: 許可待ちの未判断 2 件と、本番反映の後の確認
 タグ: [インフラ・計測] [種類:制作] [実行:対話] [起票:2027-01-01] [領域:データ]
 
-市区町村を含む e-Stat の展開の仕上げ。2027-01-01 に別の Mac へ引き継いだ。定義・検査・push までは済み (develop 206c210d02)。足さないと決めた年・作らない題材・未判断の候補は `data/estat/year-decisions/decisions.json` にある。
+取り込み・市区町村の公開・画像・読者の問い・測り直し・記録の件数は 2027-01-01 に終わった。県の値と画像の欠けは 0。宣言した市区町村 3,913 件のうち値が無い 199 件は、すべて `metric-availability.json` に理由がある。残りは次の 2 つ。
 
-- **担当工程** [M] `data-ingester` 1→6 の順に進める。R2 への書き込みは CI だけで行い、同時に 1 本までにする。
-  1. `gh run list --workflow ingest-new-metrics.yml --limit 3` で起動役を見る。350 分で時間切れ (cancelled) になったら、動いている data-refresh が終わってから `gh workflow run ingest-new-metrics.yml --ref develop` で再開する。公開の一覧 (`packages/ranking/src/config/known-ranking-keys.ts`) に無い有効な指標は、push 時点で 4,452 件。
-  2. 起動役が終わったら、市区町村の値を `gh workflow run data-refresh.yml --ref develop -f snapshot_scope=city-values -f source_ref=develop -f dry_run=false -f metric=<カンマ区切り・1,500 件まで>` で入れる。対象は `data/municipalities/catalog/survey-expansion.json` の `same-table-2027-01-01` (930 件) と、`agricultural-management-entity-count`・`core-farm-worker-aged-65-plus-rate`。
-  3. 3 つの束の全指標で `https://storage.stats47.jp/app/stats/<key>/cities.json` が 200 かを数える (User-Agent を付ける)。そろった束だけ status を published にする。市区町村の公開キー数を固定した `municipality-catalog.test.ts` も直す。
-  4. 画像の欠けを `node packages/ops/src/ogp/pending-ranking-ogp.mjs <develop の known-ranking-keys.ts> <main の同ファイル>` で数え、欠けた分を `generate-ogp-images.yml` (type=ranking・500 件まで・apply=true) で作る。
-  5. 公開の一覧が増えると `survey-portfolio` の S8 (読者の問いの不足) が落ちる。`data/surveys/editorial/editorial.json` に足し、`npm run metrics:regen-derived` で作り直す。
-  6. `npm run estat:year-decisions:check -- --pending` の候補と、`recheck` の印が付いた 548 年分 (うち 262 は、主な産地の県だけを調べた年として外したもの。県や年がそろわないことは外す理由にしない)を判断する。決めたら台帳の行を消すか理由を書く。
-- **停止条件** 表計算ファイルなどのダウンロードは、オーナーの許可を得てから行う。本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。Worker の容量が警告線 61,440 KiB に近づいたら止める (前回の実測 51,045 KiB)。
-- **完了条件** 有効な指標がすべて公開の一覧にあり、県の値・宣言した市区町村の値・画像の欠けが 0。台帳の未判断が 0。分析記録 `data/reviews/analyses/2026-12-31-estat-old-tables.md` の件数を最終値に直した。
-- **注意** 既存の指標に足した年と市区町村の値は、本番反映の後に `deploy-workers.yml` の `ingest-changed-metrics` が取り込む。それまで R2 の値は古いままで正しい。
+- **担当工程** [M] `data-ingester` 1 と 2 は別々に進めてよい。
+  1. `npm run estat:year-decisions:check -- --pending` の 2 件 (`file-only-surveys` の 187 調査と `non-estat-planned` の 5 題材) を、ファイルを取得して採否を決める。決めたら台帳の行を消すか理由を書く。
+  2. 本番反映の後、`deploy-workers.yml` の `ingest-changed-metrics` が、年を足した指標と、市区町村の不詳補完の年を差し替えた 21 指標を R2 に上書きしたかを、値で確かめる。それまで R2 の値が古いのは正しい。
+- **停止条件** 1 のファイルのダウンロードは、オーナーの許可を得てから行う。本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。
+- **完了条件** 台帳の未判断が 0。2 の指標の R2 の値が定義の年とそろっている。
 
 ### [METRIC-DATA-FOLLOWUP-01] 指標の取り込みの部品・重複・更新できる年・注記に残る不具合 (e-Stat の漏れの照合で見つけた分)
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-30] [領域:データ]
