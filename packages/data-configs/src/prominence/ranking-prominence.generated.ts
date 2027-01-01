@@ -226,7 +226,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 1195,
+    "count": 1196,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
