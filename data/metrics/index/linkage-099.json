@@ -1763,7 +1763,8 @@
             "cdCat02": "300"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -1776,7 +1777,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         }
       ],
@@ -1791,7 +1794,8 @@
           "supplements": [
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -1807,7 +1811,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -1822,7 +1828,7 @@
           ]
         },
         "derived": true,
-        "configHash": "de71741857b5826b"
+        "configHash": "7aed94e988c221a6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13382,6 +13388,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "083",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -13438,11 +13456,25 @@
                 "cdCat03": "063",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "083",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "97c45931e0ca8c82"
+        "configHash": "b1548f06bd72d50d"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -14154,6 +14186,38 @@
       "consumers": [
         {
           "pageId": "ranking:vegetable-wholesale-sales",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-paddy-and-field-share",
+      "pageId": null,
+      "title": "水田と畑の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3102"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3102"
+        },
+        "derived": false,
+        "configHash": "f518eeb54a59183e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-paddy-and-field-share",
           "kind": "ranking"
         }
       ],

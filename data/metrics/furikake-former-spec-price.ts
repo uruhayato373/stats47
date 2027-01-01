@@ -32,6 +32,13 @@ export const furikakeFormerSpecPrice: MetricConfig = {
     "from": 2000,
     "to": 2024
   },
+  "yearExclusions": [
+    {
+      "years": [2025],
+      "kind": "definition-change",
+      "reason": "載せている年とは調べる商品の規格や価格の単位が違い、価格の水準が続かない。規格ごとに指標を分けている"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

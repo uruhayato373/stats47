@@ -5,7 +5,7 @@ export const beddingPlantArea: MetricConfig = {
   "key": "bedding-plant-area",
   "title": "花壇用の苗ものの作付面積",
   "description": "作物統計調査の花きの調査で調べた花壇用の苗ものの作付面積。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "a",
   "category": "agriculture",
   "source": {
@@ -37,9 +37,7 @@ export const beddingPlantArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2007
-      ],
+      "years": [2007, 2008],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313728",
@@ -53,11 +51,7 @@ export const beddingPlantArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2002,
-        2003,
-        2004
-      ],
+      "years": [2002, 2003, 2004, 2005, 2006],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313733",
@@ -84,7 +78,7 @@ export const beddingPlantArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2010, 2013],
+      "years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2017],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896287",
@@ -126,7 +120,7 @@ export const beddingPlantArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1977, 1978, 1979, 1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2007, 2010, 2013, 2016, 2019, 2022]},
+  "years": {"years": [1977, 1978, 1979, 1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2019, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

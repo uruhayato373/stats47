@@ -1843,6 +1843,14 @@
           "years": [
             1998
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003013354",
+          "filters": {},
+          "years": [
+            2003
+          ]
         }
       ],
       "recipe": {
@@ -1882,11 +1890,36 @@
               "entities": [
                 "prefecture"
               ]
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0003013354"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "rowGroup": "土地所在地"
+              },
+              "axisRatio": {
+                "axis": "cat01",
+                "numeratorCodes": [
+                  "014"
+                ],
+                "denominatorCodes": [
+                  "001"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "9e27795c72c2e6f7"
+        "configHash": "dd131fd19c33e22c"
       },
       "dependencies": [],
       "normalizationDependencies": [],

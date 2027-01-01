@@ -978,6 +978,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "080",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -1034,11 +1046,25 @@
                 "cdCat03": "065",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "080",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "f962f2652074e3a6"
+        "configHash": "40978a8bd796aff0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7838,8 +7864,16 @@
             1992,
             1993,
             1994,
+            1995,
             1996,
-            1997
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006
           ]
         }
       ],
@@ -7877,8 +7911,16 @@
                 1992,
                 1993,
                 1994,
+                1995,
                 1996,
-                1997
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -7889,7 +7931,7 @@
           ]
         },
         "derived": true,
-        "configHash": "441ef59bd8534ea2"
+        "configHash": "d241c626bd96c7c1"
       },
       "dependencies": [],
       "normalizationDependencies": [],

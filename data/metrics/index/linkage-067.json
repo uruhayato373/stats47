@@ -3577,6 +3577,16 @@
           "years": [
             2010
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003055086",
+          "filters": {
+            "cdCat01": "014"
+          },
+          "years": [
+            2005
+          ]
         }
       ],
       "recipe": {
@@ -3608,11 +3618,28 @@
                 "statsDataId": "0003055086",
                 "cdCat01": "002"
               }
+            },
+            {
+              "years": [
+                2005
+              ],
+              "estatParams": {
+                "statsDataId": "0003055086",
+                "cdCat01": "014"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -5
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "e9ce817d5d197de0"
+        "configHash": "680c6acb636a6528"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13477,6 +13504,70 @@
       "themes": []
     },
     {
+      "metricKey": "vegetation-natural-grassland-share",
+      "pageId": null,
+      "title": "自然草原と湿原の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3110"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3110"
+        },
+        "derived": false,
+        "configHash": "bb295f882f5d89f3"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-natural-grassland-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-secondary-forest-share",
+      "pageId": null,
+      "title": "雑木林などの二次林の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3107"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3107"
+        },
+        "derived": false,
+        "configHash": "96a60fd805098413"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-secondary-forest-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "voluntary-auto-insurance-claims-paid-amount",
       "pageId": "ranking:voluntary-auto-insurance-claims-paid-amount",
       "title": "任意自動車保険保険金支払金額",
@@ -14069,30 +14160,6 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0003234674",
-          "filters": {
-            "cdTab": "130",
-            "cdCat01": "110",
-            "cdCat02": "100"
-          },
-          "years": [
-            2003
-          ]
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003234674",
-          "filters": {
-            "cdTab": "130",
-            "cdCat01": "110",
-            "cdCat02": "100"
-          },
-          "years": [
-            2002
-          ]
-        },
-        {
-          "role": "supplemental",
           "statsDataId": "0003234673",
           "filters": {
             "cdTab": "130",
@@ -14315,28 +14382,6 @@
             },
             {
               "years": [
-                2003
-              ],
-              "estatParams": {
-                "statsDataId": "0003234674",
-                "cdCat01": "110",
-                "cdCat02": "100",
-                "cdTab": "130"
-              }
-            },
-            {
-              "years": [
-                2002
-              ],
-              "estatParams": {
-                "statsDataId": "0003234674",
-                "cdCat01": "110",
-                "cdCat02": "100",
-                "cdTab": "130"
-              }
-            },
-            {
-              "years": [
                 2007
               ],
               "estatParams": {
@@ -14395,7 +14440,7 @@
           ]
         },
         "derived": true,
-        "configHash": "052240c9d7c27f3c"
+        "configHash": "f5eedafab8824a19"
       },
       "dependencies": [],
       "normalizationDependencies": [],

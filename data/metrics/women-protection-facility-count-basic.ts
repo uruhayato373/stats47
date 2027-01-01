@@ -15,6 +15,22 @@ export const womenProtectionFacilityCountBasic: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
+  "supplementalSources": [
+    {
+      "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000010110",
+        "cdCat01": "J2904",
+        "displayName": "社会・人口統計体系",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000010110"
+      },
+      "reason": "主出典の項目は2018年からなので、同じ施設を数えた同じ体系の項目から補う (2018年以降は両方にあり、県の並びが続くことを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "entities": [
     "prefecture"
   ],

@@ -5,7 +5,7 @@ export const gentianCutFlowerShipment: MetricConfig = {
   "key": "gentian-cut-flower-shipment",
   "title": "りんどう(切り花)の出荷量",
   "description": "作物統計調査の花きの調査で調べたりんどう(切り花)の出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千本",
   "category": "agriculture",
   "source": {
@@ -18,14 +18,7 @@ export const gentianCutFlowerShipment: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1981,
-        1982,
-        1985,
-        1988,
-        1990,
-        1991
-      ],
+      "years": [1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2013, 2016, 2017],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896096",
@@ -51,17 +44,7 @@ export const gentianCutFlowerShipment: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1981,
-      1982,
-      1985,
-      1988,
-      1990,
-      1991,
-      2019
-    ]
-  },
+  "years": {"years": [1980, 1981, 1982, 1983, 1984, 1985, 1986, 1988, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2013, 2016, 2017, 2019]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

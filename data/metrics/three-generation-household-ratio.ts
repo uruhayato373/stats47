@@ -166,20 +166,36 @@ export const threeGenerationHouseholdRatio: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [1990],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000031321",
+        "cdCat01": "00700",
+        "cdCat03": "001",
+        "axisRatio": {
+          "axis": "cat02",
+          "numeratorCodes": [
+            "010",
+            "011",
+            "015"
+          ],
+          "denominatorCodes": [
+            "000"
+          ]
+        },
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000031321"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
-  "years": {
-    "years": [
-      1995,
-      2000,
-      2005,
-      2010,
-      2015,
-      2020,
-      2025
-    ]
-  },
+  "years": {"years": [1990, 1995, 2000, 2005, 2010, 2015, 2020, 2025]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

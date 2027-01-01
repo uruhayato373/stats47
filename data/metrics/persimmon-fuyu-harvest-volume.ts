@@ -5,7 +5,7 @@ export const persimmonFuyuHarvestVolume: MetricConfig = {
   "key": "persimmon-fuyu-harvest-volume",
   "title": "富有柿の収穫量",
   "description": "作物統計調査で調べた富有柿の収穫量。",
-  "note": "品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -25,7 +25,7 @@ export const persimmonFuyuHarvestVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2004]},
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

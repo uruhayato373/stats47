@@ -2261,6 +2261,25 @@
     "updatedAt": "2026-08-28 00:00:00"
   },
   {
+    "id": "natural-environment-vegetation-survey",
+    "sourceKind": "survey",
+    "externalId": null,
+    "parentSourceId": "estat",
+    "name": "自然環境保全基礎調査（植生調査）",
+    "organization": "環境省",
+    "url": null,
+    "description": null,
+    "attributionText": null,
+    "license": null,
+    "licenseUrl": null,
+    "baseUrl": null,
+    "linkTemplate": null,
+    "displayOrder": 0,
+    "isActive": true,
+    "createdAt": "2027-01-01 00:00:00",
+    "updatedAt": "2027-01-01 00:00:00"
+  },
+  {
     "id": "nta-annual-statistics",
     "sourceKind": "survey",
     "externalId": null,

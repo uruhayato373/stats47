@@ -32,6 +32,13 @@ export const privateJuniorHighSchoolTuitionFormerSpecFee: MetricConfig = {
     "from": 2002,
     "to": 2009
   },
+  "yearExclusions": [
+    {
+      "years": [2010, 2011],
+      "kind": "definition-change",
+      "reason": "載せている年とは調べる契約の条件が違い、保険料の水準が続かない。条件ごとに指標を分けている"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

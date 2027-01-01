@@ -6392,7 +6392,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -6413,6 +6415,22 @@
             2000,
             2001
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896173",
+          "filters": {
+            "cdCat02": "002",
+            "cdCat03": "001"
+          },
+          "years": [
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -6428,7 +6446,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313731",
@@ -6462,11 +6482,30 @@
               "entities": [
                 "prefecture"
               ]
+            },
+            {
+              "years": [
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0001896173",
+                "cdCat02": "002",
+                "cdCat03": "001"
+              },
+              "areaTables": "flower-bulbs",
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "7967d08f82fa6590"
+        "configHash": "b3770b68d522626b"
       },
       "dependencies": [],
       "normalizationDependencies": [],

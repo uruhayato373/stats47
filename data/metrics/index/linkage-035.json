@@ -467,7 +467,8 @@
             "cdCat02": "160"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -480,7 +481,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -502,8 +505,33 @@
             "cdCat04": "006"
           },
           "years": [
+            2009,
             2010,
-            2013
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "006"
+          },
+          "years": [
+            1983,
+            1984,
+            1986,
+            1987,
+            1989,
+            1995,
+            1996,
+            1998
           ]
         },
         {
@@ -560,7 +588,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -576,7 +605,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -599,8 +630,14 @@
             },
             {
               "years": [
+                2009,
                 2010,
-                2013
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -609,6 +646,29 @@
                 "cdCat04": "006"
               },
               "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1983,
+                1984,
+                1986,
+                1987,
+                1989,
+                1995,
+                1996,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "006"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
               "entities": [
                 "prefecture"
               ]
@@ -649,7 +709,7 @@
           ]
         },
         "derived": true,
-        "configHash": "337aaf0635131831"
+        "configHash": "560b92f5f4186bdc"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7318,6 +7378,7 @@
             "cdCat02": "0440"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -7363,6 +7424,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -7374,7 +7436,7 @@
           ]
         },
         "derived": true,
-        "configHash": "86b8dd7c7c06f7cf"
+        "configHash": "4e87d9e16a1bc24a"
       },
       "dependencies": [],
       "normalizationDependencies": [],

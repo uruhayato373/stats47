@@ -8826,7 +8826,10 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998
           ]
         },
         {
@@ -8861,7 +8864,10 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -8895,7 +8901,7 @@
           ]
         },
         "derived": true,
-        "configHash": "22ce7f3cffdf4327"
+        "configHash": "64866ea8576f3fa3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9118,6 +9124,29 @@
           "years": [
             2007
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389796",
+          "filters": {
+            "cdCat01": "240",
+            "cdCat02": "000",
+            "cdCat03": "1750"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389395",
+          "filters": {
+            "cdCat01": "360",
+            "cdCat02": "01490"
+          },
+          "years": [
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -9188,11 +9217,43 @@
                 "cdCat01": "12020000",
                 "cdCat02": "00"
               }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003389796",
+                "cdCat01": "240",
+                "cdCat02": "000",
+                "cdCat03": "1750"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -1
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389395",
+                "cdCat01": "360",
+                "cdCat02": "01490"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c42528dd44e6384c"
+        "configHash": "79acb4777df6bafa"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -9268,6 +9329,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "008",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -9324,11 +9397,25 @@
                 "cdCat03": "005",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "008",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "9231af30965db15b"
+        "configHash": "596cd85e73bde209"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -16337,6 +16424,7 @@
             "cdCat02": "0820"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -16373,6 +16461,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -16388,7 +16477,7 @@
           ]
         },
         "derived": true,
-        "configHash": "c827b6c41842c85f"
+        "configHash": "7c493d6931b829ca"
       },
       "dependencies": [],
       "normalizationDependencies": [],

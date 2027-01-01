@@ -6064,11 +6064,25 @@
             1992,
             1993,
             1994,
+            1995,
+            1996,
             1997,
+            1998,
             1999,
             2000,
             2001,
-            2003
+            2003,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
           ]
         },
         {
@@ -6100,11 +6114,25 @@
                 1992,
                 1993,
                 1994,
+                1995,
+                1996,
                 1997,
+                1998,
                 1999,
                 2000,
                 2001,
-                2003
+                2003,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -6130,7 +6158,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7503d42218abbead"
+        "configHash": "831833f40500c99f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13796,6 +13824,46 @@
       "consumers": [
         {
           "pageId": "ranking:self-employed-continuous-business-years",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-workers-paid-officer-share",
+      "pageId": null,
+      "title": "サービス業で働く人の会社役員の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000120244",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000120244"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "003"
+            ],
+            "denominatorCodes": [
+              "001"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "ef9fb7540e9c68c7"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:service-workers-paid-officer-share",
           "kind": "ranking"
         }
       ],

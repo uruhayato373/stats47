@@ -700,6 +700,7 @@
             "cdCat02": "0870"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -733,7 +734,24 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006,
+            2007,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2015,
+            2016
           ]
         }
       ],
@@ -769,6 +787,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -805,7 +824,24 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012,
+                2013,
+                2015,
+                2016
               ],
               "estatParams": {
                 "statsDataId": "0003313883",
@@ -816,7 +852,7 @@
           ]
         },
         "derived": true,
-        "configHash": "98f6cdb436a8f6d7"
+        "configHash": "52195d3fa7fa0bc4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12237,6 +12273,7 @@
             "cdCat02": "0700"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -12270,7 +12307,24 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006,
+            2007,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2015,
+            2016
           ]
         }
       ],
@@ -12306,6 +12360,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -12342,7 +12397,24 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012,
+                2013,
+                2015,
+                2016
               ],
               "estatParams": {
                 "statsDataId": "0003313877",
@@ -12353,7 +12425,7 @@
           ]
         },
         "derived": true,
-        "configHash": "eb0cdd5dee8a354a"
+        "configHash": "45a93aceab957995"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16084,6 +16156,38 @@
       ]
     },
     {
+      "metricKey": "vegetation-near-natural-secondary-forest-share",
+      "pageId": null,
+      "title": "自然林に近い二次林の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3108"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3108"
+        },
+        "derived": false,
+        "configHash": "050284cbc4cd0950"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-near-natural-secondary-forest-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "video-recorder-ownership-two-or-more-person-households",
       "pageId": "ranking:video-recorder-ownership-two-or-more-person-households",
       "title": "耐久消費財所有数量（二人以上の世帯）",
@@ -16918,6 +17022,7 @@
             "cdCat02": "0280"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -16989,6 +17094,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -17013,7 +17119,7 @@
           ]
         },
         "derived": true,
-        "configHash": "248bf7af5859793c"
+        "configHash": "0d1bc11a5d19a30d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

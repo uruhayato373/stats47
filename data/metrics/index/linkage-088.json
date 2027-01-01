@@ -7065,7 +7065,8 @@
             "cdCat02": "260"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -7078,7 +7079,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -7136,7 +7139,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -7152,7 +7156,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -7198,7 +7204,7 @@
           ]
         },
         "derived": true,
-        "configHash": "c1584c2a4ba51bd9"
+        "configHash": "869c999d76ee43ea"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -31,10 +31,14 @@ export const smallNewDwellingShare: MetricConfig = {
   "denominator": "none",
   "surveyId": "housing-starts-statistics",
   "entities": ["prefecture", "city"],
-  "years": {
-    "from": 2011,
-    "to": 2024
-  },
+  "years": {"years": [2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2020, 2021, 2022, 2023, 2024]},
+  "yearExclusions": [
+    {
+      "years": [2019],
+      "kind": "value-error",
+      "reason": "e-Stat の表 0003114542 は2019年だけ25県の行がずれていて、同じ年の別の表 (0003114521) の県の値と合わない"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

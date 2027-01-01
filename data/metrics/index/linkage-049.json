@@ -13335,6 +13335,7 @@
             "cdCat02": "0700"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -13385,6 +13386,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -13400,7 +13402,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9b49b31af43ee5b1"
+        "configHash": "dab63ffb0c1e0566"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15563,6 +15565,33 @@
           "filters": {
             "cdCat01": "J230128"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230124"
+          },
+          "years": [
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -15571,8 +15600,41 @@
           "statsDataId": "0000010110",
           "cdCat01": "J230128"
         },
-        "derived": false,
-        "configHash": "26a03c8649ccaa59"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0000010110",
+                "cdCat01": "J230124"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e6789c084fc02343"
       },
       "dependencies": [],
       "normalizationDependencies": [],

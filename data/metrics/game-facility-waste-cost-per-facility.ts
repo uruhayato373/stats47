@@ -115,12 +115,30 @@ export const gameFacilityWasteCostPerFacility: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001879313"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2022],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002119718",
+        "cdCat02": "1004",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "野生鳥獣資源利用実態調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002119718"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2017, 2018, 2019, 2020, 2021, 2023, 2024]},
+  "years": {"years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

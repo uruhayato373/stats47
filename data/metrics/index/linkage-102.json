@@ -412,14 +412,22 @@
             1980,
             1981,
             1982,
+            1983,
+            1984,
             1985,
+            1986,
+            1987,
             1988,
+            1989,
             1990,
             1991,
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998
           ]
         }
       ],
@@ -438,14 +446,22 @@
                 1980,
                 1981,
                 1982,
+                1983,
+                1984,
                 1985,
+                1986,
+                1987,
                 1988,
+                1989,
                 1990,
                 1991,
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896230",
@@ -461,7 +477,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9215fcf0b6c1949b"
+        "configHash": "249ced3f50854a28"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1486,6 +1502,7 @@
             "cdCat02": "0870"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -1519,7 +1536,24 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006,
+            2007,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2015,
+            2016
           ]
         }
       ],
@@ -1555,6 +1589,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -1591,7 +1626,24 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012,
+                2013,
+                2015,
+                2016
               ],
               "estatParams": {
                 "statsDataId": "0003313883",
@@ -1602,7 +1654,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e7a0cb5d7869e0aa"
+        "configHash": "d8db5380e707e63b"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -5281,7 +5333,9 @@
             "cdCat02": "0470"
           },
           "years": [
-            1978
+            1978,
+            2005,
+            2006
           ]
         },
         {
@@ -5509,7 +5563,8 @@
             1998,
             1999,
             2000,
-            2001
+            2001,
+            2002
           ]
         }
       ],
@@ -5525,7 +5580,9 @@
           "supplements": [
             {
               "years": [
-                1978
+                1978,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -5733,7 +5790,8 @@
                 1998,
                 1999,
                 2000,
-                2001
+                2001,
+                2002
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -5744,7 +5802,7 @@
           ]
         },
         "derived": true,
-        "configHash": "82a54f11fcfa1a32"
+        "configHash": "cf24935e2f6e5789"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8873,7 +8931,8 @@
             "cdCat02": "600"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -8886,7 +8945,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -8901,8 +8962,13 @@
             1980,
             1981,
             1982,
+            1983,
+            1984,
             1985,
+            1986,
+            1987,
             1988,
+            1989,
             1990,
             1991,
             1992,
@@ -8915,9 +8981,15 @@
             1999,
             2000,
             2001,
+            2009,
             2010,
+            2011,
+            2012,
             2013,
-            2016
+            2014,
+            2015,
+            2016,
+            2017
           ]
         }
       ],
@@ -8932,7 +9004,8 @@
           "supplements": [
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313728",
@@ -8948,7 +9021,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313733",
@@ -8965,8 +9040,13 @@
                 1980,
                 1981,
                 1982,
+                1983,
+                1984,
                 1985,
+                1986,
+                1987,
                 1988,
+                1989,
                 1990,
                 1991,
                 1992,
@@ -8979,9 +9059,15 @@
                 1999,
                 2000,
                 2001,
+                2009,
                 2010,
+                2011,
+                2012,
                 2013,
-                2016
+                2014,
+                2015,
+                2016,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896287",
@@ -8997,7 +9083,7 @@
           ]
         },
         "derived": true,
-        "configHash": "55c37146d8585625"
+        "configHash": "af638ee96328f5de"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12436,6 +12522,7 @@
             "cdCat02": "1040"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -12481,6 +12568,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -12492,7 +12580,7 @@
           ]
         },
         "derived": true,
-        "configHash": "1d9ff9c61a8ada11"
+        "configHash": "9509f6c7cd19e3a4"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12936,6 +13024,38 @@
       "consumers": [
         {
           "pageId": "ranking:union-health-insurance-benefit-case-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-planted-forest-share",
+      "pageId": null,
+      "title": "植林地の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3106"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3106"
+        },
+        "derived": false,
+        "configHash": "47ed34092d03388a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-planted-forest-share",
           "kind": "ranking"
         }
       ],

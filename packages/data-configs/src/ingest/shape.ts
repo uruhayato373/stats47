@@ -210,8 +210,9 @@ export function shapeForPrefecture(
 export function shapeForCity(config: MetricConfig, values: EstatValue[], actualSource: Extract<SourceConfig, { kind: "estat" }>) {
   const masters = loadAreaMasters();
   const scale = actualSource.valueScale;
+  const excludedYears = new Set((config.cityYearExclusions ?? []).flatMap(({ years }) => years.map(String)));
   const rawRows: ShapedRow[] = values
-    .filter((v) => isIngestableCityCode(v["@area"], masters.city) && inYearRange((typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4)), config))
+    .filter((v) => !excludedYears.has(v["@time"].slice(0, 4)) && isIngestableCityCode(v["@area"], masters.city) && inYearRange((typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4)), config))
     .map((v) => {
       const yearCode = (typeof v["@time"] === "string" && /^\d{4}/.test(v["@time"]) ? extractYearCode(v["@time"]) : v["@time"].slice(0, 4));
       return {

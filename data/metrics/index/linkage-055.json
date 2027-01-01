@@ -1259,7 +1259,10 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998
           ]
         }
       ],
@@ -1280,7 +1283,10 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896230",
@@ -1296,7 +1302,7 @@
           ]
         },
         "derived": true,
-        "configHash": "f489854d3ecdecb4"
+        "configHash": "2e7ecb9bf0212720"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6796,6 +6802,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "145",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -6852,11 +6870,25 @@
                 "cdCat03": "085",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "145",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "cf2e52fb1eccbe34"
+        "configHash": "f3cb0245190369fe"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -7843,6 +7875,7 @@
             "cdCat02": "1050"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -7879,6 +7912,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -7890,7 +7924,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7d3049de9539bb8d"
+        "configHash": "3a43f81f88a0e686"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13989,6 +14023,46 @@
         },
         {
           "pageId": "ranking:service-workers-from2010",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-workers-regular-staff-share",
+      "pageId": null,
+      "title": "サービス業で働く人の正社員の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000120244",
+          "filters": {}
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000120244"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "005"
+            ],
+            "denominatorCodes": [
+              "001"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "c16cfbcae6c40921"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:service-workers-regular-staff-share",
           "kind": "ranking"
         }
       ],

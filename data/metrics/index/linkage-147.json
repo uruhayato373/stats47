@@ -3605,6 +3605,40 @@
       "themes": []
     },
     {
+      "metricKey": "corporate-group-subsidiary-count",
+      "pageId": null,
+      "title": "企業グループの子会社の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000041582",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000041582",
+          "cdCat01": "001",
+          "cdCat02": "001"
+        },
+        "derived": false,
+        "configHash": "157ab3a8c8b41adb"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-group-subsidiary-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "corporate-old-building-seismic-noncompliant-share",
       "pageId": "ranking:corporate-old-building-seismic-noncompliant-share",
       "title": "法人の古い建物のうち耐震基準を満たさない割合",
@@ -11526,6 +11560,16 @@
           "years": [
             2020
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002017363",
+          "filters": {
+            "cdCat02": "1004"
+          },
+          "years": [
+            2021
+          ]
         }
       ],
       "recipe": {
@@ -11604,11 +11648,27 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002017363",
+                "cdCat02": "1004"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "d4296e8ce3c565a7"
+        "configHash": "616c5ce27e9602c1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16000,6 +16060,7 @@
             "cdCat02": "1060"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -16060,6 +16121,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -16075,7 +16137,7 @@
           ]
         },
         "derived": true,
-        "configHash": "ea42062bcaeb5c6a"
+        "configHash": "10e1fffc39eefd0f"
       },
       "dependencies": [],
       "normalizationDependencies": [],

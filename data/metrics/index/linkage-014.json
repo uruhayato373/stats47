@@ -60,7 +60,8 @@
             "cdCat02": "280"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -73,7 +74,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -131,7 +134,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -147,7 +151,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -193,7 +199,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9a3fd9528f02ae3d"
+        "configHash": "114de6a9d1423b8e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -919,6 +925,7 @@
             "cdCat02": "0490"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -970,6 +977,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -985,7 +993,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b90be433c5b1caf8"
+        "configHash": "b96f4004b599e597"
       },
       "dependencies": [],
       "normalizationDependencies": [],

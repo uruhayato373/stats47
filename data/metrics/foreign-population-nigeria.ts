@@ -20,13 +20,28 @@ export const foreignPopulationNigeria: MetricConfig = {
   },
   "denominator": "none",
   "surveyId": "census",
+  "supplementalSources": [
+    {
+      "years": [2000],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000033606",
+        "cdCat01": "000",
+        "cdCat02": "T01",
+        "cdCat03": "044",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000033606"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "from": 2025,
-    "to": 2025
-  },
+  "years": {"years": [2000, 2025]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

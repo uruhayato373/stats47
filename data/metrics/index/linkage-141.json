@@ -2,6 +2,38 @@
   "version": 1,
   "entries": [
     {
+      "metricKey": "age-adjusted-mortality-male",
+      "pageId": null,
+      "title": "年齢構成の差をならした死亡率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A424011"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A424011"
+        },
+        "derived": false,
+        "configHash": "92a0c9157d3eca5a"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-mortality-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-facility-disaster-recovery-expense-prefecture",
       "pageId": "ranking:agricultural-facility-disaster-recovery-expense-prefecture",
       "title": "農林水産施設の災害復旧費",
@@ -10309,6 +10341,7 @@
             "cdCat02": "1050"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -10345,6 +10378,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -10356,7 +10390,7 @@
           ]
         },
         "derived": true,
-        "configHash": "0a655c3cc5bd356f"
+        "configHash": "c9606721a7de1ed0"
       },
       "dependencies": [],
       "normalizationDependencies": [],

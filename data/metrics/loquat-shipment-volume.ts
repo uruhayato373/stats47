@@ -5,7 +5,7 @@ export const loquatShipmentVolume: MetricConfig = {
   "key": "loquat-shipment-volume",
   "title": "びわの出荷量",
   "description": "作物統計調査で調べたびわの出荷量。",
-  "note": "自家消費した分などは含まない。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "自家消費した分などは含まない。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -19,9 +19,7 @@ export const loquatShipmentVolume: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
-      "years": [
-        2004
-      ],
+      "years": [2003, 2004],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313861",
@@ -72,14 +70,7 @@ export const loquatShipmentVolume: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2004,
-      2009,
-      2014,
-      2020
-    ]
-  },
+  "years": {"years": [2003, 2004, 2009, 2014, 2020]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

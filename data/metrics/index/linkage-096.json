@@ -1740,6 +1740,7 @@
             "cdCat02": "0390"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -1785,6 +1786,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -1800,7 +1802,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b1a92b03d715e664"
+        "configHash": "788b1ef4a53ea147"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6688,6 +6690,7 @@
             "cdCat02": "1050"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -6748,6 +6751,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -6763,7 +6767,7 @@
           ]
         },
         "derived": true,
-        "configHash": "339f4063d27c6566"
+        "configHash": "9e82cdd4ac89fe77"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7301,7 +7305,10 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998
           ]
         },
         {
@@ -7336,7 +7343,10 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -7370,7 +7380,7 @@
           ]
         },
         "derived": true,
-        "configHash": "6d3567809d1e2f4b"
+        "configHash": "df031764537af147"
       },
       "dependencies": [],
       "normalizationDependencies": [],

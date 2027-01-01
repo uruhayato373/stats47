@@ -32,6 +32,13 @@ export const wetCatFoodFormerSpecPrice: MetricConfig = {
     "from": 2017,
     "to": 2024
   },
+  "yearExclusions": [
+    {
+      "years": [2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2025],
+      "kind": "definition-change",
+      "reason": "載せている年とは調べる商品の規格や価格の単位が違い、価格の水準が続かない。規格ごとに指標を分けている"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

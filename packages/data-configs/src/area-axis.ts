@@ -232,6 +232,7 @@ export function surveyYearFromTable(tableInf: unknown): string | null {
 
 /**
  * 産業と県を 1 つの軸に縦に並べた表から、見出し `group` の行だけを県名にして返す (企業活動基本調査の第 16 表)。
+ * 法人土地基本調査 (2003 年) は「土地所在地」と「本社所在地」の県を 1 つの地域の軸に並べる。
  * 年ごとに書き方が違う: `総合計　01 北　海　道` / `総合計_総合計_北海道_2019年度` / `総合計_総合計_01_北海道_2024年度`。
  */
 export function selectRowGroup(members: readonly AreaAxisMember[], group: string): AreaAxisMember[] {
@@ -239,7 +240,9 @@ export function selectRowGroup(members: readonly AreaAxisMember[], group: string
   return members.flatMap(({ code, name }) => {
     const text = name.normalize("NFKC").replace(/\s/g, "");
     if (!text.startsWith(head)) return [];
-    const rest = text.slice(head.length).replace(/^_?(\d{1,2})?_?/, "").replace(/_\d{4}年度$/, "");
+    const rest = text.slice(head.length).replace(/^_?(\d{1,2})?_?/, "").replace(/_\d{4}年度$/, "")
+      // 「土地所在地_東北ブロック_青森県」「土地所在地_北海道ブロック」(法人土地基本調査 2003 年)
+      .replace(/^[^_]*ブロック_/, "").replace(/^北海道ブロック$/, "北海道");
     return rest ? [{ code, name: rest }] : [];
   });
 }

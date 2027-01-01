@@ -64,6 +64,7 @@
             "cdCat02": "0490"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -125,6 +126,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -140,7 +142,7 @@
           ]
         },
         "derived": true,
-        "configHash": "1cca239b4b87ecd6"
+        "configHash": "f219034c7bfbb0a7"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1196,6 +1198,7 @@
             "cdCat02": "1080"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -1247,6 +1250,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -1262,7 +1266,7 @@
           ]
         },
         "derived": true,
-        "configHash": "880a85c822a1e023"
+        "configHash": "d481b47d91a22758"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10677,6 +10681,27 @@
           "years": [
             2013
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000081873",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "010"
+          },
+          "years": [
+            1998
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000082389",
+          "filters": {
+            "cdCat01": "000"
+          },
+          "years": [
+            2003
+          ]
         }
       ],
       "recipe": {
@@ -10711,11 +10736,36 @@
                 "cdCat08": "00009",
                 "cdTab": "78"
               }
+            },
+            {
+              "years": [
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0000081873",
+                "cdCat01": "000",
+                "cdCat02": "010"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2003
+              ],
+              "estatParams": {
+                "statsDataId": "0000082389",
+                "cdCat01": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "705e99a372d0f548"
+        "configHash": "97cc0c1ab459dba9"
       },
       "dependencies": [],
       "normalizationDependencies": [],

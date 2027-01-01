@@ -5,7 +5,7 @@ export const kiwifruitBearingTreeArea: MetricConfig = {
   "key": "kiwifruit-bearing-tree-area",
   "title": "キウイフルーツの結果樹面積",
   "description": "作物統計調査の果樹の調査で、実をならせる樹齢に達したキウイフルーツの樹が植わっている面積(結果樹面積)。",
-  "note": "苗木など、まだ実をならせない若い樹の面積は含まない。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "苗木など、まだ実をならせない若い樹の面積は含まない。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "ha",
   "category": "agriculture",
   "source": {
@@ -49,9 +49,7 @@ export const kiwifruitBearingTreeArea: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2004
-      ],
+      "years": [2003, 2004],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313861",
@@ -66,14 +64,7 @@ export const kiwifruitBearingTreeArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2004,
-      2009,
-      2014,
-      2020
-    ]
-  },
+  "years": {"years": [2003, 2004, 2009, 2014, 2020]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

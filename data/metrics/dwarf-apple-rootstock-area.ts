@@ -5,6 +5,7 @@ export const dwarfAppleRootstockArea: MetricConfig = {
   "key": "dwarf-apple-rootstock-area",
   "title": "木を低く育てる台木(わい性台)のりんごの栽培面積",
   "description": "木を小さく育てる台木(わい性台)を使ったりんご苗の普及面積。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "ha",
   "category": "agriculture",
   "source": {
@@ -17,19 +18,7 @@ export const dwarfAppleRootstockArea: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1984,
-        1985,
-        1986,
-        1987,
-        1988,
-        1989,
-        1997,
-        1998,
-        1999,
-        2000,
-        2001
-      ],
+      "years": [1984, 1985, 1986, 1987, 1988, 1989, 1991, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2007, 2009, 2013, 2014, 2015],
       "source": {
         "kind": "estat",
         "statsDataId": "0003408351",
@@ -43,13 +32,13 @@ export const dwarfAppleRootstockArea: MetricConfig = {
   "denominator": "none",
   "surveyId": "special-fruit-production-survey",
   "seriesEnd": {
-    "lastYear": 2006,
-    "reason": "e-Stat のデータベースの2007年より後の年は、値が0でない県が25に満たず、都道府県の順位にできない"
+    "lastYear": 2017,
+    "reason": "e-Stat のデータベースに2017年より後の、この項目の県別の値がある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1984, 1985, 1986, 1987, 1988, 1989, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006]},
+  "years": {"years": [1984, 1985, 1986, 1987, 1988, 1989, 1991, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

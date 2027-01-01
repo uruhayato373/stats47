@@ -136,18 +136,35 @@ export const homeownershipRateIncome10m15m: MetricConfig = {
       "entities": [
         "prefecture"
       ]
+    },
+    {
+      "years": [2008],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003009960",
+        "cdCat02": "00",
+        "cdCat03": "14",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "01"
+          ],
+          "denominatorCodes": [
+            "01",
+            "04"
+          ]
+        },
+        "displayName": "住宅・土地統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003009960"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": ["prefecture", "city"],
-  "years": {
-    "years": [
-      1998,
-      2003,
-      2013,
-      2018,
-      2023
-    ]
-  },
+  "years": {"years": [1998, 2003, 2008, 2013, 2018, 2023]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

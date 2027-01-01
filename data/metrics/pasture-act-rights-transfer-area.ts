@@ -27,7 +27,7 @@ export const pastureActRightsTransferArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2015, 2016]},
+  "years": {"years": [2014, 2015, 2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

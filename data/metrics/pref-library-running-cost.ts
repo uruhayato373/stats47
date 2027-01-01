@@ -6,7 +6,7 @@ export const prefLibraryRunningCost: MetricConfig = {
   "title": "県立図書館の運営費",
   "subtitle": "都道府県財政",
   "description": "都道府県立の図書館の運営に1年間にかかる経常経費。",
-  "note": "値が0の県や桁が大きく外れる県がある年は載せていない。都道府県の会計の決算で、市町村の会計は含まない。",
+  "note": "鹿児島県の値の桁が大きく外れる2010年は載せていない。都道府県の会計の決算で、市町村の会計は含まない。",
   "unit": "千円",
   "category": "administrativefinancial",
   "source": {
@@ -26,7 +26,7 @@ export const prefLibraryRunningCost: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2004, 2005, 2006, 2007, 2009, 2012, 2014, 2015, 2017]},
+  "years": {"years": [1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2011, 2012, 2013, 2014, 2015, 2016, 2017]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

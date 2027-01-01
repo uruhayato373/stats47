@@ -1213,11 +1213,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "coastal-fishery-cooperative-count",
-        "title": "沿海の漁業協同組合の数",
-        "readerLabel": "沿海の漁業協同組合の数"
-      },
-      {
         "rankingKey": "fishery-production-cooperative-count",
         "title": "漁業生産組合の数",
         "readerLabel": "漁業生産組合の数"
@@ -1226,6 +1221,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "inland-fishery-cooperative-count",
         "title": "川や湖の漁業協同組合の数",
         "readerLabel": "川や湖の漁業協同組合の数"
+      },
+      {
+        "rankingKey": "coastal-fishery-cooperative-count",
+        "title": "沿海の漁業協同組合の数",
+        "readerLabel": "沿海の漁業協同組合の数"
       }
     ]
   },
@@ -1253,14 +1253,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "farmed-wakame-output-value",
-        "title": "養殖わかめの産出額",
-        "readerLabel": "養殖わかめの産出額"
-      },
-      {
         "rankingKey": "farmed-shellfish-output-value",
         "title": "貝類の養殖の産出額",
         "readerLabel": "貝類の養殖の産出額"
+      },
+      {
+        "rankingKey": "farmed-wakame-output-value",
+        "title": "養殖わかめの産出額",
+        "readerLabel": "養殖わかめの産出額"
       },
       {
         "rankingKey": "abalone-fishery-output-value",
@@ -2766,14 +2766,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "法人企業が持つ民有地の資産額"
       },
       {
-        "rankingKey": "household-land-asset-value",
-        "title": "家計が持つ土地の資産額",
-        "readerLabel": "家計が持つ土地の資産額"
-      },
-      {
         "rankingKey": "household-sector-land-asset-value",
         "title": "家計が持つ民有地の資産額",
         "readerLabel": "家計が持つ民有地の資産額"
+      },
+      {
+        "rankingKey": "farmland-asset-value",
+        "title": "耕地の資産額（民有地）",
+        "readerLabel": "耕地の資産額（民有地）"
       }
     ]
   },
@@ -4130,11 +4130,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "dried-persimmon-shipment",
-        "title": "干し柿の出荷量",
-        "readerLabel": "干し柿の出荷量"
-      },
-      {
         "rankingKey": "dried-persimmon-production",
         "title": "干し柿の生産量",
         "readerLabel": "干し柿の生産量"
@@ -4143,6 +4138,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "dried-persimmon-raw-fruit-volume",
         "title": "干し柿の加工に回された柿の量",
         "readerLabel": "干し柿の加工に回された柿の量"
+      },
+      {
+        "rankingKey": "dried-persimmon-shipment",
+        "title": "干し柿の出荷量",
+        "readerLabel": "干し柿の出荷量"
       }
     ]
   },

@@ -124,6 +124,7 @@
             "cdCat02": "0490"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -169,6 +170,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -184,7 +186,7 @@
           ]
         },
         "derived": true,
-        "configHash": "da8375b5fdc8671a"
+        "configHash": "94681cf2adc14e7d"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6138,6 +6140,46 @@
           "years": [
             2019
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001919685",
+          "filters": {},
+          "years": [
+            2020
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002017376",
+          "filters": {},
+          "years": [
+            2021
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002119715",
+          "filters": {},
+          "years": [
+            2022
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002119996",
+          "filters": {},
+          "years": [
+            2023
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004046295",
+          "filters": {},
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -6173,11 +6215,121 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2020
+              ],
+              "estatParams": {
+                "statsDataId": "0001919685"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "axisSum": {
+                "axis": "cat02",
+                "codes": [
+                  "005",
+                  "006"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2021
+              ],
+              "estatParams": {
+                "statsDataId": "0002017376"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "axisSum": {
+                "axis": "cat02",
+                "codes": [
+                  "1015",
+                  "1016"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002119715"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "axisSum": {
+                "axis": "cat02",
+                "codes": [
+                  "1015",
+                  "1016"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2023
+              ],
+              "estatParams": {
+                "statsDataId": "0002119996"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "axisSum": {
+                "axis": "cat02",
+                "codes": [
+                  "1015",
+                  "1016"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004046295"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "axisSum": {
+                "axis": "cat02",
+                "codes": [
+                  "1015",
+                  "1016"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "8e6fab3b89340842"
+        "configHash": "58cca76e84f61351"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -18424,6 +18576,38 @@
       "consumers": [
         {
           "pageId": "ranking:vegetable-wholesale-establishments",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-urban-and-developed-share",
+      "pageId": null,
+      "title": "市街地や造成地の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3101"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3101"
+        },
+        "derived": false,
+        "configHash": "b7529bcaec951db9"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-urban-and-developed-share",
           "kind": "ranking"
         }
       ],

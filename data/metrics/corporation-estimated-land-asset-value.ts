@@ -72,5 +72,6 @@ export const corporationEstimatedLandAssetValue: MetricConfig = {
   "calculation": {
     "isCalculated": false
   },
-  "isActive": true
+  // corporate-sector-land-asset-value と取得元も値も同じなので公開しない (2027-01-01)
+  "isActive": false
 };

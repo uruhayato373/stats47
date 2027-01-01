@@ -147,6 +147,13 @@ describe("市区町村の取得座標を観測値のrecipeへ保存", () => {
     });
   });
 
+  it("cityYearExclusionsの年は市区町村の値だけから外れる (表の一部の年だけ公表値が誤っているとき)", () => {
+    const config = fixture({ cityYearExclusions: [{ years: [2020], kind: "value-error", reason: "行がずれている" }] });
+    const both = [...values, { "@area": "13101", "@time": "2021100000", $: "160" }];
+    expect(shapeForCity(config, both, original).rows.map(({ yearCode }) => yearCode)).toEqual(["2021"]);
+    expect(shapeForCity(fixture(), both, original).rows.map(({ yearCode }) => yearCode)).toEqual(["2020", "2021"]);
+  });
+
   it("明示citySourceの表・軸・換算を使い、0件でも別コードを推測しない", async () => {
     const citySource = { kind: "estat" as const, statsDataId: "0004065882", cdCat01: "city-value", cdCat02: "total", valueScale: 0.1 };
     const config = fixture({ citySource, unit: "万円" });

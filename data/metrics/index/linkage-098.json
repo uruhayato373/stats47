@@ -513,6 +513,16 @@
           "years": [
             1975
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004065949",
+          "filters": {
+            "cdCat01": "0"
+          },
+          "years": [
+            2025
+          ]
         }
       ],
       "recipe": {
@@ -552,11 +562,23 @@
                 "cdCat01": "110",
                 "cdTab": "1390"
               }
+            },
+            {
+              "years": [
+                2025
+              ],
+              "estatParams": {
+                "statsDataId": "0004065949",
+                "cdCat01": "0"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "2f5ab761cbe2917a"
+        "configHash": "6a0d1562f8c9999d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

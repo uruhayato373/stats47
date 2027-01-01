@@ -15096,7 +15096,9 @@
             2000,
             2001,
             2002,
-            2003
+            2003,
+            2012,
+            2013
           ]
         },
         {
@@ -15371,7 +15373,9 @@
                 2000,
                 2001,
                 2002,
-                2003
+                2003,
+                2012,
+                2013
               ],
               "estatParams": {
                 "statsDataId": "0001999634",
@@ -15489,7 +15493,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e520f918940a6fbb"
+        "configHash": "1f3f0a2779104b74"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16910,7 +16914,10 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998
           ]
         },
         {
@@ -16945,7 +16952,10 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -16979,7 +16989,7 @@
           ]
         },
         "derived": true,
-        "configHash": "651c233a64ab24a9"
+        "configHash": "b78074def5b9cd35"
       },
       "dependencies": [],
       "normalizationDependencies": [],

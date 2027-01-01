@@ -32,6 +32,13 @@ export const boiledUdonFormerSpec2Price: MetricConfig = {
     "from": 2003,
     "to": 2006
   },
+  "yearExclusions": [
+    {
+      "years": [2001, 2002, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025],
+      "kind": "definition-change",
+      "reason": "載せている年とは調べる商品の規格や価格の単位が違い、価格の水準が続かない。規格ごとに指標を分けている"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

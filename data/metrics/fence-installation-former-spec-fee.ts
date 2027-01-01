@@ -32,6 +32,13 @@ export const fenceInstallationFormerSpecFee: MetricConfig = {
     "from": 2000,
     "to": 2020
   },
+  "yearExclusions": [
+    {
+      "years": [2021, 2022, 2023, 2024, 2025],
+      "kind": "definition-change",
+      "reason": "載せている年とは調べる契約の条件が違い、保険料の水準が続かない。条件ごとに指標を分けている"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

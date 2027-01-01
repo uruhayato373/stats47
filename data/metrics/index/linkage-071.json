@@ -5740,6 +5740,11 @@
       "title": "後継者を確保している農業経営体の割合",
       "sources": [
         {
+          "role": "city",
+          "statsDataId": "0002072876",
+          "filters": {}
+        },
+        {
           "role": "supplemental",
           "statsDataId": "0001926067",
           "filters": {},
@@ -5785,6 +5790,10 @@
       "dependencies": [],
       "normalizationDependencies": [],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:farm-successor-secured-rate",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:farm-successor-secured-rate",
           "kind": "ranking"
@@ -15778,6 +15787,7 @@
             "cdCat02": "1110"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -15839,6 +15849,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -15854,7 +15865,7 @@
           ]
         },
         "derived": true,
-        "configHash": "03049550ebabfde3"
+        "configHash": "dee733c5de910276"
       },
       "dependencies": [],
       "normalizationDependencies": [],

@@ -2282,7 +2282,7 @@
     },
     {
       "metricKey": "corporation-estimated-land-asset-value",
-      "pageId": "ranking:corporation-estimated-land-asset-value",
+      "pageId": null,
       "title": "企業が持つ土地の資産額（国の推計）",
       "sources": [
         {
@@ -11434,7 +11434,8 @@
             "cdCat02": "210"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -11447,7 +11448,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -11459,9 +11462,29 @@
             "cdCat04": "011"
           },
           "years": [
+            2009,
             2010,
+            2011,
+            2012,
             2013,
-            2016
+            2014,
+            2015,
+            2016,
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "011"
+          },
+          "years": [
+            1995,
+            1996,
+            1998
           ]
         },
         {
@@ -11507,7 +11530,8 @@
           "supplements": [
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -11523,7 +11547,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -11537,9 +11563,15 @@
             },
             {
               "years": [
+                2009,
                 2010,
+                2011,
+                2012,
                 2013,
-                2016
+                2014,
+                2015,
+                2016,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -11548,6 +11580,24 @@
                 "cdCat04": "011"
               },
               "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1995,
+                1996,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "011"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
               "entities": [
                 "prefecture"
               ]
@@ -11594,7 +11644,7 @@
           ]
         },
         "derived": true,
-        "configHash": "cd78e669b123eb0c"
+        "configHash": "6b3289b350b1ba7c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15105,7 +15155,10 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998
           ]
         },
         {
@@ -15140,7 +15193,10 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -15174,7 +15230,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e57d892e0dc0d801"
+        "configHash": "f9dd769a35bd078d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

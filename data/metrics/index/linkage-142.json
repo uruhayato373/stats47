@@ -6712,6 +6712,7 @@
             "cdCat02": "0460"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -6757,6 +6758,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -6768,7 +6770,7 @@
           ]
         },
         "derived": true,
-        "configHash": "24db94d59030cfc4"
+        "configHash": "36073692b2a15c51"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8442,7 +8444,9 @@
             "cdCat02": "0490"
           },
           "years": [
-            1987
+            1987,
+            2005,
+            2006
           ]
         },
         {
@@ -8546,7 +8550,8 @@
             "cdCat02": "0490"
           },
           "years": [
-            2001
+            2001,
+            2002
           ]
         }
       ],
@@ -8562,7 +8567,9 @@
           "supplements": [
             {
               "years": [
-                1987
+                1987,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -8657,7 +8664,8 @@
             },
             {
               "years": [
-                2001
+                2001,
+                2002
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -8668,7 +8676,7 @@
           ]
         },
         "derived": true,
-        "configHash": "cf0eb96040625f53"
+        "configHash": "84db24c1dbb5ccec"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9769,6 +9777,7 @@
             "cdCat02": "0690"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -9805,6 +9814,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -9816,7 +9826,7 @@
           ]
         },
         "derived": true,
-        "configHash": "847a40e4271a542f"
+        "configHash": "05f4df094a1aa6b0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -10785,6 +10795,7 @@
             "cdCat02": "1130"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -10856,6 +10867,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -10880,7 +10892,7 @@
           ]
         },
         "derived": true,
-        "configHash": "8973e6cac0f45b45"
+        "configHash": "de1f69c9f46dbdb8"
       },
       "dependencies": [],
       "normalizationDependencies": [],

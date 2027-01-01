@@ -5,7 +5,7 @@ export const persimmonFuyuBearingTreeArea: MetricConfig = {
   "key": "persimmon-fuyu-bearing-tree-area",
   "title": "富有柿の結果樹面積",
   "description": "作物統計調査の果樹の調査で、実をならせる樹齢に達した富有柿の樹が植わっている面積(結果樹面積)。",
-  "note": "苗木など、まだ実をならせない若い樹の面積は含まない。品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "苗木など、まだ実をならせない若い樹の面積は含まない。品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "ha",
   "category": "agriculture",
   "source": {
@@ -25,7 +25,7 @@ export const persimmonFuyuBearingTreeArea: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2004]},
+  "years": {"years": [2003, 2004]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

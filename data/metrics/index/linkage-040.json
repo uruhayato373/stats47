@@ -460,6 +460,7 @@
             "cdCat02": "0390"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -521,6 +522,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -536,7 +538,7 @@
           ]
         },
         "derived": true,
-        "configHash": "7eea9a7e7ff1f179"
+        "configHash": "9bf45fbf934aa40c"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -1578,6 +1580,19 @@
           "filters": {
             "cdCat01": "#L07212"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004056021",
+          "filters": {
+            "cdTab": "04-2024",
+            "cdCat01": "1",
+            "cdCat02": "0",
+            "cdCat03": "0"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -1586,8 +1601,36 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L07212"
         },
-        "derived": false,
-        "configHash": "46720b4c1f28bb4f"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004056021",
+                "cdCat01": "1",
+                "cdCat02": "0",
+                "cdCat03": "0",
+                "cdTab": "04-2024"
+              },
+              "axisRatio": {
+                "axis": "cat04",
+                "numeratorCodes": [
+                  "211"
+                ],
+                "denominatorCodes": [
+                  "21"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "3713ef74c0c54777"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8342,6 +8385,7 @@
             "cdCat02": "0450"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -8393,6 +8437,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -8408,7 +8453,7 @@
           ]
         },
         "derived": true,
-        "configHash": "80b77b838adf7028"
+        "configHash": "ac45f0748f39f1c7"
       },
       "dependencies": [],
       "normalizationDependencies": [],

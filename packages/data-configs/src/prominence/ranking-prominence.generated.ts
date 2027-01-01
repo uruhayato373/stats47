@@ -319,7 +319,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 3023,
+    "count": 3021,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -672,18 +672,17 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
         "hook": "気分障害（うつ病を含む）の受療率（外来）が最も高い県は？"
       },
       {
+        "rankingKey": "disability-support-facility-count",
+        "title": "障害者支援施設等数",
+        "readerLabel": "障害者支援施設等数",
+        "hook": "障害者支援施設等数が最も多い県は？"
+      },
+      {
         "rankingKey": "general-hospital-count",
         "title": "一般病院数",
         "readerLabel": "一般病院数",
         "subtitle": "総数",
         "hook": "一般病院数が最も多い県は？"
-      },
-      {
-        "rankingKey": "nhi-insured-persons",
-        "title": "国民健康保険被保険者数",
-        "readerLabel": "国民健康保険被保険者数",
-        "subtitle": "総数",
-        "hook": "国民健康保険被保険者数が最も多い県は？"
       }
     ]
   },
@@ -990,8 +989,8 @@ export const REPRESENTATIVE_RANKING_KEYS: ReadonlyArray<string> =
   "households-on-public-assistance",
   "psychiatric-bed-count",
   "treatment-rate-mood-disorder-outpatient",
+  "disability-support-facility-count",
   "general-hospital-count",
-  "nhi-insured-persons",
   "resident-foreigner-china",
   "japanese-overseas-departures",
   "japanese-overseas-departures-female",
@@ -1057,7 +1056,7 @@ export const AREA_HIGHLIGHT_PROMINENCE: Readonly<Record<string, number>> =
   "engel-coefficient": 0.8278,
   "female-scheduled-earnings": 0.6949,
   "final-energy-consumption-per-capita": 0.5164,
-  "financial-debt-balance": 0.3313,
+  "financial-debt-balance": 0.4525,
   "floor-area-per-dwelling-owner": 0.8025,
   "food-expenditure-ratio-multi-person-households": 0.6625,
   "food-self-sufficiency-rate-calorie": 0.8566,

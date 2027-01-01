@@ -7304,7 +7304,8 @@
             "cdCat02": "260"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -7317,7 +7318,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         }
       ],
@@ -7332,7 +7335,8 @@
           "supplements": [
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -7348,7 +7352,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -7363,7 +7369,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b692b8fc27c31b47"
+        "configHash": "349967bf4b675dc0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8543,6 +8549,28 @@
           "years": [
             2007
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389791",
+          "filters": {
+            "cdCat01": "160",
+            "cdCat02": "1750"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389422",
+          "filters": {
+            "cdCat01": "160",
+            "cdCat02": "01490"
+          },
+          "years": [
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -8613,11 +8641,42 @@
                 "cdCat01": "030020000",
                 "cdCat02": "00"
               }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003389791",
+                "cdCat01": "160",
+                "cdCat02": "1750"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -1
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389422",
+                "cdCat01": "160",
+                "cdCat02": "01490"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "c0da8225d69f25f6"
+        "configHash": "6603669cac78ad9f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12318,6 +12377,49 @@
       "consumers": [
         {
           "pageId": "ranking:self-service-cafe-coffee-price",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-establishments-branch-opened-share",
+      "pageId": null,
+      "title": "支店として開いたサービス業事業所の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000120291",
+          "filters": {
+            "cdCat01": "000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000120291",
+          "cdCat01": "000"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "004"
+            ],
+            "denominatorCodes": [
+              "001"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "20a7975812dfab83"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:service-establishments-branch-opened-share",
           "kind": "ranking"
         }
       ],

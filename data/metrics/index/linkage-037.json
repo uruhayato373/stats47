@@ -765,6 +765,7 @@
             "cdCat02": "0490"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -810,6 +811,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -821,7 +823,7 @@
           ]
         },
         "derived": true,
-        "configHash": "df59188b481de262"
+        "configHash": "28ec085c1dc69a3f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -4996,6 +4998,16 @@
           "years": [
             2019
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0002119718",
+          "filters": {
+            "cdCat02": "1004"
+          },
+          "years": [
+            2022
+          ]
         }
       ],
       "recipe": {
@@ -5083,11 +5095,27 @@
                 "axis": "cat01",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2022
+              ],
+              "estatParams": {
+                "statsDataId": "0002119718",
+                "cdCat02": "1004"
+              },
+              "areaAxis": {
+                "axis": "cat01",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "6c5d5fd06e32b2db"
+        "configHash": "1555eea6a829bef9"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6974,7 +7002,9 @@
             "cdCat02": "0490"
           },
           "years": [
-            1987
+            1987,
+            2005,
+            2006
           ]
         },
         {
@@ -7078,7 +7108,8 @@
             1998,
             1999,
             2000,
-            2001
+            2001,
+            2002
           ]
         }
       ],
@@ -7094,7 +7125,9 @@
           "supplements": [
             {
               "years": [
-                1987
+                1987,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -7189,7 +7222,8 @@
                 1998,
                 1999,
                 2000,
-                2001
+                2001,
+                2002
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -7200,7 +7234,7 @@
           ]
         },
         "derived": true,
-        "configHash": "8a4638456f44eaba"
+        "configHash": "d45addfe71331945"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14214,6 +14248,38 @@
       "consumers": [
         {
           "pageId": "ranking:upland-rice-yield-per-10a",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-natural-forest-share",
+      "pageId": null,
+      "title": "自然林の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3109"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3109"
+        },
+        "derived": false,
+        "configHash": "2d8aaa82314174f1"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-natural-forest-share",
           "kind": "ranking"
         }
       ],

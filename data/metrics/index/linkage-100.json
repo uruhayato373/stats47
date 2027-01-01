@@ -2481,7 +2481,8 @@
             "cdCat02": "300"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -2494,7 +2495,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -2542,7 +2545,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313726",
@@ -2558,7 +2562,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -2591,7 +2597,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e5136bffe318b674"
+        "configHash": "51f83e80b287facb"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -2630,7 +2636,10 @@
             1992,
             1993,
             1994,
+            1995,
+            1996,
             1997,
+            1998,
             1999,
             2000,
             2001
@@ -2653,7 +2662,10 @@
                 1992,
                 1993,
                 1994,
+                1995,
+                1996,
                 1997,
+                1998,
                 1999,
                 2000,
                 2001
@@ -2672,7 +2684,7 @@
           ]
         },
         "derived": true,
-        "configHash": "b2b565fc0364e98f"
+        "configHash": "b4e51a6ec76d191d"
       },
       "dependencies": [],
       "normalizationDependencies": [],

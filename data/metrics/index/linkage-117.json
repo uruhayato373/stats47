@@ -7963,6 +7963,7 @@
             "cdCat02": "0450"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -7999,6 +8000,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -8014,7 +8016,7 @@
           ]
         },
         "derived": true,
-        "configHash": "c9327d3b7c202656"
+        "configHash": "a6724cec1529e87f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13519,6 +13521,36 @@
           "filters": {
             "cdCat01": "J230127"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000010110",
+          "filters": {
+            "cdCat01": "J230121"
+          },
+          "years": [
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2003,
+            2004,
+            2005,
+            2006,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ]
         }
       ],
       "recipe": {
@@ -13527,8 +13559,44 @@
           "statsDataId": "0000010110",
           "cdCat01": "J230127"
         },
-        "derived": false,
-        "configHash": "55bf078929bb5e06"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2003,
+                2004,
+                2005,
+                2006,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017
+              ],
+              "estatParams": {
+                "statsDataId": "0000010110",
+                "cdCat01": "J230121"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "a79d9eddc3b03b80"
       },
       "dependencies": [],
       "normalizationDependencies": [],

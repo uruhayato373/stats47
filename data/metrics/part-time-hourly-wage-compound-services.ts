@@ -22,7 +22,7 @@ export const partTimeHourlyWageCompoundServices: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2021, 2022, 2023]},
+  "years": {"years": [2020, 2021, 2022, 2023]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

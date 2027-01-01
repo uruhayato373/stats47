@@ -1,10 +1,6 @@
 import { DEFAULT_METRIC_PRESENTATION } from "./defaults/presentation";
 import type { MetricConfig } from "../../packages/data-configs/src/types";
 
-/**
- * 2006年社会生活基本調査の国際協力ボランティア行動者率。
- * 公開ランキングではなく、既存ブログ図表を同じMetricConfig→R2経路から復元するための系列。
- */
 export const volunteerActivityInternationalCooperation15plus: MetricConfig = {
   key: "volunteer-activity-international-cooperation-15plus",
   title: "国際協力に関係したボランティア活動行動者率",
@@ -38,5 +34,5 @@ export const volunteerActivityInternationalCooperation15plus: MetricConfig = {
     isCalculated: false,
     normalizationOptions: [],
   },
-  isActive: false,
+  isActive: true,
 };

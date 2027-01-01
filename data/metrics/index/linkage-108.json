@@ -876,6 +876,7 @@
             "cdCat02": "1080"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -921,6 +922,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -936,7 +938,7 @@
           ]
         },
         "derived": true,
-        "configHash": "80f133bbfe33e9a4"
+        "configHash": "8ed4d06c98ec438f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8184,6 +8186,7 @@
             "cdCat02": "0210"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -8229,6 +8232,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -8240,7 +8244,7 @@
           ]
         },
         "derived": true,
-        "configHash": "159a82ebdfb322ba"
+        "configHash": "26039b3c926e130f"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11779,7 +11783,8 @@
             "cdCat02": "430"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -11792,7 +11797,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -11823,8 +11830,14 @@
             1999,
             2000,
             2001,
+            2009,
             2010,
-            2013
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2017
           ]
         },
         {
@@ -11866,7 +11879,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313727",
@@ -11882,7 +11896,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313732",
@@ -11914,8 +11930,14 @@
                 1999,
                 2000,
                 2001,
+                2009,
                 2010,
-                2013
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896230",
@@ -11949,7 +11971,7 @@
           ]
         },
         "derived": true,
-        "configHash": "65ca59271cc3ec00"
+        "configHash": "9cce69e7255a1df6"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15381,6 +15403,38 @@
         },
         {
           "pageId": "ranking:vegetable-growing-farm-entity-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-orchard-share",
+      "pageId": null,
+      "title": "果樹園と桑畑の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3103"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3103"
+        },
+        "derived": false,
+        "configHash": "4687feb4c1a40407"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-orchard-share",
           "kind": "ranking"
         }
       ],

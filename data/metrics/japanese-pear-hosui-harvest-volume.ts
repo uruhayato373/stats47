@@ -5,7 +5,7 @@ export const japanesePearHosuiHarvestVolume: MetricConfig = {
   "key": "japanese-pear-hosui-harvest-volume",
   "title": "豊水(日本なし)の収穫量",
   "description": "作物統計調査で調べた豊水(日本なし)の収穫量。",
-  "note": "品種別の値は調べた年が限られる。値が無い県は、該当が無いか公表されていない。",
+  "note": "品種別の値は調べた年が限られる。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -19,9 +19,7 @@ export const japanesePearHosuiHarvestVolume: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1987
-      ],
+      "years": [1987, 2005, 2006],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313875",
@@ -145,14 +143,7 @@ export const japanesePearHosuiHarvestVolume: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },
     {
-      "years": [
-        1995,
-        1996,
-        1998,
-        1999,
-        2000,
-        2001
-      ],
+      "years": [1995, 1996, 1998, 1999, 2000, 2001, 2002],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313875",
@@ -167,13 +158,13 @@ export const japanesePearHosuiHarvestVolume: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2004]},
+  "years": {"years": [1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

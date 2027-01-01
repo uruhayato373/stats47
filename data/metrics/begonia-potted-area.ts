@@ -5,7 +5,7 @@ export const begoniaPottedArea: MetricConfig = {
   "key": "begonia-potted-area",
   "title": "鉢植えのベゴニア類の収穫面積",
   "description": "作物統計調査の花きの調査で調べた鉢植えのベゴニア類の収穫面積。",
-  "note": "鉢ものは、出荷した鉢を育てた面積。ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "鉢ものは、出荷した鉢を育てた面積。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "a",
   "category": "agriculture",
   "source": {
@@ -19,19 +19,7 @@ export const begoniaPottedArea: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1980,
-        1981,
-        1982,
-        1985,
-        1988,
-        1990,
-        1991,
-        1992,
-        1993,
-        1994,
-        1997
-      ],
+      "years": [1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896230",
@@ -51,13 +39,13 @@ export const begoniaPottedArea: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2006,
+    "reason": "e-Stat のデータベースに2006年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1980, 1981, 1982, 1985, 1988, 1990, 1991, 1992, 1993, 1994, 1997, 2004]},
+  "years": {"years": [1980, 1981, 1982, 1983, 1984, 1985, 1986, 1987, 1988, 1989, 1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

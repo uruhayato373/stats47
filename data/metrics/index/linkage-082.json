@@ -10939,6 +10939,7 @@
             "cdCat02": "0110"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -10975,6 +10976,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -10990,7 +10992,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9bfc6035bd30f2c8"
+        "configHash": "760c3c722468cf01"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -11575,6 +11577,17 @@
             "cdCat03": "11",
             "cdCat04": "12"
           }
+        },
+        {
+          "role": "city",
+          "statsDataId": "0003114542",
+          "filters": {
+            "cdTab": "19",
+            "cdCat01": "11",
+            "cdCat02": "13",
+            "cdCat03": "11",
+            "cdCat04": "11"
+          }
         }
       ],
       "recipe": {
@@ -11595,6 +11608,10 @@
         "total-population"
       ],
       "consumers": [
+        {
+          "pageId": "municipality-ranking:mixed-use-dwelling-housing-starts",
+          "kind": "municipality-ranking"
+        },
         {
           "pageId": "ranking:mixed-use-dwelling-housing-starts",
           "kind": "ranking"

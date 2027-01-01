@@ -158,6 +158,8 @@ import { ageAdjustedDeathRateFemaleH27Per1000 } from "../../../data/metrics/age-
 import { ageAdjustedDeathRateFemaleS60Per1000 } from "../../../data/metrics/age-adjusted-death-rate-female-s60-per-1000";
 import { ageAdjustedDeathRateMaleH27Per1000 } from "../../../data/metrics/age-adjusted-death-rate-male-h27-per-1000";
 import { ageAdjustedDeathRateMaleS60Per1000 } from "../../../data/metrics/age-adjusted-death-rate-male-s60-per-1000";
+import { ageAdjustedMortalityFemale } from "../../../data/metrics/age-adjusted-mortality-female";
+import { ageAdjustedMortalityMale } from "../../../data/metrics/age-adjusted-mortality-male";
 import { ageAdjustedMortalityRateOld } from "../../../data/metrics/age-adjusted-mortality-rate-old";
 import { ageSpecificDeathRate04Per1000 } from "../../../data/metrics/age-specific-death-rate-0-4-per-1000";
 import { aggregateStoneProductManufacturingEmployeeCount } from "../../../data/metrics/aggregate-stone-product-manufacturing-employee-count";
@@ -691,6 +693,7 @@ import { averageHeightAge8Male } from "../../../data/metrics/average-height-age-
 import { averageHeightAge9Female } from "../../../data/metrics/average-height-age-9-female";
 import { averageHeightAge9Male } from "../../../data/metrics/average-height-age-9-male";
 import { averageHeightHighSchoolSecondGradeFemale } from "../../../data/metrics/average-height-high-school-second-grade-female";
+import { averageHeightHighSchoolSecondGradeMale } from "../../../data/metrics/average-height-high-school-second-grade-male";
 import { averageHeightMiddleSchoolSecondGradeFemale } from "../../../data/metrics/average-height-middle-school-second-grade-female";
 import { averageHeightMiddleSchoolSecondGradeMale } from "../../../data/metrics/average-height-middle-school-second-grade-male";
 import { averageHeightPrimarySchoolFifthGradeFemale } from "../../../data/metrics/average-height-primary-school-fifth-grade-female";
@@ -3113,6 +3116,8 @@ import { corporateForestAssetValue } from "../../../data/metrics/corporate-fores
 import { corporateForestOwnerCount } from "../../../data/metrics/corporate-forest-owner-count";
 import { corporateGolfSkiCampLandArea } from "../../../data/metrics/corporate-golf-ski-camp-land-area";
 import { corporateGovernmentWebsiteUserRate } from "../../../data/metrics/corporate-government-website-user-rate";
+import { corporateGroupCount } from "../../../data/metrics/corporate-group-count";
+import { corporateGroupSubsidiaryCount } from "../../../data/metrics/corporate-group-subsidiary-count";
 import { corporateHotelBuildingFloorArea } from "../../../data/metrics/corporate-hotel-building-floor-area";
 import { corporateHotelSiteArea } from "../../../data/metrics/corporate-hotel-site-area";
 import { corporateHotelSiteAssetValue } from "../../../data/metrics/corporate-hotel-site-asset-value";
@@ -12482,6 +12487,7 @@ import { newTruckRetailItemSales } from "../../../data/metrics/new-truck-retail-
 import { newWorkersFemale } from "../../../data/metrics/new-workers-female";
 import { newWorkersMale } from "../../../data/metrics/new-workers-male";
 import { newWorkers } from "../../../data/metrics/new-workers";
+import { newlyMergedCompanyCount } from "../../../data/metrics/newly-merged-company-count";
 import { newlyOpenedShareAccommodationFoodEstablishments } from "../../../data/metrics/newly-opened-share-accommodation-food-establishments";
 import { newlyOpenedShareConstructionEstablishments } from "../../../data/metrics/newly-opened-share-construction-establishments";
 import { newlyOpenedShareEducationSupportEstablishments } from "../../../data/metrics/newly-opened-share-education-support-establishments";
@@ -16807,6 +16813,7 @@ import { seriousCrimeClearanceCount } from "../../../data/metrics/serious-crime-
 import { seriousCrimePer100k } from "../../../data/metrics/serious-crime-per-100k";
 import { serviceAmusementMachineryManufacturingEmployeeCount } from "../../../data/metrics/service-amusement-machinery-manufacturing-employee-count";
 import { serviceAmusementMachineryManufacturingEstablishmentCount } from "../../../data/metrics/service-amusement-machinery-manufacturing-establishment-count";
+import { serviceEstablishmentsBranchOpenedShare } from "../../../data/metrics/service-establishments-branch-opened-share";
 import { serviceEstablishmentsBusinessConversionShare } from "../../../data/metrics/service-establishments-business-conversion-share";
 import { serviceEstablishmentsBusyFridayShare } from "../../../data/metrics/service-establishments-busy-friday-share";
 import { serviceEstablishmentsBusyMondayShare } from "../../../data/metrics/service-establishments-busy-monday-share";
@@ -16835,6 +16842,7 @@ import { serviceEstablishmentsNoRegularHolidayShare } from "../../../data/metric
 import { serviceEstablishmentsOpen24HoursShare } from "../../../data/metrics/service-establishments-open-24-hours-share";
 import { serviceEstablishmentsRelocatedShare } from "../../../data/metrics/service-establishments-relocated-share";
 import { serviceEstablishmentsSaturdayHolidayShare } from "../../../data/metrics/service-establishments-saturday-holiday-share";
+import { serviceEstablishmentsSpunOffShare } from "../../../data/metrics/service-establishments-spun-off-share";
 import { serviceEstablishmentsSundayHolidayShare } from "../../../data/metrics/service-establishments-sunday-holiday-share";
 import { serviceEstablishmentsThursdayHolidayShare } from "../../../data/metrics/service-establishments-thursday-holiday-share";
 import { serviceEstablishmentsTuesdayHolidayShare } from "../../../data/metrics/service-establishments-tuesday-holiday-share";
@@ -16866,7 +16874,9 @@ import { serviceWorkerContinuousEmploymentYears } from "../../../data/metrics/se
 import { serviceWorkerRate } from "../../../data/metrics/service-worker-rate";
 import { serviceWorkersDispatchedShare } from "../../../data/metrics/service-workers-dispatched-share";
 import { serviceWorkersFrom2010 } from "../../../data/metrics/service-workers-from2010";
+import { serviceWorkersPaidOfficerShare } from "../../../data/metrics/service-workers-paid-officer-share";
 import { serviceWorkersPartTimeShare } from "../../../data/metrics/service-workers-part-time-share";
+import { serviceWorkersRegularStaffShare } from "../../../data/metrics/service-workers-regular-staff-share";
 import { serviceWorkersSelfEmployedFamilyShare } from "../../../data/metrics/service-workers-self-employed-family-share";
 import { serviceWorkersTemporaryShare } from "../../../data/metrics/service-workers-temporary-share";
 import { serviceWorkersUpto2005Female } from "../../../data/metrics/service-workers-upto2005-female";
@@ -19358,6 +19368,16 @@ import { vegetableWholesaleWorkers } from "../../../data/metrics/vegetable-whole
 import { vegetablesFruitsSeaborneCargo } from "../../../data/metrics/vegetables-fruits-seaborne-cargo";
 import { vegetablesRetailItemSales } from "../../../data/metrics/vegetables-retail-item-sales";
 import { vegetablesSeaweedGroupConsumptionExpenditure } from "../../../data/metrics/vegetables-seaweed-group-consumption-expenditure";
+import { vegetationNaturalForestShare } from "../../../data/metrics/vegetation-natural-forest-share";
+import { vegetationNaturalGrasslandShare } from "../../../data/metrics/vegetation-natural-grassland-share";
+import { vegetationNearNaturalSecondaryForestShare } from "../../../data/metrics/vegetation-near-natural-secondary-forest-share";
+import { vegetationOrchardShare } from "../../../data/metrics/vegetation-orchard-share";
+import { vegetationPaddyAndFieldShare } from "../../../data/metrics/vegetation-paddy-and-field-share";
+import { vegetationPlantedForestShare } from "../../../data/metrics/vegetation-planted-forest-share";
+import { vegetationSecondaryForestShare } from "../../../data/metrics/vegetation-secondary-forest-share";
+import { vegetationShortGrasslandShare } from "../../../data/metrics/vegetation-short-grassland-share";
+import { vegetationTallGrasslandShare } from "../../../data/metrics/vegetation-tall-grassland-share";
+import { vegetationUrbanAndDevelopedShare } from "../../../data/metrics/vegetation-urban-and-developed-share";
 import { vehicleBodyTrailerManufacturingIndustryEmployeeCount } from "../../../data/metrics/vehicle-body-trailer-manufacturing-industry-employee-count";
 import { vehicleDieselConsumption } from "../../../data/metrics/vehicle-diesel-consumption";
 import { vehicleDistanceAll } from "../../../data/metrics/vehicle-distance-all";
@@ -20483,6 +20503,8 @@ export const METRICS: readonly MetricConfig[] = [
   ageAdjustedDeathRateFemaleS60Per1000,
   ageAdjustedDeathRateMaleH27Per1000,
   ageAdjustedDeathRateMaleS60Per1000,
+  ageAdjustedMortalityFemale,
+  ageAdjustedMortalityMale,
   ageAdjustedMortalityRateOld,
   ageSpecificDeathRate04Per1000,
   aggregateStoneProductManufacturingEmployeeCount,
@@ -21016,6 +21038,7 @@ export const METRICS: readonly MetricConfig[] = [
   averageHeightAge9Female,
   averageHeightAge9Male,
   averageHeightHighSchoolSecondGradeFemale,
+  averageHeightHighSchoolSecondGradeMale,
   averageHeightMiddleSchoolSecondGradeFemale,
   averageHeightMiddleSchoolSecondGradeMale,
   averageHeightPrimarySchoolFifthGradeFemale,
@@ -23438,6 +23461,8 @@ export const METRICS: readonly MetricConfig[] = [
   corporateForestOwnerCount,
   corporateGolfSkiCampLandArea,
   corporateGovernmentWebsiteUserRate,
+  corporateGroupCount,
+  corporateGroupSubsidiaryCount,
   corporateHotelBuildingFloorArea,
   corporateHotelSiteArea,
   corporateHotelSiteAssetValue,
@@ -32807,6 +32832,7 @@ export const METRICS: readonly MetricConfig[] = [
   newWorkersFemale,
   newWorkersMale,
   newWorkers,
+  newlyMergedCompanyCount,
   newlyOpenedShareAccommodationFoodEstablishments,
   newlyOpenedShareConstructionEstablishments,
   newlyOpenedShareEducationSupportEstablishments,
@@ -37132,6 +37158,7 @@ export const METRICS: readonly MetricConfig[] = [
   seriousCrimePer100k,
   serviceAmusementMachineryManufacturingEmployeeCount,
   serviceAmusementMachineryManufacturingEstablishmentCount,
+  serviceEstablishmentsBranchOpenedShare,
   serviceEstablishmentsBusinessConversionShare,
   serviceEstablishmentsBusyFridayShare,
   serviceEstablishmentsBusyMondayShare,
@@ -37160,6 +37187,7 @@ export const METRICS: readonly MetricConfig[] = [
   serviceEstablishmentsOpen24HoursShare,
   serviceEstablishmentsRelocatedShare,
   serviceEstablishmentsSaturdayHolidayShare,
+  serviceEstablishmentsSpunOffShare,
   serviceEstablishmentsSundayHolidayShare,
   serviceEstablishmentsThursdayHolidayShare,
   serviceEstablishmentsTuesdayHolidayShare,
@@ -37191,7 +37219,9 @@ export const METRICS: readonly MetricConfig[] = [
   serviceWorkerRate,
   serviceWorkersDispatchedShare,
   serviceWorkersFrom2010,
+  serviceWorkersPaidOfficerShare,
   serviceWorkersPartTimeShare,
+  serviceWorkersRegularStaffShare,
   serviceWorkersSelfEmployedFamilyShare,
   serviceWorkersTemporaryShare,
   serviceWorkersUpto2005Female,
@@ -39683,6 +39713,16 @@ export const METRICS: readonly MetricConfig[] = [
   vegetablesFruitsSeaborneCargo,
   vegetablesRetailItemSales,
   vegetablesSeaweedGroupConsumptionExpenditure,
+  vegetationNaturalForestShare,
+  vegetationNaturalGrasslandShare,
+  vegetationNearNaturalSecondaryForestShare,
+  vegetationOrchardShare,
+  vegetationPaddyAndFieldShare,
+  vegetationPlantedForestShare,
+  vegetationSecondaryForestShare,
+  vegetationShortGrasslandShare,
+  vegetationTallGrasslandShare,
+  vegetationUrbanAndDevelopedShare,
   vehicleBodyTrailerManufacturingIndustryEmployeeCount,
   vehicleDieselConsumption,
   vehicleDistanceAll,

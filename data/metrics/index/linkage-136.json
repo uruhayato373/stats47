@@ -1629,6 +1629,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "113",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -1685,11 +1697,25 @@
                 "cdCat03": "279",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "113",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "0aeaa8dda9b6814a"
+        "configHash": "47011d8c15075d5f"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -17092,6 +17118,7 @@
             "cdCat02": "0820"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -17125,7 +17152,24 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006,
+            2007,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2015,
+            2016
           ]
         }
       ],
@@ -17161,6 +17205,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -17197,7 +17242,24 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012,
+                2013,
+                2015,
+                2016
               ],
               "estatParams": {
                 "statsDataId": "0003313880",
@@ -17208,7 +17270,7 @@
           ]
         },
         "derived": true,
-        "configHash": "710c212ba92bfc5c"
+        "configHash": "b957a0a010932f83"
       },
       "dependencies": [],
       "normalizationDependencies": [],

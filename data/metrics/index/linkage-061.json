@@ -167,6 +167,38 @@
       "themes": []
     },
     {
+      "metricKey": "age-adjusted-mortality-female",
+      "pageId": null,
+      "title": "年齢構成の差をならした死亡率",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010101",
+          "filters": {
+            "cdCat01": "A424012"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010101",
+          "cdCat01": "A424012"
+        },
+        "derived": false,
+        "configHash": "c81440c6bb908729"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:age-adjusted-mortality-female",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "agricultural-farm-count",
       "pageId": "ranking:agricultural-farm-count",
       "title": "農家数",

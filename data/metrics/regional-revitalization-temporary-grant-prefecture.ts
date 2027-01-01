@@ -20,13 +20,13 @@ export const regionalRevitalizationTemporaryGrantPrefecture: MetricConfig = {
   "denominator": "none",
   "surveyId": "local-finance",
   "seriesEnd": {
-    "lastYear": 2013,
+    "lastYear": 2014,
     "reason": "2012年度の国の補正予算による1回限りの交付金"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2013]},
+  "years": {"years": [2013, 2014]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

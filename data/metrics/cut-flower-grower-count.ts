@@ -5,7 +5,7 @@ export const cutFlowerGrowerCount: MetricConfig = {
   "key": "cut-flower-grower-count",
   "title": "切り花を栽培する農家の数",
   "description": "作物統計調査の花きの調査で調べた、切り花を栽培した農家の数。",
-  "note": "1戸が複数の品目を作る場合は、それぞれの品目に数える。ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "1戸が複数の品目を作る場合は、それぞれの品目に数える。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "戸",
   "category": "agriculture",
   "source": {
@@ -67,7 +67,7 @@ export const cutFlowerGrowerCount: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004]},
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

@@ -3546,6 +3546,14 @@
       "published": true
     },
     {
+      "id": "ranking:newly-merged-company-count",
+      "kind": "ranking",
+      "key": "newly-merged-company-count",
+      "title": "新設合併でできた企業の数",
+      "href": "/ranking/newly-merged-company-count",
+      "published": false
+    },
+    {
       "id": "ranking:newly-opened-share-accommodation-food-establishments",
       "kind": "ranking",
       "key": "newly-opened-share-accommodation-food-establishments",

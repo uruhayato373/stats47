@@ -104,6 +104,13 @@ export const musculoskeletalDiseaseDeathCountFormerClassification: MetricConfig 
       2016
     ]
   },
+  "yearExclusions": [
+    {
+      "years": [2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+      "kind": "definition-change",
+      "reason": "2017年に死因の分類の基準が変わり、載せている年の値と比べられない。2017年からの値は別の指標にある"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

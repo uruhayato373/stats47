@@ -5,7 +5,7 @@ export const flowerBulbShipment: MetricConfig = {
   "key": "flower-bulb-shipment",
   "title": "花の球根の出荷量",
   "description": "作物統計調査の花きの調査で調べた花の球根の出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千球",
   "category": "agriculture",
   "source": {
@@ -20,11 +20,7 @@ export const flowerBulbShipment: MetricConfig = {
   "surveyId": "crop-statistics",
   "supplementalSources": [
     {
-      "years": [
-        2002,
-        2003,
-        2004
-      ],
+      "years": [2002, 2003, 2004, 2005, 2006],
       "source": {
         "kind": "estat",
         "statsDataId": "0003313731",
@@ -38,17 +34,7 @@ export const flowerBulbShipment: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        1990,
-        1991,
-        1992,
-        1993,
-        1994,
-        1997,
-        1999,
-        2000,
-        2001
-      ],
+      "years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2009, 2010, 2011, 2012, 2013, 2016],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896173",
@@ -65,13 +51,13 @@ export const flowerBulbShipment: MetricConfig = {
     }
   ],
   "seriesEnd": {
-    "lastYear": 2007,
-    "reason": "e-Stat のデータベースに2007年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2016,
+    "reason": "e-Stat のデータベースに2016年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2007]},
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2016]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

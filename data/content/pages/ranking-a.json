@@ -1210,6 +1210,22 @@
       "published": false
     },
     {
+      "id": "ranking:age-adjusted-mortality-female",
+      "kind": "ranking",
+      "key": "age-adjusted-mortality-female",
+      "title": "年齢構成の差をならした死亡率",
+      "href": "/ranking/age-adjusted-mortality-female",
+      "published": false
+    },
+    {
+      "id": "ranking:age-adjusted-mortality-male",
+      "kind": "ranking",
+      "key": "age-adjusted-mortality-male",
+      "title": "年齢構成の差をならした死亡率",
+      "href": "/ranking/age-adjusted-mortality-male",
+      "published": false
+    },
+    {
       "id": "ranking:age-adjusted-mortality-rate-old",
       "kind": "ranking",
       "key": "age-adjusted-mortality-rate-old",
@@ -5472,6 +5488,14 @@
       "title": "平均身長",
       "href": "/ranking/average-height-high-school-second-grade-female",
       "published": true
+    },
+    {
+      "id": "ranking:average-height-high-school-second-grade-male",
+      "kind": "ranking",
+      "key": "average-height-high-school-second-grade-male",
+      "title": "平均身長",
+      "href": "/ranking/average-height-high-school-second-grade-male",
+      "published": false
     },
     {
       "id": "ranking:average-height-middle-school-second-grade-female",

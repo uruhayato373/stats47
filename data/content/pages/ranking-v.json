@@ -506,6 +506,86 @@
       "published": true
     },
     {
+      "id": "ranking:vegetation-natural-forest-share",
+      "kind": "ranking",
+      "key": "vegetation-natural-forest-share",
+      "title": "自然林の割合",
+      "href": "/ranking/vegetation-natural-forest-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-natural-grassland-share",
+      "kind": "ranking",
+      "key": "vegetation-natural-grassland-share",
+      "title": "自然草原と湿原の割合",
+      "href": "/ranking/vegetation-natural-grassland-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-near-natural-secondary-forest-share",
+      "kind": "ranking",
+      "key": "vegetation-near-natural-secondary-forest-share",
+      "title": "自然林に近い二次林の割合",
+      "href": "/ranking/vegetation-near-natural-secondary-forest-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-orchard-share",
+      "kind": "ranking",
+      "key": "vegetation-orchard-share",
+      "title": "果樹園と桑畑の割合",
+      "href": "/ranking/vegetation-orchard-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-paddy-and-field-share",
+      "kind": "ranking",
+      "key": "vegetation-paddy-and-field-share",
+      "title": "水田と畑の割合",
+      "href": "/ranking/vegetation-paddy-and-field-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-planted-forest-share",
+      "kind": "ranking",
+      "key": "vegetation-planted-forest-share",
+      "title": "植林地の割合",
+      "href": "/ranking/vegetation-planted-forest-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-secondary-forest-share",
+      "kind": "ranking",
+      "key": "vegetation-secondary-forest-share",
+      "title": "雑木林などの二次林の割合",
+      "href": "/ranking/vegetation-secondary-forest-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-short-grassland-share",
+      "kind": "ranking",
+      "key": "vegetation-short-grassland-share",
+      "title": "背の低い草原の割合",
+      "href": "/ranking/vegetation-short-grassland-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-tall-grassland-share",
+      "kind": "ranking",
+      "key": "vegetation-tall-grassland-share",
+      "title": "背の高い草原の割合",
+      "href": "/ranking/vegetation-tall-grassland-share",
+      "published": false
+    },
+    {
+      "id": "ranking:vegetation-urban-and-developed-share",
+      "kind": "ranking",
+      "key": "vegetation-urban-and-developed-share",
+      "title": "市街地や造成地の割合",
+      "href": "/ranking/vegetation-urban-and-developed-share",
+      "published": false
+    },
+    {
       "id": "ranking:vehicle-body-trailer-manufacturing-industry-employee-count",
       "kind": "ranking",
       "key": "vehicle-body-trailer-manufacturing-industry-employee-count",

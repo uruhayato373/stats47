@@ -5,7 +5,7 @@ export const saladLettuceHarvestVolume: MetricConfig = {
   "key": "salad-lettuce-harvest-volume",
   "title": "サラダ菜の収穫量",
   "description": "作物統計調査で調べたサラダ菜の収穫量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -77,12 +77,40 @@ export const saladLettuceHarvestVolume: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0003216512"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [2011],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003079023",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003079023"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2012],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0003092957",
+        "cdCat01": "003",
+        "displayName": "作物統計調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003092957"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2003, 2004, 2010, 2013, 2016, 2022]},
+  "years": {"years": [2003, 2004, 2010, 2011, 2012, 2013, 2016, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

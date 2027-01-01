@@ -8459,6 +8459,38 @@
       "themes": []
     },
     {
+      "metricKey": "newly-merged-company-count",
+      "pageId": null,
+      "title": "新設合併でできた企業の数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000041527",
+          "filters": {
+            "cdCat01": "001"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000041527",
+          "cdCat01": "001"
+        },
+        "derived": false,
+        "configHash": "27de6ae7b6f75680"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:newly-merged-company-count",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "no-online-shopping-reason-unnecessary-rate",
       "pageId": "ranking:no-online-shopping-reason-unnecessary-rate",
       "title": "必要や興味がなくネットで買わない人の割合",

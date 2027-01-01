@@ -4772,6 +4772,7 @@
             "cdCat01": "0120"
           },
           "years": [
+            2009,
             2010
           ]
         },
@@ -4930,6 +4931,7 @@
             },
             {
               "years": [
+                2009,
                 2010
               ],
               "estatParams": {
@@ -5034,7 +5036,7 @@
           ]
         },
         "derived": true,
-        "configHash": "2c213862600a1109"
+        "configHash": "714e480fc2eb0d5e"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7770,7 +7772,40 @@
             "cdCat04": "013"
           },
           "years": [
-            2003
+            2003,
+            2007,
+            2008,
+            2009,
+            2010,
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2016,
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "013"
+          },
+          "years": [
+            1990,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001
           ]
         },
         {
@@ -7809,7 +7844,18 @@
           "supplements": [
             {
               "years": [
-                2003
+                2003,
+                2007,
+                2008,
+                2009,
+                2010,
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2016,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -7818,6 +7864,32 @@
                 "cdCat04": "013"
               },
               "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1990,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "013"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
               "entities": [
                 "prefecture"
               ]
@@ -7851,7 +7923,7 @@
           ]
         },
         "derived": true,
-        "configHash": "472304e6a1584d45"
+        "configHash": "2c14e8ae5070cec1"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9061,6 +9133,19 @@
           "filters": {
             "cdCat01": "#L07412"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004056021",
+          "filters": {
+            "cdTab": "04-2024",
+            "cdCat01": "1",
+            "cdCat02": "0",
+            "cdCat03": "0"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -9069,8 +9154,36 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L07412"
         },
-        "derived": false,
-        "configHash": "8f4d36e68b337cd5"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004056021",
+                "cdCat01": "1",
+                "cdCat02": "0",
+                "cdCat03": "0",
+                "cdTab": "04-2024"
+              },
+              "axisRatio": {
+                "axis": "cat04",
+                "numeratorCodes": [
+                  "221"
+                ],
+                "denominatorCodes": [
+                  "22"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "87ec51e66cb1f679"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -13973,7 +14086,8 @@
             "cdCat02": "500"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -13986,7 +14100,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -14013,14 +14129,21 @@
             1992,
             1993,
             1994,
+            1995,
             1996,
             1997,
             1998,
             1999,
             2000,
             2001,
+            2009,
             2010,
-            2013
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2017
           ]
         }
       ],
@@ -14048,7 +14171,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313727",
@@ -14064,7 +14188,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313732",
@@ -14092,14 +14218,21 @@
                 1992,
                 1993,
                 1994,
+                1995,
                 1996,
                 1997,
                 1998,
                 1999,
                 2000,
                 2001,
+                2009,
                 2010,
-                2013
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896230",
@@ -14115,7 +14248,7 @@
           ]
         },
         "derived": true,
-        "configHash": "2477d0d03213c78b"
+        "configHash": "8b9419b8a24b64b3"
       },
       "dependencies": [],
       "normalizationDependencies": [],

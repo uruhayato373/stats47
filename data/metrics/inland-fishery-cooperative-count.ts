@@ -70,12 +70,84 @@ export const inlandFisheryCooperativeCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0001785206"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
+    },
+    {
+      "years": [2021],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002007843",
+        "cdCat02": "1051",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産業協同組合統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002007843"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2022],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002073010",
+        "cdCat02": "1051",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産業協同組合統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002073010"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2023],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0002120253",
+        "cdCat02": "1051",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産業協同組合統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0002120253"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    },
+    {
+      "years": [2024],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004044032",
+        "cdCat02": "1051",
+        "areaAxis": {
+          "axis": "cat01",
+          "scheme": "name"
+        },
+        "displayName": "水産業協同組合統計表",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004044032"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2015, 2016, 2017, 2018, 2019, 2020]},
+  "years": {"years": [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024]},
   "yearFormat": "fiscal",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

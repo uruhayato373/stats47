@@ -595,6 +595,8 @@ export interface MetricConfig {
   supplementalSources?: readonly SupplementalSource[];
   /** 市区町村の値のうち、元の統計表の誤りを公表値へ置き換えるもの。順位の計算より前に当てる */
   cityValueCorrections?: readonly ValueCorrection[];
+  /** 市区町村の値だけ取り込まない年。県の値は `years` のとおり残す (市区町村の表だけ公表値が誤っている年など) */
+  cityYearExclusions?: readonly YearExclusion[];
   /** 保持するエンティティ種別 (どの stats_* に相当するか) */
   entities: EntityKind[];
   /**

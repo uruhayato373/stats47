@@ -6541,6 +6541,17 @@
           "years": [
             2013
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003009960",
+          "filters": {
+            "cdCat02": "00",
+            "cdCat03": "14"
+          },
+          "years": [
+            2008
+          ]
         }
       ],
       "recipe": {
@@ -6653,11 +6664,34 @@
               "entities": [
                 "prefecture"
               ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003009960",
+                "cdCat02": "00",
+                "cdCat03": "14"
+              },
+              "axisRatio": {
+                "axis": "cat04",
+                "numeratorCodes": [
+                  "01"
+                ],
+                "denominatorCodes": [
+                  "01",
+                  "04"
+                ]
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "846ff0c9e357cae2"
+        "configHash": "71acab7bc85aec30"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6856,7 +6890,7 @@
     },
     {
       "metricKey": "household-land-asset-value",
-      "pageId": "ranking:household-land-asset-value",
+      "pageId": null,
       "title": "家計が持つ土地の資産額",
       "sources": [
         {
@@ -9702,6 +9736,7 @@
             "cdCat02": "0700"
           },
           "years": [
+            2003,
             2004
           ]
         },
@@ -9735,7 +9770,24 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006,
+            2007,
+            2008,
+            2010,
+            2011,
+            2012,
+            2013,
+            2015,
+            2016
           ]
         }
       ],
@@ -9771,6 +9823,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -9807,7 +9860,24 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006,
+                2007,
+                2008,
+                2010,
+                2011,
+                2012,
+                2013,
+                2015,
+                2016
               ],
               "estatParams": {
                 "statsDataId": "0003313877",
@@ -9818,7 +9888,7 @@
           ]
         },
         "derived": true,
-        "configHash": "65c2a798f387aa9b"
+        "configHash": "6f8d4445b12d55a2"
       },
       "dependencies": [],
       "normalizationDependencies": [],

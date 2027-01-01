@@ -5,7 +5,7 @@ export const yamYieldPer10a: MetricConfig = {
   "key": "yam-yield-per-10a",
   "title": "やまのいもの10a当たり収量",
   "description": "作物統計調査で調べた、やまのいもの作付面積10a(1000平方メートル)当たりの収穫量。",
-  "note": "面積が小さい県は年による振れが大きい。ほぼ全ての県を調べた年の値で、主な産地だけを調べた年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "面積が小さい県は年による振れが大きい。主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "kg",
   "category": "agriculture",
   "source": {
@@ -36,9 +36,7 @@ export const yamYieldPer10a: MetricConfig = {
       "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた前の回の表から補う"
     },
     {
-      "years": [
-        2004
-      ],
+      "years": [2003, 2004],
       "source": {
         "kind": "estat",
         "statsDataId": "0003316718",
@@ -68,14 +66,7 @@ export const yamYieldPer10a: MetricConfig = {
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      2004,
-      2007,
-      2010,
-      2022
-    ]
-  },
+  "years": {"years": [2003, 2004, 2007, 2010, 2022]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

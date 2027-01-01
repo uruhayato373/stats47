@@ -13,13 +13,38 @@ export const housingLandLiabilitiesRatioMultiPersonHouseholds: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [2024],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0004056021",
+        "cdTab": "04-2024",
+        "cdCat01": "1",
+        "cdCat02": "0",
+        "cdCat03": "0",
+        "axisRatio": {
+          "axis": "cat04",
+          "numeratorCodes": [
+            "221"
+          ],
+          "denominatorCodes": [
+            "22"
+          ]
+        },
+        "displayName": "全国家計構造調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004056021"
+      },
+      "reason": "主出典にまだ無い年を、元の調査の同じ項目の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "entities": [
     "prefecture",
   ],
-  "years": {
-    "from": 2019,
-    "to": 2019,
-  },
+  "years": {"years": [2019, 2024]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

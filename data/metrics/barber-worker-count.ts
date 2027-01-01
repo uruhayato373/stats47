@@ -80,20 +80,28 @@ export const barberWorkerCount: MetricConfig = {
         "url": "https://www.e-stat.go.jp/dbview?sid=0000030908"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
+    },
+    {
+      "years": [1995],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000032560",
+        "cdCat01": "000",
+        "cdCat02": "111",
+        "cdCat03": "000",
+        "displayName": "国勢調査",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000032560"
+      },
+      "reason": "主出典の表に無い年を、同じ項目を同じ定義で載せた別の回の表から補う (値のつながりを確認)",
+      "entities": [
+        "prefecture"
+      ]
     }
   ],
   "entities": [
     "prefecture"
   ],
-  "years": {
-    "years": [
-      1985,
-      2005,
-      2010,
-      2015,
-      2020
-    ]
-  },
+  "years": {"years": [1985, 1995, 2005, 2010, 2015, 2020]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

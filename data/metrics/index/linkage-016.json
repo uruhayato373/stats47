@@ -2534,6 +2534,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "170",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -2590,11 +2602,25 @@
                 "cdCat03": "111",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "170",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "f6533b318053349a"
+        "configHash": "f529caf34c546ae0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -10809,7 +10835,8 @@
             "cdCat02": "500"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -10822,7 +10849,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -10839,15 +10868,22 @@
             1992,
             1993,
             1994,
+            1995,
             1996,
             1997,
             1998,
             1999,
             2000,
             2001,
+            2009,
             2010,
+            2011,
+            2012,
             2013,
-            2016
+            2014,
+            2015,
+            2016,
+            2017
           ]
         }
       ],
@@ -10862,7 +10898,8 @@
           "supplements": [
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313727",
@@ -10878,7 +10915,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313732",
@@ -10897,15 +10936,22 @@
                 1992,
                 1993,
                 1994,
+                1995,
                 1996,
                 1997,
                 1998,
                 1999,
                 2000,
                 2001,
+                2009,
                 2010,
+                2011,
+                2012,
                 2013,
-                2016
+                2014,
+                2015,
+                2016,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896230",
@@ -10921,7 +10967,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e8277766d0a1afed"
+        "configHash": "5c72ef4eef7629f5"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -15309,6 +15355,49 @@
         },
         {
           "pageId": "ranking:self-sufficient-farm-household-land-area",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "service-establishments-spun-off-share",
+      "pageId": null,
+      "title": "独立して開いたサービス業事業所の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000120291",
+          "filters": {
+            "cdCat01": "000"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000120291",
+          "cdCat01": "000"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat02",
+            "numeratorCodes": [
+              "003"
+            ],
+            "denominatorCodes": [
+              "001"
+            ]
+          }
+        },
+        "derived": true,
+        "configHash": "797a49a3c9862554"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:service-establishments-spun-off-share",
           "kind": "ranking"
         }
       ],

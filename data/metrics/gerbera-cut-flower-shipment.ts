@@ -5,7 +5,7 @@ export const gerberaCutFlowerShipment: MetricConfig = {
   "key": "gerbera-cut-flower-shipment",
   "title": "ガーベラ(切り花)の出荷量",
   "description": "作物統計調査の花きの調査で調べたガーベラ(切り花)の出荷量。",
-  "note": "ほぼ全ての県を調べた年の値で、主な産地だけの年は含まない。値が無い県は、該当が無いか公表されていない。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "千本",
   "category": "agriculture",
   "source": {
@@ -19,18 +19,7 @@ export const gerberaCutFlowerShipment: MetricConfig = {
   },
   "supplementalSources": [
     {
-      "years": [
-        1990,
-        1991,
-        1992,
-        1993,
-        1994,
-        1997,
-        1999,
-        2000,
-        2001,
-        2003
-      ],
+      "years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2003, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017],
       "source": {
         "kind": "estat",
         "statsDataId": "0001896096",
@@ -64,13 +53,13 @@ export const gerberaCutFlowerShipment: MetricConfig = {
   "denominator": "none",
   "surveyId": "crop-statistics",
   "seriesEnd": {
-    "lastYear": 2004,
-    "reason": "e-Stat のデータベースに2004年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
+    "lastYear": 2017,
+    "reason": "e-Stat のデータベースに2017年より後の、ほぼ全ての県を調べてこの項目の値が25県以上ある表が無い"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1997, 1999, 2000, 2001, 2002, 2003, 2004]},
+  "years": {"years": [1990, 1991, 1992, 1993, 1994, 1995, 1996, 1997, 1998, 1999, 2000, 2001, 2002, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

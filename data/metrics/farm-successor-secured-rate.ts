@@ -33,6 +33,22 @@ export const farmSuccessorSecuredRate: MetricConfig = {
     "displayName": "農林水産省「2025年農林業センサス」",
     "url": "https://www.e-stat.go.jp/stat-search/files?toukei=00500209"
   },
+  "citySource": {
+    "kind": "estat",
+    "statsDataId": "0002072876",
+    "axisRatio": {
+      "axis": "cat02",
+      "numeratorCodes": [
+        "1002"
+      ],
+      "denominatorCodes": [
+        "1001"
+      ]
+    },
+    "areaTables": "agri-census-2020-36",
+    "displayName": "農林業センサス",
+    "url": "https://www.e-stat.go.jp/dbview?sid=0002072876"
+  },
   "supplementalSources": [
     {
       "years": [
@@ -61,7 +77,8 @@ export const farmSuccessorSecuredRate: MetricConfig = {
     }
   ],
   "entities": [
-    "prefecture"
+    "prefecture",
+    "city"
   ],
   "years": {
     "years": [

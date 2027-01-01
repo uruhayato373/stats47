@@ -4909,13 +4909,19 @@
             1984,
             1986,
             1987,
+            1988,
+            1989,
+            1991,
             1993,
             1994,
             1995,
             1996,
             1997,
             1999,
-            2001
+            2001,
+            2007,
+            2011,
+            2013
           ]
         }
       ],
@@ -4933,13 +4939,19 @@
                 1984,
                 1986,
                 1987,
+                1988,
+                1989,
+                1991,
                 1993,
                 1994,
                 1995,
                 1996,
                 1997,
                 1999,
-                2001
+                2001,
+                2007,
+                2011,
+                2013
               ],
               "estatParams": {
                 "statsDataId": "0003410684",
@@ -4949,7 +4961,7 @@
           ]
         },
         "derived": true,
-        "configHash": "24e7840e714be8bd"
+        "configHash": "8d805540ea46bb43"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -9790,6 +9802,72 @@
           "years": [
             2012
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003014160",
+          "filters": {
+            "cdCat01": "060020000",
+            "cdCat02": "00"
+          },
+          "years": [
+            2007
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003031588",
+          "filters": {
+            "cdCat01": "060020000",
+            "cdCat02": "00"
+          },
+          "years": [
+            2008
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003086672",
+          "filters": {
+            "cdCat01": "060020000",
+            "cdCat02": "00"
+          },
+          "years": [
+            2009
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003094951",
+          "filters": {
+            "cdCat01": "060020000",
+            "cdCat02": "00"
+          },
+          "years": [
+            2010
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389791",
+          "filters": {
+            "cdCat01": "260",
+            "cdCat02": "1750"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003389422",
+          "filters": {
+            "cdCat01": "260",
+            "cdCat02": "01490"
+          },
+          "years": [
+            2016
+          ]
         }
       ],
       "recipe": {
@@ -9824,11 +9902,110 @@
                 "axis": "area",
                 "scheme": "name"
               }
+            },
+            {
+              "years": [
+                2007
+              ],
+              "estatParams": {
+                "statsDataId": "0003014160",
+                "cdCat01": "060020000",
+                "cdCat02": "00"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2008
+              ],
+              "estatParams": {
+                "statsDataId": "0003031588",
+                "cdCat01": "060020000",
+                "cdCat02": "00"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2009
+              ],
+              "estatParams": {
+                "statsDataId": "0003086672",
+                "cdCat01": "060020000",
+                "cdCat02": "00"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2010
+              ],
+              "estatParams": {
+                "statsDataId": "0003094951",
+                "cdCat01": "060020000",
+                "cdCat02": "00"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003389791",
+                "cdCat01": "260",
+                "cdCat02": "1750"
+              },
+              "areaAxis": {
+                "axis": "area",
+                "scheme": "name",
+                "yearOffset": -1
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2016
+              ],
+              "estatParams": {
+                "statsDataId": "0003389422",
+                "cdCat01": "260",
+                "cdCat02": "01490"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "640ed135899a121c"
+        "configHash": "0a6aea55fc7ecf10"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -16226,6 +16403,38 @@
         },
         {
           "pageId": "ranking:upland-rural-settlement-share",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "vegetation-tall-grassland-share",
+      "pageId": null,
+      "title": "背の高い草原の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010102",
+          "filters": {
+            "cdCat01": "B3105"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010102",
+          "cdCat01": "B3105"
+        },
+        "derived": false,
+        "configHash": "cca9e52e0bef0075"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:vegetation-tall-grassland-share",
           "kind": "ranking"
         }
       ],

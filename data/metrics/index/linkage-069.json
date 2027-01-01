@@ -3301,6 +3301,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "116",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -3357,11 +3369,25 @@
                 "cdCat03": "281",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "116",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "69ce75277aa16700"
+        "configHash": "a29ef625d4fe61ae"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -3406,6 +3432,66 @@
       "consumers": [
         {
           "pageId": "ranking:coresident-children-per-woman",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "corporate-group-count",
+      "pageId": null,
+      "title": "子会社を持つ企業グループの数",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003043096",
+          "filters": {
+            "cdCat01": "000"
+          }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000041582",
+          "filters": {
+            "cdCat01": "001",
+            "cdCat02": "000"
+          },
+          "years": [
+            2001
+          ]
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003043096",
+          "cdCat01": "000"
+        },
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2001
+              ],
+              "estatParams": {
+                "statsDataId": "0000041582",
+                "cdCat01": "001",
+                "cdCat02": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "2e875183857fb4be"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:corporate-group-count",
           "kind": "ranking"
         }
       ],
@@ -3568,7 +3654,15 @@
             "cdCat04": "010"
           },
           "years": [
-            1993
+            1990,
+            1991,
+            1992,
+            1993,
+            1994,
+            1995,
+            1996,
+            1997,
+            1998
           ]
         },
         {
@@ -3598,7 +3692,15 @@
           "supplements": [
             {
               "years": [
-                1993
+                1990,
+                1991,
+                1992,
+                1993,
+                1994,
+                1995,
+                1996,
+                1997,
+                1998
               ],
               "estatParams": {
                 "statsDataId": "0001896230",
@@ -3632,7 +3734,7 @@
           ]
         },
         "derived": true,
-        "configHash": "fd926737bb13405a"
+        "configHash": "4f64718ec57c94a1"
       },
       "dependencies": [],
       "normalizationDependencies": [],

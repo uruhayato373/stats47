@@ -4,6 +4,7 @@ import type { MetricConfig } from "../../packages/data-configs/src/types";
 export const disabilitySupportFacilityCount: MetricConfig = {
   "key": "disability-support-facility-count",
   "title": "障害者支援施設等数",
+  "note": "2017年と2018年の間に段差がある。増減は、2017年までと2018年からに分けて見る。",
   "unit": "所",
   "category": "socialsecurity",
   "source": {
@@ -21,14 +22,27 @@ export const disabilitySupportFacilityCount: MetricConfig = {
     "displayName": "社会・人口統計体系（市区町村データ・廃置分合処理済）",
     "url": "https://www.stat.go.jp/data/ssds/index.htm",
   },
+  "supplementalSources": [
+    {
+      "years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017],
+      "source": {
+        "kind": "estat",
+        "statsDataId": "0000010110",
+        "cdCat01": "J2901",
+        "displayName": "社会・人口統計体系",
+        "url": "https://www.e-stat.go.jp/dbview?sid=0000010110"
+      },
+      "reason": "主出典の項目は2018年からなので、同じ施設を数えた同じ体系の項目から補う (2018年以降は両方にあり、県の並びが続くことを確認)",
+      "entities": [
+        "prefecture"
+      ]
+    }
+  ],
   "entities": [
     "prefecture",
     "city",
   ],
-  "years": {
-    "from": 2018,
-    "to": 2023,
-  },
+  "years": {"years": [2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

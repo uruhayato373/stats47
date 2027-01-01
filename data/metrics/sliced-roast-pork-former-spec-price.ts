@@ -32,6 +32,13 @@ export const slicedRoastPorkFormerSpecPrice: MetricConfig = {
     "from": 2017,
     "to": 2022
   },
+  "yearExclusions": [
+    {
+      "years": [2015, 2016, 2023, 2024, 2025],
+      "kind": "definition-change",
+      "reason": "載せている年とは調べる商品の規格や価格の単位が違い、価格の水準が続かない。規格ごとに指標を分けている"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

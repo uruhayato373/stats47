@@ -369,6 +369,38 @@
       "themes": []
     },
     {
+      "metricKey": "average-height-high-school-second-grade-male",
+      "pageId": null,
+      "title": "平均身長",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0000010109",
+          "filters": {
+            "cdCat01": "I411301"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0000010109",
+          "cdCat01": "I411301"
+        },
+        "derived": false,
+        "configHash": "0508f679d41c3a0e"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:average-height-high-school-second-grade-male",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
       "metricKey": "beef-holstein-cattle-count",
       "pageId": "ranking:beef-holstein-cattle-count",
       "title": "肉用に飼うホルスタインなどの牛の頭数",

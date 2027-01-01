@@ -5272,6 +5272,20 @@
           "filters": {
             "cdCat01": "L740101"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004056021",
+          "filters": {
+            "cdTab": "04-2024",
+            "cdCat01": "1",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "22"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -5280,8 +5294,28 @@
           "statsDataId": "0000010112",
           "cdCat01": "L740101"
         },
-        "derived": false,
-        "configHash": "9107cba9f84a68c2"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004056021",
+                "cdCat01": "1",
+                "cdCat02": "0",
+                "cdCat03": "0",
+                "cdCat04": "22",
+                "cdTab": "04-2024"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "0c01e993f0f6fe40"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6982,7 +7016,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -6994,7 +7030,25 @@
             "cdCat04": "010"
           },
           "years": [
-            2010
+            2009,
+            2010,
+            2011,
+            2012,
+            2017
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0001896096",
+          "filters": {
+            "cdCat02": "001",
+            "cdCat03": "002",
+            "cdCat04": "010"
+          },
+          "years": [
+            1995,
+            1996,
+            1998
           ]
         },
         {
@@ -7032,7 +7086,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313730",
@@ -7046,7 +7102,11 @@
             },
             {
               "years": [
-                2010
+                2009,
+                2010,
+                2011,
+                2012,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896096",
@@ -7055,6 +7115,24 @@
                 "cdCat04": "010"
               },
               "areaTables": "cut-flowers",
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                1995,
+                1996,
+                1998
+              ],
+              "estatParams": {
+                "statsDataId": "0001896096",
+                "cdCat02": "001",
+                "cdCat03": "002",
+                "cdCat04": "010"
+              },
+              "areaTables": "cut-flowers",
+              "valueScale": 100,
               "entities": [
                 "prefecture"
               ]
@@ -7086,7 +7164,7 @@
           ]
         },
         "derived": true,
-        "configHash": "1861d9e0b2e40853"
+        "configHash": "7a02f6f0f10dbc03"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8389,6 +8467,7 @@
             "cdCat02": "0340"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -8450,6 +8529,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -8465,7 +8545,7 @@
           ]
         },
         "derived": true,
-        "configHash": "3d717ce9f7a6752c"
+        "configHash": "98031b0671112ec5"
       },
       "dependencies": [],
       "normalizationDependencies": [],

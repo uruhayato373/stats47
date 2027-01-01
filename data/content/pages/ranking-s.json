@@ -3802,6 +3802,14 @@
       "published": false
     },
     {
+      "id": "ranking:service-establishments-branch-opened-share",
+      "kind": "ranking",
+      "key": "service-establishments-branch-opened-share",
+      "title": "支店として開いたサービス業事業所の割合",
+      "href": "/ranking/service-establishments-branch-opened-share",
+      "published": false
+    },
+    {
       "id": "ranking:service-establishments-business-conversion-share",
       "kind": "ranking",
       "key": "service-establishments-business-conversion-share",
@@ -4023,6 +4031,14 @@
       "key": "service-establishments-saturday-holiday-share",
       "title": "土曜日が定休日のサービス業事業所の割合",
       "href": "/ranking/service-establishments-saturday-holiday-share",
+      "published": false
+    },
+    {
+      "id": "ranking:service-establishments-spun-off-share",
+      "kind": "ranking",
+      "key": "service-establishments-spun-off-share",
+      "title": "独立して開いたサービス業事業所の割合",
+      "href": "/ranking/service-establishments-spun-off-share",
       "published": false
     },
     {
@@ -4274,11 +4290,27 @@
       "published": true
     },
     {
+      "id": "ranking:service-workers-paid-officer-share",
+      "kind": "ranking",
+      "key": "service-workers-paid-officer-share",
+      "title": "サービス業で働く人の会社役員の割合",
+      "href": "/ranking/service-workers-paid-officer-share",
+      "published": false
+    },
+    {
       "id": "ranking:service-workers-part-time-share",
       "kind": "ranking",
       "key": "service-workers-part-time-share",
       "title": "サービス業で働く人のパート・アルバイトの割合",
       "href": "/ranking/service-workers-part-time-share",
+      "published": false
+    },
+    {
+      "id": "ranking:service-workers-regular-staff-share",
+      "kind": "ranking",
+      "key": "service-workers-regular-staff-share",
+      "title": "サービス業で働く人の正社員の割合",
+      "href": "/ranking/service-workers-regular-staff-share",
       "published": false
     },
     {

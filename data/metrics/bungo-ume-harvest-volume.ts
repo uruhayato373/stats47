@@ -5,6 +5,7 @@ export const bungoUmeHarvestVolume: MetricConfig = {
   "key": "bungo-ume-harvest-volume",
   "title": "豊後(梅)の収穫量",
   "description": "梅の品種「豊後」の収穫量。",
+  "note": "主な産地の県だけを調べた年があり、その年は調べた県の中での順位になる。値が無い県は、該当が無いか公表されていない。",
   "unit": "t",
   "category": "agriculture",
   "source": {
@@ -19,13 +20,13 @@ export const bungoUmeHarvestVolume: MetricConfig = {
   "denominator": "none",
   "surveyId": "special-fruit-production-survey",
   "seriesEnd": {
-    "lastYear": 2006,
-    "reason": "e-Stat のデータベースの2007年より後の年は、値が0でない県が25に満たず、都道府県の順位にできない"
+    "lastYear": 2013,
+    "reason": "e-Stat のデータベースの2013年より後は、値のある県が5県に満たない"
   },
   "entities": [
     "prefecture"
   ],
-  "years": {"years": [2002, 2003, 2004, 2005, 2006]},
+  "years": {"years": [2002, 2003, 2004, 2005, 2006, 2013]},
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,

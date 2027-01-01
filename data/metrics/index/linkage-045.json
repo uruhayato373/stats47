@@ -5821,11 +5821,16 @@
             1987,
             1988,
             1989,
+            1991,
             1993,
             1994,
             1995,
             1996,
-            2001
+            1997,
+            1999,
+            2001,
+            2007,
+            2011
           ]
         }
       ],
@@ -5845,11 +5850,16 @@
                 1987,
                 1988,
                 1989,
+                1991,
                 1993,
                 1994,
                 1995,
                 1996,
-                2001
+                1997,
+                1999,
+                2001,
+                2007,
+                2011
               ],
               "estatParams": {
                 "statsDataId": "0003410684",
@@ -5859,7 +5869,7 @@
           ]
         },
         "derived": true,
-        "configHash": "da6e6ff925656b1e"
+        "configHash": "b9330d6a24228d79"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -6025,6 +6035,7 @@
             "cdCat02": "1090"
           },
           "years": [
+            2003,
             2004
           ]
         }
@@ -6075,6 +6086,7 @@
             },
             {
               "years": [
+                2003,
                 2004
               ],
               "estatParams": {
@@ -6090,7 +6102,7 @@
           ]
         },
         "derived": true,
-        "configHash": "8f2211d8c33e3383"
+        "configHash": "5a3d66ada72d1950"
       },
       "dependencies": [],
       "normalizationDependencies": [],

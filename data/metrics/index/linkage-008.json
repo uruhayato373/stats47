@@ -4344,6 +4344,20 @@
           "filters": {
             "cdCat01": "#L07401"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0004056021",
+          "filters": {
+            "cdTab": "04-2024",
+            "cdCat01": "1",
+            "cdCat02": "0",
+            "cdCat03": "0",
+            "cdCat04": "22"
+          },
+          "years": [
+            2024
+          ]
         }
       ],
       "recipe": {
@@ -4352,8 +4366,28 @@
           "statsDataId": "0000010212",
           "cdCat01": "#L07401"
         },
-        "derived": false,
-        "configHash": "b2cfcaa2433a54cd"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2024
+              ],
+              "estatParams": {
+                "statsDataId": "0004056021",
+                "cdCat01": "1",
+                "cdCat02": "0",
+                "cdCat03": "0",
+                "cdCat04": "22",
+                "cdTab": "04-2024"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "959b707214e74055"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -8916,7 +8950,16 @@
             1992,
             1993,
             1994,
-            1997
+            1995,
+            1996,
+            1997,
+            1998,
+            1999,
+            2000,
+            2001,
+            2002,
+            2005,
+            2006
           ]
         }
       ],
@@ -8954,7 +8997,16 @@
                 1992,
                 1993,
                 1994,
-                1997
+                1995,
+                1996,
+                1997,
+                1998,
+                1999,
+                2000,
+                2001,
+                2002,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313875",
@@ -8965,7 +9017,7 @@
           ]
         },
         "derived": true,
-        "configHash": "db177a2ece417c55"
+        "configHash": "778ff5180fa531a3"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -14842,7 +14894,9 @@
             2000,
             2001,
             2002,
-            2003
+            2003,
+            2012,
+            2013
           ]
         },
         {
@@ -15117,7 +15171,9 @@
                 2000,
                 2001,
                 2002,
-                2003
+                2003,
+                2012,
+                2013
               ],
               "estatParams": {
                 "statsDataId": "0001999634",
@@ -15235,7 +15291,7 @@
           ]
         },
         "derived": true,
-        "configHash": "e5fd7ed356dee320"
+        "configHash": "fc2cef7428572117"
       },
       "dependencies": [],
       "normalizationDependencies": [],

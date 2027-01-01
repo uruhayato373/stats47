@@ -12586,6 +12586,22 @@
       "published": true
     },
     {
+      "id": "ranking:corporate-group-count",
+      "kind": "ranking",
+      "key": "corporate-group-count",
+      "title": "子会社を持つ企業グループの数",
+      "href": "/ranking/corporate-group-count",
+      "published": false
+    },
+    {
+      "id": "ranking:corporate-group-subsidiary-count",
+      "kind": "ranking",
+      "key": "corporate-group-subsidiary-count",
+      "title": "企業グループの子会社の数",
+      "href": "/ranking/corporate-group-subsidiary-count",
+      "published": false
+    },
+    {
       "id": "ranking:corporate-hotel-building-floor-area",
       "kind": "ranking",
       "key": "corporate-hotel-building-floor-area",
@@ -13135,7 +13151,7 @@
       "key": "corporation-estimated-land-asset-value",
       "title": "企業が持つ土地の資産額（国の推計）",
       "href": "/ranking/corporation-estimated-land-asset-value",
-      "published": true
+      "published": false
     },
     {
       "id": "ranking:correctional-facility-inmates",

@@ -1357,7 +1357,8 @@
             "cdCat02": "590"
           },
           "years": [
-            2007
+            2007,
+            2008
           ]
         },
         {
@@ -1370,7 +1371,9 @@
           "years": [
             2002,
             2003,
-            2004
+            2004,
+            2005,
+            2006
           ]
         },
         {
@@ -1401,8 +1404,14 @@
             1999,
             2000,
             2001,
+            2009,
             2010,
-            2013
+            2011,
+            2012,
+            2013,
+            2014,
+            2015,
+            2017
           ]
         },
         {
@@ -1444,7 +1453,8 @@
             },
             {
               "years": [
-                2007
+                2007,
+                2008
               ],
               "estatParams": {
                 "statsDataId": "0003313728",
@@ -1460,7 +1470,9 @@
               "years": [
                 2002,
                 2003,
-                2004
+                2004,
+                2005,
+                2006
               ],
               "estatParams": {
                 "statsDataId": "0003313733",
@@ -1492,8 +1504,14 @@
                 1999,
                 2000,
                 2001,
+                2009,
                 2010,
-                2013
+                2011,
+                2012,
+                2013,
+                2014,
+                2015,
+                2017
               ],
               "estatParams": {
                 "statsDataId": "0001896287",
@@ -1527,7 +1545,7 @@
           ]
         },
         "derived": true,
-        "configHash": "a9d77b8573f036d2"
+        "configHash": "0e101e75a30df8f0"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -7725,6 +7743,18 @@
             "cdCat01": "0",
             "cdCat02": "109"
           }
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000033606",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "T01",
+            "cdCat03": "006"
+          },
+          "years": [
+            2000
+          ]
         }
       ],
       "recipe": {
@@ -7734,8 +7764,26 @@
           "cdCat01": "0",
           "cdCat02": "109"
         },
-        "derived": false,
-        "configHash": "8e0217a39b5dd11c"
+        "ops": {
+          "supplements": [
+            {
+              "years": [
+                2000
+              ],
+              "estatParams": {
+                "statsDataId": "0000033606",
+                "cdCat01": "000",
+                "cdCat02": "T01",
+                "cdCat03": "006"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            }
+          ]
+        },
+        "derived": true,
+        "configHash": "e5681a79158487f0"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -18442,6 +18490,26 @@
           "years": [
             2016
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003079023",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2011
+          ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0003092957",
+          "filters": {
+            "cdCat01": "003"
+          },
+          "years": [
+            2012
+          ]
         }
       ],
       "recipe": {
@@ -18497,11 +18565,35 @@
                 "statsDataId": "0003216512",
                 "cdCat01": "003"
               }
+            },
+            {
+              "years": [
+                2011
+              ],
+              "estatParams": {
+                "statsDataId": "0003079023",
+                "cdCat01": "003"
+              },
+              "entities": [
+                "prefecture"
+              ]
+            },
+            {
+              "years": [
+                2012
+              ],
+              "estatParams": {
+                "statsDataId": "0003092957",
+                "cdCat01": "003"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "f857d9a2553894cd"
+        "configHash": "399c514e2356f521"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -19828,6 +19920,18 @@
           "years": [
             1985
           ]
+        },
+        {
+          "role": "supplemental",
+          "statsDataId": "0000032560",
+          "filters": {
+            "cdCat01": "000",
+            "cdCat02": "135",
+            "cdCat03": "000"
+          },
+          "years": [
+            1995
+          ]
         }
       ],
       "recipe": {
@@ -19884,11 +19988,25 @@
                 "cdCat03": "269",
                 "cdCat04": "000"
               }
+            },
+            {
+              "years": [
+                1995
+              ],
+              "estatParams": {
+                "statsDataId": "0000032560",
+                "cdCat01": "000",
+                "cdCat02": "135",
+                "cdCat03": "000"
+              },
+              "entities": [
+                "prefecture"
+              ]
             }
           ]
         },
         "derived": true,
-        "configHash": "400c8dcf5d7b9260"
+        "configHash": "be2fc7a68d78e755"
       },
       "dependencies": [],
       "normalizationDependencies": [

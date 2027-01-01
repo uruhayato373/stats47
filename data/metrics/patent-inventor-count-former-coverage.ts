@@ -28,6 +28,13 @@ export const patentInventorCountFormerCoverage: MetricConfig = {
     "from": 2013,
     "to": 2015
   },
+  "yearExclusions": [
+    {
+      "years": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024],
+      "kind": "definition-change",
+      "reason": "集計の対象の範囲が変わり、載せている年の値と比べられない"
+    }
+  ],
   "yearFormat": "calendar",
   "visualization": {
     ...DEFAULT_METRIC_PRESENTATION,
