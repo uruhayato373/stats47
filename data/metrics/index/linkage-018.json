@@ -1175,7 +1175,7 @@
     },
     {
       "metricKey": "brussels-sprout-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:brussels-sprout-shipment-volume",
       "title": "芽キャベツの出荷量",
       "sources": [
         {
@@ -2100,7 +2100,7 @@
     },
     {
       "metricKey": "clinic-long-closed-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-long-closed-count",
       "title": "1年以上休診している一般診療所の数",
       "sources": [
         {

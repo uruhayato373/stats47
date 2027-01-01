@@ -188,7 +188,7 @@
     },
     {
       "metricKey": "apple-mutual-aid-insured-farm-count",
-      "pageId": null,
+      "pageId": "ranking:apple-mutual-aid-insured-farm-count",
       "title": "りんごの果樹共済に加入する農家の数",
       "sources": [
         {
@@ -2857,7 +2857,7 @@
     },
     {
       "metricKey": "dental-clinic-suspended-count",
-      "pageId": null,
+      "pageId": "ranking:dental-clinic-suspended-count",
       "title": "休止している歯科診療所の数",
       "sources": [
         {

@@ -361,7 +361,7 @@
     },
     {
       "metricKey": "breeding-stallion-insured-count",
-      "pageId": null,
+      "pageId": "ranking:breeding-stallion-insured-count",
       "title": "共済に入った種雄馬の頭数",
       "sources": [
         {
@@ -2373,7 +2373,7 @@
     },
     {
       "metricKey": "construction-work-started-value-public",
-      "pageId": null,
+      "pageId": "ranking:construction-work-started-value-public",
       "title": "着工した公共の建設工事の工事費",
       "sources": [
         {
@@ -2648,7 +2648,7 @@
     },
     {
       "metricKey": "cultivated-taranome-planted-area",
-      "pageId": null,
+      "pageId": "ranking:cultivated-taranome-planted-area",
       "title": "栽培たらのめの作付面積",
       "sources": [
         {

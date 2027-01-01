@@ -2421,7 +2421,7 @@
     },
     {
       "metricKey": "claim-transfer-registration-notice-count",
-      "pageId": null,
+      "pageId": "ranking:claim-transfer-registration-notice-count",
       "title": "債権譲渡登記の通知の件数",
       "sources": [
         {
@@ -3760,7 +3760,7 @@
     },
     {
       "metricKey": "disaster-damaged-bridge-site-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-damaged-bridge-site-count",
       "title": "災害で壊れた橋の数",
       "sources": [
         {

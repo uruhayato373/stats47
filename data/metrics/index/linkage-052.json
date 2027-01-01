@@ -632,7 +632,7 @@
     },
     {
       "metricKey": "beef-breeding-bull-insured-count",
-      "pageId": null,
+      "pageId": "ranking:beef-breeding-bull-insured-count",
       "title": "共済に入った肉牛の種雄牛の頭数",
       "sources": [
         {
@@ -5019,7 +5019,7 @@
     },
     {
       "metricKey": "daikon-sprout-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:daikon-sprout-harvest-volume",
       "title": "かいわれだいこんの収穫量",
       "sources": [
         {

@@ -1844,7 +1844,7 @@
     },
     {
       "metricKey": "buckwheat-mutual-aid-insured-area",
-      "pageId": null,
+      "pageId": "ranking:buckwheat-mutual-aid-insured-area",
       "title": "そばの共済に加入する畑の面積",
       "sources": [
         {
@@ -2346,7 +2346,7 @@
     },
     {
       "metricKey": "clinic-radiotherapy-patient-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-radiotherapy-patient-count",
       "title": "一般診療所で放射線治療を受けた人の数",
       "sources": [
         {

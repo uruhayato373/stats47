@@ -688,7 +688,7 @@
     },
     {
       "metricKey": "arugula-planted-area",
-      "pageId": null,
+      "pageId": "ranking:arugula-planted-area",
       "title": "ルッコラの作付面積",
       "sources": [
         {
@@ -3103,7 +3103,7 @@
     },
     {
       "metricKey": "chestnut-mutual-aid-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:chestnut-mutual-aid-payout-amount",
       "title": "くりの果樹共済で支払われた共済金",
       "sources": [
         {

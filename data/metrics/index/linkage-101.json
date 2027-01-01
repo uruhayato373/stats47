@@ -628,7 +628,7 @@
     },
     {
       "metricKey": "button-mushroom-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:button-mushroom-harvest-volume",
       "title": "マッシュルームの収穫量",
       "sources": [
         {
@@ -2088,7 +2088,7 @@
     },
     {
       "metricKey": "clinic-dental-chair-facility-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-dental-chair-facility-count",
       "title": "歯科の診療台がある一般診療所の数",
       "sources": [
         {
@@ -2860,7 +2860,7 @@
     },
     {
       "metricKey": "desktop-computer-city-price",
-      "pageId": null,
+      "pageId": "ranking:desktop-computer-city-price",
       "title": "デスクトップパソコンの店頭価格",
       "sources": [
         {

@@ -4981,7 +4981,7 @@
     },
     {
       "metricKey": "construction-work-started-value",
-      "pageId": null,
+      "pageId": "ranking:construction-work-started-value",
       "title": "着工した建設工事の工事費",
       "sources": [
         {
@@ -5469,7 +5469,7 @@
     },
     {
       "metricKey": "disaster-bridge-restoration-cost",
-      "pageId": null,
+      "pageId": "ranking:disaster-bridge-restoration-cost",
       "title": "橋の災害復旧工事の金額",
       "sources": [
         {

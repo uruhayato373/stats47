@@ -2446,7 +2446,7 @@
     },
     {
       "metricKey": "construction-work-started-value-private",
-      "pageId": null,
+      "pageId": "ranking:construction-work-started-value-private",
       "title": "着工した民間の建設工事の工事費",
       "sources": [
         {
@@ -3498,7 +3498,7 @@
     },
     {
       "metricKey": "disaster-partly-damaged-building-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-partly-damaged-building-count",
       "title": "災害で一部が壊れた建物の数",
       "sources": [
         {

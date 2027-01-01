@@ -606,7 +606,7 @@
     },
     {
       "metricKey": "bamboo-shoot-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:bamboo-shoot-shipment-volume",
       "title": "たけのこの出荷量",
       "sources": [
         {
@@ -1787,7 +1787,7 @@
     },
     {
       "metricKey": "clinic-suspended-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-suspended-count",
       "title": "休止している一般診療所の数",
       "sources": [
         {
@@ -2554,7 +2554,7 @@
     },
     {
       "metricKey": "crude-oil-natural-gas-mining-employee-count",
-      "pageId": null,
+      "pageId": "ranking:crude-oil-natural-gas-mining-employee-count",
       "title": "原油・天然ガス鉱業の従業者数",
       "sources": [
         {

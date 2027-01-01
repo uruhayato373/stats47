@@ -134,7 +134,7 @@
     },
     {
       "metricKey": "air-pollution-accident-notification-count",
-      "pageId": null,
+      "pageId": "ranking:air-pollution-accident-notification-count",
       "title": "ばい煙を出す施設の事故の通報件数",
       "sources": [
         {
@@ -2887,7 +2887,7 @@
     },
     {
       "metricKey": "disaster-paddy-field-flooded-area",
-      "pageId": null,
+      "pageId": "ranking:disaster-paddy-field-flooded-area",
       "title": "災害で水につかった田の面積",
       "sources": [
         {

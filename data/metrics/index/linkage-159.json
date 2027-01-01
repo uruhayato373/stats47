@@ -447,7 +447,7 @@
     },
     {
       "metricKey": "arrowhead-tuber-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:arrowhead-tuber-harvest-volume",
       "title": "くわいの収穫量",
       "sources": [
         {
@@ -1653,7 +1653,7 @@
     },
     {
       "metricKey": "camellia-oil-production-volume",
-      "pageId": null,
+      "pageId": "ranking:camellia-oil-production-volume",
       "title": "つばき油の生産量",
       "sources": [
         {
@@ -4215,7 +4215,7 @@
     },
     {
       "metricKey": "disaster-destroyed-building-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-destroyed-building-count",
       "title": "災害で全壊・流失した建物の数",
       "sources": [
         {

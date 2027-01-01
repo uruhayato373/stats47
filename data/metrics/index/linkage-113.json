@@ -5111,7 +5111,7 @@
     },
     {
       "metricKey": "department-store-sales-floor-area",
-      "pageId": null,
+      "pageId": "ranking:department-store-sales-floor-area",
       "title": "従業者50人以上の百貨店の売場面積",
       "sources": [
         {
@@ -5486,7 +5486,7 @@
     },
     {
       "metricKey": "disaster-inundated-below-floor-building-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-inundated-below-floor-building-count",
       "title": "災害による床下浸水の棟数",
       "sources": [
         {

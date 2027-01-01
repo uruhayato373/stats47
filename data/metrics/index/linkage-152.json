@@ -273,7 +273,7 @@
     },
     {
       "metricKey": "broiler-chick-placed-count",
-      "pageId": null,
+      "pageId": "ranking:broiler-chick-placed-count",
       "title": "肉用(ブロイラー)のひなのえ付け羽数",
       "sources": [
         {
@@ -3724,7 +3724,7 @@
     },
     {
       "metricKey": "designated-citrus-mutual-aid-insured-farm-count",
-      "pageId": null,
+      "pageId": "ranking:designated-citrus-mutual-aid-insured-farm-count",
       "title": "いよかん・はっさくなどのかんきつの果樹共済に加入する農家の数",
       "sources": [
         {

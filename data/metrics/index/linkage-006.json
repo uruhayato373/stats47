@@ -272,7 +272,7 @@
     },
     {
       "metricKey": "arugula-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:arugula-shipment-volume",
       "title": "ルッコラの出荷量",
       "sources": [
         {
@@ -3223,7 +3223,7 @@
     },
     {
       "metricKey": "daikon-sprout-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:daikon-sprout-shipment-volume",
       "title": "かいわれだいこんの出荷量",
       "sources": [
         {

@@ -1195,7 +1195,7 @@
     },
     {
       "metricKey": "arugula-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:arugula-harvest-volume",
       "title": "ルッコラの収穫量",
       "sources": [
         {
@@ -4500,7 +4500,7 @@
     },
     {
       "metricKey": "disaster-damaged-telecom-line-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-damaged-telecom-line-count",
       "title": "災害で被害を受けた通信の回線数",
       "sources": [
         {

@@ -124,6 +124,18 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "title": "乳がん 75歳未満年齢調整死亡率",
         "readerLabel": "乳がん75歳未満年齢調整死亡率",
         "subtitle": "女性・人口10万人対"
+      },
+      {
+        "rankingKey": "age-adjusted-mortality-female",
+        "title": "年齢構成の差をならした死亡率",
+        "readerLabel": "年齢構成の差をならした死亡率",
+        "subtitle": "女性・人口10万人当たり"
+      },
+      {
+        "rankingKey": "age-adjusted-mortality-male",
+        "title": "年齢構成の差をならした死亡率",
+        "readerLabel": "年齢構成の差をならした死亡率",
+        "subtitle": "男性・人口10万人当たり"
       }
     ]
   },
@@ -631,6 +643,26 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "community-farming-corporation-count",
         "title": "法人の集落営農の数",
         "readerLabel": "法人の集落営農の数"
+      }
+    ]
+  },
+  "comprehensive-construction-statistics": {
+    "categoryKey": "construction",
+    "representatives": [
+      {
+        "rankingKey": "building-work-started-value",
+        "title": "着工した建物の工事の工事費",
+        "readerLabel": "着工した建物の工事の工事費"
+      },
+      {
+        "rankingKey": "civil-engineering-work-started-value",
+        "title": "着工した土木工事の工事費",
+        "readerLabel": "着工した土木工事の工事費"
+      },
+      {
+        "rankingKey": "construction-work-started-value",
+        "title": "着工した建設工事の工事費",
+        "readerLabel": "着工した建設工事の工事費"
       }
     ]
   },
@@ -1168,9 +1200,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "大豆共済の加入率(面積)"
       },
       {
-        "rankingKey": "soybean-mutual-aid-insured-amount",
-        "title": "大豆共済の補償の限度額",
-        "readerLabel": "大豆共済の補償の限度額"
+        "rankingKey": "buckwheat-mutual-aid-insured-area",
+        "title": "そばの共済に加入する畑の面積",
+        "readerLabel": "そばの共済に加入する畑の面積"
       }
     ]
   },
@@ -1366,9 +1398,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "切り花の産出額"
       },
       {
-        "rankingKey": "flower-cultivation-area",
-        "title": "花きの作付面積",
-        "readerLabel": "花きの作付面積"
+        "rankingKey": "cut-foliage-output-value",
+        "title": "切り葉の産出額",
+        "readerLabel": "切り葉の産出額"
       }
     ]
   },
@@ -1533,19 +1565,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "chestnut-mutual-aid-insured-farm-count",
+        "title": "くりの果樹共済に加入する農家の数",
+        "readerLabel": "くりの果樹共済に加入する農家の数"
+      },
+      {
+        "rankingKey": "chestnut-mutual-aid-payout-amount",
+        "title": "くりの果樹共済で支払われた共済金",
+        "readerLabel": "くりの果樹共済で支払われた共済金"
+      },
+      {
         "rankingKey": "pear-mutual-aid-insured-amount",
         "title": "なしの果樹共済の補償の限度額",
         "readerLabel": "なしの果樹共済の補償の限度額"
-      },
-      {
-        "rankingKey": "pear-mutual-aid-insured-farm-count",
-        "title": "なしの果樹共済に加入する農家の数",
-        "readerLabel": "なしの果樹共済に加入する農家の数"
-      },
-      {
-        "rankingKey": "pear-mutual-aid-payout-amount",
-        "title": "なしの果樹共済で支払われた共済金",
-        "readerLabel": "なしの果樹共済で支払われた共済金"
       }
     ]
   },
@@ -1907,6 +1939,11 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "energy",
     "representatives": [
       {
+        "rankingKey": "cosmetics-production-value",
+        "title": "化粧品の生産額",
+        "readerLabel": "化粧品の生産額"
+      },
+      {
         "rankingKey": "asphalt-sales-volume-refiners",
         "title": "アスファルトの販売量",
         "readerLabel": "アスファルトの販売量",
@@ -1916,12 +1953,6 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "diesel-oil-sales-volume-refiners",
         "title": "軽油の販売量",
         "readerLabel": "軽油の販売量",
-        "subtitle": "石油元売りの販売分"
-      },
-      {
-        "rankingKey": "fuel-oil-total-sales-volume-refiners",
-        "title": "燃料油の販売量",
-        "readerLabel": "燃料油の販売量",
         "subtitle": "石油元売りの販売分"
       }
     ]
@@ -1973,19 +2004,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "ict",
     "representatives": [
       {
+        "rankingKey": "advertising-production-company-headquarters-count",
+        "title": "広告制作業の本社企業数",
+        "readerLabel": "広告制作業の本社企業数"
+      },
+      {
+        "rankingKey": "cable-broadcasting-company-headquarters-count",
+        "title": "有線放送業の本社企業数",
+        "readerLabel": "有線放送業の本社企業数"
+      },
+      {
         "rankingKey": "commercial-broadcasting-headquartered-company-count",
         "title": "民間放送業の本社企業数",
         "readerLabel": "民間放送業の本社企業数"
-      },
-      {
-        "rankingKey": "information-communication-headquartered-company-count",
-        "title": "情報通信業の本社企業数",
-        "readerLabel": "情報通信業の本社企業数"
-      },
-      {
-        "rankingKey": "software-headquartered-company-count",
-        "title": "ソフトウェア業の本社企業数",
-        "readerLabel": "ソフトウェア業の本社企業数"
       }
     ]
   },
@@ -2288,19 +2319,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "beef-breeding-bull-insured-count",
+        "title": "共済に入った肉牛の種雄牛の頭数",
+        "readerLabel": "共済に入った肉牛の種雄牛の頭数"
+      },
+      {
+        "rankingKey": "breeding-stallion-insured-count",
+        "title": "共済に入った種雄馬の頭数",
+        "readerLabel": "共済に入った種雄馬の頭数"
+      },
+      {
         "rankingKey": "livestock-mutual-aid-beef-cattle-insured-head-count",
         "title": "家畜共済に加入した肉用牛の頭数",
         "readerLabel": "家畜共済に加入した肉用牛の頭数"
-      },
-      {
-        "rankingKey": "livestock-mutual-aid-dairy-cattle-insured-head-count",
-        "title": "家畜共済に加入した乳用牛の頭数",
-        "readerLabel": "家畜共済に加入した乳用牛の頭数"
-      },
-      {
-        "rankingKey": "livestock-mutual-aid-pig-insured-head-count",
-        "title": "家畜共済に加入した豚の頭数",
-        "readerLabel": "家畜共済に加入した豚の頭数"
       }
     ]
   },
@@ -3734,14 +3765,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "災害で住まいに被害を受けた人の数"
       },
       {
-        "rankingKey": "disaster-damaged-river-site-count",
-        "title": "災害による河川の損壊箇所数",
-        "readerLabel": "災害による河川の損壊箇所数"
+        "rankingKey": "disaster-bridge-restoration-cost",
+        "title": "橋の災害復旧工事の金額",
+        "readerLabel": "橋の災害復旧工事の金額"
       },
       {
-        "rankingKey": "disaster-damaged-road-site-count",
-        "title": "災害による道路の損壊箇所数",
-        "readerLabel": "災害による道路の損壊箇所数"
+        "rankingKey": "disaster-bridge-restoration-site-count",
+        "title": "橋の災害復旧工事の箇所数",
+        "readerLabel": "橋の災害復旧工事の箇所数"
       }
     ]
   },
@@ -3786,19 +3817,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
-        "rankingKey": "chili-pepper-harvest-volume",
-        "title": "辛いとうがらしの収穫量",
-        "readerLabel": "辛いとうがらしの収穫量"
+        "rankingKey": "arrowhead-tuber-harvest-volume",
+        "title": "くわいの収穫量",
+        "readerLabel": "くわいの収穫量"
       },
       {
-        "rankingKey": "flowering-nabana-harvest-volume",
-        "title": "花を食べるなばなの収穫量",
-        "readerLabel": "花を食べるなばなの収穫量"
+        "rankingKey": "arrowhead-tuber-planted-area",
+        "title": "くわいの作付面積",
+        "readerLabel": "くわいの作付面積"
       },
       {
-        "rankingKey": "flowering-nabana-planted-area",
-        "title": "花を食べるなばなの作付面積",
-        "readerLabel": "花を食べるなばなの作付面積"
+        "rankingKey": "arrowhead-tuber-shipment-volume",
+        "title": "くわいの出荷量",
+        "readerLabel": "くわいの出荷量"
       }
     ]
   },

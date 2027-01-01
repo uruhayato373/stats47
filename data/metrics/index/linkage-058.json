@@ -2543,7 +2543,7 @@
     },
     {
       "metricKey": "clinic-radiotherapy-facility-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-radiotherapy-facility-count",
       "title": "放射線治療を行う一般診療所の数",
       "sources": [
         {
@@ -3707,7 +3707,7 @@
     },
     {
       "metricKey": "disaster-death-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-death-count",
       "title": "災害の死者の数",
       "sources": [
         {

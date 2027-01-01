@@ -992,7 +992,7 @@
     },
     {
       "metricKey": "building-work-started-value",
-      "pageId": null,
+      "pageId": "ranking:building-work-started-value",
       "title": "着工した建物の工事の工事費",
       "sources": [
         {
@@ -1828,7 +1828,7 @@
     },
     {
       "metricKey": "chili-pepper-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:chili-pepper-shipment-volume",
       "title": "辛いとうがらしの出荷量",
       "sources": [
         {
@@ -2676,7 +2676,7 @@
     },
     {
       "metricKey": "designated-citrus-mutual-aid-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:designated-citrus-mutual-aid-payout-amount",
       "title": "いよかん・はっさくなどのかんきつの果樹共済で支払われた共済金",
       "sources": [
         {
@@ -2847,7 +2847,7 @@
     },
     {
       "metricKey": "disaster-landslide-site-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-landslide-site-count",
       "title": "災害による山くずれ・がけくずれの数",
       "sources": [
         {

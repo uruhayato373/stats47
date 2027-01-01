@@ -231,7 +231,7 @@
     },
     {
       "metricKey": "bailing-mushroom-production-volume",
-      "pageId": null,
+      "pageId": "ranking:bailing-mushroom-production-volume",
       "title": "バイリングの生産量",
       "sources": [
         {
@@ -4395,7 +4395,7 @@
     },
     {
       "metricKey": "disaster-damaged-railway-site-count",
-      "pageId": null,
+      "pageId": "ranking:disaster-damaged-railway-site-count",
       "title": "災害で被害を受けた鉄道の箇所数",
       "sources": [
         {
