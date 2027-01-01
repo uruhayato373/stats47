@@ -1949,6 +1949,7 @@ updated: 2026-12-15
 - **観測 (2026-12-29)** core.hooksPath が空で、Mac の本体と worktree のコミットで .husky/pre-commit が動いていない (git config core.hooksPath の出力が空、.git/hooks も空)。local-environment.md の記述と合わない。npm の prepare で設定するか、設定し忘れを検査で知らせる
 - **観測 (2026-12-29)** develop の 0fa53920c2 から Catalog Gates の area-year-entrypoint が落ちている (run 52413038410)。apps/remotion/scripts/pipeline/finance-explainer.ts の padStart(2) 2 か所と県コード '12' の直書きが原因。再現: node packages/area/scripts/check-area-year-entrypoint.mjs。このファイルは feat/sns-formats-0118 で編集中なので、その枝で packages/area の関数へ置き換える
 - **観測 (2027-01-01)** 2027-01-01 develop の Catalog Gates (preflight:pr) が、CI の同時実行を 8 本に絞った 0a5ff8b12f の後も終了コード 143 で途中で打ち切られる (run 52931224905 と run 53051101580 の 1 回目。後者は開始 43 秒で結果が 1 つも出ず、再実行では合格)。原因は未確定。手元の Mac で CI=1 (8 本) の使用メモリを 0.4 秒おきに測ると最大 3.4GB で、実行機 16GB の不足という見立ては裏付けられていない。次に起きたら、検査の開始と終了を 1 本ずつログに出し、実行機の空きメモリも記録して、止まった時点の検査を特定する。再現: gh run view 53051101580 --attempt 1 --log-failed
+- **観測 (2027-01-01)** 2027-01-01 Catalog Gates の打ち切り (143) の 3 回目: run 53065051124 の 1 回目 (開始 57 秒で停止)。再実行の結果は success。3 回とも開始 43〜58 秒で止まり、成功した回は 2〜3 分走る。preflight-commit.mjs は全検査が終わるまで途中経過を出さないので、止まった検査がログに残らない。次: 検査ごとの開始・終了と空きメモリをログに出す
 
 ### [PRODUCT-PACK-CONTENT-MISMATCH-01] データパックの目的文・出品文・見本画像が中身と食い違っている
 タグ: [収益化] [種類:不具合] [実行:対話] [起票:2026-10-12] [領域:商品] [待ち:ログイン]
