@@ -87,7 +87,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "population",
     "categoryName": "人口・世帯",
-    "count": 748,
+    "count": 798,
     "representatives": [
       {
         "rankingKey": "total-population",
@@ -134,7 +134,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "laborwage",
     "categoryName": "労働・賃金",
-    "count": 1339,
+    "count": 1536,
     "representatives": [
       {
         "rankingKey": "labor-force-population-city",
@@ -180,7 +180,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "agriculture",
     "categoryName": "農林水産業",
-    "count": 2420,
+    "count": 2932,
     "representatives": [
       {
         "rankingKey": "cultivated-area",
@@ -225,7 +225,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "miningindustry",
     "categoryName": "鉱工業",
-    "count": 888,
+    "count": 1118,
     "representatives": [
       {
         "rankingKey": "manufacturing-shipment-amount",
@@ -271,7 +271,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "commercial",
     "categoryName": "商業・サービス業",
-    "count": 1118,
+    "count": 1359,
     "representatives": [
       {
         "rankingKey": "annual-sales-amount",
@@ -318,7 +318,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "economy",
     "categoryName": "企業・家計・経済",
-    "count": 3039,
+    "count": 3263,
     "representatives": [
       {
         "rankingKey": "natto-consumption-expenditure",
@@ -364,7 +364,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "construction",
     "categoryName": "住宅・土地・建設",
-    "count": 703,
+    "count": 804,
     "representatives": [
       {
         "rankingKey": "new-condo-starts",
@@ -409,7 +409,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "energy",
     "categoryName": "エネルギー・水",
-    "count": 74,
+    "count": 81,
     "representatives": [
       {
         "rankingKey": "final-disposal-site-remaining-capacity",
@@ -453,7 +453,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "tourism",
     "categoryName": "運輸・観光",
-    "count": 121,
+    "count": 149,
     "representatives": [
       {
         "rankingKey": "kei-car-count",
@@ -496,7 +496,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "educationsports",
     "categoryName": "教育・文化・スポーツ",
-    "count": 1902,
+    "count": 2122,
     "representatives": [
       {
         "rankingKey": "avg-height-high-school-2nd-male",
@@ -545,7 +545,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "administrativefinancial",
     "categoryName": "行財政",
-    "count": 485,
+    "count": 602,
     "representatives": [
       {
         "rankingKey": "local-allocation-tax-prefecture",
@@ -593,7 +593,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "safetyenvironment",
     "categoryName": "司法・安全・環境",
-    "count": 710,
+    "count": 782,
     "representatives": [
       {
         "rankingKey": "garbage-total-output",
@@ -639,7 +639,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "socialsecurity",
     "categoryName": "社会保障・衛生",
-    "count": 1980,
+    "count": 2111,
     "representatives": [
       {
         "rankingKey": "death-count",
@@ -733,7 +733,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "infrastructure",
     "categoryName": "社会基盤施設",
-    "count": 490,
+    "count": 523,
     "representatives": [
       {
         "rankingKey": "road-expressway-length",
@@ -778,7 +778,7 @@ export const RANKING_PROMINENCE_CATEGORIES: ReadonlyArray<CategoryProminence> =
   {
     "categoryKey": "ict",
     "categoryName": "情報通信・科学技術",
-    "count": 311,
+    "count": 399,
     "representatives": [
       {
         "rankingKey": "public-phone-count",

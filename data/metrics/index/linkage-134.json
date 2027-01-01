@@ -14485,7 +14485,7 @@
     },
     {
       "metricKey": "readmission-within-30days-rate",
-      "pageId": null,
+      "pageId": "ranking:readmission-within-30days-rate",
       "title": "退院後30日以内に再び入院した患者の割合",
       "sources": [
         {
@@ -14702,7 +14702,7 @@
     },
     {
       "metricKey": "rental-experience-farm-entity-count",
-      "pageId": null,
+      "pageId": "ranking:rental-experience-farm-entity-count",
       "title": "貸し農園・体験農園を営む農業経営体の数",
       "sources": [
         {
@@ -14880,7 +14880,7 @@
     },
     {
       "metricKey": "retirement-allowance-education-prefecture",
-      "pageId": null,
+      "pageId": "ranking:retirement-allowance-education-prefecture",
       "title": "教育公務員（教員など） 定年退職者の平均退職手当",
       "sources": [
         {
@@ -14939,7 +14939,7 @@
     },
     {
       "metricKey": "rural-settlement-traditional-culture-activity-share",
-      "pageId": null,
+      "pageId": "ranking:rural-settlement-traditional-culture-activity-share",
       "title": "祭りや伝統芸能を守る農業集落の割合",
       "sources": [
         {
@@ -15137,7 +15137,7 @@
     },
     {
       "metricKey": "schoolwork-time-all",
-      "pageId": null,
+      "pageId": "ranking:schoolwork-time-all",
       "title": "学業の平均時間",
       "sources": [
         {
@@ -15402,7 +15402,7 @@
     },
     {
       "metricKey": "secondary-emergency-cardiology-hospital-count",
-      "pageId": null,
+      "pageId": "ranking:secondary-emergency-cardiology-hospital-count",
       "title": "循環器内科の二次救急を担う病院数",
       "sources": [
         {
@@ -15571,7 +15571,7 @@
     },
     {
       "metricKey": "sento-bath-business-sales",
-      "pageId": null,
+      "pageId": "ranking:sento-bath-business-sales",
       "title": "銭湯の営業（一般公衆浴場業）の年間売上高",
       "sources": [
         {
@@ -15657,7 +15657,7 @@
     },
     {
       "metricKey": "service-establishments-wednesday-holiday-share",
-      "pageId": null,
+      "pageId": "ranking:service-establishments-wednesday-holiday-share",
       "title": "水曜日が定休日のサービス業事業所の割合",
       "sources": [
         {
@@ -15734,7 +15734,7 @@
     },
     {
       "metricKey": "soybean-mutual-aid-coverage-rate",
-      "pageId": null,
+      "pageId": "ranking:soybean-mutual-aid-coverage-rate",
       "title": "大豆共済の加入率(面積)",
       "sources": [
         {
@@ -16693,7 +16693,7 @@
     },
     {
       "metricKey": "sports-participation-rate-field-athletics",
-      "pageId": null,
+      "pageId": "ranking:sports-participation-rate-field-athletics",
       "title": "フィールドアスレチックをする人の割合",
       "sources": [
         {
@@ -16821,7 +16821,7 @@
     },
     {
       "metricKey": "teacher-ict-school-affairs-skill-rate-all",
-      "pageId": null,
+      "pageId": "ranking:teacher-ict-school-affairs-skill-rate-all",
       "title": "校務にICTを活用できる教員の割合",
       "sources": [
         {
