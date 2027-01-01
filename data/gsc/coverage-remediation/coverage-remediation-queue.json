@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-26",
+  "generated_at": "2027-01-02",
   "week": "2026-W51",
   "source_observed_at": "2026-12-19",
-  "source_age_weeks": 1,
+  "source_age_weeks": 2,
   "source": "GSC UI ページ export (ingest-gsc-export.py) + 本番 HTTP 実測",
   "gsc_category_totals": {
     "noindex-excluded": 45702,
@@ -22,7 +22,7 @@
   },
   "summary": {
     "tracked_urls": 2529,
-    "pending_actionable": 509,
+    "pending_actionable": 471,
     "by_action": {
       "observe-after-fix": 502,
       "none": 1995,
@@ -30,16 +30,16 @@
       "recheck": 3
     },
     "by_status": {
-      "pending": 509,
+      "done": 53,
       "resolved-by-design": 1995,
       "in-progress": 10,
-      "done": 15
+      "pending": 471
     },
-    "indexed_by_inspection": 15,
+    "indexed_by_inspection": 53,
     "pending_by_action": {
-      "observe-after-fix": 487,
       "sitemap-gap": 19,
-      "recheck": 3
+      "observe-after-fix": 450,
+      "recheck": 2
     },
     "by_verdict": {
       "live-misflagged": 502,
@@ -72,12 +72,17 @@
       "canonical_url": "https://stats47.jp/ranking/information-communication-private-sales",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T19:35:08Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -94,12 +99,17 @@
       "canonical_url": "https://stats47.jp/ranking/wholesale-retail-private-sales",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T19:46:42Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -116,12 +126,17 @@
       "canonical_url": "https://stats47.jp/ranking/labor-force-population-city",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-28T17:42:43Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -138,12 +153,17 @@
       "canonical_url": "https://stats47.jp/ranking/workers-by-place-of-work",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-30T19:26:38Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -160,12 +180,17 @@
       "canonical_url": "https://stats47.jp/ranking/tertiary-industry-workers",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T13:28:22Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -182,12 +207,17 @@
       "canonical_url": "https://stats47.jp/ranking/workers-in-own-municipality",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T16:44:22Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -204,12 +234,17 @@
       "canonical_url": "https://stats47.jp/ranking/disability-support-facility-count",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-30T07:36:56Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -245,12 +280,17 @@
       "canonical_url": "https://stats47.jp/areas/10000/cities/10424",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-15T13:56:03Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -305,12 +345,17 @@
       "canonical_url": "https://stats47.jp/areas/45000/climate",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T07:41:47Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -327,12 +372,17 @@
       "canonical_url": "https://stats47.jp/areas/23000/cities/23361",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-15T11:04:44Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -542,10 +592,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-25T05:41:49Z"
+        "last_crawl": "2027-01-01T09:13:18Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -642,10 +692,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-24T03:10:56Z"
+        "last_crawl": "2026-12-31T23:14:21Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -666,10 +716,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-25T04:41:55Z"
+        "last_crawl": "2027-01-01T04:43:18Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -842,10 +892,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-25T05:12:39Z"
+        "last_crawl": "2027-01-01T05:13:34Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -961,10 +1011,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-25T00:41:35Z"
+        "last_crawl": "2027-01-01T01:13:34Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -1061,7 +1111,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-15T01:23:35Z"
@@ -1351,10 +1401,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-25T05:13:23Z"
+        "last_crawl": "2027-01-01T09:43:20Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -1929,7 +1979,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-14T16:34:01Z"
@@ -2124,7 +2174,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-14T16:12:30Z"
@@ -2262,10 +2312,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-24T03:12:26Z"
+        "last_crawl": "2027-01-01T00:13:20Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -2343,7 +2393,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-16T17:07:17Z"
@@ -2443,7 +2493,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-16T16:04:37Z"
@@ -2695,10 +2745,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-25T20:01:58Z"
+        "last_crawl": "2027-01-01T00:45:38Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -2814,7 +2864,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-16T15:13:45Z"
@@ -3297,7 +3347,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-14T08:55:03Z"
@@ -3796,7 +3846,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-14T07:36:51Z"
@@ -5568,7 +5618,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-16T03:07:38Z"
@@ -5687,7 +5737,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-16T05:02:13Z"
@@ -5901,10 +5951,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-14T00:42:36Z"
+        "last_crawl": "2026-12-31T11:42:25Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -5944,7 +5994,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-17T13:06:26Z"
@@ -7868,7 +7918,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-17T11:09:02Z"
@@ -7911,7 +7961,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-15T20:30:22Z"
@@ -8182,7 +8232,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-15T19:13:48Z"
@@ -8206,7 +8256,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-15T13:02:20Z"
@@ -8363,7 +8413,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-13T11:05:45Z"
@@ -10173,10 +10223,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-12T22:35:57Z"
+        "last_crawl": "2026-12-31T12:03:22Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -11736,7 +11786,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-12T17:07:55Z"
@@ -11760,7 +11810,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-12T17:07:07Z"
@@ -12946,7 +12996,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-12T11:26:40Z"
@@ -16545,7 +16595,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-10T23:42:51Z"
@@ -16667,7 +16717,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-09T05:53:58Z"
@@ -16756,7 +16806,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-29T01:49:04Z"
@@ -16924,7 +16974,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-03T16:22:21Z"
@@ -16945,16 +16995,16 @@
       "canonical_url": "https://stats47.jp/ranking/single-person-household-old-population-ratio",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-03T15:18:47Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-29T21:38:56Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -16978,7 +17028,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-03T14:38:42Z"
@@ -17005,7 +17055,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-03T13:52:35Z"
@@ -17032,7 +17082,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-03T13:41:28Z"
@@ -17059,7 +17109,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-03T12:21:55Z"
@@ -17086,7 +17136,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-03T11:25:37Z"
@@ -17534,7 +17584,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-29T04:15:27Z"
@@ -17766,7 +17816,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-28T23:38:58Z"
@@ -18298,7 +18348,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-28T17:49:25Z"
@@ -18501,7 +18551,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-28T14:15:09Z"
@@ -19113,7 +19163,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-27T06:14:13Z"
@@ -19140,7 +19190,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-27T06:13:56Z"
@@ -19167,7 +19217,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-27T06:12:32Z"
@@ -19194,7 +19244,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-27T06:12:02Z"
@@ -19221,7 +19271,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-27T06:10:58Z"
@@ -19248,7 +19298,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-27T06:10:46Z"
@@ -19579,7 +19629,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-11-24T06:31:41Z"
@@ -19606,7 +19656,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19633,7 +19683,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19660,9 +19710,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -19687,7 +19737,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19714,9 +19764,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -19741,10 +19791,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "coverage_state": "クロール済み - インデックス未登録",
+        "last_crawl": "2026-12-30T04:44:00Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -19768,10 +19818,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "coverage_state": "クロール済み - インデックス未登録",
+        "last_crawl": "2026-12-30T04:37:42Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -19795,9 +19845,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -19822,7 +19872,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19849,7 +19899,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19876,7 +19926,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19903,7 +19953,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19930,7 +19980,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -19957,7 +20007,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
@@ -19984,7 +20034,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20011,7 +20061,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20038,7 +20088,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20065,7 +20115,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20092,9 +20142,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -20119,7 +20169,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20146,7 +20196,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20173,7 +20223,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T16:23:01Z"
@@ -20200,7 +20250,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20227,7 +20277,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20254,9 +20304,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -20275,16 +20325,16 @@
       "canonical_url": "https://stats47.jp/areas/09000/cities/09386",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T13:59:13Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20308,7 +20358,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20335,7 +20385,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20362,7 +20412,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
@@ -20389,7 +20439,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
@@ -20416,9 +20466,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -20443,9 +20493,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -20470,9 +20520,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -20497,9 +20547,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -20524,7 +20574,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -20551,7 +20601,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:48:15Z"
@@ -20578,10 +20628,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T17:43:57Z"
+        "last_crawl": "2026-12-31T22:33:41Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20605,7 +20655,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:49:26Z"
@@ -20626,16 +20676,16 @@
       "canonical_url": "https://stats47.jp/areas/13000/cities/13203",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T17:45:48Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T15:55:26Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20659,7 +20709,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:43:05Z"
@@ -20680,16 +20730,16 @@
       "canonical_url": "https://stats47.jp/areas/13000/cities/13207",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T17:48:08Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T18:52:37Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20713,7 +20763,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:49:38Z"
@@ -20740,7 +20790,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:43:13Z"
@@ -20761,16 +20811,16 @@
       "canonical_url": "https://stats47.jp/areas/13000/cities/13223",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T17:45:18Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T12:59:38Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20794,7 +20844,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:43:42Z"
@@ -20821,10 +20871,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:58:19Z"
+        "last_crawl": "2026-12-30T04:11:56Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20848,10 +20898,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:56:32Z"
+        "last_crawl": "2026-12-30T04:03:44Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20875,10 +20925,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:58:17Z"
+        "last_crawl": "2026-12-30T03:54:01Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20902,10 +20952,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:58:42Z"
+        "last_crawl": "2026-12-30T04:11:51Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20929,10 +20979,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:59:42Z"
+        "last_crawl": "2026-12-30T04:10:01Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20956,10 +21006,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:58:46Z"
+        "last_crawl": "2026-12-30T04:11:42Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -20983,10 +21033,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:57:39Z"
+        "last_crawl": "2026-12-30T04:02:10Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21010,7 +21060,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21031,16 +21081,16 @@
       "canonical_url": "https://stats47.jp/areas/17000/cities/17206",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-10-17",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T10:42:07Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21064,7 +21114,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21091,7 +21141,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21145,9 +21195,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -21172,7 +21222,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21199,9 +21249,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -21226,7 +21276,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21253,7 +21303,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21280,9 +21330,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -21307,7 +21357,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21334,10 +21384,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T15:14:17Z"
+        "last_crawl": "2026-12-31T11:34:04Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21361,10 +21411,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T15:10:28Z"
+        "last_crawl": "2026-12-30T21:32:39Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21388,10 +21438,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T15:10:30Z"
+        "last_crawl": "2026-12-30T21:33:01Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21409,16 +21459,16 @@
       "canonical_url": "https://stats47.jp/areas/22000/cities/22206",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T21:54:23Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21442,7 +21492,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
@@ -21469,7 +21519,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21496,7 +21546,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21523,7 +21573,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -21544,16 +21594,16 @@
       "canonical_url": "https://stats47.jp/areas/22000/cities/22344",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T12:38:29Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21604,7 +21654,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T16:53:34Z"
@@ -21631,7 +21681,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T16:53:54Z"
@@ -21658,7 +21708,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T16:50:15Z"
@@ -21679,16 +21729,16 @@
       "canonical_url": "https://stats47.jp/areas/24000/cities/24203",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-09-07",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T13:36:24Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21712,9 +21762,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -21739,10 +21789,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
-        "last_crawl": null
+        "coverage_state": "クロール済み - インデックス未登録",
+        "last_crawl": "2026-12-30T04:25:40Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21760,16 +21810,16 @@
       "canonical_url": "https://stats47.jp/areas/25000/cities/25207",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T16:45:04Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T11:28:37Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21793,7 +21843,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:29:46Z"
@@ -21820,7 +21870,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:25:44Z"
@@ -21847,7 +21897,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:31:37Z"
@@ -21874,7 +21924,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:34:38Z"
@@ -21895,16 +21945,16 @@
       "canonical_url": "https://stats47.jp/areas/27000/cities/27229",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T17:35:20Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T05:12:29Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -21928,7 +21978,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:33:36Z"
@@ -21955,7 +22005,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:29:22Z"
@@ -21982,7 +22032,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "クロール済み - インデックス未登録",
         "last_crawl": "2026-12-18T17:27:26Z"
@@ -22009,7 +22059,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -22030,16 +22080,16 @@
       "canonical_url": "https://stats47.jp/areas/27000/cities/27382",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "クロール済み - インデックス未登録",
-        "last_crawl": "2026-12-18T17:28:55Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T11:03:58Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -22063,9 +22113,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -22090,9 +22140,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -22111,16 +22161,16 @@
       "canonical_url": "https://stats47.jp/areas/28000/cities/28218",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T21:39:02Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -24537,7 +24587,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -24591,9 +24641,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -24699,9 +24749,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -24834,10 +24884,10 @@
       "resolved_at": "2026-12-26",
       "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "PASS",
         "coverage_state": "送信して登録されました",
-        "last_crawl": "2026-12-22T21:12:08Z"
+        "last_crawl": "2026-12-29T11:09:20Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -24915,10 +24965,10 @@
       "resolved_at": "2026-12-26",
       "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "PASS",
         "coverage_state": "送信して登録されました",
-        "last_crawl": "2026-12-21T13:13:54Z"
+        "last_crawl": "2026-12-30T07:55:51Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -25023,7 +25073,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -25158,7 +25208,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -25212,7 +25262,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -25320,9 +25370,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -25455,9 +25505,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -25536,7 +25586,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -25671,9 +25721,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -25806,7 +25856,7 @@
       "resolved_at": "2026-12-26",
       "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "PASS",
         "coverage_state": "送信して登録されました",
         "last_crawl": "2026-12-18T21:04:47Z"
@@ -25914,9 +25964,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -26071,7 +26121,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -26179,9 +26229,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -26287,7 +26337,7 @@
       "resolved_at": "2026-12-26",
       "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "PASS",
         "coverage_state": "送信して登録されました",
         "last_crawl": "2026-12-22T21:14:39Z"
@@ -26422,9 +26472,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -26530,7 +26580,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
@@ -26665,7 +26715,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -26817,9 +26867,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -26952,7 +27002,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -27087,7 +27137,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -27189,16 +27239,16 @@
       "canonical_url": "https://stats47.jp/ranking/japanese-entries",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-09-07",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2027-01-01T21:23:58Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -27303,9 +27353,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -27438,9 +27488,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -27546,7 +27596,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -27681,9 +27731,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -27810,16 +27860,16 @@
       "canonical_url": "https://stats47.jp/ranking/movers-out",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-09-07",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-26T21:35:31Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -27995,7 +28045,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -28103,9 +28153,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -28238,7 +28288,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -28373,7 +28423,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -28481,9 +28531,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -28589,7 +28639,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -28697,7 +28747,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -28799,16 +28849,16 @@
       "canonical_url": "https://stats47.jp/ranking/primary-activity-avg-time-male",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-07",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T03:13:59Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -28913,7 +28963,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
@@ -29048,7 +29098,7 @@
       "resolved_at": "2026-12-26",
       "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "PASS",
         "coverage_state": "送信して登録されました",
         "last_crawl": "2026-12-22T13:12:46Z"
@@ -29183,7 +29233,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -29285,16 +29335,16 @@
       "canonical_url": "https://stats47.jp/ranking/public-gymnasium-count-per-million",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-09-07",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-12-26",
-        "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T06:52:03Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -29426,7 +29476,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -29561,9 +29611,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -29669,9 +29719,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -29804,7 +29854,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -29939,7 +29989,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -30047,7 +30097,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -30182,7 +30232,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -30824,16 +30874,16 @@
       "canonical_url": "https://stats47.jp/ranking/voter-turnout-city-assembly",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-06-16",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-10-25",
-        "verdict": "NEUTRAL",
-        "coverage_state": "サーバーエラー（5xx）",
-        "last_crawl": "2026-05-07T05:24:16Z"
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2027-01-01T21:14:19Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -30857,7 +30907,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -30884,9 +30934,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -30911,9 +30961,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -30938,7 +30988,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -30965,7 +31015,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
@@ -30986,16 +31036,16 @@
       "canonical_url": "https://stats47.jp/ranking/work-avg-time-employed-male",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-09-07",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
       "inspection": {
-        "observed_at": "2026-10-25",
-        "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
-        "last_crawl": null
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-22T16:56:07Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -31019,9 +31069,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "URL が Google に認識されていません",
+        "coverage_state": "検出 - インデックス未登録",
         "last_crawl": null
       },
       "wave_id": null,
@@ -31046,9 +31096,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-10-25",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -31073,9 +31123,9 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-12-26",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
-        "coverage_state": "検出 - インデックス未登録",
+        "coverage_state": "URL が Google に認識されていません",
         "last_crawl": null
       },
       "wave_id": null,
@@ -32068,7 +32118,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T06:14:08Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32090,7 +32145,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T05:57:15Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32112,7 +32172,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T05:47:37Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32134,7 +32199,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T05:26:59Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32156,7 +32226,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T04:55:23Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32178,7 +32253,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T04:41:44Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32200,7 +32280,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T04:34:44Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32222,7 +32307,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T03:00:34Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32239,12 +32329,17 @@
       "canonical_url": "https://stats47.jp/blog/municipal-resident-tax-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-23T12:39:50Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32266,7 +32361,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:42:28Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32288,7 +32388,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:40:51Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32310,7 +32415,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:34:26Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32332,7 +32442,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:31:08Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32354,7 +32469,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:17:19Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32376,7 +32496,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:16:16Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32398,7 +32523,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T02:07:53Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32420,7 +32550,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T01:57:45Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32442,7 +32577,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T01:43:28Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32464,7 +32604,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-08T01:38:19Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32524,7 +32669,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-12-07T18:30:35Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32541,12 +32691,17 @@
       "canonical_url": "https://stats47.jp/blog/annual-minimum-relative-humidity-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-23T17:08:12Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -32563,12 +32718,17 @@
       "canonical_url": "https://stats47.jp/blog/beef-cattle-count-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-23T16:48:10Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -37340,12 +37500,17 @@
       "canonical_url": "https://stats47.jp/blog/household-spending-25-years-bought-less-bought-more",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-23T12:56:40Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38179,12 +38344,17 @@
       "canonical_url": "https://stats47.jp/blog/blanket-consumption-expenditure-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T14:26:38Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38220,12 +38390,17 @@
       "canonical_url": "https://stats47.jp/blog/landslide-special-warning-zone-count-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2027-01-01T12:54:00Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38266,7 +38441,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-10-28T20:52:19Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38283,12 +38463,17 @@
       "canonical_url": "https://stats47.jp/blog/regional-co2-emissions-estimate-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2027-01-01T04:43:33Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38310,7 +38495,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-10-28T20:18:20Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38332,7 +38522,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-10-28T20:17:22Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38354,7 +38549,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-10-28T18:45:55Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38371,12 +38571,17 @@
       "canonical_url": "https://stats47.jp/blog/fresh-shiitake-consumption-quantity-prefecture-gap",
       "verdict": "live-misflagged",
       "action": "observe-after-fix",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-11-21",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-27T14:18:20Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38398,7 +38603,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-10-28T18:45:27Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -38420,7 +38630,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "見つかりませんでした（404）",
+        "last_crawl": "2026-10-28T18:43:53Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -50216,12 +50431,17 @@
       "in_sitemap": true,
       "verdict": "recheck",
       "action": "recheck",
-      "status": "pending",
+      "status": "done",
       "first_seen": "2026-12-19",
       "last_checked": "2026-12-26",
-      "resolved_at": null,
-      "resolved_by": null,
-      "inspection": null,
+      "resolved_at": "2027-01-02",
+      "resolved_by": "url-inspection",
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "PASS",
+        "coverage_state": "送信して登録されました",
+        "last_crawl": "2026-12-31T15:25:27Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,
@@ -50260,7 +50480,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-11-21",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "サーバーエラー（5xx）",
         "last_crawl": "2026-11-18T21:56:28Z"
@@ -50303,10 +50523,10 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-11-14",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "サーバーエラー（5xx）",
-        "last_crawl": "2026-11-13T02:22:56Z"
+        "last_crawl": "2026-11-15T02:29:16Z"
       },
       "wave_id": null,
       "content_verdict": null,
@@ -50349,7 +50569,7 @@
       "resolved_at": null,
       "resolved_by": null,
       "inspection": {
-        "observed_at": "2026-11-14",
+        "observed_at": "2027-01-02",
         "verdict": "NEUTRAL",
         "coverage_state": "サーバーエラー（5xx）",
         "last_crawl": "2026-11-13T06:44:25Z"
@@ -50375,7 +50595,12 @@
       "last_checked": "2026-12-26",
       "resolved_at": null,
       "resolved_by": null,
-      "inspection": null,
+      "inspection": {
+        "observed_at": "2027-01-02",
+        "verdict": "NEUTRAL",
+        "coverage_state": "サーバーエラー（5xx）",
+        "last_crawl": "2026-11-13T02:21:51Z"
+      },
       "wave_id": null,
       "content_verdict": null,
       "content_signal": null,

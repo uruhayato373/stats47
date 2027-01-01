@@ -975,12 +975,25 @@
         "gained": 5,
         "lost": 0
       }
+    },
+    {
+      "day": "2027-01-02",
+      "checked": 57,
+      "indexed": 9,
+      "fixedChecked": 50,
+      "fixedIndexed": 9,
+      "pair": {
+        "from": "2026-12-26",
+        "matched": 362,
+        "gained": 17,
+        "lost": 0
+      }
     }
   ],
   "live": {
-    "day": "2026-12-26",
-    "sitemapSize": 46708,
-    "queueDate": "2026-12-17",
+    "day": "2027-01-02",
+    "sitemapSize": 49601,
+    "queueDate": "2026-12-19",
     "checks": [
       {
         "path": "/ranking/artificial-forest-area",
@@ -2683,26 +2696,20 @@
       {
         "path": "/areas/03000/household-food-spending",
         "source": "server-error-5xx",
-        "status": 0,
-        "issues": [
-          "取得不能"
-        ]
+        "status": 200,
+        "issues": []
       },
       {
         "path": "/areas/20000/household-food-spending",
         "source": "server-error-5xx",
-        "status": 0,
-        "issues": [
-          "取得不能"
-        ]
+        "status": 200,
+        "issues": []
       },
       {
         "path": "/areas/44000/household-food-spending",
         "source": "server-error-5xx",
-        "status": 0,
-        "issues": [
-          "取得不能"
-        ]
+        "status": 200,
+        "issues": []
       },
       {
         "path": "/areas/40000/household-food-spending",
