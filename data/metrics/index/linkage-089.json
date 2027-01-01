@@ -13539,12 +13539,12 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019440",
+          "statsDataId": "0003169840",
           "filters": {
-            "cdTab": "2020_01",
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "01"
+            "cdTab": "020",
+            "cdCat01": "00010",
+            "cdCat02": "1210",
+            "cdCat03": "0000"
           },
           "years": [
             2015
@@ -13744,11 +13744,11 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019440",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdCat03": "01",
-                "cdTab": "2020_01"
+                "statsDataId": "0003169840",
+                "cdCat01": "00010",
+                "cdCat02": "1210",
+                "cdCat03": "0000",
+                "cdTab": "020"
               },
               "entities": [
                 "city"
@@ -13787,7 +13787,7 @@
           ]
         },
         "derived": true,
-        "configHash": "606bf8dd19f94b70"
+        "configHash": "510330c6492d1e59"
       },
       "dependencies": [],
       "normalizationDependencies": [
@@ -13962,12 +13962,12 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019440",
+          "statsDataId": "0003169840",
           "filters": {
-            "cdTab": "2020_01",
-            "cdCat01": "0",
-            "cdCat02": "0",
-            "cdCat03": "11"
+            "cdTab": "020",
+            "cdCat01": "00010",
+            "cdCat02": "1310",
+            "cdCat03": "0000"
           },
           "years": [
             2015
@@ -14167,11 +14167,11 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019440",
-                "cdCat01": "0",
-                "cdCat02": "0",
-                "cdCat03": "11",
-                "cdTab": "2020_01"
+                "statsDataId": "0003169840",
+                "cdCat01": "00010",
+                "cdCat02": "1310",
+                "cdCat03": "0000",
+                "cdTab": "020"
               },
               "entities": [
                 "city"
@@ -14210,7 +14210,7 @@
           ]
         },
         "derived": true,
-        "configHash": "fedc243e15a42525"
+        "configHash": "bcff8fe522a46b3e"
       },
       "dependencies": [],
       "normalizationDependencies": [

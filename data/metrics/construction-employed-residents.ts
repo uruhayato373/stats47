@@ -36,13 +36,12 @@ export const constructionEmployedResidents: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004019448",
-        "cdTab": "2020_05",
-        "cdCat01": "D",
-        "cdCat02": "0",
-        "cdCat03": "0",
+        "statsDataId": "0003175084",
+        "cdTab": "1",
+        "cdCat01": "0000",
+        "cdCat05": "0160",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004019448"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003175084"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
       "entities": [
@@ -193,13 +192,12 @@ export const constructionEmployedResidents: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004019449",
-        "cdCat01": "D",
-        "cdCat02": "0",
-        "cdCat03": "0",
-        "cdTab": "2020_05",
+        "statsDataId": "0003175084",
+        "cdTab": "1",
+        "cdCat01": "0000",
+        "cdCat05": "0160",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004019449"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003175084"
       },
       "reason": "市区町村の値は年ごとに別の表で公表される",
       "entities": [

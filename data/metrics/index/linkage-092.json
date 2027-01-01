@@ -5843,6 +5843,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:education-culture",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:final-education-university-graduate-school-ratio",
           "kind": "ranking"
         },
@@ -16825,10 +16829,11 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004066349",
+          "statsDataId": "0004066060",
           "filters": {
-            "cdTab": "2025_27",
-            "cdCat01": "R1"
+            "cdTab": "2025_23",
+            "cdCat01": "R1",
+            "cdCat02": "0"
           },
           "years": [
             2025
@@ -16891,9 +16896,10 @@
                 2025
               ],
               "estatParams": {
-                "statsDataId": "0004066349",
+                "statsDataId": "0004066060",
                 "cdCat01": "R1",
-                "cdTab": "2025_27"
+                "cdCat02": "0",
+                "cdTab": "2025_23"
               }
             },
             {
@@ -16930,7 +16936,7 @@
           ]
         },
         "derived": true,
-        "configHash": "d3f435f8926720d3"
+        "configHash": "7738048180231d70"
       },
       "dependencies": [],
       "normalizationDependencies": [

@@ -48,13 +48,13 @@ export const fiveYearResidenceOtherPrefecture: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004019720",
-        "cdTab": "2020_01",
-        "cdCat03": "R1",
-        "cdCat01": "00213",
-        "cdCat02": "0",
+        "statsDataId": "0003169840",
+        "cdTab": "020",
+        "cdCat01": "00070",
+        "cdCat02": "1520",
+        "cdCat03": "0000",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004019720"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003169840"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },

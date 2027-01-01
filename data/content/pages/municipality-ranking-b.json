@@ -15,7 +15,7 @@
       "key": "bag-maker-establishments",
       "title": "かばんの製造所の数の市区町村ランキング",
       "href": "/municipalities/ranking/bag-maker-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bag-maker-workers",
@@ -159,7 +159,7 @@
       "key": "batting-center-establishments",
       "title": "バッティングセンター・テニス練習場の数の市区町村ランキング",
       "href": "/municipalities/ranking/batting-center-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:batting-center-workers",
@@ -167,7 +167,7 @@
       "key": "batting-center-workers",
       "title": "バッティングセンター・テニス練習場で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/batting-center-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:beauty-salon-workers",
@@ -183,7 +183,7 @@
       "key": "bed-household-ownership-rate",
       "title": "ベッドを使う世帯の割合（ベッド普及率）の市区町村ランキング",
       "href": "/municipalities/ranking/bed-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bedding-plant-farm-entity-count",
@@ -191,7 +191,7 @@
       "key": "bedding-plant-farm-entity-count",
       "title": "花壇用の苗を作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/bedding-plant-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bedding-retail-goods-seller-count",
@@ -215,7 +215,7 @@
       "key": "beef-cattle-agricultural-output-value",
       "title": "肉用牛の農業産出額の市区町村ランキング",
       "href": "/municipalities/ranking/beef-cattle-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:beef-cattle-farm-entity-count",
@@ -223,7 +223,7 @@
       "key": "beef-cattle-farm-entity-count",
       "title": "肉用牛を飼う農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/beef-cattle-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:beef-cattle-head-count-census",
@@ -231,7 +231,7 @@
       "key": "beef-cattle-head-count-census",
       "title": "農業経営体が飼う肉用牛の頭数の市区町村ランキング",
       "href": "/municipalities/ranking/beef-cattle-head-count-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:beef-cattle-main-farm-entity-count",
@@ -239,7 +239,7 @@
       "key": "beef-cattle-main-farm-entity-count",
       "title": "肉用牛の飼育が稼ぎ頭の農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/beef-cattle-main-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:beef-cattle-share-of-agricultural-output",
@@ -247,7 +247,7 @@
       "key": "beef-cattle-share-of-agricultural-output",
       "title": "農業産出額に占める肉用牛の割合の市区町村ランキング",
       "href": "/municipalities/ranking/beef-cattle-share-of-agricultural-output",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:beer-case-special-sale-price",
@@ -351,7 +351,7 @@
       "key": "bicycle-store-establishments",
       "title": "自転車店の数の市区町村ランキング",
       "href": "/municipalities/ranking/bicycle-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bicycle-store-floor-area",
@@ -359,7 +359,7 @@
       "key": "bicycle-store-floor-area",
       "title": "自転車店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/bicycle-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bicycle-store-sales",
@@ -367,7 +367,7 @@
       "key": "bicycle-store-sales",
       "title": "自転車店の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/bicycle-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bicycle-store-workers",
@@ -375,7 +375,7 @@
       "key": "bicycle-store-workers",
       "title": "自転車店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/bicycle-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bicycle-wholesale-goods-seller-count",
@@ -383,7 +383,7 @@
       "key": "bicycle-wholesale-goods-seller-count",
       "title": "自転車を扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/bicycle-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bidet-toilet-seat-ownership-multi-person-households",
@@ -399,13 +399,13 @@
       "key": "biliary-tract-cancer-death-count",
       "title": "胆のう・胆道がんによる死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/biliary-tract-cancer-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:births",
       "kind": "municipality-ranking",
       "key": "births",
-      "title": "出生数の市区町村ランキング",
+      "title": "出生数（総数）の市区町村ランキング",
       "href": "/municipalities/ranking/births",
       "published": true
     },
@@ -413,17 +413,17 @@
       "id": "municipality-ranking:births-female",
       "kind": "municipality-ranking",
       "key": "births-female",
-      "title": "出生数の市区町村ランキング",
+      "title": "出生数（女性）の市区町村ランキング",
       "href": "/municipalities/ranking/births-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:births-male",
       "kind": "municipality-ranking",
       "key": "births-male",
-      "title": "出生数の市区町村ランキング",
+      "title": "出生数（男性）の市区町村ランキング",
       "href": "/municipalities/ranking/births-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:births-mother-age25to29",
@@ -431,7 +431,7 @@
       "key": "births-mother-age25to29",
       "title": "母が25〜29歳の出生数の市区町村ランキング",
       "href": "/municipalities/ranking/births-mother-age25to29",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:births-mother-age30to34",
@@ -439,7 +439,7 @@
       "key": "births-mother-age30to34",
       "title": "母が30〜34歳の出生数の市区町村ランキング",
       "href": "/municipalities/ranking/births-mother-age30to34",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:births-mother-age35to39",
@@ -447,7 +447,7 @@
       "key": "births-mother-age35to39",
       "title": "母が35〜39歳の出生数の市区町村ランキング",
       "href": "/municipalities/ranking/births-mother-age35to39",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:boarding-house-business-establishments",
@@ -455,7 +455,7 @@
       "key": "boarding-house-business-establishments",
       "title": "下宿の事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/boarding-house-business-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:boarding-house-business-workers",
@@ -495,7 +495,7 @@
       "key": "boiler-engine-manufacturing-establishment-count",
       "title": "ボイラ・原動機製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/boiler-engine-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:book-magazine-publishing-employee-count",
@@ -527,7 +527,7 @@
       "key": "book-stationery-store-floor-area",
       "title": "書店・文房具店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/book-stationery-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:book-stationery-store-workers",
@@ -535,7 +535,7 @@
       "key": "book-stationery-store-workers",
       "title": "書店・文房具店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/book-stationery-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bookbinding-employee-count",
@@ -583,7 +583,7 @@
       "key": "borrowed-cultivated-land-area",
       "title": "借りて耕している耕地の面積の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-cultivated-land-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-cultivated-land-share",
@@ -591,7 +591,7 @@
       "key": "borrowed-cultivated-land-share",
       "title": "耕地のうち借りている割合の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-cultivated-land-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-orchard-area",
@@ -599,7 +599,7 @@
       "key": "borrowed-orchard-area",
       "title": "借りて耕している樹園地の面積の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-orchard-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-orchard-share-of-farm-entity-land",
@@ -607,7 +607,7 @@
       "key": "borrowed-orchard-share-of-farm-entity-land",
       "title": "樹園地のうち借りている割合の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-orchard-share-of-farm-entity-land",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-paddy-area",
@@ -615,7 +615,7 @@
       "key": "borrowed-paddy-area",
       "title": "借りて耕している田の面積の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-paddy-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-paddy-share-of-farm-entity-land",
@@ -623,7 +623,7 @@
       "key": "borrowed-paddy-share-of-farm-entity-land",
       "title": "田のうち借りている割合の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-paddy-share-of-farm-entity-land",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-upland-area",
@@ -631,7 +631,7 @@
       "key": "borrowed-upland-area",
       "title": "借りて耕している畑の面積の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-upland-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowed-upland-share-of-farm-entity-land",
@@ -639,7 +639,7 @@
       "key": "borrowed-upland-share-of-farm-entity-land",
       "title": "畑のうち借りている割合の市区町村ランキング",
       "href": "/municipalities/ranking/borrowed-upland-share-of-farm-entity-land",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:borrowing-farm-entity-count",
@@ -647,7 +647,7 @@
       "key": "borrowing-farm-entity-count",
       "title": "耕地を借りている農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/borrowing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:bottled-tea-500ml-price",
@@ -663,7 +663,7 @@
       "key": "bowling-alley-business-workers",
       "title": "ボウリング場で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/bowling-alley-business-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:branch-establishment-share",
@@ -719,7 +719,7 @@
       "key": "breast-cancer-death-count",
       "title": "乳がんによる死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/breast-cancer-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:broadcast-reception-contracts",
@@ -751,7 +751,7 @@
       "key": "broccoli-growing-farm-entity-count",
       "title": "ブロッコリーを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/broccoli-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:broiler-agricultural-output-value",
@@ -759,7 +759,7 @@
       "key": "broiler-agricultural-output-value",
       "title": "ブロイラーの農業産出額の市区町村ランキング",
       "href": "/municipalities/ranking/broiler-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:broiler-share-of-agricultural-output",
@@ -767,7 +767,7 @@
       "key": "broiler-share-of-agricultural-output",
       "title": "農業産出額に占めるブロイラーの割合の市区町村ランキング",
       "href": "/municipalities/ranking/broiler-share-of-agricultural-output",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:broiler-shipping-farm-entity-count",
@@ -775,7 +775,7 @@
       "key": "broiler-shipping-farm-entity-count",
       "title": "ブロイラーを出荷した農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/broiler-shipping-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:buckwheat-farm-entity-count",
@@ -783,7 +783,7 @@
       "key": "buckwheat-farm-entity-count",
       "title": "そばを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/buckwheat-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:buddhist-organization-employee-count",
@@ -823,7 +823,7 @@
       "key": "building-material-mineral-metal-wholesale-establishments",
       "title": "建築材料・鉱物・金属の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-mineral-metal-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:building-material-mineral-metal-wholesale-sales",
@@ -831,7 +831,7 @@
       "key": "building-material-mineral-metal-wholesale-sales",
       "title": "建築材料・鉱物・金属の卸売の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-mineral-metal-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:building-material-mineral-metal-wholesale-workers",
@@ -839,7 +839,7 @@
       "key": "building-material-mineral-metal-wholesale-workers",
       "title": "建築材料・鉱物・金属の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-mineral-metal-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:building-material-retail-goods-seller-count",
@@ -855,7 +855,7 @@
       "key": "building-material-wholesale-establishments",
       "title": "建築材料の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:building-material-wholesale-sales",
@@ -863,7 +863,7 @@
       "key": "building-material-wholesale-sales",
       "title": "建築材料の卸売の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:building-material-wholesale-workers",
@@ -871,7 +871,7 @@
       "key": "building-material-wholesale-workers",
       "title": "建築材料の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/building-material-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:building-materials-retail-item-sales",
@@ -903,7 +903,7 @@
       "key": "building-residence-manager-count",
       "title": "マンション・ビル・駐車場の管理人の人数の市区町村ランキング",
       "href": "/municipalities/ranking/building-residence-manager-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:built-for-sale-condominium-housing-starts",
@@ -911,7 +911,7 @@
       "key": "built-for-sale-condominium-housing-starts",
       "title": "分譲マンションなどの着工戸数の市区町村ランキング",
       "href": "/municipalities/ranking/built-for-sale-condominium-housing-starts",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:built-for-sale-detached-housing-starts",
@@ -919,7 +919,7 @@
       "key": "built-for-sale-detached-housing-starts",
       "title": "分譲一戸建て住宅の着工戸数の市区町村ランキング",
       "href": "/municipalities/ranking/built-for-sale-detached-housing-starts",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:built-since-2011-dwelling-rate",
@@ -943,7 +943,7 @@
       "key": "business-cooperative-establishment-count",
       "title": "事業協同組合の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/business-cooperative-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:business-finance-professional-count",
@@ -951,7 +951,7 @@
       "key": "business-finance-professional-count",
       "title": "経営・金融・保険の専門職の人数の市区町村ランキング",
       "href": "/municipalities/ranking/business-finance-professional-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:business-sales-representative-count",
@@ -959,7 +959,7 @@
       "key": "business-sales-representative-count",
       "title": "営業職の人数の市区町村ランキング",
       "href": "/municipalities/ranking/business-sales-representative-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:business-sideline-income-annual-income",
@@ -999,7 +999,7 @@
       "key": "butane-gas-retail-goods-seller-count",
       "title": "ブタンガスを売る店の数の市区町村ランキング",
       "href": "/municipalities/ranking/butane-gas-retail-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:butane-gas-retail-item-sales",
@@ -1007,7 +1007,7 @@
       "key": "butane-gas-retail-item-sales",
       "title": "ブタンガスの小売販売額の市区町村ランキング",
       "href": "/municipalities/ranking/butane-gas-retail-item-sales",
-      "published": false
+      "published": true
     }
   ]
 }

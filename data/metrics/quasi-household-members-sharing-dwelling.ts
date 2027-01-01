@@ -14,18 +14,8 @@ export const quasiHouseholdMembersSharingDwelling: MetricConfig = {
     "displayName": "社会・人口統計体系",
     "url": "https://www.stat.go.jp/data/ssds/index.htm"
   },
-  "citySource": {
-    "kind": "estat",
-    "statsDataId": "0003355449",
-    "cdCat01": "0",
-    "cdCat02": "202",
-    "cdTab": "12-2018",
-    "displayName": "住宅・土地統計調査",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0003355449"
-  },
   "entities": [
-    "prefecture",
-    "city"
+    "prefecture"
   ],
   "years": "all",
   "yearFormat": "calendar",

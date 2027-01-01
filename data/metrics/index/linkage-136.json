@@ -7294,7 +7294,7 @@
         },
         {
           "role": "city",
-          "statsDataId": "0004066298",
+          "statsDataId": "0004066049",
           "filters": {
             "cdTab": "2025_01",
             "cdCat01": "0",
@@ -7365,11 +7365,11 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004066304",
+          "statsDataId": "0004066049",
           "filters": {
+            "cdTab": "2025_01",
             "cdCat01": "0",
-            "cdCat02": "105",
-            "cdCat03": "00"
+            "cdCat02": "105"
           },
           "years": [
             2025
@@ -7501,10 +7501,10 @@
                 2025
               ],
               "estatParams": {
-                "statsDataId": "0004066304",
+                "statsDataId": "0004066049",
                 "cdCat01": "0",
                 "cdCat02": "105",
-                "cdCat03": "00"
+                "cdTab": "2025_01"
               },
               "entities": [
                 "prefecture"
@@ -7557,7 +7557,7 @@
           ]
         },
         "derived": true,
-        "configHash": "5ffbd5471b8f8492"
+        "configHash": "5fc18efeeb635301"
       },
       "dependencies": [],
       "normalizationDependencies": [

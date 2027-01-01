@@ -7,7 +7,7 @@
       "key": "daikon-growing-farm-entity-count",
       "title": "だいこんを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/daikon-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-cattle-farm-entity-count",
@@ -15,7 +15,7 @@
       "key": "dairy-cattle-farm-entity-count",
       "title": "乳牛を飼う農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/dairy-cattle-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-cattle-head-count-census",
@@ -23,7 +23,7 @@
       "key": "dairy-cattle-head-count-census",
       "title": "農業経営体が飼う乳牛の頭数の市区町村ランキング",
       "href": "/municipalities/ranking/dairy-cattle-head-count-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-cattle-share-of-agricultural-output",
@@ -31,7 +31,7 @@
       "key": "dairy-cattle-share-of-agricultural-output",
       "title": "農業産出額に占める乳用牛の割合の市区町村ランキング",
       "href": "/municipalities/ranking/dairy-cattle-share-of-agricultural-output",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-cow-agricultural-output-value",
@@ -39,7 +39,7 @@
       "key": "dairy-cow-agricultural-output-value",
       "title": "乳牛の農業産出額の市区町村ランキング",
       "href": "/municipalities/ranking/dairy-cow-agricultural-output-value",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-helper-farm-entity-count",
@@ -47,7 +47,7 @@
       "key": "dairy-helper-farm-entity-count",
       "title": "酪農ヘルパーをする農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/dairy-helper-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-main-farm-entity-count",
@@ -55,7 +55,7 @@
       "key": "dairy-main-farm-entity-count",
       "title": "酪農が稼ぎ頭の農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/dairy-main-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dairy-product-retail-goods-seller-count",
@@ -159,13 +159,13 @@
       "key": "death-accident",
       "title": "不慮の事故による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/death-accident",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:death-count",
       "kind": "municipality-ranking",
       "key": "death-count",
-      "title": "死亡数の市区町村ランキング",
+      "title": "死亡数（総数）の市区町村ランキング",
       "href": "/municipalities/ranking/death-count",
       "published": true
     },
@@ -173,25 +173,25 @@
       "id": "municipality-ranking:death-count-age-0-4",
       "kind": "municipality-ranking",
       "key": "death-count-age-0-4",
-      "title": "死亡数の市区町村ランキング",
+      "title": "死亡数（0〜4歳）の市区町村ランキング",
       "href": "/municipalities/ranking/death-count-age-0-4",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:death-count-female",
       "kind": "municipality-ranking",
       "key": "death-count-female",
-      "title": "死亡数の市区町村ランキング",
+      "title": "死亡数（女性）の市区町村ランキング",
       "href": "/municipalities/ranking/death-count-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:death-count-male",
       "kind": "municipality-ranking",
       "key": "death-count-male",
-      "title": "死亡数の市区町村ランキング",
+      "title": "死亡数（男性）の市区町村ランキング",
       "href": "/municipalities/ranking/death-count-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deaths-cerebrovascular-disease",
@@ -199,7 +199,7 @@
       "key": "deaths-cerebrovascular-disease",
       "title": "脳血管疾患による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/deaths-cerebrovascular-disease",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deaths-diabetes",
@@ -207,7 +207,7 @@
       "key": "deaths-diabetes",
       "title": "糖尿病による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/deaths-diabetes",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deaths-heart-disease-excl-hypertensive",
@@ -215,7 +215,7 @@
       "key": "deaths-heart-disease-excl-hypertensive",
       "title": "心疾患（高血圧性を除く）による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/deaths-heart-disease-excl-hypertensive",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deaths-hypertensive-diseases",
@@ -223,7 +223,7 @@
       "key": "deaths-hypertensive-diseases",
       "title": "高血圧性疾患による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/deaths-hypertensive-diseases",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deaths-malignant-neoplasms",
@@ -231,7 +231,7 @@
       "key": "deaths-malignant-neoplasms",
       "title": "悪性新生物（腫瘍）による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/deaths-malignant-neoplasms",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deaths-tuberculosis",
@@ -239,7 +239,7 @@
       "key": "deaths-tuberculosis",
       "title": "結核による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/deaths-tuberculosis",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:debt-service-by-nature-municipal",
@@ -285,7 +285,7 @@
       "id": "municipality-ranking:densely-inhabited-district-population",
       "kind": "municipality-ranking",
       "key": "densely-inhabited-district-population",
-      "title": "人口集中地区人口の市区町村ランキング",
+      "title": "人口集中地区人口（総数）の市区町村ランキング",
       "href": "/municipalities/ranking/densely-inhabited-district-population",
       "published": true
     },
@@ -309,17 +309,17 @@
       "id": "municipality-ranking:densely-inhabited-district-population-female",
       "kind": "municipality-ranking",
       "key": "densely-inhabited-district-population-female",
-      "title": "人口集中地区人口の市区町村ランキング",
+      "title": "人口集中地区人口（女性）の市区町村ランキング",
       "href": "/municipalities/ranking/densely-inhabited-district-population-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:densely-inhabited-district-population-male",
       "kind": "municipality-ranking",
       "key": "densely-inhabited-district-population-male",
-      "title": "人口集中地区人口の市区町村ランキング",
+      "title": "人口集中地区人口（男性）の市区町村ランキング",
       "href": "/municipalities/ranking/densely-inhabited-district-population-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:densely-populated-area",
@@ -367,7 +367,7 @@
       "key": "dental-laboratory-establishments-census",
       "title": "歯科技工所の数の市区町村ランキング",
       "href": "/municipalities/ranking/dental-laboratory-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dentists-in-medical-facilities",
@@ -407,7 +407,7 @@
       "key": "department-store-gms-workers",
       "title": "百貨店・総合スーパーで働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/department-store-gms-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:department-stores-10-per",
@@ -453,9 +453,9 @@
       "id": "municipality-ranking:departures-abroad-japanese",
       "kind": "municipality-ranking",
       "key": "departures-abroad-japanese",
-      "title": "国外への転出者数の市区町村ランキング",
+      "title": "国外への転出者数（日本人）の市区町村ランキング",
       "href": "/municipalities/ranking/departures-abroad-japanese",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:deposit-withdrawals-worker-households",
@@ -503,7 +503,7 @@
       "key": "desktop-pc-household-ownership-rate",
       "title": "デスクトップパソコンの普及率の市区町村ランキング",
       "href": "/municipalities/ranking/desktop-pc-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:desktop-pc-ownership-multi-person-households",
@@ -527,7 +527,7 @@
       "key": "detached-house-floor-area-per-dwelling",
       "title": "一戸建て住宅の延べ面積の市区町村ランキング",
       "href": "/municipalities/ranking/detached-house-floor-area-per-dwelling",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:detached-house-housing-starts",
@@ -535,7 +535,7 @@
       "key": "detached-house-housing-starts",
       "title": "一戸建て住宅の着工戸数の市区町村ランキング",
       "href": "/municipalities/ranking/detached-house-housing-starts",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:detached-house-living-rate-child-10-17",
@@ -615,7 +615,7 @@
       "key": "detective-agency-establishments-census",
       "title": "興信所の数の市区町村ランキング",
       "href": "/municipalities/ranking/detective-agency-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:detective-agency-workers",
@@ -623,7 +623,7 @@
       "key": "detective-agency-workers",
       "title": "興信所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/detective-agency-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:detergent-retail-goods-seller-count",
@@ -677,41 +677,41 @@
       "id": "municipality-ranking:digital-textbook-deployment-rate-all",
       "kind": "municipality-ranking",
       "key": "digital-textbook-deployment-rate-all",
-      "title": "デジタル教科書の整備率の市区町村ランキング",
+      "title": "デジタル教科書の整備率（全学校種）の市区町村ランキング",
       "href": "/municipalities/ranking/digital-textbook-deployment-rate-all",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:digital-textbook-deployment-rate-elementary",
       "kind": "municipality-ranking",
       "key": "digital-textbook-deployment-rate-elementary",
-      "title": "デジタル教科書の整備率の市区町村ランキング",
+      "title": "デジタル教科書の整備率（小学校）の市区町村ランキング",
       "href": "/municipalities/ranking/digital-textbook-deployment-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:digital-textbook-deployment-rate-high-school",
       "kind": "municipality-ranking",
       "key": "digital-textbook-deployment-rate-high-school",
-      "title": "デジタル教科書の整備率の市区町村ランキング",
+      "title": "デジタル教科書の整備率（高等学校）の市区町村ランキング",
       "href": "/municipalities/ranking/digital-textbook-deployment-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:digital-textbook-deployment-rate-junior-high",
       "kind": "municipality-ranking",
       "key": "digital-textbook-deployment-rate-junior-high",
-      "title": "デジタル教科書の整備率の市区町村ランキング",
+      "title": "デジタル教科書の整備率（中学校）の市区町村ランキング",
       "href": "/municipalities/ranking/digital-textbook-deployment-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:digital-textbook-deployment-rate-special-needs",
       "kind": "municipality-ranking",
       "key": "digital-textbook-deployment-rate-special-needs",
-      "title": "デジタル教科書の整備率の市区町村ランキング",
+      "title": "デジタル教科書の整備率（特別支援学校）の市区町村ランキング",
       "href": "/municipalities/ranking/digital-textbook-deployment-rate-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dining-table-set-household-ownership-rate",
@@ -719,7 +719,7 @@
       "key": "dining-table-set-household-ownership-rate",
       "title": "ダイニングテーブルセットを持つ世帯の割合の市区町村ランキング",
       "href": "/municipalities/ranking/dining-table-set-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:disability-support-facility-count",
@@ -783,7 +783,7 @@
       "key": "dishwasher-household-ownership-rate",
       "title": "食器洗い機の普及率の市区町村ランキング",
       "href": "/municipalities/ranking/dishwasher-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dispatched-workers",
@@ -807,295 +807,295 @@
       "key": "diversified-farm-entity-share",
       "title": "いくつもの部門を組み合わせる農業経営体の割合の市区町村ランキング",
       "href": "/municipalities/ranking/diversified-farm-entity-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female",
       "kind": "municipality-ranking",
       "key": "divorced-population-female",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-15-19",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-15-19",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・15〜19歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-15-19",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-20-24",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-20-24",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・20〜24歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-20-24",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-25-29",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-25-29",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・25〜29歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-25-29",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-30-34",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-30-34",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・30〜34歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-30-34",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-35-39",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-35-39",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・35〜39歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-35-39",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-40-44",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-40-44",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・40〜44歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-40-44",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-45-49",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-45-49",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・45〜49歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-45-49",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-50-54",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-50-54",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・50〜54歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-50-54",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-55-59",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-55-59",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・55〜59歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-55-59",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-60-64",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-60-64",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・60〜64歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-60-64",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-65-69",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-65-69",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・65〜69歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-65-69",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-70-74",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-70-74",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・70〜74歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-70-74",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-75-79",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-75-79",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・75〜79歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-75-79",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-80-84",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-80-84",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・80〜84歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-80-84",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-female-age-85plus",
       "kind": "municipality-ranking",
       "key": "divorced-population-female-age-85plus",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（女性・85歳以上）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-female-age-85plus",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male",
       "kind": "municipality-ranking",
       "key": "divorced-population-male",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・15歳以上）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-15-19",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-15-19",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・15〜19歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-15-19",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-20-24",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-20-24",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・20〜24歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-20-24",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-25-29",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-25-29",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・25〜29歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-25-29",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-30-34",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-30-34",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・30〜34歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-30-34",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-35-39",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-35-39",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・35〜39歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-35-39",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-40-44",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-40-44",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・40〜44歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-40-44",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-45-49",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-45-49",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・45〜49歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-45-49",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-50-54",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-50-54",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・50〜54歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-50-54",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-55-59",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-55-59",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・55〜59歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-55-59",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-60-64",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-60-64",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・60〜64歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-60-64",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-65-69",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-65-69",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・65〜69歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-65-69",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-70-74",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-70-74",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・70〜74歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-70-74",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-75-79",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-75-79",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・75〜79歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-75-79",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-80-84",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-80-84",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・80〜84歳）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-80-84",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-population-male-age-85plus",
       "kind": "municipality-ranking",
       "key": "divorced-population-male-age-85plus",
-      "title": "離別人口の市区町村ランキング",
+      "title": "離別人口（男性・85歳以上）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-population-male-age-85plus",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-ratio-age-15-64-female",
       "kind": "municipality-ranking",
       "key": "divorced-ratio-age-15-64-female",
-      "title": "離別者割合の市区町村ランキング",
+      "title": "離別者割合（15～64歳・女性）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-ratio-age-15-64-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-ratio-age-15-64-male",
       "kind": "municipality-ranking",
       "key": "divorced-ratio-age-15-64-male",
-      "title": "離別者割合の市区町村ランキング",
+      "title": "離別者割合（15～64歳・男性）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-ratio-age-15-64-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-ratio-age-65-over-female",
       "kind": "municipality-ranking",
       "key": "divorced-ratio-age-65-over-female",
-      "title": "離別者割合の市区町村ランキング",
+      "title": "離別者割合（65歳以上・女性）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-ratio-age-65-over-female",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorced-ratio-age-65-over-male",
       "kind": "municipality-ranking",
       "key": "divorced-ratio-age-65-over-male",
-      "title": "離別者割合の市区町村ランキング",
+      "title": "離別者割合（65歳以上・男性）の市区町村ランキング",
       "href": "/municipalities/ranking/divorced-ratio-age-65-over-male",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:divorces",
@@ -1215,7 +1215,7 @@
       "key": "dresser-household-ownership-rate",
       "title": "鏡台（ドレッサー）を持つ世帯の割合の市区町村ランキング",
       "href": "/municipalities/ranking/dresser-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dried-food-retail-goods-seller-count",
@@ -1239,7 +1239,7 @@
       "key": "drug-cosmetics-store-establishments",
       "title": "ドラッグストア・薬店・化粧品店の数の市区町村ランキング",
       "href": "/municipalities/ranking/drug-cosmetics-store-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:drug-cosmetics-store-floor-area",
@@ -1247,7 +1247,7 @@
       "key": "drug-cosmetics-store-floor-area",
       "title": "ドラッグストア・薬店・化粧品店の売場面積の市区町村ランキング",
       "href": "/municipalities/ranking/drug-cosmetics-store-floor-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:drug-cosmetics-store-sales",
@@ -1255,7 +1255,7 @@
       "key": "drug-cosmetics-store-sales",
       "title": "ドラッグストア・薬店・化粧品店の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/drug-cosmetics-store-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:drug-cosmetics-store-workers",
@@ -1263,7 +1263,7 @@
       "key": "drug-cosmetics-store-workers",
       "title": "ドラッグストア・薬店・化粧品店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/drug-cosmetics-store-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:drugstore-employee-count",
@@ -1303,7 +1303,7 @@
       "key": "dual-income-households",
       "title": "共働き世帯数の市区町村ランキング",
       "href": "/municipalities/ranking/dual-income-households",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dvd-recorder-price",
@@ -1455,7 +1455,7 @@
       "key": "dwellings-facing-road-2-4m",
       "title": "敷地が幅員2～4ｍ未満の道路に接している住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-facing-road-2-4m",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-facing-road-4-6m",
@@ -1463,7 +1463,7 @@
       "key": "dwellings-facing-road-4-6m",
       "title": "敷地が幅員4～6ｍ未満の道路に接している住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-facing-road-4-6m",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-facing-road-6-10m",
@@ -1471,7 +1471,7 @@
       "key": "dwellings-facing-road-6-10m",
       "title": "敷地が幅員6～10ｍ未満の道路に接している住宅数の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-facing-road-6-10m",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-nearest-elderly-day-service-1000-2000m",
@@ -1645,49 +1645,49 @@
       "id": "municipality-ranking:dwellings-with-elderly-equipment-bathroom-heater-dryer",
       "kind": "municipality-ranking",
       "key": "dwellings-with-elderly-equipment-bathroom-heater-dryer",
-      "title": "高齢者等用設備住宅数の市区町村ランキング",
+      "title": "高齢者等用設備住宅数（浴室暖房乾燥機）の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-elderly-equipment-bathroom-heater-dryer",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-with-elderly-equipment-handrail",
       "kind": "municipality-ranking",
       "key": "dwellings-with-elderly-equipment-handrail",
-      "title": "高齢者等用設備住宅数の市区町村ランキング",
+      "title": "高齢者等用設備住宅数（手すりがある）の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-elderly-equipment-handrail",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-with-elderly-equipment-low-bathtub",
       "kind": "municipality-ranking",
       "key": "dwellings-with-elderly-equipment-low-bathtub",
-      "title": "高齢者等用設備住宅数の市区町村ランキング",
+      "title": "高齢者等用設備住宅数（またぎやすい高さの浴槽）の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-elderly-equipment-low-bathtub",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-with-elderly-equipment-step-free-interior",
       "kind": "municipality-ranking",
       "key": "dwellings-with-elderly-equipment-step-free-interior",
-      "title": "高齢者等用設備住宅数の市区町村ランキング",
+      "title": "高齢者等用設備住宅数（段差のない屋内）の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-elderly-equipment-step-free-interior",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
       "kind": "municipality-ranking",
       "key": "dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
-      "title": "高齢者等用設備住宅数の市区町村ランキング",
+      "title": "高齢者等用設備住宅数（廊下など車いすで通行可能な幅）の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-elderly-equipment-wheelchair-accessible-corridor",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
       "kind": "municipality-ranking",
       "key": "dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
-      "title": "高齢者等用設備住宅数の市区町村ランキング",
+      "title": "高齢者等用設備住宅数（道路から玄関まで車いすで通行可能）の市区町村ランキング",
       "href": "/municipalities/ranking/dwellings-with-elderly-equipment-wheelchair-accessible-entrance",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dwellings-with-fire-detection",
@@ -1711,7 +1711,7 @@
       "key": "dye-pigment-wholesale-goods-seller-count",
       "title": "染料・顔料を扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/dye-pigment-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:dyeing-factory-establishments",

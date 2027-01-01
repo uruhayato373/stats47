@@ -20,12 +20,12 @@ export const foreignPopulationIndonesia: MetricConfig = {
   },
   "citySource": {
     "kind": "estat",
-    "statsDataId": "0004066298",
+    "statsDataId": "0004066049",
     "cdCat01": "0",
     "cdCat02": "105",
     "cdTab": "2025_01",
     "displayName": "国勢調査",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0004066298"
+    "url": "https://www.e-stat.go.jp/dbview?sid=0004066049"
   },
   "supplementalSources": [
     {
@@ -126,12 +126,12 @@ export const foreignPopulationIndonesia: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004066304",
+        "statsDataId": "0004066049",
         "cdCat01": "0",
         "cdCat02": "105",
-        "cdCat03": "00",
+        "cdTab": "2025_01",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004066304"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004066049"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)",
       "entities": [

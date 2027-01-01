@@ -24,7 +24,8 @@
         "households",
         "moving-in-excess-rate",
         "census-population-change-rate-5y",
-        "census-population-change-5y"
+        "census-population-change-5y",
+        "projected-population-index-2050-city"
       ],
       "defaultMetricKey": "total-population",
       "entityPolicyKey": "standard-municipality-v1",
@@ -41,7 +42,8 @@
         "single-mother-households",
         "single-father-households",
         "elderly-couple-only-household-ratio",
-        "single-person-household-old-population-ratio"
+        "single-person-household-old-population-ratio",
+        "single-person-household-ratio"
       ],
       "defaultMetricKey": "households",
       "entityPolicyKey": "standard-municipality-v1",
@@ -84,7 +86,9 @@
         "births",
         "death-count",
         "marriages",
-        "divorces"
+        "divorces",
+        "crude-birth-rate-city",
+        "crude-death-rate-city"
       ],
       "defaultMetricKey": "births",
       "entityPolicyKey": "standard-municipality-v1",
@@ -110,7 +114,8 @@
         "densely-inhabited-district-population-density",
         "densely-populated-area",
         "densely-populated-area-change-rate",
-        "urban-planning-area"
+        "urban-planning-area",
+        "population-density-per-km2-total-area"
       ],
       "defaultMetricKey": "densely-inhabited-district-population",
       "entityPolicyKey": "standard-municipality-v1",
@@ -139,7 +144,11 @@
         "welfare-expense-municipal",
         "standard-financial-scale-municipal",
         "furusato-donation-amount-city",
-        "furusato-tax-deduction-city"
+        "furusato-tax-deduction-city",
+        "own-source-revenue-ratio-municipal",
+        "local-allocation-tax-ratio-municipal",
+        "public-assistance-expense-ratio-municipal",
+        "local-bond-balance-per-capita-municipal"
       ],
       "defaultMetricKey": "fiscal-strength-index",
       "entityPolicyKey": "standard-municipality-v1",
@@ -226,7 +235,8 @@
         "intellectual-disability-support-facility-residents",
         "physical-disability-rehabilitation-facility-capacity",
         "physical-disability-rehabilitation-facility-residents",
-        "national-health-insurance-benefits"
+        "national-health-insurance-benefits",
+        "physicians-in-medical-facilities-per-100k-city"
       ],
       "defaultMetricKey": "general-hospital-count",
       "entityPolicyKey": "standard-municipality-v1",
@@ -247,7 +257,10 @@
         "high-school-count-per-100km2-habitable",
         "integrated-kindergarten-enrollment",
         "library-count-per-million",
-        "public-hall-count-per-million"
+        "public-hall-count-per-million",
+        "elementary-school-students-per-school-city",
+        "junior-high-school-students-per-school-city",
+        "final-education-university-graduate-school-ratio"
       ],
       "defaultMetricKey": "elementary-school-count",
       "entityPolicyKey": "standard-municipality-v1",
@@ -449,7 +462,8 @@
         "nhi-insured-persons",
         "protective-facility-count",
         "other-social-welfare-facility-count",
-        "medical-facility-within-500m-household-ratio"
+        "medical-facility-within-500m-household-ratio",
+        "physicians-in-medical-facilities-per-100k-city"
       ]
     },
     "labor-mobility": {

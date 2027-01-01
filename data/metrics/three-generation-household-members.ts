@@ -38,11 +38,12 @@ export const threeGenerationHouseholdMembers: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004066349",
+        "statsDataId": "0004066060",
+        "cdTab": "2025_23",
         "cdCat01": "R1",
-        "cdTab": "2025_27",
+        "cdCat02": "0",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004066349"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0004066060"
       },
       "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
     },

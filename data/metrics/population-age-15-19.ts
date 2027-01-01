@@ -229,13 +229,13 @@ export const populationAge1519: MetricConfig = {
       ],
       "source": {
         "kind": "estat",
-        "statsDataId": "0004019440",
-        "cdCat01": "0",
-        "cdCat02": "0",
-        "cdCat03": "01",
-        "cdTab": "2020_01",
+        "statsDataId": "0003169840",
+        "cdTab": "020",
+        "cdCat01": "00010",
+        "cdCat02": "1210",
+        "cdCat03": "0000",
         "displayName": "国勢調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004019440"
+        "url": "https://www.e-stat.go.jp/dbview?sid=0003169840"
       },
       "reason": "市区町村の値は年ごとに別の表で公表される",
       "entities": [

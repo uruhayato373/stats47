@@ -5309,12 +5309,12 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019720",
+          "statsDataId": "0003169840",
           "filters": {
-            "cdTab": "2020_01",
-            "cdCat01": "001",
-            "cdCat02": "0",
-            "cdCat03": "R1"
+            "cdTab": "020",
+            "cdCat01": "00020",
+            "cdCat02": "1520",
+            "cdCat03": "0000"
           },
           "years": [
             2015
@@ -5398,11 +5398,11 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019720",
-                "cdCat01": "001",
-                "cdCat02": "0",
-                "cdCat03": "R1",
-                "cdTab": "2020_01"
+                "statsDataId": "0003169840",
+                "cdCat01": "00020",
+                "cdCat02": "1520",
+                "cdCat03": "0000",
+                "cdTab": "020"
               }
             },
             {
@@ -5476,7 +5476,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9ce59cf238b42ea1"
+        "configHash": "ca0893be74b4faa5"
       },
       "dependencies": [],
       "normalizationDependencies": [],

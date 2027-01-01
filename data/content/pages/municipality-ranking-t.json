@@ -7,15 +7,15 @@
       "key": "table-rice-farm-entity-count",
       "title": "米を作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/table-rice-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tablet-ownership-multi-person-households-per-1000",
       "kind": "municipality-ranking",
       "key": "tablet-ownership-multi-person-households-per-1000",
-      "title": "タブレット端末所有数量の市区町村ランキング",
+      "title": "タブレット端末所有数量（千世帯当たり）の市区町村ランキング",
       "href": "/municipalities/ranking/tablet-ownership-multi-person-households-per-1000",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tablet-ownership-two-or-more-person-households",
@@ -63,7 +63,7 @@
       "key": "taro-growing-farm-entity-count",
       "title": "さといもを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/taro-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:taro-harvest-volume",
@@ -71,7 +71,7 @@
       "key": "taro-harvest-volume",
       "title": "さといもの収穫量の市区町村ランキング",
       "href": "/municipalities/ranking/taro-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:taro-planted-area",
@@ -79,7 +79,7 @@
       "key": "taro-planted-area",
       "title": "さといもの作付面積の市区町村ランキング",
       "href": "/municipalities/ranking/taro-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:taro-shipment-volume",
@@ -87,7 +87,7 @@
       "key": "taro-shipment-volume",
       "title": "さといもの出荷量の市区町村ランキング",
       "href": "/municipalities/ranking/taro-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tatami-daily-goods-maker-establishments",
@@ -199,7 +199,7 @@
       "key": "tax-accountant-office-establishments-census",
       "title": "税理士事務所の数の市区町村ランキング",
       "href": "/municipalities/ranking/tax-accountant-office-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tax-accountant-office-workers",
@@ -207,7 +207,7 @@
       "key": "tax-accountant-office-workers",
       "title": "税理士事務所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/tax-accountant-office-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:taxable-income-total",
@@ -279,7 +279,7 @@
       "key": "tea-farm-entity-count",
       "title": "茶を栽培する農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/tea-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tea-leaves-coffee-beans-retail-item-sales",
@@ -301,41 +301,41 @@
       "id": "municipality-ranking:teacher-administrative-computer-provision-rate-all",
       "kind": "municipality-ranking",
       "key": "teacher-administrative-computer-provision-rate-all",
-      "title": "教員の校務用コンピュータ整備率の市区町村ランキング",
+      "title": "教員の校務用コンピュータ整備率（全学校種）の市区町村ランキング",
       "href": "/municipalities/ranking/teacher-administrative-computer-provision-rate-all",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:teacher-administrative-computer-provision-rate-elementary",
       "kind": "municipality-ranking",
       "key": "teacher-administrative-computer-provision-rate-elementary",
-      "title": "教員の校務用コンピュータ整備率の市区町村ランキング",
+      "title": "教員の校務用コンピュータ整備率（小学校）の市区町村ランキング",
       "href": "/municipalities/ranking/teacher-administrative-computer-provision-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:teacher-administrative-computer-provision-rate-high-school",
       "kind": "municipality-ranking",
       "key": "teacher-administrative-computer-provision-rate-high-school",
-      "title": "教員の校務用コンピュータ整備率の市区町村ランキング",
+      "title": "教員の校務用コンピュータ整備率（高等学校）の市区町村ランキング",
       "href": "/municipalities/ranking/teacher-administrative-computer-provision-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:teacher-administrative-computer-provision-rate-junior-high",
       "kind": "municipality-ranking",
       "key": "teacher-administrative-computer-provision-rate-junior-high",
-      "title": "教員の校務用コンピュータ整備率の市区町村ランキング",
+      "title": "教員の校務用コンピュータ整備率（中学校）の市区町村ランキング",
       "href": "/municipalities/ranking/teacher-administrative-computer-provision-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:teacher-administrative-computer-provision-rate-special-needs",
       "kind": "municipality-ranking",
       "key": "teacher-administrative-computer-provision-rate-special-needs",
-      "title": "教員の校務用コンピュータ整備率の市区町村ランキング",
+      "title": "教員の校務用コンピュータ整備率（特別支援学校）の市区町村ランキング",
       "href": "/municipalities/ranking/teacher-administrative-computer-provision-rate-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:technical-service-employee-count",
@@ -407,7 +407,7 @@
       "key": "television-ownership-per-1000-households",
       "title": "1000世帯当たりのテレビの保有台数の市区町村ランキング",
       "href": "/municipalities/ranking/television-ownership-per-1000-households",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:temporary-occupant-dwellings",
@@ -423,7 +423,7 @@
       "key": "tennis-court-business-establishments-census",
       "title": "民営のテニス場の数の市区町村ランキング",
       "href": "/municipalities/ranking/tennis-court-business-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tennis-court-business-workers",
@@ -431,7 +431,7 @@
       "key": "tennis-court-business-workers",
       "title": "民営のテニス場で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/tennis-court-business-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tertiary-industry-employees-economic-census-basic",
@@ -487,7 +487,7 @@
       "key": "textile-apparel-wholesale-group-establishments",
       "title": "繊維・衣服の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-apparel-wholesale-group-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-apparel-wholesale-group-sales",
@@ -495,7 +495,7 @@
       "key": "textile-apparel-wholesale-group-sales",
       "title": "繊維・衣服の卸売の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/textile-apparel-wholesale-group-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-apparel-wholesale-group-workers",
@@ -503,7 +503,7 @@
       "key": "textile-apparel-wholesale-group-workers",
       "title": "繊維・衣服の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-apparel-wholesale-group-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-machinery-manufacturing-employee-count",
@@ -519,7 +519,7 @@
       "key": "textile-machinery-manufacturing-establishment-count",
       "title": "繊維機械製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-machinery-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-machinery-wholesale-goods-seller-count",
@@ -527,7 +527,7 @@
       "key": "textile-machinery-wholesale-goods-seller-count",
       "title": "紡績機や織機などの繊維機械を扱う卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-machinery-wholesale-goods-seller-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-material-wholesale-establishments",
@@ -535,7 +535,7 @@
       "key": "textile-material-wholesale-establishments",
       "title": "繊維品（衣服を除く）の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-material-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-material-wholesale-sales",
@@ -543,7 +543,7 @@
       "key": "textile-material-wholesale-sales",
       "title": "繊維品（衣服を除く）の卸売の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/textile-material-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:textile-material-wholesale-workers",
@@ -551,7 +551,7 @@
       "key": "textile-material-wholesale-workers",
       "title": "繊維品（衣服を除く）の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/textile-material-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:three-generation-household-members",
@@ -599,7 +599,7 @@
       "key": "tin-can-plated-product-manufacturing-establishment-count",
       "title": "ブリキ缶などめっき板製品の製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/tin-can-plated-product-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:tobacco-retail-item-sales",
@@ -663,7 +663,7 @@
       "key": "tomato-growing-farm-entity-count",
       "title": "トマトを作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/tomato-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:top-buyer-food-industry-share",
@@ -671,7 +671,7 @@
       "key": "top-buyer-food-industry-share",
       "title": "食品メーカーや外食店が一番の出荷先の経営体の割合の市区町村ランキング",
       "href": "/municipalities/ranking/top-buyer-food-industry-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:top-buyer-other-collector-share",
@@ -679,7 +679,7 @@
       "key": "top-buyer-other-collector-share",
       "title": "農協以外の集出荷団体が一番の出荷先の経営体の割合の市区町村ランキング",
       "href": "/municipalities/ranking/top-buyer-other-collector-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:top-buyer-retailer-share",
@@ -687,7 +687,7 @@
       "key": "top-buyer-retailer-share",
       "title": "小売業者が一番の出荷先の農業経営体の割合の市区町村ランキング",
       "href": "/municipalities/ranking/top-buyer-retailer-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:top-buyer-wholesale-market-share",
@@ -695,7 +695,7 @@
       "key": "top-buyer-wholesale-market-share",
       "title": "卸売市場が一番の出荷先の農業経営体の割合の市区町村ランキング",
       "href": "/municipalities/ranking/top-buyer-wholesale-market-share",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:total-area-excluding-northern-territories-and-takeshima",
@@ -839,7 +839,7 @@
       "key": "traffic-accident-death-by-age",
       "title": "路上交通事故死亡数（傷害発生地・性年齢総数）の市区町村ランキング",
       "href": "/municipalities/ranking/traffic-accident-death-by-age",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:traffic-accident-per-100k",
@@ -863,7 +863,7 @@
       "key": "train-driver-count",
       "title": "鉄道の運転士の人数の市区町村ランキング",
       "href": "/municipalities/ranking/train-driver-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:training-wear-price",
@@ -903,7 +903,7 @@
       "key": "transport-cleaning-packing-workers-from2010",
       "title": "運搬・清掃・包装等従事者数の市区町村ランキング",
       "href": "/municipalities/ranking/transport-cleaning-packing-workers-from2010",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:transport-communication-expenditure-all-households",
@@ -967,7 +967,7 @@
       "key": "transport-facility-provider-establishment-count",
       "title": "有料道路・ターミナルなど運輸施設の運営業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/transport-facility-provider-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:transport-machine-operation-worker-rate",
@@ -975,7 +975,7 @@
       "key": "transport-machine-operation-worker-rate",
       "title": "輸送・機械運転の仕事に就く人の割合の市区町村ランキング",
       "href": "/municipalities/ranking/transport-machine-operation-worker-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:transport-machine-operation-workers-from2010",
@@ -983,7 +983,7 @@
       "key": "transport-machine-operation-workers-from2010",
       "title": "輸送・機械運転従事者数の市区町村ランキング",
       "href": "/municipalities/ranking/transport-machine-operation-workers-from2010",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:transport-operation-worker-average-age",
@@ -999,7 +999,7 @@
       "key": "transport-postal-clerk-count",
       "title": "運輸・郵便の事務員の人数の市区町村ランキング",
       "href": "/municipalities/ranking/transport-postal-clerk-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:transport-postal-employed-ratio",
@@ -1167,7 +1167,7 @@
       "key": "two-row-barley-harvest-volume",
       "title": "二条大麦の収穫量の市区町村ランキング",
       "href": "/municipalities/ranking/two-row-barley-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:two-row-barley-planted-area",
@@ -1175,7 +1175,7 @@
       "key": "two-row-barley-planted-area",
       "title": "二条大麦の作付面積の市区町村ランキング",
       "href": "/municipalities/ranking/two-row-barley-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:two-row-barley-yield-per-10a",
@@ -1183,7 +1183,7 @@
       "key": "two-row-barley-yield-per-10a",
       "title": "二条大麦の10a当たり収量の市区町村ランキング",
       "href": "/municipalities/ranking/two-row-barley-yield-per-10a",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:two-rowed-barley-farm-entity-count",
@@ -1191,7 +1191,7 @@
       "key": "two-rowed-barley-farm-entity-count",
       "title": "二条大麦を作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/two-rowed-barley-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:two-wheeled-light-vehicle-count",

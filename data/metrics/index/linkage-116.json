@@ -12535,12 +12535,12 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019440",
+          "statsDataId": "0003169840",
           "filters": {
-            "cdTab": "2020_01",
-            "cdCat01": "0",
-            "cdCat02": "2",
-            "cdCat03": "14"
+            "cdTab": "020",
+            "cdCat01": "00010",
+            "cdCat02": "1340",
+            "cdCat03": "0020"
           },
           "years": [
             2015
@@ -12610,11 +12610,11 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019440",
-                "cdCat01": "0",
-                "cdCat02": "2",
-                "cdCat03": "14",
-                "cdTab": "2020_01"
+                "statsDataId": "0003169840",
+                "cdCat01": "00010",
+                "cdCat02": "1340",
+                "cdCat03": "0020",
+                "cdTab": "020"
               },
               "entities": [
                 "city"
@@ -12653,7 +12653,7 @@
           ]
         },
         "derived": true,
-        "configHash": "9da2b36e5071750d"
+        "configHash": "e4c8cd6f852258b8"
       },
       "dependencies": [],
       "normalizationDependencies": [],

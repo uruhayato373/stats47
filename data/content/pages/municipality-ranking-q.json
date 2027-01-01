@@ -15,7 +15,7 @@
       "key": "quarrying-gravel-establishment-count",
       "title": "採石業・砂・砂利・玉石採取業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/quarrying-gravel-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:quasi-household-members",
@@ -31,15 +31,7 @@
       "key": "quasi-household-members-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の準世帯人員の市区町村ランキング",
       "href": "/municipalities/ranking/quasi-household-members-in-non-dwelling-building",
-      "published": false
-    },
-    {
-      "id": "municipality-ranking:quasi-household-members-sharing-dwelling",
-      "kind": "municipality-ranking",
-      "key": "quasi-household-members-sharing-dwelling",
-      "title": "住宅に同居の準世帯人員の市区町村ランキング",
-      "href": "/municipalities/ranking/quasi-household-members-sharing-dwelling",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:quasi-households",
@@ -55,7 +47,7 @@
       "key": "quasi-households-in-non-dwelling-building",
       "title": "住宅以外の建物に居住の準世帯数の市区町村ランキング",
       "href": "/municipalities/ranking/quasi-households-in-non-dwelling-building",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:quasi-households-sharing-dwelling",
@@ -63,7 +55,7 @@
       "key": "quasi-households-sharing-dwelling",
       "title": "住宅に同居の準世帯数の市区町村ランキング",
       "href": "/municipalities/ranking/quasi-households-sharing-dwelling",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:quasi-industrial-district-area",

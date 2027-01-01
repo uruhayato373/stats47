@@ -3924,6 +3924,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:population-dynamics",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:crude-birth-rate-city",
           "kind": "ranking"
         }
@@ -13140,12 +13144,12 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019440",
+          "statsDataId": "0003169840",
           "filters": {
-            "cdTab": "2020_01",
-            "cdCat01": "0",
-            "cdCat02": "1",
-            "cdCat03": "14"
+            "cdTab": "020",
+            "cdCat01": "00010",
+            "cdCat02": "1340",
+            "cdCat03": "0010"
           },
           "years": [
             2015
@@ -13215,11 +13219,11 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019440",
-                "cdCat01": "0",
-                "cdCat02": "1",
-                "cdCat03": "14",
-                "cdTab": "2020_01"
+                "statsDataId": "0003169840",
+                "cdCat01": "00010",
+                "cdCat02": "1340",
+                "cdCat03": "0010",
+                "cdTab": "020"
               },
               "entities": [
                 "city"
@@ -13258,7 +13262,7 @@
           ]
         },
         "derived": true,
-        "configHash": "65db0e53c57e50d6"
+        "configHash": "996429f633916771"
       },
       "dependencies": [],
       "normalizationDependencies": [],

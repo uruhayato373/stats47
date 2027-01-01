@@ -275,6 +275,7 @@ updated: 2026-12-15
 - **観測 (2026-12-31)** 2026-12-31 publish-ai-content.yml に、消去の後にページを1回ずつ開いて保存版を作り直す工程と、31分後の2回目の消去を足した (未送信・実際の公開では未確認)。拠点の控え (regional-cache.js) は、保存版の置き場に新しい版があるときだけ入れ替わる実装なので、消すだけでは旧版が残りうる。[仮説] 残る12ページもこれが理由。次に解説を公開したとき、ログの rerender 行が MISS になり、公開したページに「データの考察」が出るかで確かめる
 - **観測 (2026-12-31)** 2026-12-31 e-Stat の7指標 (acupuncturist-rate・judo-therapist-rate・designated-difficult-disease・dog-registration-count・manufacturing-gross-value-added・manufacturing-value-added-ratio・sixth-industry-agriculture-sales) は R2 へ書かずに止めた。新しい年の定義は develop だけにあり、規約 (metric-config-standards.md の取り込みの5段) は値のある指標を develop のコードで取り直すことを禁じている。待っているのは承認ではなく main への反映で、反映後に deploy-workers.yml の ingest-changed-metrics が取り込む。npm run data:check は7件とも合格 (各47県、製造業2件は市区町村1,897も)、反映の差分の対象と設定の記録の違いも7件とも該当。反映後に観測値とページの年を確かめ、年が変わって隠れる解説を作り直す
 - **観測 (2027-01-01)** 2027-01-01 取得元と年がともに同じ公開中の指標が3組ある: retail-store-count と -alt、welfare-expenditure と welfare-expenses-prefecture、convenience-store-sales と -monthly。片方へ転送してまとめる (転送先と、参照している記事・テーマの差し替えが要る)
+- **観測 (2027-01-01)** 2027-01-01 e-Stat が市区町村でも集計している表 (getStatsList collectArea=3、4,151表) を使いながら、市区町村の値を宣言していない県の指標が1,348件ある (工業統計350・就業構造基本調査289・国勢調査211・人口動態110・住宅・土地統計92・経済構造実態調査89・経済センサス100 など)。値のある市区町村が少ない抽出調査や細かい業種が多いとみられるが、件数は表ごとに未確認。市区町村の公開の目安 (値150以上・種類25以上) を県と同じように外すかは、オーナーの判断が要る
 
 ### [SNS-MOTION-47-01] 予約した「高校卒業後」47本に県別ページの数字を合わせ、「年代の流れ」47本を作り直す
 タグ: [コンテンツ品質] [種類:改善] [実行:対話] [起票:2026-12-29] [期日:2027-02-26] [領域:チャネル]

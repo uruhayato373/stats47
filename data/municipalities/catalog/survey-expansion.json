@@ -1346,8 +1346,7 @@
       ]
     },
     "area-table-sets-2026-12-31": {
-      "status": "candidate",
-      "reason": "市区町村の値 (cities.json) の取り込みを待っている",
+      "status": "published",
       "metricKeys": [
         "adzuki-bean-farm-entity-count",
         "agricultural-management-entity-count",
@@ -1865,8 +1864,7 @@
       ]
     },
     "same-table-2027-01-01": {
-      "status": "candidate",
-      "reason": "県の値と同じ表、または同じ調査の市区町村の表に、市区町村の値がある指標。試しの取り込みで全件の取得と形の検査を通した。",
+      "status": "published",
       "metricKeys": [
         "abacus-school-establishments",
         "abacus-school-workers",
@@ -2601,7 +2599,6 @@
         "public-race-track-establishment-count",
         "quarrying-gravel-establishment-count",
         "quasi-household-members-in-non-dwelling-building",
-        "quasi-household-members-sharing-dwelling",
         "quasi-households-in-non-dwelling-building",
         "quasi-households-sharing-dwelling",
         "railway-vehicle-manufacturing-establishment-count",
@@ -2803,10 +2800,31 @@
       ]
     }
   },
-  "candidateKeys": {},
+  "candidateKeys": {
+    "mobile-phone-ownership-multi-person-households-per-1000": "市区町村の値が feature-phone-ownership-two-or-more-person-households と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "health-checkup-recipients": "市区町村の値が health-checkup-recipients-lifestyle-diseases と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "microwave-ownership-two-or-more-person-households": "市区町村の値が microwave-ownership-multi-person-households-per-1000 と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "piano-ownership-two-or-more-person-households": "市区町村の値が piano-ownership-multi-person-households-per-1000 と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "room-air-conditioner-ownership-two-or-more-person-households": "市区町村の値が room-aircon-ownership-multi-person-households-per-1000 と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "smartphone-ownership-two-or-more-person-households": "市区町村の値が smartphone-ownership-multi-person-households-per-1000 と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "tablet-ownership-two-or-more-person-households": "市区町村の値が tablet-ownership-multi-person-households-per-1000 と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "single-household-members-with-65plus": "市区町村の値が single-households-with-65plus と全件同じ (同じ表の同じ項目)。市区町村のランキングはそちらだけを公開する (2027-01-01 に R2 の値で照合)",
+    "employed-persons-construction-from2010": "市区町村の値が construction-employed-residents と同じ表の同じ項目。市区町村のランキングはそちらだけを公開する"
+  },
   "positiveOnlyKeys": [
+    "built-for-sale-condominium-housing-starts",
+    "classroom-wireless-lan-coverage-rate-high-school",
+    "digital-textbook-deployment-rate-high-school",
+    "digital-textbook-deployment-rate-special-needs",
+    "egg-agricultural-output-value",
+    "egg-share-of-agricultural-output",
+    "industrial-crop-share-of-agricultural-output",
+    "integrated-school-affairs-system-rate-junior-high",
     "prefab-built-for-sale-housing-starts",
     "prefab-rc-housing-starts",
+    "processed-farm-product-share-of-agricultural-output",
+    "pulse-share-of-agricultural-output",
+    "school-cio-appointment-rate-high-school",
     "two-by-four-apartment-housing-starts"
   ]
 }

@@ -12543,15 +12543,6 @@
           "filters": {
             "cdCat01": "H3321"
           }
-        },
-        {
-          "role": "city",
-          "statsDataId": "0003355449",
-          "filters": {
-            "cdTab": "12-2018",
-            "cdCat01": "0",
-            "cdCat02": "202"
-          }
         }
       ],
       "recipe": {
@@ -12569,10 +12560,6 @@
         "total-population"
       ],
       "consumers": [
-        {
-          "pageId": "municipality-ranking:quasi-household-members-sharing-dwelling",
-          "kind": "municipality-ranking"
-        },
         {
           "pageId": "ranking:quasi-household-members-sharing-dwelling",
           "kind": "ranking"

@@ -107,7 +107,8 @@ describe('municipality geo scope and catalog', () => {
     // 2026-12-24: ふるさと納税 2・米 3・居住期間と転入 4・田の面積・標準財政規模・着工床面積・1事業所あたり出荷額・通勤 60 分以上を R2 に取り込んで公開 (731 → 745)。
     // 2026-12-25: 国外からの転入・国外への転出 4 と年齢別の転入超過数 6 を R2 に取り込み、原表と照合して公開 (745 → 755)。
     // 2027-01-01: 県と同じ表に市区町村の値がある 1,340 件を R2 に取り込み、cities.json が全件あることと値の数・種類を確かめて公開 (755 → 2,095)。
-    expect(KNOWN_MUNICIPALITY_RANKING_KEYS.size).toBe(2095);
+    // 2027-01-01: 農林業センサス・作物統計など市区町村の表から 513 件、経済センサスの小分類などから 932 件、12-26 に値を確かめた国勢調査・地方財政などの 13 件を R2 に取り込んで公開。同じ値になる 9 件と、世帯数の表しか無い 1 件は外した (2,095 → 3,543)。
+    expect(KNOWN_MUNICIPALITY_RANKING_KEYS.size).toBe(3543);
     for (const key of [
       'manufacturing-gross-value-added',
       'manufacturing-value-added-ratio',
@@ -194,7 +195,20 @@ describe('municipality geo scope and catalog', () => {
       if (source) keysBySource.set(source, [...(keysBySource.get(source) ?? []), metricKey]);
     }
     expect(keysBySource.size).toBeGreaterThan(0);
-    expect([...keysBySource.values()].filter((keys) => keys.length > 1)).toEqual([]);
+    // 死因の分類が 2017 年に変わり、同じ表を前後で分けた組 (asthma-death-count など) は、年が重ならないので同じ値にならない
+    const yearsOf = (key: string): readonly number[] | null => {
+      const { years } = METRICS_REGISTRY[key].years as { years?: readonly number[] };
+      return years ?? null;
+    };
+    const overlaps = (a: string, b: string) => {
+      const [left, right] = [yearsOf(a), yearsOf(b)];
+      return !left || !right || left.some((year) => right.includes(year));
+    };
+    expect(
+      [...keysBySource.values()].filter((keys) =>
+        keys.some((a, i) => keys.slice(i + 1).some((b) => overlaps(a, b)))
+      )
+    ).toEqual([]);
   });
 
   it('published city metricだけをmunicipality known集合へ導出する', () => {

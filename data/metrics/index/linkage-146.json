@@ -8954,6 +8954,10 @@
           "kind": "municipality-ranking"
         },
         {
+          "pageId": "municipality-theme:education-culture",
+          "kind": "municipality-theme"
+        },
+        {
           "pageId": "ranking:junior-high-school-students-per-school-city",
           "kind": "ranking"
         }
@@ -9656,6 +9660,10 @@
         {
           "pageId": "municipality-ranking:local-allocation-tax-ratio-municipal",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:local-finance",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:local-allocation-tax-ratio-municipal",

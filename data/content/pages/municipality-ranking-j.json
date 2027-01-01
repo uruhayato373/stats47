@@ -7,7 +7,7 @@
       "key": "japanese-apricot-cultivated-area-census",
       "title": "うめの栽培面積の市区町村ランキング",
       "href": "/municipalities/ranking/japanese-apricot-cultivated-area-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:japanese-apricot-farm-entity-count",
@@ -15,7 +15,7 @@
       "key": "japanese-apricot-farm-entity-count",
       "title": "うめを栽培する農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/japanese-apricot-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:japanese-clothing-accessory-manufacturing-employee-count",
@@ -55,7 +55,7 @@
       "key": "japanese-pear-farm-entity-count",
       "title": "日本なしを栽培する農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/japanese-pear-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:japanese-plum-farm-entity-count",
@@ -63,7 +63,7 @@
       "key": "japanese-plum-farm-entity-count",
       "title": "すももを栽培する農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/japanese-plum-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:japanese-population",
@@ -95,7 +95,7 @@
       "key": "japanese-restaurant-establishments-census",
       "title": "日本料理店の数の市区町村ランキング",
       "href": "/municipalities/ranking/japanese-restaurant-establishments-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:japanese-restaurant-workers",
@@ -103,7 +103,7 @@
       "key": "japanese-restaurant-workers",
       "title": "日本料理店で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/japanese-restaurant-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:japanese-umbrella-price",
@@ -197,7 +197,7 @@
       "id": "municipality-ranking:junior-high-school-students-count",
       "kind": "municipality-ranking",
       "key": "junior-high-school-students-count",
-      "title": "中学校生徒数の市区町村ランキング",
+      "title": "中学校生徒数（総数）の市区町村ランキング",
       "href": "/municipalities/ranking/junior-high-school-students-count",
       "published": true
     },
@@ -205,9 +205,9 @@
       "id": "municipality-ranking:junior-high-school-students-per-school-city",
       "kind": "municipality-ranking",
       "key": "junior-high-school-students-per-school-city",
-      "title": "中学校生徒数の市区町村ランキング",
+      "title": "中学校生徒数（1校当たり）の市区町村ランキング",
       "href": "/municipalities/ranking/junior-high-school-students-per-school-city",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:junior-high-school-teachers",

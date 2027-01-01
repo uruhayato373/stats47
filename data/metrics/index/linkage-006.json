@@ -1798,12 +1798,11 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019448",
+          "statsDataId": "0003175084",
           "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "D",
-            "cdCat02": "0",
-            "cdCat03": "0"
+            "cdTab": "1",
+            "cdCat01": "0000",
+            "cdCat05": "0160"
           },
           "years": [
             2015
@@ -1907,12 +1906,11 @@
         },
         {
           "role": "supplemental",
-          "statsDataId": "0004019449",
+          "statsDataId": "0003175084",
           "filters": {
-            "cdTab": "2020_05",
-            "cdCat01": "D",
-            "cdCat02": "0",
-            "cdCat03": "0"
+            "cdTab": "1",
+            "cdCat01": "0000",
+            "cdCat05": "0160"
           },
           "years": [
             2015
@@ -1949,11 +1947,10 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019448",
-                "cdCat01": "D",
-                "cdCat02": "0",
-                "cdCat03": "0",
-                "cdTab": "2020_05"
+                "statsDataId": "0003175084",
+                "cdCat01": "0000",
+                "cdCat05": "0160",
+                "cdTab": "1"
               },
               "entities": [
                 "prefecture"
@@ -2074,11 +2071,10 @@
                 2015
               ],
               "estatParams": {
-                "statsDataId": "0004019449",
-                "cdCat01": "D",
-                "cdCat02": "0",
-                "cdCat03": "0",
-                "cdTab": "2020_05"
+                "statsDataId": "0003175084",
+                "cdCat01": "0000",
+                "cdCat05": "0160",
+                "cdTab": "1"
               },
               "entities": [
                 "city"
@@ -2102,7 +2098,7 @@
           ]
         },
         "derived": true,
-        "configHash": "21949a8ca1b4caa7"
+        "configHash": "2220560917bfcc12"
       },
       "dependencies": [],
       "normalizationDependencies": [],
@@ -12343,6 +12339,10 @@
         {
           "pageId": "municipality-ranking:physicians-in-medical-facilities-per-100k-city",
           "kind": "municipality-ranking"
+        },
+        {
+          "pageId": "municipality-theme:healthcare",
+          "kind": "municipality-theme"
         },
         {
           "pageId": "ranking:physicians-in-medical-facilities-per-100k-city",

@@ -23,7 +23,7 @@
       "key": "ice-manufacturing-establishment-count",
       "title": "製氷業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/ice-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:ih-cooking-heater-household-ownership-rate",
@@ -31,7 +31,7 @@
       "key": "ih-cooking-heater-household-ownership-rate",
       "title": "IHクッキングヒーターの普及率の市区町村ランキング",
       "href": "/municipalities/ranking/ih-cooking-heater-household-ownership-rate",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:ikebana-tea-school-establishments",
@@ -39,7 +39,7 @@
       "key": "ikebana-tea-school-establishments",
       "title": "生け花・茶道の教室の数の市区町村ランキング",
       "href": "/municipalities/ranking/ikebana-tea-school-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:ikebana-tea-school-workers",
@@ -47,7 +47,7 @@
       "key": "ikebana-tea-school-workers",
       "title": "生け花・茶道の教室で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/ikebana-tea-school-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:imported-beef-loin-100g-price",
@@ -111,7 +111,7 @@
       "key": "industrial-crop-growing-farm-entity-count",
       "title": "工芸作物を作る農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-crop-growing-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-crop-main-farm-entity-count",
@@ -119,7 +119,7 @@
       "key": "industrial-crop-main-farm-entity-count",
       "title": "茶やさとうきびなどの工芸作物が稼ぎ頭の農業経営体の数の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-crop-main-farm-entity-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-crop-planted-area-census",
@@ -127,7 +127,7 @@
       "key": "industrial-crop-planted-area-census",
       "title": "工芸作物の作付面積の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-crop-planted-area-census",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-crop-share-of-agricultural-output",
@@ -135,7 +135,7 @@
       "key": "industrial-crop-share-of-agricultural-output",
       "title": "農業産出額に占める工芸農作物の割合の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-crop-share-of-agricultural-output",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-district-area",
@@ -191,7 +191,7 @@
       "key": "industrial-machinery-wholesale-establishments",
       "title": "産業機械の卸売事業所の数の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-machinery-wholesale-establishments",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-machinery-wholesale-sales",
@@ -199,7 +199,7 @@
       "key": "industrial-machinery-wholesale-sales",
       "title": "産業機械の卸売の年間販売額の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-machinery-wholesale-sales",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-machinery-wholesale-workers",
@@ -207,7 +207,7 @@
       "key": "industrial-machinery-wholesale-workers",
       "title": "産業機械の卸売事業所で働く人の数の市区町村ランキング",
       "href": "/municipalities/ranking/industrial-machinery-wholesale-workers",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:industrial-plastic-product-manufacturing-employee-count",
@@ -343,7 +343,7 @@
       "key": "inland-aquaculture-establishment-count",
       "title": "川・湖・池の養殖業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/inland-aquaculture-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:inland-water-transport-employee-count",
@@ -359,7 +359,7 @@
       "key": "inland-water-transport-establishment-count",
       "title": "港の中・川・湖の水運業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/inland-water-transport-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:inorganic-chemical-manufacturing-employee-count",
@@ -375,7 +375,7 @@
       "key": "inorganic-chemical-manufacturing-establishment-count",
       "title": "無機化学工業製品製造業の事業所数の市区町村ランキング",
       "href": "/municipalities/ranking/inorganic-chemical-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:inspection-service-employee-count",
@@ -541,41 +541,41 @@
       "id": "municipality-ranking:integrated-school-affairs-system-rate-all",
       "kind": "municipality-ranking",
       "key": "integrated-school-affairs-system-rate-all",
-      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "title": "統合型校務支援システムの割合（全学校種）の市区町村ランキング",
       "href": "/municipalities/ranking/integrated-school-affairs-system-rate-all",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:integrated-school-affairs-system-rate-elementary",
       "kind": "municipality-ranking",
       "key": "integrated-school-affairs-system-rate-elementary",
-      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "title": "統合型校務支援システムの割合（小学校）の市区町村ランキング",
       "href": "/municipalities/ranking/integrated-school-affairs-system-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:integrated-school-affairs-system-rate-high-school",
       "kind": "municipality-ranking",
       "key": "integrated-school-affairs-system-rate-high-school",
-      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "title": "統合型校務支援システムの割合（高等学校）の市区町村ランキング",
       "href": "/municipalities/ranking/integrated-school-affairs-system-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:integrated-school-affairs-system-rate-junior-high",
       "kind": "municipality-ranking",
       "key": "integrated-school-affairs-system-rate-junior-high",
-      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "title": "統合型校務支援システムの割合（中学校）の市区町村ランキング",
       "href": "/municipalities/ranking/integrated-school-affairs-system-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:integrated-school-affairs-system-rate-special-needs",
       "kind": "municipality-ranking",
       "key": "integrated-school-affairs-system-rate-special-needs",
-      "title": "統合型校務支援システムの割合の市区町村ランキング",
+      "title": "統合型校務支援システムの割合（特別支援学校）の市区町村ランキング",
       "href": "/municipalities/ranking/integrated-school-affairs-system-rate-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:intellectual-disability-support-facility-capacity",
@@ -605,121 +605,121 @@
       "id": "municipality-ranking:interactive-whiteboard-classroom-rate-all",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-classroom-rate-all",
-      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "title": "普通教室の電子黒板整備率（全学校種）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-all",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-classroom-rate-elementary",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-classroom-rate-elementary",
-      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "title": "普通教室の電子黒板整備率（小学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-classroom-rate-high-school",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-classroom-rate-high-school",
-      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "title": "普通教室の電子黒板整備率（高等学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-classroom-rate-junior-high",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-classroom-rate-junior-high",
-      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "title": "普通教室の電子黒板整備率（中学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-classroom-rate-special-needs",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-classroom-rate-special-needs",
-      "title": "普通教室の電子黒板整備率の市区町村ランキング",
+      "title": "普通教室の電子黒板整備率（特別支援学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-classroom-rate-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-all",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-equipped-school-rate-all",
-      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "title": "電子黒板のある学校の割合（全学校種）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-all",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-elementary",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-equipped-school-rate-elementary",
-      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "title": "電子黒板のある学校の割合（小学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-high-school",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-equipped-school-rate-high-school",
-      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "title": "電子黒板のある学校の割合（高等学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-junior-high",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-equipped-school-rate-junior-high",
-      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "title": "電子黒板のある学校の割合（中学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboard-equipped-school-rate-special-needs",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboard-equipped-school-rate-special-needs",
-      "title": "電子黒板のある学校の割合の市区町村ランキング",
+      "title": "電子黒板のある学校の割合（特別支援学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboard-equipped-school-rate-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboards-per-school-all",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboards-per-school-all",
-      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "title": "1学校当たりの電子黒板の整備台数（全学校種）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboards-per-school-all",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboards-per-school-elementary",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboards-per-school-elementary",
-      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "title": "1学校当たりの電子黒板の整備台数（小学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboards-per-school-elementary",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboards-per-school-high-school",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboards-per-school-high-school",
-      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "title": "1学校当たりの電子黒板の整備台数（高等学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboards-per-school-high-school",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboards-per-school-junior-high",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboards-per-school-junior-high",
-      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "title": "1学校当たりの電子黒板の整備台数（中学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboards-per-school-junior-high",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interactive-whiteboards-per-school-special-needs",
       "kind": "municipality-ranking",
       "key": "interactive-whiteboards-per-school-special-needs",
-      "title": "1学校当たりの電子黒板の整備台数の市区町村ランキング",
+      "title": "1学校当たりの電子黒板の整備台数（特別支援学校）の市区町村ランキング",
       "href": "/municipalities/ranking/interactive-whiteboards-per-school-special-needs",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:interest-tax-grant-municipal",
@@ -751,7 +751,7 @@
       "key": "intracerebral-hemorrhage-death-count",
       "title": "脳内出血による死亡者数の市区町村ランキング",
       "href": "/municipalities/ranking/intracerebral-hemorrhage-death-count",
-      "published": false
+      "published": true
     },
     {
       "id": "municipality-ranking:investment-expenditure-municipal",
