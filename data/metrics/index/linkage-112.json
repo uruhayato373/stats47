@@ -6462,7 +6462,7 @@
     },
     {
       "metricKey": "farmland-bank-lease-expiry-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-bank-lease-expiry-area",
       "title": "農地中間管理事業の貸し借りが期限で終わった面積",
       "sources": [
         {
@@ -9881,7 +9881,7 @@
     },
     {
       "metricKey": "kanoiwa-hakuto-peach-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:kanoiwa-hakuto-peach-cultivated-area",
       "title": "加納岩白桃(桃)の栽培面積",
       "sources": [
         {
@@ -17941,7 +17941,7 @@
     },
     {
       "metricKey": "vegetation-tall-grassland-share",
-      "pageId": null,
+      "pageId": "ranking:vegetation-tall-grassland-share",
       "title": "背の高い草原の割合",
       "sources": [
         {

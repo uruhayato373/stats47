@@ -4345,7 +4345,7 @@
     },
     {
       "metricKey": "factory-location-on-reclaimed-land-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-on-reclaimed-land-count",
       "title": "埋立地に工場が立地した件数",
       "sources": [
         {
@@ -5689,7 +5689,7 @@
     },
     {
       "metricKey": "ground-cover-plant-planted-area",
-      "pageId": null,
+      "pageId": "ranking:ground-cover-plant-planted-area",
       "title": "地被植物(地面を覆う草花)の作付面積",
       "sources": [
         {
@@ -8582,7 +8582,7 @@
     },
     {
       "metricKey": "kaizuka-juniper-shipment-value",
-      "pageId": null,
+      "pageId": "ranking:kaizuka-juniper-shipment-value",
       "title": "カイヅカイブキの出荷額",
       "sources": [
         {

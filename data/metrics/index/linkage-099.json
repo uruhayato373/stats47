@@ -3637,7 +3637,7 @@
     },
     {
       "metricKey": "flood-power-outage-household-count",
-      "pageId": null,
+      "pageId": "ranking:flood-power-outage-household-count",
       "title": "水害で停電した世帯の数",
       "sources": [
         {
@@ -6991,7 +6991,7 @@
     },
     {
       "metricKey": "ishizuchi-chestnut-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:ishizuchi-chestnut-cultivated-area",
       "title": "石鎚(栗)の栽培面積",
       "sources": [
         {
@@ -7680,7 +7680,7 @@
     },
     {
       "metricKey": "kiyo-japanese-plum-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:kiyo-japanese-plum-cultivated-area",
       "title": "貴陽(すもも)の栽培面積",
       "sources": [
         {
@@ -13156,7 +13156,7 @@
     },
     {
       "metricKey": "river-fishery-catch",
-      "pageId": null,
+      "pageId": "ranking:river-fishery-catch",
       "title": "河川の漁獲量",
       "sources": [
         {
@@ -15530,7 +15530,7 @@
     },
     {
       "metricKey": "vegetation-paddy-and-field-share",
-      "pageId": null,
+      "pageId": "ranking:vegetation-paddy-and-field-share",
       "title": "水田と畑の割合",
       "sources": [
         {

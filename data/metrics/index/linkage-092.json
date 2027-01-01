@@ -5536,7 +5536,7 @@
     },
     {
       "metricKey": "farmland-act-other-use-right-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-other-use-right-count",
       "title": "農地を使うその他の権利を設定・移転した件数",
       "sources": [
         {
@@ -13075,7 +13075,7 @@
     },
     {
       "metricKey": "peach-mutual-aid-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:peach-mutual-aid-payout-amount",
       "title": "ももの果樹共済で支払われた共済金",
       "sources": [
         {
@@ -16456,7 +16456,7 @@
     },
     {
       "metricKey": "silk-cocoon-mutual-aid-coverage-rate",
-      "pageId": null,
+      "pageId": "ranking:silk-cocoon-mutual-aid-coverage-rate",
       "title": "繭の共済の加入率",
       "sources": [
         {
@@ -17148,7 +17148,7 @@
     },
     {
       "metricKey": "vegetation-near-natural-secondary-forest-share",
-      "pageId": null,
+      "pageId": "ranking:vegetation-near-natural-secondary-forest-share",
       "title": "自然林に近い二次林の割合",
       "sources": [
         {
@@ -17515,7 +17515,7 @@
     },
     {
       "metricKey": "watercress-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:watercress-shipment-volume",
       "title": "クレソンの出荷量",
       "sources": [
         {
@@ -17674,7 +17674,7 @@
     },
     {
       "metricKey": "wild-yellowtail-fry-collection-volume",
-      "pageId": null,
+      "pageId": "ranking:wild-yellowtail-fry-collection-volume",
       "title": "養殖用にとった天然のぶり類の稚魚の量",
       "sources": [
         {

@@ -5433,7 +5433,7 @@
     },
     {
       "metricKey": "hop-mutual-aid-insured-area",
-      "pageId": null,
+      "pageId": "ranking:hop-mutual-aid-insured-area",
       "title": "ホップの共済に加入する畑の面積",
       "sources": [
         {
@@ -7033,7 +7033,7 @@
     },
     {
       "metricKey": "kiwifruit-mutual-aid-insured-area",
-      "pageId": null,
+      "pageId": "ranking:kiwifruit-mutual-aid-insured-area",
       "title": "キウイフルーツの果樹共済に加入する園地の面積",
       "sources": [
         {
@@ -7096,7 +7096,7 @@
     },
     {
       "metricKey": "lake-fishery-management-entity-count",
-      "pageId": null,
+      "pageId": "ranking:lake-fishery-management-entity-count",
       "title": "湖で漁業をする経営体の数",
       "sources": [
         {
@@ -8307,7 +8307,7 @@
     },
     {
       "metricKey": "limited-liability-intermediate-corporation-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:limited-liability-intermediate-corporation-establishment-count",
       "title": "有限責任中間法人の設立登記の件数",
       "sources": [
         {
@@ -8950,7 +8950,7 @@
     },
     {
       "metricKey": "mountain-burdock-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:mountain-burdock-shipment-volume",
       "title": "山ごぼうの出荷量",
       "sources": [
         {
@@ -13270,7 +13270,7 @@
     },
     {
       "metricKey": "raw-milk-processed-for-cheese-volume",
-      "pageId": null,
+      "pageId": "ranking:raw-milk-processed-for-cheese-volume",
       "title": "チーズ用に使われた生乳の量",
       "sources": [
         {
@@ -16390,7 +16390,7 @@
     },
     {
       "metricKey": "yamakawa-wase-satsuma-mandarin-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:yamakawa-wase-satsuma-mandarin-cultivated-area",
       "title": "山川早生(みかん)の栽培面積",
       "sources": [
         {

@@ -12121,7 +12121,7 @@
     },
     {
       "metricKey": "pickling-melon-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:pickling-melon-shipment-volume",
       "title": "しろうりの出荷量",
       "sources": [
         {
@@ -16466,7 +16466,7 @@
     },
     {
       "metricKey": "woody-biomass-space-conditioning-boiler-count",
-      "pageId": null,
+      "pageId": "ranking:woody-biomass-space-conditioning-boiler-count",
       "title": "冷暖房に使う木質バイオマスボイラーの数",
       "sources": [
         {

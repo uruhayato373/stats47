@@ -8604,7 +8604,7 @@
     },
     {
       "metricKey": "large-supermarket-sales",
-      "pageId": null,
+      "pageId": "ranking:large-supermarket-sales",
       "title": "大きなスーパーの販売額",
       "sources": [
         {
@@ -12710,7 +12710,7 @@
     },
     {
       "metricKey": "trust-business-employee-count",
-      "pageId": null,
+      "pageId": "ranking:trust-business-employee-count",
       "title": "信託業の従業者数",
       "sources": [
         {

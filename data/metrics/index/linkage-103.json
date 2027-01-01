@@ -6077,7 +6077,7 @@
     },
     {
       "metricKey": "farmland-act-notification-transfer-area",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-notification-transfer-area",
       "title": "農地中間管理機構などが届け出て取得した農地の面積",
       "sources": [
         {
@@ -11242,7 +11242,7 @@
     },
     {
       "metricKey": "kiwifruit-mutual-aid-insured-farm-count",
-      "pageId": null,
+      "pageId": "ranking:kiwifruit-mutual-aid-insured-farm-count",
       "title": "キウイフルーツの果樹共済に加入する農家の数",
       "sources": [
         {
@@ -14085,7 +14085,7 @@
     },
     {
       "metricKey": "pasture-conversion-area",
-      "pageId": null,
+      "pageId": "ranking:pasture-conversion-area",
       "title": "採草放牧地を転用した面積",
       "sources": [
         {

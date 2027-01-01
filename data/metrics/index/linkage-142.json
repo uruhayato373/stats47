@@ -8198,7 +8198,7 @@
     },
     {
       "metricKey": "hospital-opening-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-opening-count",
       "title": "新しく開設した病院の数",
       "sources": [
         {
@@ -12896,7 +12896,7 @@
     },
     {
       "metricKey": "miyagawa-wase-satsuma-mandarin-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:miyagawa-wase-satsuma-mandarin-cultivated-area",
       "title": "宮川早生(みかん)の栽培面積",
       "sources": [
         {
@@ -14954,7 +14954,7 @@
     },
     {
       "metricKey": "pickling-greens-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:pickling-greens-shipment-volume",
       "title": "漬け菜の出荷量",
       "sources": [
         {
@@ -15462,7 +15462,7 @@
     },
     {
       "metricKey": "potted-flowering-tree-output-value",
-      "pageId": null,
+      "pageId": "ranking:potted-flowering-tree-output-value",
       "title": "鉢植えの花木の産出額",
       "sources": [
         {
@@ -16864,7 +16864,7 @@
     },
     {
       "metricKey": "securitized-building-corporation-count",
-      "pageId": null,
+      "pageId": "ranking:securitized-building-corporation-count",
       "title": "証券化した建物がある法人の数",
       "sources": [
         {
@@ -16904,7 +16904,7 @@
     },
     {
       "metricKey": "silk-cocoon-mutual-aid-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:silk-cocoon-mutual-aid-payout-amount",
       "title": "繭の共済で支払われた共済金",
       "sources": [
         {

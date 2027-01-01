@@ -3719,7 +3719,7 @@
     },
     {
       "metricKey": "farmland-promotion-act-farm-facility-conversion-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-promotion-act-farm-facility-conversion-count",
       "title": "農業用の施設のために農地を移した件数",
       "sources": [
         {
@@ -6183,7 +6183,7 @@
     },
     {
       "metricKey": "hayashi-satsuma-mandarin-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:hayashi-satsuma-mandarin-cultivated-area",
       "title": "林温州(みかん)の栽培面積",
       "sources": [
         {
@@ -7309,7 +7309,7 @@
     },
     {
       "metricKey": "inland-aquaculture-harvest-eel",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-harvest-eel",
       "title": "養殖うなぎの収獲量",
       "sources": [
         {

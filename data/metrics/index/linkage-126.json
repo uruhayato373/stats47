@@ -5841,7 +5841,7 @@
     },
     {
       "metricKey": "gibier-wild-bird-processed-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-wild-bird-processed-count",
       "title": "食肉処理施設で解体した鳥類の数",
       "sources": [
         {
@@ -10381,7 +10381,7 @@
     },
     {
       "metricKey": "potato-mutual-aid-insured-farm-count",
-      "pageId": null,
+      "pageId": "ranking:potato-mutual-aid-insured-farm-count",
       "title": "ばれいしょの共済に加入する農家の数",
       "sources": [
         {

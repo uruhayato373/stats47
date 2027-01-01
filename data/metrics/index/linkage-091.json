@@ -5027,7 +5027,7 @@
     },
     {
       "metricKey": "factory-location-on-wasteland-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-on-wasteland-count",
       "title": "原野に工場が立地した件数",
       "sources": [
         {
@@ -5061,7 +5061,7 @@
     },
     {
       "metricKey": "factory-location-wood-products-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-wood-products-count",
       "title": "木材・木製品の工場が立地した件数",
       "sources": [
         {
@@ -14822,7 +14822,7 @@
     },
     {
       "metricKey": "todo-fir-planted-forest-area",
-      "pageId": null,
+      "pageId": "ranking:todo-fir-planted-forest-area",
       "title": "トドマツの人工林面積",
       "sources": [
         {

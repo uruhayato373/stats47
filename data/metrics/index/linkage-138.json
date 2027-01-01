@@ -6597,7 +6597,7 @@
     },
     {
       "metricKey": "hop-mutual-aid-coverage-rate",
-      "pageId": null,
+      "pageId": "ranking:hop-mutual-aid-coverage-rate",
       "title": "ホップの共済の加入率(面積)",
       "sources": [
         {
@@ -12927,7 +12927,7 @@
     },
     {
       "metricKey": "shiso-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:shiso-shipment-volume",
       "title": "しその出荷量",
       "sources": [
         {

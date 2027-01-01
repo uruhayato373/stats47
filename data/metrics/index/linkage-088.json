@@ -3569,7 +3569,7 @@
     },
     {
       "metricKey": "factory-location-non-ferrous-metal-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-non-ferrous-metal-count",
       "title": "非鉄金属の工場が立地した件数",
       "sources": [
         {
@@ -5998,7 +5998,7 @@
     },
     {
       "metricKey": "hospital-bed-increase-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-bed-increase-count",
       "title": "1年間に増えた病院の病床数",
       "sources": [
         {
@@ -8173,7 +8173,7 @@
     },
     {
       "metricKey": "minor-business-registration-count",
-      "pageId": null,
+      "pageId": "ranking:minor-business-registration-count",
       "title": "未成年者が商売をするための登記の件数",
       "sources": [
         {

@@ -10555,7 +10555,7 @@
     },
     {
       "metricKey": "meat-seller-notified-count",
-      "pageId": null,
+      "pageId": "ranking:meat-seller-notified-count",
       "title": "届け出をした食肉販売業者の数",
       "sources": [
         {
@@ -13775,7 +13775,7 @@
     },
     {
       "metricKey": "private-commercial-high-school-tuition-former-spec-fee",
-      "pageId": null,
+      "pageId": "ranking:private-commercial-high-school-tuition-former-spec-fee",
       "title": "私立高校の授業料",
       "sources": [
         {
@@ -19689,7 +19689,7 @@
     },
     {
       "metricKey": "wakame-seedling-sales-volume",
-      "pageId": null,
+      "pageId": "ranking:wakame-seedling-sales-volume",
       "title": "わかめの種苗の販売量",
       "sources": [
         {

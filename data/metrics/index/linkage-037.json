@@ -5645,7 +5645,7 @@
     },
     {
       "metricKey": "fresh-shiitake-log-inoculation-count",
-      "pageId": null,
+      "pageId": "ranking:fresh-shiitake-log-inoculation-count",
       "title": "生しいたけの原木の伏せ込み本数",
       "sources": [
         {
@@ -15615,7 +15615,7 @@
     },
     {
       "metricKey": "vegetation-natural-forest-share",
-      "pageId": null,
+      "pageId": "ranking:vegetation-natural-forest-share",
       "title": "自然林の割合",
       "sources": [
         {
@@ -15726,7 +15726,7 @@
     },
     {
       "metricKey": "weapon-manufacturing-employee-count",
-      "pageId": null,
+      "pageId": "ranking:weapon-manufacturing-employee-count",
       "title": "武器製造業の従業者数",
       "sources": [
         {

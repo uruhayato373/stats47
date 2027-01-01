@@ -6222,7 +6222,7 @@
     },
     {
       "metricKey": "gibier-badger-meat-sales-value",
-      "pageId": null,
+      "pageId": "ranking:gibier-badger-meat-sales-value",
       "title": "アナグマの肉の販売金額",
       "sources": [
         {
@@ -6377,7 +6377,7 @@
     },
     {
       "metricKey": "gibier-facility-with-metal-detector-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-facility-with-metal-detector-count",
       "title": "金属探知機のあるジビエ処理施設の数",
       "sources": [
         {
@@ -19717,7 +19717,7 @@
     },
     {
       "metricKey": "yanagimatsutake-mushroom-producer-count",
-      "pageId": null,
+      "pageId": "ranking:yanagimatsutake-mushroom-producer-count",
       "title": "やなぎまつたけの生産者の数",
       "sources": [
         {

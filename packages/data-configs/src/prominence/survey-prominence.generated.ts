@@ -1575,9 +1575,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "くりの果樹共済で支払われた共済金"
       },
       {
-        "rankingKey": "pear-mutual-aid-insured-amount",
-        "title": "なしの果樹共済の補償の限度額",
-        "readerLabel": "なしの果樹共済の補償の限度額"
+        "rankingKey": "peach-mutual-aid-insured-farm-count",
+        "title": "ももの果樹共済に加入する農家の数",
+        "readerLabel": "ももの果樹共済に加入する農家の数"
       }
     ]
   },
@@ -2633,14 +2633,14 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "死んだ家畜を処理する施設の数"
       },
       {
+        "rankingKey": "meat-seller-notified-count",
+        "title": "届け出をした食肉販売業者の数",
+        "readerLabel": "届け出をした食肉販売業者の数"
+      },
+      {
         "rankingKey": "poultry-hygiene-manager-count",
         "title": "食鳥処理場の衛生管理者の数",
         "readerLabel": "食鳥処理場の衛生管理者の数"
-      },
-      {
-        "rankingKey": "poultry-inspection-bird-count",
-        "title": "食鳥検査を受けた鳥の羽数",
-        "readerLabel": "食鳥検査を受けた鳥の羽数"
       }
     ]
   },
@@ -3124,6 +3124,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "natural-environment-vegetation-survey": {
+    "categoryKey": "landweather",
+    "representatives": [
+      {
+        "rankingKey": "vegetation-natural-forest-share",
+        "title": "自然林の割合",
+        "readerLabel": "自然林の割合",
+        "subtitle": "植生自然度9"
+      },
+      {
+        "rankingKey": "vegetation-natural-grassland-share",
+        "title": "自然草原と湿原の割合",
+        "readerLabel": "自然草原と湿原の割合",
+        "subtitle": "植生自然度10"
+      },
+      {
+        "rankingKey": "vegetation-near-natural-secondary-forest-share",
+        "title": "自然林に近い二次林の割合",
+        "readerLabel": "自然林に近い二次林の割合",
+        "subtitle": "植生自然度8"
+      }
+    ]
+  },
   "natural-park-area": {
     "categoryKey": "landweather",
     "representatives": [
@@ -3363,9 +3386,9 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "readerLabel": "石油製品を運ぶタンクローリーの台数"
       },
       {
-        "rankingKey": "diesel-fuel-storage-capacity",
-        "title": "軽油の貯油タンクの容量",
-        "readerLabel": "軽油の貯油タンクの容量"
+        "rankingKey": "lpg-tank-truck-count",
+        "title": "LPガスを運ぶタンクローリーの台数",
+        "readerLabel": "LPガスを運ぶタンクローリーの台数"
       }
     ]
   },
@@ -3834,7 +3857,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "registration-statistics": {
-    "categoryKey": "construction",
+    "categoryKey": "economy",
     "representatives": [
       {
         "rankingKey": "agricultural-cooperative-dissolution-registration-count",

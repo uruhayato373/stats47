@@ -5066,7 +5066,7 @@
     },
     {
       "metricKey": "gas-supply-business-employee-count",
-      "pageId": null,
+      "pageId": "ranking:gas-supply-business-employee-count",
       "title": "ガス業の従業者数",
       "sources": [
         {
@@ -5358,7 +5358,7 @@
     },
     {
       "metricKey": "ground-cover-plant-output-value",
-      "pageId": null,
+      "pageId": "ranking:ground-cover-plant-output-value",
       "title": "地被植物(地面を覆う草花)の産出額",
       "sources": [
         {
@@ -5888,7 +5888,7 @@
     },
     {
       "metricKey": "hospital-closure-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-closure-count",
       "title": "廃止した病院の数",
       "sources": [
         {

@@ -4731,7 +4731,7 @@
     },
     {
       "metricKey": "factory-location-printing-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-printing-count",
       "title": "印刷の工場が立地した件数",
       "sources": [
         {
@@ -5630,7 +5630,7 @@
     },
     {
       "metricKey": "fishery-species-catch-blue-marlin",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-blue-marlin",
       "title": "クロカジキ類漁獲量",
       "sources": [
         {
@@ -12940,7 +12940,7 @@
     },
     {
       "metricKey": "raw-lacquer-tree-area",
-      "pageId": null,
+      "pageId": "ranking:raw-lacquer-tree-area",
       "title": "うるしの木の面積",
       "sources": [
         {
@@ -16056,7 +16056,7 @@
     },
     {
       "metricKey": "school-age-children-whereabouts-unknown-count",
-      "pageId": null,
+      "pageId": "ranking:school-age-children-whereabouts-unknown-count",
       "title": "1年以上居場所が分からない小中学生の年齢の子どもの数",
       "sources": [
         {
@@ -17370,7 +17370,7 @@
     },
     {
       "metricKey": "tanned-leather-manufacturing-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:tanned-leather-manufacturing-establishment-count",
       "title": "なめし革製造業の事業所数",
       "sources": [
         {

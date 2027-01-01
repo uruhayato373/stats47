@@ -3496,7 +3496,7 @@
     },
     {
       "metricKey": "farmland-act-tenanted-land-ownership-transfer-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-tenanted-land-ownership-transfer-count",
       "title": "人に貸している農地の持ち主が替わった件数",
       "sources": [
         {
@@ -4281,7 +4281,7 @@
     },
     {
       "metricKey": "flood-water-outage-household-count",
-      "pageId": null,
+      "pageId": "ranking:flood-water-outage-household-count",
       "title": "水害で断水した世帯の数",
       "sources": [
         {
@@ -14457,7 +14457,7 @@
     },
     {
       "metricKey": "soldam-japanese-plum-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:soldam-japanese-plum-cultivated-area",
       "title": "ソルダム(すもも)の栽培面積",
       "sources": [
         {
@@ -16297,7 +16297,7 @@
     },
     {
       "metricKey": "urui-shipment-volume",
-      "pageId": null,
+      "pageId": "ranking:urui-shipment-volume",
       "title": "うるいの出荷量",
       "sources": [
         {

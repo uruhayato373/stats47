@@ -6718,7 +6718,7 @@
     },
     {
       "metricKey": "flood-power-suspension-days",
-      "pageId": null,
+      "pageId": "ranking:flood-power-suspension-days",
       "title": "水害で電力の供給が止まった日数",
       "sources": [
         {
@@ -17897,7 +17897,7 @@
     },
     {
       "metricKey": "turf-output-value",
-      "pageId": null,
+      "pageId": "ranking:turf-output-value",
       "title": "芝の産出額",
       "sources": [
         {

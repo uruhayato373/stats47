@@ -4130,7 +4130,7 @@
     },
     {
       "metricKey": "firewood-boiler-count",
-      "pageId": null,
+      "pageId": "ranking:firewood-boiler-count",
       "title": "薪ボイラーの数",
       "sources": [
         {
@@ -4754,7 +4754,7 @@
     },
     {
       "metricKey": "flower-bulb-output-value",
-      "pageId": null,
+      "pageId": "ranking:flower-bulb-output-value",
       "title": "花の球根の産出額",
       "sources": [
         {

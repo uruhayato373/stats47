@@ -3467,7 +3467,7 @@
     },
     {
       "metricKey": "fishery-cooperative-registration-count",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-registration-count",
       "title": "漁協など水産業の協同組合の登記の件数",
       "sources": [
         {
@@ -3509,7 +3509,7 @@
     },
     {
       "metricKey": "fishery-cooperative-savings-balance",
-      "pageId": null,
+      "pageId": "ranking:fishery-cooperative-savings-balance",
       "title": "漁協に預けられている貯金の残高",
       "sources": [
         {
@@ -15704,7 +15704,7 @@
     },
     {
       "metricKey": "shinsui-japanese-pear-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:shinsui-japanese-pear-cultivated-area",
       "title": "新水(日本なし)の栽培面積",
       "sources": [
         {

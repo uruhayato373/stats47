@@ -6858,7 +6858,7 @@
     },
     {
       "metricKey": "gibier-badger-processed-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-badger-processed-count",
       "title": "食肉処理施設で解体したアナグマの数",
       "sources": [
         {
@@ -8654,7 +8654,7 @@
     },
     {
       "metricKey": "inland-aquaculture-harvest-carp",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-harvest-carp",
       "title": "養殖こいの収獲量",
       "sources": [
         {

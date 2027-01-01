@@ -4716,7 +4716,7 @@
     },
     {
       "metricKey": "gibier-facility-processing-bear-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-facility-processing-bear-count",
       "title": "クマを解体した施設の数",
       "sources": [
         {
@@ -10144,7 +10144,7 @@
     },
     {
       "metricKey": "marine-aquaculture-formula-feed-use",
-      "pageId": null,
+      "pageId": "ranking:marine-aquaculture-formula-feed-use",
       "title": "海の養殖で使う配合飼料の量",
       "sources": [
         {
@@ -16181,7 +16181,7 @@
     },
     {
       "metricKey": "wild-uwabamiso-production-volume",
-      "pageId": null,
+      "pageId": "ranking:wild-uwabamiso-production-volume",
       "title": "天然のうわばみそう(みず)の生産量",
       "sources": [
         {

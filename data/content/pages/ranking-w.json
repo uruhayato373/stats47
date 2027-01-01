@@ -119,7 +119,7 @@
       "key": "wakame-seedling-sales-volume",
       "title": "わかめの種苗の販売量",
       "href": "/ranking/wakame-seedling-sales-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wakasagi-egg-stocking-count",
@@ -135,7 +135,7 @@
       "key": "wakegi-onion-harvest-volume",
       "title": "わけぎの収穫量",
       "href": "/ranking/wakegi-onion-harvest-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wakegi-onion-planted-area",
@@ -143,7 +143,7 @@
       "key": "wakegi-onion-planted-area",
       "title": "わけぎの作付面積",
       "href": "/ranking/wakegi-onion-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wakegi-onion-shipment-volume",
@@ -151,7 +151,7 @@
       "key": "wakegi-onion-shipment-volume",
       "title": "わけぎの出荷量",
       "href": "/ranking/wakegi-onion-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wallpaper-fusuma-paper-manufacturing-industry-employee-count",
@@ -255,7 +255,7 @@
       "key": "wasabi-leaf-stem-shipment-for-processing",
       "title": "加工用に出荷されたわさびの葉や茎の量",
       "href": "/ranking/wasabi-leaf-stem-shipment-for-processing",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wasabi-paste-price",
@@ -295,7 +295,7 @@
       "key": "wasabi-rhizome-shipment-for-processing",
       "title": "加工用に出荷されたわさびの根茎の量",
       "href": "/ranking/wasabi-rhizome-shipment-for-processing",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wasabi-shipment",
@@ -311,7 +311,7 @@
       "key": "wasabi-shipment-for-processing",
       "title": "加工用に出荷されたわさびの量",
       "href": "/ranking/wasabi-shipment-for-processing",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:washer-dryer-former-spec-price",
@@ -383,7 +383,7 @@
       "key": "waste-collection-household-fee",
       "title": "清掃代",
       "href": "/ranking/waste-collection-household-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:waste-collection-metered-basic-fee",
@@ -391,7 +391,7 @@
       "key": "waste-collection-metered-basic-fee",
       "title": "清掃代の基本料金（従量制）",
       "href": "/ranking/waste-collection-metered-basic-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:waste-collection-metered-unit-fee",
@@ -399,7 +399,7 @@
       "key": "waste-collection-metered-unit-fee",
       "title": "清掃代の従量料金",
       "href": "/ranking/waste-collection-metered-unit-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:waste-collection-person-fee",
@@ -407,7 +407,7 @@
       "key": "waste-collection-person-fee",
       "title": "清掃代",
       "href": "/ranking/waste-collection-person-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:waste-collection-worker-count",
@@ -863,7 +863,7 @@
       "key": "water-supply-excess-charge-tier4-fee",
       "title": "水道の超過料金",
       "href": "/ranking/water-supply-excess-charge-tier4-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:water-supply-fee",
@@ -991,7 +991,7 @@
       "key": "water-wasabi-shipment-for-processing",
       "title": "加工用に出荷された水わさびの量",
       "href": "/ranking/water-wasabi-shipment-for-processing",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:watercress-harvest-volume",
@@ -1007,7 +1007,7 @@
       "key": "watercress-planted-area",
       "title": "クレソンの作付面積",
       "href": "/ranking/watercress-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:watercress-shipment-volume",
@@ -1015,7 +1015,7 @@
       "key": "watercress-shipment-volume",
       "title": "クレソンの出荷量",
       "href": "/ranking/watercress-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:watermelon-agricultural-output-value",
@@ -1103,7 +1103,7 @@
       "key": "weapon-manufacturing-employee-count",
       "title": "武器製造業の従業者数",
       "href": "/ranking/weapon-manufacturing-employee-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:weapon-manufacturing-establishment-count",
@@ -1111,7 +1111,7 @@
       "key": "weapon-manufacturing-establishment-count",
       "title": "武器製造業の事業所数",
       "href": "/ranking/weapon-manufacturing-establishment-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:weaving-mill-establishments",
@@ -1639,7 +1639,7 @@
       "key": "whale-capture-count",
       "title": "くじら類の捕獲頭数",
       "href": "/ranking/whale-capture-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wheat-barley-contract-work-area",
@@ -2727,7 +2727,7 @@
       "key": "wild-kuromoji-production-volume",
       "title": "天然のくろもじの生産量",
       "href": "/ranking/wild-kuromoji-production-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wild-momijigasa-production-volume",
@@ -2735,7 +2735,7 @@
       "key": "wild-momijigasa-production-volume",
       "title": "天然のもみじがさ(しどけ)の生産量",
       "href": "/ranking/wild-momijigasa-production-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wild-taranome-production",
@@ -2759,7 +2759,7 @@
       "key": "wild-uwabamiso-production-volume",
       "title": "天然のうわばみそう(みず)の生産量",
       "href": "/ranking/wild-uwabamiso-production-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wild-warabi-production",
@@ -2775,7 +2775,7 @@
       "key": "wild-yellowtail-fry-collection-volume",
       "title": "養殖用にとった天然のぶり類の稚魚の量",
       "href": "/ranking/wild-yellowtail-fry-collection-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wild-zenmai-production",
@@ -2975,7 +2975,7 @@
       "key": "winter-melon-planted-area",
       "title": "とうがんの作付面積",
       "href": "/ranking/winter-melon-planted-area",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:winter-melon-shipment-volume",
@@ -2983,7 +2983,7 @@
       "key": "winter-melon-shipment-volume",
       "title": "とうがんの出荷量",
       "href": "/ranking/winter-melon-shipment-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:winter-salad-lettuce-harvest-volume",
@@ -3687,7 +3687,7 @@
       "key": "womens-knit-suit-price",
       "title": "婦人用ニットスーツの価格",
       "href": "/ranking/womens-knit-suit-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:womens-nagajuban-price",
@@ -3951,7 +3951,7 @@
       "key": "womens-wool-kimono-city-price",
       "title": "婦人用ウール着物の店頭価格",
       "href": "/ranking/womens-wool-kimono-city-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:womens-wool-kimono-price",
@@ -4151,7 +4151,7 @@
       "key": "wood-pellet-factory-count",
       "title": "木質ペレットなどの工場数",
       "href": "/ranking/wood-pellet-factory-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wood-pellet-from-construction-waste-production-volume",
@@ -4159,7 +4159,7 @@
       "key": "wood-pellet-from-construction-waste-production-volume",
       "title": "建設の廃材から作る木質ペレットの量",
       "href": "/ranking/wood-pellet-from-construction-waste-production-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wood-pellet-from-forest-residue-production-volume",
@@ -4167,7 +4167,7 @@
       "key": "wood-pellet-from-forest-residue-production-volume",
       "title": "丸太や林地残材から作る木質ペレットの量",
       "href": "/ranking/wood-pellet-from-forest-residue-production-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wood-pellet-from-sawmill-residue-production-volume",
@@ -4175,7 +4175,7 @@
       "key": "wood-pellet-from-sawmill-residue-production-volume",
       "title": "製材工場の残材から作る木質ペレットの量",
       "href": "/ranking/wood-pellet-from-sawmill-residue-production-volume",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wood-pellet-production",
@@ -4191,7 +4191,7 @@
       "key": "wood-pellet-worker-count",
       "title": "木質ペレットなどを作る人の数",
       "href": "/ranking/wood-pellet-worker-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wood-preservation-manufacturing-industry-employee-count",
@@ -4527,7 +4527,7 @@
       "key": "woody-biomass-dryer-boiler-count",
       "title": "ドライヤーに使う木質バイオマスボイラーの数",
       "href": "/ranking/woody-biomass-dryer-boiler-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:woody-biomass-energy-facility-count",
@@ -4543,7 +4543,7 @@
       "key": "woody-biomass-gasification-generator-count",
       "title": "ガス化式の木質バイオマス発電機の数",
       "href": "/ranking/woody-biomass-gasification-generator-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:woody-biomass-generator-count",
@@ -4559,7 +4559,7 @@
       "key": "woody-biomass-hot-press-boiler-count",
       "title": "合板などの熱圧に使う木質バイオマスボイラーの数",
       "href": "/ranking/woody-biomass-hot-press-boiler-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:woody-biomass-power-selling-generator-count",
@@ -4583,7 +4583,7 @@
       "key": "woody-biomass-space-conditioning-boiler-count",
       "title": "冷暖房に使う木質バイオマスボイラーの数",
       "href": "/ranking/woody-biomass-space-conditioning-boiler-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:woody-biomass-steam-turbine-generator-count",
@@ -4591,7 +4591,7 @@
       "key": "woody-biomass-steam-turbine-generator-count",
       "title": "蒸気タービン式の木質バイオマス発電機の数",
       "href": "/ranking/woody-biomass-steam-turbine-generator-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:wool-yarn-price",

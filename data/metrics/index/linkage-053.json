@@ -3552,7 +3552,7 @@
     },
     {
       "metricKey": "farmland-act-lease-right-transfer-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-act-lease-right-transfer-count",
       "title": "農地を借りる権利を移した件数",
       "sources": [
         {
@@ -5450,7 +5450,7 @@
     },
     {
       "metricKey": "gibier-badger-meat-sales-volume",
-      "pageId": null,
+      "pageId": "ranking:gibier-badger-meat-sales-volume",
       "title": "アナグマの肉の販売量",
       "sources": [
         {
@@ -5605,7 +5605,7 @@
     },
     {
       "metricKey": "gibier-deer-trap-capture-share",
-      "pageId": null,
+      "pageId": "ranking:gibier-deer-trap-capture-share",
       "title": "解体したシカのうちわなで捕った割合",
       "sources": [
         {
@@ -7796,7 +7796,7 @@
     },
     {
       "metricKey": "kaizuka-juniper-planted-area",
-      "pageId": null,
+      "pageId": "ranking:kaizuka-juniper-planted-area",
       "title": "カイヅカイブキの作付面積",
       "sources": [
         {
@@ -7933,7 +7933,7 @@
     },
     {
       "metricKey": "layer-chick-hatched-count",
-      "pageId": null,
+      "pageId": "ranking:layer-chick-hatched-count",
       "title": "採卵用のひなのふ化羽数",
       "sources": [
         {

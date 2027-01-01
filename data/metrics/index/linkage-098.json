@@ -6679,7 +6679,7 @@
     },
     {
       "metricKey": "general-partnership-registration-count",
-      "pageId": null,
+      "pageId": "ranking:general-partnership-registration-count",
       "title": "合名会社の登記の件数",
       "sources": [
         {
@@ -6721,7 +6721,7 @@
     },
     {
       "metricKey": "ginyose-chestnut-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:ginyose-chestnut-cultivated-area",
       "title": "銀寄(栗)の栽培面積",
       "sources": [
         {
@@ -9673,7 +9673,7 @@
     },
     {
       "metricKey": "lisianthus-cut-flower-output-value",
-      "pageId": null,
+      "pageId": "ranking:lisianthus-cut-flower-output-value",
       "title": "トルコギキョウ(切り花)の産出額",
       "sources": [
         {
@@ -15953,7 +15953,7 @@
     },
     {
       "metricKey": "winter-melon-planted-area",
-      "pageId": null,
+      "pageId": "ranking:winter-melon-planted-area",
       "title": "とうがんの作付面積",
       "sources": [
         {

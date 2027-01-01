@@ -4176,7 +4176,7 @@
     },
     {
       "metricKey": "housing-work-started-value",
-      "pageId": null,
+      "pageId": "ranking:housing-work-started-value",
       "title": "着工した民間の住宅の工事費",
       "sources": [
         {
@@ -5412,7 +5412,7 @@
     },
     {
       "metricKey": "la-france-european-pear-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:la-france-european-pear-cultivated-area",
       "title": "ラ・フランス(西洋なし)の栽培面積",
       "sources": [
         {

@@ -5876,7 +5876,7 @@
     },
     {
       "metricKey": "factory-location-on-forest-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-on-forest-count",
       "title": "山林に工場が立地した件数",
       "sources": [
         {
@@ -6954,7 +6954,7 @@
     },
     {
       "metricKey": "grape-mutual-aid-insured-area",
-      "pageId": null,
+      "pageId": "ranking:grape-mutual-aid-insured-area",
       "title": "ぶどうの果樹共済に加入する園地の面積",
       "sources": [
         {

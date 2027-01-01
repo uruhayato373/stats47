@@ -4598,7 +4598,7 @@
     },
     {
       "metricKey": "factory-location-on-residential-land-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-on-residential-land-count",
       "title": "宅地に工場が立地した件数",
       "sources": [
         {
@@ -16063,7 +16063,7 @@
     },
     {
       "metricKey": "waste-collection-household-fee",
-      "pageId": null,
+      "pageId": "ranking:waste-collection-household-fee",
       "title": "清掃代",
       "sources": [
         {

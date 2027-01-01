@@ -7937,7 +7937,7 @@
     },
     {
       "metricKey": "ironmaking-employee-count",
-      "pageId": null,
+      "pageId": "ranking:ironmaking-employee-count",
       "title": "製鉄業の従業者数",
       "sources": [
         {
@@ -10898,7 +10898,7 @@
     },
     {
       "metricKey": "pasture-conversion-permit-count",
-      "pageId": null,
+      "pageId": "ranking:pasture-conversion-permit-count",
       "title": "採草放牧地の転用を許可した件数",
       "sources": [
         {

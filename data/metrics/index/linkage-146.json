@@ -5175,7 +5175,7 @@
     },
     {
       "metricKey": "field-wasabi-shipment-for-processing",
-      "pageId": null,
+      "pageId": "ranking:field-wasabi-shipment-for-processing",
       "title": "加工用に出荷された畑わさびの量",
       "sources": [
         {
@@ -5618,7 +5618,7 @@
     },
     {
       "metricKey": "fishery-species-catch-marine-mammal",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-marine-mammal",
       "title": "海産ほ乳類漁獲量",
       "sources": [
         {
@@ -6837,7 +6837,7 @@
     },
     {
       "metricKey": "foreign-limited-liability-company-registration-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-limited-liability-company-registration-count",
       "title": "外国の合同会社の登記の件数",
       "sources": [
         {
@@ -13526,7 +13526,7 @@
     },
     {
       "metricKey": "provisional-trade-name-registration-count",
-      "pageId": null,
+      "pageId": "ranking:provisional-trade-name-registration-count",
       "title": "商号の仮登記の件数",
       "sources": [
         {

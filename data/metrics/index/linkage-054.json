@@ -8125,7 +8125,7 @@
     },
     {
       "metricKey": "hospital-closure-bed-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-closure-bed-count",
       "title": "廃止した病院のベッドの数",
       "sources": [
         {
@@ -12456,7 +12456,7 @@
     },
     {
       "metricKey": "persimmon-mutual-aid-payout-amount",
-      "pageId": null,
+      "pageId": "ranking:persimmon-mutual-aid-payout-amount",
       "title": "かきの果樹共済で支払われた共済金",
       "sources": [
         {

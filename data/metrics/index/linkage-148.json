@@ -4782,7 +4782,7 @@
     },
     {
       "metricKey": "foreign-limited-company-registration-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-limited-company-registration-count",
       "title": "外国の有限会社の登記の件数",
       "sources": [
         {
@@ -6416,7 +6416,7 @@
     },
     {
       "metricKey": "hospital-opening-bed-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-opening-bed-count",
       "title": "新しく開設した病院のベッドの数",
       "sources": [
         {
@@ -9413,7 +9413,7 @@
     },
     {
       "metricKey": "marine-aquaculture-harvest-greater-amberjack",
-      "pageId": null,
+      "pageId": "ranking:marine-aquaculture-harvest-greater-amberjack",
       "title": "養殖かんぱちの収獲量",
       "sources": [
         {
@@ -10406,7 +10406,7 @@
     },
     {
       "metricKey": "midwifery-home-industry-employee-count",
-      "pageId": null,
+      "pageId": "ranking:midwifery-home-industry-employee-count",
       "title": "助産所の従業者数",
       "sources": [
         {
@@ -11423,7 +11423,7 @@
     },
     {
       "metricKey": "non-jr-railway-student-pass-5km-fee",
-      "pageId": null,
+      "pageId": "ranking:non-jr-railway-student-pass-5km-fee",
       "title": "JR以外の鉄道の通学定期",
       "sources": [
         {
@@ -13823,7 +13823,7 @@
     },
     {
       "metricKey": "specified-purpose-company-registration-count",
-      "pageId": null,
+      "pageId": "ranking:specified-purpose-company-registration-count",
       "title": "特定目的会社の登記の件数",
       "sources": [
         {

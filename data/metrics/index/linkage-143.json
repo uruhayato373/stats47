@@ -5273,7 +5273,7 @@
     },
     {
       "metricKey": "farmland-lease-termination-permit-count",
-      "pageId": null,
+      "pageId": "ranking:farmland-lease-termination-permit-count",
       "title": "農地の貸し借りの解約を許可した件数",
       "sources": [
         {
@@ -5447,7 +5447,7 @@
     },
     {
       "metricKey": "flood-damage-sewerage-facilities",
-      "pageId": null,
+      "pageId": "ranking:flood-damage-sewerage-facilities",
       "title": "水害による下水道の被害額",
       "sources": [
         {
@@ -5607,7 +5607,7 @@
     },
     {
       "metricKey": "gibier-bear-meat-price",
-      "pageId": null,
+      "pageId": "ranking:gibier-bear-meat-price",
       "title": "クマの肉の販売単価",
       "sources": [
         {
@@ -5808,7 +5808,7 @@
     },
     {
       "metricKey": "gibier-net-capture-share",
-      "pageId": null,
+      "pageId": "ranking:gibier-net-capture-share",
       "title": "解体した野生鳥獣のうち網で捕った割合",
       "sources": [
         {
@@ -6009,7 +6009,7 @@
     },
     {
       "metricKey": "gibier-publicly-run-facility-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-publicly-run-facility-count",
       "title": "公設公営のジビエ処理施設の数",
       "sources": [
         {
@@ -6814,7 +6814,7 @@
     },
     {
       "metricKey": "juman-satsuma-mandarin-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:juman-satsuma-mandarin-cultivated-area",
       "title": "十万温州(みかん)の栽培面積",
       "sources": [
         {
@@ -9656,7 +9656,7 @@
     },
     {
       "metricKey": "newly-merged-company-count",
-      "pageId": null,
+      "pageId": "ranking:newly-merged-company-count",
       "title": "新設合併でできた企業の数",
       "sources": [
         {
@@ -13758,7 +13758,7 @@
     },
     {
       "metricKey": "wakegi-onion-planted-area",
-      "pageId": null,
+      "pageId": "ranking:wakegi-onion-planted-area",
       "title": "わけぎの作付面積",
       "sources": [
         {

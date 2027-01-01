@@ -4614,7 +4614,7 @@
     },
     {
       "metricKey": "factory-location-paper-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-paper-count",
       "title": "紙・パルプの工場が立地した件数",
       "sources": [
         {
@@ -5333,7 +5333,7 @@
     },
     {
       "metricKey": "fishery-species-catch-cod-all",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-cod-all",
       "title": "タラ類漁獲量",
       "sources": [
         {
@@ -6516,7 +6516,7 @@
     },
     {
       "metricKey": "gas-supply-business-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:gas-supply-business-establishment-count",
       "title": "ガス業の事業所数",
       "sources": [
         {
@@ -8922,7 +8922,7 @@
     },
     {
       "metricKey": "inland-aquaculture-harvest-ayu",
-      "pageId": null,
+      "pageId": "ranking:inland-aquaculture-harvest-ayu",
       "title": "養殖あゆの収獲量",
       "sources": [
         {
@@ -10770,7 +10770,7 @@
     },
     {
       "metricKey": "leaf-ginger-harvest-volume",
-      "pageId": null,
+      "pageId": "ranking:leaf-ginger-harvest-volume",
       "title": "葉しょうがの収穫量",
       "sources": [
         {
@@ -13571,7 +13571,7 @@
     },
     {
       "metricKey": "persimmon-mutual-aid-coverage-rate",
-      "pageId": null,
+      "pageId": "ranking:persimmon-mutual-aid-coverage-rate",
       "title": "かきの果樹共済の加入率(面積)",
       "sources": [
         {

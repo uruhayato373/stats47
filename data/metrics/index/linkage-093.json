@@ -5671,7 +5671,7 @@
     },
     {
       "metricKey": "factory-location-on-dry-field-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-on-dry-field-count",
       "title": "畑に工場が立地した件数",
       "sources": [
         {
@@ -5705,7 +5705,7 @@
     },
     {
       "metricKey": "factory-location-petroleum-coal-count",
-      "pageId": null,
+      "pageId": "ranking:factory-location-petroleum-coal-count",
       "title": "石油・石炭製品の工場が立地した件数",
       "sources": [
         {
@@ -7029,7 +7029,7 @@
     },
     {
       "metricKey": "flood-telecom-outage-line-count",
-      "pageId": null,
+      "pageId": "ranking:flood-telecom-outage-line-count",
       "title": "水害で止まった通信の回線数",
       "sources": [
         {
@@ -11913,7 +11913,7 @@
     },
     {
       "metricKey": "public-university-humanities-admission-fee",
-      "pageId": null,
+      "pageId": "ranking:public-university-humanities-admission-fee",
       "title": "公立大学の入学金",
       "sources": [
         {
@@ -12826,7 +12826,7 @@
     },
     {
       "metricKey": "shinko-japanese-pear-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:shinko-japanese-pear-cultivated-area",
       "title": "新興(日本なし)の栽培面積",
       "sources": [
         {

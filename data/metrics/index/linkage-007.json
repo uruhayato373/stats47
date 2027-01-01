@@ -5062,7 +5062,7 @@
     },
     {
       "metricKey": "flounder-fry-sales-volume",
-      "pageId": null,
+      "pageId": "ranking:flounder-fry-sales-volume",
       "title": "ひらめの稚魚の販売量",
       "sources": [
         {
@@ -16881,7 +16881,7 @@
     },
     {
       "metricKey": "special-law-prosecution-disposition-over-6-months-rate",
-      "pageId": null,
+      "pageId": "ranking:special-law-prosecution-disposition-over-6-months-rate",
       "title": "特別法犯の処理に検察で6か月を超えてかかった人の割合",
       "sources": [
         {
@@ -17367,7 +17367,7 @@
     },
     {
       "metricKey": "tea-mutual-aid-coverage-rate",
-      "pageId": null,
+      "pageId": "ranking:tea-mutual-aid-coverage-rate",
       "title": "お茶の共済の加入率(面積)",
       "sources": [
         {

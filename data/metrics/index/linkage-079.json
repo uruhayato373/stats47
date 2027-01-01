@@ -4822,7 +4822,7 @@
     },
     {
       "metricKey": "gibier-bear-processed-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-bear-processed-count",
       "title": "食肉処理施設で解体したクマの数",
       "sources": [
         {
@@ -9504,7 +9504,7 @@
     },
     {
       "metricKey": "marine-aquaculture-harvest-pearl",
-      "pageId": null,
+      "pageId": "ranking:marine-aquaculture-harvest-pearl",
       "title": "真珠の生産量",
       "sources": [
         {
@@ -10427,7 +10427,7 @@
     },
     {
       "metricKey": "miyamoto-wase-satsuma-mandarin-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:miyamoto-wase-satsuma-mandarin-cultivated-area",
       "title": "宮本早生(みかん)の栽培面積",
       "sources": [
         {
@@ -10801,7 +10801,7 @@
     },
     {
       "metricKey": "moriwase-chestnut-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:moriwase-chestnut-cultivated-area",
       "title": "森早生(栗)の栽培面積",
       "sources": [
         {
@@ -15712,7 +15712,7 @@
     },
     {
       "metricKey": "tamba-chestnut-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:tamba-chestnut-cultivated-area",
       "title": "丹波(栗)の栽培面積",
       "sources": [
         {
@@ -16506,7 +16506,7 @@
     },
     {
       "metricKey": "undeveloped-farmland-rights-transfer-area",
-      "pageId": null,
+      "pageId": "ranking:undeveloped-farmland-rights-transfer-area",
       "title": "これから農地にする土地の権利を移した面積",
       "sources": [
         {

@@ -5820,7 +5820,7 @@
     },
     {
       "metricKey": "gibier-facility-processing-badger-count",
-      "pageId": null,
+      "pageId": "ranking:gibier-facility-processing-badger-count",
       "title": "アナグマを解体した施設の数",
       "sources": [
         {
@@ -14471,7 +14471,7 @@
     },
     {
       "metricKey": "sun-prune-prune-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:sun-prune-prune-cultivated-area",
       "title": "サンプルーン(プルーン)の栽培面積",
       "sources": [
         {
