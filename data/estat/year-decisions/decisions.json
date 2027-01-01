@@ -90,7 +90,8 @@
     {
       "id": "crops-main-producers-only",
       "kind": "partial-prefectures",
-      "reason": "主な産地の県だけを調べた年で、全県の順位と混ぜられない",
+      "reason": "主な産地の県だけを調べた年。調べた県がそろわないことだけを理由に外したので、載っている県だけの年として戻すかを決め直す",
+      "recheck": true,
       "metrics": {
         "bedding-plant-area": [
           2005,

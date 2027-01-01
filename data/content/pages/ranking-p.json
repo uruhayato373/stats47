@@ -359,7 +359,7 @@
       "key": "pain-reliever-former-spec-2-price",
       "title": "解熱鎮痛剤の価格",
       "href": "/ranking/pain-reliever-former-spec-2-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:pain-reliever-former-spec-price",
@@ -367,7 +367,7 @@
       "key": "pain-reliever-former-spec-price",
       "title": "解熱鎮痛剤の価格",
       "href": "/ranking/pain-reliever-former-spec-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:pain-reliever-price",
@@ -927,7 +927,7 @@
       "key": "parkinson-disease-death-count-former-classification",
       "title": "パーキンソン病による死亡者数",
       "href": "/ranking/parkinson-disease-death-count-former-classification",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:parkinson-disease-patient-count",
@@ -1367,7 +1367,7 @@
       "key": "patent-inventor-count-former-coverage",
       "title": "特許出願の延べ発明者数",
       "href": "/ranking/patent-inventor-count-former-coverage",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:patent-office-establishments-census",
@@ -1831,7 +1831,7 @@
       "key": "pct-application-count",
       "title": "国際特許(PCT)の出願件数",
       "href": "/ranking/pct-application-count",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:peach-agricultural-output-value",
@@ -3655,7 +3655,7 @@
       "key": "photo-album-former-spec-price",
       "title": "アルバムの価格",
       "href": "/ranking/photo-album-former-spec-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:photo-album-price",
@@ -3711,7 +3711,7 @@
       "key": "photo-print-former-spec-fee",
       "title": "写真プリント代",
       "href": "/ranking/photo-print-former-spec-fee",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:photo-print-shop-establishments",
@@ -4439,7 +4439,7 @@
       "key": "pine-laminated-board-former-spec-price",
       "title": "板材（パイン集成材）の価格",
       "href": "/ranking/pine-laminated-board-former-spec-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:pine-laminated-board-price",
@@ -4591,7 +4591,7 @@
       "key": "planted-forest-area-share",
       "title": "森林のうち人工林の割合",
       "href": "/ranking/planted-forest-area-share",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:planted-forest-over-50-years-share",
@@ -4975,7 +4975,7 @@
       "key": "plastic-wrap-former-spec-price",
       "title": "ラップの価格",
       "href": "/ranking/plastic-wrap-former-spec-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:plastic-wrap-price",
@@ -4991,7 +4991,7 @@
       "key": "plate-former-spec-price",
       "title": "皿の価格",
       "href": "/ranking/plate-former-spec-price",
-      "published": false
+      "published": true
     },
     {
       "id": "ranking:plate-making-employee-count",
@@ -12637,7 +12637,7 @@
       "id": "ranking:prosecution-disposition-over-6-months-rate",
       "kind": "ranking",
       "key": "prosecution-disposition-over-6-months-rate",
-      "title": "検察の処理に6か月を超えてかかった人の割合",
+      "title": "刑法犯の処理に検察で6か月を超えてかかった人の割合",
       "href": "/ranking/prosecution-disposition-over-6-months-rate",
       "published": false
     },

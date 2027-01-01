@@ -2433,7 +2433,7 @@
     },
     {
       "metricKey": "drugstore-sales-license-count",
-      "pageId": null,
+      "pageId": "ranking:drugstore-sales-license-count",
       "title": "店舗販売業の許可を受けた店の数",
       "sources": [
         {

@@ -677,7 +677,7 @@
     },
     {
       "metricKey": "bamboo-charcoal-entity-count",
-      "pageId": null,
+      "pageId": "ranking:bamboo-charcoal-entity-count",
       "title": "竹炭の生産者の数",
       "sources": [
         {
@@ -2722,7 +2722,7 @@
     },
     {
       "metricKey": "departures-abroad-japanese",
-      "pageId": null,
+      "pageId": "ranking:departures-abroad-japanese",
       "title": "国外への転出者数",
       "sources": [
         {
@@ -5974,7 +5974,7 @@
     },
     {
       "metricKey": "intra-prefecture-moving-rate-age-25to29",
-      "pageId": null,
+      "pageId": "ranking:intra-prefecture-moving-rate-age-25to29",
       "title": "県内で引っ越した25〜29歳の割合",
       "sources": [
         {

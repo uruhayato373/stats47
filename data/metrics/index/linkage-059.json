@@ -5540,7 +5540,7 @@
     },
     {
       "metricKey": "foreign-departures-count",
-      "pageId": null,
+      "pageId": "ranking:foreign-departures-count",
       "title": "外国人の出国者数",
       "sources": [
         {
@@ -6532,7 +6532,7 @@
     },
     {
       "metricKey": "household-medicine-seller-count",
-      "pageId": null,
+      "pageId": "ranking:household-medicine-seller-count",
       "title": "置き薬の配置員の数",
       "sources": [
         {
@@ -6980,7 +6980,7 @@
     },
     {
       "metricKey": "intra-prefecture-moving-rate-female",
-      "pageId": null,
+      "pageId": "ranking:intra-prefecture-moving-rate-female",
       "title": "女性の県内移動率",
       "sources": [
         {
@@ -7910,7 +7910,7 @@
     },
     {
       "metricKey": "local-travel-daily-participation-rate",
-      "pageId": null,
+      "pageId": "ranking:local-travel-daily-participation-rate",
       "title": "1日のうちに移動をする人の割合",
       "sources": [
         {
@@ -10147,7 +10147,7 @@
     },
     {
       "metricKey": "net-migration-rate-age-0to4",
-      "pageId": null,
+      "pageId": "ranking:net-migration-rate-age-0to4",
       "title": "0〜4歳の転入超過率",
       "sources": [
         {
@@ -10214,7 +10214,7 @@
     },
     {
       "metricKey": "net-migration-rate-female",
-      "pageId": null,
+      "pageId": "ranking:net-migration-rate-female",
       "title": "女性の転入超過率",
       "sources": [
         {

@@ -350,6 +350,29 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
       }
     ]
   },
+  "basic-survey-business-activities": {
+    "categoryKey": "economy",
+    "representatives": [
+      {
+        "rankingKey": "companies-50plus-count",
+        "title": "従業者50人以上の企業の数",
+        "readerLabel": "従業者50人以上の企業の数",
+        "subtitle": "本社がある県で数える"
+      },
+      {
+        "rankingKey": "companies-50plus-net-assets",
+        "title": "従業者50人以上の企業の純資産額",
+        "readerLabel": "従業者50人以上の企業の純資産額",
+        "subtitle": "本社がある県で数える"
+      },
+      {
+        "rankingKey": "companies-50plus-net-profit",
+        "title": "従業者50人以上の企業の純利益",
+        "readerLabel": "従業者50人以上の企業の純利益",
+        "subtitle": "本社がある県で数える"
+      }
+    ]
+  },
   "boj-statistics": {
     "categoryKey": "economy",
     "representatives": [
@@ -1001,7 +1024,7 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     ]
   },
   "establishment-enterprise-census-survey": {
-    "categoryKey": "economy",
+    "categoryKey": "laborwage",
     "representatives": [
       {
         "rankingKey": "factory-type-establishment-share",
@@ -1393,19 +1416,19 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "agriculture",
     "representatives": [
       {
+        "rankingKey": "bamboo-forest-area",
+        "title": "竹林の面積",
+        "readerLabel": "竹林の面積"
+      },
+      {
+        "rankingKey": "bamboo-forest-share",
+        "title": "森林のうち竹林の割合",
+        "readerLabel": "森林のうち竹林の割合"
+      },
+      {
         "rankingKey": "beech-natural-forest-timber-stock",
         "title": "ブナの天然林の蓄積量",
         "readerLabel": "ブナの天然林の蓄積量"
-      },
-      {
-        "rankingKey": "cedar-planted-forest-area",
-        "title": "スギの人工林の面積",
-        "readerLabel": "スギの人工林の面積"
-      },
-      {
-        "rankingKey": "cedar-planted-forest-timber-stock",
-        "title": "スギの人工林の蓄積量",
-        "readerLabel": "スギの人工林の蓄積量"
       }
     ]
   },
@@ -1665,6 +1688,17 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "rankingKey": "hilly-area-direct-payment-amount",
         "title": "中山間地域の直接支払の交付金額",
         "readerLabel": "中山間地域の直接支払の交付金額"
+      }
+    ]
+  },
+  "home-visit-nursing-expense-survey": {
+    "categoryKey": "socialsecurity",
+    "representatives": [
+      {
+        "rankingKey": "home-visit-nursing-medical-insurance-user-count",
+        "title": "医療保険で訪問看護を使う人の数",
+        "readerLabel": "医療保険で訪問看護を使う人の数",
+        "subtitle": "訪問看護ステーションの利用者"
       }
     ]
   },

@@ -2887,7 +2887,7 @@
     },
     {
       "metricKey": "clinic-home-rehabilitation-visit-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-home-rehabilitation-visit-count",
       "title": "診療所の訪問リハビリの件数",
       "sources": [
         {
@@ -3328,7 +3328,7 @@
     },
     {
       "metricKey": "companies-50plus-count",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-count",
       "title": "従業者50人以上の企業の数",
       "sources": [
         {
@@ -4007,7 +4007,7 @@
     },
     {
       "metricKey": "company-out-of-prefecture-head-office-employee-share",
-      "pageId": null,
+      "pageId": "ranking:company-out-of-prefecture-head-office-employee-share",
       "title": "会社で働く人のうち県外に本社がある割合",
       "sources": [
         {

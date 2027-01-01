@@ -4282,7 +4282,7 @@
     },
     {
       "metricKey": "dispatched-or-subcontract-worker-accepting-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:dispatched-or-subcontract-worker-accepting-establishment-share",
       "title": "派遣や下請けの人を受け入れている事業所の割合",
       "sources": [
         {
@@ -4802,7 +4802,7 @@
     },
     {
       "metricKey": "enoki-mushroom-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:enoki-mushroom-former-spec-price",
       "title": "えのきたけの価格",
       "sources": [
         {
@@ -9619,7 +9619,7 @@
     },
     {
       "metricKey": "laundry-detergent-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:laundry-detergent-former-spec-price",
       "title": "洗濯用洗剤の価格",
       "sources": [
         {

@@ -2290,7 +2290,7 @@
     },
     {
       "metricKey": "cutover-forest-land-area",
-      "pageId": null,
+      "pageId": "ranking:cutover-forest-land-area",
       "title": "木を切った跡地の面積",
       "sources": [
         {
@@ -9576,7 +9576,7 @@
     },
     {
       "metricKey": "maitake-producer-count",
-      "pageId": null,
+      "pageId": "ranking:maitake-producer-count",
       "title": "まいたけの生産者の数",
       "sources": [
         {
@@ -9762,7 +9762,7 @@
     },
     {
       "metricKey": "male-nurse-share",
-      "pageId": null,
+      "pageId": "ranking:male-nurse-share",
       "title": "看護師に占める男性の割合",
       "sources": [
         {
@@ -9878,7 +9878,7 @@
     },
     {
       "metricKey": "mental-disability-certificate-grade1-share",
-      "pageId": null,
+      "pageId": "ranking:mental-disability-certificate-grade1-share",
       "title": "精神障害者保健福祉手帳を持つ人のうち1級の割合",
       "sources": [
         {

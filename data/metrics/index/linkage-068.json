@@ -2508,7 +2508,7 @@
     },
     {
       "metricKey": "clinic-care-insurance-home-rehabilitation-visit-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-care-insurance-home-rehabilitation-visit-count",
       "title": "診療所の介護保険の訪問リハビリの件数",
       "sources": [
         {
@@ -5535,7 +5535,7 @@
     },
     {
       "metricKey": "enoki-producer-count",
-      "pageId": null,
+      "pageId": "ranking:enoki-producer-count",
       "title": "えのきたけの生産者の数",
       "sources": [
         {
@@ -7966,7 +7966,7 @@
     },
     {
       "metricKey": "instant-coffee-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:instant-coffee-former-spec-price",
       "title": "インスタントコーヒーの価格",
       "sources": [
         {
@@ -10720,7 +10720,7 @@
     },
     {
       "metricKey": "out-migration-rate-age-20to24",
-      "pageId": null,
+      "pageId": "ranking:out-migration-rate-age-20to24",
       "title": "20〜24歳の転出率",
       "sources": [
         {

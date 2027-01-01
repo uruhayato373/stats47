@@ -3940,7 +3940,7 @@
     },
     {
       "metricKey": "fire-insurance-condominium-former-spec-2-fee",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-condominium-former-spec-2-fee",
       "title": "火災保険料",
       "sources": [
         {
@@ -11021,7 +11021,7 @@
     },
     {
       "metricKey": "pain-reliever-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:pain-reliever-former-spec-price",
       "title": "解熱鎮痛剤の価格",
       "sources": [
         {
@@ -15697,6 +15697,64 @@
       "consumers": [
         {
           "pageId": "ranking:snap-bean-agricultural-output-value",
+          "kind": "ranking"
+        }
+      ],
+      "themes": []
+    },
+    {
+      "metricKey": "special-law-prosecution-disposition-over-6-months-rate",
+      "pageId": null,
+      "title": "特別法犯の処理に検察で6か月を超えてかかった人の割合",
+      "sources": [
+        {
+          "role": "primary",
+          "statsDataId": "0003274082",
+          "filters": {
+            "cdCat02": "1320",
+            "cdCat03": "100"
+          }
+        }
+      ],
+      "recipe": {
+        "kind": "estat",
+        "estatParams": {
+          "statsDataId": "0003274082",
+          "cdCat02": "1320",
+          "cdCat03": "100"
+        },
+        "ops": {
+          "axisRatio": {
+            "axis": "cat01",
+            "numeratorCodes": [
+              "160",
+              "170",
+              "180"
+            ],
+            "denominatorCodes": [
+              "110",
+              "120",
+              "130",
+              "140",
+              "150",
+              "160",
+              "170",
+              "180"
+            ]
+          },
+          "areaAxis": {
+            "axis": "area",
+            "scheme": "bureau"
+          }
+        },
+        "derived": true,
+        "configHash": "1af977b41f9be26f"
+      },
+      "dependencies": [],
+      "normalizationDependencies": [],
+      "consumers": [
+        {
+          "pageId": "ranking:special-law-prosecution-disposition-over-6-months-rate",
           "kind": "ranking"
         }
       ],

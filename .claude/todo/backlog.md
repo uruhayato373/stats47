@@ -243,7 +243,7 @@ updated: 2026-12-15
   3. 3 つの束の全指標で `https://storage.stats47.jp/app/stats/<key>/cities.json` が 200 かを数える (User-Agent を付ける)。そろった束だけ status を published にする。市区町村の公開キー数を固定した `municipality-catalog.test.ts` も直す。
   4. 画像の欠けを `node packages/ops/src/ogp/pending-ranking-ogp.mjs <develop の known-ranking-keys.ts> <main の同ファイル>` で数え、欠けた分を `generate-ogp-images.yml` (type=ranking・500 件まで・apply=true) で作る。
   5. 公開の一覧が増えると `survey-portfolio` の S8 (読者の問いの不足) が落ちる。`data/surveys/editorial/editorial.json` に足し、`npm run metrics:regen-derived` で作り直す。
-  6. `npm run estat:year-decisions:check -- --pending` の候補と、`recheck` の印が付いた 286 年分を判断する。決めたら台帳の行を消すか理由を書く。
+  6. `npm run estat:year-decisions:check -- --pending` の候補と、`recheck` の印が付いた 548 年分 (うち 262 は、主な産地の県だけを調べた年として外したもの。県や年がそろわないことは外す理由にしない)を判断する。決めたら台帳の行を消すか理由を書く。
 - **停止条件** 表計算ファイルなどのダウンロードは、オーナーの許可を得てから行う。本番反映は、オーナー本人の言葉があるまで行わず、勧めもしない。Worker の容量が警告線 61,440 KiB に近づいたら止める (前回の実測 51,045 KiB)。
 - **完了条件** 有効な指標がすべて公開の一覧にあり、県の値・宣言した市区町村の値・画像の欠けが 0。台帳の未判断が 0。分析記録 `data/reviews/analyses/2026-12-31-estat-old-tables.md` の件数を最終値に直した。
 - **注意** 既存の指標に足した年と市区町村の値は、本番反映の後に `deploy-workers.yml` の `ingest-changed-metrics` が取り込む。それまで R2 の値は古いままで正しい。

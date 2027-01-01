@@ -663,7 +663,7 @@
     },
     {
       "metricKey": "bamboo-charcoal-worker-count",
-      "pageId": null,
+      "pageId": "ranking:bamboo-charcoal-worker-count",
       "title": "竹炭を作る人の数",
       "sources": [
         {
@@ -4114,7 +4114,7 @@
     },
     {
       "metricKey": "dry-dog-food-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:dry-dog-food-former-spec-price",
       "title": "ドッグフードの価格",
       "sources": [
         {

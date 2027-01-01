@@ -1917,7 +1917,7 @@
     },
     {
       "metricKey": "clothing-specialty-shop-sales-floor-area",
-      "pageId": null,
+      "pageId": "ranking:clothing-specialty-shop-sales-floor-area",
       "title": "衣料品専門店の売場面積",
       "sources": [
         {
@@ -2028,7 +2028,7 @@
     },
     {
       "metricKey": "companies-50plus-operating-profit",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-operating-profit",
       "title": "従業者50人以上の企業の営業利益",
       "sources": [
         {
@@ -9373,7 +9373,7 @@
     },
     {
       "metricKey": "local-travel-time-all",
-      "pageId": null,
+      "pageId": "ranking:local-travel-time-all",
       "title": "移動の平均時間",
       "sources": [
         {
@@ -10127,7 +10127,7 @@
     },
     {
       "metricKey": "miso-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:miso-former-spec-price",
       "title": "みその価格",
       "sources": [
         {

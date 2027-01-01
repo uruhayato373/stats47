@@ -1208,7 +1208,7 @@
     },
     {
       "metricKey": "convenience-store-format-annual-sales",
-      "pageId": null,
+      "pageId": "ranking:convenience-store-format-annual-sales",
       "title": "コンビニエンスストアの年間商品販売額",
       "sources": [
         {
@@ -1394,7 +1394,7 @@
     },
     {
       "metricKey": "cook-license-issued-count",
-      "pageId": null,
+      "pageId": "ranking:cook-license-issued-count",
       "title": "調理師の免許の交付数",
       "sources": [
         {
@@ -3199,7 +3199,7 @@
     },
     {
       "metricKey": "fire-insurance-condominium-former-spec-fee",
-      "pageId": null,
+      "pageId": "ranking:fire-insurance-condominium-former-spec-fee",
       "title": "火災保険料",
       "sources": [
         {
@@ -5312,7 +5312,7 @@
     },
     {
       "metricKey": "hobby-participation-rate-shigin",
-      "pageId": null,
+      "pageId": "ranking:hobby-participation-rate-shigin",
       "title": "詩吟をする人の割合",
       "sources": [
         {
@@ -9968,13 +9968,13 @@
     {
       "metricKey": "prosecution-disposition-over-6-months-rate",
       "pageId": null,
-      "title": "検察の処理に6か月を超えてかかった人の割合",
+      "title": "刑法犯の処理に検察で6か月を超えてかかった人の割合",
       "sources": [
         {
           "role": "primary",
           "statsDataId": "0003274082",
           "filters": {
-            "cdCat02": "100",
+            "cdCat02": "110",
             "cdCat03": "100"
           }
         }
@@ -9983,7 +9983,7 @@
         "kind": "estat",
         "estatParams": {
           "statsDataId": "0003274082",
-          "cdCat02": "100",
+          "cdCat02": "110",
           "cdCat03": "100"
         },
         "ops": {
@@ -9995,7 +9995,14 @@
               "180"
             ],
             "denominatorCodes": [
-              "100"
+              "110",
+              "120",
+              "130",
+              "140",
+              "150",
+              "160",
+              "170",
+              "180"
             ]
           },
           "areaAxis": {
@@ -10004,7 +10011,7 @@
           }
         },
         "derived": true,
-        "configHash": "0189b04ccf181a47"
+        "configHash": "63a4669c76f79f07"
       },
       "dependencies": [],
       "normalizationDependencies": [],

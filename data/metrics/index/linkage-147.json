@@ -1652,7 +1652,7 @@
     },
     {
       "metricKey": "black-charcoal-entity-count",
-      "pageId": null,
+      "pageId": "ranking:black-charcoal-entity-count",
       "title": "黒炭の生産者の数",
       "sources": [
         {
@@ -7770,7 +7770,7 @@
     },
     {
       "metricKey": "hospital-home-care-management-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-home-care-management-count",
       "title": "病院の居宅療養管理指導の件数",
       "sources": [
         {
@@ -9270,7 +9270,7 @@
     },
     {
       "metricKey": "kimchi-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:kimchi-former-spec-price",
       "title": "キムチの価格",
       "sources": [
         {
@@ -10693,7 +10693,7 @@
     },
     {
       "metricKey": "net-migration-rate-age-15to19",
-      "pageId": null,
+      "pageId": "ranking:net-migration-rate-age-15to19",
       "title": "15〜19歳の転入超過率",
       "sources": [
         {

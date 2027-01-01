@@ -421,7 +421,7 @@
     },
     {
       "metricKey": "buddhist-teacher-count",
-      "pageId": null,
+      "pageId": "ranking:buddhist-teacher-count",
       "title": "仏教系の宗教教師の数",
       "sources": [
         {
@@ -1601,7 +1601,7 @@
     },
     {
       "metricKey": "clinic-home-medical-service-provider-count",
-      "pageId": null,
+      "pageId": "ranking:clinic-home-medical-service-provider-count",
       "title": "在宅医療をする診療所数",
       "sources": [
         {
@@ -2843,7 +2843,7 @@
     },
     {
       "metricKey": "fabric-softener-former-spec-2-price",
-      "pageId": null,
+      "pageId": "ranking:fabric-softener-former-spec-2-price",
       "title": "柔軟剤の価格",
       "sources": [
         {
@@ -4103,7 +4103,7 @@
     },
     {
       "metricKey": "hospital-care-insurance-home-nursing-visit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-care-insurance-home-nursing-visit-count",
       "title": "病院の介護保険の訪問看護の件数",
       "sources": [
         {

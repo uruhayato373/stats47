@@ -1926,7 +1926,7 @@
     },
     {
       "metricKey": "broadleaf-timber-output-value",
-      "pageId": null,
+      "pageId": "ranking:broadleaf-timber-output-value",
       "title": "広葉樹の木材産出額",
       "sources": [
         {
@@ -6244,7 +6244,7 @@
     },
     {
       "metricKey": "fishery-species-catch-salmon",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-salmon",
       "title": "サケ類漁獲量",
       "sources": [
         {

@@ -1539,7 +1539,7 @@
     },
     {
       "metricKey": "companies-50plus-sales",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-sales",
       "title": "従業者50人以上の企業の売上高",
       "sources": [
         {
@@ -4695,7 +4695,7 @@
     },
     {
       "metricKey": "field-wasabi-cultivated-area",
-      "pageId": null,
+      "pageId": "ranking:field-wasabi-cultivated-area",
       "title": "畑わさびの栽培面積",
       "sources": [
         {
@@ -5980,7 +5980,7 @@
     },
     {
       "metricKey": "ground-coffee-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:ground-coffee-former-spec-price",
       "title": "レギュラーコーヒー（粉）の価格",
       "sources": [
         {
@@ -6489,7 +6489,7 @@
     },
     {
       "metricKey": "hospital-home-end-of-life-care-provider-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-home-end-of-life-care-provider-count",
       "title": "在宅看取りをする病院数",
       "sources": [
         {
@@ -6670,7 +6670,7 @@
     },
     {
       "metricKey": "hospital-home-nursing-visit-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-home-nursing-visit-count",
       "title": "病院の訪問看護の件数",
       "sources": [
         {

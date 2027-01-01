@@ -734,7 +734,7 @@
     },
     {
       "metricKey": "bamboo-forest-area",
-      "pageId": null,
+      "pageId": "ranking:bamboo-forest-area",
       "title": "竹林の面積",
       "sources": [
         {
@@ -771,7 +771,7 @@
     },
     {
       "metricKey": "bamboo-vinegar-liquid-production",
-      "pageId": null,
+      "pageId": "ranking:bamboo-vinegar-liquid-production",
       "title": "竹酢液の生産量",
       "sources": [
         {
@@ -1168,7 +1168,7 @@
     },
     {
       "metricKey": "cherry-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:cherry-former-spec-price",
       "title": "さくらんぼの価格",
       "sources": [
         {
@@ -5895,7 +5895,7 @@
     },
     {
       "metricKey": "fishery-species-catch-striped-marlin",
-      "pageId": null,
+      "pageId": "ranking:fishery-species-catch-striped-marlin",
       "title": "マカジキ漁獲量",
       "sources": [
         {
@@ -6289,7 +6289,7 @@
     },
     {
       "metricKey": "forest-byproduct-output-value",
-      "pageId": null,
+      "pageId": "ranking:forest-byproduct-output-value",
       "title": "林野副産物の産出額",
       "sources": [
         {
@@ -10346,7 +10346,7 @@
     },
     {
       "metricKey": "nursery-capacity-former-coverage",
-      "pageId": null,
+      "pageId": "ranking:nursery-capacity-former-coverage",
       "title": "保育所等の定員数",
       "sources": [
         {
@@ -10885,7 +10885,7 @@
     },
     {
       "metricKey": "planted-forest-area-share",
-      "pageId": null,
+      "pageId": "ranking:planted-forest-area-share",
       "title": "森林のうち人工林の割合",
       "sources": [
         {

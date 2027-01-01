@@ -475,7 +475,7 @@
     },
     {
       "metricKey": "black-charcoal-worker-count",
-      "pageId": null,
+      "pageId": "ranking:black-charcoal-worker-count",
       "title": "黒炭を作る人の数",
       "sources": [
         {
@@ -962,7 +962,7 @@
     },
     {
       "metricKey": "bunashimeji-production",
-      "pageId": null,
+      "pageId": "ranking:bunashimeji-production",
       "title": "ぶなしめじの生産量",
       "sources": [
         {
@@ -1833,7 +1833,7 @@
     },
     {
       "metricKey": "company-out-of-prefecture-head-office-establishment-share",
-      "pageId": null,
+      "pageId": "ranking:company-out-of-prefecture-head-office-establishment-share",
       "title": "会社の事業所のうち県外に本社がある割合",
       "sources": [
         {
@@ -6874,7 +6874,7 @@
     },
     {
       "metricKey": "medical-protection-admission-count",
-      "pageId": null,
+      "pageId": "ranking:medical-protection-admission-count",
       "title": "医療保護入院の届出数",
       "sources": [
         {
@@ -7038,7 +7038,7 @@
     },
     {
       "metricKey": "mens-polo-shirt-short-sleeve-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:mens-polo-shirt-short-sleeve-former-spec-price",
       "title": "男性用ポロシャツの価格",
       "sources": [
         {

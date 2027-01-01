@@ -3,7 +3,7 @@
   "entries": [
     {
       "metricKey": "abortion-count",
-      "pageId": null,
+      "pageId": "ranking:abortion-count",
       "title": "人工妊娠中絶の件数",
       "sources": [
         {
@@ -4103,7 +4103,7 @@
     },
     {
       "metricKey": "companies-50plus-total-assets",
-      "pageId": null,
+      "pageId": "ranking:companies-50plus-total-assets",
       "title": "従業者50人以上の企業の資産額",
       "sources": [
         {
@@ -10176,7 +10176,7 @@
     },
     {
       "metricKey": "hospital-home-care-management-provider-count",
-      "pageId": null,
+      "pageId": "ranking:hospital-home-care-management-provider-count",
       "title": "介護保険の居宅療養管理指導をする病院数",
       "sources": [
         {

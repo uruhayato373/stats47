@@ -3439,7 +3439,7 @@
     },
     {
       "metricKey": "compulsory-psychiatric-admission-new-count",
-      "pageId": null,
+      "pageId": "ranking:compulsory-psychiatric-admission-new-count",
       "title": "新しく措置入院となった患者数",
       "sources": [
         {
@@ -7153,7 +7153,7 @@
     },
     {
       "metricKey": "frozen-spaghetti-former-spec-price",
-      "pageId": null,
+      "pageId": "ranking:frozen-spaghetti-former-spec-price",
       "title": "冷凍スパゲッティの価格",
       "sources": [
         {

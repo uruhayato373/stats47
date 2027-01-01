@@ -6774,7 +6774,7 @@
     },
     {
       "metricKey": "food-specialty-shop-establishment-count",
-      "pageId": null,
+      "pageId": "ranking:food-specialty-shop-establishment-count",
       "title": "食料品専門店の事業所数",
       "sources": [
         {
@@ -10063,7 +10063,7 @@
     },
     {
       "metricKey": "ischemic-heart-disease-death-count-former-classification",
-      "pageId": null,
+      "pageId": "ranking:ischemic-heart-disease-death-count-former-classification",
       "title": "虚血性心疾患による死亡者数",
       "sources": [
         {

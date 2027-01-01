@@ -35,7 +35,7 @@
     },
     {
       "metricKey": "agricultural-poison-sales-count",
-      "pageId": null,
+      "pageId": "ranking:agricultural-poison-sales-count",
       "title": "農業用の毒物や劇物を売る店の数",
       "sources": [
         {
@@ -2371,7 +2371,7 @@
     },
     {
       "metricKey": "clothing-specialty-shop-employee-count",
-      "pageId": null,
+      "pageId": "ranking:clothing-specialty-shop-employee-count",
       "title": "衣料品専門店の従業者数",
       "sources": [
         {
@@ -8307,7 +8307,7 @@
     },
     {
       "metricKey": "madake-bamboo-production",
-      "pageId": null,
+      "pageId": "ranking:madake-bamboo-production",
       "title": "まだけの生産量",
       "sources": [
         {

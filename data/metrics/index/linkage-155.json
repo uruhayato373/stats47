@@ -6185,7 +6185,7 @@
     },
     {
       "metricKey": "home-goods-specialty-shop-employee-count",
-      "pageId": null,
+      "pageId": "ranking:home-goods-specialty-shop-employee-count",
       "title": "住関連専門店の従業者数",
       "sources": [
         {
@@ -10314,7 +10314,7 @@
     },
     {
       "metricKey": "patent-inventor-count-former-coverage",
-      "pageId": null,
+      "pageId": "ranking:patent-inventor-count-former-coverage",
       "title": "特許出願の延べ発明者数",
       "sources": [
         {
