@@ -120,10 +120,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
     "categoryKey": "population",
     "representatives": [
       {
-        "rankingKey": "breast-cancer-asr75-mortality-female",
-        "title": "乳がん 75歳未満年齢調整死亡率",
-        "readerLabel": "乳がん75歳未満年齢調整死亡率",
-        "subtitle": "女性・人口10万人対"
+        "rankingKey": "age-adjusted-mortality-male",
+        "title": "年齢構成の差をならした死亡率",
+        "readerLabel": "年齢構成の差をならした死亡率",
+        "subtitle": "男性・人口10万人当たり"
       },
       {
         "rankingKey": "age-adjusted-mortality-female",
@@ -132,10 +132,10 @@ export const SURVEY_PROMINENCE: Readonly<Record<string, SurveyProminence>> =
         "subtitle": "女性・人口10万人当たり"
       },
       {
-        "rankingKey": "age-adjusted-mortality-male",
-        "title": "年齢構成の差をならした死亡率",
-        "readerLabel": "年齢構成の差をならした死亡率",
-        "subtitle": "男性・人口10万人当たり"
+        "rankingKey": "breast-cancer-asr75-mortality-female",
+        "title": "乳がん 75歳未満年齢調整死亡率",
+        "readerLabel": "乳がん75歳未満年齢調整死亡率",
+        "subtitle": "女性・人口10万人対"
       }
     ]
   },

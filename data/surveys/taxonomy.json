@@ -3,16 +3,16 @@
   "generatedAt": "2026-12-30T08:30:00.662Z",
   "masterSurveyCount": 247,
   "ranking": {
-    "metrics": 20889,
-    "activeMetrics": 20719,
-    "applicableMetrics": 20610,
-    "activeApplicableMetrics": 20456,
+    "metrics": 20888,
+    "activeMetrics": 20718,
+    "applicableMetrics": 20609,
+    "activeApplicableMetrics": 20455,
     "notApplicable": 279,
     "activeNotApplicable": 263,
-    "resolved": 20610,
+    "resolved": 20609,
     "unresolved": 0,
     "coveragePct": 100,
-    "activeResolved": 20456,
+    "activeResolved": 20455,
     "activeUnresolved": 0,
     "activeCoveragePct": 100,
     "activeNotApplicableKeys": [
@@ -334,7 +334,7 @@
       "employment-trends-survey": 34,
       "establishment-enterprise-census": 42,
       "establishment-enterprise-census-survey": 10,
-      "factory-location-survey": 48,
+      "factory-location-survey": 47,
       "family-register-statistics": 29,
       "farm-road-survey": 13,
       "farmland-transfer-conversion-report": 1,
@@ -10332,7 +10332,7 @@
     },
     {
       "surveyId": "factory-location-survey",
-      "rankingCount": 48,
+      "rankingCount": 47,
       "themeKeys": [
         "manufacturing"
       ],

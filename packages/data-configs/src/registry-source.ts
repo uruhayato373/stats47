@@ -5494,7 +5494,6 @@ import { factoryLocationFabricatedMetalCount } from "../../../data/metrics/facto
 import { factoryLocationFoodCount } from "../../../data/metrics/factory-location-food-count";
 import { factoryLocationFurnitureCount } from "../../../data/metrics/factory-location-furniture-count";
 import { factoryLocationGeneralPurposeMachineryCount } from "../../../data/metrics/factory-location-general-purpose-machinery-count";
-import { factoryLocationInformationCommunicationEquipmentCount } from "../../../data/metrics/factory-location-information-communication-equipment-count";
 import { factoryLocationIronSteelCount } from "../../../data/metrics/factory-location-iron-steel-count";
 import { factoryLocationNonFerrousMetalCount } from "../../../data/metrics/factory-location-non-ferrous-metal-count";
 import { factoryLocationOnDryFieldCount } from "../../../data/metrics/factory-location-on-dry-field-count";
@@ -26468,7 +26467,6 @@ export const METRICS: readonly MetricConfig[] = [
   factoryLocationFoodCount,
   factoryLocationFurnitureCount,
   factoryLocationGeneralPurposeMachineryCount,
-  factoryLocationInformationCommunicationEquipmentCount,
   factoryLocationIronSteelCount,
   factoryLocationNonFerrousMetalCount,
   factoryLocationOnDryFieldCount,

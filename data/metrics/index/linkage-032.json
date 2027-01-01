@@ -4759,40 +4759,6 @@
       "themes": []
     },
     {
-      "metricKey": "factory-location-information-communication-equipment-count",
-      "pageId": null,
-      "title": "情報通信機械の工場が立地した件数",
-      "sources": [
-        {
-          "role": "primary",
-          "statsDataId": "0003411456",
-          "filters": {
-            "cdTab": "100",
-            "cdCat01": "1680"
-          }
-        }
-      ],
-      "recipe": {
-        "kind": "estat",
-        "estatParams": {
-          "statsDataId": "0003411456",
-          "cdCat01": "1680",
-          "cdTab": "100"
-        },
-        "derived": false,
-        "configHash": "14658963137991d2"
-      },
-      "dependencies": [],
-      "normalizationDependencies": [],
-      "consumers": [
-        {
-          "pageId": "ranking:factory-location-information-communication-equipment-count",
-          "kind": "ranking"
-        }
-      ],
-      "themes": []
-    },
-    {
       "metricKey": "factory-production-base-location-count",
       "pageId": "ranking:factory-production-base-location-count",
       "title": "製造の拠点となる工場の立地件数",

@@ -9805,7 +9805,6 @@ const NEUTRAL_KEYS: readonly string[] = [
   "factory-location-business-machinery-count",
   "factory-location-electronic-parts-count",
   "factory-location-electrical-machinery-count",
-  "factory-location-information-communication-equipment-count",
   "factory-location-transport-equipment-count",
   "factory-location-on-paddy-field-count",
   "factory-location-on-dry-field-count",

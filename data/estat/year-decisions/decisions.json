@@ -691,6 +691,24 @@
       }
     },
     {
+      "id": "single-item-per-prefecture",
+      "kind": "empty",
+      "reason": "値のある県がどこも1で、順位が付かない",
+      "metrics": {
+        "factory-location-printing-count": [
+          2020
+        ],
+        "factory-location-petroleum-coal-count": [
+          2020
+        ],
+        "tobacco-manufacturing-establishment-count": [
+          2016,
+          2021,
+          2024
+        ]
+      }
+    },
+    {
       "id": "smoke-facilities-2011",
       "kind": "value-mismatch",
       "reason": "2011年は前後の回と施設の数がつながらない",
@@ -921,6 +939,17 @@
       }
     },
     {
+      "id": "wood-chip-2002-2003-unit",
+      "kind": "different-definition",
+      "reason": "2002年と2003年の原表 0003234674 は単位が千立方メートルで、2004年からの千トンと違う。公開中だった2年分を外した",
+      "metrics": {
+        "wood-chip-from-logs-volume": [
+          2002,
+          2003
+        ]
+      }
+    },
+    {
       "id": "worker-dispatch-1991",
       "kind": "empty",
       "reason": "1991年は全県が0",
@@ -930,17 +959,6 @@
         ],
         "worker-dispatch-establishment-count": [
           1991
-        ]
-      }
-    },
-    {
-      "id": "wood-chip-2002-2003-unit",
-      "kind": "different-definition",
-      "reason": "2002年と2003年の原表 0003234674 は単位が千立方メートルで、2004年からの千トンと違う。公開中だった2年分を外した",
-      "metrics": {
-        "wood-chip-from-logs-volume": [
-          2002,
-          2003
         ]
       }
     }
@@ -1115,6 +1133,11 @@
       "area": "経済センサス・事業所企業統計",
       "what": "ガス業・郵便業・工業用水道業の過去の年",
       "reason": "2012年 (ガス)・2014年 (郵便)・2001年 (工業用水道) の前後で人数が大きく変わり、つながらない"
+    },
+    {
+      "area": "鉱工業",
+      "what": "工場立地動向調査の情報通信機械の立地件数",
+      "reason": "表にあるのは2020年だけで、件数のある6県がどこも1件のため順位が付かない"
     }
   ],
   "noTable": [

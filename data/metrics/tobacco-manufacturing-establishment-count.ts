@@ -5,63 +5,19 @@ export const tobaccoManufacturingEstablishmentCount: MetricConfig = {
   "key": "tobacco-manufacturing-establishment-count",
   "title": "たばこ製造業の事業所数",
   "description": "産業小分類「たばこ製造業」の民営事業所の数。",
-  "note": "2024年は雇用者のいない個人経営の事業所を含まず、2021年までは含むので、前後をそのまま比べられない。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。該当する事業所が無い県は0。",
+  "note": "2016年からは事業所のある県がどこも1か所だけで順位が付かないため、2014年までを載せている。2006年までは事業所・企業統計調査の値で、2009年からの経済センサスとは調査の方法が違うため、前後をそのまま比べられない。該当する事業所が無い県は0。",
   "unit": "事業所",
   "category": "miningindustry",
   "source": {
     "kind": "estat",
-    "statsDataId": "0004040101",
-    "cdCat01": "105",
+    "statsDataId": "0003353932",
+    "cdTab": "003",
+    "cdCat01": "820",
+    "cdCat02": "001",
     "displayName": "経済センサス-基礎調査",
-    "url": "https://www.e-stat.go.jp/dbview?sid=0004040101"
+    "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
   },
   "supplementalSources": [
-    {
-      "years": [
-        2021
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0004005689",
-        "cdTab": "102-2021",
-        "cdCat01": "105",
-        "cdCat02": "1",
-        "displayName": "経済センサス‐活動調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0004005689"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
-    {
-      "years": [
-        2016
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0003218645",
-        "cdTab": "832",
-        "cdCat03": "02200",
-        "cdCat01": "000",
-        "cdCat02": "000",
-        "displayName": "経済センサス‐活動調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003218645"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
-    {
-      "years": [
-        2014
-      ],
-      "source": {
-        "kind": "estat",
-        "statsDataId": "0003353932",
-        "cdTab": "003",
-        "cdCat01": "820",
-        "cdCat02": "001",
-        "displayName": "経済センサス-基礎調査",
-        "url": "https://www.e-stat.go.jp/dbview?sid=0003353932"
-      },
-      "reason": "主出典の表に無い年を、同じ項目を同じ単位で載せた別の回の表から補う (値のつながりを確認)"
-    },
     {
       "years": [
         2012
@@ -247,7 +203,7 @@ export const tobaccoManufacturingEstablishmentCount: MetricConfig = {
   "surveyId": "economic-census-basic",
   "entities": ["prefecture"],
   "years": {
-    "years": [1981, 1986, 1991, 1994, 1996, 1999, 2001, 2004, 2006, 2009, 2012, 2014, 2016, 2021, 2024]
+    "years": [1981, 1986, 1991, 1994, 1996, 1999, 2001, 2004, 2006, 2009, 2012, 2014]
   },
   "yearFormat": "calendar",
   "visualization": {

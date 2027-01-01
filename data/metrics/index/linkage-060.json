@@ -15989,47 +15989,12 @@
       "sources": [
         {
           "role": "primary",
-          "statsDataId": "0004040101",
-          "filters": {
-            "cdCat01": "105"
-          }
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0004005689",
-          "filters": {
-            "cdTab": "102-2021",
-            "cdCat01": "105",
-            "cdCat02": "1"
-          },
-          "years": [
-            2021
-          ]
-        },
-        {
-          "role": "supplemental",
-          "statsDataId": "0003218645",
-          "filters": {
-            "cdTab": "832",
-            "cdCat01": "000",
-            "cdCat02": "000",
-            "cdCat03": "02200"
-          },
-          "years": [
-            2016
-          ]
-        },
-        {
-          "role": "supplemental",
           "statsDataId": "0003353932",
           "filters": {
             "cdTab": "003",
             "cdCat01": "820",
             "cdCat02": "001"
-          },
-          "years": [
-            2014
-          ]
+          }
         },
         {
           "role": "supplemental",
@@ -16157,45 +16122,13 @@
       "recipe": {
         "kind": "estat",
         "estatParams": {
-          "statsDataId": "0004040101",
-          "cdCat01": "105"
+          "statsDataId": "0003353932",
+          "cdCat01": "820",
+          "cdCat02": "001",
+          "cdTab": "003"
         },
         "ops": {
           "supplements": [
-            {
-              "years": [
-                2021
-              ],
-              "estatParams": {
-                "statsDataId": "0004005689",
-                "cdCat01": "105",
-                "cdCat02": "1",
-                "cdTab": "102-2021"
-              }
-            },
-            {
-              "years": [
-                2016
-              ],
-              "estatParams": {
-                "statsDataId": "0003218645",
-                "cdCat01": "000",
-                "cdCat02": "000",
-                "cdCat03": "02200",
-                "cdTab": "832"
-              }
-            },
-            {
-              "years": [
-                2014
-              ],
-              "estatParams": {
-                "statsDataId": "0003353932",
-                "cdCat01": "820",
-                "cdCat02": "001",
-                "cdTab": "003"
-              }
-            },
             {
               "years": [
                 2012
@@ -16335,7 +16268,7 @@
           ]
         },
         "derived": true,
-        "configHash": "3dfb1fa59efeb242"
+        "configHash": "513dda39122f8d74"
       },
       "dependencies": [],
       "normalizationDependencies": [

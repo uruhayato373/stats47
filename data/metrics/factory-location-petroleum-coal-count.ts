@@ -5,7 +5,7 @@ export const factoryLocationPetroleumCoalCount: MetricConfig = {
   "key": "factory-location-petroleum-coal-count",
   "title": "石油・石炭製品の工場が立地した件数",
   "description": "1年間に、石油・石炭製品を製造する工場のために用地を取得した件数。",
-  "note": "工場を建てるために1,000平方メートル以上の用地を取得した（借りた場合を含む）件数。件数が少なく、年ごとの変動が大きい。該当が無い県は0。",
+  "note": "工場を建てるために1,000平方メートル以上の用地を取得した（借りた場合を含む）件数。件数が少なく、年ごとの変動が大きい。2020年は件数のある県がどこも1件で順位が付かないため、2019年までを載せている。該当が無い県は0。",
   "unit": "件",
   "category": "miningindustry",
   "source": {
@@ -23,8 +23,7 @@ export const factoryLocationPetroleumCoalCount: MetricConfig = {
   ],
   "years": {
     "years": [
-      2019,
-      2020
+      2019
     ]
   },
   "yearFormat": "calendar",
