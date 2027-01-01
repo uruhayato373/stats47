@@ -4,6 +4,19 @@
   "runs": [
     {
       "job": "ksj-catalog",
+      "month": "2027-01",
+      "status": "ok",
+      "ranAt": "2027-01-01T23:25:33.697Z",
+      "runUrl": "https://github.com/uruhayato373/stats47/actions/runs/53215925296",
+      "fields": {
+        "total": "126",
+        "added": "0",
+        "removed": "0"
+      },
+      "summary": "## KSJ Catalog Diff\n\n- Total: 126 datasets\n- 追加: 0 件\n- 削除: 0 件\n"
+    },
+    {
+      "job": "ksj-catalog",
       "month": "2026-12",
       "status": "ok",
       "ranAt": "2026-12-02T14:59:23.712Z",
